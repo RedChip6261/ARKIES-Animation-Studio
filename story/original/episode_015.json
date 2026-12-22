@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 15,
+    "title": "The Lie",
+    "title_te": "అబద్ధం",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village well · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Well pulley, water splash, uneasy flute.",
+        "shots": [
+          {
+            "id": "E015_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 526,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.533",
+            "duration_frames": 526,
+            "duration_seconds": 17.533,
+            "action": "WS well, neighbors draw water. Shiva finds Krishna's muddy hem and picks up an empty rope basket, puzzled.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Well pulley, water splash, uneasy flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మన ఇంటి కుండలకి ఇంత ఎర్రమట్టి ఎక్కడి నుంచి వచ్చింది?",
+                "start_frame": 69,
+                "end_frame": 235,
+                "start_timecode": "00:02.300",
+                "end_timecode": "00:07.833",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అడగకు మామా, చాలా అలసిపోయా.",
+                "start_frame": 249,
+                "end_frame": 341,
+                "start_timecode": "00:08.300",
+                "end_timecode": "00:11.367",
+                "estimated_seconds": 3.07
+              }
+            ],
+            "onscreen_title": {
+              "text": "015 · అబద్ధం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E015_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 526,
+            "end_frame": 1045,
+            "start_timecode": "00:17.533",
+            "end_timecode": "00:34.833",
+            "duration_frames": 519,
+            "duration_seconds": 17.3,
+            "action": "Shiva sees the dusty hem of Krishna's clothes and asks where he was. Krishna gestures to the water pot beside the wall.",
+            "camera": "OTS pot, Krishna's avoiding gaze.",
+            "audio": "Well pulley, water splash, uneasy flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నిన్న రాత్రి ఎక్కడికి వెళ్లావు రా?",
+                "start_frame": 603,
+                "end_frame": 710,
+                "start_timecode": "00:20.100",
+                "end_timecode": "00:23.667",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీళ్లు తేవడానికి. కుండ అక్కడే ఉంది.",
+                "start_frame": 724,
+                "end_frame": 836,
+                "start_timecode": "00:24.133",
+                "end_timecode": "00:27.867",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E015_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1045,
+            "end_frame": 1500,
+            "start_timecode": "00:34.833",
+            "end_timecode": "00:50.000",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Krishna gestures toward the pot but doesn't look at it. Shiva lifts it slightly and sees it is dry beneath; he waits before answering.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Well pulley, water splash, uneasy flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నిజంగా రాత్రి నీళ్లు తెచ్చావా?",
+                "start_frame": 1118,
+                "end_frame": 1206,
+                "start_timecode": "00:37.267",
+                "end_timecode": "00:40.200",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అవును... ఆలస్యమైంది అంతే.",
+                "start_frame": 1220,
+                "end_frame": 1302,
+                "start_timecode": "00:40.667",
+                "end_timecode": "00:43.400",
+                "estimated_seconds": 2.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Courtyard",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Clay scrape, passing neighbor, restrained strings.",
+        "shots": [
+          {
+            "id": "E015_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1956,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.200",
+            "duration_frames": 456,
+            "duration_seconds": 15.2,
+            "action": "CU cobweb intact under pot; Shiva sets it down so carefully the web stays untouched. Krishna pretends to adjust his sandal.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Clay scrape, passing neighbor, restrained strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అర్థమైంది మామా. నీకు చెప్పాలని లేకపోతే బలవంతం చేయను.",
+                "start_frame": 1583,
+                "end_frame": 1733,
+                "start_timecode": "00:52.767",
+                "end_timecode": "00:57.767",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E015_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1956,
+            "end_frame": 2522,
+            "start_timecode": "01:05.200",
+            "end_timecode": "01:24.067",
+            "duration_frames": 566,
+            "duration_seconds": 18.867,
+            "action": "Shiva lifts the pot. An intact cobweb spans its base. He looks at Krishna, then quietly sets it upright.",
+            "camera": "Cut between unbroken web and parted lips.",
+            "audio": "Clay scrape, passing neighbor, restrained strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "సరే. మరి మనతో చెరువుకి వస్తావా?",
+                "start_frame": 2044,
+                "end_frame": 2156,
+                "start_timecode": "01:08.133",
+                "end_timecode": "01:11.867",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వస్తాను మామా. క్షమించు... ఆలస్యమైతే.",
+                "start_frame": 2170,
+                "end_frame": 2283,
+                "start_timecode": "01:12.333",
+                "end_timecode": "01:16.100",
+                "estimated_seconds": 3.77
+              }
+            ]
+          },
+          {
+            "id": "E015_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2522,
+            "end_frame": 3000,
+            "start_timecode": "01:24.067",
+            "end_timecode": "01:40.000",
+            "duration_frames": 478,
+            "duration_seconds": 15.933,
+            "action": "They start to leave, Krishna calls Shiva's name, but a neighbor interrupts and the moment slips away.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Clay scrape, passing neighbor, restrained strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శివా, నేను...",
+                "start_frame": 2600,
+                "end_frame": 2662,
+                "start_timecode": "01:26.667",
+                "end_timecode": "01:28.733",
+                "estimated_seconds": 2.07
+              },
+              {
+                "speaker_te": "గ్రామస్థుడు",
+                "text_te": "బాబూ, ఈ బుట్ట అటు తీసుకెళ్తారా?",
+                "start_frame": 2676,
+                "end_frame": 2788,
+                "start_timecode": "01:29.200",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Path",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Grass, basket squeak, ominous faint bell.",
+        "shots": [
+          {
+            "id": "E015_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3366,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.200",
+            "duration_frames": 366,
+            "duration_seconds": 12.2,
+            "action": "Side tracking on path, basket between them; Shiva takes heavier end, Krishna tries to explain but cannot find words.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Grass, basket squeak, ominous faint bell.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు నన్ను దూరం పెట్టవు కదా మామా?",
+                "start_frame": 3065,
+                "end_frame": 3192,
+                "start_timecode": "01:42.167",
+                "end_timecode": "01:46.400",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E015_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3366,
+            "end_frame": 4009,
+            "start_timecode": "01:52.200",
+            "end_timecode": "02:13.633",
+            "duration_frames": 643,
+            "duration_seconds": 21.433,
+            "action": "Shiva gives Krishna the easier end of the basket to carry, but their footsteps fall out of rhythm. Krishna clenches his left fist.",
+            "camera": "MS side profile, footsteps slightly out of sync.",
+            "audio": "Grass, basket squeak, ominous faint bell.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అబద్ధం వెంటనే బయటపడలేదు. కానీ శివ తన స్నేహితుడి కళ్లలో మొదటిసారి తలుపు మూసుకోవడం చూశాడు.",
+                "start_frame": 3438,
+                "end_frame": 3694,
+                "start_timecode": "01:54.600",
+                "end_timecode": "02:03.133",
+                "estimated_seconds": 8.53
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒక్కసారి నిజం చెప్పగలిగితే బాగుండేది.",
+                "start_frame": 3708,
+                "end_frame": 3815,
+                "start_timecode": "02:03.600",
+                "end_timecode": "02:07.167",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E015_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4009,
+            "end_frame": 4500,
+            "start_timecode": "02:13.633",
+            "end_timecode": "02:30.000",
+            "duration_frames": 491,
+            "duration_seconds": 16.367,
+            "action": "Shiva glances at him and gives a small smile, though concern remains. Krishna looks down at his concealed wrist, hand tightening.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Grass, basket squeak, ominous faint bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా దగ్గర నిజం చెప్పడానికి ఎప్పుడూ చోటుంది రా.",
+                "start_frame": 4075,
+                "end_frame": 4221,
+                "start_timecode": "02:15.833",
+                "end_timecode": "02:20.700",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ తలుపు తెరవాల్సింది కృష్ణే.",
+                "start_frame": 4235,
+                "end_frame": 4323,
+                "start_timecode": "02:21.167",
+                "end_timecode": "02:24.100",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

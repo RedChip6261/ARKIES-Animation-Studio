@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 103,
+    "title": "Tata's Last Bell",
+    "title_te": "తాత చివరి గంట",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward. Tata’s cracked bell has spent its final note in episode 103.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Final hall entrance · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Bronze creak, solemn veena.",
+        "shots": [
+          {
+            "id": "E103_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 452,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.067",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "Hall doorway pulses, Tata supported by ally arrives wounded, Krishna insists he should rest; Tata calmly asks to place bell on his hand.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bronze creak, solemn veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మీకు ఇంకోసారి గాయం కాకూడదు తాతా. మనం వేరే దారి చూస్తాం.",
+                "start_frame": 71,
+                "end_frame": 260,
+                "start_timecode": "00:02.367",
+                "end_timecode": "00:08.667",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "103 · తాత చివరి గంట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E103_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 452,
+            "end_frame": 1068,
+            "start_timecode": "00:15.067",
+            "end_timecode": "00:35.600",
+            "duration_frames": 616,
+            "duration_seconds": 20.533,
+            "action": "The group reaches a pulse of hollow energy that closes the passage every heartbeat. Tata, still wounded, steps forward carrying the cracked bell.",
+            "camera": "CU cracked bell, MS mentor and student.",
+            "audio": "Bronze creak, solemn veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా, మీరు ఇంత బలహీనంగా ఉన్నారు. నేను దారి వెతుకుతాను.",
+                "start_frame": 528,
+                "end_frame": 702,
+                "start_timecode": "00:17.600",
+                "end_timecode": "00:23.400",
+                "estimated_seconds": 5.8
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నా చివరి కథ వినే సమయం ఇదే బిడ్డా.",
+                "start_frame": 716,
+                "end_frame": 862,
+                "start_timecode": "00:23.867",
+                "end_timecode": "00:28.733",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E103_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1068,
+            "end_frame": 1500,
+            "start_timecode": "00:35.600",
+            "end_timecode": "00:50.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Tata explains one final borrowed heartbeat can let all through; he chooses freely, asks Krishna not to waste it trying to claim power.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bronze creak, solemn veena.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నేను ఇచ్చేది ఒక క్షణం. నువ్వు ఇవ్వాల్సింది ఇంకెంతో వెలుగు.",
+                "start_frame": 1139,
+                "end_frame": 1309,
+                "start_timecode": "00:37.967",
+                "end_timecode": "00:43.633",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Entrance",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Bell resonance fades, heavy silence.",
+        "shots": [
+          {
+            "id": "E103_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1979,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.967",
+            "duration_frames": 479,
+            "duration_seconds": 15.967,
+            "action": "Wave builds, Tata rings final note, holds the hollow pulse for a moment. Krishna guides companions through, bell splits further.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell resonance fades, heavy silence.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఇప్పుడు! వెళ్లు బిడ్డా. ప్రతి ఒక్కరికి దారి ఇవ్వు!",
+                "start_frame": 1587,
+                "end_frame": 1742,
+                "start_timecode": "00:52.900",
+                "end_timecode": "00:58.067",
+                "estimated_seconds": 5.17
+              }
+            ]
+          },
+          {
+            "id": "E103_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1979,
+            "end_frame": 2589,
+            "start_timecode": "01:05.967",
+            "end_timecode": "01:26.300",
+            "duration_frames": 610,
+            "duration_seconds": 20.333,
+            "action": "Tata rings once. Dust, shadows and the hollow wave hang for a single heartbeat. Krishna and his companions move through the gap; the bell splits further and falls silent.",
+            "camera": "Fantasy suspended heartbeat, tracking group crossing and Krishna last.",
+            "audio": "Bell resonance fades, heavy silence.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "గంట నీ చేతికి ఇచ్చినప్పుడే ముగింపు నీదైంది. వెళ్లిపో!",
+                "start_frame": 2086,
+                "end_frame": 2236,
+                "start_timecode": "01:09.533",
+                "end_timecode": "01:14.533",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా!",
+                "start_frame": 2250,
+                "end_frame": 2298,
+                "start_timecode": "01:15.000",
+                "end_timecode": "01:16.600",
+                "estimated_seconds": 1.6
+              }
+            ]
+          },
+          {
+            "id": "E103_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2589,
+            "end_frame": 3000,
+            "start_timecode": "01:26.300",
+            "end_timecode": "01:40.000",
+            "duration_frames": 411,
+            "duration_seconds": 13.7,
+            "action": "Time resumes as last ally reaches safety; Tata collapses from exhaustion at ledge, Krishna supports him. Bell falls silent.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell resonance fades, heavy silence.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా! మీరు మాట్లాడండి తాతా!",
+                "start_frame": 2675,
+                "end_frame": 2767,
+                "start_timecode": "01:29.167",
+                "end_timecode": "01:32.233",
+                "estimated_seconds": 3.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Safe ledge",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Lament transitions to courageous pulse.",
+        "shots": [
+          {
+            "id": "E103_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3454,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.133",
+            "duration_frames": 454,
+            "duration_seconds": 15.133,
+            "action": "Safe ledge Tata rests in arms, leaves bell with Krishna, allied healers support him. Krishna bows and promises lesson remembered.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Lament transitions to courageous pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "రాయి నిన్ను నిర్బలుడని చెప్పిన రోజు గుర్తుందా? ఇప్పుడు నీ నిర్ణయమే నీ బలం.",
+                "start_frame": 3061,
+                "end_frame": 3289,
+                "start_timecode": "01:42.033",
+                "end_timecode": "01:49.633",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E103_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3454,
+            "end_frame": 4102,
+            "start_timecode": "01:55.133",
+            "end_timecode": "02:16.733",
+            "duration_frames": 648,
+            "duration_seconds": 21.6,
+            "action": "Tata collapses into Krishna's arms, his final note spent. He leaves the cracked bell in Krishna's hand and rests as allies carry him clear of the doorway.",
+            "camera": "CU bell in hand, close emotional face.",
+            "audio": "Lament transitions to courageous pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఇక మోత అవసరం లేదు. నువ్వు దారి నేర్చుకున్నావు.",
+                "start_frame": 3523,
+                "end_frame": 3673,
+                "start_timecode": "01:57.433",
+                "end_timecode": "02:02.433",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మీ కథను మర్చిపోను.",
+                "start_frame": 3687,
+                "end_frame": 3756,
+                "start_timecode": "02:02.900",
+                "end_timecode": "02:05.200",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ ఒక క్షణం అతని జీవితకాల పాఠంగా మిగిలింది.",
+                "start_frame": 3770,
+                "end_frame": 3916,
+                "start_timecode": "02:05.667",
+                "end_timecode": "02:10.533",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E103_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4102,
+            "end_frame": 4500,
+            "start_timecode": "02:16.733",
+            "end_timecode": "02:30.000",
+            "duration_frames": 398,
+            "duration_seconds": 13.267,
+            "action": "Krishna wipes tears, carries diya and lets healers take Tata safe; Shiva steps forward to hold next passage as guards approach.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Lament transitions to courageous pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మీ కథ నా చేతిలో ఉంది తాతా. దాన్ని వదలను.",
+                "start_frame": 4164,
+                "end_frame": 4334,
+                "start_timecode": "02:18.800",
+                "end_timecode": "02:24.467",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

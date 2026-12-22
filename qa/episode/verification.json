@@ -1,0 +1,60 @@
+{
+  "release": "1.2.0",
+  "name": "Nirbala_Opening_60s.mp4",
+  "sha256": "10e94ce64a7ddffccab189424be143e9fb05169c4a2d73252fbbf75f7ab6f988",
+  "proofFrames": 1440,
+  "cacheFrames": 1680,
+  "totalWorkprintFrames": 3600,
+  "reviewedShots": 54,
+  "lumaReview": {
+    "flagged": [
+      47,
+      326,
+      373,
+      447,
+      511,
+      565,
+      621,
+      663,
+      797,
+      984,
+      1078,
+      1122,
+      1240,
+      1415
+    ],
+    "notACut": []
+  },
+  "captureDuplicateFrames": [],
+  "visibilityFlags": 0,
+  "trackFlags": {},
+  "approvedForPublication": false,
+  "proofSourceKeys": {
+    "courtyard": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+    "opening": "29b12d672f305c902e280e77b371ea53a52cfbbf3613d95d1f86458746e0db3c",
+    "current": "1e322396f7686befbda3e2c8775517e16b8347e386668ed313b9b384e47cec34"
+  },
+  "checks": {
+    "opening": {
+      "94": true,
+      "96": true,
+      "1200": true,
+      "2372": true
+    },
+    "feet": {
+      "2480": true,
+      "2482": true,
+      "2484": true,
+      "2486": true,
+      "2488": true,
+      "2490": true,
+      "2492": true,
+      "2494": true,
+      "96": true,
+      "1186": true,
+      "2372": true,
+      "2650": true,
+      "2874": true
+    }
+  }
+}

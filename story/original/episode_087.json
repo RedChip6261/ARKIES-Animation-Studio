@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 87,
+    "title": "Siege of the Sky City",
+    "title_te": "ఆకాశ ముట్ట డి",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Akashanagari · siege dawn",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Warning bells, wind, drums.",
+        "shots": [
+          {
+            "id": "E087_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 435,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.500",
+            "duration_frames": 435,
+            "duration_seconds": 14.5,
+            "action": "Dawn sky city bells, shadow from cloud line; pillar trembles, people rush bridges. Shiva and allies direct evacuation, Vishakha arrives with warning.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Warning bells, wind, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఒకరి తర్వాత ఒకరు వెళ్లండి! ఆగిపోవద్దు!",
+                "start_frame": 85,
+                "end_frame": 207,
+                "start_timecode": "00:02.833",
+                "end_timecode": "00:06.900",
+                "estimated_seconds": 4.07
+              }
+            ],
+            "onscreen_title": {
+              "text": "087 · ఆకాశ ముట్ట డి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E087_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 435,
+            "end_frame": 1049,
+            "start_timecode": "00:14.500",
+            "end_timecode": "00:34.967",
+            "duration_frames": 614,
+            "duration_seconds": 20.467,
+            "action": "The alliance sounds warning bells. A cloud-supported pillar fractures under a wave of hollow energy; civilians hurry across bridges.",
+            "camera": "Wide aerial city, intercut bridge crowd and incoming wave.",
+            "audio": "Warning bells, wind, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అందరూ వంతెన వైపు! ఎవరినీ వెనక్కి వదలొద్దు!",
+                "start_frame": 524,
+                "end_frame": 655,
+                "start_timecode": "00:17.467",
+                "end_timecode": "00:21.833",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "వాళ్లు ప్రాణశక్తిని పీల్చే వలయాన్ని తెస్తున్నారు.",
+                "start_frame": 669,
+                "end_frame": 808,
+                "start_timecode": "00:22.300",
+                "end_timecode": "00:26.933",
+                "estimated_seconds": 4.63
+              }
+            ]
+          },
+          {
+            "id": "E087_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1049,
+            "end_frame": 1500,
+            "start_timecode": "00:34.967",
+            "end_timecode": "00:50.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Vishakha identifies danger, joins defense instead of giving orders to enemies. Shiva nods and directs her to civilians.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Warning bells, wind, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నన్ను నమ్మాల్సిన పని లేదు. వాళ్లని బయటికి తీసుకెళ్దాం.",
+                "start_frame": 1129,
+                "end_frame": 1283,
+                "start_timecode": "00:37.633",
+                "end_timecode": "00:42.767",
+                "estimated_seconds": 5.13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "City bridge",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Stone groan, magic clash.",
+        "shots": [
+          {
+            "id": "E087_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 2008,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.933",
+            "duration_frames": 508,
+            "duration_seconds": 16.933,
+            "action": "Bridge Shiva forms partial Mountain Heart shield, diverts fictional shadow energy while civilians cross; Vishakha supports without poisoning crowds.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone groan, magic clash.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా కవచం వెనకే ఉండండి!",
+                "start_frame": 1570,
+                "end_frame": 1658,
+                "start_timecode": "00:52.333",
+                "end_timecode": "00:55.267",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "చివరి కుటుంబం దాటే వరకు నేను ఇక్కడే ఉంటా.",
+                "start_frame": 1672,
+                "end_frame": 1818,
+                "start_timecode": "00:55.733",
+                "end_timecode": "01:00.600",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E087_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 2008,
+            "end_frame": 2625,
+            "start_timecode": "01:06.933",
+            "end_timecode": "01:27.500",
+            "duration_frames": 617,
+            "duration_seconds": 20.567,
+            "action": "Shiva forms a partial stone shield using Mountain Heart. Vishakha protects fleeing civilians with the knowledge of her old guard while allied archers cover them.",
+            "camera": "Tracking bridge, close braced feet and sheltered child.",
+            "audio": "Stone groan, magic clash.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నిన్న శత్రువువి. ఇవాళ నా పక్కన నిలబడ్డావు.",
+                "start_frame": 2089,
+                "end_frame": 2222,
+                "start_timecode": "01:09.633",
+                "end_timecode": "01:14.067",
+                "estimated_seconds": 4.43
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నేను చేసినవి పోవు. కానీ ఇక వాళ్ల కోసం పోరాడను.",
+                "start_frame": 2236,
+                "end_frame": 2406,
+                "start_timecode": "01:14.533",
+                "end_timecode": "01:20.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E087_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2625,
+            "end_frame": 3000,
+            "start_timecode": "01:27.500",
+            "end_timecode": "01:40.000",
+            "duration_frames": 375,
+            "duration_seconds": 12.5,
+            "action": "Bridge creaks, allied archers fend off fantasy attackers; group moves refugees onto lower route. Krishna hears distress from central tower.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone groan, magic clash.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా! ఆ స్థంభం వైపు చూసారా?",
+                "start_frame": 2696,
+                "end_frame": 2808,
+                "start_timecode": "01:29.867",
+                "end_timecode": "01:33.600",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Central tower",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Tower rumble, urgent bell swell.",
+        "shots": [
+          {
+            "id": "E087_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3432,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.400",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Central tower Tata and Krishna see foundation glowing erratically, carry diya toward evacuation route; bells ring chaotically.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Tower rumble, urgent bell swell.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "పట్టువదులుతున్నది నగరం. దీన్ని బలవంతంగా నిలబెట్టలేం!",
+                "start_frame": 3073,
+                "end_frame": 3233,
+                "start_timecode": "01:42.433",
+                "end_timecode": "01:47.767",
+                "estimated_seconds": 5.33
+              }
+            ]
+          },
+          {
+            "id": "E087_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3432,
+            "end_frame": 4083,
+            "start_timecode": "01:54.400",
+            "end_timecode": "02:16.100",
+            "duration_frames": 651,
+            "duration_seconds": 21.7,
+            "action": "Krishna and Tata secure the diya and try to protect the city's supporting shrine. The tower tilts and bells ring together.",
+            "camera": "Wide tilting cloud-city, close Krishna's resolve.",
+            "audio": "Tower rumble, urgent bell swell.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "కృష్ణా! నగరం పట్టు వదులుతోంది!",
+                "start_frame": 3516,
+                "end_frame": 3608,
+                "start_timecode": "01:57.200",
+                "end_timecode": "02:00.267",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందరినీ దింపకుండానే వెళ్లం తాతా!",
+                "start_frame": 3622,
+                "end_frame": 3710,
+                "start_timecode": "02:00.733",
+                "end_timecode": "02:03.667",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఐదు రాజ్యాల యుద్ధం మొదలైంది. ఆకాశమే కూలిపోతోంది.",
+                "start_frame": 3724,
+                "end_frame": 3857,
+                "start_timecode": "02:04.133",
+                "end_timecode": "02:08.567",
+                "estimated_seconds": 4.43
+              }
+            ]
+          },
+          {
+            "id": "E087_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4083,
+            "end_frame": 4500,
+            "start_timecode": "02:16.100",
+            "end_timecode": "02:30.000",
+            "duration_frames": 417,
+            "duration_seconds": 13.9,
+            "action": "Krishna chooses to help last people rather than save tower; Tata grasps bell, ready to buy time. End on pillar fracture.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Tower rumble, urgent bell swell.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ముందు ప్రాణాలు తాతా! వెనక నుంచి వస్తాను.",
+                "start_frame": 4160,
+                "end_frame": 4291,
+                "start_timecode": "02:18.667",
+                "end_timecode": "02:23.033",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

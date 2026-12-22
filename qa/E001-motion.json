@@ -1,0 +1,15 @@
+{
+  "target": "E001",
+  "sampledFrames": 7200,
+  "actorPoses": 10156,
+  "wallArmMeshes": 899,
+  "wallPenetration": 0,
+  "unmeasured": [],
+  "largestAdjacentTranslation": 12.396797272343418,
+  "largestAdjacentAngle": 11.430797756261518,
+  "largestLengthError": 1.7053025658242404e-13,
+  "clamps": 0,
+  "issues": [],
+  "valid": true,
+  "scope": "Pose-only local transforms, no camera, no expression, no dialogue. Deltas exclude cut boundaries. Arm-wall evaluation uses the static z = -180 courtyard stone."
+}

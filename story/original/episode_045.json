@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 45,
+    "title": "The Missing Page",
+    "title_te": "చిరిగిన పుట",
+    "arc": 5,
+    "arc_title": "The Hidden Flame",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Ledger room · next night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Paper tear, subdued mystery.",
+        "shots": [
+          {
+            "id": "E045_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 452,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.067",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "Ledger return: Krishna opens earlier ledger, page gap shocks him. Chinni paws torn edge, he stops her from damaging evidence.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper tear, subdued mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మొన్నటి పత్రం ఇక్కడ లేదు! ఎవరో చింపేశారు.",
+                "start_frame": 87,
+                "end_frame": 218,
+                "start_timecode": "00:02.900",
+                "end_timecode": "00:07.267",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "045 · చిరిగిన పుట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E045_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 452,
+            "end_frame": 1017,
+            "start_timecode": "00:15.067",
+            "end_timecode": "00:33.900",
+            "duration_frames": 565,
+            "duration_seconds": 18.833,
+            "action": "Krishna returns. The last page has been torn away; a green residue marks the edge of the remaining paper.",
+            "camera": "Macro torn fibers, green stain.",
+            "audio": "Paper tear, subdued mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్న ఇక్కడే ఉంది. ఎవరో తీసేశారు.",
+                "start_frame": 546,
+                "end_frame": 658,
+                "start_timecode": "00:18.200",
+                "end_timecode": "00:21.933",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నువ్వు ఇక్కడ ఏం వెతుకుతున్నావు?",
+                "start_frame": 672,
+                "end_frame": 763,
+                "start_timecode": "00:22.400",
+                "end_timecode": "00:25.433",
+                "estimated_seconds": 3.03
+              }
+            ]
+          },
+          {
+            "id": "E045_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1017,
+            "end_frame": 1500,
+            "start_timecode": "00:33.900",
+            "end_timecode": "00:50.000",
+            "duration_frames": 483,
+            "duration_seconds": 16.1,
+            "action": "Ila enters carrying mirror, studies stain; Krishna shares story of signature without disclosing all flame details yet.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper tear, subdued mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఈ పచ్చ మరక వస్త్రానికి అంటుకున్నట్టుంది. జాగ్రత్తగా చూద్దాం.",
+                "start_frame": 1100,
+                "end_frame": 1276,
+                "start_timecode": "00:36.667",
+                "end_timecode": "00:42.533",
+                "estimated_seconds": 5.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Bookshelves",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Silver tone, shelf creak.",
+        "shots": [
+          {
+            "id": "E045_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1961,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.367",
+            "duration_frames": 461,
+            "duration_seconds": 15.367,
+            "action": "Ila turns mirror toward shelf, sees indistinct shadow reaching, no face. She looks at ordinary residue instead of trusting only vision.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver tone, shelf creak.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం పూర్తి జవాబు ఇవ్వలేదు. ఇక్కడ ఎవరో వచ్చారని మాత్రం స్పష్టంగా ఉంది.",
+                "start_frame": 1568,
+                "end_frame": 1776,
+                "start_timecode": "00:52.267",
+                "end_timecode": "00:59.200",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E045_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1961,
+            "end_frame": 2511,
+            "start_timecode": "01:05.367",
+            "end_timecode": "01:23.700",
+            "duration_frames": 550,
+            "duration_seconds": 18.333,
+            "action": "Ila finds green residue on her fingers after touching the shelf. Her mirror shows a shadowed figure reaching for the ledger, not a name.",
+            "camera": "CU residue then Krishna's tension.",
+            "audio": "Silver tone, shelf creak.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఈ మరక సాధారణ సిరా కాదు.",
+                "start_frame": 2036,
+                "end_frame": 2143,
+                "start_timecode": "01:07.867",
+                "end_timecode": "01:11.433",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆ పేజీ నా నాన్నకి సంబంధించినది. దాన్ని వెతకాలి.",
+                "start_frame": 2157,
+                "end_frame": 2307,
+                "start_timecode": "01:11.900",
+                "end_timecode": "01:16.900",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E045_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2511,
+            "end_frame": 3000,
+            "start_timecode": "01:23.700",
+            "end_timecode": "01:40.000",
+            "duration_frames": 489,
+            "duration_seconds": 16.3,
+            "action": "Krishna asks her to keep father's connection private. She agrees but insists they investigate together.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver tone, shelf creak.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న గురించి నాకు తెలిసింది ఇదొక్కటే. దాన్ని వదలలేను.",
+                "start_frame": 2575,
+                "end_frame": 2725,
+                "start_timecode": "01:25.833",
+                "end_timecode": "01:30.833",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మనం కలిసి నిజం వెతుకుదాం.",
+                "start_frame": 2739,
+                "end_frame": 2827,
+                "start_timecode": "01:31.300",
+                "end_timecode": "01:34.233",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Corridor",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Night footsteps, ominous percussion.",
+        "shots": [
+          {
+            "id": "E045_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3454,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.133",
+            "duration_frames": 454,
+            "duration_seconds": 15.133,
+            "action": "Corridor, they notice unfamiliar student pass with green-edged cloak and head toward water pots. Krishna signals not to confront publicly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night footsteps, ominous percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ముందు ఎక్కడికి వెళ్తున్నాడో చూడు. ఆధారం లేకుండా అడగొద్దు.",
+                "start_frame": 3081,
+                "end_frame": 3235,
+                "start_timecode": "01:42.700",
+                "end_timecode": "01:47.833",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E045_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3454,
+            "end_frame": 4094,
+            "start_timecode": "01:55.133",
+            "end_timecode": "02:16.467",
+            "duration_frames": 640,
+            "duration_seconds": 21.333,
+            "action": "Krishna and Ila agree to investigate quietly rather than accuse without evidence. A student slips toward the water courtyard.",
+            "camera": "Long lens student through pillars, follow from behind.",
+            "audio": "Night footsteps, ominous percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ముందు ఎవరు తిరుగుతున్నారో చూద్దాం.",
+                "start_frame": 3541,
+                "end_frame": 3632,
+                "start_timecode": "01:58.033",
+                "end_timecode": "02:01.067",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శివకీ ప్రమాదం రాకూడదు.",
+                "start_frame": 3646,
+                "end_frame": 3716,
+                "start_timecode": "02:01.533",
+                "end_timecode": "02:03.867",
+                "estimated_seconds": 2.33
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "చింపిన పుట పీఠంలో దాగిన శత్రువును సూచించింది.",
+                "start_frame": 3730,
+                "end_frame": 3857,
+                "start_timecode": "02:04.333",
+                "end_timecode": "02:08.567",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E045_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4094,
+            "end_frame": 4500,
+            "start_timecode": "02:16.467",
+            "end_timecode": "02:30.000",
+            "duration_frames": 406,
+            "duration_seconds": 13.533,
+            "action": "Ila puts mirror away and takes another lane with Krishna; Chinni stays quiet in pouch. Cut to empty circle emblem.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night footsteps, ominous percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆ గుర్తు నాకు ఎక్కడో తెలిసినట్టుంది.",
+                "start_frame": 4175,
+                "end_frame": 4282,
+                "start_timecode": "02:19.167",
+                "end_timecode": "02:22.733",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

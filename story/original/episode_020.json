@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 20,
+    "title": "The White Stitch",
+    "title_te": "తెల్ల కుట్టు",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Courtyard · evening",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth flutter, needle tin, low subtle note.",
+        "shots": [
+          {
+            "id": "E020_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 415,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:13.833",
+            "duration_frames": 415,
+            "duration_seconds": 13.833,
+            "action": "WS courtyard sewing basket; wind exposes torn blanket edge; Krishna holds it taut while Ammamma looks for thread.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth flutter, needle tin, low subtle note.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ చిన్న చిరుగు కుట్టేస్తే చలిలో బాగుంటుంది అమ్మమ్మా.",
+                "start_frame": 73,
+                "end_frame": 219,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:07.300",
+                "estimated_seconds": 4.87
+              }
+            ],
+            "onscreen_title": {
+              "text": "020 · తెల్ల కుట్టు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E020_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 415,
+            "end_frame": 927,
+            "start_timecode": "00:13.833",
+            "end_timecode": "00:30.900",
+            "duration_frames": 512,
+            "duration_seconds": 17.067,
+            "action": "Lakshmi mends a torn blanket. Krishna offers a little of the black wrist thread because the sewing basket is empty.",
+            "camera": "CU black thread wrist as his hand reaches, her hand stops him.",
+            "audio": "Cloth flutter, needle tin, low subtle note.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ దారంలోంచి కొంచెం తీసుకోనా అమ్మమ్మా?",
+                "start_frame": 496,
+                "end_frame": 603,
+                "start_timecode": "00:16.533",
+                "end_timecode": "00:20.100",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "వద్దు! దాన్ని కదపకు బిడ్డా.",
+                "start_frame": 617,
+                "end_frame": 709,
+                "start_timecode": "00:20.567",
+                "end_timecode": "00:23.633",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E020_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 927,
+            "end_frame": 1500,
+            "start_timecode": "00:30.900",
+            "end_timecode": "00:50.000",
+            "duration_frames": 573,
+            "duration_seconds": 19.1,
+            "action": "Lakshmi firmly covers his wrist and reopens the box to find white thread. Krishna sees her concern but does not pull away.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth flutter, needle tin, low subtle note.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "అది సాధారణ దారం కాదు. దానితో ఇంకో వస్తువు కుట్టకూడదు.",
+                "start_frame": 1003,
+                "end_frame": 1173,
+                "start_timecode": "00:33.433",
+                "end_timecode": "00:39.100",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అయితే నాకు మాత్రం ఎందుకు కట్టారు?",
+                "start_frame": 1187,
+                "end_frame": 1294,
+                "start_timecode": "00:39.567",
+                "end_timecode": "00:43.133",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Kitchen step",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Thread pull, sparse veena.",
+        "shots": [
+          {
+            "id": "E020_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1879,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:02.633",
+            "duration_frames": 379,
+            "duration_seconds": 12.633,
+            "action": "Insert white stitch against dark fabric; Krishna watches Lakshmi make each stitch, asks whether she knows his father's craft.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread pull, sparse veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్నే ముడి వేశాడా? నువ్వు చూశావా?",
+                "start_frame": 1572,
+                "end_frame": 1684,
+                "start_timecode": "00:52.400",
+                "end_timecode": "00:56.133",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E020_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1879,
+            "end_frame": 2454,
+            "start_timecode": "01:02.633",
+            "end_timecode": "01:21.800",
+            "duration_frames": 575,
+            "duration_seconds": 19.167,
+            "action": "She selects white thread even though it stands out against the fabric. Krishna notices her hand shaking.",
+            "camera": "MCU her eyes, then stitch returns.",
+            "audio": "Thread pull, sparse veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నల్ల దారం అంత ముఖ్యమా?",
+                "start_frame": 1956,
+                "end_frame": 2044,
+                "start_timecode": "01:05.200",
+                "end_timecode": "01:08.133",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఈ తెల్ల కుట్టు కనిపిస్తే పర్లేదు. ఆ ముడి కనిపించకుండా ఉండాలంతే.",
+                "start_frame": 2058,
+                "end_frame": 2247,
+                "start_timecode": "01:08.600",
+                "end_timecode": "01:14.900",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E020_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2454,
+            "end_frame": 3000,
+            "start_timecode": "01:21.800",
+            "end_timecode": "01:40.000",
+            "duration_frames": 546,
+            "duration_seconds": 18.2,
+            "action": "Lakshmi ties the white seam, folds blanket on his lap, smooths it with both hands. She answers only what she can.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread pull, sparse veena.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నీ మీద ప్రేమతో కట్టినది బిడ్డా. అంత మాత్రం గుర్తుపెట్టుకో.",
+                "start_frame": 2528,
+                "end_frame": 2698,
+                "start_timecode": "01:24.267",
+                "end_timecode": "01:29.933",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ప్రేమని కూడా ఎందుకు దాచాలి?",
+                "start_frame": 2712,
+                "end_frame": 2800,
+                "start_timecode": "01:30.400",
+                "end_timecode": "01:33.333",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Bedroom · night",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Night wind, blanket rustle, somber hum.",
+        "shots": [
+          {
+            "id": "E020_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3373,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.433",
+            "duration_frames": 373,
+            "duration_seconds": 12.433,
+            "action": "Night window shadow; Krishna compares the black knot and the visible white seam, nearly reaches to untie it but recalls Lakshmi stopping him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night wind, blanket rustle, somber hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న పెట్టిన ముడి అయితే నేను కాపాడాలి.",
+                "start_frame": 3066,
+                "end_frame": 3193,
+                "start_timecode": "01:42.200",
+                "end_timecode": "01:46.433",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E020_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3373,
+            "end_frame": 3946,
+            "start_timecode": "01:52.433",
+            "end_timecode": "02:11.533",
+            "duration_frames": 573,
+            "duration_seconds": 19.1,
+            "action": "Krishna wraps himself in the repaired blanket, looking at the white seam and black knot. Lakshmi watches from the doorway.",
+            "camera": "ECU hand stops; OTS Lakshmi in doorway.",
+            "audio": "Night wind, blanket rustle, somber hum.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నువ్వు నువ్వుగానే ఉండాలి. అదే నీ నాన్న కోరిక.",
+                "start_frame": 3442,
+                "end_frame": 3592,
+                "start_timecode": "01:54.733",
+                "end_timecode": "01:59.733",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎందుకమ్మమ్మా?",
+                "start_frame": 3606,
+                "end_frame": 3654,
+                "start_timecode": "02:00.200",
+                "end_timecode": "02:01.800",
+                "estimated_seconds": 1.6
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "సమాధానం ఆమె గొంతులోనే ఆగిపోయింది.",
+                "start_frame": 3668,
+                "end_frame": 3759,
+                "start_timecode": "02:02.267",
+                "end_timecode": "02:05.300",
+                "estimated_seconds": 3.03
+              }
+            ]
+          },
+          {
+            "id": "E020_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3946,
+            "end_frame": 4500,
+            "start_timecode": "02:11.533",
+            "end_timecode": "02:30.000",
+            "duration_frames": 554,
+            "duration_seconds": 18.467,
+            "action": "She covers him with the blanket. Her fingers rest briefly on the seal, then she leaves a lamp glowing outside his room.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night wind, blanket rustle, somber hum.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఒకరోజు నిజం తెలిసినా నన్ను క్షమించు బిడ్డా.",
+                "start_frame": 4012,
+                "end_frame": 4139,
+                "start_timecode": "02:13.733",
+                "end_timecode": "02:17.967",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "తెల్ల కుట్టు కనిపించింది. నల్ల ముడి నిజం మరింత దాగింది.",
+                "start_frame": 4153,
+                "end_frame": 4323,
+                "start_timecode": "02:18.433",
+                "end_timecode": "02:24.100",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 71,
+    "title": "Karthik Arrives",
+    "title_te": "మారిన మొన",
+    "arc": 7,
+    "arc_title": "The Wandering Realms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Southern trading road · evening",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Hooves, cart creak, dark pulse.",
+        "shots": [
+          {
+            "id": "E071_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 514,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.133",
+            "duration_frames": 514,
+            "duration_seconds": 17.133,
+            "action": "Trading road Karthik approaches, challenges Krishna with practice staff, notices ragged refugees. Krishna guides one toward shelter instead of turning to him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hooves, cart creak, dark pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నా పోటీకి సమాధానం లేకుండా వెళ్లిపోయావు!",
+                "start_frame": 72,
+                "end_frame": 179,
+                "start_timecode": "00:02.400",
+                "end_timecode": "00:05.967",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇప్పుడు ఈ వాళ్లకి దారి ఇవ్వడం ముఖ్యం.",
+                "start_frame": 193,
+                "end_frame": 320,
+                "start_timecode": "00:06.433",
+                "end_timecode": "00:10.667",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "071 · మారిన మొన",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E071_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 514,
+            "end_frame": 1124,
+            "start_timecode": "00:17.133",
+            "end_timecode": "00:37.467",
+            "duration_frames": 610,
+            "duration_seconds": 20.333,
+            "action": "Karthik rides up and demands the duel Krishna avoided. He draws his practice weapon, but Krishna refuses to fight while refugees travel nearby.",
+            "camera": "Wide refugees between rival and hero, reverse Karthik hesitation.",
+            "audio": "Hooves, cart creak, dark pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "సవాలు ముగించకుండా వెళ్లే హక్కు నీకెక్కడిది?",
+                "start_frame": 592,
+                "end_frame": 710,
+                "start_timecode": "00:19.733",
+                "end_timecode": "00:23.667",
+                "estimated_seconds": 3.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇప్పుడు నాకు పోటీకి సమయం లేదు. మా ఊరికి జరిగినది చూశావా?",
+                "start_frame": 724,
+                "end_frame": 913,
+                "start_timecode": "00:24.133",
+                "end_timecode": "00:30.433",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E071_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1124,
+            "end_frame": 1500,
+            "start_timecode": "00:37.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 376,
+            "duration_seconds": 12.533,
+            "action": "Karthik looks at caravan, angrily lowers staff as Shunya shadows emerge ahead; he chooses not to obstruct it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hooves, cart creak, dark pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "సరే. ముందుగా వీళ్లను సురక్షితంగా తీసుకెళ్దాం.",
+                "start_frame": 1193,
+                "end_frame": 1315,
+                "start_timecode": "00:39.767",
+                "end_timecode": "00:43.833",
+                "estimated_seconds": 4.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Road",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Magic clash, drums, retreating steps.",
+        "shots": [
+          {
+            "id": "E071_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 2000,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.667",
+            "duration_frames": 500,
+            "duration_seconds": 16.667,
+            "action": "Attackers appear as fictional aura forms near road; Karthik protects caravan approach, Shiva uses bow in supervised fantasy defense; Ila shepherds refugees.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Magic clash, drums, retreating steps.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "కుడివైపు కుటుంబాలు ఉన్నాయి! వాళ్లని ఆపండి, లోపలికి రానివ్వకండి.",
+                "start_frame": 1588,
+                "end_frame": 1762,
+                "start_timecode": "00:52.933",
+                "end_timecode": "00:58.733",
+                "estimated_seconds": 5.8
+              }
+            ]
+          },
+          {
+            "id": "E071_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 2000,
+            "end_frame": 2550,
+            "start_timecode": "01:06.667",
+            "end_timecode": "01:25.000",
+            "duration_frames": 550,
+            "duration_seconds": 18.333,
+            "action": "A Shunya banner drops across their path. Cloaked attackers target the refugees; Karthik turns his weapon away from Krishna and shields a civilian caravan.",
+            "camera": "Wide action choreography, cut to civilians moving clear.",
+            "audio": "Magic clash, drums, retreating steps.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "మీరు వెనక్కి వెళ్లండి!",
+                "start_frame": 2099,
+                "end_frame": 2168,
+                "start_timecode": "01:09.967",
+                "end_timecode": "01:12.267",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "యువరాజా, కుడివైపు వాళ్లని అడ్డుకో!",
+                "start_frame": 2182,
+                "end_frame": 2283,
+                "start_timecode": "01:12.733",
+                "end_timecode": "01:16.100",
+                "estimated_seconds": 3.37
+              }
+            ]
+          },
+          {
+            "id": "E071_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2550,
+            "end_frame": 3000,
+            "start_timecode": "01:25.000",
+            "end_timecode": "01:40.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "Krishna lights protective edge and Karthik intercepts a supernatural wave. Opponents retreat after failing to reach refugees.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Magic clash, drums, retreating steps.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇవే మీ ఊరి మీద దాడి చేసిన వాళ్లా?",
+                "start_frame": 2632,
+                "end_frame": 2778,
+                "start_timecode": "01:27.733",
+                "end_timecode": "01:32.600",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Roadside · later",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, travel motif.",
+        "shots": [
+          {
+            "id": "E071_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3453,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.100",
+            "duration_frames": 453,
+            "duration_seconds": 15.1,
+            "action": "Aftermath, Karthik helps lift fallen bag and sees child frightened; his arrogance softens. Krishna offers water.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన సవాలు తర్వాత. ఇప్పుడైనా నువ్వు వాళ్లకి తోడయ్యావు.",
+                "start_frame": 3081,
+                "end_frame": 3235,
+                "start_timecode": "01:42.700",
+                "end_timecode": "01:47.833",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E071_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3453,
+            "end_frame": 4069,
+            "start_timecode": "01:55.100",
+            "end_timecode": "02:15.633",
+            "duration_frames": 616,
+            "duration_seconds": 20.533,
+            "action": "The attackers retreat. Karthik studies the refugees and lowers his weapon. He still does not call Krishna a friend.",
+            "camera": "MS lowered staff, nod, caravan leaves.",
+            "audio": "Water, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "పోరాటం తర్వాత. ఈ దారిలో నేనూ వస్తాను.",
+                "start_frame": 3546,
+                "end_frame": 3677,
+                "start_timecode": "01:58.200",
+                "end_timecode": "02:02.567",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందరినీ కాపాడే వరకు మన సవాలు ఆగొచ్చు.",
+                "start_frame": 3691,
+                "end_frame": 3818,
+                "start_timecode": "02:03.033",
+                "end_timecode": "02:07.267",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E071_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4069,
+            "end_frame": 4500,
+            "start_timecode": "02:15.633",
+            "end_timecode": "02:30.000",
+            "duration_frames": 431,
+            "duration_seconds": 14.367,
+            "action": "Prince follows party without demanding apology or friendship yet. Chinni hops away from his boots, Shiva grins.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "యువరాజు కూడా మన దారిలో నడుస్తున్నాడంటే వింతే!",
+                "start_frame": 4151,
+                "end_frame": 4278,
+                "start_timecode": "02:18.367",
+                "end_timecode": "02:22.600",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

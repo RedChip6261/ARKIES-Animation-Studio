@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 57,
+    "title": "The Silent Conch",
+    "title_te": "మూగ శంఖం",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Pallavapadu · late afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Sound cuts selectively, low void drone.",
+        "shots": [
+          {
+            "id": "E057_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 455,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.167",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Village kitchen: Lakshmi hears dog bark vanish mid-sound; flame flickers silently. She calls children playing nearby.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Sound cuts selectively, low void drone.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "పిల్లలూ, ఆట ఆపి నా దగ్గరికి రండి. బయటకు వెళ్లకండి!",
+                "start_frame": 76,
+                "end_frame": 250,
+                "start_timecode": "00:02.533",
+                "end_timecode": "00:08.333",
+                "estimated_seconds": 5.8
+              }
+            ],
+            "onscreen_title": {
+              "text": "057 · మూగ శంఖం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E057_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 455,
+            "end_frame": 1064,
+            "start_timecode": "00:15.167",
+            "end_timecode": "00:35.467",
+            "duration_frames": 609,
+            "duration_seconds": 20.3,
+            "action": "Dogs open their mouths but produce no sound. Lakshmi puts out her stove and ushers children into the back room.",
+            "camera": "CU soundless dog, then pot and frightened children.",
+            "audio": "Sound cuts selectively, low void drone.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "బయటికి వెళ్లొద్దు పిల్లలూ. నా వెనకే ఉండండి.",
+                "start_frame": 543,
+                "end_frame": 674,
+                "start_timecode": "00:18.100",
+                "end_timecode": "00:22.467",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఊరంతా మోగాల్సిన శంఖం ఈసారి నిశ్శబ్దాన్ని తెచ్చింది.",
+                "start_frame": 688,
+                "end_frame": 827,
+                "start_timecode": "00:22.933",
+                "end_timecode": "00:27.567",
+                "estimated_seconds": 4.63
+              }
+            ]
+          },
+          {
+            "id": "E057_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1064,
+            "end_frame": 1500,
+            "start_timecode": "00:35.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "She ushers them through door, covers stove and tests a hanging bell; no note emerges. Faces show growing dread.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Sound cuts selectively, low void drone.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఒక్కొక్కరి చెయ్యి ఇంకొకరు పట్టుకోండి. భయపడొద్దు.",
+                "start_frame": 1143,
+                "end_frame": 1286,
+                "start_timecode": "00:38.100",
+                "end_timecode": "00:42.867",
+                "estimated_seconds": 4.77
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Lane",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Void muffling, faint heartbeat.",
+        "shots": [
+          {
+            "id": "E057_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1953,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.100",
+            "duration_frames": 453,
+            "duration_seconds": 15.1,
+            "action": "Lane cloak and silent conch appear, Vishakha approaches houses with supernatural green mist. Lakshmi signals villagers quietly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void muffling, faint heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "దాచిన అగ్ని ఉన్న బాలుణ్ని చూపించండి. చక్రవర్తి ఆజ్ఞ ఇది.",
+                "start_frame": 1576,
+                "end_frame": 1746,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:58.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E057_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1953,
+            "end_frame": 2563,
+            "start_timecode": "01:05.100",
+            "end_timecode": "01:25.433",
+            "duration_frames": 610,
+            "duration_seconds": 20.333,
+            "action": "A broken Silent Conch turns in the grip of a cloaked Shunya envoy. Vishakha moves down the road, seeking the hidden flame.",
+            "camera": "Over-shoulder Lakshmi protects doorway; children behind.",
+            "audio": "Void muffling, faint heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఈ ఊరిలో దాచిన బాలుడు ఎక్కడున్నాడు?",
+                "start_frame": 2042,
+                "end_frame": 2149,
+                "start_timecode": "01:08.067",
+                "end_timecode": "01:11.633",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఇక్కడ పిల్లలు మాత్రమే ఉన్నారు. నీకు కావాల్సినవాడు లేడు.",
+                "start_frame": 2163,
+                "end_frame": 2323,
+                "start_timecode": "01:12.100",
+                "end_timecode": "01:17.433",
+                "estimated_seconds": 5.33
+              }
+            ]
+          },
+          {
+            "id": "E057_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2563,
+            "end_frame": 3000,
+            "start_timecode": "01:25.433",
+            "end_timecode": "01:40.000",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "Lakshmi denies knowing him, steps away from hut to draw attention. A child sneaks toward safe rear path.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void muffling, faint heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నీకు కావాల్సింది ఇక్కడ లేదు. మా ఊరిని వదిలేయి.",
+                "start_frame": 2640,
+                "end_frame": 2790,
+                "start_timecode": "01:28.000",
+                "end_timecode": "01:33.000",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Pond-side houses",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Clay bowls touch, near-silent suspense.",
+        "shots": [
+          {
+            "id": "E057_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3454,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.133",
+            "duration_frames": 454,
+            "duration_seconds": 15.133,
+            "action": "Pond-side lane people stumble, Lakshmi guides two with gestures toward hut. Mist thickens and villagers' aura fades.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Clay bowls touch, near-silent suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నడవలేని వాళ్లకి చెయ్యి ఇవ్వండి. అందరం కలిసి వెళ్దాం.",
+                "start_frame": 3082,
+                "end_frame": 3232,
+                "start_timecode": "01:42.733",
+                "end_timecode": "01:47.733",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E057_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3454,
+            "end_frame": 4050,
+            "start_timecode": "01:55.133",
+            "end_timecode": "02:15.000",
+            "duration_frames": 596,
+            "duration_seconds": 19.867,
+            "action": "The sphere of silence expands, draining cultivators. Lakshmi signals the villagers to follow her to safety.",
+            "camera": "Tracking from struggling families to Lakshmi standing firm.",
+            "audio": "Clay bowls touch, near-silent suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "చెరువు వైపు రండి. ఒకరినొకరు వదలొద్దు.",
+                "start_frame": 3544,
+                "end_frame": 3656,
+                "start_timecode": "01:58.133",
+                "end_timecode": "02:01.867",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "గొంతులు మూగబోయాయి. కానీ అమ్మమ్మ ధైర్యం మూగబోలేదు.",
+                "start_frame": 3670,
+                "end_frame": 3808,
+                "start_timecode": "02:02.333",
+                "end_timecode": "02:06.933",
+                "estimated_seconds": 4.6
+              }
+            ]
+          },
+          {
+            "id": "E057_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4050,
+            "end_frame": 4500,
+            "start_timecode": "02:15.000",
+            "end_timecode": "02:30.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "She places bowls to mark route for anyone arriving later, looks toward road: Krishna not yet there.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Clay bowls touch, near-silent suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అమ్మమ్మ ఆ రాత్రి ప్రతి పిల్లాడికీ కవచం అయింది.",
+                "start_frame": 4132,
+                "end_frame": 4278,
+                "start_timecode": "02:17.733",
+                "end_timecode": "02:22.600",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

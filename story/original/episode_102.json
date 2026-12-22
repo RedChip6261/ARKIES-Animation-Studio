@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 102,
+    "title": "The Empty Vial",
+    "title_te": "ఖాళీ సీసా",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Fortress side chamber · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Soft vial hum, heartbeat.",
+        "shots": [
+          {
+            "id": "E102_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 431,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.367",
+            "duration_frames": 431,
+            "duration_seconds": 14.367,
+            "action": "Side chamber Vishakha kneels with vial, sees Ila's cut and hurt former guard; asks which person to help. Ila chooses sharing.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft vial hum, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నాకు కొంచెమే సరిపోతుంది. ఇతనికీ సాయం చేయి.",
+                "start_frame": 81,
+                "end_frame": 212,
+                "start_timecode": "00:02.700",
+                "end_timecode": "00:07.067",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "102 · ఖాళీ సీసా",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E102_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 431,
+            "end_frame": 1057,
+            "start_timecode": "00:14.367",
+            "end_timecode": "00:35.233",
+            "duration_frames": 626,
+            "duration_seconds": 20.867,
+            "action": "Vishakha finds a wounded former guard obstructing their route. She holds the last vial of spiritual medicine and looks at Ila's injury.",
+            "camera": "Close fictional remedy glow, hands steadying companion.",
+            "audio": "Soft vial hum, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నా దగ్గరున్న చివరి మందు. ఇది నీకే ఇవ్వనా?",
+                "start_frame": 520,
+                "end_frame": 670,
+                "start_timecode": "00:17.333",
+                "end_timecode": "00:22.333",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నాకు సగం చాలు. మిగతాది ఇతనికి ఇవ్వు.",
+                "start_frame": 684,
+                "end_frame": 815,
+                "start_timecode": "00:22.800",
+                "end_timecode": "00:27.167",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E102_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1057,
+            "end_frame": 1500,
+            "start_timecode": "00:35.233",
+            "end_timecode": "00:50.000",
+            "duration_frames": 443,
+            "duration_seconds": 14.767,
+            "action": "Vishakha hesitates, remembers sister behind bars, decides not to leave guard; offers aid without conditions.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft vial hum, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నువ్వు చేసిన తప్పు వల్ల నీ ప్రాణం విలువ పోదు.",
+                "start_frame": 1132,
+                "end_frame": 1298,
+                "start_timecode": "00:37.733",
+                "end_timecode": "00:43.267",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Chamber",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Room tone, warm motif.",
+        "shots": [
+          {
+            "id": "E102_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1962,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Guard opens eyes and sees Vishakha, shocked previous enemy helps. Ila wraps her injury; Vishakha asks him to remain safe.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Room tone, warm motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "మీ ఇద్దరినీ ఆపడానికి ఆజ్ఞ వచ్చింది. మీరు నన్నెందుకు కాపాడారు?",
+                "start_frame": 1579,
+                "end_frame": 1749,
+                "start_timecode": "00:52.633",
+                "end_timecode": "00:58.300",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E102_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1962,
+            "end_frame": 2582,
+            "start_timecode": "01:05.400",
+            "end_timecode": "01:26.067",
+            "duration_frames": 620,
+            "duration_seconds": 20.667,
+            "action": "Vishakha hesitates, then shares the fantastical healing remedy with Ila and the guard. The guard awakens and recognizes the general he once served.",
+            "camera": "MS compassionate exchange, guard lowers threat.",
+            "audio": "Room tone, warm motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "నేను నిన్ను తిరిగి పట్టుకోమని పంపబడ్డాను. నన్నెందుకు కాపాడావు?",
+                "start_frame": 2051,
+                "end_frame": 2221,
+                "start_timecode": "01:08.367",
+                "end_timecode": "01:14.033",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నువ్వు కూడా ప్రాణం ఉన్న మనిషివి.",
+                "start_frame": 2235,
+                "end_frame": 2342,
+                "start_timecode": "01:14.500",
+                "end_timecode": "01:18.067",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E102_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2582,
+            "end_frame": 3000,
+            "start_timecode": "01:26.067",
+            "end_timecode": "01:40.000",
+            "duration_frames": 418,
+            "duration_seconds": 13.933,
+            "action": "Vishakha says she knows what it is to be trapped by orders, does not demand allegiance. Guard decides to help.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Room tone, warm motif.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఆజ్ఞ కన్నా ముందు మనిషి ప్రాణం ఉంటుంది.",
+                "start_frame": 2661,
+                "end_frame": 2788,
+                "start_timecode": "01:28.700",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Gate console",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Fantasy lock chime, forward theme.",
+        "shots": [
+          {
+            "id": "E102_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3436,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.533",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "Gate guard speaks fictional passphrase and points toward lit door, hands back empty vial. Vishakha stores it as reminder.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fantasy lock chime, forward theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "చివరి ద్వారం వెలుగు అందరికీ అని పలికితే స్పందిస్తుంది.",
+                "start_frame": 3078,
+                "end_frame": 3224,
+                "start_timecode": "01:42.600",
+                "end_timecode": "01:47.467",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E102_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3436,
+            "end_frame": 4075,
+            "start_timecode": "01:54.533",
+            "end_timecode": "02:15.833",
+            "duration_frames": 639,
+            "duration_seconds": 21.3,
+            "action": "In gratitude, the guard reveals the final magical doorway's passphrase. Vishakha places the empty vial carefully in her bag instead of discarding it.",
+            "camera": "OTS magical doorway and Ila, slow push.",
+            "audio": "Fantasy lock chime, forward theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "చివరి ద్వారం పలికే మాట ఇది — వెలుగు అందరికీ.",
+                "start_frame": 3526,
+                "end_frame": 3692,
+                "start_timecode": "01:57.533",
+                "end_timecode": "02:03.067",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నువ్వు ఇచ్చిన దయే మనకు దారి చూపించింది.",
+                "start_frame": 3706,
+                "end_frame": 3833,
+                "start_timecode": "02:03.533",
+                "end_timecode": "02:07.767",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E102_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4075,
+            "end_frame": 4500,
+            "start_timecode": "02:15.833",
+            "end_timecode": "02:30.000",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "They call phrase, safe door opens, guard asks them to free others. Vishakha promises if possible.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fantasy lock chime, forward theme.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "దయతో చేసిన నిర్ణయమే మనకి ఇంకో తలుపు తెరిచింది.",
+                "start_frame": 4150,
+                "end_frame": 4296,
+                "start_timecode": "02:18.333",
+                "end_timecode": "02:23.200",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

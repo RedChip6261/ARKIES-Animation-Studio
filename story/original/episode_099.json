@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 99,
+    "title": "The Hollow Courtyard",
+    "title_te": "నీడలేని ప్రాంగణం",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Shunya Durg gate · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Hollow ambience, muted steps.",
+        "shots": [
+          {
+            "id": "E099_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 510,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.000",
+            "duration_frames": 510,
+            "duration_seconds": 17.0,
+            "action": "Outer gate allies line up, diya center, shadows stop at threshold. Krishna looks back at their missing outlines, warns against separation.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hollow ambience, muted steps.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎవరి గొంతు వినిపించకపోయినా పరుగెత్తొద్దు. మనం ఒకరినొకరు చూసుకుంటూ వెళ్దాం.",
+                "start_frame": 83,
+                "end_frame": 285,
+                "start_timecode": "00:02.767",
+                "end_timecode": "00:09.500",
+                "estimated_seconds": 6.73
+              }
+            ],
+            "onscreen_title": {
+              "text": "099 · నీడలేని ప్రాంగణం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E099_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 510,
+            "end_frame": 1071,
+            "start_timecode": "00:17.000",
+            "end_timecode": "00:35.700",
+            "duration_frames": 561,
+            "duration_seconds": 18.7,
+            "action": "Krishna, Shiva, Ila, Karthik, Vishakha and the recovered but weakened Tata enter with the diya. Their shadows stop at the threshold.",
+            "camera": "Wide gate and missing shadows, tracking into courtyard.",
+            "audio": "Hollow ambience, muted steps.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మన నీడలు లోపలికి రావట్లేదు!",
+                "start_frame": 601,
+                "end_frame": 689,
+                "start_timecode": "00:20.033",
+                "end_timecode": "00:22.967",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒకరి గొంతు ఇంకొకరికి వినిపించాలి. విడిపోకండి.",
+                "start_frame": 703,
+                "end_frame": 825,
+                "start_timecode": "00:23.433",
+                "end_timecode": "00:27.500",
+                "estimated_seconds": 4.07
+              }
+            ]
+          },
+          {
+            "id": "E099_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1071,
+            "end_frame": 1500,
+            "start_timecode": "00:35.700",
+            "end_timecode": "00:50.000",
+            "duration_frames": 429,
+            "duration_seconds": 14.3,
+            "action": "Ila holds mirror but cannot see projected futures, Vishakha guides them by real landmarks. Chinni stays secured.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hollow ambience, muted steps.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఈ ప్రాంగణంలో దారి మాయమవుతుంది. దీపాన్ని వదలొద్దు.",
+                "start_frame": 1150,
+                "end_frame": 1288,
+                "start_timecode": "00:38.333",
+                "end_timecode": "00:42.933",
+                "estimated_seconds": 4.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Hollow courtyard",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Echo whisper, steady pulse.",
+        "shots": [
+          {
+            "id": "E099_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1934,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.467",
+            "duration_frames": 434,
+            "duration_seconds": 14.467,
+            "action": "Courtyard distorts perspective, diya stabilizes nearby floor, group moves slowly in circle. Shiva confirms their position aloud.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Echo whisper, steady pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "కృష్ణా, నేను నీ పక్కనే. కార్తీక్ వెనకున్నాడు.",
+                "start_frame": 1581,
+                "end_frame": 1716,
+                "start_timecode": "00:52.700",
+                "end_timecode": "00:57.200",
+                "estimated_seconds": 4.5
+              }
+            ]
+          },
+          {
+            "id": "E099_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1934,
+            "end_frame": 2546,
+            "start_timecode": "01:04.467",
+            "end_timecode": "01:24.867",
+            "duration_frames": 612,
+            "duration_seconds": 20.4,
+            "action": "Space distorts around the lamp. Krishna keeps the diya at the center as the group walks close enough to recognize each other.",
+            "camera": "OTS lamp-centered formation, close faces responding.",
+            "audio": "Echo whisper, steady pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, నీ గొంతు వినిపిస్తోంది. ముందుకు కదులు.",
+                "start_frame": 2029,
+                "end_frame": 2164,
+                "start_timecode": "01:07.633",
+                "end_timecode": "01:12.133",
+                "estimated_seconds": 4.5
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఈ చీకటి మిమ్మల్ని విడదీయాలని చూస్తుంది.",
+                "start_frame": 2178,
+                "end_frame": 2290,
+                "start_timecode": "01:12.600",
+                "end_timecode": "01:16.333",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E099_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2546,
+            "end_frame": 3000,
+            "start_timecode": "01:24.867",
+            "end_timecode": "01:40.000",
+            "duration_frames": 454,
+            "duration_seconds": 15.133,
+            "action": "An empty silhouette imitates a companion, they identify real person by mutual voice and touch, continue toward inner gate.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Echo whisper, steady pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మాయ దారి చూపించినా మనం మన దారే ఎంచుకుందాం.",
+                "start_frame": 2629,
+                "end_frame": 2775,
+                "start_timecode": "01:27.633",
+                "end_timecode": "01:32.500",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Inner gate",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Gate rumble, tension.",
+        "shots": [
+          {
+            "id": "E099_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3457,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.233",
+            "duration_frames": 457,
+            "duration_seconds": 15.233,
+            "action": "Inner gate seal begins closing as royal emblem appears. Karthik touches unadorned finger and immediately volunteers to hold way.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gate rumble, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఈ తలుపు ముద్ర అడుగుతోంది. నా ఉంగరం అక్కడే వదిలాను.",
+                "start_frame": 3077,
+                "end_frame": 3247,
+                "start_timecode": "01:42.567",
+                "end_timecode": "01:48.233",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E099_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3457,
+            "end_frame": 4082,
+            "start_timecode": "01:55.233",
+            "end_timecode": "02:16.067",
+            "duration_frames": 625,
+            "duration_seconds": 20.833,
+            "action": "A defensive seal drops behind them. Karthik moves toward the gate mechanism while the others stand at the threshold of the next hall.",
+            "camera": "CU bare finger, gate motion, reverse Krishna.",
+            "audio": "Gate rumble, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నేను ఈ ద్వారం తెరిచి ఉంచుతాను.",
+                "start_frame": 3546,
+                "end_frame": 3653,
+                "start_timecode": "01:58.200",
+                "end_timecode": "02:01.767",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కలిసి బయటికి రావాలి. మాట ఇవ్వు.",
+                "start_frame": 3667,
+                "end_frame": 3779,
+                "start_timecode": "02:02.233",
+                "end_timecode": "02:05.967",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "మాట ఇస్తున్నా.",
+                "start_frame": 3793,
+                "end_frame": 3842,
+                "start_timecode": "02:06.433",
+                "end_timecode": "02:08.067",
+                "estimated_seconds": 1.63
+              }
+            ]
+          },
+          {
+            "id": "E099_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4082,
+            "end_frame": 4500,
+            "start_timecode": "02:16.067",
+            "end_timecode": "02:30.000",
+            "duration_frames": 418,
+            "duration_seconds": 13.933,
+            "action": "He signals others to ready, promises he'll find a way without royal seal. Cut on heavy gate dropping.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gate rumble, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కార్తీక్, మనకి నువ్వు కూడా కావాలి. జాగ్రత్త!",
+                "start_frame": 4158,
+                "end_frame": 4293,
+                "start_timecode": "02:18.600",
+                "end_timecode": "02:23.100",
+                "estimated_seconds": 4.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

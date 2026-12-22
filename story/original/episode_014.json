@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 14,
+    "title": "Ash Hands",
+    "title_te": "బూడిద చేతులు",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Temple · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water drops, stone scrape, gentle low drum.",
+        "shots": [
+          {
+            "id": "E014_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 583,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:19.433",
+            "duration_frames": 583,
+            "duration_seconds": 19.433,
+            "action": "CU wet ash sliding off Krishna's hand; one thin line remains. Tata holds a smooth stone and rough shard side by side.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water drops, stone scrape, gentle low drum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది గాయం లాగా ఉందే తాతా. మామూలుగా ఉందా?",
+                "start_frame": 73,
+                "end_frame": 223,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:07.433",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ శరీరం కొత్త శక్తిని గుర్తిస్తోంది. ముందు గమనించు.",
+                "start_frame": 237,
+                "end_frame": 387,
+                "start_timecode": "00:07.900",
+                "end_timecode": "00:12.900",
+                "estimated_seconds": 5.0
+              }
+            ],
+            "onscreen_title": {
+              "text": "014 · బూడిద చేతులు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E014_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 583,
+            "end_frame": 1105,
+            "start_timecode": "00:19.433",
+            "end_timecode": "00:36.833",
+            "duration_frames": 522,
+            "duration_seconds": 17.4,
+            "action": "Tata places a shard of rough stone near Krishna's hand. The boy's ash-stained skin shows a thin luminous line that water cannot erase.",
+            "camera": "Macro nadi line, OTS teacher showing stone.",
+            "audio": "Water drops, stone scrape, gentle low drum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ గీత ఎందుకు పోవట్లేదు?",
+                "start_frame": 662,
+                "end_frame": 750,
+                "start_timecode": "00:22.067",
+                "end_timecode": "00:25.000",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "అది నీ మొదటి నాడి మేల్కొనే గుర్తు.",
+                "start_frame": 764,
+                "end_frame": 891,
+                "start_timecode": "00:25.467",
+                "end_timecode": "00:29.700",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E014_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1105,
+            "end_frame": 1500,
+            "start_timecode": "00:36.833",
+            "end_timecode": "00:50.000",
+            "duration_frames": 395,
+            "duration_seconds": 13.167,
+            "action": "Krishna touches the rough shard lightly; the glow strengthens and he looks from the stone to his skin.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water drops, stone scrape, gentle low drum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంతకుముందు అయితే గుచ్చుకునేది. ఇప్పుడు వేరేలా ఉంది.",
+                "start_frame": 1174,
+                "end_frame": 1312,
+                "start_timecode": "00:39.133",
+                "end_timecode": "00:43.733",
+                "estimated_seconds": 4.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Training floor",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Quiet room, stone set down, tense pulse settles.",
+        "shots": [
+          {
+            "id": "E014_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1919,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.967",
+            "duration_frames": 419,
+            "duration_seconds": 13.967,
+            "action": "MS Tata watches Krishna's face while he experiments carefully with the fictional hardened palm under supervision; Krishna stops when sensation dulls.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Quiet room, stone set down, tense pulse settles.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "రాయి అంచు తెలిసింది కానీ నొప్పి మాత్రం తక్కువగా ఉంది.",
+                "start_frame": 1568,
+                "end_frame": 1734,
+                "start_timecode": "00:52.267",
+                "end_timecode": "00:57.800",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E014_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1919,
+            "end_frame": 2536,
+            "start_timecode": "01:03.967",
+            "end_timecode": "01:24.533",
+            "duration_frames": 617,
+            "duration_seconds": 20.567,
+            "action": "Krishna grips the stone and feels the surface blunt against his palm. When he opens his fingers, the skin is unharmed but sensation is dull.",
+            "camera": "ECU unhurt palm, cut to worried mentor.",
+            "audio": "Quiet room, stone set down, tense pulse settles.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా చెయ్యి తెగలేదు. కానీ స్పర్శ సరిగ్గా తెలియట్లేదు.",
+                "start_frame": 1995,
+                "end_frame": 2145,
+                "start_timecode": "01:06.500",
+                "end_timecode": "01:11.500",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ప్రతి శక్తికీ ధర ఉంటుంది. నొప్పి లేదని గాయం లేదనుకోకు.",
+                "start_frame": 2159,
+                "end_frame": 2329,
+                "start_timecode": "01:11.967",
+                "end_timecode": "01:17.633",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E014_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2536,
+            "end_frame": 3000,
+            "start_timecode": "01:24.533",
+            "end_timecode": "01:40.000",
+            "duration_frames": 464,
+            "duration_seconds": 15.467,
+            "action": "Tata takes the shard away, explains there are limits; Krishna checks his fingers one by one, newly cautious.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Quiet room, stone set down, tense pulse settles.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "అది పరీక్ష కాదు నాయనా. ఎక్కడ ఆగాలో తెలుసుకోవాలి.",
+                "start_frame": 2602,
+                "end_frame": 2752,
+                "start_timecode": "01:26.733",
+                "end_timecode": "01:31.733",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక తొందరపడను.",
+                "start_frame": 2766,
+                "end_frame": 2820,
+                "start_timecode": "01:32.200",
+                "end_timecode": "01:34.000",
+                "estimated_seconds": 1.8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Temple exit",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Fabric rustle, stone groan, low veena.",
+        "shots": [
+          {
+            "id": "E014_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3347,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.567",
+            "duration_frames": 347,
+            "duration_seconds": 11.567,
+            "action": "At temple exit Tata wraps palm and knots cloth away from the black seal; Chinni circles anxiously.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fabric rustle, stone groan, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మిగిలిన నాడులు తెరుచుకుంటే నేను ఎంత బలపడతాను?",
+                "start_frame": 3059,
+                "end_frame": 3188,
+                "start_timecode": "01:41.967",
+                "end_timecode": "01:46.267",
+                "estimated_seconds": 4.3
+              }
+            ]
+          },
+          {
+            "id": "E014_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3347,
+            "end_frame": 3956,
+            "start_timecode": "01:51.567",
+            "end_timecode": "02:11.867",
+            "duration_frames": 609,
+            "duration_seconds": 20.3,
+            "action": "Tata wraps Krishna's palm with cloth and asks him to rest. Chinni taps the bandage with a paw.",
+            "camera": "CU bandage, lower angle cub sniffing.",
+            "audio": "Fabric rustle, stone groan, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "శరీరాన్ని కాపాడటం సాధనలో భాగం.",
+                "start_frame": 3410,
+                "end_frame": 3501,
+                "start_timecode": "01:53.667",
+                "end_timecode": "01:56.700",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "బలం వచ్చినా జాగ్రత్త వదలను.",
+                "start_frame": 3515,
+                "end_frame": 3606,
+                "start_timecode": "01:57.167",
+                "end_timecode": "02:00.200",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "తొలి నాడి తెరుచుకుంది; మిగిలిన ఆరు ఇంకా చీకటిలో ఉన్నాయి.",
+                "start_frame": 3620,
+                "end_frame": 3786,
+                "start_timecode": "02:00.667",
+                "end_timecode": "02:06.200",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E014_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3956,
+            "end_frame": 4500,
+            "start_timecode": "02:11.867",
+            "end_timecode": "02:30.000",
+            "duration_frames": 544,
+            "duration_seconds": 18.133,
+            "action": "Tata points to a cracked pillar supporting the roof rather than promising strength. Krishna nods, gathers his lamp and goes.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fabric rustle, stone groan, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "బలమైన స్తంభానికీ పగుళ్లు వస్తాయి. నీ శరీరాన్ని గౌరవించు.",
+                "start_frame": 4016,
+                "end_frame": 4176,
+                "start_timecode": "02:13.867",
+                "end_timecode": "02:19.200",
+                "estimated_seconds": 5.33
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మొదటి వరం అతనికి ఒక హెచ్చరిక కూడా అయ్యింది.",
+                "start_frame": 4190,
+                "end_frame": 4336,
+                "start_timecode": "02:19.667",
+                "end_timecode": "02:24.533",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

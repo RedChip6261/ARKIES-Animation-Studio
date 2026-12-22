@@ -1,0 +1,137 @@
+{
+  "technical_pass": true,
+  "errors": [],
+  "review": [
+    "luma_change_at"
+  ],
+  "faststart": true,
+  "sha256": "93df2e7d1c8d17a228e1a0a68b59a9ae8abe293e6246a4d267540acebe41b59c",
+  "max_pts_error_seconds": 3e-07,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 540,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "12.000000",
+      "nb_frames": "288",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "contact_frames": [
+    0,
+    19,
+    27,
+    38,
+    57,
+    77,
+    82,
+    96,
+    115,
+    134,
+    143,
+    153,
+    172,
+    191,
+    203,
+    210,
+    230,
+    249,
+    259,
+    268,
+    287
+  ],
+  "decoded_frames": 288,
+  "duplicate_at": [],
+  "near_freeze_ranges": [],
+  "low_contrast_ranges": [],
+  "luma_change_at": [
+    55,
+    232
+  ],
+  "mean_luma_range": [
+    93.46,
+    145.11
+  ],
+  "mean_volume_dBFS": -29.6,
+  "max_volume_dBFS": -15.4,
+  "audio_minus_video_seconds": 0.0,
+  "scope": "Decoded video, timestamps, audio duration/levels and temporal review flags. Manual shot, anatomy, captions and dialogue review still required.",
+  "job": {
+    "width": 540,
+    "fps": 24,
+    "start": 0,
+    "end": 576,
+    "subtitles": true,
+    "episodeId": "PERF",
+    "name": "ARKIES_Cast_Study",
+    "height": 960
+  },
+  "recipe": {
+    "html": "34a65b4609e10451e17132ca61b6c9afa1cc65143685eb57472d82da60efdd24",
+    "project": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "driver": "e1b4b5da7dce70647776a49d69f8f40ef356b45fdb64a4777d8f58e6122d7999",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "chromium": "138.0.7204.0",
+    "chunk": 48,
+    "crf": 15,
+    "preset": "fast",
+    "job": {
+      "width": 540,
+      "fps": 24,
+      "start": 0,
+      "end": 576,
+      "subtitles": true,
+      "episodeId": "PERF",
+      "name": "ARKIES_Cast_Study",
+      "height": 960
+    }
+  },
+  "reused_frames": 0,
+  "audio": {
+    "id": "PERF",
+    "mode": "score",
+    "fps": 48,
+    "frames": 576,
+    "sampleRate": 48000,
+    "channels": 2,
+    "dialogueLines": 0,
+    "missingTakes": [],
+    "selection": "No indexed full mix",
+    "voiceFiles": {},
+    "peakDbFS": -15.39,
+    "rmsDbFS": -29.6,
+    "seed": 62990,
+    "samplesPerChannel": 576000,
+    "peak": 0.169939,
+    "rms": 0.033101,
+    "dialogue": [],
+    "audioCues": [],
+    "automaticFoley": [],
+    "sourceSha256": "c8a55ca66b8780c50b0e8e2e2c8d30c0bf846596296c9bff7c5d4bf4edf81852",
+    "outputSha256": "49c28298f87631c97196e54d2cca893679a80a8e612fd749c00959882910372a",
+    "mix_sources": {
+      "mix.py": "47482b5e1991efa3ca1f3c0fd2330c8c508d286875dbbc2ac33a26808143a228",
+      "mixer.cpp": "a6ba7899ddbdf0602e076108a945f9326ff19be19149ab59df0e4cfeb90ccf7d"
+    }
+  },
+  "unassigned": [],
+  "capture_duplicate_at": [],
+  "review_frame48": [],
+  "elapsed_seconds": 703.7
+}

@@ -1,0 +1,622 @@
+{
+  "technical_pass": true,
+  "errors": [],
+  "review": [
+    "luma_change_at"
+  ],
+  "faststart": true,
+  "sha256": "88c9fb714da0999277b4d0ac7a6e38824673ffcd0c259d613b12db0dedbb5dfa",
+  "max_pts_error_seconds": 3e-07,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 360,
+      "height": 640,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "360",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "contact_frames": [
+    0,
+    13,
+    24,
+    48,
+    50,
+    72,
+    96,
+    105,
+    120,
+    144,
+    164,
+    168,
+    191,
+    215,
+    219,
+    239,
+    263,
+    268,
+    287,
+    311,
+    320,
+    335,
+    355,
+    359
+  ],
+  "decoded_frames": 360,
+  "duplicate_at": [],
+  "near_freeze_ranges": [],
+  "low_contrast_ranges": [],
+  "luma_change_at": [
+    74,
+    138,
+    192,
+    248,
+    290
+  ],
+  "mean_luma_range": [
+    84.6,
+    150.64
+  ],
+  "mean_volume_dBFS": -20.2,
+  "max_volume_dBFS": -3.3,
+  "audio_minus_video_seconds": 0.0,
+  "scope": "Decoded video, timestamps, audio duration/levels and temporal review flags. Manual shot, anatomy, captions and dialogue review still required.",
+  "job": {
+    "width": 360,
+    "fps": 24,
+    "start": 746,
+    "end": 1466,
+    "subtitles": true,
+    "episodeId": "E001",
+    "name": "Nirbala_Test_15s",
+    "height": 640
+  },
+  "recipe": {
+    "html": "051c2048a2cc58bf32d19819480363498488ba903ee34ea00ccf938366cf8cd0",
+    "project": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "driver": "e1b4b5da7dce70647776a49d69f8f40ef356b45fdb64a4777d8f58e6122d7999",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "chromium": "138.0.7204.0",
+    "chunk": 40,
+    "crf": 15,
+    "preset": "fast",
+    "job": {
+      "width": 360,
+      "fps": 24,
+      "start": 746,
+      "end": 1466,
+      "subtitles": true,
+      "episodeId": "E001",
+      "name": "Nirbala_Test_15s",
+      "height": 640
+    }
+  },
+  "reused_frames": 0,
+  "audio": {
+    "id": "E001",
+    "mode": "master",
+    "fps": 48,
+    "frames": 7200,
+    "sampleRate": 48000,
+    "channels": 2,
+    "dialogueLines": 21,
+    "missingTakes": [],
+    "selection": "Matched indexed full mix",
+    "voiceFiles": {
+      "E001.m4a": "947b3b1079eafa716777df569f4b94e27522564b8a61ef9c731316fb9cc0162e"
+    },
+    "peakDbFS": -2.61,
+    "rmsDbFS": -21.88,
+    "seed": 62990,
+    "samplesPerChannel": 7200000,
+    "peak": 0.740056,
+    "rms": 0.0805018,
+    "dialogue": [
+      {
+        "id": "E001_S1_B1_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "నీ వంతు వచ్చాక భయపడకు మామా. నేను ఇక్కడే ఉంటా.",
+        "start": 94,
+        "end": 366,
+        "speechStart": 94,
+        "speechEnd": 272,
+        "phrases": [
+          {
+            "start": 94,
+            "end": 158,
+            "text_te": "నీ వంతు వచ్చాక"
+          },
+          {
+            "start": 166,
+            "end": 212,
+            "text_te": "భయపడకు మామా."
+          },
+          {
+            "start": 225,
+            "end": 272,
+            "text_te": "నేను ఇక్కడే ఉంటా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B1_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా.",
+        "start": 389,
+        "end": 542,
+        "speechStart": 389,
+        "speechEnd": 490,
+        "phrases": [
+          {
+            "start": 389,
+            "end": 490,
+            "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D1",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "తర్వాత కృష్ణ. నీ శక్తిని రాయిలోకి పంపించు.",
+        "start": 904,
+        "end": 1114,
+        "speechStart": 904,
+        "speechEnd": 1102,
+        "phrases": [
+          {
+            "start": 904,
+            "end": 960,
+            "text_te": "తర్వాత కృష్ణ."
+          },
+          {
+            "start": 975,
+            "end": 1102,
+            "text_te": "నీ శక్తిని రాయిలోకి పంపించు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "ఈసారి తప్పకుండా వెలుగుతుంది గురువుగారూ.",
+        "start": 1136,
+        "end": 1307,
+        "speechStart": 1136,
+        "speechEnd": 1239,
+        "phrases": [
+          {
+            "start": 1136,
+            "end": 1239,
+            "text_te": "ఈసారి తప్పకుండా వెలుగుతుంది గురువుగారూ."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D3",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "ఏ స్పందనా లేదు.",
+        "start": 1330,
+        "end": 1440,
+        "speechStart": 1330,
+        "speechEnd": 1418,
+        "phrases": [
+          {
+            "start": 1330,
+            "end": 1418,
+            "text_te": "ఏ స్పందనా లేదు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B3_D1",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "తర్వాతి వాళ్లు ముందుకు రండి.",
+        "start": 1813,
+        "end": 1954,
+        "speechStart": 1813,
+        "speechEnd": 1867,
+        "phrases": [
+          {
+            "start": 1813,
+            "end": 1867,
+            "text_te": "తర్వాతి వాళ్లు ముందుకు రండి."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B3_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "నా పేరు దగ్గర మళ్లీ అడ్డగీతేనా?",
+        "start": 1976,
+        "end": 2147,
+        "speechStart": 1980,
+        "speechEnd": 2120,
+        "phrases": [
+          {
+            "start": 1980,
+            "end": 2035,
+            "text_te": "నా పేరు దగ్గర"
+          },
+          {
+            "start": 2055,
+            "end": 2120,
+            "text_te": "మళ్లీ అడ్డగీతేనా?"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B1_D1",
+        "characterId": "boy",
+        "speaker_te": "బాలుడు",
+        "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!",
+        "start": 2483,
+        "end": 2629,
+        "speechStart": 2484,
+        "speechEnd": 2573,
+        "phrases": [
+          {
+            "start": 2484,
+            "end": 2573,
+            "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B1_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "పక్కకు జరుగు. పాఠం నేర్చుకోవడానికి వచ్చాం, అవమానించడానికి కాదు.",
+        "start": 2651,
+        "end": 2939,
+        "speechStart": 2655,
+        "speechEnd": 2858,
+        "phrases": [
+          {
+            "start": 2655,
+            "end": 2689,
+            "text_te": "పక్కకు జరుగు."
+          },
+          {
+            "start": 2717,
+            "end": 2778,
+            "text_te": "పాఠం నేర్చుకోవడానికి వచ్చాం,"
+          },
+          {
+            "start": 2797,
+            "end": 2858,
+            "text_te": "అవమానించడానికి కాదు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D1",
+        "characterId": "boy",
+        "speaker_te": "బాలుడు",
+        "text_te": "వీడికి కనీసం ప్రాణశక్తి కూడా లేదు!",
+        "start": 3251,
+        "end": 3422,
+        "speechStart": 3273,
+        "speechEnd": 3400,
+        "phrases": [
+          {
+            "start": 3273,
+            "end": 3317,
+            "text_te": "వీడికి కనీసం"
+          },
+          {
+            "start": 3324,
+            "end": 3400,
+            "text_te": "ప్రాణశక్తి కూడా లేదు!"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "చీకటి రాయినే చూస్తారేం? వాడి చెయ్యి చూడండి.",
+        "start": 3445,
+        "end": 3654,
+        "speechStart": 3445,
+        "speechEnd": 3581,
+        "phrases": [
+          {
+            "start": 3445,
+            "end": 3514,
+            "text_te": "చీకటి రాయినే చూస్తారేం?"
+          },
+          {
+            "start": 3527,
+            "end": 3581,
+            "text_te": "వాడి చెయ్యి చూడండి."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D3",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "వదిలెయ్ మామా. పద.",
+        "start": 3677,
+        "end": 3794,
+        "speechStart": 3677,
+        "speechEnd": 3782,
+        "phrases": [
+          {
+            "start": 3677,
+            "end": 3731,
+            "text_te": "వదిలెయ్ మామా."
+          },
+          {
+            "start": 3758,
+            "end": 3782,
+            "text_te": "పద."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B3_D1",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "వాళ్ల మాటకి నువ్వు గొడవపడితే నాకింకా బాధగా ఉంటుంది.",
+        "start": 4112,
+        "end": 4346,
+        "speechStart": 4112,
+        "speechEnd": 4340,
+        "phrases": [
+          {
+            "start": 4112,
+            "end": 4169,
+            "text_te": "వాళ్ల మాటకి"
+          },
+          {
+            "start": 4184,
+            "end": 4235,
+            "text_te": "నువ్వు గొడవపడితే"
+          },
+          {
+            "start": 4250,
+            "end": 4340,
+            "text_te": "నాకింకా బాధగా ఉంటుంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B3_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "సరే. కానీ నీ మీద నమ్మకం వదలను.",
+        "start": 4368,
+        "end": 4578,
+        "speechStart": 4403,
+        "speechEnd": 4559,
+        "phrases": [
+          {
+            "start": 4403,
+            "end": 4440,
+            "text_te": "సరే."
+          },
+          {
+            "start": 4453,
+            "end": 4476,
+            "text_te": "కానీ"
+          },
+          {
+            "start": 4489,
+            "end": 4559,
+            "text_te": "నీ మీద నమ్మకం వదలను."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B1_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "ఒక్క నిమిషం ఆగు. అక్కడ ఏదో గుర్తు ఉంది.",
+        "start": 4862,
+        "end": 5102,
+        "speechStart": 4866,
+        "speechEnd": 5004,
+        "phrases": [
+          {
+            "start": 4866,
+            "end": 4909,
+            "text_te": "ఒక్క నిమిషం ఆగు."
+          },
+          {
+            "start": 4935,
+            "end": 5004,
+            "text_te": "అక్కడ ఏదో గుర్తు ఉంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B1_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "రాయి మీదా? నా చేతి ముద్రలే కదా.",
+        "start": 5125,
+        "end": 5334,
+        "speechStart": 5125,
+        "speechEnd": 5303,
+        "phrases": [
+          {
+            "start": 5125,
+            "end": 5183,
+            "text_te": "రాయి మీదా?"
+          },
+          {
+            "start": 5216,
+            "end": 5303,
+            "text_te": "నా చేతి ముద్రలే కదా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "రాయి చెప్పిందే నిజమైతే, నాకు తెలిసిన కృష్ణ ఎవడు?",
+        "start": 5565,
+        "end": 5805,
+        "speechStart": 5567,
+        "speechEnd": 5770,
+        "phrases": [
+          {
+            "start": 5567,
+            "end": 5644,
+            "text_te": "రాయి చెప్పిందే నిజమైతే,"
+          },
+          {
+            "start": 5694,
+            "end": 5770,
+            "text_te": "నాకు తెలిసిన కృష్ణ ఎవడు?"
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "నాకూ అదే తెలుసుకోవాలనుంది.",
+        "start": 5827,
+        "end": 5947,
+        "speechStart": 5827,
+        "speechEnd": 5923,
+        "phrases": [
+          {
+            "start": 5827,
+            "end": 5923,
+            "text_te": "నాకూ అదే తెలుసుకోవాలనుంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D3",
+        "characterId": "narrator",
+        "speaker_te": "కథకుడు",
+        "text_te": "ఆ రోజు రాయి వెలగలేదు. కానీ దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది.",
+        "start": 5970,
+        "end": 6302,
+        "speechStart": 5970,
+        "speechEnd": 6302,
+        "phrases": [
+          {
+            "start": 5970,
+            "end": 6047,
+            "text_te": "ఆ రోజు రాయి వెలగలేదు."
+          },
+          {
+            "start": 6069,
+            "end": 6093,
+            "text_te": "కానీ"
+          },
+          {
+            "start": 6125,
+            "end": 6302,
+            "text_te": "దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B3_D1",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "ఏదో వేడిగా అనిపించింది... ఏం లేదు. పద మామా.",
+        "start": 6536,
+        "end": 6797,
+        "speechStart": 6536,
+        "speechEnd": 6769,
+        "phrases": [
+          {
+            "start": 6536,
+            "end": 6626,
+            "text_te": "ఏదో వేడిగా అనిపించింది..."
+          },
+          {
+            "start": 6691,
+            "end": 6720,
+            "text_te": "ఏం లేదు."
+          },
+          {
+            "start": 6733,
+            "end": 6769,
+            "text_te": "పద మామా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B3_D2",
+        "characterId": "narrator",
+        "speaker_te": "కథకుడు",
+        "text_te": "అతడికి తెలియని ప్రశ్న అతనితో ఇంటికి నడిచింది.",
+        "start": 6819,
+        "end": 7034,
+        "speechStart": 6819,
+        "speechEnd": 7034,
+        "phrases": [
+          {
+            "start": 6819,
+            "end": 6915,
+            "text_te": "అతడికి తెలియని ప్రశ్న"
+          },
+          {
+            "start": 6938,
+            "end": 7034,
+            "text_te": "అతనితో ఇంటికి నడిచింది."
+          }
+        ]
+      }
+    ],
+    "audioCues": [],
+    "automaticFoley": [],
+    "sourceSha256": "ab1993b7aa7f6a140b0582abcfd4c3129daf4bf3c8d3346f2faaca281dd874e4",
+    "outputSha256": "b8fa97dab8e1259077dd57fedb2092bcde078a62930b93474850fa9a65f20f48",
+    "provenance": {
+      "source": "ARKIES_Vector_108/voices/E001.m4a",
+      "origin": "Nirbala earlier complete Telugu mix, identified by the ARKIES_Vector_108 project readme. Existing recording including music and FX. No dialogue isolation or new voice synthesis.",
+      "source_episode_sha256": "1031c7875dbfda42a906d1a1cbd662161bf53ef70e4f3ccb50fe253063658de3",
+      "source_master_sha256": "947b3b1079eafa716777df569f4b94e27522564b8a61ef9c731316fb9cc0162e",
+      "review_mp3_sha256": "11a09d346c2a1d5504c685f6aa02008d9fbe6f87cbc9ef3a990885fdeb007061",
+      "durationSeconds": 150,
+      "channels": 2,
+      "sampleRate": 48000,
+      "priorMeasuredLUFS": -21.4,
+      "priorMeasuredTruePeakDb": -5.6,
+      "phraseMethod": "Manually estimated from listening and 48 Hz energy windows. Phrase text follows canon. Individual phoneme lengths are approximations.",
+      "normalization": "Peaks are mono downmix per-frame maxima normalized to full mix maximum, activity uses per-phrase weighted energy of speech band and downmix."
+    },
+    "mix_sources": {
+      "mix.py": "47482b5e1991efa3ca1f3c0fd2330c8c508d286875dbbc2ac33a26808143a228",
+      "mixer.cpp": "a6ba7899ddbdf0602e076108a945f9326ff19be19149ab59df0e4cfeb90ccf7d"
+    }
+  },
+  "unassigned": [],
+  "capture_duplicate_at": [],
+  "review_frame48": [],
+  "elapsed_seconds": 673.32
+}

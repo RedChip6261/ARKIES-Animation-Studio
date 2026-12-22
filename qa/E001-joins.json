@@ -1,0 +1,216 @@
+{
+  "timebase": 48,
+  "scope": "Selected matching world anchors and one planted wrist. Excludes posture, gaze, footsteps, off-camera acting and lens continuity.",
+  "pairs": [
+    {
+      "from": 4711,
+      "to": 4712,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -315.2913436264111,
+        0,
+        275.3687221203885
+      ],
+      "after": [
+        -317.16068830842636,
+        0,
+        277.5275138761344
+      ],
+      "distance": 2.8556665395061605,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 4711,
+      "to": 4712,
+      "id": "shiva",
+      "point": "anchor",
+      "before": [
+        -94.30160337422971,
+        0,
+        285.22954062541476
+      ],
+      "after": [
+        -95.88444016023867,
+        0,
+        287.5300010833624
+      ],
+      "distance": 2.7923987196895323,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 5499,
+      "to": 5500,
+      "id": "shiva",
+      "point": "wrist",
+      "before": [
+        15.000000000000021,
+        392.1,
+        -172.62941176470588
+      ],
+      "after": [
+        15.000000000000028,
+        392.1,
+        -172.62941176470588
+      ],
+      "distance": 7.105427357601002e-15,
+      "limit": 0.5,
+      "pass": true
+    },
+    {
+      "from": 6329,
+      "to": 6330,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -268,
+        0,
+        326
+      ],
+      "after": [
+        -268,
+        0,
+        326
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6329,
+      "to": 6330,
+      "id": "shiva",
+      "point": "anchor",
+      "before": [
+        -50,
+        0,
+        288
+      ],
+      "after": [
+        -50,
+        0,
+        288
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6473,
+      "to": 6474,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -311.12046620938725,
+        0,
+        632.8180596813655
+      ],
+      "after": [
+        -311,
+        0,
+        633
+      ],
+      "distance": 0.2182072114961964,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6473,
+      "to": 6810,
+      "id": "shiva",
+      "point": "anchor",
+      "before": [
+        -95.40331442047247,
+        0,
+        611.0613687233202
+      ],
+      "after": [
+        -95,
+        0,
+        611
+      ],
+      "distance": 0.407956666771117,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6535,
+      "to": 6536,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -311,
+        0,
+        633
+      ],
+      "after": [
+        -311,
+        0,
+        633
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6639,
+      "to": 6640,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -311,
+        0,
+        633
+      ],
+      "after": [
+        -311,
+        0,
+        633
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 6809,
+      "to": 6810,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -311,
+        0,
+        633
+      ],
+      "after": [
+        -311,
+        0,
+        633
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    },
+    {
+      "from": 7041,
+      "to": 7042,
+      "id": "krishna",
+      "point": "anchor",
+      "before": [
+        -311,
+        0,
+        633
+      ],
+      "after": [
+        -311,
+        0,
+        633
+      ],
+      "distance": 0,
+      "limit": 4,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

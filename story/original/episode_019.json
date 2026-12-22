@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 19,
+    "title": "Ammamma Knows",
+    "title_te": "అమ్మమ్మకి తెలుసు",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Forest path · predawn",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, bowl lid, gentle flute.",
+        "shots": [
+          {
+            "id": "E019_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 482,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.067",
+            "duration_frames": 482,
+            "duration_seconds": 16.067,
+            "action": "Pre-dawn path; Krishna staggers home, lamp dimming. Chinni sniffs a covered bowl under a branch and scratches at cloth.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, bowl lid, gentle flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది ఎవరు పెట్టారు? ఇంత రాత్రి ఇక్కడ ఎవరు వస్తారు?",
+                "start_frame": 84,
+                "end_frame": 254,
+                "start_timecode": "00:02.800",
+                "end_timecode": "00:08.467",
+                "estimated_seconds": 5.67
+              }
+            ],
+            "onscreen_title": {
+              "text": "019 · అమ్మమ్మకి తెలుసు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E019_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 482,
+            "end_frame": 1040,
+            "start_timecode": "00:16.067",
+            "end_timecode": "00:34.667",
+            "duration_frames": 558,
+            "duration_seconds": 18.6,
+            "action": "Krishna finds a covered bowl of buttermilk beside a familiar salty chilli. He recognizes the cloth beneath it.",
+            "camera": "CU familiar stitched cloth, tilt to chilled buttermilk.",
+            "audio": "Wind, bowl lid, gentle flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది నాకు ఇష్టమని ఒక్కరికే తెలుసు.",
+                "start_frame": 574,
+                "end_frame": 681,
+                "start_timecode": "00:19.133",
+                "end_timecode": "00:22.700",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా... నువ్వు చూస్తున్నావా?",
+                "start_frame": 695,
+                "end_frame": 793,
+                "start_timecode": "00:23.167",
+                "end_timecode": "00:26.433",
+                "estimated_seconds": 3.27
+              }
+            ]
+          },
+          {
+            "id": "E019_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1040,
+            "end_frame": 1500,
+            "start_timecode": "00:34.667",
+            "end_timecode": "00:50.000",
+            "duration_frames": 460,
+            "duration_seconds": 15.333,
+            "action": "He drinks slowly, notices the salty chilli prepared the way Lakshmi makes it. He wraps the bowl, holds it close.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, bowl lid, gentle flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మే! అంటే... నా గురించి ఆమెకి తెలిసిందా?",
+                "start_frame": 1125,
+                "end_frame": 1269,
+                "start_timecode": "00:37.500",
+                "end_timecode": "00:42.300",
+                "estimated_seconds": 4.8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Lakshmi's courtyard · dawn",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Morning chores, soft spoon, warm veena.",
+        "shots": [
+          {
+            "id": "E019_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1950,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "Courtyard sunrise; Lakshmi arranges cups as Krishna returns carrying the empty bowl hidden behind his back.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Morning chores, soft spoon, warm veena.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "రాత్రి బయట చలిగా ఉంటుందేమో బిడ్డా. ఇప్పుడు వెచ్చగా కూర్చో.",
+                "start_frame": 1576,
+                "end_frame": 1746,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:58.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E019_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1950,
+            "end_frame": 2472,
+            "start_timecode": "01:05.000",
+            "end_timecode": "01:22.400",
+            "duration_frames": 522,
+            "duration_seconds": 17.4,
+            "action": "The boy returns with the empty bowl. Lakshmi stirs batter without turning around.",
+            "camera": "OTS empty bowl emerges, her smile barely visible.",
+            "audio": "Morning chores, soft spoon, warm veena.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఈరోజు మజ్జిగ బాగుందా బిడ్డా?",
+                "start_frame": 2030,
+                "end_frame": 2118,
+                "start_timecode": "01:07.667",
+                "end_timecode": "01:10.600",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చాలా బాగుంది. నీకు... ఇంకేమైనా తెలుసా?",
+                "start_frame": 2132,
+                "end_frame": 2256,
+                "start_timecode": "01:11.067",
+                "end_timecode": "01:15.200",
+                "estimated_seconds": 4.13
+              }
+            ]
+          },
+          {
+            "id": "E019_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2472,
+            "end_frame": 3000,
+            "start_timecode": "01:22.400",
+            "end_timecode": "01:40.000",
+            "duration_frames": 528,
+            "duration_seconds": 17.6,
+            "action": "Krishna lays bowl on step and searches her face for anger; she simply pushes a fresh breakfast plate toward him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Morning chores, soft spoon, warm veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ఏమీ అడగట్లేదే అమ్మమ్మా.",
+                "start_frame": 2552,
+                "end_frame": 2648,
+                "start_timecode": "01:25.067",
+                "end_timecode": "01:28.267",
+                "estimated_seconds": 3.2
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "అడగాల్సినప్పుడు అడుగుతాను. ఇప్పుడు తిను.",
+                "start_frame": 2662,
+                "end_frame": 2784,
+                "start_timecode": "01:28.733",
+                "end_timecode": "01:32.800",
+                "estimated_seconds": 4.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Kitchen",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Kitchen fire, footsteps, gentle sustained notes.",
+        "shots": [
+          {
+            "id": "E019_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3358,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.933",
+            "duration_frames": 358,
+            "duration_seconds": 11.933,
+            "action": "Mid shot kitchen door; Krishna prepares to leave, Lakshmi notices his sleeve and repositions it over the thread.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Kitchen fire, footsteps, gentle sustained notes.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఎక్కడికి వెళ్లినా నీ చెయ్యి జాగ్రత్తగా ఉంచు.",
+                "start_frame": 3062,
+                "end_frame": 3189,
+                "start_timecode": "01:42.067",
+                "end_timecode": "01:46.300",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E019_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3358,
+            "end_frame": 3995,
+            "start_timecode": "01:51.933",
+            "end_timecode": "02:13.167",
+            "duration_frames": 637,
+            "duration_seconds": 21.233,
+            "action": "Lakshmi wipes his muddy cheek rather than asking about the temple. Krishna hugs her and leaves for school.",
+            "camera": "CU cheek wipe and embrace; pull back to doorway.",
+            "audio": "Kitchen fire, footsteps, gentle sustained notes.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఏ దారిలో నడిచినా ఇంటికి రావడం మర్చిపోకు.",
+                "start_frame": 3425,
+                "end_frame": 3552,
+                "start_timecode": "01:54.167",
+                "end_timecode": "01:58.400",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మాటిస్తున్నా అమ్మమ్మా.",
+                "start_frame": 3566,
+                "end_frame": 3636,
+                "start_timecode": "01:58.867",
+                "end_timecode": "02:01.200",
+                "estimated_seconds": 2.33
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆమె ప్రశ్నించలేదు. కానీ ప్రతిరాత్రీ అతనికోసం ఎదురుచూసింది.",
+                "start_frame": 3650,
+                "end_frame": 3815,
+                "start_timecode": "02:01.667",
+                "end_timecode": "02:07.167",
+                "estimated_seconds": 5.5
+              }
+            ]
+          },
+          {
+            "id": "E019_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3995,
+            "end_frame": 4500,
+            "start_timecode": "02:13.167",
+            "end_timecode": "02:30.000",
+            "duration_frames": 505,
+            "duration_seconds": 16.833,
+            "action": "She watches him cross yard, puts another empty bowl aside for tonight. Krishna looks back and bows with affection.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Kitchen fire, footsteps, gentle sustained notes.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వుంటే నాకు భయం లేదు అమ్మమ్మా.",
+                "start_frame": 4058,
+                "end_frame": 4165,
+                "start_timecode": "02:15.267",
+                "end_timecode": "02:18.833",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆమె గిన్నెతో ప్రేమని పంపింది, ప్రశ్నలతో భయాన్ని కాదు.",
+                "start_frame": 4179,
+                "end_frame": 4329,
+                "start_timecode": "02:19.300",
+                "end_timecode": "02:24.300",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

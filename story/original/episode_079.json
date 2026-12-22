@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 79,
+    "title": "Jalapura",
+    "title_te": "జలపురం",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Jalapura canals · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water laps, silver note.",
+        "shots": [
+          {
+            "id": "E079_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 469,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.633",
+            "duration_frames": 469,
+            "duration_seconds": 15.633,
+            "action": "Jalapura reveal canals, boats, silk sails. Ila bows before former master, introduces travelers; master examines mirror and shakes head.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water laps, silver note.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "నువ్వు అద్దం చెప్పిన దారి వదిలి ఎందుకు వెళ్లావు ఇలా?",
+                "start_frame": 82,
+                "end_frame": 248,
+                "start_timecode": "00:02.733",
+                "end_timecode": "00:08.267",
+                "estimated_seconds": 5.53
+              }
+            ],
+            "onscreen_title": {
+              "text": "079 · జలపురం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E079_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 469,
+            "end_frame": 1094,
+            "start_timecode": "00:15.633",
+            "end_timecode": "00:36.467",
+            "duration_frames": 625,
+            "duration_seconds": 20.833,
+            "action": "Ila returns to her water city, where her former master predicts a sail will tear the next day and doubts her unmeasurable account of Krishna.",
+            "camera": "Two-shot bridge and mirror projection of torn sail.",
+            "audio": "Water laps, silver note.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "అద్దం చూపని దానిని నమ్మడం ఎలా ఇలా?",
+                "start_frame": 565,
+                "end_frame": 692,
+                "start_timecode": "00:18.833",
+                "end_timecode": "00:23.067",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం చూపేది ఒక అవకాశం మాత్రమే గురువుగారూ.",
+                "start_frame": 706,
+                "end_frame": 833,
+                "start_timecode": "00:23.533",
+                "end_timecode": "00:27.767",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E079_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1094,
+            "end_frame": 1500,
+            "start_timecode": "00:36.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 406,
+            "duration_seconds": 13.533,
+            "action": "Ila says future isn't fixed; notices sailboat's actual frayed seam and asks boatman to pause for repair.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water laps, silver note.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "రేపు జరగబోయేదాన్ని ఈరోజే ఆపగలమేమో.",
+                "start_frame": 1173,
+                "end_frame": 1285,
+                "start_timecode": "00:39.100",
+                "end_timecode": "00:42.833",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Canal",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Sail flutter, water, warm chord.",
+        "shots": [
+          {
+            "id": "E079_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1949,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.967",
+            "duration_frames": 449,
+            "duration_seconds": 14.967,
+            "action": "Canal dock, boatman mends existing frayed sail with help from Ila. Krishna steadies the boat, Shiva hands cloth.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Sail flutter, water, warm chord.",
+            "dialogue": [
+              {
+                "speaker_te": "పడవవాడు",
+                "text_te": "ఇప్పుడే చూసినందుకు ధన్యవాదాలు అమ్మా.",
+                "start_frame": 1592,
+                "end_frame": 1699,
+                "start_timecode": "00:53.067",
+                "end_timecode": "00:56.633",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E079_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1949,
+            "end_frame": 2509,
+            "start_timecode": "01:04.967",
+            "end_timecode": "01:23.633",
+            "duration_frames": 560,
+            "duration_seconds": 18.667,
+            "action": "Ila notices a frayed sail today and gives the boatman thread. Krishna steadies the boat while the repair is made.",
+            "camera": "MS hands repairing, mirror projection fades.",
+            "audio": "Sail flutter, water, warm chord.",
+            "dialogue": [
+              {
+                "speaker_te": "పడవవాడు",
+                "text_te": "రేపటికి ఇది చిరిగిపోయేదమ్మా.",
+                "start_frame": 2054,
+                "end_frame": 2140,
+                "start_timecode": "01:08.467",
+                "end_timecode": "01:11.333",
+                "estimated_seconds": 2.87
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అయితే ఈరోజే సరిచేద్దాం.",
+                "start_frame": 2154,
+                "end_frame": 2224,
+                "start_timecode": "01:11.800",
+                "end_timecode": "01:14.133",
+                "estimated_seconds": 2.33
+              }
+            ]
+          },
+          {
+            "id": "E079_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2509,
+            "end_frame": 3000,
+            "start_timecode": "01:23.633",
+            "end_timecode": "01:40.000",
+            "duration_frames": 491,
+            "duration_seconds": 16.367,
+            "action": "Wind arrives but repaired sail holds and boat crosses safely. Ila smiles without bragging, invites master to observe.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Sail flutter, water, warm chord.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "దారి మారింది కదా గురువుగారూ. మనం చేసిన పనివల్ల.",
+                "start_frame": 2601,
+                "end_frame": 2751,
+                "start_timecode": "01:26.700",
+                "end_timecode": "01:31.700",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Canal landing",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Canal ambience, travel motif.",
+        "shots": [
+          {
+            "id": "E079_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3432,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.400",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Landing master admits mirror vision wasn't guarantee, asks what alliance needs. Ila describes fortress and villages honestly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Canal ambience, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "నీ నిర్ణయం నీ శక్తికన్నా ఎదిగింది. ఏం సహాయం కావాలి?",
+                "start_frame": 3071,
+                "end_frame": 3241,
+                "start_timecode": "01:42.367",
+                "end_timecode": "01:48.033",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E079_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3432,
+            "end_frame": 4083,
+            "start_timecode": "01:54.400",
+            "end_timecode": "02:16.100",
+            "duration_frames": 651,
+            "duration_seconds": 21.7,
+            "action": "The boat reaches shore safely, contradicting the prediction. Ila explains why action can change a future. Her master considers joining the alliance.",
+            "camera": "OTS pact map, canal citizens gathering.",
+            "audio": "Canal ambience, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "జోస్యం తప్పినా ప్రాణం కాపాడితే చాలు.",
+                "start_frame": 3514,
+                "end_frame": 3621,
+                "start_timecode": "01:57.133",
+                "end_timecode": "02:00.700",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "గురువు",
+                "text_te": "నీ అద్దం కన్నా నీ నిర్ణయం ఎదిగింది ఇలా. రాజసభలో నీ మాట చెబుతాను.",
+                "start_frame": 3635,
+                "end_frame": 3863,
+                "start_timecode": "02:01.167",
+                "end_timecode": "02:08.767",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E079_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4083,
+            "end_frame": 4500,
+            "start_timecode": "02:16.100",
+            "end_timecode": "02:30.000",
+            "duration_frames": 417,
+            "duration_seconds": 13.9,
+            "action": "He agrees to speak for Jalapura in council; Ila thanks him, leads party to wind city. Camera follows reopened canal.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Canal ambience, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మనం రేపటిని చూడలేకపోయినా ఈరోజు చేయాల్సింది చేయగలం.",
+                "start_frame": 4156,
+                "end_frame": 4301,
+                "start_timecode": "02:18.533",
+                "end_timecode": "02:23.367",
+                "estimated_seconds": 4.83
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

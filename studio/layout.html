@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16171d"><title>ARKIES ◇ Adrishya Agni</title><style>/*CSS*/</style></head><body>
+<header>
+ <strong class="brand"><svg width="30" height="32" viewBox="0 0 32 34"><path fill="#ffae60" d="M15 1 1 29l9-3 6-15 6 15 9 3L18 1zm1 14c-1 6-6 8-4 13 1 3 3 4 4 5 6-5 6-9 0-18"/></svg>ARKIES</strong>
+ <button id="project" class="file" title="Project manager"><span id="projectName">Adrishya Agni</span> ⌄</button>
+ <span id="saveState"></span><div class="spacer"></div>
+ <button id="undo" title="Undo • Ctrl Z">↶</button><button id="redo" title="Redo • Ctrl Shift Z">↷</button>
+ <button id="save" title="Export editable project">Save</button>
+ <button class="hot" id="render" title="Preview and render queue">Render ↗</button>
+</header>
+<div id="workspace">
+ <aside id="left">
+  <section><span class="small">PRODUCTION</span><select id="episode" aria-label="Sequence"></select><div id="epInfo"></div></section>
+  <nav class="tabs" id="browser"></nav>
+  <div id="library" class="scroll"></div>
+ </aside>
+ <main><div id="viewerbar"><button id="drawer" title="Episodes and shots">☰</button><span id="shotName"></span><div class="spacer"></div>
+  <button id="director">Camera</button><button id="rig">Rig</button><button id="subs" class="on">CC</button><button id="max" title="Toggle focus mode">⛶</button></div>
+  <div id="plate"><canvas id="screen" width="360" height="640" aria-label="Rendered scene. Drag to orbit. Pinch to zoom."></canvas><div id="message">Loading the stage…</div></div>
+  <div id="transport"><button id="previous" title="Previous cut">⇤</button><button id="back" title="Previous frame">‹</button><button id="play" title="Play or pause">▶︎</button><button id="next" title="Next frame">›</button><button id="following" title="Next cut">⇥</button>
+  <input id="clock" type="number" aria-label="Frame" min="0" value="0"><span id="timecode"></span>
+  <button id="rate">1×</button><button id="sound">Audio</button></div>
+ </main>
+ <aside id="right"><nav id="panels" class="tabs"></nav><div id="inspector" class="scroll"></div></aside>
+</div>
+<footer>
+ <div id="timelinehead"><button id="zoom">Whole sequence</button><span id="range"></span><div class="spacer"></div><button id="split">Split shot</button><button id="addKey">＋ Key</button><button id="controls">Inspector</button></div>
+ <canvas id="timeline" aria-label="Scrub by touching the timeline"></canvas>
+</footer>
+<dialog id="dialog"><div class="row"><h2 id="heading"></h2><div class="spacer"></div><button id="close" title="Close">✕</button></div><div id="modal"></div></dialog>
+<input id="upload" type="file" accept=".json,application/json" hidden><div id="toast" role="status" hidden></div>
+<script>/*APP*/</script></body></html>

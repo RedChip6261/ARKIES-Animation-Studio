@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 25,
+    "title": "The Race",
+    "title_te": "చివరి అడుగు",
+    "arc": 3,
+    "arc_title": "The Village Trials",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Race course · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Flag snap, running feet, lively drums.",
+        "shots": [
+          {
+            "id": "E025_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 596,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:19.867",
+            "duration_frames": 596,
+            "duration_seconds": 19.867,
+            "action": "Race lineup, tracking past excited runners; Krishna notices the small child shaking, gives him a reassuring nod. Shiva waves from edge.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Flag snap, running feet, lively drums.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు నీ పరుగు పూర్తి చేయి. ఎవరు ముందు ఎవరు వెనక అనుకోకు.",
+                "start_frame": 81,
+                "end_frame": 289,
+                "start_timecode": "00:02.700",
+                "end_timecode": "00:09.633",
+                "estimated_seconds": 6.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "కృష్ణా! దృష్టి ముందుకు!",
+                "start_frame": 303,
+                "end_frame": 376,
+                "start_timecode": "00:10.100",
+                "end_timecode": "00:12.533",
+                "estimated_seconds": 2.43
+              }
+            ],
+            "onscreen_title": {
+              "text": "025 · చివరి అడుగు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E025_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 596,
+            "end_frame": 1104,
+            "start_timecode": "00:19.867",
+            "end_timecode": "00:36.800",
+            "duration_frames": 508,
+            "duration_seconds": 16.933,
+            "action": "The flag falls. Krishna runs smoothly behind the front group, controlling his speed. Shiva cheers from the boundary.",
+            "camera": "Wide flag falls; tracking controlled run behind lead pack.",
+            "audio": "Flag snap, running feet, lively drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇంకా మూడు మలుపులే మామా! పో!",
+                "start_frame": 682,
+                "end_frame": 794,
+                "start_timecode": "00:22.733",
+                "end_timecode": "00:26.467",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వేగం బయటపడకూడదు.",
+                "start_frame": 808,
+                "end_frame": 872,
+                "start_timecode": "00:26.933",
+                "end_timecode": "00:29.067",
+                "estimated_seconds": 2.13
+              }
+            ]
+          },
+          {
+            "id": "E025_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1104,
+            "end_frame": 1500,
+            "start_timecode": "00:36.800",
+            "end_timecode": "00:50.000",
+            "duration_frames": 396,
+            "duration_seconds": 13.2,
+            "action": "Krishna gains accidentally through a curve, checks his stride, lets two boys pass. Karthik notices the smooth footfall from pavilion.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Flag snap, running feet, lively drums.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇతని అడుగు అలసినవాడిలా లేదే...",
+                "start_frame": 1184,
+                "end_frame": 1283,
+                "start_timecode": "00:39.467",
+                "end_timecode": "00:42.767",
+                "estimated_seconds": 3.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Finish approach",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Crowd shouts, drum stop, finish cheers.",
+        "shots": [
+          {
+            "id": "E025_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1925,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.167",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "Close on finish banner from Krishna POV; smaller runner slips behind. Krishna decelerates carefully without touching another contestant.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd shouts, drum stop, finish cheers.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వెళ్లు చిన్నోడా. ఇంకో మూడు అడుగులు!",
+                "start_frame": 1585,
+                "end_frame": 1697,
+                "start_timecode": "00:52.833",
+                "end_timecode": "00:56.567",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E025_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1925,
+            "end_frame": 2455,
+            "start_timecode": "01:04.167",
+            "end_timecode": "01:21.833",
+            "duration_frames": 530,
+            "duration_seconds": 17.667,
+            "action": "Krishna could overtake everyone, but hears the smaller runner pant and deliberately slows until the child crosses.",
+            "camera": "Side slow-motion deceleration at final meters; child crosses.",
+            "audio": "Crowd shouts, drum stop, finish cheers.",
+            "dialogue": [
+              {
+                "speaker_te": "బాలుడు",
+                "text_te": "అన్నా, ఆగిపోయావేంటి?",
+                "start_frame": 2017,
+                "end_frame": 2080,
+                "start_timecode": "01:07.233",
+                "end_timecode": "01:09.333",
+                "estimated_seconds": 2.1
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ముందు వెళ్లు. నేను వస్తా.",
+                "start_frame": 2094,
+                "end_frame": 2206,
+                "start_timecode": "01:09.800",
+                "end_timecode": "01:13.533",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E025_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2455,
+            "end_frame": 3000,
+            "start_timecode": "01:21.833",
+            "end_timecode": "01:40.000",
+            "duration_frames": 545,
+            "duration_seconds": 18.167,
+            "action": "The child turns surprised; Krishna waits a beat before crossing last, breath strangely steady. A judge waves finish flag.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd shouts, drum stop, finish cheers.",
+            "dialogue": [
+              {
+                "speaker_te": "బాలుడు",
+                "text_te": "నువ్వూ నా వెంట వచ్చావా అన్నా?",
+                "start_frame": 2541,
+                "end_frame": 2648,
+                "start_timecode": "01:24.700",
+                "end_timecode": "01:28.267",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీ పరుగు నువ్వే పూర్తి చేశావు.",
+                "start_frame": 2662,
+                "end_frame": 2769,
+                "start_timecode": "01:28.733",
+                "end_timecode": "01:32.300",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Finish line",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Claps, receding crowd, mystery bass.",
+        "shots": [
+          {
+            "id": "E025_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3381,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.700",
+            "duration_frames": 381,
+            "duration_seconds": 12.7,
+            "action": "WS mixed reactions, laughter on one side and Shiva clapping alone; Krishna bows to judge. Child joins Shiva applauding.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Claps, receding crowd, mystery bass.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా మామా, పూర్తి చేశావు. అదే చాలు!",
+                "start_frame": 3066,
+                "end_frame": 3201,
+                "start_timecode": "01:42.200",
+                "end_timecode": "01:46.700",
+                "estimated_seconds": 4.5
+              }
+            ]
+          },
+          {
+            "id": "E025_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3381,
+            "end_frame": 3942,
+            "start_timecode": "01:52.700",
+            "end_timecode": "02:11.400",
+            "duration_frames": 561,
+            "duration_seconds": 18.7,
+            "action": "The crowd mocks Krishna's last place. Shiva gives the first clap. Karthik, watching from the shade, notices how cleanly Krishna stopped.",
+            "camera": "CU Krishna smiles then reverse to Karthik near footprints.",
+            "audio": "Claps, receding crowd, mystery bass.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "చివరిదైనా నీ పరుగు నువ్వు పూర్తి చేశావు.",
+                "start_frame": 3454,
+                "end_frame": 3581,
+                "start_timecode": "01:55.133",
+                "end_timecode": "01:59.367",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "చివరికి వచ్చినవాడి అడుగులు ఇంత స్థిరంగా ఎలా ఉన్నాయి?",
+                "start_frame": 3595,
+                "end_frame": 3745,
+                "start_timecode": "01:59.833",
+                "end_timecode": "02:04.833",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E025_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3942,
+            "end_frame": 4500,
+            "start_timecode": "02:11.400",
+            "end_timecode": "02:30.000",
+            "duration_frames": 558,
+            "duration_seconds": 18.6,
+            "action": "Karthik walks down and points at the track after contestants leave. Krishna senses his gaze, exits with Shiva.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Claps, receding crowd, mystery bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "చివర నిలిచినవాడు ఓడిపోయాడు అని ఎంత సులభంగా అనుకుంటున్నారు.",
+                "start_frame": 4008,
+                "end_frame": 4174,
+                "start_timecode": "02:13.600",
+                "end_timecode": "02:19.133",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఒక యువరాజు మాత్రం అతని అడుగుల్ని మర్చిపోలేదు.",
+                "start_frame": 4188,
+                "end_frame": 4322,
+                "start_timecode": "02:19.600",
+                "end_timecode": "02:24.067",
+                "estimated_seconds": 4.47
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

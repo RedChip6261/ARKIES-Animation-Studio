@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 96,
+    "title": "Mountain Heart",
+    "title_te": "కొండ గుండె",
+    "arc": 9,
+    "arc_title": "The Sahasrāra Gate",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Sahasrāra platform · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Stone rumble, earth heartbeat.",
+        "shots": [
+          {
+            "id": "E096_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 447,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.900",
+            "duration_frames": 447,
+            "duration_seconds": 14.9,
+            "action": "Lotus slab tilts, Krishna slips toward edge; Shiva jumps to stable foothold and reaches, calls others behind him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone rumble, earth heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా చెయ్యి పట్టుకో మామా! నాన్నగారూ, ఇలా, వెనక్కి జరగండి!",
+                "start_frame": 73,
+                "end_frame": 251,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:08.367",
+                "estimated_seconds": 5.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "096 · కొండ గుండె",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E096_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 447,
+            "end_frame": 1084,
+            "start_timecode": "00:14.900",
+            "end_timecode": "00:36.133",
+            "duration_frames": 637,
+            "duration_seconds": 21.233,
+            "action": "A petal slab breaks under Krishna while the trial shakes the mountain. Shiva rushes forward and reaches under the falling edge.",
+            "camera": "Side shot hand catch, wide unstable platform.",
+            "audio": "Stone rumble, earth heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "శివా! నీ పర్వత హృదయం ఇప్పుడు నీ దెబ్బకి జవాబు ఇస్తుంది.",
+                "start_frame": 529,
+                "end_frame": 718,
+                "start_timecode": "00:17.633",
+                "end_timecode": "00:23.933",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "దెబ్బ అవసరం లేదు. వాళ్లు నా వెనకున్నారు.",
+                "start_frame": 732,
+                "end_frame": 863,
+                "start_timecode": "00:24.400",
+                "end_timecode": "00:28.767",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E096_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1084,
+            "end_frame": 1500,
+            "start_timecode": "00:36.133",
+            "end_timecode": "00:50.000",
+            "duration_frames": 416,
+            "duration_seconds": 13.867,
+            "action": "Shiva positions back beneath slab, Mountain Heart pulse grows; he chooses support instead of striking it apart.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone rumble, earth heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "దీన్ని కొడితే వాళ్లకి దారి ఉండదు. నేను నిలబెడతా.",
+                "start_frame": 1156,
+                "end_frame": 1306,
+                "start_timecode": "00:38.533",
+                "end_timecode": "00:43.533",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Platform",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Shield resonance, relief.",
+        "shots": [
+          {
+            "id": "E096_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1955,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.167",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Brace Shiva expands protective shield, Ila guides Devadatta across first, Krishna holds petal edge to distribute weight. Chinni hops to safety.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Shield resonance, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను కూడా తీసుకెళ్తాం రా. ఇంకొంచెం పట్టుకో!",
+                "start_frame": 1587,
+                "end_frame": 1718,
+                "start_timecode": "00:52.900",
+                "end_timecode": "00:57.267",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E096_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1955,
+            "end_frame": 2563,
+            "start_timecode": "01:05.167",
+            "end_timecode": "01:25.433",
+            "duration_frames": 608,
+            "duration_seconds": 20.267,
+            "action": "Shiva braces his back against the slipping slab and spreads the awakened Mountain Heart into a broad defensive shield. Everyone reaches the stable ledge.",
+            "camera": "Tracking crossing, CU effort in Shiva's face, shield holds.",
+            "audio": "Shield resonance, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మామా, నీ మీద బరువు పెరుగుతోంది!",
+                "start_frame": 2055,
+                "end_frame": 2167,
+                "start_timecode": "01:08.500",
+                "end_timecode": "01:12.233",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ముందు అందరూ దాటండి. నేను నిలబడతా!",
+                "start_frame": 2181,
+                "end_frame": 2293,
+                "start_timecode": "01:12.700",
+                "end_timecode": "01:16.433",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E096_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2563,
+            "end_frame": 3000,
+            "start_timecode": "01:25.433",
+            "end_timecode": "01:40.000",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "Last companion crosses; Krishna extends both hands to Shiva, gets him clear before shield dissolves naturally.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Shield resonance, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అందరూ దాటారు! ఇప్పుడు శివా, బయటికి రా!",
+                "start_frame": 2645,
+                "end_frame": 2780,
+                "start_timecode": "01:28.167",
+                "end_timecode": "01:32.667",
+                "estimated_seconds": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Stabilized steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Earth tone, hopeful swell.",
+        "shots": [
+          {
+            "id": "E096_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3411,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.700",
+            "duration_frames": 411,
+            "duration_seconds": 13.7,
+            "action": "Stable ledge Shiva kneels exhausted, Krishna gives water and thanks him. Devadatta explains Mountain Heart full defense awakened.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Earth tone, hopeful swell.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "కొండ బలం గెలవడమే కాదు. తట్టుకుని నిలబెట్టడం.",
+                "start_frame": 3075,
+                "end_frame": 3208,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:46.933",
+                "estimated_seconds": 4.43
+              }
+            ]
+          },
+          {
+            "id": "E096_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3411,
+            "end_frame": 4056,
+            "start_timecode": "01:53.700",
+            "end_timecode": "02:15.200",
+            "duration_frames": 645,
+            "duration_seconds": 21.5,
+            "action": "Krishna helps him out; the stone shield remains for a moment before dissolving. Shiva's Mountain Heart reaches its full defensive expression.",
+            "camera": "CU clasped hands then landscape steadies; no aura exaggeration.",
+            "audio": "Earth tone, hopeful swell.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ఈ కొండకన్నా బలంగా నిలబడ్డావు రా.",
+                "start_frame": 3496,
+                "end_frame": 3623,
+                "start_timecode": "01:56.533",
+                "end_timecode": "02:00.767",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "రాయి లేపడమే బలం కాదు మామా. మన వాళ్లని నిలబెట్టడమే బలం.",
+                "start_frame": 3637,
+                "end_frame": 3826,
+                "start_timecode": "02:01.233",
+                "end_timecode": "02:07.533",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E096_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4056,
+            "end_frame": 4500,
+            "start_timecode": "02:15.200",
+            "end_timecode": "02:30.000",
+            "duration_frames": 444,
+            "duration_seconds": 14.8,
+            "action": "Krishna sees next domain gate open as defense responds, Shiva gestures for him to continue, remains beside him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Earth tone, hopeful swell.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక ఎవరి బలం ఎవరికి కవచమో నాకు తెలిసింది మామా.",
+                "start_frame": 4131,
+                "end_frame": 4297,
+                "start_timecode": "02:17.700",
+                "end_timecode": "02:23.233",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

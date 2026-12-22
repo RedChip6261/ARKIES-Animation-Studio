@@ -1,0 +1,361 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 108,
+    "title": "Adrishya Agni",
+    "title_te": "అదృశ్య అగ్ని",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward. Tata’s cracked bell has spent its final note in episode 103. Krishna gives away his cultivated fire in episode 107; episode 108 portrays him as ordinary, with no restored divine aura.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Pallavapadu · later, festival dusk",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Evening festival bells, gentle veena.",
+        "shots": [
+          {
+            "id": "E108_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 522,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.400",
+            "duration_frames": 522,
+            "duration_seconds": 17.4,
+            "action": "Rebuilt village dusk, carpenters finish veranda, children hang festival lamps; Krishna helps set a bowl at Lakshmi's memorial. Father watches proudly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Evening festival bells, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నీ అమ్మమ్మ ఉంటే ఈ వెలుగుని చూసి నవ్వేదిరా.",
+                "start_frame": 63,
+                "end_frame": 209,
+                "start_timecode": "00:02.100",
+                "end_timecode": "00:06.967",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆమె మాటే ఈ ఊరికి దీపం నాన్నా.",
+                "start_frame": 223,
+                "end_frame": 350,
+                "start_timecode": "00:07.433",
+                "end_timecode": "00:11.667",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "108 · అదృశ్య అగ్ని",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E108_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 522,
+            "end_frame": 1036,
+            "start_timecode": "00:17.400",
+            "end_timecode": "00:34.533",
+            "duration_frames": 514,
+            "duration_seconds": 17.133,
+            "action": "Rebuilt houses line the village road. Lakshmi's memory is honored beside the courtyard. A young village child lights the diya once carried by Krishna.",
+            "camera": "WS rebuilt Pallavapadu, close child ready to light diya.",
+            "audio": "Evening festival bells, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "చిన్నారి",
+                "text_te": "అన్నా, ఈ దీపం నేను వెలిగించనా?",
+                "start_frame": 591,
+                "end_frame": 703,
+                "start_timecode": "00:19.700",
+                "end_timecode": "00:23.433",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వెలిగించు. నీ వెలుగును ఇంకొకరికి కూడా ఇవ్వు.",
+                "start_frame": 717,
+                "end_frame": 848,
+                "start_timecode": "00:23.900",
+                "end_timecode": "00:28.267",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E108_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1036,
+            "end_frame": 1500,
+            "start_timecode": "00:34.533",
+            "end_timecode": "00:50.000",
+            "duration_frames": 464,
+            "duration_seconds": 15.467,
+            "action": "Krishna hands lamp to child instead of doing it himself; she lights ordinary wick and another neighbor lights theirs from it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Evening festival bells, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "చిన్నారి",
+                "text_te": "నా దీపంతో ఇంకొక దీపం వెలిగించొచ్చా అన్నా?",
+                "start_frame": 1099,
+                "end_frame": 1226,
+                "start_timecode": "00:36.633",
+                "end_timecode": "00:40.867",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అదే దీని అసలు పని.",
+                "start_frame": 1240,
+                "end_frame": 1328,
+                "start_timecode": "00:41.333",
+                "end_timecode": "00:44.267",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Pond path",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Laughter, cub chirp, warm flute.",
+        "shots": [
+          {
+            "id": "E108_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1922,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.067",
+            "duration_frames": 422,
+            "duration_seconds": 14.067,
+            "action": "Pond path Shiva returns with peanut packets, offers more than one; Chinni steals first and Krishna laughs. Friends touch fists like episode 6.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Laughter, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "చిన్నప్పటి పందెం గుర్తుందా? ఇప్పుడు ఎవరు పెద్ద గింజ తీసుకుంటారు?",
+                "start_frame": 1568,
+                "end_frame": 1738,
+                "start_timecode": "00:52.267",
+                "end_timecode": "00:57.933",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E108_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1922,
+            "end_frame": 2560,
+            "start_timecode": "01:04.067",
+            "end_timecode": "01:25.333",
+            "duration_frames": 638,
+            "duration_seconds": 21.267,
+            "action": "Krishna walks without the visible cultivation aura, carrying a small packet of peanuts. Shiva takes the larger nut, and Chinni reaches from the leaf pouch.",
+            "camera": "MS playful hand toss, same framing as first friendship.",
+            "audio": "Laughter, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "రా మామా, ఇంటికి పోదాం. పల్లీలు ఇంకా ఉన్నాయి!",
+                "start_frame": 1996,
+                "end_frame": 2151,
+                "start_timecode": "01:06.533",
+                "end_timecode": "01:11.700",
+                "estimated_seconds": 5.17
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చిన్ని వాటా పెట్టావా లేదా?",
+                "start_frame": 2165,
+                "end_frame": 2253,
+                "start_timecode": "01:12.167",
+                "end_timecode": "01:15.100",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అయ్యో! మళ్లీ దొంగిలించింది చూడు!",
+                "start_frame": 2267,
+                "end_frame": 2359,
+                "start_timecode": "01:15.567",
+                "end_timecode": "01:18.633",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E108_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2560,
+            "end_frame": 3000,
+            "start_timecode": "01:25.333",
+            "end_timecode": "01:40.000",
+            "duration_frames": 440,
+            "duration_seconds": 14.667,
+            "action": "Krishna fails a playful catch, both laugh without embarrassment. Shiva gives him largest peanut anyway.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Laughter, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను ఇంకా మామూలు బాలుడినే మామా. ఇప్పుడు ఓటమి గురించి భయం లేదు.",
+                "start_frame": 2623,
+                "end_frame": 2831,
+                "start_timecode": "01:27.433",
+                "end_timecode": "01:34.367",
+                "estimated_seconds": 6.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Pond · night",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Quiet pond, two footsteps, reprise title motif and final bell.",
+        "shots": [
+          {
+            "id": "E108_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3265,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:48.833",
+            "duration_frames": 265,
+            "duration_seconds": 8.833,
+            "action": "Night pond ordinary footsteps; Krishna sees a new tiny spark afar and pauses. Shiva stands beside him rather than ahead, Chinni's ears perk.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Quiet pond, two footsteps, reprise title motif and final bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఆ వెలుగు ఎవరిదో చూద్దామా మామా?",
+                "start_frame": 3043,
+                "end_frame": 3150,
+                "start_timecode": "01:41.433",
+                "end_timecode": "01:45.000",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E108_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3265,
+            "end_frame": 3972,
+            "start_timecode": "01:48.833",
+            "end_timecode": "02:12.400",
+            "duration_frames": 707,
+            "duration_seconds": 23.567,
+            "action": "The two ordinary shadows walk shoulder to shoulder. Across the water, a tiny unexplained spark appears. Krishna turns, smiles and keeps walking with Shiva.",
+            "camera": "Wide reflection two shadows, rack distant unexplained spark.",
+            "audio": "Quiet pond, two footsteps, reprise title motif and final bell.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "తనలోని గొప్ప శక్తిని ఇచ్చేసిన కృష్ణ నిర్బలుడు కాలేదు. అతను తన స్నేహితుడితో ఇంటికి నడిచే బాలుడయ్యాడు.",
+                "start_frame": 3308,
+                "end_frame": 3591,
+                "start_timecode": "01:50.267",
+                "end_timecode": "01:59.700",
+                "estimated_seconds": 9.43
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చూశావా మామా? ఇంకో వెలుగు మొదలైంది.",
+                "start_frame": 3605,
+                "end_frame": 3717,
+                "start_timecode": "02:00.167",
+                "end_timecode": "02:03.900",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అదృశ్య అగ్ని. ముగింపు... మరో ఆరంభం.",
+                "start_frame": 3731,
+                "end_frame": 3855,
+                "start_timecode": "02:04.367",
+                "end_timecode": "02:08.500",
+                "estimated_seconds": 4.13
+              }
+            ]
+          },
+          {
+            "id": "E108_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3972,
+            "end_frame": 4500,
+            "start_timecode": "02:12.400",
+            "end_timecode": "02:30.000",
+            "duration_frames": 528,
+            "duration_seconds": 17.6,
+            "action": "Krishna smiles but chooses to go home for now; distant spark flickers, village lamps fill foreground, fade to title. No promise of recovered power.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Quiet pond, two footsteps, reprise title motif and final bell.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కొత్త వెలుగుకి దారి అది చూసుకుంటుంది. రా... ఇంటికి పోదాం.",
+                "start_frame": 4015,
+                "end_frame": 4197,
+                "start_timecode": "02:13.833",
+                "end_timecode": "02:19.900",
+                "estimated_seconds": 6.07
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అదృశ్య అగ్ని. ఒక కథ ముగిసింది. వెలుగు మాత్రం కొనసాగుతుంది.",
+                "start_frame": 4211,
+                "end_frame": 4385,
+                "start_timecode": "02:20.367",
+                "end_timecode": "02:26.167",
+                "estimated_seconds": 5.8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

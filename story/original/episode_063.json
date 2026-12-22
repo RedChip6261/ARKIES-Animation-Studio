@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 63,
+    "title": "First Open Fight",
+    "title_te": "బయటపడిన మంట",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village square · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Magic hiss, crowd gasp.",
+        "shots": [
+          {
+            "id": "E063_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 515,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.167",
+            "duration_frames": 515,
+            "duration_seconds": 17.167,
+            "action": "Wide reveal Krishna holds golden Maṇi flame in open, villagers recognize him; Shiva moves toward people trapped on safe edge.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Magic hiss, crowd gasp.",
+            "dialogue": [
+              {
+                "speaker_te": "గ్రామస్థుడు",
+                "text_te": "రాయి ముందు నిలబడ్డ కృష్ణేనా ఇతను?",
+                "start_frame": 71,
+                "end_frame": 178,
+                "start_timecode": "00:02.367",
+                "end_timecode": "00:05.933",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తర్వాత ప్రశ్నలు. ముందు అందరూ బయటికి రండి.",
+                "start_frame": 192,
+                "end_frame": 323,
+                "start_timecode": "00:06.400",
+                "end_timecode": "00:10.767",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "063 · బయటపడిన మంట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E063_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 515,
+            "end_frame": 1137,
+            "start_timecode": "00:17.167",
+            "end_timecode": "00:37.900",
+            "duration_frames": 622,
+            "duration_seconds": 20.733,
+            "action": "Krishna removes the wrapping from the diya and lets his Maṇi flame shine in front of the villagers for the first time. Shiva moves at his side.",
+            "camera": "Tracking rescue, gold vs dark edge contact.",
+            "audio": "Magic hiss, crowd gasp.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "దాచిన మంటతో ఇంకా ఎవరిని కాపాడగలను? మామా, వాళ్లని బయటికి తీసుకెళ్లు!",
+                "start_frame": 597,
+                "end_frame": 793,
+                "start_timecode": "00:19.900",
+                "end_timecode": "00:26.433",
+                "estimated_seconds": 6.53
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ వెనక దారి నేను కాపాడతా.",
+                "start_frame": 807,
+                "end_frame": 914,
+                "start_timecode": "00:26.900",
+                "end_timecode": "00:30.467",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E063_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1137,
+            "end_frame": 1500,
+            "start_timecode": "00:37.900",
+            "end_timecode": "00:50.000",
+            "duration_frames": 363,
+            "duration_seconds": 12.1,
+            "action": "Krishna narrows flame to create protective gap; Shiva helps weakest villagers through while Krishna anchors feet.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Magic hiss, crowd gasp.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇంకో ఇద్దరు మామా! కాసేపు నిలబడగలవా?",
+                "start_frame": 1205,
+                "end_frame": 1317,
+                "start_timecode": "00:40.167",
+                "end_timecode": "00:43.900",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Sphere edge",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Energy tension, heartbeat.",
+        "shots": [
+          {
+            "id": "E063_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1945,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.833",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "ECU sphere boundary glows but center absorbs light. Kalanemi watches without fear; Krishna shifts angle rather than entering.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Energy tension, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "రాయికి కనిపించని అగ్ని. నువ్వు ఎవరితో సాధన చేశావు?",
+                "start_frame": 1580,
+                "end_frame": 1730,
+                "start_timecode": "00:52.667",
+                "end_timecode": "00:57.667",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E063_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1945,
+            "end_frame": 2603,
+            "start_timecode": "01:04.833",
+            "end_timecode": "01:26.767",
+            "duration_frames": 658,
+            "duration_seconds": 21.933,
+            "action": "Krishna's warm wave catches the outer darkness, briefly allowing sound and movement to return. Villagers gasp at the boy they called powerless.",
+            "camera": "Two-shot separated by energy boundary.",
+            "audio": "Energy tension, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "గ్రామస్థుడు",
+                "text_te": "అది... కృష్ణా? వాడి చేతిలో అగ్ని!",
+                "start_frame": 2037,
+                "end_frame": 2161,
+                "start_timecode": "01:07.900",
+                "end_timecode": "01:12.033",
+                "estimated_seconds": 4.13
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఆసక్తికరంగా ఉంది. నీ రాయి నిన్ను ఎందుకు గుర్తించలేదో అర్థమవుతోంది.",
+                "start_frame": 2175,
+                "end_frame": 2356,
+                "start_timecode": "01:12.500",
+                "end_timecode": "01:18.533",
+                "estimated_seconds": 6.03
+              }
+            ]
+          },
+          {
+            "id": "E063_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2603,
+            "end_frame": 3000,
+            "start_timecode": "01:26.767",
+            "end_timecode": "01:40.000",
+            "duration_frames": 397,
+            "duration_seconds": 13.233,
+            "action": "Krishna refuses answer, directs wave along edge to save another figure. His left knot begins to heat.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Energy tension, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వాళ్లని వదిలితే నా గురించి మాట్లాడుతా.",
+                "start_frame": 2681,
+                "end_frame": 2788,
+                "start_timecode": "01:29.367",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Square",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Thread crackle, deep sting.",
+        "shots": [
+          {
+            "id": "E063_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3479,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.967",
+            "duration_frames": 479,
+            "duration_seconds": 15.967,
+            "action": "Shiva carries drained villager clear, sees glow climb Krishna's wrist. Krishna flinches but refuses to release diya.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread crackle, deep sting.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ చేతికి మంట అంటుకుంది! ఆ ముడి చూడూ!",
+                "start_frame": 3089,
+                "end_frame": 3239,
+                "start_timecode": "01:42.967",
+                "end_timecode": "01:47.967",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E063_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3479,
+            "end_frame": 4075,
+            "start_timecode": "01:55.967",
+            "end_timecode": "02:15.833",
+            "duration_frames": 596,
+            "duration_seconds": 19.867,
+            "action": "Shiva leads two drained villagers out; Krishna braces as the hollow center remains black. His wrist thread begins to smoke.",
+            "camera": "Macro dark thread smoking; rack to Emperor smile.",
+            "audio": "Thread crackle, deep sting.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మంట అంచుని తాకింది. మధ్యకి చేరడం లేదు!",
+                "start_frame": 3582,
+                "end_frame": 3713,
+                "start_timecode": "01:59.400",
+                "end_timecode": "02:03.767",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "చివరకు నువ్వే వచ్చావు.",
+                "start_frame": 3727,
+                "end_frame": 3797,
+                "start_timecode": "02:04.233",
+                "end_timecode": "02:06.567",
+                "estimated_seconds": 2.33
+              }
+            ]
+          },
+          {
+            "id": "E063_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4075,
+            "end_frame": 4500,
+            "start_timecode": "02:15.833",
+            "end_timecode": "02:30.000",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "Lakshmi calls from courtyard, Krishna turns in panic as knot begins to fray. End on Emperor leaning forward.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread crackle, deep sting.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఇన్నాళ్లూ దాక్కున్నది నువ్వేనా?",
+                "start_frame": 4165,
+                "end_frame": 4256,
+                "start_timecode": "02:18.833",
+                "end_timecode": "02:21.867",
+                "estimated_seconds": 3.03
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

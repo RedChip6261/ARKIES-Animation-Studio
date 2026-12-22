@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 104,
+    "title": "Shiva Alone",
+    "title_te": "ఒంటరిగా శివ",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward. Tata’s cracked bell has spent its final note in episode 103.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Shunya inner passage · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Stone shield, low drums.",
+        "shots": [
+          {
+            "id": "E104_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 432,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.400",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Inner passage old guard forms shadow line, Vishakha recognizes herald and warns Shiva. He asks her to take others through open route.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone shield, low drums.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "వాళ్లు నా మాట వినరు. శూన్య ఆజ్ఞలో ఉన్నారు.",
+                "start_frame": 76,
+                "end_frame": 226,
+                "start_timecode": "00:02.533",
+                "end_timecode": "00:07.533",
+                "estimated_seconds": 5.0
+              }
+            ],
+            "onscreen_title": {
+              "text": "104 · ఒంటరిగా శివ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E104_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 432,
+            "end_frame": 1032,
+            "start_timecode": "00:14.400",
+            "end_timecode": "00:34.400",
+            "duration_frames": 600,
+            "duration_seconds": 20.0,
+            "action": "Vishakha identifies the old guard approaching the open gateway. Shiva raises his Mountain Heart shield and tells her to lead Ila toward Krishna.",
+            "camera": "Wide guard shapes, Shiva stable defensive posture.",
+            "audio": "Stone shield, low drums.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "వాళ్లు నా పాత కాపలావాళ్లు. ఇక్కడ ఉంటే నిన్ను చుట్టుముడతారు.",
+                "start_frame": 515,
+                "end_frame": 685,
+                "start_timecode": "00:17.167",
+                "end_timecode": "00:22.833",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్లు మన వాళ్ల దాకా రాకూడదు.",
+                "start_frame": 699,
+                "end_frame": 806,
+                "start_timecode": "00:23.300",
+                "end_timecode": "00:26.867",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E104_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1032,
+            "end_frame": 1500,
+            "start_timecode": "00:34.400",
+            "end_timecode": "00:50.000",
+            "duration_frames": 468,
+            "duration_seconds": 15.6,
+            "action": "Shiva raises Mountain Heart to shield corridor, refuses to chase or injure fleeing guards. Ila and Vishakha pass with lamp.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone shield, low drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్లు మన దగ్గరికి రావొచ్చు. కానీ మన వాళ్ల దగ్గరికి వెళ్లనివ్వను.",
+                "start_frame": 1107,
+                "end_frame": 1299,
+                "start_timecode": "00:36.900",
+                "end_timecode": "00:43.300",
+                "estimated_seconds": 6.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Passage",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Impact resonances, heroic mridangam.",
+        "shots": [
+          {
+            "id": "E104_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1913,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.767",
+            "duration_frames": 413,
+            "duration_seconds": 13.767,
+            "action": "Fantasy strikes hit defensive shield; Shiva's feet slide slightly, he re-centers, uses earth field to hold structure rather than attack.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Impact resonances, heroic mridangam.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "నీతో పాటు ఎవరూ లేరు! నువ్వొక్కడివే!",
+                "start_frame": 1581,
+                "end_frame": 1693,
+                "start_timecode": "00:52.700",
+                "end_timecode": "00:56.433",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E104_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1913,
+            "end_frame": 2530,
+            "start_timecode": "01:03.767",
+            "end_timecode": "01:24.333",
+            "duration_frames": 617,
+            "duration_seconds": 20.567,
+            "action": "Multiple spiritual strikes hit the stone shield. Shiva braces and maintains the route without chasing the guards. Vishakha signals allied support from the rear.",
+            "camera": "Low angle knees, shield and distant allies moving safely.",
+            "audio": "Impact resonances, heroic mridangam.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలాదారుడు",
+                "text_te": "ఇక్కడ నిలబడితే ఒక్కడివే మిగులుతావు!",
+                "start_frame": 2006,
+                "end_frame": 2118,
+                "start_timecode": "01:06.867",
+                "end_timecode": "01:10.600",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "వెనక వాళ్లు సురక్షితంగా వెళ్లారంటే నేను ఒంటరిని ఎలా?",
+                "start_frame": 2132,
+                "end_frame": 2278,
+                "start_timecode": "01:11.067",
+                "end_timecode": "01:15.933",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E104_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2530,
+            "end_frame": 3000,
+            "start_timecode": "01:24.333",
+            "end_timecode": "01:40.000",
+            "duration_frames": 470,
+            "duration_seconds": 15.667,
+            "action": "Shiva laughs quietly, explains solitude isn't loneliness when friends are safe; rear reinforcement signal sounds.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Impact resonances, heroic mridangam.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా వెనక వాళ్ల ప్రాణాలు ఉన్నాయి. నేను ఒంటరిగా ఎలా ఉంటా?",
+                "start_frame": 2606,
+                "end_frame": 2795,
+                "start_timecode": "01:26.867",
+                "end_timecode": "01:33.167",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Passage",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Shield pulse, fade into throne bass.",
+        "shots": [
+          {
+            "id": "E104_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3401,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.367",
+            "duration_frames": 401,
+            "duration_seconds": 13.367,
+            "action": "Passage shield holds, Shiva hears Krishna call deeper in hall, signals him continue. Guard line retreats as allies arrive.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Shield pulse, fade into throne bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ దూర స్వరం",
+                "text_te": "శివా! నీకు సహాయం కావాలా?",
+                "start_frame": 3083,
+                "end_frame": 3175,
+                "start_timecode": "01:42.767",
+                "end_timecode": "01:45.833",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E104_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3401,
+            "end_frame": 4026,
+            "start_timecode": "01:53.367",
+            "end_timecode": "02:14.200",
+            "duration_frames": 625,
+            "duration_seconds": 20.833,
+            "action": "Shiva steadies his knees as the guard's advance halts. Through the shield's opening he hears Krishna's distant call.",
+            "camera": "CU Shiva smiling despite strain, wide safe route.",
+            "audio": "Shield pulse, fade into throne bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మామా!",
+                "start_frame": 3491,
+                "end_frame": 3539,
+                "start_timecode": "01:56.367",
+                "end_timecode": "01:57.967",
+                "estimated_seconds": 1.6
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ పని నువ్వు పూర్తి చేయి రా. నీ వెనక దారి నేను కాపాడుతున్నా.",
+                "start_frame": 3553,
+                "end_frame": 3781,
+                "start_timecode": "01:58.433",
+                "end_timecode": "02:06.033",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E104_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4026,
+            "end_frame": 4500,
+            "start_timecode": "02:14.200",
+            "end_timecode": "02:30.000",
+            "duration_frames": 474,
+            "duration_seconds": 15.8,
+            "action": "Shiva reassures him and joins rear allies in maintaining path rather than follow. Camera follows glow departing toward throne.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Shield pulse, fade into throne bass.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ చివరి నిర్ణయం మీద నాకు నమ్మకం ఉంది మామా.",
+                "start_frame": 4109,
+                "end_frame": 4275,
+                "start_timecode": "02:16.967",
+                "end_timecode": "02:22.500",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

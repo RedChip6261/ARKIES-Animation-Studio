@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 85,
+    "title": "Vishakha Breaks",
+    "title_te": "తాళం చెవి",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Shunya Durg prison · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Chain, glass, sad strings.",
+        "shots": [
+          {
+            "id": "E085_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 512,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.067",
+            "duration_frames": 512,
+            "duration_seconds": 17.067,
+            "action": "Prison sister reaches bars, Vishakha offers fictional medicine while visibly shaken, sees guard's deception.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Chain, glass, sad strings.",
+            "dialogue": [
+              {
+                "speaker_te": "చెల్లి",
+                "text_te": "అక్కా! వాళ్లు నువ్వు రాకపోతే ఇక్కడే ఉంటానన్నారు.",
+                "start_frame": 73,
+                "end_frame": 211,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:07.033",
+                "estimated_seconds": 4.6
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఇక నువ్వు ఒంటరిగా ఉండవు.",
+                "start_frame": 225,
+                "end_frame": 313,
+                "start_timecode": "00:07.500",
+                "end_timecode": "00:10.433",
+                "estimated_seconds": 2.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "085 · తాళం చెవి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E085_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 512,
+            "end_frame": 1129,
+            "start_timecode": "00:17.067",
+            "end_timecode": "00:37.633",
+            "duration_frames": 617,
+            "duration_seconds": 20.567,
+            "action": "Vishakha discovers her sister alive behind the bars, still weak but awake. She slips the mystical medicine through and realizes Kalanemi has been withholding freedom.",
+            "camera": "CU hands through bars, reverse sister's relief.",
+            "audio": "Chain, glass, sad strings.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "చెల్లీ! నీకేం కాలేదు కదా?",
+                "start_frame": 604,
+                "end_frame": 696,
+                "start_timecode": "00:20.133",
+                "end_timecode": "00:23.200",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "చెల్లి",
+                "text_te": "అక్కా, నన్ను ఇక్కడే పెట్టారు. నువ్వు వస్తావని ఎదురుచూశాను.",
+                "start_frame": 710,
+                "end_frame": 879,
+                "start_timecode": "00:23.667",
+                "end_timecode": "00:29.300",
+                "estimated_seconds": 5.63
+              }
+            ]
+          },
+          {
+            "id": "E085_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1129,
+            "end_frame": 1500,
+            "start_timecode": "00:37.633",
+            "end_timecode": "00:50.000",
+            "duration_frames": 371,
+            "duration_seconds": 12.367,
+            "action": "Vishakha realizes Kalanemi used her sister's survival as leverage. She grips key ring, looks toward exit.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Chain, glass, sad strings.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నన్ను నమ్మించింది అంతా అబద్ధమా?",
+                "start_frame": 1205,
+                "end_frame": 1296,
+                "start_timecode": "00:40.167",
+                "end_timecode": "00:43.200",
+                "estimated_seconds": 3.03
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Prison",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Lock click, breath, relief.",
+        "shots": [
+          {
+            "id": "E085_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1923,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.100",
+            "duration_frames": 423,
+            "duration_seconds": 14.1,
+            "action": "Ila steps forward open-handed, Vishakha raises weapon then lowers after seeing Ila's concern for sister.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Lock click, breath, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ చెల్లి ముందు మనం పోరాడాల్సిన అవసరం లేదు.",
+                "start_frame": 1575,
+                "end_frame": 1721,
+                "start_timecode": "00:52.500",
+                "end_timecode": "00:57.367",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E085_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1923,
+            "end_frame": 2526,
+            "start_timecode": "01:04.100",
+            "end_timecode": "01:24.200",
+            "duration_frames": 603,
+            "duration_seconds": 20.1,
+            "action": "Ila steps from the shadows. Vishakha initially raises her weapon, then lowers it when Ila offers help opening the cell.",
+            "camera": "Two-shot tension, sister watches.",
+            "audio": "Lock click, breath, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ చెల్లిని తీసుకువెళ్లడానికి నేను సహాయం చేస్తాను.",
+                "start_frame": 2010,
+                "end_frame": 2144,
+                "start_timecode": "01:07.000",
+                "end_timecode": "01:11.467",
+                "estimated_seconds": 4.47
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నేనే మీ వాళ్లకి హాని చేశాను. అయినా?",
+                "start_frame": 2158,
+                "end_frame": 2289,
+                "start_timecode": "01:11.933",
+                "end_timecode": "01:16.300",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E085_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2526,
+            "end_frame": 3000,
+            "start_timecode": "01:24.200",
+            "end_timecode": "01:40.000",
+            "duration_frames": 474,
+            "duration_seconds": 15.8,
+            "action": "Vishakha hands Ila key rather than demand trust; Ila opens door with her as Karthik watches entrance.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Lock click, breath, relief.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నేను చేసిన తప్పులు నాకు తెలుసు. ఇప్పుడు ఆమెని బయటికి తీసుకెళ్లాలి.",
+                "start_frame": 2603,
+                "end_frame": 2792,
+                "start_timecode": "01:26.767",
+                "end_timecode": "01:33.067",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Gate alcove",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Alarm hum, footsteps.",
+        "shots": [
+          {
+            "id": "E085_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3407,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.567",
+            "duration_frames": 407,
+            "duration_seconds": 13.567,
+            "action": "Gate alcove Vishakha supports sister, tells Ila conch platform's ward; Karthik retrieves artifact from marked chamber, signals ready.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Alarm hum, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "శంఖం దొరికింది. త్వరగా దాటుదాం.",
+                "start_frame": 3085,
+                "end_frame": 3177,
+                "start_timecode": "01:42.833",
+                "end_timecode": "01:45.900",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E085_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3407,
+            "end_frame": 4045,
+            "start_timecode": "01:53.567",
+            "end_timecode": "02:14.833",
+            "duration_frames": 638,
+            "duration_seconds": 21.267,
+            "action": "Vishakha hands Ila the prison key and shares the conch chamber's location. She chooses to defect, not to ask for immediate forgiveness.",
+            "camera": "MS trio helping sister, rack to distant guard silhouettes.",
+            "audio": "Alarm hum, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నన్ను నమ్మమని అడగను. ముందు మా చెల్లిని బయటికి తీసుకెళ్లాలి.",
+                "start_frame": 3506,
+                "end_frame": 3676,
+                "start_timecode": "01:56.867",
+                "end_timecode": "02:02.533",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆ తలుపు తెరవడం మొదలుపెడదాం.",
+                "start_frame": 3690,
+                "end_frame": 3778,
+                "start_timecode": "02:03.000",
+                "end_timecode": "02:05.933",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E085_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4045,
+            "end_frame": 4500,
+            "start_timecode": "02:14.833",
+            "end_timecode": "02:30.000",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Vishakha realizes pursuit begins; asks Ila to protect sister, pledges to stand with them against Emperor.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Alarm hum, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఇక ఆజ్ఞ అతనిది కాదు. నా నిర్ణయం నాది.",
+                "start_frame": 4127,
+                "end_frame": 4277,
+                "start_timecode": "02:17.567",
+                "end_timecode": "02:22.567",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

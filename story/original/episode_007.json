@@ -1,0 +1,379 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 7,
+    "title": "The Narrow Plank",
+    "title_te": "ఒక్క పలక",
+    "arc": 1,
+    "arc_title": "The Sealed Boy",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Pond crossing · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, timber creak, restrained pulse.",
+        "shots": [
+          {
+            "id": "E007_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 507,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.900",
+            "duration_frames": 507,
+            "duration_seconds": 16.9,
+            "action": "WS swollen pond, floating leaves strike bridge posts. Shiva tests the plank with his foot; Krishna takes the bow bag.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, timber creak, restrained pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఒక్క పలకే ఉంది. జాగ్రత్తగా అడుగు వేయాలి.",
+                "start_frame": 69,
+                "end_frame": 200,
+                "start_timecode": "00:02.300",
+                "end_timecode": "00:06.667",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "సంచి ఉంటే నువ్వు సరిగ్గా పట్టుకోలేవు.",
+                "start_frame": 214,
+                "end_frame": 321,
+                "start_timecode": "00:07.133",
+                "end_timecode": "00:10.700",
+                "estimated_seconds": 3.57
+              }
+            ],
+            "onscreen_title": {
+              "text": "007 · ఒక్క పలక",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E007_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 507,
+            "end_frame": 1050,
+            "start_timecode": "00:16.900",
+            "end_timecode": "00:35.000",
+            "duration_frames": 543,
+            "duration_seconds": 18.1,
+            "action": "Floodwater has washed away part of a little bridge. Only one plank connects the banks. Shiva tries to lead while carrying his bow bag.",
+            "camera": "Tracking profile; insert bag transfer and foot placement.",
+            "audio": "Water, timber creak, restrained pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా వెనక రా. పలక ఊగుతోంది.",
+                "start_frame": 584,
+                "end_frame": 696,
+                "start_timecode": "00:19.467",
+                "end_timecode": "00:23.200",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ముందు నువ్వు వెళ్లు. సంచి నాకు ఇవ్వు.",
+                "start_frame": 710,
+                "end_frame": 841,
+                "start_timecode": "00:23.667",
+                "end_timecode": "00:28.033",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E007_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1050,
+            "end_frame": 1500,
+            "start_timecode": "00:35.000",
+            "end_timecode": "00:50.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "Shiva edges forward sideways, reaches for the far post but plank dips. Krishna braces himself on the near post.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, timber creak, restrained pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, పలక కిందికి జారుతోంది!",
+                "start_frame": 1118,
+                "end_frame": 1210,
+                "start_timecode": "00:37.267",
+                "end_timecode": "00:40.333",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కదలకుండా ఉండు. తాడుని పట్టుకో.",
+                "start_frame": 1224,
+                "end_frame": 1316,
+                "start_timecode": "00:40.800",
+                "end_timecode": "00:43.867",
+                "estimated_seconds": 3.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Crossing",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Splash, breath, cub chirp, short tension release.",
+        "shots": [
+          {
+            "id": "E007_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1983,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.100",
+            "duration_frames": 483,
+            "duration_seconds": 16.1,
+            "action": "CU their forearms lock; Chinni uses a root overhead and lands beyond the plank. Krishna shifts weight slowly, no magic display.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Splash, breath, cub chirp, short tension release.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వైపు చూడకు. అవతలి ఒడ్డుని చూడు.",
+                "start_frame": 1573,
+                "end_frame": 1704,
+                "start_timecode": "00:52.433",
+                "end_timecode": "00:56.800",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ చెయ్యి జారనివ్వను.",
+                "start_frame": 1718,
+                "end_frame": 1787,
+                "start_timecode": "00:57.267",
+                "end_timecode": "00:59.567",
+                "estimated_seconds": 2.3
+              }
+            ]
+          },
+          {
+            "id": "E007_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1983,
+            "end_frame": 2481,
+            "start_timecode": "01:06.100",
+            "end_timecode": "01:22.700",
+            "duration_frames": 498,
+            "duration_seconds": 16.6,
+            "action": "The plank shifts under Shiva. Krishna grips his forearm and braces against a post; Chinni scurries across first. Together they regain balance.",
+            "camera": "Low angle foot slide, reaction cut to Krishna stabilizing Shiva.",
+            "audio": "Splash, breath, cub chirp, short tension release.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అరే, పడిపోతానేమో!",
+                "start_frame": 2063,
+                "end_frame": 2121,
+                "start_timecode": "01:08.767",
+                "end_timecode": "01:10.700",
+                "estimated_seconds": 1.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా చెయ్యి వదలొద్దు. నెమ్మదిగా అడుగు వేయి.",
+                "start_frame": 2135,
+                "end_frame": 2266,
+                "start_timecode": "01:11.167",
+                "end_timecode": "01:15.533",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E007_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2481,
+            "end_frame": 3000,
+            "start_timecode": "01:22.700",
+            "end_timecode": "01:40.000",
+            "duration_frames": 519,
+            "duration_seconds": 17.3,
+            "action": "Both reach shore; Shiva sits and catches his breath; Krishna checks Chinni and returns the bag without making a fuss.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Splash, breath, cub chirp, short tension release.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు లేకపోతే ఈరోజు నీళ్లలో ఉండేవాడిని.",
+                "start_frame": 2553,
+                "end_frame": 2665,
+                "start_timecode": "01:25.100",
+                "end_timecode": "01:28.833",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వూ నన్ను చాలా సార్లు పట్టుకున్నావు కదా.",
+                "start_frame": 2679,
+                "end_frame": 2806,
+                "start_timecode": "01:29.300",
+                "end_timecode": "01:33.533",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Far bank",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Pond ambience, quiet chuckle, very faint cracked bell.",
+        "shots": [
+          {
+            "id": "E007_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3441,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.700",
+            "duration_frames": 441,
+            "duration_seconds": 14.7,
+            "action": "Wide far bank at sunset; Chinni shakes droplets onto Shiva's face, making both boys laugh.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pond ambience, quiet chuckle, very faint cracked bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అయ్యో! నీకు ఈత కూడా వచ్చా చిన్ని?",
+                "start_frame": 3060,
+                "end_frame": 3191,
+                "start_timecode": "01:42.000",
+                "end_timecode": "01:46.367",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈమె మనకన్నా తెలివైనది.",
+                "start_frame": 3205,
+                "end_frame": 3280,
+                "start_timecode": "01:46.833",
+                "end_timecode": "01:49.333",
+                "estimated_seconds": 2.5
+              }
+            ]
+          },
+          {
+            "id": "E007_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3441,
+            "end_frame": 4004,
+            "start_timecode": "01:54.700",
+            "end_timecode": "02:13.467",
+            "duration_frames": 563,
+            "duration_seconds": 18.767,
+            "action": "Shiva laughs in relief, takes the bag back and studies Krishna's grip. Krishna smiles and rubs his apparently weak wrist.",
+            "camera": "MCU Shiva looks at Krishna's hands; matching close-up bag strap.",
+            "audio": "Pond ambience, quiet chuckle, very faint cracked bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నేను ఇంత బరువుంటానా మామా?",
+                "start_frame": 3508,
+                "end_frame": 3596,
+                "start_timecode": "01:56.933",
+                "end_timecode": "01:59.867",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీ పొగరే సగం బరువు!",
+                "start_frame": 3610,
+                "end_frame": 3698,
+                "start_timecode": "02:00.333",
+                "end_timecode": "02:03.267",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "సరే, ఇక నన్ను నువ్వూ కాపాడొచ్చు.",
+                "start_frame": 3712,
+                "end_frame": 3824,
+                "start_timecode": "02:03.733",
+                "end_timecode": "02:07.467",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E007_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4004,
+            "end_frame": 4500,
+            "start_timecode": "02:13.467",
+            "end_timecode": "02:30.000",
+            "duration_frames": 496,
+            "duration_seconds": 16.533,
+            "action": "Shiva tries to take the bag; Krishna lifts it normally and hands it back. The boys head home as a lone bell echoes faintly from the forest.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pond ambience, quiet chuckle, very faint cracked bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ బలం రాయికి తెలీదు కానీ నాకు కొంచెం తెలుస్తోంది.",
+                "start_frame": 4071,
+                "end_frame": 4237,
+                "start_timecode": "02:15.700",
+                "end_timecode": "02:21.233",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆ గంట వినిపించిందా?",
+                "start_frame": 4251,
+                "end_frame": 4320,
+                "start_timecode": "02:21.700",
+                "end_timecode": "02:24.000",
+                "estimated_seconds": 2.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

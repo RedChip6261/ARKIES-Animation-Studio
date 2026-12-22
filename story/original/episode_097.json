@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 97,
+    "title": "A World of His Own",
+    "title_te": "తెరిచిన లోకం",
+    "arc": 9,
+    "arc_title": "The Sahasrāra Gate",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Sahasrāra inner gate · luminous dawn",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, elemental hum, awe.",
+        "shots": [
+          {
+            "id": "E097_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 461,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.367",
+            "duration_frames": 461,
+            "duration_seconds": 15.367,
+            "action": "Inner gate Krishna opens palm, recognizes petals following intent. First trees, stream and path form in magical domain, solitary throne offered.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, elemental hum, awe.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ లోకం ఇక్కడ రూపం దాల్చుతోంది. ఏ రూపం కావాలని కోరుకుంటున్నావు?",
+                "start_frame": 73,
+                "end_frame": 262,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:08.733",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "097 · తెరిచిన లోకం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E097_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 461,
+            "end_frame": 1049,
+            "start_timecode": "00:15.367",
+            "end_timecode": "00:34.967",
+            "duration_frames": 588,
+            "duration_seconds": 19.6,
+            "action": "Krishna opens his hands. A spiritual field unfolds into a living inner world, with a path, water, trees and an unfinished door.",
+            "camera": "Wide reveal living domain, orbit Krishna.",
+            "audio": "Water, elemental hum, awe.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఇది నీ సహస్రార లోకమా? మొదటి తలుపు ఎవరికి తెరుస్తావు?",
+                "start_frame": 541,
+                "end_frame": 711,
+                "start_timecode": "00:18.033",
+                "end_timecode": "00:23.700",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తలుపు బయట నుంచి కూడా తెరుచుకోవాలి.",
+                "start_frame": 725,
+                "end_frame": 832,
+                "start_timecode": "00:24.167",
+                "end_timecode": "00:27.733",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E097_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1049,
+            "end_frame": 1500,
+            "start_timecode": "00:34.967",
+            "end_timecode": "00:50.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "He rejects throne at center, creates open path and village-like shelter, thinking of refugees, then notices doorway's lock.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, elemental hum, awe.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది నా సింహాసనం కాదు. లోపలకి వచ్చిన వాళ్లకు చోటు కావాలి.",
+                "start_frame": 1120,
+                "end_frame": 1309,
+                "start_timecode": "00:37.333",
+                "end_timecode": "00:43.633",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Domain",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Door chime, birds, warm music.",
+        "shots": [
+          {
+            "id": "E097_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1903,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.433",
+            "duration_frames": 403,
+            "duration_seconds": 13.433,
+            "action": "Trial offers only owner can control door; Krishna changes it so guests can open from within or outside. Shiva reaches handle, door responds.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Door chime, birds, warm music.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నేను అడగకపోయినా తలుపు తెరుచుకుంది!",
+                "start_frame": 1581,
+                "end_frame": 1683,
+                "start_timecode": "00:52.700",
+                "end_timecode": "00:56.100",
+                "estimated_seconds": 3.4
+              }
+            ]
+          },
+          {
+            "id": "E097_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1903,
+            "end_frame": 2575,
+            "start_timecode": "01:03.433",
+            "end_timecode": "01:25.833",
+            "duration_frames": 672,
+            "duration_seconds": 22.4,
+            "action": "The trial offers exclusive absolute control, but Krishna chooses a doorway that others can open independently. Shiva steps inside first; the terrain responds to their shared presence.",
+            "camera": "OTS Shiva walks into warm field, shared presence.",
+            "audio": "Door chime, birds, warm music.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ లోకంలోకి నాకు అనుమతి అడగాల్సిన అవసరం లేదా?",
+                "start_frame": 1995,
+                "end_frame": 2141,
+                "start_timecode": "01:06.500",
+                "end_timecode": "01:11.367",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ లోకం బంధించడానికి కాదు మామా. ఎవరికైనా దారి ఇవ్వడానికి.",
+                "start_frame": 2155,
+                "end_frame": 2325,
+                "start_timecode": "01:11.833",
+                "end_timecode": "01:17.500",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E097_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2575,
+            "end_frame": 3000,
+            "start_timecode": "01:25.833",
+            "end_timecode": "01:40.000",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "Krishna explains control shouldn't imprison people; Ila and Devadatta enter and see exit remains visible. Chinni runs freely.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Door chime, birds, warm music.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎవరైనా రావాలనుకుంటే రావాలి. వెళ్లాలనుకుంటే వెళ్లాలి.",
+                "start_frame": 2651,
+                "end_frame": 2794,
+                "start_timecode": "01:28.367",
+                "end_timecode": "01:33.133",
+                "estimated_seconds": 4.77
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Summit",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, royal ominous motif.",
+        "shots": [
+          {
+            "id": "E097_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3461,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.367",
+            "duration_frames": 461,
+            "duration_seconds": 15.367,
+            "action": "Summit domain folds into Krishna's spiritual field, path remains available; father reminds power has responsibility. Allied messenger approaches.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, royal ominous motif.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ఇప్పుడు నువ్వు ఒక లోకాన్ని మోయగలవు. దాని మీద హక్కు నీది మాత్రమే కాదు.",
+                "start_frame": 3063,
+                "end_frame": 3291,
+                "start_timecode": "01:42.100",
+                "end_timecode": "01:49.700",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E097_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3461,
+            "end_frame": 4124,
+            "start_timecode": "01:55.367",
+            "end_timecode": "02:17.467",
+            "duration_frames": 663,
+            "duration_seconds": 22.1,
+            "action": "Krishna opens the gate back to the mountain. Devadatta warns that this power cannot ensure safety against every choice. An ally brings a message from Kalanemi.",
+            "camera": "WS mountain, close threat scroll.",
+            "audio": "Wind, royal ominous motif.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ఇప్పుడు నీ చేతిలో లోకం ఉంది. దాన్ని నీ సొత్తుగా భావించకు.",
+                "start_frame": 3534,
+                "end_frame": 3723,
+                "start_timecode": "01:57.800",
+                "end_timecode": "02:04.100",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అర్థమైంది నాన్నా.",
+                "start_frame": 3737,
+                "end_frame": 3791,
+                "start_timecode": "02:04.567",
+                "end_timecode": "02:06.367",
+                "estimated_seconds": 1.8
+              },
+              {
+                "speaker_te": "దూత",
+                "text_te": "శూన్య చక్రవర్తి ఒక ఒప్పందం కోరుతున్నాడు.",
+                "start_frame": 3805,
+                "end_frame": 3928,
+                "start_timecode": "02:06.833",
+                "end_timecode": "02:10.933",
+                "estimated_seconds": 4.1
+              }
+            ]
+          },
+          {
+            "id": "E097_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4124,
+            "end_frame": 4500,
+            "start_timecode": "02:17.467",
+            "end_timecode": "02:30.000",
+            "duration_frames": 376,
+            "duration_seconds": 12.533,
+            "action": "Messenger reports Emperor offers negotiation in Shunya fortress; Krishna reads, looks at friends before deciding.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, royal ominous motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అతని మాట వినొచ్చు. కానీ మన నిర్ణయం మనదే.",
+                "start_frame": 4185,
+                "end_frame": 4335,
+                "start_timecode": "02:19.500",
+                "end_timecode": "02:24.500",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 105,
+    "title": "Domain vs Hollow",
+    "title_te": "లోకం శూన్యం",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward. Tata’s cracked bell has spent its final note in episode 103.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Hollow throne hall · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Void wind, domain water, tension.",
+        "shots": [
+          {
+            "id": "E105_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 487,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.233",
+            "duration_frames": 487,
+            "duration_seconds": 16.233,
+            "action": "Throne hall Krishna approaches Kalanemi with diya. Emperor expands hollow field, Krishna opens domain of living trees and stream in response.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void wind, domain water, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నా ఖాళీకి నీ వెలుగు సరిపోదు. నీ లోకం మొత్తాన్ని తీసుకుంటాను.",
+                "start_frame": 80,
+                "end_frame": 269,
+                "start_timecode": "00:02.667",
+                "end_timecode": "00:08.967",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "105 · లోకం శూన్యం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E105_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 487,
+            "end_frame": 1068,
+            "start_timecode": "00:16.233",
+            "end_timecode": "00:35.600",
+            "duration_frames": 581,
+            "duration_seconds": 19.367,
+            "action": "Kalanemi opens his hollow sphere as Krishna enters. Krishna's Sahasrāra domain grows around it, forming a living landscape opposed by a dark void.",
+            "camera": "Wide intersecting fantasy domains, rack to trapped spirits.",
+            "audio": "Void wind, domain water, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నా శూన్యంలో నీ లోకం కూడా కనుమరుగవుతుంది.",
+                "start_frame": 577,
+                "end_frame": 704,
+                "start_timecode": "00:19.233",
+                "end_timecode": "00:23.467",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా లోకం నీ ఖాళీలో ఇమడదు.",
+                "start_frame": 718,
+                "end_frame": 825,
+                "start_timecode": "00:23.933",
+                "end_timecode": "00:27.500",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E105_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1068,
+            "end_frame": 1500,
+            "start_timecode": "00:35.600",
+            "end_timecode": "00:50.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Krishna sees occupants near clash, holds protective field and looks first for safe exit rather than attack throne.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void wind, domain water, tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన మధ్య పోరాటానికి ఇంకెవరి ప్రాణం అవసరం లేదు.",
+                "start_frame": 1145,
+                "end_frame": 1291,
+                "start_timecode": "00:38.167",
+                "end_timecode": "00:43.033",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Intersecting domains",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Doors chime, hopeful theme.",
+        "shots": [
+          {
+            "id": "E105_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1937,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.567",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "Kalanemi challenges releasing people, promising more force if Krishna holds them. Krishna opens doors one after another, allows victims to exit.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Doors chime, hopeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "వాళ్లు నీ లోకంలో ఉంటే వారి శక్తి నీదవుతుంది!",
+                "start_frame": 1579,
+                "end_frame": 1725,
+                "start_timecode": "00:52.633",
+                "end_timecode": "00:57.500",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E105_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1937,
+            "end_frame": 2543,
+            "start_timecode": "01:04.567",
+            "end_timecode": "01:24.767",
+            "duration_frames": 606,
+            "duration_seconds": 20.2,
+            "action": "The Emperor tries to draw trapped spirits and allied cultivators into the clash. Krishna opens every doorway of his own domain, letting everyone leave safely instead of keeping them as power reserves.",
+            "camera": "Tracking door opening, spirits passing through, shrinking domain.",
+            "audio": "Doors chime, hopeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నీ శక్తిని విడిచిపెడితే నువ్వే బలహీనుడవుతావు!",
+                "start_frame": 2033,
+                "end_frame": 2162,
+                "start_timecode": "01:07.767",
+                "end_timecode": "01:12.067",
+                "estimated_seconds": 4.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా లోకం వాళ్లని బంధించడానికి కాదు.",
+                "start_frame": 2176,
+                "end_frame": 2283,
+                "start_timecode": "01:12.533",
+                "end_timecode": "01:16.100",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E105_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2543,
+            "end_frame": 3000,
+            "start_timecode": "01:24.767",
+            "end_timecode": "01:40.000",
+            "duration_frames": 457,
+            "duration_seconds": 15.233,
+            "action": "He lets final frightened child or spirit through before turn; a new gate glows even as he grows weaker. Kalanemi recoils.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Doors chime, hopeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "లోకాన్ని కాపాడటం అంటే దానిలో ఉన్న వాళ్లని స్వేచ్ఛగా ఉంచడం.",
+                "start_frame": 2622,
+                "end_frame": 2788,
+                "start_timecode": "01:27.400",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Throne hall",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Heartbeat, deep cliffhanger note.",
+        "shots": [
+          {
+            "id": "E105_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3470,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.667",
+            "duration_frames": 470,
+            "duration_seconds": 15.667,
+            "action": "Empty domain and hollow throne meet; Moksha gate appears, Kalanemi falters, offers final essence instead of continuing. Krishna stays at safe threshold.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, deep cliffhanger note.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఇక నీకు ఒక అవకాశం. నన్ను తీసుకుంటే తొమ్మిదో మెట్టు నీదే.",
+                "start_frame": 3076,
+                "end_frame": 3265,
+                "start_timecode": "01:42.533",
+                "end_timecode": "01:48.833",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E105_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3470,
+            "end_frame": 4040,
+            "start_timecode": "01:55.667",
+            "end_timecode": "02:14.667",
+            "duration_frames": 570,
+            "duration_seconds": 19.0,
+            "action": "The domain shrinks after the last person exits, but a new Moksha gate appears at its center. Kalanemi falters and the hollow throne cracks.",
+            "camera": "CU new gate and hollow chest, slow push to Krishna's palm.",
+            "audio": "Heartbeat, deep cliffhanger note.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను ఖాళీని గెలవడానికి మనుషుల్ని తీసుకోను.",
+                "start_frame": 3554,
+                "end_frame": 3672,
+                "start_timecode": "01:58.467",
+                "end_timecode": "02:02.400",
+                "estimated_seconds": 3.93
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "అయితే తొమ్మిదో మెట్టుకి చేరే హక్కు నీకుండదు!",
+                "start_frame": 3686,
+                "end_frame": 3813,
+                "start_timecode": "02:02.867",
+                "end_timecode": "02:07.100",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E105_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4040,
+            "end_frame": 4500,
+            "start_timecode": "02:14.667",
+            "end_timecode": "02:30.000",
+            "duration_frames": 460,
+            "duration_seconds": 15.333,
+            "action": "Krishna looks at opportunity, remembers previous trial images. End on uncertain clenched fist beside diya.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, deep cliffhanger note.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఇప్పటివరకు అతని శక్తికి పరీక్ష. ఇప్పుడు అతని నిర్ణయానికే పరీక్ష.",
+                "start_frame": 4110,
+                "end_frame": 4312,
+                "start_timecode": "02:17.000",
+                "end_timecode": "02:23.733",
+                "estimated_seconds": 6.73
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

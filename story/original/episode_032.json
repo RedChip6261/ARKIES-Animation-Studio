@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 32,
+    "title": "Shiva vs Karthik",
+    "title_te": "ఆఖరి పోటీ",
+    "arc": 3,
+    "arc_title": "The Village Trials",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Right arm remains protected in sling during recovery; use uninjured left arm for lifting. Do not reset the injury between scenes. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Festival arena · day",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Crowd chants, staff air.",
+        "shots": [
+          {
+            "id": "E032_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 485,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.167",
+            "duration_frames": 485,
+            "duration_seconds": 16.167,
+            "action": "Wide ring, judges mark safety boundary; Shiva and Karthik exchange salute. Krishna stands by railing with arm supported.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd chants, staff air.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శివా! నియమాలు గుర్తుంచుకో, తొందరపడకు!",
+                "start_frame": 69,
+                "end_frame": 179,
+                "start_timecode": "00:02.300",
+                "end_timecode": "00:05.967",
+                "estimated_seconds": 3.67
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నీ ప్రతిభ నిజమో కాదో చూద్దాం.",
+                "start_frame": 193,
+                "end_frame": 300,
+                "start_timecode": "00:06.433",
+                "end_timecode": "00:10.000",
+                "estimated_seconds": 3.57
+              }
+            ],
+            "onscreen_title": {
+              "text": "032 · ఆఖరి పోటీ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E032_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 485,
+            "end_frame": 1162,
+            "start_timecode": "00:16.167",
+            "end_timecode": "00:38.733",
+            "duration_frames": 677,
+            "duration_seconds": 22.567,
+            "action": "Karthik and Shiva face one another. The prince uses precise staff work; Shiva redirects and keeps distance with his bow under supervised contest rules.",
+            "camera": "Side tracking staff and bow, cut to feet maintaining spacing.",
+            "audio": "Crowd chants, staff air.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "గురుత్వ బాణంతో అందరినీ ఆశ్చర్యపరిచావు. నన్నూ ఆశ్చర్యపరచు.",
+                "start_frame": 564,
+                "end_frame": 745,
+                "start_timecode": "00:18.800",
+                "end_timecode": "00:24.833",
+                "estimated_seconds": 6.03
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "గెలుపు కోసం మాత్రమే కాదు, నా స్నేహితుడి కోసం కూడా పోరాడుతున్నా.",
+                "start_frame": 759,
+                "end_frame": 948,
+                "start_timecode": "00:25.300",
+                "end_timecode": "00:31.600",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E032_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1162,
+            "end_frame": 1500,
+            "start_timecode": "00:38.733",
+            "end_timecode": "00:50.000",
+            "duration_frames": 338,
+            "duration_seconds": 11.267,
+            "action": "Shiva narrowly avoids a staff sweep, realizes direct arrow could hurt. He looks toward empty ground.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd chants, staff air.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "గెలుపుకి ఇంకో దారి ఉంటుంది.",
+                "start_frame": 1230,
+                "end_frame": 1318,
+                "start_timecode": "00:41.000",
+                "end_timecode": "00:43.933",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Arena",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Fantasy impact, gong, applause.",
+        "shots": [
+          {
+            "id": "E032_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1922,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.067",
+            "duration_frames": 422,
+            "duration_seconds": 14.067,
+            "action": "Karthik closes, Shiva shifts and chooses earth impact in fantasy duel. Dust lifts and both lose balance.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fantasy impact, gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నీ చివరి బాణం! ఏం చేస్తావు శివా?",
+                "start_frame": 1579,
+                "end_frame": 1710,
+                "start_timecode": "00:52.633",
+                "end_timecode": "00:57.000",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E032_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1922,
+            "end_frame": 2574,
+            "start_timecode": "01:04.067",
+            "end_timecode": "01:25.800",
+            "duration_frames": 652,
+            "duration_seconds": 21.733,
+            "action": "Karthik closes the distance; Shiva aims his last arrow at the ground instead of his opponent. A controlled spiritual impact lifts dust and unbalances both fighters.",
+            "camera": "Low dust silhouette, reaction knees contact ground.",
+            "audio": "Fantasy impact, gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "జాగ్రత్త!",
+                "start_frame": 2018,
+                "end_frame": 2066,
+                "start_timecode": "01:07.267",
+                "end_timecode": "01:08.867",
+                "estimated_seconds": 1.6
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నన్ను నేరుగా కొట్టలేదేంటి?",
+                "start_frame": 2080,
+                "end_frame": 2155,
+                "start_timecode": "01:09.333",
+                "end_timecode": "01:11.833",
+                "estimated_seconds": 2.5
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఓటమి తప్పించుకోవడానికి ఇంకొకరికి గాయం అవసరం లేదు.",
+                "start_frame": 2169,
+                "end_frame": 2314,
+                "start_timecode": "01:12.300",
+                "end_timecode": "01:17.133",
+                "estimated_seconds": 4.83
+              }
+            ]
+          },
+          {
+            "id": "E032_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2574,
+            "end_frame": 3000,
+            "start_timecode": "01:25.800",
+            "end_timecode": "01:40.000",
+            "duration_frames": 426,
+            "duration_seconds": 14.2,
+            "action": "Judges raise hands; fighters lower equipment and stand with help. Krishna jumps then protects arm.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fantasy impact, gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "పోటీ ఆగింది. ఇద్దరూ నియమాన్ని దాటకుండా నిలబడ్డారు.",
+                "start_frame": 2650,
+                "end_frame": 2793,
+                "start_timecode": "01:28.333",
+                "end_timecode": "01:33.100",
+                "estimated_seconds": 4.77
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Arena edge",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Royal drum, silver shimmer.",
+        "shots": [
+          {
+            "id": "E032_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3423,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.100",
+            "duration_frames": 423,
+            "duration_seconds": 14.1,
+            "action": "MS Karthik offers a nod to Shiva; an envoy claps from viewing pavilion and descends holding scroll.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Royal drum, silver shimmer.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నీ గురి కన్నా నీ నిర్ణయం ఆశ్చర్యం కలిగించింది.",
+                "start_frame": 3075,
+                "end_frame": 3221,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:47.367",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E032_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3423,
+            "end_frame": 3978,
+            "start_timecode": "01:54.100",
+            "end_timecode": "02:12.600",
+            "duration_frames": 555,
+            "duration_seconds": 18.5,
+            "action": "Both knees touch the ground. The judges halt the match and recognize Shiva's skill; Karthik offers a stiff nod. An academy envoy opens a scroll.",
+            "camera": "Follow envoy past contestants to Shiva, insert academy emblem.",
+            "audio": "Royal drum, silver shimmer.",
+            "dialogue": [
+              {
+                "speaker_te": "ప్రకటకుడు",
+                "text_te": "ఇద్దరి ప్రతిభకూ అభినందనలు!",
+                "start_frame": 3513,
+                "end_frame": 3604,
+                "start_timecode": "01:57.100",
+                "end_timecode": "02:00.133",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "దూత",
+                "text_te": "శివా, తేజస్వి పీఠం నీతో మాట్లాడాలనుకుంటోంది.",
+                "start_frame": 3618,
+                "end_frame": 3735,
+                "start_timecode": "02:00.600",
+                "end_timecode": "02:04.500",
+                "estimated_seconds": 3.9
+              }
+            ]
+          },
+          {
+            "id": "E032_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3978,
+            "end_frame": 4500,
+            "start_timecode": "02:12.600",
+            "end_timecode": "02:30.000",
+            "duration_frames": 522,
+            "duration_seconds": 17.4,
+            "action": "Envoy notices Krishna's sling and asks for Shiva's full name. Ila's mirror reflects him from behind.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Royal drum, silver shimmer.",
+            "dialogue": [
+              {
+                "speaker_te": "దూత",
+                "text_te": "తేజస్వి పీఠం నీ సాధనని గమనించింది శివా.",
+                "start_frame": 4052,
+                "end_frame": 4179,
+                "start_timecode": "02:15.067",
+                "end_timecode": "02:19.300",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ పక్కనున్న ఆ బాలుడు ఎవరు?",
+                "start_frame": 4193,
+                "end_frame": 4300,
+                "start_timecode": "02:19.767",
+                "end_timecode": "02:23.333",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

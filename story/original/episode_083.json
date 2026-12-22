@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 83,
+    "title": "The Third Eye",
+    "title_te": "మూడో కన్ను",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Akashanagari observatory · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Silver chords, tense drone.",
+        "shots": [
+          {
+            "id": "E083_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 464,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.467",
+            "duration_frames": 464,
+            "duration_seconds": 15.467,
+            "action": "Observatory night, stars through skylight, Ila arranges mirror before Ājñā trial pedestal. Krishna sees multiple flame-filled reflections.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver chords, tense drone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ప్రతి దారిలో ఎవరో గాయపడుతున్నారు. తప్పులేని దారి లేదా?",
+                "start_frame": 84,
+                "end_frame": 238,
+                "start_timecode": "00:02.800",
+                "end_timecode": "00:07.933",
+                "estimated_seconds": 5.13
+              }
+            ],
+            "onscreen_title": {
+              "text": "083 · మూడో కన్ను",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E083_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 464,
+            "end_frame": 1063,
+            "start_timecode": "00:15.467",
+            "end_timecode": "00:35.433",
+            "duration_frames": 599,
+            "duration_seconds": 19.967,
+            "action": "Ila takes Krishna to a spiritual trial of Ājñā. The mirror projects several possible futures, all ending in flames.",
+            "camera": "OTS mirror, distinct visions of throne and lost city.",
+            "audio": "Silver chords, tense drone.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నువ్వు ఎంచుకునే ప్రతి దారిలో ఏదో నష్టం కనిపిస్తోంది.",
+                "start_frame": 559,
+                "end_frame": 705,
+                "start_timecode": "00:18.633",
+                "end_timecode": "00:23.500",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అయితే సరైన దారి ఏది?",
+                "start_frame": 719,
+                "end_frame": 807,
+                "start_timecode": "00:23.967",
+                "end_timecode": "00:26.900",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E083_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1063,
+            "end_frame": 1500,
+            "start_timecode": "00:35.433",
+            "end_timecode": "00:50.000",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "He reaches for one projection, sees the cost, pulls hand back. Ila reminds him visions aren't commands.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver chords, tense drone.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఒక దృశ్యాన్ని మాత్రమే నిజం అనుకోకు కృష్ణా.",
+                "start_frame": 1147,
+                "end_frame": 1274,
+                "start_timecode": "00:38.233",
+                "end_timecode": "00:42.467",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Observatory",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Vision distortion resolves, gold tone.",
+        "shots": [
+          {
+            "id": "E083_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1940,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.667",
+            "duration_frames": 440,
+            "duration_seconds": 14.667,
+            "action": "Krishna sees himself alone despite glorious rule; remembers Shiva beside him and Lakshmi's empty bowl. He refuses simple certainty.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Vision distortion resolves, gold tone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "బలం కోసం అందరినీ కోల్పోతే అది గెలుపు కాదు.",
+                "start_frame": 1579,
+                "end_frame": 1725,
+                "start_timecode": "00:52.633",
+                "end_timecode": "00:57.500",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E083_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1940,
+            "end_frame": 2568,
+            "start_timecode": "01:04.667",
+            "end_timecode": "01:25.600",
+            "duration_frames": 628,
+            "duration_seconds": 20.933,
+            "action": "Krishna sees himself on a throne, then alone with a ruined city. He refuses to demand one guaranteed future and accepts that choices remain his responsibility.",
+            "camera": "Close eyes reflection transitions to open gaze.",
+            "audio": "Vision distortion resolves, gold tone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందరూ ఒప్పుకునే రేపు నాకు చూపించకు. నేను చేయాల్సిన పని చూపించు.",
+                "start_frame": 2034,
+                "end_frame": 2223,
+                "start_timecode": "01:07.800",
+                "end_timecode": "01:14.100",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "దాన్ని అద్దం నిర్ణయించదు.",
+                "start_frame": 2237,
+                "end_frame": 2312,
+                "start_timecode": "01:14.567",
+                "end_timecode": "01:17.067",
+                "estimated_seconds": 2.5
+              }
+            ]
+          },
+          {
+            "id": "E083_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2568,
+            "end_frame": 3000,
+            "start_timecode": "01:25.600",
+            "end_timecode": "01:40.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "He accepts uncertainty rather than choose a flattering image; Ajna line opens faintly as projections clear.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Vision distortion resolves, gold tone.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఇప్పుడు నీకు ఒకటి కాదు, ఎన్నో అవకాశాలు కనిపిస్తాయి.",
+                "start_frame": 2644,
+                "end_frame": 2794,
+                "start_timecode": "01:28.133",
+                "end_timecode": "01:33.133",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Balcony",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, mission motif.",
+        "shots": [
+          {
+            "id": "E083_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3446,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.867",
+            "duration_frames": 446,
+            "duration_seconds": 14.867,
+            "action": "Balcony Krishna describes choices that depend on action; Ila looks at mirror and then sets it down. Scouts await decision regarding conch.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, mission motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అద్దం మనకు హెచ్చరిక. మన నిర్ణయానికి బదులు కాదు.",
+                "start_frame": 3080,
+                "end_frame": 3230,
+                "start_timecode": "01:42.667",
+                "end_timecode": "01:47.667",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E083_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3446,
+            "end_frame": 4049,
+            "start_timecode": "01:54.867",
+            "end_timecode": "02:14.967",
+            "duration_frames": 603,
+            "duration_seconds": 20.1,
+            "action": "A subtle third-eye mark opens. Krishna sees many paths rather than one fixed destiny; the images clear. He tells Ila to trust her own decisions too.",
+            "camera": "WS night city under clouds, reveal fortress symbol.",
+            "audio": "Wind, mission motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "భవిష్యత్తు తెలుసుకోవడం కాదు, దానికి బాధ్యత వహించడం ముఖ్యం.",
+                "start_frame": 3537,
+                "end_frame": 3702,
+                "start_timecode": "01:57.900",
+                "end_timecode": "02:03.400",
+                "estimated_seconds": 5.5
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ ఆజ్ఞా నేత్రం తెరుచుకుంది.",
+                "start_frame": 3716,
+                "end_frame": 3804,
+                "start_timecode": "02:03.867",
+                "end_timecode": "02:06.800",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E083_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4049,
+            "end_frame": 4500,
+            "start_timecode": "02:14.967",
+            "end_timecode": "02:30.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Ila volunteers to lead recovery mission, Karthik joins. Krishna wishes them safe return, plan remains modest and rescue-focused.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, mission motif.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నేను చూసిన దారి కాదైనా, మనం కలిసి సరైనదాన్ని ఎంచుకుంటాం.",
+                "start_frame": 4125,
+                "end_frame": 4295,
+                "start_timecode": "02:17.500",
+                "end_timecode": "02:23.167",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 8,
+    "title": "A Bell in the Night",
+    "title_te": "రాత్రి గంట",
+    "arc": 1,
+    "arc_title": "The Sealed Boy",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Krishna's room · midnight",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Crickets, night air, distinctive bell tail.",
+        "shots": [
+          {
+            "id": "E008_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 526,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.533",
+            "duration_frames": 526,
+            "duration_seconds": 17.533,
+            "action": "Interior night: pan from dark window to sleeping Krishna. The bell jolts him awake; Chinni sits alert by the blanket.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crickets, night air, distinctive bell tail.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంత రాత్రి ఎవరు గంట కొడతారు?",
+                "start_frame": 75,
+                "end_frame": 182,
+                "start_timecode": "00:02.500",
+                "end_timecode": "00:06.067",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఒక్క మోత తర్వాత ఊరు మళ్లీ నిశ్శబ్దమైంది.",
+                "start_frame": 196,
+                "end_frame": 323,
+                "start_timecode": "00:06.533",
+                "end_timecode": "00:10.767",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "008 · రాత్రి గంట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E008_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 526,
+            "end_frame": 1096,
+            "start_timecode": "00:17.533",
+            "end_timecode": "00:36.533",
+            "duration_frames": 570,
+            "duration_seconds": 19.0,
+            "action": "A single cracked bell note cuts through the crickets. Krishna wakes; Chinni's ears stand upright. The sound stops before he can call Lakshmi.",
+            "camera": "ECU on ears and eyes, then OTS into dark courtyard.",
+            "audio": "Crickets, night air, distinctive bell tail.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చిన్ని, నీకూ వినిపించిందా?",
+                "start_frame": 611,
+                "end_frame": 684,
+                "start_timecode": "00:20.367",
+                "end_timecode": "00:22.800",
+                "estimated_seconds": 2.43
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఊరంతా నిద్రలో ఉంది. ఆ గంట మాత్రం అతన్ని పిలిచినట్టుంది.",
+                "start_frame": 698,
+                "end_frame": 868,
+                "start_timecode": "00:23.267",
+                "end_timecode": "00:28.933",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E008_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1096,
+            "end_frame": 1500,
+            "start_timecode": "00:36.533",
+            "end_timecode": "00:50.000",
+            "duration_frames": 404,
+            "duration_seconds": 13.467,
+            "action": "He checks Lakshmi asleep, gently closes the door, shields his little oil lamp from the breeze. Chinni waits at the threshold.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crickets, night air, distinctive bell tail.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మని లేపకూడదు. వెంటనే తిరిగొస్తాను.",
+                "start_frame": 1172,
+                "end_frame": 1294,
+                "start_timecode": "00:39.067",
+                "end_timecode": "00:43.133",
+                "estimated_seconds": 4.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Forest edge",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Branch rustles, footfalls, soft ambient drone.",
+        "shots": [
+          {
+            "id": "E008_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1976,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.867",
+            "duration_frames": 476,
+            "duration_seconds": 15.867,
+            "action": "Tracking through forest edge; Krishna brushes aside branches and examines a worn footpath; Chinni waits rather than disappear.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Branch rustles, footfalls, soft ambient drone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చిన్ని, నీ చిన్న కాళ్లు నా కంటే వేగంగా ఉన్నాయి. ఆగు!",
+                "start_frame": 1576,
+                "end_frame": 1769,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:58.967",
+                "estimated_seconds": 6.43
+              }
+            ]
+          },
+          {
+            "id": "E008_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1976,
+            "end_frame": 2531,
+            "start_timecode": "01:05.867",
+            "end_timecode": "01:24.367",
+            "duration_frames": 555,
+            "duration_seconds": 18.5,
+            "action": "Krishna slips out, carries a small lamp and follows the direction of the note. Chinni darts from root to root.",
+            "camera": "Low follow with lamp parallax; scan from rustling brush to still branches.",
+            "audio": "Branch rustles, footfalls, soft ambient drone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "దూరంగా వెళ్లకే. ఏదో వింతగా ఉంది.",
+                "start_frame": 2062,
+                "end_frame": 2174,
+                "start_timecode": "01:08.733",
+                "end_timecode": "01:12.467",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎవరు అక్కడ? గంట కొట్టింది ఎవరు?",
+                "start_frame": 2188,
+                "end_frame": 2300,
+                "start_timecode": "01:12.933",
+                "end_timecode": "01:16.667",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E008_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2531,
+            "end_frame": 3000,
+            "start_timecode": "01:24.367",
+            "end_timecode": "01:40.000",
+            "duration_frames": 469,
+            "duration_seconds": 15.633,
+            "action": "He reaches a fork; the lamp briefly tilts toward the left path. He chooses it after the thread warms, not because a voice commands him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Branch rustles, footfalls, soft ambient drone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ వైపు ఏదో చప్పుడు వస్తోంది... జాగ్రత్తగా వెళ్దాం.",
+                "start_frame": 2615,
+                "end_frame": 2774,
+                "start_timecode": "01:27.167",
+                "end_timecode": "01:32.467",
+                "estimated_seconds": 5.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Banyan approach",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Roots scrape, single bell vibration, deep mystery.",
+        "shots": [
+          {
+            "id": "E008_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3453,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.100",
+            "duration_frames": 453,
+            "duration_seconds": 15.1,
+            "action": "WS huge banyan emerges in moonlight; Krishna looks upward at roots hanging like curtains. He parts vines and pauses at old carving.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Roots scrape, single bell vibration, deep mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంత పెద్ద చెట్టు మన ఊరి దగ్గరే ఉండి నాకు తెలియలేదే!",
+                "start_frame": 3072,
+                "end_frame": 3257,
+                "start_timecode": "01:42.400",
+                "end_timecode": "01:48.567",
+                "estimated_seconds": 6.17
+              }
+            ]
+          },
+          {
+            "id": "E008_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3453,
+            "end_frame": 4093,
+            "start_timecode": "01:55.100",
+            "end_timecode": "02:16.433",
+            "duration_frames": 640,
+            "duration_seconds": 21.333,
+            "action": "Wind moves the leaves, but the bell remains still. A stone arch appears between enormous hanging roots. Krishna's thread grows warm.",
+            "camera": "Slow dolly toward stone arch; insert wrist and root.",
+            "audio": "Roots scrape, single bell vibration, deep mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ దారి ఇంతకు ముందు లేదే...",
+                "start_frame": 3530,
+                "end_frame": 3646,
+                "start_timecode": "01:57.667",
+                "end_timecode": "02:01.533",
+                "estimated_seconds": 3.87
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మర్రి వేర్ల మధ్య నుంచి అతని అరచేతి చప్పుడుకి ఒక పురాతన ద్వారం స్పందించింది.",
+                "start_frame": 3660,
+                "end_frame": 3884,
+                "start_timecode": "02:02.000",
+                "end_timecode": "02:09.467",
+                "estimated_seconds": 7.47
+              }
+            ]
+          },
+          {
+            "id": "E008_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4093,
+            "end_frame": 4500,
+            "start_timecode": "02:16.433",
+            "end_timecode": "02:30.000",
+            "duration_frames": 407,
+            "duration_seconds": 13.567,
+            "action": "Chinni squeezes between roots, Krishna crouches to follow. A stone seam catches his lamp's reflection; cut as a cavity opens into darkness.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Roots scrape, single bell vibration, deep mystery.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "లోపల వెలుగు లేదు... కానీ నన్నే పిలిచినట్టుంది.",
+                "start_frame": 4165,
+                "end_frame": 4304,
+                "start_timecode": "02:18.833",
+                "end_timecode": "02:23.467",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 91,
+    "title": "Devadatta Returns",
+    "title_te": "దేవదత్త",
+    "arc": 9,
+    "arc_title": "The Sahasrāra Gate",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Patala chamber · twilight-like darkness",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Cavern hush, tender strings.",
+        "shots": [
+          {
+            "id": "E091_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 441,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.700",
+            "duration_frames": 441,
+            "duration_seconds": 14.7,
+            "action": "Patala darkness figure approaches with broken spear; Krishna holds lamp higher and recognizes resemblance to painted portrait.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cavern hush, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆ ముఖం... మా ఇంట్లో చూసిన బొమ్మలోలానే ఉంది!",
+                "start_frame": 76,
+                "end_frame": 235,
+                "start_timecode": "00:02.533",
+                "end_timecode": "00:07.833",
+                "estimated_seconds": 5.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "091 · దేవదత్త",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E091_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 441,
+            "end_frame": 1076,
+            "start_timecode": "00:14.700",
+            "end_timecode": "00:35.867",
+            "duration_frames": 635,
+            "duration_seconds": 21.167,
+            "action": "A broken spear point appears first, followed by a scarred, bearded man. Krishna raises his lamp and sees the same eyes as his own.",
+            "camera": "Slow reveal Devadatta's face, CU eyes of father and son.",
+            "audio": "Cavern hush, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నీ పేరు పెట్టిన రోజుకన్నా ఇవాళ పెద్ద పని ఉంది బిడ్డా.",
+                "start_frame": 531,
+                "end_frame": 716,
+                "start_timecode": "00:17.700",
+                "end_timecode": "00:23.867",
+                "estimated_seconds": 6.17
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మీరు... నా నాన్న దేవదత్తేనా?",
+                "start_frame": 730,
+                "end_frame": 831,
+                "start_timecode": "00:24.333",
+                "end_timecode": "00:27.700",
+                "estimated_seconds": 3.37
+              }
+            ]
+          },
+          {
+            "id": "E091_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1076,
+            "end_frame": 1500,
+            "start_timecode": "00:35.867",
+            "end_timecode": "00:50.000",
+            "duration_frames": 424,
+            "duration_seconds": 14.133,
+            "action": "Devadatta places spear aside and opens hand, names Krishna from infancy. Krishna hesitates then steps forward.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cavern hush, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నువ్వు నడవకముందే నీ చేతి వెలుగు చూశాను బిడ్డా.",
+                "start_frame": 1151,
+                "end_frame": 1297,
+                "start_timecode": "00:38.367",
+                "end_timecode": "00:43.233",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Chamber",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth embrace, heartbeat.",
+        "shots": [
+          {
+            "id": "E091_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1951,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.033",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Chamber Devadatta checks bare wrist and recognizes seal mark, sees son grown and wounded. Krishna asks why he vanished.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth embrace, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్నా, నేను ఎన్నిసార్లు నీ గురించి అమ్మమ్మని అడిగానో తెలుసా?",
+                "start_frame": 1576,
+                "end_frame": 1746,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:58.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E091_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1951,
+            "end_frame": 2588,
+            "start_timecode": "01:05.033",
+            "end_timecode": "01:26.267",
+            "duration_frames": 637,
+            "duration_seconds": 21.233,
+            "action": "Devadatta recognizes the old knot mark on Krishna's wrist. Krishna steps forward, stops, then reaches his hand forward.",
+            "camera": "MS father-son, Shiva holds lamp aside.",
+            "audio": "Cloth embrace, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "చిన్నప్పుడు నీ వేళ్లు నా బొటనవేలుని ఇలాగే పట్టుకునేవి.",
+                "start_frame": 2033,
+                "end_frame": 2183,
+                "start_timecode": "01:07.767",
+                "end_timecode": "01:12.767",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మ మీ గురించి చెప్పేది కాదు. మీరు ఎక్కడికి వెళ్లారు?",
+                "start_frame": 2197,
+                "end_frame": 2367,
+                "start_timecode": "01:13.233",
+                "end_timecode": "01:18.900",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E091_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2588,
+            "end_frame": 3000,
+            "start_timecode": "01:26.267",
+            "end_timecode": "01:40.000",
+            "duration_frames": 412,
+            "duration_seconds": 13.733,
+            "action": "Devadatta apologizes for absence; Krishna touches his shoulder to verify reality, then allows himself to be held.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth embrace, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ఒక్కరోజూ నిన్ను మర్చిపోలేదు. నీ కోసం ఎదురుచూశాను.",
+                "start_frame": 2662,
+                "end_frame": 2800,
+                "start_timecode": "01:28.733",
+                "end_timecode": "01:33.333",
+                "estimated_seconds": 4.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Stone ledge",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Soft lament, hopeful transition.",
+        "shots": [
+          {
+            "id": "E091_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3399,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.300",
+            "duration_frames": 399,
+            "duration_seconds": 13.3,
+            "action": "Ledge Krishna tells of Lakshmi's sacrifice, voice breaks. Devadatta bows head, places wildflower beside diya in memory.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft lament, hopeful transition.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆమె మనల్ని కాపాడింది నాన్నా. కానీ నేనామెను కాపాడలేకపోయాను.",
+                "start_frame": 3065,
+                "end_frame": 3225,
+                "start_timecode": "01:42.167",
+                "end_timecode": "01:47.500",
+                "estimated_seconds": 5.33
+              }
+            ]
+          },
+          {
+            "id": "E091_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3399,
+            "end_frame": 4084,
+            "start_timecode": "01:53.300",
+            "end_timecode": "02:16.133",
+            "duration_frames": 685,
+            "duration_seconds": 22.833,
+            "action": "Devadatta embraces him at last. Shiva turns away to give them privacy; Chinni settles beside their feet.",
+            "camera": "CU son's tears, father supporting, Shiva turns away.",
+            "audio": "Soft lament, hopeful transition.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మ ఇక లేదు నాన్నా...",
+                "start_frame": 3469,
+                "end_frame": 3566,
+                "start_timecode": "01:55.633",
+                "end_timecode": "01:58.867",
+                "estimated_seconds": 3.23
+              },
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నాకు తెలుసు బిడ్డా. ఆమె మనల్ని కాపాడింది.",
+                "start_frame": 3580,
+                "end_frame": 3711,
+                "start_timecode": "01:59.333",
+                "end_timecode": "02:03.700",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఎన్నేళ్ల ప్రశ్నలకు మొదటిసారి సమాధానం దొరికే సమయం వచ్చింది.",
+                "start_frame": 3725,
+                "end_frame": 3896,
+                "start_timecode": "02:04.167",
+                "end_timecode": "02:09.867",
+                "estimated_seconds": 5.7
+              }
+            ]
+          },
+          {
+            "id": "E091_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4084,
+            "end_frame": 4500,
+            "start_timecode": "02:16.133",
+            "end_timecode": "02:30.000",
+            "duration_frames": 416,
+            "duration_seconds": 13.867,
+            "action": "Devadatta tells him sacrifice wasn't his failure and promises full truth, Krishna asks why his thread made everyone call him weak.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft lament, hopeful transition.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నిన్ను కాపాడటానికి నేను చేసిన నిర్ణయాన్ని ఇక దాచను బిడ్డా.",
+                "start_frame": 4152,
+                "end_frame": 4318,
+                "start_timecode": "02:18.400",
+                "end_timecode": "02:23.933",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

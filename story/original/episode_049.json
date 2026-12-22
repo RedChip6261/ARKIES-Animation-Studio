@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 49,
+    "title": "Burned Hands",
+    "title_te": "కాలిన చేతులు",
+    "arc": 5,
+    "arc_title": "The Hidden Flame",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Service room · midnight",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Night wind, pulse, sad veena.",
+        "shots": [
+          {
+            "id": "E049_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 415,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:13.833",
+            "duration_frames": 415,
+            "duration_seconds": 13.833,
+            "action": "Night cell Krishna tries to unwrap bandage, glow intensifies. Chinni whines, he moves diya away and lies down.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night wind, pulse, sad veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంకొంచెం విశ్రాంతి తీసుకుంటే తగ్గుతుందేమో చిన్ని.",
+                "start_frame": 80,
+                "end_frame": 198,
+                "start_timecode": "00:02.667",
+                "end_timecode": "00:06.600",
+                "estimated_seconds": 3.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "049 · కాలిన చేతులు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E049_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 415,
+            "end_frame": 1057,
+            "start_timecode": "00:13.833",
+            "end_timecode": "00:35.233",
+            "duration_frames": 642,
+            "duration_seconds": 21.4,
+            "action": "Krishna sleeps fitfully. The lines on his palms glow through his wrapping. Chinni brings a wet leaf and lays it gently on his fingers.",
+            "camera": "CU fingers, dream of Lakshmi's hands.",
+            "audio": "Night wind, pulse, sad veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అతని శక్తి విషాన్ని తొలగించింది. దాని భారాన్ని అతని శరీరం మోస్తోంది.",
+                "start_frame": 510,
+                "end_frame": 699,
+                "start_timecode": "00:17.000",
+                "end_timecode": "00:23.300",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా... చెయ్యి మండుతోంది.",
+                "start_frame": 713,
+                "end_frame": 801,
+                "start_timecode": "00:23.767",
+                "end_timecode": "00:26.700",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E049_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1057,
+            "end_frame": 1500,
+            "start_timecode": "00:35.233",
+            "end_timecode": "00:50.000",
+            "duration_frames": 443,
+            "duration_seconds": 14.767,
+            "action": "He dozes; cub fetches leaf and lays it nearby without putting herself in fire. Krishna mumbles for grandmother.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night wind, pulse, sad veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "కాపాడిన ప్రాణాల ఆనందం మధ్య అతనికి నొప్పి దాగింది.",
+                "start_frame": 1137,
+                "end_frame": 1283,
+                "start_timecode": "00:37.900",
+                "end_timecode": "00:42.767",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Room doorway",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Knock, cup set down, suspense.",
+        "shots": [
+          {
+            "id": "E049_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1936,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.533",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "Doorway Ila carries water, notices warm glow under door. She knocks softly instead of entering without permission.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Knock, cup set down, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "కృష్ణా, బాగున్నావా? నీకు నీళ్లు తెచ్చాను.",
+                "start_frame": 1586,
+                "end_frame": 1702,
+                "start_timecode": "00:52.867",
+                "end_timecode": "00:56.733",
+                "estimated_seconds": 3.87
+              }
+            ]
+          },
+          {
+            "id": "E049_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1936,
+            "end_frame": 2480,
+            "start_timecode": "01:04.533",
+            "end_timecode": "01:22.667",
+            "duration_frames": 544,
+            "duration_seconds": 18.133,
+            "action": "The leaf dries as Chinni pulls Krishna's blanket back. Ila notices golden light beneath the door and stops outside.",
+            "camera": "Low under-door light, Chinni guards threshold.",
+            "audio": "Knock, cup set down, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "లోపల ఎవరి దీపం వెలుగుతోంది? కృష్ణా?",
+                "start_frame": 2034,
+                "end_frame": 2146,
+                "start_timecode": "01:07.800",
+                "end_timecode": "01:11.533",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "చిన్ని",
+                "text_te": "చిస్! చిస్!",
+                "start_frame": 2160,
+                "end_frame": 2214,
+                "start_timecode": "01:12.000",
+                "end_timecode": "01:13.800",
+                "estimated_seconds": 1.8
+              }
+            ]
+          },
+          {
+            "id": "E049_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2480,
+            "end_frame": 3000,
+            "start_timecode": "01:22.667",
+            "end_timecode": "01:40.000",
+            "duration_frames": 520,
+            "duration_seconds": 17.333,
+            "action": "Krishna wakes and covers palm, calls through door that he needs rest. Ila hears strain, sets water down.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Knock, cup set down, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ధన్యవాదాలు ఇలా. నేను కొంచెం పడుకుంటా.",
+                "start_frame": 2568,
+                "end_frame": 2680,
+                "start_timecode": "01:25.600",
+                "end_timecode": "01:29.333",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "రేపు నీతో మాట్లాడాలి.",
+                "start_frame": 2694,
+                "end_frame": 2763,
+                "start_timecode": "01:29.800",
+                "end_timecode": "01:32.100",
+                "estimated_seconds": 2.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Bedside",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Soft footsteps, mystery motif.",
+        "shots": [
+          {
+            "id": "E049_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3448,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.933",
+            "duration_frames": 448,
+            "duration_seconds": 14.933,
+            "action": "Bedside Krishna drinks water, sees ordinary leaf dry from fictional heat. He unwraps diya to check it is safe while Chinni curls close.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft footsteps, mystery motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక వాళ్లకు కనిపిస్తే? నా మాట ఏం చెప్పాలి?",
+                "start_frame": 3080,
+                "end_frame": 3230,
+                "start_timecode": "01:42.667",
+                "end_timecode": "01:47.667",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E049_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3448,
+            "end_frame": 4103,
+            "start_timecode": "01:54.933",
+            "end_timecode": "02:16.767",
+            "duration_frames": 655,
+            "duration_seconds": 21.833,
+            "action": "Krishna wakes, covers his hands and sees the silhouette vanish. He knows his secrecy is becoming impossible.",
+            "camera": "CU glow reflects in eye, silhouette moving away.",
+            "audio": "Soft footsteps, mystery motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నన్ను ఎవరో చూశారా చిన్ని? ఇక దాచడం కష్టమవుతోంది.",
+                "start_frame": 3530,
+                "end_frame": 3680,
+                "start_timecode": "01:57.667",
+                "end_timecode": "02:02.667",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఇల చూసినది సాధారణ దీపం కాదు. మరుసటి రాత్రి ఆమె ఎదురుచూడబోతోంది.",
+                "start_frame": 3694,
+                "end_frame": 3883,
+                "start_timecode": "02:03.133",
+                "end_timecode": "02:09.433",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E049_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4103,
+            "end_frame": 4500,
+            "start_timecode": "02:16.767",
+            "end_timecode": "02:30.000",
+            "duration_frames": 397,
+            "duration_seconds": 13.233,
+            "action": "Ila stops in corridor, remembers blank mirror, decides to follow next time instead of spying tonight. Cut back to Krishna's light.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft footsteps, mystery motif.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం చూపనిది నా కళ్ళు చూశాయి.",
+                "start_frame": 4181,
+                "end_frame": 4288,
+                "start_timecode": "02:19.367",
+                "end_timecode": "02:22.933",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

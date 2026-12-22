@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 53,
+    "title": "Two Mouthfuls",
+    "title_te": "రెండు గుక్కలు",
+    "arc": 5,
+    "arc_title": "The Hidden Flame",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Academy bench · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, birds, warm flute.",
+        "shots": [
+          {
+            "id": "E053_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 415,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:13.833",
+            "duration_frames": 415,
+            "duration_seconds": 13.833,
+            "action": "Morning Krishna washes remembered cup and fills a second. He carries both carefully toward Shiva under the covered veranda.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, birds, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈసారి గిన్నె మధ్యలో పెట్టి ఆపను. మాట్లాడుదాం.",
+                "start_frame": 77,
+                "end_frame": 208,
+                "start_timecode": "00:02.567",
+                "end_timecode": "00:06.933",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "053 · రెండు గుక్కలు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E053_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 415,
+            "end_frame": 1057,
+            "start_timecode": "00:13.833",
+            "end_timecode": "00:35.233",
+            "duration_frames": 642,
+            "duration_seconds": 21.4,
+            "action": "Krishna retrieves the remembered cup, washes it and fills it with fresh water. He brings a second cup for himself.",
+            "camera": "CU water filling, pan two cups on bench.",
+            "audio": "Water, birds, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆ రోజున నువ్వు పెట్టిన గిన్నె గుర్తుందా? ఇవాళ ఇద్దరికీ నీళ్లు తెచ్చాను.",
+                "start_frame": 500,
+                "end_frame": 708,
+                "start_timecode": "00:16.667",
+                "end_timecode": "00:23.600",
+                "estimated_seconds": 6.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఈసారి గిన్నె ఖాళీగా తిరిగి పోతుంది.",
+                "start_frame": 722,
+                "end_frame": 829,
+                "start_timecode": "00:24.067",
+                "end_timecode": "00:27.633",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E053_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1057,
+            "end_frame": 1500,
+            "start_timecode": "00:35.233",
+            "end_timecode": "00:50.000",
+            "duration_frames": 443,
+            "duration_seconds": 14.767,
+            "action": "Shiva accepts one, waits for Krishna to drink too. They share a small smile as cup empties.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, birds, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఆ రోజు నుంచీ ఇదే మాట కోసం ఎదురుచూశా మామా.",
+                "start_frame": 1132,
+                "end_frame": 1298,
+                "start_timecode": "00:37.733",
+                "end_timecode": "00:43.267",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Bench",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Paper, quiet curious strings.",
+        "shots": [
+          {
+            "id": "E053_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1914,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.800",
+            "duration_frames": 414,
+            "duration_seconds": 13.8,
+            "action": "They spread old ledger rubbing and compare seal mark; Krishna shares father signature and flame evidence, Shiva asks specific questions.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper, quiet curious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "తాత నీకు నాన్న గురించి చెప్పాడా? మనం ఎలా కనుక్కోవాలి?",
+                "start_frame": 1566,
+                "end_frame": 1736,
+                "start_timecode": "00:52.200",
+                "end_timecode": "00:57.867",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E053_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1914,
+            "end_frame": 2509,
+            "start_timecode": "01:03.800",
+            "end_timecode": "01:23.633",
+            "duration_frames": 595,
+            "duration_seconds": 19.833,
+            "action": "They both drink. Krishna explains what he knows of the black thread and Pūrṇa-Nādi; Shiva agrees they should investigate together.",
+            "camera": "OTS rubbing and wrist, Ila watches from distance.",
+            "audio": "Paper, quiet curious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న గురించిన నిజం ఇంకా తెలియదు. తెలుసుకోవడానికి నాకు నీ సహాయం కావాలి.",
+                "start_frame": 1984,
+                "end_frame": 2192,
+                "start_timecode": "01:06.133",
+                "end_timecode": "01:13.067",
+                "estimated_seconds": 6.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు అడిగావు కదా. అదే చాలు.",
+                "start_frame": 2206,
+                "end_frame": 2318,
+                "start_timecode": "01:13.533",
+                "end_timecode": "01:17.267",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E053_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2509,
+            "end_frame": 3000,
+            "start_timecode": "01:23.633",
+            "end_timecode": "01:40.000",
+            "duration_frames": 491,
+            "duration_seconds": 16.367,
+            "action": "Krishna admits missing page; Shiva volunteers help with evidence, sets no pressure on his friend to win.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper, quiet curious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "పేజీ ఎవరో తీసుకున్నారు. నాకు తోడు ఉంటే వెతుకుతా.",
+                "start_frame": 2573,
+                "end_frame": 2723,
+                "start_timecode": "01:25.767",
+                "end_timecode": "01:30.767",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇక ఎక్కడికైనా కలిసి రావచ్చు.",
+                "start_frame": 2737,
+                "end_frame": 2828,
+                "start_timecode": "01:31.233",
+                "end_timecode": "01:34.267",
+                "estimated_seconds": 3.03
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Pondside training · dusk",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Night air, clay hum.",
+        "shots": [
+          {
+            "id": "E053_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3403,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.433",
+            "duration_frames": 403,
+            "duration_seconds": 13.433,
+            "action": "Garden dusk; they put practice equipment aside, show each other respective magic under cover. Shiva points out diya not lit.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night air, clay hum.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీలో రవ్వ ఉంది. దీపంలో ఎందుకు లేదు?",
+                "start_frame": 3073,
+                "end_frame": 3204,
+                "start_timecode": "01:42.433",
+                "end_timecode": "01:46.800",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E053_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3403,
+            "end_frame": 4068,
+            "start_timecode": "01:53.433",
+            "end_timecode": "02:15.600",
+            "duration_frames": 665,
+            "duration_seconds": 22.167,
+            "action": "They plan to practice together, not against each other. Shiva points to the wrapped lamp beside Krishna.",
+            "camera": "CU wrapped wick, steady palms.",
+            "audio": "Night air, clay hum.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మరి ఆ దీపం ఎందుకు ఇంకా వెలగలేదు?",
+                "start_frame": 3480,
+                "end_frame": 3607,
+                "start_timecode": "01:56.000",
+                "end_timecode": "02:00.233",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు కూడా అదే ప్రశ్న మామా.",
+                "start_frame": 3621,
+                "end_frame": 3728,
+                "start_timecode": "02:00.700",
+                "end_timecode": "02:04.267",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "విరిగిన నమ్మకం మొదటిసారి మళ్లీ కలిసింది.",
+                "start_frame": 3742,
+                "end_frame": 3860,
+                "start_timecode": "02:04.733",
+                "end_timecode": "02:08.667",
+                "estimated_seconds": 3.93
+              }
+            ]
+          },
+          {
+            "id": "E053_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4068,
+            "end_frame": 4500,
+            "start_timecode": "02:15.600",
+            "end_timecode": "02:30.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Krishna tries gently, no result. Shiva suggests rest, Chinni cuddles near injured palm. Cut to waiting diya.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night air, clay hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "రేపు ప్రయత్నించడం కాదు. ఈ దీపం ఏం కోరుతోందో తెలుసుకోవాలి.",
+                "start_frame": 4139,
+                "end_frame": 4309,
+                "start_timecode": "02:17.967",
+                "end_timecode": "02:23.633",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

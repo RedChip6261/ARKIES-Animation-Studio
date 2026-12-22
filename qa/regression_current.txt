@@ -1,0 +1,13 @@
+test_single_frame_tail (test_pipeline.Encode.test_single_frame_tail) ... ok
+test_bad_inputs (test_pipeline.Timeline.test_bad_inputs) ... ok
+test_cache_integrity (test_pipeline.Timeline.test_cache_integrity) ... ok
+test_full_clock (test_pipeline.Timeline.test_full_clock) ... ok
+test_missing_content (test_pipeline.Timeline.test_missing_content) ... ok
+test_motion_review (test_pipeline.Timeline.test_motion_review) ... ok
+test_odd_range (test_pipeline.Timeline.test_odd_range) ... ok
+test_qa_indices (test_pipeline.Timeline.test_qa_indices) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.641s
+
+OK

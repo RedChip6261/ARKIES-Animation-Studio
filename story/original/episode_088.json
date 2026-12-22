@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 88,
+    "title": "The Fall of the Sky",
+    "title_te": "కూలిన నగరం",
+    "arc": 9,
+    "arc_title": "The Sahasrāra Gate",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Akashanagari central tower · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Cracked bell, sound drop, rumble.",
+        "shots": [
+          {
+            "id": "E088_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 487,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.233",
+            "duration_frames": 487,
+            "duration_seconds": 16.233,
+            "action": "Sky city tower trembling, families trapped on stair landing. Tata grips cracked bell, Krishna signals evacuation; Tata chooses to ring once.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cracked bell, sound drop, rumble.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "కృష్ణా, గంట మోగగానే వాళ్లని దాటించు. ఒక్క క్షణమే ఉంటుంది.",
+                "start_frame": 85,
+                "end_frame": 259,
+                "start_timecode": "00:02.833",
+                "end_timecode": "00:08.633",
+                "estimated_seconds": 5.8
+              }
+            ],
+            "onscreen_title": {
+              "text": "088 · కూలిన నగరం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E088_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 487,
+            "end_frame": 1096,
+            "start_timecode": "00:16.233",
+            "end_timecode": "00:36.533",
+            "duration_frames": 609,
+            "duration_seconds": 20.3,
+            "action": "Tata rings his bell to buy one heartbeat for people crossing the failing stairs. He falls when the supporting stone gives way; the bell remains in his grip.",
+            "camera": "WS collapsing support, freeze-like fantasy heartbeat effect.",
+            "audio": "Cracked bell, sound drop, rumble.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా! నా చెయ్యి పట్టుకోండి!",
+                "start_frame": 587,
+                "end_frame": 679,
+                "start_timecode": "00:19.567",
+                "end_timecode": "00:22.633",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నా గురించి ఆలోచించకు. ఆ పిల్లల్ని దింపండి.",
+                "start_frame": 693,
+                "end_frame": 824,
+                "start_timecode": "00:23.100",
+                "end_timecode": "00:27.467",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E088_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1096,
+            "end_frame": 1500,
+            "start_timecode": "00:36.533",
+            "end_timecode": "00:50.000",
+            "duration_frames": 404,
+            "duration_seconds": 13.467,
+            "action": "Families cross in borrowed moment; Tata stumbles as quake resumes. Krishna catches him, keeps lamp safe.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cracked bell, sound drop, rumble.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా, నా భుజంపై చెయ్యి పెట్టండి!",
+                "start_frame": 1175,
+                "end_frame": 1287,
+                "start_timecode": "00:39.167",
+                "end_timecode": "00:42.900",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Evacuation ledge",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Stone rumble, breath, anxious strings.",
+        "shots": [
+          {
+            "id": "E088_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1994,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.467",
+            "duration_frames": 494,
+            "duration_seconds": 16.467,
+            "action": "Evacuation ledge Shiva braces Mountain Heart as Ila guides people down bridge. Krishna carries wounded Tata, one foot slips but Shiva extends shield.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone rumble, breath, anxious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, నా కవచం వైపు రా! ఇంకో అడుగు మాత్రమే!",
+                "start_frame": 1586,
+                "end_frame": 1760,
+                "start_timecode": "00:52.867",
+                "end_timecode": "00:58.667",
+                "estimated_seconds": 5.8
+              }
+            ]
+          },
+          {
+            "id": "E088_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1994,
+            "end_frame": 2566,
+            "start_timecode": "01:06.467",
+            "end_timecode": "01:25.533",
+            "duration_frames": 572,
+            "duration_seconds": 19.067,
+            "action": "Krishna carries the gravely wounded Tata on his back. Shiva uses Mountain Heart to keep the final evacuation bridge level while Ila guides the survivors.",
+            "camera": "Tracking across tilted bridge; focus on grip and careful footing.",
+            "audio": "Stone rumble, breath, anxious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇంకో క్షణం మామా! ఇప్పుడే దిగు!",
+                "start_frame": 2091,
+                "end_frame": 2203,
+                "start_timecode": "01:09.700",
+                "end_timecode": "01:13.433",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అందరూ నేలవైపు దారి చూడండి!",
+                "start_frame": 2217,
+                "end_frame": 2305,
+                "start_timecode": "01:13.900",
+                "end_timecode": "01:16.833",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E088_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2566,
+            "end_frame": 3000,
+            "start_timecode": "01:25.533",
+            "end_timecode": "01:40.000",
+            "duration_frames": 434,
+            "duration_seconds": 14.467,
+            "action": "Last people land safely, allies retrieve lamp and support Tata while Krishna catches breath. City pillars break behind them.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone rumble, breath, anxious strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందరూ వచ్చారా? ఎవరు అక్కడ మిగలలేదు కదా?",
+                "start_frame": 2648,
+                "end_frame": 2779,
+                "start_timecode": "01:28.267",
+                "end_timecode": "01:32.633",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Ground below · dusk",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind fades, mysterious low voice.",
+        "shots": [
+          {
+            "id": "E088_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3395,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.167",
+            "duration_frames": 395,
+            "duration_seconds": 13.167,
+            "action": "Ground refuge, survivors hold each other, Krishna watches cloud city disappear. Tata opens eyes, reassuring him despite wound.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind fades, mysterious low voice.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ ప్రయత్నం వృథా కాలేదు. వాళ్లు బతికారు.",
+                "start_frame": 3071,
+                "end_frame": 3202,
+                "start_timecode": "01:42.367",
+                "end_timecode": "01:46.733",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E088_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3395,
+            "end_frame": 4101,
+            "start_timecode": "01:53.167",
+            "end_timecode": "02:16.700",
+            "duration_frames": 706,
+            "duration_seconds": 23.533,
+            "action": "The last group watches Akashanagari slide beneath the clouds. Tata survives but cannot stand; Krishna holds the diya close.",
+            "camera": "Wide fallen city and people, CU diya flame turns toward ground.",
+            "audio": "Wind fades, mysterious low voice.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మనం మళ్లీ ఓడిపోయామా?",
+                "start_frame": 3473,
+                "end_frame": 3542,
+                "start_timecode": "01:55.767",
+                "end_timecode": "01:58.067",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నగరం పోయింది. కానీ మనుషులు బతికారు. అదే నీ ఆశ.",
+                "start_frame": 3556,
+                "end_frame": 3730,
+                "start_timecode": "01:58.533",
+                "end_timecode": "02:04.333",
+                "estimated_seconds": 5.8
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "కూలిన నగరం కింద ఇంకో స్వరం కృష్ణని పిలిచింది.",
+                "start_frame": 3744,
+                "end_frame": 3890,
+                "start_timecode": "02:04.800",
+                "end_timecode": "02:09.667",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E088_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4101,
+            "end_frame": 4500,
+            "start_timecode": "02:16.700",
+            "end_timecode": "02:30.000",
+            "duration_frames": 399,
+            "duration_seconds": 13.3,
+            "action": "Krishna places diya near shrine; flame bends downward, whisper almost audible. He presses ear closer, Chinni alert.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind fades, mysterious low voice.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా... నేల కింద ఎవరో పిలుస్తున్నట్టు ఉంది!",
+                "start_frame": 4171,
+                "end_frame": 4310,
+                "start_timecode": "02:19.033",
+                "end_timecode": "02:23.667",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

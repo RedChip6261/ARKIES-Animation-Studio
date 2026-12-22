@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 70,
+    "title": "Ila Joins",
+    "title_te": "ఇల నిర్ణయం",
+    "arc": 7,
+    "arc_title": "The Wandering Realms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Southern road · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Breeze, paper, warm flute.",
+        "shots": [
+          {
+            "id": "E070_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 390,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:13.000",
+            "duration_frames": 390,
+            "duration_seconds": 13.0,
+            "action": "Road Ila arrives dusty, greets Chinni and Tata, shows evidence gathered from academy; Krishna asks why she left safety.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Breeze, paper, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ఇంత దూరం ఒంటరిగా వచ్చావా ఇలా?",
+                "start_frame": 71,
+                "end_frame": 198,
+                "start_timecode": "00:02.367",
+                "end_timecode": "00:06.600",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "070 · ఇల నిర్ణయం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E070_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 390,
+            "end_frame": 1048,
+            "start_timecode": "00:13.000",
+            "end_timecode": "00:34.933",
+            "duration_frames": 658,
+            "duration_seconds": 21.933,
+            "action": "Ila arrives with a travel bag and her silver mirror. She says she left the academy after the attack's news and brought evidence of the circle mark.",
+            "camera": "MS evidence circle, mirror in bag.",
+            "audio": "Breeze, paper, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నా గురువు రేపటి దారులు చూపించారు. కానీ నీ దారి మాత్రం నా అద్దంలో లేదు.",
+                "start_frame": 473,
+                "end_frame": 720,
+                "start_timecode": "00:15.767",
+                "end_timecode": "00:24.000",
+                "estimated_seconds": 8.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందుకే నువ్వు మాతో వస్తున్నావా?",
+                "start_frame": 734,
+                "end_frame": 822,
+                "start_timecode": "00:24.467",
+                "end_timecode": "00:27.400",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E070_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1048,
+            "end_frame": 1500,
+            "start_timecode": "00:34.933",
+            "end_timecode": "00:50.000",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "She says she sought support then decided she'd travel with them. Krishna worries about risk, Ila asserts her choice.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Breeze, paper, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నా దారి నేనే ఎంచుకోవాలనుకుంటున్నా కృష్ణా. నాతో మాట్లాడి నిర్ణయం తీసుకో.",
+                "start_frame": 1119,
+                "end_frame": 1308,
+                "start_timecode": "00:37.300",
+                "end_timecode": "00:43.600",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Road camp",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Campfire, tender strings.",
+        "shots": [
+          {
+            "id": "E070_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1958,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.267",
+            "duration_frames": 458,
+            "duration_seconds": 15.267,
+            "action": "Camp they share meal; Ila observes Tata's bell and Krishna's bare wrist, learns village fell and Lakshmi lost. She listens quietly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Campfire, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మీ ఊరి వార్త విన్నాను. అమ్మమ్మ గురించి చాలా బాధగా ఉంది.",
+                "start_frame": 1573,
+                "end_frame": 1762,
+                "start_timecode": "00:52.433",
+                "end_timecode": "00:58.733",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E070_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1958,
+            "end_frame": 2545,
+            "start_timecode": "01:05.267",
+            "end_timecode": "01:24.833",
+            "duration_frames": 587,
+            "duration_seconds": 19.567,
+            "action": "Ila admits she wants to make her own choices rather than follow visions. Shiva offers her a place by the fire.",
+            "camera": "Two-shot with Krishna nodding quietly.",
+            "audio": "Campfire, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "కనిపించని భవిష్యత్తుని భయపడటం మానేశాను.",
+                "start_frame": 2037,
+                "end_frame": 2160,
+                "start_timecode": "01:07.900",
+                "end_timecode": "01:12.000",
+                "estimated_seconds": 4.1
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అయితే మన నలుగురం... చిన్ని కూడా కలిపితే ఐదుగురం!",
+                "start_frame": 2174,
+                "end_frame": 2333,
+                "start_timecode": "01:12.467",
+                "end_timecode": "01:17.767",
+                "estimated_seconds": 5.3
+              }
+            ]
+          },
+          {
+            "id": "E070_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2545,
+            "end_frame": 3000,
+            "start_timecode": "01:24.833",
+            "end_timecode": "01:40.000",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Shiva offers a cup, Ila sits beside them rather than ask more. Krishna shows map to include her in decisions.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Campfire, tender strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన దారులు ఇప్పుడు ఒక్కటే. నువ్వు కూడా మన బృందంలో భాగం.",
+                "start_frame": 2617,
+                "end_frame": 2806,
+                "start_timecode": "01:27.233",
+                "end_timecode": "01:33.533",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Road",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Horse hooves, suspense.",
+        "shots": [
+          {
+            "id": "E070_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3444,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.800",
+            "duration_frames": 444,
+            "duration_seconds": 14.8,
+            "action": "Road Ila scans upcoming patrol sigil, closes mirror and checks physical tracks instead; group stops together.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Horse hooves, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆ దారిలో కొత్త అడుగులు ఉన్నాయి. ఎవరైనా ముందే వెళ్లారు.",
+                "start_frame": 3074,
+                "end_frame": 3244,
+                "start_timecode": "01:42.467",
+                "end_timecode": "01:48.133",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E070_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3444,
+            "end_frame": 4095,
+            "start_timecode": "01:54.800",
+            "end_timecode": "02:16.500",
+            "duration_frames": 651,
+            "duration_seconds": 21.7,
+            "action": "Krishna shares the map. Ila notices a familiar patrol sigil ahead and warns the party.",
+            "camera": "Long lens shadow approaching, Karthik silhouette.",
+            "audio": "Horse hooves, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మనం నిజం దాచుకోకుండా కలిసి ప్రయాణిద్దాం.",
+                "start_frame": 3524,
+                "end_frame": 3631,
+                "start_timecode": "01:57.467",
+                "end_timecode": "02:01.033",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ముందున్న నీడ సాధారణ ప్రయాణికుడిది కాదు.",
+                "start_frame": 3645,
+                "end_frame": 3757,
+                "start_timecode": "02:01.500",
+                "end_timecode": "02:05.233",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మరొక అడుగు వారి బృందాన్ని బలపరిచింది.",
+                "start_frame": 3771,
+                "end_frame": 3878,
+                "start_timecode": "02:05.700",
+                "end_timecode": "02:09.267",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E070_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4095,
+            "end_frame": 4500,
+            "start_timecode": "02:16.500",
+            "end_timecode": "02:30.000",
+            "duration_frames": 405,
+            "duration_seconds": 13.5,
+            "action": "Karthik rides into view; Shiva recognizes his royal clothes before he dismounts. Krishna braces for challenge.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Horse hooves, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "కార్తీక్? ఇతను మన వెనక ఎందుకు వచ్చాడు?",
+                "start_frame": 4169,
+                "end_frame": 4300,
+                "start_timecode": "02:18.967",
+                "end_timecode": "02:23.333",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

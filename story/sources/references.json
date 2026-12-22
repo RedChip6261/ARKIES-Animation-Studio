@@ -1,0 +1,31 @@
+{
+  "policy": "The current production brief and the approved Three.js kit direct the visual design. The production screenplay governs episode text and timings. The character bible and Nirbala repair brief clarify staging and costume. Legacy sheets are retained as story references. See conflicts.json before implementing disputed details.",
+  "sources": [
+    {
+      "name": "అదృశ్య అగ్ని (Adrishya Agni) Cast & Character Sheets.md",
+      "sha256": "a61533cef3bd9d635774af9f61ae0e14531f31a35898cd2fa915d710330ad611",
+      "role": "cast.md, named profiles and initial realms"
+    },
+    {
+      "name": "అదృశ్య అగ్ని (Adrishya Agni) World & Places Sheets.md",
+      "sha256": "45be799a3f3a55c620941638fe016f8fd216c23067fc85c22d36b3ae3ca21e47",
+      "role": "world.md, cultivation rules and location designs"
+    },
+    {
+      "name": "Adrishya_Character_Bible.pdf",
+      "sha256": "455fcf661adfad50fd9e2ad8ed2031bc32c733ec74a2daf8a3e9b30204490d2d",
+      "role": "Design references and provisional measurements on pages 1, 2, 3, 5 and 7. Original PDF remains in the saved files."
+    },
+    {
+      "name": "Nirbala_Repair_Kit.zip",
+      "sha256": "79d9faf991a4f4ac644d97b78c848d4ae6a4d01ac5d817ef4eec65923fc1d514",
+      "role": "Nirbala_Gemini_Repair.txt and Nirbala_E001.json, supplementary blocking and identity checks"
+    }
+  ],
+  "files": {
+    "Nirbala_E001.json": "731e1dd8954701bea49feed8ec2b435654e8fb82a8c071dbca53104ecacfcce8",
+    "Nirbala_Gemini_Repair.txt": "c6709e1f6e1e4b55a63923db581dc4f7af66b929addd954b77443203abf850e6",
+    "cast.md": "a61533cef3bd9d635774af9f61ae0e14531f31a35898cd2fa915d710330ad611",
+    "world.md": "45be799a3f3a55c620941638fe016f8fd216c23067fc85c22d36b3ae3ca21e47"
+  }
+}

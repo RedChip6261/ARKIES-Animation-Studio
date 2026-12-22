@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 22,
+    "title": "Seven Nadis",
+    "title_te": "ఏడు నాడులు",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Temple altar · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Ash swipe, seven soft chimes, ember.",
+        "shots": [
+          {
+            "id": "E022_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 455,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.167",
+            "duration_frames": 455,
+            "duration_seconds": 15.167,
+            "action": "Temple floor: Krishna traces six glowing lines on ash drawing; Tata wipes the seventh position blank deliberately.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Ash swipe, seven soft chimes, ember.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆరు సాధించా తాతా. ఏడో నాడి కోసం ఎన్ని రాత్రులు రావాలి?",
+                "start_frame": 72,
+                "end_frame": 261,
+                "start_timecode": "00:02.400",
+                "end_timecode": "00:08.700",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "022 · ఏడు నాడులు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E022_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 455,
+            "end_frame": 1034,
+            "start_timecode": "00:15.167",
+            "end_timecode": "00:34.467",
+            "duration_frames": 579,
+            "duration_seconds": 19.3,
+            "action": "Six golden lines already mark Krishna's arm during a lesson. Tata asks him to release his grip rather than force another line.",
+            "camera": "OTS diagram and open hand; push in as grip releases.",
+            "audio": "Ash swipe, seven soft chimes, ember.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆరు గీతలు వచ్చాయి. ఏడోది ఎక్కడ తాతా?",
+                "start_frame": 538,
+                "end_frame": 669,
+                "start_timecode": "00:17.933",
+                "end_timecode": "00:22.300",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "పిడికిలి సడలించు. సంపాదించాలన్న ఆత్రం వదులు.",
+                "start_frame": 683,
+                "end_frame": 810,
+                "start_timecode": "00:22.767",
+                "end_timecode": "00:27.000",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E022_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1034,
+            "end_frame": 1500,
+            "start_timecode": "00:34.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 466,
+            "duration_seconds": 15.533,
+            "action": "Krishna stops forcing flame into his arm and remembers rescuing Chinni. Seventh glow spreads softly through the palm.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Ash swipe, seven soft chimes, ember.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇలా వదిలితేనే తెరుచుకుందా?",
+                "start_frame": 1107,
+                "end_frame": 1182,
+                "start_timecode": "00:36.900",
+                "end_timecode": "00:39.400",
+                "estimated_seconds": 2.5
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "బలం బలవంతంగా రావడం కాదు నాయనా.",
+                "start_frame": 1196,
+                "end_frame": 1303,
+                "start_timecode": "00:39.867",
+                "end_timecode": "00:43.433",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Altar",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Temple ambience, stone tap, steady tanpura.",
+        "shots": [
+          {
+            "id": "E022_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1907,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.567",
+            "duration_frames": 407,
+            "duration_seconds": 13.567,
+            "action": "Macro seven lines link then retreat beneath the thread; Tata observes the seal keeping the outward signal invisible.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Temple ambience, stone tap, steady tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నాడుల్ని చూసావు. ఇప్పుడు మూల స్థాయి నిజంగా నీలో మేల్కొంది.",
+                "start_frame": 1564,
+                "end_frame": 1734,
+                "start_timecode": "00:52.133",
+                "end_timecode": "00:57.800",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E022_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1907,
+            "end_frame": 2491,
+            "start_timecode": "01:03.567",
+            "end_timecode": "01:23.033",
+            "duration_frames": 584,
+            "duration_seconds": 19.467,
+            "action": "Krishna opens his palm. A seventh line appears, links the others and disappears beneath the thread.",
+            "camera": "CU palm then the cold test token Tata sets nearby.",
+            "audio": "Temple ambience, stone tap, steady tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఏడో నాడి! ఇప్పుడు నా స్థాయి ఏమిటి?",
+                "start_frame": 1975,
+                "end_frame": 2106,
+                "start_timecode": "01:05.833",
+                "end_timecode": "01:10.200",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ మూల స్థాయి మేల్కొంది. బయటివాళ్ల రాళ్లకు మాత్రం నువ్వింకా శూన్యమే.",
+                "start_frame": 2120,
+                "end_frame": 2309,
+                "start_timecode": "01:10.667",
+                "end_timecode": "01:16.967",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E022_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2491,
+            "end_frame": 3000,
+            "start_timecode": "01:23.033",
+            "end_timecode": "01:40.000",
+            "duration_frames": 509,
+            "duration_seconds": 16.967,
+            "action": "Krishna touches token carefully; no visible glow. He is disappointed but Tata points back to the internal lines.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Temple ambience, stone tap, steady tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇప్పటికీ రాయి నాకు స్పందించదా?",
+                "start_frame": 2555,
+                "end_frame": 2643,
+                "start_timecode": "01:25.167",
+                "end_timecode": "01:28.100",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "బయట పరీక్షలు నిన్ను కొలవలేవు. నీ పనులే నిన్ను కొలుస్తాయి.",
+                "start_frame": 2657,
+                "end_frame": 2827,
+                "start_timecode": "01:28.567",
+                "end_timecode": "01:34.233",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Temple exit · dawn",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Rooster, festival drum distant; transition.",
+        "shots": [
+          {
+            "id": "E022_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3357,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.900",
+            "duration_frames": 357,
+            "duration_seconds": 11.9,
+            "action": "WS dawn village beyond roots; Krishna pulls sleeve down and tests ordinary stance. Chinni climbs his shoulder.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rooster, festival drum distant; transition.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ శక్తిని ఎప్పుడు ఉపయోగించాలో నేనే గుర్తించాలి కదా?",
+                "start_frame": 3057,
+                "end_frame": 3203,
+                "start_timecode": "01:41.900",
+                "end_timecode": "01:46.767",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E022_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3357,
+            "end_frame": 3991,
+            "start_timecode": "01:51.900",
+            "end_timecode": "02:13.033",
+            "duration_frames": 634,
+            "duration_seconds": 21.133,
+            "action": "Krishna looks toward the village and hides the mark beneath his sleeve. The diya remains unlit.",
+            "camera": "Backlight exit; insert diya remains cold.",
+            "audio": "Rooster, festival drum distant; transition.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "బలం వచ్చింది. కానీ దీన్ని ఎందుకు దాచాలి?",
+                "start_frame": 3417,
+                "end_frame": 3548,
+                "start_timecode": "01:53.900",
+                "end_timecode": "01:58.267",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "దాచడం ఎప్పటికీ కాదు. సరైన రోజు వరకే.",
+                "start_frame": 3562,
+                "end_frame": 3693,
+                "start_timecode": "01:58.733",
+                "end_timecode": "02:03.100",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఎవరికీ తెలియకుండా కృష్ణ మూల సాధకుడయ్యాడు.",
+                "start_frame": 3707,
+                "end_frame": 3830,
+                "start_timecode": "02:03.567",
+                "end_timecode": "02:07.667",
+                "estimated_seconds": 4.1
+              }
+            ]
+          },
+          {
+            "id": "E022_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3991,
+            "end_frame": 4500,
+            "start_timecode": "02:13.033",
+            "end_timecode": "02:30.000",
+            "duration_frames": 509,
+            "duration_seconds": 16.967,
+            "action": "Tata warns him to be careful during the upcoming village festival, where gifted cultivators gather. Krishna heads home as banners rise.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rooster, festival drum distant; transition.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "అగ్ని ఉత్సవంలో నిన్ను నీవు మర్చిపోకు.",
+                "start_frame": 4050,
+                "end_frame": 4157,
+                "start_timecode": "02:15.000",
+                "end_timecode": "02:18.567",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మూల సాధకుడి రహస్యాన్ని పరీక్షించడానికి ఊరంతా సిద్ధమవుతోంది.",
+                "start_frame": 4171,
+                "end_frame": 4342,
+                "start_timecode": "02:19.033",
+                "end_timecode": "02:24.733",
+                "estimated_seconds": 5.7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,17 @@
+ARKIES launcher · Python loopback and queue regression
+Python 3.12.16
+Linux x86_64
+Scope: local HTTP and process control with a temporary Python test worker. No production rendering or GUI in this suite.
+Command: python3 -B -W error::ResourceWarning tests/test_launcher.py
+
+test_cancel_waiting_and_running_then_retry (__main__.Loopback.test_cancel_waiting_and_running_then_retry) ... ok
+test_failure_continues_batch_and_reports (__main__.Loopback.test_failure_continues_batch_and_reports) ... ok
+test_loopback_and_request_boundaries (__main__.Loopback.test_loopback_and_request_boundaries) ... ok
+test_reject_stale_and_damaged_outputs (__main__.Loopback.test_reject_stale_and_damaged_outputs) ... ok
+test_allowed_ranges_and_ui_snapshot (__main__.Validation.test_allowed_ranges_and_ui_snapshot) ... ok
+test_job_validation (__main__.Validation.test_job_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.643s
+
+OK

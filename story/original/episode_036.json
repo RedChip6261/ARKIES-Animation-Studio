@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 36,
+    "title": "Tata's Push",
+    "title_te": "తాత ఇచ్చిన దారి",
+    "arc": 4,
+    "arc_title": "The Academy Of Gurus",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Right arm remains protected in sling during recovery; use uninjured left arm for lifting. Do not reset the injury between scenes. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Marri Mandapam · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Paper, lamp, faint reveal chord.",
+        "shots": [
+          {
+            "id": "E036_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 473,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.767",
+            "duration_frames": 473,
+            "duration_seconds": 15.767,
+            "action": "Temple night: Krishna places rejection scroll before Tata, sits silently. Tata reads it, reaches for dusty ledger rubbing.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper, lamp, faint reveal chord.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వాళ్ల అడ్డగీతే నా అర్హత అంటున్నారు తాతా.",
+                "start_frame": 55,
+                "end_frame": 182,
+                "start_timecode": "00:01.833",
+                "end_timecode": "00:06.067",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఎవరైనా రాసిన గీత నీ దారిని నిర్ణయించదు.",
+                "start_frame": 196,
+                "end_frame": 323,
+                "start_timecode": "00:06.533",
+                "end_timecode": "00:10.767",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "036 · తాత ఇచ్చిన దారి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E036_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 473,
+            "end_frame": 1022,
+            "start_timecode": "00:15.767",
+            "end_timecode": "00:34.067",
+            "duration_frames": 549,
+            "duration_seconds": 18.3,
+            "action": "Krishna tells Tata about his rejection. Tata retrieves a dusty water ledger rubbing, signed by someone Krishna does not recognize.",
+            "camera": "CU old signature rubbing and symbol.",
+            "audio": "Paper, lamp, faint reveal chord.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు గురుపీఠం తలుపు తెరవలేదు తాతా.",
+                "start_frame": 532,
+                "end_frame": 639,
+                "start_timecode": "00:17.733",
+                "end_timecode": "00:21.300",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ నాన్న సంతకం ఎక్కడుందో తెలుసా? అక్కడి నీళ్ల లెక్కల చివరి పేజీలో.",
+                "start_frame": 653,
+                "end_frame": 861,
+                "start_timecode": "00:21.767",
+                "end_timecode": "00:28.700",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E036_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1022,
+            "end_frame": 1500,
+            "start_timecode": "00:34.067",
+            "end_timecode": "00:50.000",
+            "duration_frames": 478,
+            "duration_seconds": 15.933,
+            "action": "Tata turns rubbing to the light and tells Krishna to look for a water ledger inside the academy. Krishna memorizes symbol.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper, lamp, faint reveal chord.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది మా ఇంట్లో ఉన్న గుర్తులా ఉంది!",
+                "start_frame": 1079,
+                "end_frame": 1206,
+                "start_timecode": "00:35.967",
+                "end_timecode": "00:40.200",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "మీ నాన్నకి సంబంధించిన దారి అక్కడే ఉంది.",
+                "start_frame": 1220,
+                "end_frame": 1347,
+                "start_timecode": "00:40.667",
+                "end_timecode": "00:44.900",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Altar",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Night air, low veena.",
+        "shots": [
+          {
+            "id": "E036_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1959,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.300",
+            "duration_frames": 459,
+            "duration_seconds": 15.3,
+            "action": "Krishna asks why Tata never spoke of father; Tata carefully keeps what he knows separate from guesses.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night air, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆయన గురించి మీకు ఎంత తెలుసు తాతా? దయచేసి చెప్పండి.",
+                "start_frame": 1578,
+                "end_frame": 1748,
+                "start_timecode": "00:52.600",
+                "end_timecode": "00:58.267",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E036_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1959,
+            "end_frame": 2520,
+            "start_timecode": "01:05.300",
+            "end_timecode": "01:24.000",
+            "duration_frames": 561,
+            "duration_seconds": 18.7,
+            "action": "Krishna recognizes a symbol matching an old object at home. Tata suggests entering as a water carrier, not pretending to be qualified.",
+            "camera": "Two-shot, slow push into serious face.",
+            "audio": "Night air, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న అక్కడ చదివాడా?",
+                "start_frame": 2050,
+                "end_frame": 2120,
+                "start_timecode": "01:08.333",
+                "end_timecode": "01:10.667",
+                "estimated_seconds": 2.33
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఆ ప్రశ్నకి సమాధానం కనుక్కోవాలంటే నువ్వు వెళ్లాలి.",
+                "start_frame": 2134,
+                "end_frame": 2273,
+                "start_timecode": "01:11.133",
+                "end_timecode": "01:15.767",
+                "estimated_seconds": 4.63
+              }
+            ]
+          },
+          {
+            "id": "E036_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2520,
+            "end_frame": 3000,
+            "start_timecode": "01:24.000",
+            "end_timecode": "01:40.000",
+            "duration_frames": 480,
+            "duration_seconds": 16.0,
+            "action": "Tata says only that a trace remains at academy, not where Devadatta is now. He offers the service route as honest work.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night air, low veena.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "విద్యార్థిగా కాదు, పని చేసే మనిషిగా వెళ్లినా పాఠం వినగలవు.",
+                "start_frame": 2604,
+                "end_frame": 2774,
+                "start_timecode": "01:26.800",
+                "end_timecode": "01:32.467",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Temple steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth tied, bell resonance, travel motif.",
+        "shots": [
+          {
+            "id": "E036_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3428,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.267",
+            "duration_frames": 428,
+            "duration_seconds": 14.267,
+            "action": "Altar: Tata wraps ancient diya in cloth; Krishna folds rejection beside rubbing and checks travel bag.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth tied, bell resonance, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను శివతోనే వెళ్తాను. నా పని నేనే చేసుకుంటాను.",
+                "start_frame": 3075,
+                "end_frame": 3225,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:47.500",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E036_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3428,
+            "end_frame": 4065,
+            "start_timecode": "01:54.267",
+            "end_timecode": "02:15.500",
+            "duration_frames": 637,
+            "duration_seconds": 21.233,
+            "action": "Tata hands him the unlit diya, wrapped securely in cloth. Krishna bows and chooses to go.",
+            "camera": "Insert lamp handoff, bow at temple steps.",
+            "audio": "Cloth tied, bell resonance, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శిష్యుడిగా తలుపు మూసితే కుండ పట్టుకుని వెళ్తాను.",
+                "start_frame": 3510,
+                "end_frame": 3639,
+                "start_timecode": "01:57.000",
+                "end_timecode": "02:01.300",
+                "estimated_seconds": 4.3
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ దీపాన్ని ఎప్పుడూ నీతో ఉంచుకో. దాని పని ఇంకా మొదలుకాలేదు.",
+                "start_frame": 3653,
+                "end_frame": 3842,
+                "start_timecode": "02:01.767",
+                "end_timecode": "02:08.067",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E036_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4065,
+            "end_frame": 4500,
+            "start_timecode": "02:15.500",
+            "end_timecode": "02:30.000",
+            "duration_frames": 435,
+            "duration_seconds": 14.5,
+            "action": "Tata places hand on shoulder, instructs him not to unwrap diya carelessly. Krishna leaves toward morning with Chinni.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth tied, bell resonance, travel motif.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీ మంటని కాదు, నీ నిర్ణయాన్ని కాపాడుకో నాయనా.",
+                "start_frame": 4142,
+                "end_frame": 4292,
+                "start_timecode": "02:18.067",
+                "end_timecode": "02:23.067",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

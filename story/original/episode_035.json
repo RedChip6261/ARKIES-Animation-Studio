@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 35,
+    "title": "Under the Tamarind",
+    "title_te": "చింతచెట్టు కింద",
+    "arc": 4,
+    "arc_title": "The Academy Of Gurus",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Right arm remains protected in sling during recovery; use uninjured left arm for lifting. Do not reset the injury between scenes. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village tamarind tree · sunset",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Leaves, bag thud, soft strings.",
+        "shots": [
+          {
+            "id": "E035_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 510,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.000",
+            "duration_frames": 510,
+            "duration_seconds": 17.0,
+            "action": "Wide tamarind tree; Shiva tosses his packed bow bag down, watches travelers depart. Krishna picks up scroll from ground.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Leaves, bag thud, soft strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "పీఠం గుమ్మం మూసుకుందనే మన దారులు విడిపోవాల్సిన పనిలేదు.",
+                "start_frame": 65,
+                "end_frame": 215,
+                "start_timecode": "00:02.167",
+                "end_timecode": "00:07.167",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నాకు ఒక్కడికే ఆ స్థలం వద్దు.",
+                "start_frame": 229,
+                "end_frame": 336,
+                "start_timecode": "00:07.633",
+                "end_timecode": "00:11.200",
+                "estimated_seconds": 3.57
+              }
+            ],
+            "onscreen_title": {
+              "text": "035 · చింతచెట్టు కింద",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E035_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 510,
+            "end_frame": 1092,
+            "start_timecode": "00:17.000",
+            "end_timecode": "00:36.400",
+            "duration_frames": 582,
+            "duration_seconds": 19.4,
+            "action": "Shiva sets his bow bag on the ground and refuses to pack. Krishna approaches carrying the accepted scroll.",
+            "camera": "MS side profile argument, then hands on bag.",
+            "audio": "Leaves, bag thud, soft strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు రాకపోతే నేనూ రాను రా.",
+                "start_frame": 578,
+                "end_frame": 685,
+                "start_timecode": "00:19.267",
+                "end_timecode": "00:22.833",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మనం ఇద్దరం బలపడదామని మాటిచ్చాం. ఒకరి అవకాశం ఇంకొకరు ఆపుకోవాలని కాదు.",
+                "start_frame": 699,
+                "end_frame": 907,
+                "start_timecode": "00:23.300",
+                "end_timecode": "00:30.233",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E035_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1092,
+            "end_frame": 1500,
+            "start_timecode": "00:36.400",
+            "end_timecode": "00:50.000",
+            "duration_frames": 408,
+            "duration_seconds": 13.6,
+            "action": "Krishna sets the acceptance scroll inside bag, ties its flap and holds it for Shiva instead of arguing louder.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Leaves, bag thud, soft strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన మాట ఎవరికోసం ఇచ్చాం? ఇద్దరం ఎదగడం కోసమే కదా.",
+                "start_frame": 1156,
+                "end_frame": 1326,
+                "start_timecode": "00:38.533",
+                "end_timecode": "00:44.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Tree roots",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Fabric, wind, quiet resolution.",
+        "shots": [
+          {
+            "id": "E035_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1952,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.067",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "CU Shiva turns back, expression torn; Krishna lifts bag with left hand and straps it to Shiva's shoulder.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fabric, wind, quiet resolution.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు నిజం చెప్పకుండా మళ్లీ వెనక్కి తగ్గితే?",
+                "start_frame": 1588,
+                "end_frame": 1715,
+                "start_timecode": "00:52.933",
+                "end_timecode": "00:57.167",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E035_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1952,
+            "end_frame": 2549,
+            "start_timecode": "01:05.067",
+            "end_timecode": "01:24.967",
+            "duration_frames": 597,
+            "duration_seconds": 19.9,
+            "action": "Shiva turns away. Krishna lifts the bag with his healthy arm and places the strap across Shiva's shoulder.",
+            "camera": "OTS Krishna facing same road; gentle push.",
+            "audio": "Fabric, wind, quiet resolution.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ముందు వెళ్తే నాకు దారి కనిపిస్తుంది.",
+                "start_frame": 2049,
+                "end_frame": 2176,
+                "start_timecode": "01:08.300",
+                "end_timecode": "01:12.533",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు నిజంగా వస్తావని మాటిస్తావా?",
+                "start_frame": 2190,
+                "end_frame": 2286,
+                "start_timecode": "01:13.000",
+                "end_timecode": "01:16.200",
+                "estimated_seconds": 3.2
+              }
+            ]
+          },
+          {
+            "id": "E035_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2549,
+            "end_frame": 3000,
+            "start_timecode": "01:24.967",
+            "end_timecode": "01:40.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Krishna promises to find a way independently; Shiva stops trying to remove bag.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Fabric, wind, quiet resolution.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను ముందుకు పంపి నేను ఆగను. ఇదే మాట.",
+                "start_frame": 2630,
+                "end_frame": 2780,
+                "start_timecode": "01:27.667",
+                "end_timecode": "01:32.667",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Path",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps diverge, bell motif.",
+        "shots": [
+          {
+            "id": "E035_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3421,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.033",
+            "duration_frames": 421,
+            "duration_seconds": 14.033,
+            "action": "Path to forest, fist bump, Chinni runs ahead then returns to wait. Shiva points at next morning's departure time.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps diverge, bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "రేపు పొద్దున్న బయలుదేరతాను. నువ్వు రావాలి.",
+                "start_frame": 3081,
+                "end_frame": 3203,
+                "start_timecode": "01:42.700",
+                "end_timecode": "01:46.767",
+                "estimated_seconds": 4.07
+              }
+            ]
+          },
+          {
+            "id": "E035_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3421,
+            "end_frame": 3969,
+            "start_timecode": "01:54.033",
+            "end_timecode": "02:12.300",
+            "duration_frames": 548,
+            "duration_seconds": 18.267,
+            "action": "Krishna holds out his fist. Shiva taps it, reassured but uncertain. Krishna looks toward the forest temple.",
+            "camera": "MS fists, then separation toward different doors.",
+            "audio": "Footsteps diverge, bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈసారి మాట తప్పను మామా.",
+                "start_frame": 3507,
+                "end_frame": 3595,
+                "start_timecode": "01:56.900",
+                "end_timecode": "01:59.833",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అయితే నీ కోసం అక్కడ చోటు ఉంచుతా.",
+                "start_frame": 3609,
+                "end_frame": 3736,
+                "start_timecode": "02:00.300",
+                "end_timecode": "02:04.533",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E035_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3969,
+            "end_frame": 4500,
+            "start_timecode": "02:12.300",
+            "end_timecode": "02:30.000",
+            "duration_frames": 531,
+            "duration_seconds": 17.7,
+            "action": "Krishna waves and heads deeper toward temple. Shiva watches until he disappears, worried but trusting.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps diverge, bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "రేపు కలుద్దాం మామా.",
+                "start_frame": 4045,
+                "end_frame": 4114,
+                "start_timecode": "02:14.833",
+                "end_timecode": "02:17.133",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "తన దారి కోసం కృష్ణ మళ్లీ తాత దగ్గరికి నడిచాడు.",
+                "start_frame": 4128,
+                "end_frame": 4294,
+                "start_timecode": "02:17.600",
+                "end_timecode": "02:23.133",
+                "estimated_seconds": 5.53
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 6,
+    "title": "Shiva's Vow",
+    "title_te": "శివ ప్రతిజ్ఞ",
+    "arc": 1,
+    "arc_title": "The Sealed Boy",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village pond · sunset",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Pond ripples, arrow thud, tender veena.",
+        "shots": [
+          {
+            "id": "E006_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 497,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.567",
+            "duration_frames": 497,
+            "duration_seconds": 16.567,
+            "action": "Wide golden pond; Shiva sets a target, releases a weak practice arrow; Krishna sits throwing pebbles instead of joining him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pond ripples, arrow thud, tender veena.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "రా మామా, నీ దగ్గరున్న దండతో ప్రయత్నించు.",
+                "start_frame": 61,
+                "end_frame": 192,
+                "start_timecode": "00:02.033",
+                "end_timecode": "00:06.400",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను పోరాడితే నువ్వు రక్షించాల్సి వస్తుంది కదా.",
+                "start_frame": 206,
+                "end_frame": 333,
+                "start_timecode": "00:06.867",
+                "end_timecode": "00:11.100",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "006 · శివ ప్రతిజ్ఞ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E006_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 497,
+            "end_frame": 985,
+            "start_timecode": "00:16.567",
+            "end_timecode": "00:32.833",
+            "duration_frames": 488,
+            "duration_seconds": 16.267,
+            "action": "Shiva practices with a wooden bow while Krishna throws pebbles into the water without looking up. Shiva sets the bow aside.",
+            "camera": "Two-shot, slowly move from opposing positions to eye level.",
+            "audio": "Pond ripples, arrow thud, tender veena.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్లు మళ్లీ నవ్వితే ముందు నన్ను దాటాలి.",
+                "start_frame": 562,
+                "end_frame": 689,
+                "start_timecode": "00:18.733",
+                "end_timecode": "00:22.967",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు ఎప్పుడూ నా ముందే నిలబడాల్సిందేనా?",
+                "start_frame": 703,
+                "end_frame": 810,
+                "start_timecode": "00:23.433",
+                "end_timecode": "00:27.000",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E006_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 985,
+            "end_frame": 1500,
+            "start_timecode": "00:32.833",
+            "end_timecode": "00:50.000",
+            "duration_frames": 515,
+            "duration_seconds": 17.167,
+            "action": "Shiva lays down the bow and crouches beside Krishna. He admits he gets angry because he cannot prevent Krishna's hurt.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pond ripples, arrow thud, tender veena.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్ల నవ్వు వినగానే నాకు కోపం వస్తోంది రా.",
+                "start_frame": 1045,
+                "end_frame": 1191,
+                "start_timecode": "00:34.833",
+                "end_timecode": "00:39.700",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకూ వస్తుంది. కానీ మనం వాళ్లలా మారొద్దు.",
+                "start_frame": 1205,
+                "end_frame": 1336,
+                "start_timecode": "00:40.167",
+                "end_timecode": "00:44.533",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Pond bank",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Soft water and birds; warm strings.",
+        "shots": [
+          {
+            "id": "E006_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1962,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Side profile; Krishna rises and offers Shiva a hand. Shiva nearly stands in front of him, then stops.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft water and birds; warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా ముందు నిలబడితే నాకు దారి కనిపించదు. నా పక్కన నడిస్తే తెలుస్తుంది.",
+                "start_frame": 1569,
+                "end_frame": 1777,
+                "start_timecode": "00:52.300",
+                "end_timecode": "00:59.233",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E006_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1962,
+            "end_frame": 2525,
+            "start_timecode": "01:05.400",
+            "end_timecode": "01:24.167",
+            "duration_frames": 563,
+            "duration_seconds": 18.767,
+            "action": "Shiva realizes his promise made Krishna feel dependent. Krishna stands and offers his hand.",
+            "camera": "MS hands connect; slow orbit emphasizing equal footing.",
+            "audio": "Soft water and birds; warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు కాపలాదారుడు కాదు, తోడు కావాలి మామా.",
+                "start_frame": 2033,
+                "end_frame": 2164,
+                "start_timecode": "01:07.767",
+                "end_timecode": "01:12.133",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అయితే ఇద్దరం కలిసి బలపడదాం. ఒకరి పక్కనే ఇంకొకరం.",
+                "start_frame": 2178,
+                "end_frame": 2332,
+                "start_timecode": "01:12.600",
+                "end_timecode": "01:17.733",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E006_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2525,
+            "end_frame": 3000,
+            "start_timecode": "01:24.167",
+            "end_timecode": "01:40.000",
+            "duration_frames": 475,
+            "duration_seconds": 15.833,
+            "action": "Shiva steps sideways, deliberately leaving the path open. Both try a balanced stance together facing the lake.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft water and birds; warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు చెప్పింది కరెక్టే. ఇంక ముందూ వెనకా కాదు.",
+                "start_frame": 2593,
+                "end_frame": 2743,
+                "start_timecode": "01:26.433",
+                "end_timecode": "01:31.433",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "పక్కపక్కనే మామా.",
+                "start_frame": 2757,
+                "end_frame": 2816,
+                "start_timecode": "01:31.900",
+                "end_timecode": "01:33.867",
+                "estimated_seconds": 1.97
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Pond reflection",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Double footstep rhythm, flute resolves; bridge wood creak leads next.",
+        "shots": [
+          {
+            "id": "E006_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3462,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Insert two fists above pond reflection; Chinni watches from a stone then puts one paw between them.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Double footstep rhythm, flute resolves; bridge wood creak leads next.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మన మాటకి ఈ చిన్నది సాక్షి!",
+                "start_frame": 3058,
+                "end_frame": 3165,
+                "start_timecode": "01:41.933",
+                "end_timecode": "01:45.500",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన ఇద్దరి మీద నమ్మకం ఉంచు చిన్ని.",
+                "start_frame": 3179,
+                "end_frame": 3306,
+                "start_timecode": "01:45.967",
+                "end_timecode": "01:50.200",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E006_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3462,
+            "end_frame": 4076,
+            "start_timecode": "01:55.400",
+            "end_timecode": "02:15.867",
+            "duration_frames": 614,
+            "duration_seconds": 20.467,
+            "action": "The friends put their fists together, then stand shoulder to shoulder. Their shadows merge in the setting sun.",
+            "camera": "Overhead shadows meet; close on fist bump.",
+            "audio": "Double footstep rhythm, flute resolves; bridge wood creak leads next.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మాట తప్పితే ఈ చెరువే సాక్షి.",
+                "start_frame": 3524,
+                "end_frame": 3631,
+                "start_timecode": "01:57.467",
+                "end_timecode": "02:01.033",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేనూ మాట ఇస్తున్నా.",
+                "start_frame": 3645,
+                "end_frame": 3714,
+                "start_timecode": "02:01.500",
+                "end_timecode": "02:03.800",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ ప్రతిజ్ఞను నిలబెట్టుకోవడం వారిద్దరూ ఊహించినదానికన్నా కష్టం.",
+                "start_frame": 3728,
+                "end_frame": 3910,
+                "start_timecode": "02:04.267",
+                "end_timecode": "02:10.333",
+                "estimated_seconds": 6.07
+              }
+            ]
+          },
+          {
+            "id": "E006_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4076,
+            "end_frame": 4500,
+            "start_timecode": "02:15.867",
+            "end_timecode": "02:30.000",
+            "duration_frames": 424,
+            "duration_seconds": 14.133,
+            "action": "They walk along the shore; Shiva carries both practice sticks until Krishna takes his own. Their path narrows toward the old bridge.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Double footstep rhythm, flute resolves; bridge wood creak leads next.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వే నన్ను ఒకరోజు ఆదుకుంటావు అనుకుంటా.",
+                "start_frame": 4136,
+                "end_frame": 4248,
+                "start_timecode": "02:17.867",
+                "end_timecode": "02:21.600",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అవసరం వస్తే తప్పకుండా.",
+                "start_frame": 4262,
+                "end_frame": 4337,
+                "start_timecode": "02:22.067",
+                "end_timecode": "02:24.567",
+                "estimated_seconds": 2.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

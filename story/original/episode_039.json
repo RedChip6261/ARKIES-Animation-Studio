@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 39,
+    "title": "The Gong Test",
+    "title_te": "కంచు గంట",
+    "arc": 4,
+    "arc_title": "The Academy Of Gurus",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Prior arm injury is in recovery; avoid strenuous right-arm impacts until later training. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Academy gong hall · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Bronze gong, applause.",
+        "shots": [
+          {
+            "id": "E039_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 479,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.967",
+            "duration_frames": 479,
+            "duration_seconds": 15.967,
+            "action": "WS gong hall; clerk posts rank board, students queue. Shiva breathes and strikes spiritual gong, friends applaud.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bronze gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "లేఖకుడు",
+                "text_te": "స్థాయి ప్రకారం మీ పేర్లు నమోదు చేస్తాం.",
+                "start_frame": 73,
+                "end_frame": 200,
+                "start_timecode": "00:02.433",
+                "end_timecode": "00:06.667",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వూ చూడాలి మామా!",
+                "start_frame": 214,
+                "end_frame": 283,
+                "start_timecode": "00:07.133",
+                "end_timecode": "00:09.433",
+                "estimated_seconds": 2.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "039 · కంచు గంట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E039_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 479,
+            "end_frame": 1081,
+            "start_timecode": "00:15.967",
+            "end_timecode": "00:36.033",
+            "duration_frames": 602,
+            "duration_seconds": 20.067,
+            "action": "Students strike a bronze gong with their spiritual force. A clerk writes Shiva's rank: Mūla 6. Krishna is listed with a dash.",
+            "camera": "MS gong and rank inscription.",
+            "audio": "Bronze gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "ప్రకటకుడు",
+                "text_te": "శివ — మూల ఆరు!",
+                "start_frame": 563,
+                "end_frame": 651,
+                "start_timecode": "00:18.767",
+                "end_timecode": "00:21.700",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "కృష్ణ పేరు కూడా రాయండి.",
+                "start_frame": 665,
+                "end_frame": 753,
+                "start_timecode": "00:22.167",
+                "end_timecode": "00:25.100",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "లేఖకుడు",
+                "text_te": "సేవకుడికి స్థాయి నమోదు లేదు.",
+                "start_frame": 767,
+                "end_frame": 855,
+                "start_timecode": "00:25.567",
+                "end_timecode": "00:28.500",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E039_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1081,
+            "end_frame": 1500,
+            "start_timecode": "00:36.033",
+            "end_timecode": "00:50.000",
+            "duration_frames": 419,
+            "duration_seconds": 13.967,
+            "action": "Shiva sees dash beside Krishna, protests politely. Krishna gives a small gesture to stop; no unauthorized test.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bronze gong, applause.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "పని చేయనివ్వు మామా. నీ సాధన గెలుపు నీదే.",
+                "start_frame": 1154,
+                "end_frame": 1304,
+                "start_timecode": "00:38.467",
+                "end_timecode": "00:43.467",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Gong platform",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth, muted bronze tap, curiosity.",
+        "shots": [
+          {
+            "id": "E039_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1945,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.833",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "Post-test, Krishna wipes bronze with wet cloth, notes odd vibration under his finger, taps gently and hears dull edge.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, muted bronze tap, curiosity.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ భాగంలో మోత మారుతోంది ఆచార్యా.",
+                "start_frame": 1591,
+                "end_frame": 1698,
+                "start_timecode": "00:53.033",
+                "end_timecode": "00:56.600",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E039_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1945,
+            "end_frame": 2576,
+            "start_timecode": "01:04.833",
+            "end_timecode": "01:25.867",
+            "duration_frames": 631,
+            "duration_seconds": 21.033,
+            "action": "Krishna cleans the gong after the test and feels a hidden fracture in its bronze. His unranked power remains undetected.",
+            "camera": "ECU gong surface then Dronavarma listening.",
+            "audio": "Cloth, muted bronze tap, curiosity.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ గంట లోపల చీలిక ఉంది ఆచార్యా.",
+                "start_frame": 2047,
+                "end_frame": 2174,
+                "start_timecode": "01:08.233",
+                "end_timecode": "01:12.467",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "ద్రోణవర్మ",
+                "text_te": "బయటికి కనిపించట్లేదు. నీకెలా తెలిసింది?",
+                "start_frame": 2188,
+                "end_frame": 2299,
+                "start_timecode": "01:12.933",
+                "end_timecode": "01:16.633",
+                "estimated_seconds": 3.7
+              }
+            ]
+          },
+          {
+            "id": "E039_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2576,
+            "end_frame": 3000,
+            "start_timecode": "01:25.867",
+            "end_timecode": "01:40.000",
+            "duration_frames": 424,
+            "duration_seconds": 14.133,
+            "action": "Acharya checks the flaw and asks caretaker to inspect it, quietly reconsiders Krishna's sensitivity.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, muted bronze tap, curiosity.",
+            "dialogue": [
+              {
+                "speaker_te": "ద్రోణవర్మ",
+                "text_te": "బాగా గమనించావు. ఇక దీనిని తాకొద్దు.",
+                "start_frame": 2660,
+                "end_frame": 2772,
+                "start_timecode": "01:28.667",
+                "end_timecode": "01:32.400",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Hall exit",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Silver tone, steps fade.",
+        "shots": [
+          {
+            "id": "E039_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3394,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.133",
+            "duration_frames": 394,
+            "duration_seconds": 13.133,
+            "action": "Ila studies board and mirror, notices Shiva's reflection near the dash. Krishna passes carrying pots, absent in mirror.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver tone, steps fade.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "శిష్యుల స్థాయి చూపించే గంటే అతన్ని గుర్తించలేదా?",
+                "start_frame": 3072,
+                "end_frame": 3201,
+                "start_timecode": "01:42.400",
+                "end_timecode": "01:46.700",
+                "estimated_seconds": 4.3
+              }
+            ]
+          },
+          {
+            "id": "E039_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3394,
+            "end_frame": 4064,
+            "start_timecode": "01:53.133",
+            "end_timecode": "02:15.467",
+            "duration_frames": 670,
+            "duration_seconds": 22.333,
+            "action": "Krishna claims he heard an uneven note. Ila glances from the ranking board to her mirror.",
+            "camera": "OTS mirror and real Krishna.",
+            "audio": "Silver tone, steps fade.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మోత వేరుగా వినిపించింది అంతే.",
+                "start_frame": 3470,
+                "end_frame": 3558,
+                "start_timecode": "01:55.667",
+                "end_timecode": "01:58.600",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "రాయికి కనిపించని వాడు గంటని చదివాడా?",
+                "start_frame": 3572,
+                "end_frame": 3679,
+                "start_timecode": "01:59.067",
+                "end_timecode": "02:02.633",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అడ్డగీత వెనక ఇంకో ప్రపంచం ఉందని ఇలకి అనుమానం పెరిగింది.",
+                "start_frame": 3693,
+                "end_frame": 3859,
+                "start_timecode": "02:03.100",
+                "end_timecode": "02:08.633",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E039_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4064,
+            "end_frame": 4500,
+            "start_timecode": "02:15.467",
+            "end_timecode": "02:30.000",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "She writes down gong anomaly alongside prior reflection. Krishna sees her observing and accelerates out, not suspiciously running.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver tone, steps fade.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అడ్డగీతల వెనక ఉన్నది తెలుసుకోవాలని ఇల ప్రతిజ్ఞ చేసింది.",
+                "start_frame": 4136,
+                "end_frame": 4307,
+                "start_timecode": "02:17.867",
+                "end_timecode": "02:23.567",
+                "estimated_seconds": 5.7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

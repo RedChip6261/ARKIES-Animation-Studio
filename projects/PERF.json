@@ -1,0 +1,333 @@
+{
+  "id": "PERF",
+  "fps": 48,
+  "frames": 576,
+  "status": "working direction",
+  "cuts": [
+    {
+      "start": 0,
+      "end": 110,
+      "label": "Krishna • resolve",
+      "environment": "terrace",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": -8,
+          "motion": "breathe",
+          "expression": "resolve",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -28,
+        "el": 3,
+        "dist": 540
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -32,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 9,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 606,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 441,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": false,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 110,
+      "end": 222,
+      "label": "Shiva • reassurance",
+      "environment": "terrace",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": -7,
+          "motion": "beckon",
+          "expression": "smile",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 24,
+        "el": 1,
+        "dist": 720
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 23,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": -7,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 747,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 583,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": false,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 222,
+      "end": 352,
+      "label": "Shiva • the test",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stoneOne",
+          "expression": "resolve",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -71,
+        "el": 7,
+        "dist": 1110,
+        "x": 0,
+        "y": 369,
+        "z": -91
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -86,
+            "ease": "smooth"
+          },
+          {
+            "f": 129,
+            "v": -52,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1224,
+            "ease": "smooth"
+          },
+          {
+            "f": 129,
+            "v": 790,
+            "ease": "smooth"
+          }
+        ],
+        "stoneGlow": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 56,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 78,
+            "v": 1,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 0.55,
+            "ease": "smooth"
+          },
+          {
+            "f": 129,
+            "v": 0,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 352,
+      "end": 464,
+      "label": "Krishna • silence",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stone",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 65,
+        "el": 7,
+        "dist": 855,
+        "x": 0,
+        "y": 415,
+        "z": -88
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 79,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 51,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 967,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 663,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 464,
+      "end": 576,
+      "label": "Friendship",
+      "environment": "terrace",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -110,
+          "z": 0,
+          "yaw": 16,
+          "motion": "breathe",
+          "expression": "resolve",
+          "seed": 1
+        },
+        {
+          "id": "shiva",
+          "x": 110,
+          "z": 0,
+          "yaw": -16,
+          "motion": "idle",
+          "expression": "smile",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -5,
+        "el": 4,
+        "dist": 1531,
+        "x": 0,
+        "y": 310,
+        "z": 0
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -12,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 10,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1554,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 1431,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": false,
+      "board": false,
+      "dash": 0
+    }
+  ]
+}

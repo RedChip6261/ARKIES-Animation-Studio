@@ -1,0 +1,22 @@
+# Open issues • 1.2.0
+
+| Area | Impact and reproduction | Follow-up |
+|---|---|---|
+| Approval | Only Krishna and the original Sunforge look are signed off. Shoulder sizes and head ratios are art targets. The measured baseline pose 38 is about 7.76 skull heights. | Keep the baseline intact. Review matched turnarounds before locking new designs. |
+| Supporting cast | The village roles have proposed local costumes. Ila and Tata share the common athletic construction. Separate elderly anatomy, the rest of the cast and the families in the courtyard still need work. | Review body, age and silhouette independently. Never substitute future named actors for extras. |
+| E001 | 54 authored cuts cover 150 seconds. The opening has a small cast. The results board is enabled only in the exit sequence. The pen and cloth now use contact targets. The walk continues around the reverse cut. Cross-shot orientation, crowd coverage, close portrait crops, the handoff after Shiva and eye direction still need editorial review. | Keep workprint status. Recheck all cuts with sound, facial transitions, contacts and clean plates before final acceptance. |
+| Animation | Endpoint targeting is analytic. Free edits, rapid blends, arbitrary IK targets and large rotations can introduce intersections. The low seated posture needs a seat. Garments and hair use motion-driven offsets. | Inspect beside and behind each actor. Test manipulated shoulder and finger poses. |
+| Sets and camera | Terrace, courtyard, lane, home, gurukul, training, pond, temple and forest are implemented. Stairs, a cave and a river with falls are early sets. The ground supports flat staging. Climbing and wading require additional contact tracks. Cities, battle arenas and cultivation realms are pending. Lighting and shadows are stylized. Collision warnings cover selected landmark bounds. | A warning-free camera can still be occluded. Inspect all renders. |
+| Effects | Several effects use analytical projected accents and a face exclusion mask. Wind and ripple controls are stylized. Blade clearance, multi-actor strike placement and temporal trails require additional review. The optional depth and bloom pass increases GPU or SwiftShader load. | Test against props, occlusion and multiple faces. |
+| Audio | E001 is an archived mix. Existing master contains music, voices and effects together. Approximate phrase and vowel timing, no forced phoneme alignment. Other scripts have a recording manifest, with missing takes. | Provide isolated licensed recordings for edits. Use --require-dialogue for delivery. |
+| Editor | Direct rendering requires the local Python launcher. The standalone HTML exports a queue file. Real-time playback can skip samples on CPU. A manually orbited view is temporary until applied. Browser-local storage can be blocked or limited. | Download versioned JSON. Use the frame-stepped renderer to assess motion. |
+| Exchange | PC2 supports the approved solo performance and populated ensemble cuts. GLB captures static actor surfaces, excluding sword, ink, world and overlays. | Keep PC2 and its scene together. Pen and cloth shadows are renderer features. Markers are reference paths. |
+| Portability | Tested on Debian Linux with Chromium SwiftShader and WebGL 2. | Physical Android, Gemini Spark, macOS and a dedicated 2-core / 8 GB configuration remain unverified. |
+
+Production 002–108 has no assigned camera or animation by default. The CLI stops on any unassigned range. See story/conflicts.json for unresolved source differences. Keep character progression, costume, relationship and injury decisions in the continuity records before new scene work.
+
+## Workprint limits
+
+The opening retakes correct the two foreground obstructions found at 0 s and 50 s. The low-detail check is a review aid. Verify the full performance by eye. The first shot keeps the teacher at the edge of the frame. The early test result for Shiva is already written in the register, with no separate shot of the teacher writing it. The result board currently displays only the supported name. The final walk and dust wipe still require real-time review in the assembled episode.
+
+The sustained throughput of SwiftShader varies significantly with host CPU contention. Commands can be repeated after interruption. On a new host with different renderer versions, use the released proof or start a clean render. A mixed-version capture is not automatically approved.

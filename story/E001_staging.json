@@ -1,0 +1,112 @@
+{
+  "sources": [
+    "story/original/episode_001.json",
+    "story/sources/Nirbala_E001.json",
+    "story/sources/Nirbala_Gemini_Repair.txt §§1,4 and reblocking notes"
+  ],
+  "status": "Proposed shot allowlists based on the repair directions. Roles need not appear in every angle. Additional designs and exact blocking remain proposals.",
+  "rules": [
+    "Ordinary village boys in plain clothes, no beards, crowns, adult stand-ins or hero copies.",
+    "Exclude Chinni, Karthik, Kalanemi, guards and swords. Narration is audio only."
+  ],
+  "shots": [
+    {
+      "shot": "E001_S1_B1",
+      "allowed": [
+        "krishna",
+        "shiva",
+        "guru",
+        "student",
+        "families"
+      ],
+      "voiceOnly": [],
+      "direction": "Establish students and families, blue stone with gold seal, register, teacher, results board and exit. Shiva beckons."
+    },
+    {
+      "shot": "E001_S1_B2",
+      "allowed": [
+        "krishna",
+        "shiva",
+        "guru",
+        "student",
+        "families"
+      ],
+      "voiceOnly": [],
+      "direction": "Blue after Shiva touches. Decay completely before Krishna touches with both palms. Stay dark through the verdict."
+    },
+    {
+      "shot": "E001_S1_B3",
+      "allowed": [
+        "krishna",
+        "guru",
+        "student"
+      ],
+      "voiceOnly": [],
+      "direction": "Hands peel away. Teacher draws one dash by కృష్ణ."
+    },
+    {
+      "shot": "E001_S2_B1",
+      "allowed": [
+        "krishna",
+        "shiva",
+        "boy",
+        "student"
+      ],
+      "voiceOnly": [],
+      "direction": "Ordinary schoolboys mock Krishna. Shiva intervenes without attacking."
+    },
+    {
+      "shot": "E001_S2_B2",
+      "allowed": [
+        "krishna",
+        "shiva",
+        "boy",
+        "student"
+      ],
+      "voiceOnly": [],
+      "direction": "Krishna rubs his right palm. Knot unlit."
+    },
+    {
+      "shot": "E001_S2_B3",
+      "allowed": [
+        "krishna",
+        "shiva",
+        "boy",
+        "student"
+      ],
+      "voiceOnly": [],
+      "direction": "Catch and release loose saffron cloth. Walk to exit."
+    },
+    {
+      "shot": "E001_S3_B1",
+      "allowed": [
+        "krishna",
+        "shiva"
+      ],
+      "voiceOnly": [],
+      "direction": "Results omit Krishna. A dust streak only. Shiva returns within reach."
+    },
+    {
+      "shot": "E001_S3_B2",
+      "allowed": [
+        "krishna",
+        "shiva"
+      ],
+      "voiceOnly": [
+        "narrator"
+      ],
+      "direction": "Wipe reveals five irregular traces with clear center. No activation."
+    },
+    {
+      "shot": "E001_S3_B3",
+      "allowed": [
+        "krishna",
+        "shiva"
+      ],
+      "voiceOnly": [
+        "narrator"
+      ],
+      "direction": "Faint gold under right wrist knot. Extinguish on curl. Show puzzled glance."
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 2,
+    "title": "The Black Thread",
+    "title_te": "నల్ల దారం",
+    "arc": 1,
+    "arc_title": "The Sealed Boy",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Lakshmi's courtyard · midday",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+        "shots": [
+          {
+            "id": "E002_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 516,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.200",
+            "duration_frames": 516,
+            "duration_seconds": 17.2,
+            "action": "WS kitchen courtyard; Lakshmi sets her work aside when Krishna returns dejected. Krishna sits on the step rather than taking his food.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఈరోజు నీ ముఖంలో సూర్యుడు లేడే బిడ్డా.",
+                "start_frame": 67,
+                "end_frame": 194,
+                "start_timecode": "00:02.233",
+                "end_timecode": "00:06.467",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీకు చెప్పడానికి గెలుపు ఏమీ లేదు అమ్మమ్మా.",
+                "start_frame": 208,
+                "end_frame": 335,
+                "start_timecode": "00:06.933",
+                "end_timecode": "00:11.167",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "002 · నల్ల దారం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E002_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 516,
+            "end_frame": 1020,
+            "start_timecode": "00:17.200",
+            "end_timecode": "00:34.000",
+            "duration_frames": 504,
+            "duration_seconds": 16.8,
+            "action": "Ammamma pours buttermilk into a clay cup. She notices a loose knot on Krishna's black wrist thread and gently reties it.",
+            "camera": "OTS from clay bowl to her hands and his wrist.",
+            "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఎడమ చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు.",
+                "start_frame": 587,
+                "end_frame": 718,
+                "start_timecode": "00:19.567",
+                "end_timecode": "00:23.933",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది తీసేస్తే ఏమవుతుంది అమ్మమ్మా?",
+                "start_frame": 732,
+                "end_frame": 828,
+                "start_timecode": "00:24.400",
+                "end_timecode": "00:27.600",
+                "estimated_seconds": 3.2
+              }
+            ]
+          },
+          {
+            "id": "E002_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1020,
+            "end_frame": 1500,
+            "start_timecode": "00:34.000",
+            "end_timecode": "00:50.000",
+            "duration_frames": 480,
+            "duration_seconds": 16.0,
+            "action": "CU knot: Lakshmi turns his wrist gently to check the seal; Krishna reaches for a loose end, then obeys her concerned look.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "గెలుపు లేకపోయినా నువ్వు నా బిడ్డవే. దీన్ని మాత్రం తీయకు.",
+                "start_frame": 1087,
+                "end_frame": 1257,
+                "start_timecode": "00:36.233",
+                "end_timecode": "00:41.900",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎందుకో చెప్పవా?",
+                "start_frame": 1271,
+                "end_frame": 1320,
+                "start_timecode": "00:42.367",
+                "end_timecode": "00:44.000",
+                "estimated_seconds": 1.63
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Courtyard",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Kitchen room tone, soft flute, two-beat pause.",
+        "shots": [
+          {
+            "id": "E002_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1939,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.633",
+            "duration_frames": 439,
+            "duration_seconds": 14.633,
+            "action": "Slow pan from an old painted portrait beside a lamp to Krishna; he compares the man's hand with his own.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Kitchen room tone, soft flute, two-beat pause.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అందరికీ వాళ్ల నాన్నల గురించి తెలుసు. నాకు ఈ బొమ్మ మాత్రమే ఉంది.",
+                "start_frame": 1562,
+                "end_frame": 1770,
+                "start_timecode": "00:52.067",
+                "end_timecode": "00:59.000",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E002_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1939,
+            "end_frame": 2477,
+            "start_timecode": "01:04.633",
+            "end_timecode": "01:22.567",
+            "duration_frames": 538,
+            "duration_seconds": 17.933,
+            "action": "Krishna studies a small old painted portrait and touches the thread again. Lakshmi pauses, holding the ends of the knot.",
+            "camera": "MCU Lakshmi's arrested expression, wrist in foreground.",
+            "audio": "Kitchen room tone, soft flute, two-beat pause.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న కూడా ఇలాగే ముడి వేసేవాడా?",
+                "start_frame": 2006,
+                "end_frame": 2113,
+                "start_timecode": "01:06.867",
+                "end_timecode": "01:10.433",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నీ నాన్నకి మాటలకన్నా చేతలే ఎక్కువ. ముందు మజ్జిగ తాగు.",
+                "start_frame": 2127,
+                "end_frame": 2297,
+                "start_timecode": "01:10.900",
+                "end_timecode": "01:16.567",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E002_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2477,
+            "end_frame": 3000,
+            "start_timecode": "01:22.567",
+            "end_timecode": "01:40.000",
+            "duration_frames": 523,
+            "duration_seconds": 17.433,
+            "action": "Lakshmi straightens the portrait and looks at the familiar painted eyes; she places the cup into Krishna's hands to change the subject.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Kitchen room tone, soft flute, two-beat pause.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నీ నాన్న నీ కోసం చేసినది ఒక రోజు అర్థమవుతుంది.",
+                "start_frame": 2541,
+                "end_frame": 2707,
+                "start_timecode": "01:24.700",
+                "end_timecode": "01:30.233",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వల్ల ఆయన దూరంగా వెళ్లిపోయాడా?",
+                "start_frame": 2721,
+                "end_frame": 2828,
+                "start_timecode": "01:30.700",
+                "end_timecode": "01:34.267",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Kitchen doorway",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Boiling milk, cloth, soft strings stop on pulse.",
+        "shots": [
+          {
+            "id": "E002_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3340,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.333",
+            "duration_frames": 340,
+            "duration_seconds": 11.333,
+            "action": "CU pot lid trembling; Lakshmi busies herself at the stove while Krishna waits behind her without taking a sip.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నన్ను చూస్తే ఆయనకి కూడా సంతోషం ఉండేదా అమ్మమ్మా?",
+                "start_frame": 3052,
+                "end_frame": 3198,
+                "start_timecode": "01:41.733",
+                "end_timecode": "01:46.600",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E002_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3340,
+            "end_frame": 4010,
+            "start_timecode": "01:51.333",
+            "end_timecode": "02:13.667",
+            "duration_frames": 670,
+            "duration_seconds": 22.333,
+            "action": "The pot begins bubbling. Lakshmi turns away, swallowing her answer. Krishna watches the black thread tighten around his pulse.",
+            "camera": "Profile two-shot, then insert the wrist thread tightening.",
+            "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న ఎక్కడున్నాడో ఒక్కరోజైనా చెబుతావా?",
+                "start_frame": 3395,
+                "end_frame": 3513,
+                "start_timecode": "01:53.167",
+                "end_timecode": "01:57.100",
+                "estimated_seconds": 3.93
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "సమయం వచ్చినప్పుడు నీకే తెలుస్తుంది నాయనా.",
+                "start_frame": 3527,
+                "end_frame": 3645,
+                "start_timecode": "01:57.567",
+                "end_timecode": "02:01.500",
+                "estimated_seconds": 3.93
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆమె దాచింది గతాన్ని మాత్రమే కాదు; అతని ప్రాణానికి సంబంధించిన నిజాన్ని కూడా.",
+                "start_frame": 3659,
+                "end_frame": 3863,
+                "start_timecode": "02:01.967",
+                "end_timecode": "02:08.767",
+                "estimated_seconds": 6.8
+              }
+            ]
+          },
+          {
+            "id": "E002_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4010,
+            "end_frame": 4500,
+            "start_timecode": "02:13.667",
+            "end_timecode": "02:30.000",
+            "duration_frames": 490,
+            "duration_seconds": 16.333,
+            "action": "Lakshmi touches Krishna's hair but turns before he sees her tear. Krishna looks between the portrait and the knot; cut on a little warm pulse under it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నీ మీద ఆయనకి ఎప్పుడూ గర్వమే నాయనా.",
+                "start_frame": 4065,
+                "end_frame": 4192,
+                "start_timecode": "02:15.500",
+                "end_timecode": "02:19.733",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ నల్ల ముడి ఒక తండ్రి ప్రేమను కాపాడుతోంది.",
+                "start_frame": 4206,
+                "end_frame": 4352,
+                "start_timecode": "02:20.200",
+                "end_timecode": "02:25.067",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

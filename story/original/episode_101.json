@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 101,
+    "title": "Ila's Last Look",
+    "title_te": "చివరి చూపు",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Fortress passage · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Silver buzz, floor crack.",
+        "shots": [
+          {
+            "id": "E101_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 459,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.300",
+            "duration_frames": 459,
+            "duration_seconds": 15.3,
+            "action": "Interior passage floor flickers; Ila opens mirror revealing diverging dangerous futures, Vishakha leans injured beside wall.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver buzz, floor crack.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఒక దారి నిన్ను పడేస్తోంది. ఇంకో దారి నన్ను విడదీస్తోంది.",
+                "start_frame": 78,
+                "end_frame": 248,
+                "start_timecode": "00:02.600",
+                "end_timecode": "00:08.267",
+                "estimated_seconds": 5.67
+              }
+            ],
+            "onscreen_title": {
+              "text": "101 · చివరి చూపు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E101_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 459,
+            "end_frame": 1056,
+            "start_timecode": "00:15.300",
+            "end_timecode": "00:35.200",
+            "duration_frames": 597,
+            "duration_seconds": 19.9,
+            "action": "Ila sees two projected routes in her mirror, each ending with someone injured. Vishakha stumbles beside her.",
+            "camera": "OTS mirror two visions, real companion stumbling.",
+            "audio": "Silver buzz, floor crack.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఇంకోసారి చూస్తే సురక్షితమైన దారి దొరుకుతుందేమో.",
+                "start_frame": 546,
+                "end_frame": 675,
+                "start_timecode": "00:18.200",
+                "end_timecode": "00:22.500",
+                "estimated_seconds": 4.3
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "సమయం లేదు ఇలా. నువ్వు నిర్ణయం తీసుకోవాలి.",
+                "start_frame": 689,
+                "end_frame": 820,
+                "start_timecode": "00:22.967",
+                "end_timecode": "00:27.333",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E101_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1056,
+            "end_frame": 1500,
+            "start_timecode": "00:35.200",
+            "end_timecode": "00:50.000",
+            "duration_frames": 444,
+            "duration_seconds": 14.8,
+            "action": "Ila starts to ask mirror again but hears actual floor crack; she looks up and reaches Vishakha instead.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver buzz, floor crack.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "జోస్యంలో సురక్షిత దారి కోసం వెతికే సమయం లేదు!",
+                "start_frame": 1136,
+                "end_frame": 1282,
+                "start_timecode": "00:37.867",
+                "end_timecode": "00:42.733",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Passage",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Glass break, breath, warm strings.",
+        "shots": [
+          {
+            "id": "E101_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1973,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.767",
+            "duration_frames": 473,
+            "duration_seconds": 15.767,
+            "action": "Ila throws mirror aside to free both hands; catches Vishakha, foot scrapes floor edge. Mirror shatters behind them.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Glass break, breath, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నీ అద్దం! దాన్ని పట్టుకో!",
+                "start_frame": 1580,
+                "end_frame": 1672,
+                "start_timecode": "00:52.667",
+                "end_timecode": "00:55.733",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ముందు నీ ప్రాణం!",
+                "start_frame": 1686,
+                "end_frame": 1755,
+                "start_timecode": "00:56.200",
+                "end_timecode": "00:58.500",
+                "estimated_seconds": 2.3
+              }
+            ]
+          },
+          {
+            "id": "E101_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1973,
+            "end_frame": 2551,
+            "start_timecode": "01:05.767",
+            "end_timecode": "01:25.033",
+            "duration_frames": 578,
+            "duration_seconds": 19.267,
+            "action": "Ila drops the mirror and catches Vishakha before the floor collapses. The silver surface breaks into two pieces behind them.",
+            "camera": "Side action rescue, insert silver shards, no injury graphic.",
+            "audio": "Glass break, breath, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "రేపు ఎలా ఉంటుందో తెలియకపోయినా నిన్ను వదలను!",
+                "start_frame": 2064,
+                "end_frame": 2191,
+                "start_timecode": "01:08.800",
+                "end_timecode": "01:13.033",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఇలా... నా చెయ్యి పట్టుకో!",
+                "start_frame": 2205,
+                "end_frame": 2306,
+                "start_timecode": "01:13.500",
+                "end_timecode": "01:16.867",
+                "estimated_seconds": 3.37
+              }
+            ]
+          },
+          {
+            "id": "E101_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2551,
+            "end_frame": 3000,
+            "start_timecode": "01:25.033",
+            "end_timecode": "01:40.000",
+            "duration_frames": 449,
+            "duration_seconds": 14.967,
+            "action": "They crawl to stable ledge and sit, Ila checks wound, sees no reflection left. Vishakha supports her in return.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Glass break, breath, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నువ్వు నన్ను రక్షించడానికి నీ శక్తి సాధనం వదిలేశావు.",
+                "start_frame": 2633,
+                "end_frame": 2779,
+                "start_timecode": "01:27.767",
+                "end_timecode": "01:32.633",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Service arch",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps, glass chime, moral tension.",
+        "shots": [
+          {
+            "id": "E101_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3425,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.167",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "Service arch Ila chooses path using light, ordinary sounds and Vishakha's knowledge; both walk slowly together.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, glass chime, moral tension.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నా అద్దం పోయింది. నా బుద్ధి, నా నిర్ణయం పోయినవి కావు.",
+                "start_frame": 3063,
+                "end_frame": 3256,
+                "start_timecode": "01:42.100",
+                "end_timecode": "01:48.533",
+                "estimated_seconds": 6.43
+              }
+            ]
+          },
+          {
+            "id": "E101_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3425,
+            "end_frame": 4071,
+            "start_timecode": "01:54.167",
+            "end_timecode": "02:15.700",
+            "duration_frames": 646,
+            "duration_seconds": 21.533,
+            "action": "Ila has a cut from the fall but leads them onward using their eyes and ears. She leaves the broken mirror rather than turn back.",
+            "camera": "Tracking from shards to rising pair.",
+            "audio": "Footsteps, glass chime, moral tension.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "నీ అద్దం పోయింది.",
+                "start_frame": 3498,
+                "end_frame": 3567,
+                "start_timecode": "01:56.600",
+                "end_timecode": "01:58.900",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం లేకున్నా నాకు నా నిర్ణయం ఉంది.",
+                "start_frame": 3581,
+                "end_frame": 3708,
+                "start_timecode": "01:59.367",
+                "end_timecode": "02:03.600",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "భవిష్యత్తుని చూసే ఇల ఇప్పుడు వర్తమానాన్ని ఎంచుకుంది.",
+                "start_frame": 3722,
+                "end_frame": 3872,
+                "start_timecode": "02:04.067",
+                "end_timecode": "02:09.067",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E101_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4071,
+            "end_frame": 4500,
+            "start_timecode": "02:15.700",
+            "end_timecode": "02:30.000",
+            "duration_frames": 429,
+            "duration_seconds": 14.3,
+            "action": "They hear a groan near gate, discover wounded old guard. Vishakha takes last medicine vial from pouch and hesitates.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, glass chime, moral tension.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఇతను నా పాత కాపలావాడు. ఈ సీసా మాత్రం ఒక్కటే మిగిలింది.",
+                "start_frame": 4136,
+                "end_frame": 4325,
+                "start_timecode": "02:17.867",
+                "end_timecode": "02:24.167",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

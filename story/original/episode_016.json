@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 16,
+    "title": "Chinni's Secret",
+    "title_te": "చిన్ని రహస్యం",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Temple alcove · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Cub chirps, tiny paw taps, ember hum.",
+        "shots": [
+          {
+            "id": "E016_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 486,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.200",
+            "duration_frames": 486,
+            "duration_seconds": 16.2,
+            "action": "Temple niche, Chinni sniffs a whole peanut, then moves past it repeatedly toward Krishna's closed hand. Krishna chuckles.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cub chirps, tiny paw taps, ember hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఏమైంది చిన్ని? శివ దగ్గరైతే ఒక్క పల్లీ కూడా వదలవు కదా!",
+                "start_frame": 80,
+                "end_frame": 269,
+                "start_timecode": "00:02.667",
+                "end_timecode": "00:08.967",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "016 · చిన్ని రహస్యం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E016_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 486,
+            "end_frame": 1069,
+            "start_timecode": "00:16.200",
+            "end_timecode": "00:35.633",
+            "duration_frames": 583,
+            "duration_seconds": 19.433,
+            "action": "Krishna offers Chinni a peanut. She ignores it and climbs onto his closed hand, searching for the heat inside.",
+            "camera": "Ground CU on nose and paw; tilt to fist.",
+            "audio": "Cub chirps, tiny paw taps, ember hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "పల్లీ వద్దా? నీకేం కావాలి బుజ్జీ?",
+                "start_frame": 575,
+                "end_frame": 687,
+                "start_timecode": "00:19.167",
+                "end_timecode": "00:22.900",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ చిన్న ఆత్మజంతువుకి రవ్వ వాసన తెలిసింది.",
+                "start_frame": 701,
+                "end_frame": 828,
+                "start_timecode": "00:23.367",
+                "end_timecode": "00:27.600",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E016_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1069,
+            "end_frame": 1500,
+            "start_timecode": "00:35.633",
+            "end_timecode": "00:50.000",
+            "duration_frames": 431,
+            "duration_seconds": 14.367,
+            "action": "Chinni presses her ears flat as the ember pulses stronger; Krishna relaxes his palm so she calms down.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cub chirps, tiny paw taps, ember hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీకు భయం వేసిందా? సరే, మెల్లగా చూడు.",
+                "start_frame": 1149,
+                "end_frame": 1284,
+                "start_timecode": "00:38.300",
+                "end_timecode": "00:42.800",
+                "estimated_seconds": 4.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Altar",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Tiny purr-like chirp, soft tanpura.",
+        "shots": [
+          {
+            "id": "E016_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1916,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.867",
+            "duration_frames": 416,
+            "duration_seconds": 13.867,
+            "action": "Two-shot Tata sees cub settle on Krishna's warm palm; he gestures not to pull her away abruptly. Golden light softens.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Tiny purr-like chirp, soft tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీకు దగ్గరగా ఉండాలనుకుంటోంది. ఈ రవ్వని అది గమనించింది.",
+                "start_frame": 1571,
+                "end_frame": 1725,
+                "start_timecode": "00:52.367",
+                "end_timecode": "00:57.500",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E016_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1916,
+            "end_frame": 2436,
+            "start_timecode": "01:03.867",
+            "end_timecode": "01:21.200",
+            "duration_frames": 520,
+            "duration_seconds": 17.333,
+            "action": "Golden light reflects in Chinni's eyes as Krishna opens his palm. She settles without burning, and the flame becomes calm.",
+            "camera": "Macro eyes reflect flame; gentle push to Krishna's smile.",
+            "audio": "Tiny purr-like chirp, soft tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీకెలా తెలిసింది చిన్ని?",
+                "start_frame": 1992,
+                "end_frame": 2061,
+                "start_timecode": "01:06.400",
+                "end_timecode": "01:08.700",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "కొన్ని జీవాలు శక్తిని కళ్లతో కాదు, హృదయంతో గుర్తిస్తాయి.",
+                "start_frame": 2075,
+                "end_frame": 2229,
+                "start_timecode": "01:09.167",
+                "end_timecode": "01:14.300",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E016_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2436,
+            "end_frame": 3000,
+            "start_timecode": "01:21.200",
+            "end_timecode": "01:40.000",
+            "duration_frames": 564,
+            "duration_seconds": 18.8,
+            "action": "Chinni rests a paw on the wrist without burning; Krishna realizes she can warn him when the flame becomes unstable.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Tiny purr-like chirp, soft tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా మంట ఎక్కువైనప్పుడు చెప్పగలవా చిన్ని?",
+                "start_frame": 2507,
+                "end_frame": 2625,
+                "start_timecode": "01:23.567",
+                "end_timecode": "01:27.500",
+                "estimated_seconds": 3.93
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "దానిని సాధన సాధనంగా మాత్రమే చూడకు. అది నీ తోడు.",
+                "start_frame": 2639,
+                "end_frame": 2809,
+                "start_timecode": "01:27.967",
+                "end_timecode": "01:33.633",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Temple steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth, cub chirp, warm flute.",
+        "shots": [
+          {
+            "id": "E016_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3411,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.700",
+            "duration_frames": 411,
+            "duration_seconds": 13.7,
+            "action": "WS doorway; Krishna leaves peanuts behind but Chinni hops over them to follow. He kneels to make a pouch in his shawl.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీకు ఇక్కడ ఇల్లు లేదేమో. నాతో వస్తావా?",
+                "start_frame": 3076,
+                "end_frame": 3207,
+                "start_timecode": "01:42.533",
+                "end_timecode": "01:46.900",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E016_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3411,
+            "end_frame": 4011,
+            "start_timecode": "01:53.700",
+            "end_timecode": "02:13.700",
+            "duration_frames": 600,
+            "duration_seconds": 20.0,
+            "action": "The cub follows Krishna as he leaves, even when he sets more peanuts near the roots.",
+            "camera": "Low track as Chinni climbs into pouch.",
+            "audio": "Cloth, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా రహస్యం నీ దగ్గరే కదా?",
+                "start_frame": 3487,
+                "end_frame": 3594,
+                "start_timecode": "01:56.233",
+                "end_timecode": "01:59.800",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "చిన్ని",
+                "text_te": "చిస్!",
+                "start_frame": 3608,
+                "end_frame": 3656,
+                "start_timecode": "02:00.267",
+                "end_timecode": "02:01.867",
+                "estimated_seconds": 1.6
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఇప్పుడు నీ మంటకి నువ్వొక్కడివే కాపలాదారుడు కాదు.",
+                "start_frame": 3670,
+                "end_frame": 3804,
+                "start_timecode": "02:02.333",
+                "end_timecode": "02:06.800",
+                "estimated_seconds": 4.47
+              }
+            ]
+          },
+          {
+            "id": "E016_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4011,
+            "end_frame": 4500,
+            "start_timecode": "02:13.700",
+            "end_timecode": "02:30.000",
+            "duration_frames": 489,
+            "duration_seconds": 16.3,
+            "action": "He secures the cloth comfortably, takes two steps, looks back at Tata. The flame next to her becomes calm once more.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, cub chirp, warm flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మన రహస్యం మనిద్దరి దగ్గరే!",
+                "start_frame": 4086,
+                "end_frame": 4177,
+                "start_timecode": "02:16.200",
+                "end_timecode": "02:19.233",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "రవ్వకి ఒక చిన్న కాపలాదారు దొరికింది.",
+                "start_frame": 4191,
+                "end_frame": 4298,
+                "start_timecode": "02:19.700",
+                "end_timecode": "02:23.267",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

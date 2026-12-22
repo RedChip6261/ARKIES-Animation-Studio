@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 107,
+    "title": "The Lamp Gives",
+    "title_te": "దీపం ఇచ్చింది",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Ila’s silver mirror was broken in episode 101; no intact magical mirror afterward. Tata’s cracked bell has spent its final note in episode 103. Krishna gives away his cultivated fire in episode 107; episode 108 portrays him as ordinary, with no restored divine aura.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Hollow throne room · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Gold tone, low heartbeat.",
+        "shots": [
+          {
+            "id": "E107_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 513,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.100",
+            "duration_frames": 513,
+            "duration_seconds": 17.1,
+            "action": "Throne Krishna extends diya light toward hollow chest, Kalanemi braces expecting absorption; Krishna stops and says no harm intended.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gold tone, low heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీ శక్తి నాకు అవసరం లేదు. నీ ఖాళీకి ఇంకో బంధి అవసరం లేదు.",
+                "start_frame": 77,
+                "end_frame": 305,
+                "start_timecode": "00:02.567",
+                "end_timecode": "00:10.167",
+                "estimated_seconds": 7.6
+              }
+            ],
+            "onscreen_title": {
+              "text": "107 · దీపం ఇచ్చింది",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E107_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 513,
+            "end_frame": 1064,
+            "start_timecode": "00:17.100",
+            "end_timecode": "00:35.467",
+            "duration_frames": 551,
+            "duration_seconds": 18.367,
+            "action": "Krishna steps close enough to hold his flame before Kalanemi's hollow chest. He refuses to drain the Emperor. The diya's light reflects in their faces.",
+            "camera": "MS open palm, close Emperor's disbelief.",
+            "audio": "Gold tone, low heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఖాళీ నింపడానికి ఇంకో ప్రాణం అక్కర్లేదు.",
+                "start_frame": 603,
+                "end_frame": 710,
+                "start_timecode": "00:20.100",
+                "end_timecode": "00:23.667",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నీ శక్తి పోతుంది. ఎందుకు?!",
+                "start_frame": 724,
+                "end_frame": 821,
+                "start_timecode": "00:24.133",
+                "end_timecode": "00:27.367",
+                "estimated_seconds": 3.23
+              }
+            ]
+          },
+          {
+            "id": "E107_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1064,
+            "end_frame": 1500,
+            "start_timecode": "00:35.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "Krishna releases first gold strand gently, darkness softens rather than fighting; Emperor senses warmth unfamiliar to him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gold tone, low heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నన్ను నాశనం చేయకుండా... నా దగ్గరికి ఎందుకు వచ్చావు?",
+                "start_frame": 1139,
+                "end_frame": 1298,
+                "start_timecode": "00:37.967",
+                "end_timecode": "00:43.267",
+                "estimated_seconds": 5.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Throne",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Heartbeat, expanding warm strings.",
+        "shots": [
+          {
+            "id": "E107_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 2007,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.900",
+            "duration_frames": 507,
+            "duration_seconds": 16.9,
+            "action": "Krishna gives remaining cultivated flame in fantasy transfer; trapped spirit energy disperses into free air, not into Krishna. Diya glow fades to ordinary light.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, expanding warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "పొంది నిల్వ చేసిన శక్తి అంతా ఇచ్చాడు. శూన్యం మొదటిసారి ఒక హృదయాన్ని గుర్తించింది.",
+                "start_frame": 1575,
+                "end_frame": 1803,
+                "start_timecode": "00:52.500",
+                "end_timecode": "01:00.100",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E107_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 2007,
+            "end_frame": 2568,
+            "start_timecode": "01:06.900",
+            "end_timecode": "01:25.600",
+            "duration_frames": 561,
+            "duration_seconds": 18.7,
+            "action": "Krishna releases all his cultivated flame into the void. The darkness softens; a tiny heartbeat sounds where no pulse existed. The trapped energy disperses rather than being claimed by Krishna.",
+            "camera": "Wide domain dissolving into warm particles, CU Emperor's pulse.",
+            "audio": "Heartbeat, expanding warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శక్తి ఉందని తీసుకునే హక్కు ఎవరికీ రాదు.",
+                "start_frame": 2093,
+                "end_frame": 2220,
+                "start_timecode": "01:09.767",
+                "end_timecode": "01:14.000",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఈ చప్పుడు... నా గుండెనా?",
+                "start_frame": 2234,
+                "end_frame": 2335,
+                "start_timecode": "01:14.467",
+                "end_timecode": "01:17.833",
+                "estimated_seconds": 3.37
+              }
+            ]
+          },
+          {
+            "id": "E107_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2568,
+            "end_frame": 3000,
+            "start_timecode": "01:25.600",
+            "end_timecode": "01:40.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Kalanemi feels first tiny heartbeat, lowers arms stunned. Krishna stumbles as aura vanishes; Shiva's voice approaches.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, expanding warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "నేను ఎన్నో వెలుగులు తీసుకున్నా... ఈ వేడి ఎప్పుడూ తెలియలేదు.",
+                "start_frame": 2637,
+                "end_frame": 2815,
+                "start_timecode": "01:27.900",
+                "end_timecode": "01:33.833",
+                "estimated_seconds": 5.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Aftermath",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Relief, alliance motif and quiet dawn.",
+        "shots": [
+          {
+            "id": "E107_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3381,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.700",
+            "duration_frames": 381,
+            "duration_seconds": 12.7,
+            "action": "Aftermath Shiva catches Krishna, checks he's safe; allies reunite, Karthik returns, Ila and Vishakha support survivors, Devadatta waits with rescued people.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Relief, alliance motif and quiet dawn.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా! నువ్వు బాగున్నావా?",
+                "start_frame": 3049,
+                "end_frame": 3122,
+                "start_timecode": "01:41.633",
+                "end_timecode": "01:44.067",
+                "estimated_seconds": 2.43
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను బాగున్నా. అందరూ బయటికి వచ్చారా?",
+                "start_frame": 3136,
+                "end_frame": 3248,
+                "start_timecode": "01:44.533",
+                "end_timecode": "01:48.267",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E107_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3381,
+            "end_frame": 4170,
+            "start_timecode": "01:52.700",
+            "end_timecode": "02:19.000",
+            "duration_frames": 789,
+            "duration_seconds": 26.3,
+            "action": "The hollow sphere dissolves gradually. Shiva reaches Krishna and catches him as his divine glow fades. Beyond the gate, the allied survivors reunite: Karthik returns with the rear guard, Ila supports Vishakha, and Devadatta waits with the rescued refugees. Tata is carried safely to the healers.",
+            "camera": "Wide reunions, CU ordinary palm and surviving diya.",
+            "audio": "Relief, alliance motif and quiet dawn.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా! నీ అగ్ని ఎక్కడుంది?",
+                "start_frame": 3437,
+                "end_frame": 3529,
+                "start_timecode": "01:54.567",
+                "end_timecode": "01:57.633",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇప్పుడు నాకు కనిపించట్లేదు రా. కానీ అందరూ బయటికి వచ్చారుగా.",
+                "start_frame": 3543,
+                "end_frame": 3713,
+                "start_timecode": "01:58.100",
+                "end_timecode": "02:03.767",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "బ్రహ్మ స్థాయిని పొందగలిగిన బాలుడు తన వెలుగుని ఇచ్చాడు. విజయం అతని సొత్తు కాదు, అందరికీ దొరికిన స్వేచ్ఛ.",
+                "start_frame": 3727,
+                "end_frame": 4017,
+                "start_timecode": "02:04.233",
+                "end_timecode": "02:13.900",
+                "estimated_seconds": 9.67
+              }
+            ]
+          },
+          {
+            "id": "E107_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4170,
+            "end_frame": 4500,
+            "start_timecode": "02:19.000",
+            "end_timecode": "02:30.000",
+            "duration_frames": 330,
+            "duration_seconds": 11.0,
+            "action": "Shiva turns Krishna toward freed people, then extends hand. Krishna takes it as ordinary boy, final horizon brightens.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Relief, alliance motif and quiet dawn.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అందరూ సురక్షితంగా ఉన్నారు. ఇప్పుడు ఇంటికి పోదాం రా.",
+                "start_frame": 4219,
+                "end_frame": 4369,
+                "start_timecode": "02:20.633",
+                "end_timecode": "02:25.633",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

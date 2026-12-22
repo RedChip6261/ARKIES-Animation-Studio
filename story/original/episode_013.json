@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 13,
+    "title": "Sleepless",
+    "title_te": "నిద్రలేని కళ్ళు",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Lakshmi's courtyard · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Breakfast sounds and leaves, gentle worried flute.",
+        "shots": [
+          {
+            "id": "E013_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 497,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.567",
+            "duration_frames": 497,
+            "duration_seconds": 16.567,
+            "action": "WS morning household; Lakshmi sets breakfast, Shiva knocks on the post. Krishna arrives late, drooping over the bowl.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Breakfast sounds and leaves, gentle worried flute.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "రాత్రంతా నిద్ర పట్టలేదా నాయనా?",
+                "start_frame": 74,
+                "end_frame": 165,
+                "start_timecode": "00:02.467",
+                "end_timecode": "00:05.500",
+                "estimated_seconds": 3.03
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కాస్త అలసట అమ్మమ్మా. తర్వాత తాగుతా.",
+                "start_frame": 179,
+                "end_frame": 296,
+                "start_timecode": "00:05.967",
+                "end_timecode": "00:09.867",
+                "estimated_seconds": 3.9
+              }
+            ],
+            "onscreen_title": {
+              "text": "013 · నిద్రలేని కళ్ళు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E013_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 497,
+            "end_frame": 1084,
+            "start_timecode": "00:16.567",
+            "end_timecode": "00:36.133",
+            "duration_frames": 587,
+            "duration_seconds": 19.567,
+            "action": "Krishna falls asleep over his untouched buttermilk. Shiva tosses him a peanut and gets no response.",
+            "camera": "CU bowl untouched; shift to Shiva approaching with peanut.",
+            "audio": "Breakfast sounds and leaves, gentle worried flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఏమైంది మామా? నీకు ఇష్టమైన మజ్జిగ కూడా ముట్టలేదు.",
+                "start_frame": 576,
+                "end_frame": 726,
+                "start_timecode": "00:19.200",
+                "end_timecode": "00:24.200",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఏమీ లేదు. రాత్రి నిద్ర పట్టలేదు అంతే.",
+                "start_frame": 740,
+                "end_frame": 871,
+                "start_timecode": "00:24.667",
+                "end_timecode": "00:29.033",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E013_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1084,
+            "end_frame": 1500,
+            "start_timecode": "00:36.133",
+            "end_timecode": "00:50.000",
+            "duration_frames": 416,
+            "duration_seconds": 13.867,
+            "action": "Shiva snaps fingers near Krishna, gets only a sleepy blink. He looks from the muddy soles to the clean yard and frowns.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Breakfast sounds and leaves, gentle worried flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఈ మధ్య నువ్వు నాతో ఆడటమే తగ్గించావు.",
+                "start_frame": 1162,
+                "end_frame": 1289,
+                "start_timecode": "00:38.733",
+                "end_timecode": "00:42.967",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Courtyard bench",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Soft broom, sleepy breathing, subdued strings.",
+        "shots": [
+          {
+            "id": "E013_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1928,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.267",
+            "duration_frames": 428,
+            "duration_seconds": 14.267,
+            "action": "MS Shiva lifts blanket from peg and drapes it over Krishna; red forest mud crumbles onto the courtyard floor.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft broom, sleepy breathing, subdued strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నాకు చెప్పకుండా ఎక్కడికి వెళ్తున్నావో తెలియట్లేదు రా.",
+                "start_frame": 1576,
+                "end_frame": 1721,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:57.367",
+                "estimated_seconds": 4.83
+              }
+            ]
+          },
+          {
+            "id": "E013_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1928,
+            "end_frame": 2496,
+            "start_timecode": "01:04.267",
+            "end_timecode": "01:23.200",
+            "duration_frames": 568,
+            "duration_seconds": 18.933,
+            "action": "Shiva puts his own blanket over Krishna and notices red forest mud on the boy's soles. Lakshmi silently sweeps the evidence away.",
+            "camera": "Over-shoulder on Lakshmi sweeping mud and looking back.",
+            "audio": "Soft broom, sleepy breathing, subdued strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఈ మట్టి మన వీధిలోది కాదు కదా అమ్మమ్మా?",
+                "start_frame": 2014,
+                "end_frame": 2160,
+                "start_timecode": "01:07.133",
+                "end_timecode": "01:12.000",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "పిల్లాడికి నిద్ర రానివ్వు శివా.",
+                "start_frame": 2174,
+                "end_frame": 2262,
+                "start_timecode": "01:12.467",
+                "end_timecode": "01:15.400",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E013_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2496,
+            "end_frame": 3000,
+            "start_timecode": "01:23.200",
+            "end_timecode": "01:40.000",
+            "duration_frames": 504,
+            "duration_seconds": 16.8,
+            "action": "Lakshmi wipes the ground without answering, gestures for Shiva to lower his voice. Shiva sits beside his sleeping friend rather than follow the marks.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft broom, sleepy breathing, subdued strings.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నిద్రపోయే పిల్లాడిని లేపొద్దు శివా.",
+                "start_frame": 2578,
+                "end_frame": 2674,
+                "start_timecode": "01:25.933",
+                "end_timecode": "01:29.133",
+                "estimated_seconds": 3.2
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "సరే, కానీ లేచాక మాట్లాడతాను.",
+                "start_frame": 2688,
+                "end_frame": 2780,
+                "start_timecode": "01:29.600",
+                "end_timecode": "01:32.667",
+                "estimated_seconds": 3.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Doorway · evening",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Night insects begin; music a small unresolved phrase.",
+        "shots": [
+          {
+            "id": "E013_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3376,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.533",
+            "duration_frames": 376,
+            "duration_seconds": 12.533,
+            "action": "Evening match cut blanket folds as Krishna wakes; Shiva waits by the door with a lantern and unfinished game pieces.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night insects begin; music a small unresolved phrase.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మన ఆట మధ్యలోనే ఆగిపోయింది. ఇవాళ పూర్తి చేద్దామా?",
+                "start_frame": 3061,
+                "end_frame": 3211,
+                "start_timecode": "01:42.033",
+                "end_timecode": "01:47.033",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E013_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3376,
+            "end_frame": 4021,
+            "start_timecode": "01:52.533",
+            "end_timecode": "02:14.033",
+            "duration_frames": 645,
+            "duration_seconds": 21.5,
+            "action": "Krishna wakes and finds Shiva waiting with a lantern. He nearly confesses, then remembers Tata's warning.",
+            "camera": "Two-shot, expression Krishna almost speaks, stops.",
+            "audio": "Night insects begin; music a small unresolved phrase.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఏదైనా కష్టం ఉంటే చెప్పరా.",
+                "start_frame": 3439,
+                "end_frame": 3527,
+                "start_timecode": "01:54.633",
+                "end_timecode": "01:57.567",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "చెబుతాను మామా. ఇంకా కొంచెం సమయం ఇవ్వు.",
+                "start_frame": 3541,
+                "end_frame": 3672,
+                "start_timecode": "01:58.033",
+                "end_timecode": "02:02.400",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మంట పెరుగుతున్న కొద్దీ వారి మధ్య చెప్పని మాటలూ పెరిగాయి.",
+                "start_frame": 3686,
+                "end_frame": 3852,
+                "start_timecode": "02:02.867",
+                "end_timecode": "02:08.400",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E013_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4021,
+            "end_frame": 4500,
+            "start_timecode": "02:14.033",
+            "end_timecode": "02:30.000",
+            "duration_frames": 479,
+            "duration_seconds": 15.967,
+            "action": "Krishna accepts one piece but sees the forest light fading. He squeezes Shiva's hand, then sets the game piece by the lantern.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Night insects begin; music a small unresolved phrase.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కొంచెం పని ఉంది మామా. తిరిగొచ్చాక ఆడదాం.",
+                "start_frame": 4083,
+                "end_frame": 4214,
+                "start_timecode": "02:16.100",
+                "end_timecode": "02:20.467",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "మళ్లీ పని? సరే... జాగ్రత్త.",
+                "start_frame": 4228,
+                "end_frame": 4333,
+                "start_timecode": "02:20.933",
+                "end_timecode": "02:24.433",
+                "estimated_seconds": 3.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

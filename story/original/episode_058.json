@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 58,
+    "title": "Run Home",
+    "title_te": "ఇంటికి పరుగు",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Southern road · dusk",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Running, tense drums.",
+        "shots": [
+          {
+            "id": "E058_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 506,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.867",
+            "duration_frames": 506,
+            "duration_seconds": 16.867,
+            "action": "Road ridge long shot, ash plume visible, boys sprint with Chinni held securely. Shiva checks Krishna's bag strap.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Running, tense drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వెలిగిన దీపం జాగ్రత్తగా పట్టుకో మామా. అది మనకి దారి చూపుతుంది.",
+                "start_frame": 86,
+                "end_frame": 275,
+                "start_timecode": "00:02.867",
+                "end_timecode": "00:09.167",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "058 · ఇంటికి పరుగు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E058_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 506,
+            "end_frame": 1074,
+            "start_timecode": "00:16.867",
+            "end_timecode": "00:35.800",
+            "duration_frames": 568,
+            "duration_seconds": 18.933,
+            "action": "Krishna and Shiva sprint toward the village, Chinni perched on Krishna's shoulder. Krishna shields the diya from the wind.",
+            "camera": "Side tracking alternating feet, shielded diya.",
+            "audio": "Running, tense drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇంకో కొండ దాటితే మన ఊరు!",
+                "start_frame": 602,
+                "end_frame": 709,
+                "start_timecode": "00:20.067",
+                "end_timecode": "00:23.633",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "త్వరగా మామా. పొగ పెరుగుతోంది.",
+                "start_frame": 723,
+                "end_frame": 815,
+                "start_timecode": "00:24.100",
+                "end_timecode": "00:27.167",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E058_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1074,
+            "end_frame": 1500,
+            "start_timecode": "00:35.800",
+            "end_timecode": "00:50.000",
+            "duration_frames": 426,
+            "duration_seconds": 14.2,
+            "action": "Krishna slows just enough to keep Chinni steady, asks traveller direction, resumes with Shiva.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Running, tense drums.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక్కడి నుంచి నేరుగా మన చెరువు దారి!",
+                "start_frame": 1155,
+                "end_frame": 1282,
+                "start_timecode": "00:38.500",
+                "end_timecode": "00:42.733",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Rocky path",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Stone grit, quick breaths.",
+        "shots": [
+          {
+            "id": "E058_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1932,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.400",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Rocky path Shiva stumbles on loose sandal. Krishna catches forearm before fall, they stop together.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone grit, quick breaths.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "చెప్పు తెగిపోయింది! నువ్వు ముందు వెళ్లు.",
+                "start_frame": 1586,
+                "end_frame": 1698,
+                "start_timecode": "00:52.867",
+                "end_timecode": "00:56.600",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E058_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1932,
+            "end_frame": 2550,
+            "start_timecode": "01:04.400",
+            "end_timecode": "01:25.000",
+            "duration_frames": 618,
+            "duration_seconds": 20.6,
+            "action": "Shiva's sandal strap snaps. Krishna stops long enough to help; Shiva kicks the broken sandal aside, and Krishna abandons his own to match pace.",
+            "camera": "Low feet as they discard sandals, close on linked hands.",
+            "audio": "Stone grit, quick breaths.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా కోసం ఆగకు!",
+                "start_frame": 2041,
+                "end_frame": 2110,
+                "start_timecode": "01:08.033",
+                "end_timecode": "01:10.333",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మనం కలిసి వస్తామని మాటిచ్చా. కలిసి వెళ్దాం.",
+                "start_frame": 2124,
+                "end_frame": 2255,
+                "start_timecode": "01:10.800",
+                "end_timecode": "01:15.167",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E058_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2550,
+            "end_frame": 3000,
+            "start_timecode": "01:25.000",
+            "end_timecode": "01:40.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "Krishna refuses to abandon friend, adjusts pack and resumes with matched stride.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone grit, quick breaths.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒకరి ప్రాణం కోసం ఇంకొకరిని వదిలే పని చేయం.",
+                "start_frame": 2632,
+                "end_frame": 2778,
+                "start_timecode": "01:27.733",
+                "end_timecode": "01:32.600",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Village outskirts · night",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Windless hush, low lament.",
+        "shots": [
+          {
+            "id": "E058_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3441,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.700",
+            "duration_frames": 441,
+            "duration_seconds": 14.7,
+            "action": "Approach village boundary, normal sound dies off. Krishna calls Lakshmi; Shiva lifts hand warning him to listen.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Windless hush, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, కుక్కల శబ్దం కూడా లేదు. ఏదో మాయ ఉంది.",
+                "start_frame": 3072,
+                "end_frame": 3246,
+                "start_timecode": "01:42.400",
+                "end_timecode": "01:48.200",
+                "estimated_seconds": 5.8
+              }
+            ]
+          },
+          {
+            "id": "E058_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3441,
+            "end_frame": 4122,
+            "start_timecode": "01:54.700",
+            "end_timecode": "02:17.400",
+            "duration_frames": 681,
+            "duration_seconds": 22.7,
+            "action": "Ash drifts across the road where no birds call. Krishna lifts the glowing diya carefully and sees the dark homes.",
+            "camera": "WS empty houses, CU diya bending toward village.",
+            "audio": "Windless hush, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా! ఎక్కడున్నావు?",
+                "start_frame": 3522,
+                "end_frame": 3601,
+                "start_timecode": "01:57.400",
+                "end_timecode": "02:00.033",
+                "estimated_seconds": 2.63
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, నిశ్శబ్దం వినిపిస్తోందా?",
+                "start_frame": 3615,
+                "end_frame": 3700,
+                "start_timecode": "02:00.500",
+                "end_timecode": "02:03.333",
+                "estimated_seconds": 2.83
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "వారు ఇంటికి చేరారు. కానీ అది వాళ్లు విడిచిన ఊరు కాదు.",
+                "start_frame": 3714,
+                "end_frame": 3903,
+                "start_timecode": "02:03.800",
+                "end_timecode": "02:10.100",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E058_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4122,
+            "end_frame": 4500,
+            "start_timecode": "02:17.400",
+            "end_timecode": "02:30.000",
+            "duration_frames": 378,
+            "duration_seconds": 12.6,
+            "action": "Krishna shields lamp and chooses slow cautious approach instead of reckless dash. Final shot ash-covered welcome post.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Windless hush, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇదే మన ఊరా? అమ్మమ్మ ఎక్కడుంది?",
+                "start_frame": 4194,
+                "end_frame": 4306,
+                "start_timecode": "02:19.800",
+                "end_timecode": "02:23.533",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 80,
+    "title": "Vayudurga",
+    "title_te": "వాయుదుర్గం",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Vayudurga archery terrace · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Gusts, fluttering cloth.",
+        "shots": [
+          {
+            "id": "E080_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 440,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.667",
+            "duration_frames": 440,
+            "duration_seconds": 14.667,
+            "action": "Vayudurga archery terrace over cliffs; wind archers demonstrate arrows drifting. Shiva watches flags instead of rushing to shoot.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gusts, fluttering cloth.",
+            "dialogue": [
+              {
+                "speaker_te": "వాయు గురువు",
+                "text_te": "గాలిని ఎదుర్కొనే బాణం వదలగలవా శివా?",
+                "start_frame": 90,
+                "end_frame": 197,
+                "start_timecode": "00:03.000",
+                "end_timecode": "00:06.567",
+                "estimated_seconds": 3.57
+              }
+            ],
+            "onscreen_title": {
+              "text": "080 · వాయుదుర్గం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E080_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 440,
+            "end_frame": 1066,
+            "start_timecode": "00:14.667",
+            "end_timecode": "00:35.533",
+            "duration_frames": 626,
+            "duration_seconds": 20.867,
+            "action": "Wind archers challenge Shiva to hit a target across swirling currents. Karthik watches the banners and offers to help.",
+            "camera": "WS terrace, tracking eyes from target to tied banner.",
+            "audio": "Gusts, fluttering cloth.",
+            "dialogue": [
+              {
+                "speaker_te": "వాయు గురువు",
+                "text_te": "ఎదురు గాలిలో గురి ఎలా చేరుతుంది?",
+                "start_frame": 541,
+                "end_frame": 648,
+                "start_timecode": "00:18.033",
+                "end_timecode": "00:21.600",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "గాలిని ఓడించాల్సిన పని లేదు. దాన్ని వినాలి.",
+                "start_frame": 662,
+                "end_frame": 793,
+                "start_timecode": "00:22.067",
+                "end_timecode": "00:26.433",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E080_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1066,
+            "end_frame": 1500,
+            "start_timecode": "00:35.533",
+            "end_timecode": "00:50.000",
+            "duration_frames": 434,
+            "duration_seconds": 14.467,
+            "action": "Shiva asks to examine flag and notices knot prevents true wind direction. Karthik nods not to intervene.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gusts, fluttering cloth.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "గాలి ఏం చెబుతోందో ముందుగా వినాలి.",
+                "start_frame": 1154,
+                "end_frame": 1261,
+                "start_timecode": "00:38.467",
+                "end_timecode": "00:42.033",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Terrace",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Bow, target thud, wind chime.",
+        "shots": [
+          {
+            "id": "E080_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1902,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.400",
+            "duration_frames": 402,
+            "duration_seconds": 13.4,
+            "action": "Shiva loosens flag so it shows current direction; waits for change, makes one controlled fantasy shot at target.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bow, target thud, wind chime.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇప్పుడు గాలి మారింది!",
+                "start_frame": 1590,
+                "end_frame": 1659,
+                "start_timecode": "00:53.000",
+                "end_timecode": "00:55.300",
+                "estimated_seconds": 2.3
+              }
+            ]
+          },
+          {
+            "id": "E080_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1902,
+            "end_frame": 2579,
+            "start_timecode": "01:03.400",
+            "end_timecode": "01:25.967",
+            "duration_frames": 677,
+            "duration_seconds": 22.567,
+            "action": "Shiva notices a tied flag preventing the air's direction from being visible. He loosens the knot and waits for a natural wind shift; the archers see his understanding.",
+            "camera": "OTS banner and arrow arc toward practice target.",
+            "audio": "Bow, target thud, wind chime.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇప్పుడు చూడండి. గాలి ఎప్పుడు మారుతుందో మనకే చెబుతోంది.",
+                "start_frame": 2007,
+                "end_frame": 2157,
+                "start_timecode": "01:06.900",
+                "end_timecode": "01:11.900",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "బాణం వదలకుండానే పరీక్షకి సమాధానం ఇచ్చావు.",
+                "start_frame": 2171,
+                "end_frame": 2294,
+                "start_timecode": "01:12.367",
+                "end_timecode": "01:16.467",
+                "estimated_seconds": 4.1
+              }
+            ]
+          },
+          {
+            "id": "E080_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2579,
+            "end_frame": 3000,
+            "start_timecode": "01:25.967",
+            "end_timecode": "01:40.000",
+            "duration_frames": 421,
+            "duration_seconds": 14.033,
+            "action": "Archers applaud technique and humility; Shiva lowers bow and helps restore flag neatly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bow, target thud, wind chime.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "బాణం ఒక్కటే గెలవలేదు. గాలి కూడా తోడైంది.",
+                "start_frame": 2657,
+                "end_frame": 2788,
+                "start_timecode": "01:28.567",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Watchtower",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, alliance theme.",
+        "shots": [
+          {
+            "id": "E080_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3462,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Watchtower Shiva shares evidence of danger; master sees cloud routes and agrees to alert council. Ila puts map on table.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, alliance theme.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఐదు రాజ్యాల దారులు కలిస్తే ఒక్కదానికీ ఒంటరి ప్రమాదం ఉండదు.",
+                "start_frame": 3080,
+                "end_frame": 3246,
+                "start_timecode": "01:42.667",
+                "end_timecode": "01:48.200",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E080_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3462,
+            "end_frame": 4100,
+            "start_timecode": "01:55.400",
+            "end_timecode": "02:16.667",
+            "duration_frames": 638,
+            "duration_seconds": 21.267,
+            "action": "Shiva demonstrates one controlled shot, then tells the master how the Shunya attack could reach their towers. The master agrees to send scouts and a delegate.",
+            "camera": "Wide towers with allied scouts departing.",
+            "audio": "Wind, alliance theme.",
+            "dialogue": [
+              {
+                "speaker_te": "వాయు గురువు",
+                "text_te": "గాలికి వ్యతిరేకంగా కాదు, గాలితో పాటు పోరాడావు.",
+                "start_frame": 3556,
+                "end_frame": 3687,
+                "start_timecode": "01:58.533",
+                "end_timecode": "02:02.900",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "శూన్యానికి ఎదురు నిలవడానికి కూడా మనం కలిసి ఉండాలి.",
+                "start_frame": 3701,
+                "end_frame": 3847,
+                "start_timecode": "02:03.367",
+                "end_timecode": "02:08.233",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E080_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4100,
+            "end_frame": 4500,
+            "start_timecode": "02:16.667",
+            "end_timecode": "02:30.000",
+            "duration_frames": 400,
+            "duration_seconds": 13.333,
+            "action": "Master offers cooperation, group heads toward Prithvigiri. Shiva touches bow as earth motif begins.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, alliance theme.",
+            "dialogue": [
+              {
+                "speaker_te": "వాయు గురువు",
+                "text_te": "గాలి మీ వార్తని అన్ని దారుల్లోకి తీసుకెళ్తుంది.",
+                "start_frame": 4174,
+                "end_frame": 4301,
+                "start_timecode": "02:19.133",
+                "end_timecode": "02:23.367",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

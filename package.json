@@ -1,0 +1,20 @@
+{
+  "name": "arkies-sunforge",
+  "version": "1.2.0",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "audit": "node tools/audit.mjs",
+    "blender": "node tools/blender/cache.mjs",
+    "validate": "node tools/validate_glb.mjs",
+    "studio": "node tools/studio.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "dependencies": {
+    "gltf-validator": "^2.0.0-dev.3.10"
+  }
+}

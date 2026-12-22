@@ -1,0 +1,16 @@
+{
+  "decoded_frames": 1440,
+  "fps": 24.0,
+  "flagged_frames": 0,
+  "thresholds": {
+    "gray_edge_step": 14,
+    "edge_density": 0.085,
+    "luma_sigma": 12,
+    "handle_seconds": 0.5
+  },
+  "scope": "Review hints for constant-rate video. Picture and frame48 ranges are inclusive. Seconds are clip-relative with an exclusive end. Wipes and sparse artwork may trigger flags. Detailed obstructions may escape detection. Review the clip even when no frames are flagged.",
+  "review": [],
+  "movie": "assembled.mp4",
+  "sha256": "10e94ce64a7ddffccab189424be143e9fb05169c4a2d73252fbbf75f7ab6f988",
+  "frame_log": "Nirbala_Opening_60s.frames.json"
+}

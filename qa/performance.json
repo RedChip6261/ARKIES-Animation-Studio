@@ -1,0 +1,983 @@
+{
+  "poses": 5883,
+  "samples": 303,
+  "limits": "Each motion 48 Hz at local clock. Arm and leg lengths and rotations excluding fingers. Floor and arm versus wall on sampled meshes only. Plant means both consecutive ankle heights within .001 of 21.99.",
+  "all": {
+    "sunforge": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 27,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053442586213350296,
+        "frame": 528,
+        "which": ""
+      },
+      "delta": {
+        "value": 50.47953351018818,
+        "frame": 252,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 23.83214293088959,
+        "frame": 252,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 0.00016987716819283916,
+        "frame": 369,
+        "which": 1
+      }
+    },
+    "idle": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 0.6818926378873171,
+        "frame": 1,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 0.2509794458697099,
+        "frame": 61,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "breathe": {
+      "lengthError": {
+        "value": 9.947598300641403e-14,
+        "frame": 54,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 0.747414113333132,
+        "frame": 1,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 0.2509794458639012,
+        "frame": 61,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 17,
+        "which": 0
+      }
+    },
+    "talk": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 72,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 2.9337987736259636,
+        "frame": 2,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 1.5714055886919631,
+        "frame": 112,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 2,
+        "which": 0
+      }
+    },
+    "walk": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 27,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 2.2888195871928474e-7,
+        "frame": 151,
+        "which": ""
+      },
+      "delta": {
+        "value": 12.089306545238513,
+        "frame": 38,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 4.890098444861999,
+        "frame": 10,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 0.00006597737327110392,
+        "frame": 81,
+        "which": 1
+      }
+    },
+    "run": {
+      "lengthError": {
+        "value": 5.684341886080802e-14,
+        "frame": 5,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 7.618938866471581e-7,
+        "frame": 24,
+        "which": ""
+      },
+      "delta": {
+        "value": 39.94146529118032,
+        "frame": 32,
+        "which": "foot0"
+      },
+      "angular": {
+        "value": 17.934359394412315,
+        "frame": 32,
+        "which": "L1"
+      }
+    },
+    "sprint": {
+      "lengthError": {
+        "value": 1.1368683772161603e-13,
+        "frame": 124,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.002003523986786604,
+        "frame": 24,
+        "which": ""
+      },
+      "delta": {
+        "value": 46.99441187788278,
+        "frame": 80,
+        "which": "foot0"
+      },
+      "angular": {
+        "value": 20.640490704979115,
+        "frame": 107,
+        "which": "L1"
+      }
+    },
+    "jump": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 25,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.05344272777438164,
+        "frame": 96,
+        "which": ""
+      },
+      "delta": {
+        "value": 50.47953351018818,
+        "frame": 24,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 23.83214293088959,
+        "frame": 24,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 0.00016711816062284877,
+        "frame": 9,
+        "which": 1
+      }
+    },
+    "land": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 3,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.05344194918870926,
+        "frame": 24,
+        "which": ""
+      },
+      "delta": {
+        "value": 30.88817873616336,
+        "frame": 8,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 9.58835927977076,
+        "frame": 7,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 0.00012929313089811176,
+        "frame": 39,
+        "which": 0
+      }
+    },
+    "kneel": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 20,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 7.98565567349394,
+        "frame": 31,
+        "which": "foot0"
+      },
+      "angular": {
+        "value": 3.185026799764526,
+        "frame": 21,
+        "which": "A0"
+      },
+      "adjacentPlant": {
+        "value": 0.00006545913806665205,
+        "frame": 3,
+        "which": 0
+      }
+    },
+    "sit": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 36,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 0.21091620595165553,
+        "frame": 1,
+        "which": "E1"
+      },
+      "angular": {
+        "value": 0.11885604599892187,
+        "frame": 1,
+        "which": "L1"
+      },
+      "adjacentPlant": {
+        "value": 5.684341886080802e-14,
+        "frame": 3,
+        "which": 0
+      }
+    },
+    "meditate": {
+      "lengthError": {
+        "value": 4.263256414560601e-14,
+        "frame": 6,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 0.18559291480224097,
+        "frame": 1,
+        "which": "E1"
+      },
+      "angular": {
+        "value": 0.1593582812223792,
+        "frame": 1,
+        "which": "U1"
+      },
+      "adjacentPlant": {
+        "value": 2.842170943040401e-14,
+        "frame": 1,
+        "which": 1
+      }
+    },
+    "train": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 56,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 11.111512236506034,
+        "frame": 37,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 4.59202480063022,
+        "frame": 33,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 2.1316282072803006e-14,
+        "frame": 61,
+        "which": 1
+      }
+    },
+    "sword": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 56,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 11.111512236506034,
+        "frame": 37,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 6.020779303729766,
+        "frame": 36,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 2.1316282072803006e-14,
+        "frame": 61,
+        "which": 1
+      }
+    },
+    "strike": {
+      "lengthError": {
+        "value": 5.684341886080802e-14,
+        "frame": 2,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.05344243347644806,
+        "frame": 48,
+        "which": ""
+      },
+      "delta": {
+        "value": 28.483093958302533,
+        "frame": 19,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 11.944571203102662,
+        "frame": 20,
+        "which": "U0"
+      },
+      "adjacentPlant": {
+        "value": 0.00016987716816441924,
+        "frame": 17,
+        "which": 1
+      }
+    },
+    "combo": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 127,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.05344288423657417,
+        "frame": 192,
+        "which": ""
+      },
+      "delta": {
+        "value": 28.483093958302533,
+        "frame": 19,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 11.944571203102662,
+        "frame": 20,
+        "which": "U0"
+      },
+      "adjacentPlant": {
+        "value": 0.00016987716816441924,
+        "frame": 17,
+        "which": 1
+      }
+    },
+    "dodge": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 95,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 2.7317189867150304,
+        "frame": 21,
+        "which": "E1"
+      },
+      "angular": {
+        "value": 1.4580571258845925,
+        "frame": 46,
+        "which": "U0"
+      },
+      "adjacentPlant": {
+        "value": 3.1776437161565096e-14,
+        "frame": 47,
+        "which": 1
+      }
+    },
+    "block": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 1,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 5.198991986525128,
+        "frame": 12,
+        "which": "E1"
+      },
+      "angular": {
+        "value": 2.8285641713772844,
+        "frame": 12,
+        "which": "U1"
+      },
+      "adjacentPlant": {
+        "value": 1.4210854715202004e-14,
+        "frame": 7,
+        "which": 0
+      }
+    },
+    "fall": {
+      "lengthError": {
+        "value": 7.105427357601002e-14,
+        "frame": 7,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 22.682263834999123,
+        "frame": 15,
+        "which": "foot0"
+      },
+      "angular": {
+        "value": 9.002998362296664,
+        "frame": 12,
+        "which": "A0"
+      },
+      "adjacentPlant": {
+        "value": 0.0006649492749031444,
+        "frame": 18,
+        "which": 0
+      }
+    },
+    "hurt": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 26,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 16.79632628961522,
+        "frame": 16,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 9.59654736801323,
+        "frame": 16,
+        "which": "L0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 24,
+        "which": 0
+      }
+    },
+    "cultivate": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 3.6329232541290315,
+        "frame": 43,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 2.8662997225610765,
+        "frame": 30,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "awaken": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 3.914164793473267,
+        "frame": 38,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 2.9444750348765347,
+        "frame": 29,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "reach": {
+      "lengthError": {
+        "value": 9.947598300641403e-14,
+        "frame": 6,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 6.45979190773375,
+        "frame": 22,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 4.86236845052531,
+        "frame": 14,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "beckon": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 72,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 6.749452885628574,
+        "frame": 33,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 4.777833380168821,
+        "frame": 12,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 2,
+        "which": 0
+      }
+    },
+    "react": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 1.0231861808460412,
+        "frame": 27,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 0.2509794458639012,
+        "frame": 61,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "stone": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "wallPenetration": {
+        "value": 0,
+        "frame": 0,
+        "which": 0
+      },
+      "delta": {
+        "value": 6.062961760176044,
+        "frame": 35,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 10.117943210437675,
+        "frame": 37,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      },
+      "contact": {
+        "value": 2.842170943040401e-14,
+        "frame": 67,
+        "which": 0
+      },
+      "normal": {
+        "value": 2.220446049250313e-16,
+        "frame": 60,
+        "which": 0
+      }
+    },
+    "stoneOne": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "wallPenetration": {
+        "value": 0,
+        "frame": 0,
+        "which": 0
+      },
+      "delta": {
+        "value": 5.7725830911211355,
+        "frame": 35,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 10.117943210437675,
+        "frame": 37,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      },
+      "contact": {
+        "value": 2.842170943040401e-14,
+        "frame": 75,
+        "which": 1
+      },
+      "normal": {
+        "value": 2.220446049250313e-16,
+        "frame": 60,
+        "which": 1
+      }
+    },
+    "withdraw": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "wallPenetration": {
+        "value": 0,
+        "frame": 0,
+        "which": 0
+      },
+      "delta": {
+        "value": 5.008391924984299,
+        "frame": 33,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 8.300482741350647,
+        "frame": 29,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "wipe": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 98,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "wallPenetration": {
+        "value": 0,
+        "frame": 0,
+        "which": 0
+      },
+      "delta": {
+        "value": 7.159008656731412,
+        "frame": 101,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 11.430797756261518,
+        "frame": 99,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 52,
+        "which": 1
+      }
+    },
+    "support": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 121,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 8.198807796294535,
+        "frame": 20,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 5.125953342840305,
+        "frame": 28,
+        "which": "L0"
+      },
+      "adjacentPlant": {
+        "value": 7.944109290391274e-15,
+        "frame": 143,
+        "which": 1
+      }
+    },
+    "rub": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 33,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 5.255352267185754,
+        "frame": 21,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 5.534625947354883,
+        "frame": 16,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 5.329070518200751e-15,
+        "frame": 36,
+        "which": 1
+      }
+    },
+    "wrist": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 33,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 5.5384396251201515,
+        "frame": 22,
+        "which": "W1"
+      },
+      "angular": {
+        "value": 3.6220894255121996,
+        "frame": 15,
+        "which": "handQ1"
+      },
+      "adjacentPlant": {
+        "value": 5.329070518200751e-15,
+        "frame": 36,
+        "which": 1
+      }
+    },
+    "laugh": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 25,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 10.311454249136533,
+        "frame": 17,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 5.562907497444118,
+        "frame": 21,
+        "which": "L0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 15,
+        "which": 1
+      }
+    },
+    "point": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 72,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 6.435053888001279,
+        "frame": 22,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 6.986106876684405,
+        "frame": 21,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 3.552713678800501e-15,
+        "frame": 2,
+        "which": 0
+      }
+    },
+    "pull": {
+      "lengthError": {
+        "value": 8.526512829121202e-14,
+        "frame": 121,
+        "which": ""
+      },
+      "floorPenetration": {
+        "value": 0.053438834846019745,
+        "frame": 0,
+        "which": ""
+      },
+      "delta": {
+        "value": 3.8520625819647663,
+        "frame": 18,
+        "which": "W0"
+      },
+      "angular": {
+        "value": 3.745291513386112,
+        "frame": 16,
+        "which": "handQ0"
+      },
+      "adjacentPlant": {
+        "value": 7.944109290391274e-15,
+        "frame": 143,
+        "which": 1
+      }
+    }
+  },
+  "failures": []
+}

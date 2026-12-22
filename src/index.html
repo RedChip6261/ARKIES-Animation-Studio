@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121215"><title>Krishna · ARKIES</title>
+<style>
+:root{color-scheme:dark;--muted:#aaa8b2;--cream:#f7efe1;--amber:#ffbb76;--line:#38373e}
+*{box-sizing:border-box}
+body{margin:0;background:#121215;color:var(--cream);font-family:Manrope,Arial,sans-serif;font-size:14px;overscroll-behavior:none}
+main{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;gap:clamp(24px,5vw,84px);padding:25px}
+h1{font:normal 54px/1.18 Georgia,serif;margin:4px 0 6px;letter-spacing:-1.4px}
+button,input{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:680;padding:9px 13px;border-radius:11px;transition:background .2s}
+button:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+button:hover{background:#2c2b30}
+button.selected{color:var(--amber);background:rgba(255,182,103,.12)}
+svg{height:20px;width:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;flex-shrink:0}
+#window{position:relative;width:min(50vw,calc((100dvh - 50px) * .5625));height:auto;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#302124;box-shadow:0 19px 70px #0006}
+canvas{display:block;touch-action:none;width:100%;height:100%;cursor:grab}
+canvas:active{cursor:grabbing}
+#help,#warn{position:absolute;bottom:3%;width:max-content;max-width:90%;left:50%;transform:translateX(-50%);padding:9px 16px;border-radius:40px;text-align:center;line-height:1.5;font-size:12px;font-weight:580;background:#170e1c99;color:white;pointer-events:none;transition:opacity .4s}
+#warn{bottom:42%;border-radius:12px}
+aside{width:min(35vw,365px);display:flex;flex-direction:column;gap:19px}
+header{padding-bottom:8px;border-bottom:1px solid var(--line)}
+#studio{display:flex;align-items:center;gap:9px;color:var(--amber);font-size:11px;letter-spacing:2.4px;font-weight:800}
+#studio span{color:var(--muted);font-size:12px;letter-spacing:.18px;border-left:1px solid #615e61;padding-left:12px;font-weight:530}
+nav{display:flex;align-items:center;gap:2px}
+nav button{padding:10px 0;flex:1;color:#c9c6cb}
+#acts{border-radius:13px;padding:4px;background:#201f24}
+#acts button.selected{color:#19161a;background:var(--cream)}
+#acts button:hover:not(.selected){background:#34323b}
+#controls{display:flex;align-items:center;gap:7px}
+#controls button{padding:8px;min-width:37px}
+#controls #play{border-radius:50%;background:var(--amber);color:#261b1a;padding:11px;margin-right:4px}
+#play svg{fill:currentColor;width:20px}
+#timer{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto;letter-spacing:.3px}
+#timer b{color:white;font-weight:600}
+#seek{width:100%;height:18px;margin:0 0 9px;appearance:none;background:transparent;cursor:pointer;touch-action:pan-y}
+#seek::-webkit-slider-runnable-track{height:5px;border-radius:8px;background:linear-gradient(to right,var(--amber) var(--at),var(--line) var(--at))}
+#seek::-webkit-slider-thumb{appearance:none;margin-top:-4px;width:13px;height:13px;border-radius:50%;background:var(--cream);box-shadow:0 0 3px #2316209e}
+#seek::-moz-range-track{height:5px;border-radius:3px;background:var(--line)}
+#seek::-moz-range-progress{background:var(--amber)}
+#views{border-top:1px solid var(--line);padding-top:14px}
+#views button{flex-direction:column;font-size:12px;gap:8px}
+#panel{display:flex;align-items:center;gap:9px}
+#panel button{padding:11px 13px;border:1px solid var(--line);font-size:12px;flex:1}
+#panel button:last-child{flex:1.6}
+#panel svg{width:16px}
+#window #expand{position:absolute;right:12px;top:13px;padding:8px;background:#1c121f48;color:white}
+#window #expand:hover{background:#1c121f77}
+.focus main{display:block;padding:0}
+.focus aside{display:none}
+.focus #window{height:min(100dvh,177.777vw);width:auto;max-height:100vh;border-radius:0;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);margin:auto}
+@media(max-width:740px) and (orientation:portrait){
+ main{width:100%;min-height:100dvh;flex-direction:column;gap:12px;padding:max(8px,env(safe-area-inset-top)) 10px max(11px,env(safe-area-inset-bottom))}
+ #window{width:auto;height:min(calc(100dvh - 238px),calc((100vw - 20px)*1.77777));min-height:310px;border-radius:13px}
+ #help{padding:7px 13px;font-size:11px}
+ aside{width:min(calc(100vw - 24px),480px);gap:7px}
+ header{display:none}
+ button{font-size:12px}
+ #controls{gap:4px}
+ #controls #play{padding:8px}#controls button{min-width:34px;padding:6px}
+ #seek{height:19px;margin-bottom:2px}
+ #views{padding-top:4px}#views button{padding:6px 0;gap:4px}
+ #panel button{padding:8px 4px}
+ #acts{padding:3px}
+ #acts button{padding:7px 0}
+}
+@media(max-height:540px) and (orientation:landscape){
+ main{gap:25px;padding:10px}
+ #window{width:auto;height:calc(100dvh - 20px)}
+ aside{width:min(51vw,400px);gap:9px}
+ header h1{font-size:32px}
+ header{padding-bottom:3px}
+ #views{padding-top:6px}
+ #panel button{padding:6px}
+ #seek{margin:0}
+}
+@media(max-height:360px){header{display:none}}
+</style>
+</head><body><main>
+<div id="window"><canvas aria-label="Krishna in a sunset courtyard · drag to orbit"></canvas>
+<button id="expand" title="Full view" aria-label="Full view"></button>
+<div id="help">Drag to orbit · Pinch to zoom</div><div id="warn" hidden></div></div>
+<aside>
+<header><div id="studio">ARKIES <span>Adrishya Agni</span></div><h1>Krishna</h1></header>
+<nav aria-label="Motion" id="acts">
+<button data-cut="0">Walk</button><button data-cut="116">Run</button><button data-cut="226">Leap</button><button data-cut="356">Strikes</button></nav>
+<section><input type="range" min="0" max="603" value="0" id="seek" aria-label="Frame">
+<div id="controls"><button title="Play" aria-label="Play" id="play"></button><button id="back" title="Previous frame" aria-label="Previous frame"></button><button id="step" title="Next frame" aria-label="Next frame"></button><span id="timer"></span><button id="rate" title="Speed">1×</button><button id="audio" title="Sound" aria-label="Sound"></button></div></section>
+<nav id="views" aria-label="Camera">
+<button data-cam="film">Director</button><button data-cam="free">Orbit</button><button data-cam="close">Face</button><button data-cam="hand">Hand</button></nav>
+<div id="panel"><button id="rig">Rig</button><button id="effects" class="selected">Effects</button><button id="glb" title="Save a static 3D mesh of this pose">Pose .glb</button></div></aside>
+</main><script>/*ENGINE*/</script></body></html>

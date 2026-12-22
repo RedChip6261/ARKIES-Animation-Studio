@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 24,
+    "title": "Registration",
+    "title_te": "సంతకం",
+    "arc": 3,
+    "arc_title": "The Village Trials",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Registration booth · morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Ink scratch, festival crowd, warm strings.",
+        "shots": [
+          {
+            "id": "E024_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 528,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.600",
+            "duration_frames": 528,
+            "duration_seconds": 17.6,
+            "action": "WS sign-up tent; line moves forward and an official calls Shiva. Krishna watches a child fill the form, his own page still blank.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Ink scratch, festival crowd, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "లేఖకుడు",
+                "text_te": "ఇద్దరి పేర్లు ఉన్నాయి. రెండో సంతకం ఎక్కడ?",
+                "start_frame": 79,
+                "end_frame": 210,
+                "start_timecode": "00:02.633",
+                "end_timecode": "00:07.000",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "కృష్ణే పెట్టాలి. నేను కాదు.",
+                "start_frame": 224,
+                "end_frame": 316,
+                "start_timecode": "00:07.467",
+                "end_timecode": "00:10.533",
+                "estimated_seconds": 3.07
+              }
+            ],
+            "onscreen_title": {
+              "text": "024 · సంతకం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E024_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 528,
+            "end_frame": 1100,
+            "start_timecode": "00:17.600",
+            "end_timecode": "00:36.667",
+            "duration_frames": 572,
+            "duration_seconds": 19.067,
+            "action": "Shiva pushes the palm-leaf form toward Krishna, then takes his hand off it.",
+            "camera": "CU pen transferred then set on table; hold Krishna's indecision.",
+            "audio": "Ink scratch, festival crowd, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ సంతకం నువ్వే పెట్టు మామా. నేను బలవంతం చేయను.",
+                "start_frame": 604,
+                "end_frame": 774,
+                "start_timecode": "00:20.133",
+                "end_timecode": "00:25.800",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఓడితే అందరి ముందే ఓడాలి కదా?",
+                "start_frame": 788,
+                "end_frame": 895,
+                "start_timecode": "00:26.267",
+                "end_timecode": "00:29.833",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E024_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1100,
+            "end_frame": 1500,
+            "start_timecode": "00:36.667",
+            "end_timecode": "00:50.000",
+            "duration_frames": 400,
+            "duration_seconds": 13.333,
+            "action": "Krishna takes pen, pauses at laughter from behind. Shiva lifts his hands, showing he will accept either decision.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Ink scratch, festival crowd, warm strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు పాల్గొనకపోయినా మన స్నేహం మారదు మామా.",
+                "start_frame": 1174,
+                "end_frame": 1301,
+                "start_timecode": "00:39.133",
+                "end_timecode": "00:43.367",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Booth",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Paper stamp, drum accent, confident flute.",
+        "shots": [
+          {
+            "id": "E024_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1888,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:02.933",
+            "duration_frames": 388,
+            "duration_seconds": 12.933,
+            "action": "MS contestant laughs and points to the failed boy; Krishna rolls up sleeves and signs without looking at him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper stamp, drum accent, confident flute.",
+            "dialogue": [
+              {
+                "speaker_te": "పోటీదారుడు",
+                "text_te": "పేరు పెట్టావంటే గెలుస్తావా నిర్బలుడా?",
+                "start_frame": 1577,
+                "end_frame": 1679,
+                "start_timecode": "00:52.567",
+                "end_timecode": "00:55.967",
+                "estimated_seconds": 3.4
+              }
+            ]
+          },
+          {
+            "id": "E024_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1888,
+            "end_frame": 2456,
+            "start_timecode": "01:02.933",
+            "end_timecode": "01:21.867",
+            "duration_frames": 568,
+            "duration_seconds": 18.933,
+            "action": "A contestant snickers at the empty space beside Krishna's name. Shiva turns to answer but Krishna stops him and signs.",
+            "camera": "Overhead signature completed; crowd reaction.",
+            "audio": "Paper stamp, drum accent, confident flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా పేరు నేనే రాస్తాను.",
+                "start_frame": 1973,
+                "end_frame": 2061,
+                "start_timecode": "01:05.767",
+                "end_timecode": "01:08.700",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అదీ నా మామా! గెలిచినా ఓడినా పక్కనే ఉంటా.",
+                "start_frame": 2075,
+                "end_frame": 2225,
+                "start_timecode": "01:09.167",
+                "end_timecode": "01:14.167",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E024_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2456,
+            "end_frame": 3000,
+            "start_timecode": "01:21.867",
+            "end_timecode": "01:40.000",
+            "duration_frames": 544,
+            "duration_seconds": 18.133,
+            "action": "Krishna gives form back, looks directly at the contestant, speaks calmly rather than promising victory.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper stamp, drum accent, confident flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "గెలిచే వాళ్లకే పోటీ అయితే మిగిలిన వాళ్లు ఎలా నేర్చుకుంటారు?",
+                "start_frame": 2529,
+                "end_frame": 2695,
+                "start_timecode": "01:24.300",
+                "end_timecode": "01:29.833",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "లేఖకుడు",
+                "text_te": "నమోదు పూర్తయింది. రేపు రా.",
+                "start_frame": 2709,
+                "end_frame": 2801,
+                "start_timecode": "01:30.300",
+                "end_timecode": "01:33.367",
+                "estimated_seconds": 3.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Practice track",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Running feet, starting horn echo.",
+        "shots": [
+          {
+            "id": "E024_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3356,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.867",
+            "duration_frames": 356,
+            "duration_seconds": 11.867,
+            "action": "Practice track, boy trips over sandal, Krishna kneels and ties it while Shiva checks race markers.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Running feet, starting horn echo.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "రేపు మొదటి మలుపు దగ్గర నీకు కనిపించేలా నిలబడతా.",
+                "start_frame": 3057,
+                "end_frame": 3203,
+                "start_timecode": "01:41.900",
+                "end_timecode": "01:46.767",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E024_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3356,
+            "end_frame": 3984,
+            "start_timecode": "01:51.867",
+            "end_timecode": "02:12.800",
+            "duration_frames": 628,
+            "duration_seconds": 20.933,
+            "action": "Krishna studies the course, notices a little boy struggling to tie his sandal, and kneels to help. A horn signals tomorrow's race.",
+            "camera": "WS child runs ahead; rack to starting banner.",
+            "audio": "Running feet, starting horn echo.",
+            "dialogue": [
+              {
+                "speaker_te": "బాలుడు",
+                "text_te": "అన్నా, నువ్వు కూడా పరుగెత్తుతావా?",
+                "start_frame": 3419,
+                "end_frame": 3514,
+                "start_timecode": "01:53.967",
+                "end_timecode": "01:57.133",
+                "estimated_seconds": 3.17
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తప్పకుండా. నువ్వూ భయపడకు.",
+                "start_frame": 3528,
+                "end_frame": 3613,
+                "start_timecode": "01:57.600",
+                "end_timecode": "02:00.433",
+                "estimated_seconds": 2.83
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అతను పోటీలో అడుగు పెట్టాడు. కానీ గెలుపును దాచాలని నిర్ణయించుకున్నాడు.",
+                "start_frame": 3627,
+                "end_frame": 3813,
+                "start_timecode": "02:00.900",
+                "end_timecode": "02:07.100",
+                "estimated_seconds": 6.2
+              }
+            ]
+          },
+          {
+            "id": "E024_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3984,
+            "end_frame": 4500,
+            "start_timecode": "02:12.800",
+            "end_timecode": "02:30.000",
+            "duration_frames": 516,
+            "duration_seconds": 17.2,
+            "action": "Krishna tests a few steps quietly, slows to match the child, then puts his hands on hips. He sees a rival watching from a pavilion.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Running feet, starting horn echo.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వేగాన్ని నియంత్రించాలి. లేకపోతే అంతా బయటపడుతుంది.",
+                "start_frame": 4045,
+                "end_frame": 4188,
+                "start_timecode": "02:14.833",
+                "end_timecode": "02:19.600",
+                "estimated_seconds": 4.77
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "పోటీకి అతడు సిద్ధమయ్యాడు. గెలుపుకి మాత్రం కాదు.",
+                "start_frame": 4202,
+                "end_frame": 4335,
+                "start_timecode": "02:20.067",
+                "end_timecode": "02:24.500",
+                "estimated_seconds": 4.43
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

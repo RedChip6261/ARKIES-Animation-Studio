@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 40,
+    "title": "Ila's Mirror Fails",
+    "title_te": "అద్దంలో ఖాళీ",
+    "arc": 4,
+    "arc_title": "The Academy Of Gurus",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Prior arm injury is in recovery; avoid strenuous right-arm impacts until later training. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Academy water hall · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water splash, silver chime.",
+        "shots": [
+          {
+            "id": "E040_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 489,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.300",
+            "duration_frames": 489,
+            "duration_seconds": 16.3,
+            "action": "Water hall Ila positions mirror on stand, sees trainee spill predicted, moves bowl to catch it. Krishna observes, impressed.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water splash, silver chime.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అద్దం ముందే చూసిందా?",
+                "start_frame": 78,
+                "end_frame": 147,
+                "start_timecode": "00:02.600",
+                "end_timecode": "00:04.900",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "కొన్నిసార్లు రాబోయే క్షణం ప్రతిబింబిస్తుంది.",
+                "start_frame": 161,
+                "end_frame": 279,
+                "start_timecode": "00:05.367",
+                "end_timecode": "00:09.300",
+                "estimated_seconds": 3.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "040 · అద్దంలో ఖాళీ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E040_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 489,
+            "end_frame": 1117,
+            "start_timecode": "00:16.300",
+            "end_timecode": "00:37.233",
+            "duration_frames": 628,
+            "duration_seconds": 20.933,
+            "action": "Ila watches the mirror show a pot tipping three breaths before it happens. Krishna catches the pot without appearing in its reflection.",
+            "camera": "Shot from mirror to real falling pot Krishna catches.",
+            "audio": "Water splash, silver chime.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీళ్లు ఒలుకుతాయని అద్దం చెప్పింది. వాటిని పట్టుకున్న చెయ్యి మాత్రం చూపించలేదు.",
+                "start_frame": 577,
+                "end_frame": 785,
+                "start_timecode": "00:19.233",
+                "end_timecode": "00:26.167",
+                "estimated_seconds": 6.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అద్దాలకీ పొరపాట్లు ఉంటాయి.",
+                "start_frame": 799,
+                "end_frame": 879,
+                "start_timecode": "00:26.633",
+                "end_timecode": "00:29.300",
+                "estimated_seconds": 2.67
+              }
+            ]
+          },
+          {
+            "id": "E040_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1117,
+            "end_frame": 1500,
+            "start_timecode": "00:37.233",
+            "end_timecode": "00:50.000",
+            "duration_frames": 383,
+            "duration_seconds": 12.767,
+            "action": "Ila turns mirror toward his hand; catches no reflected movement. Krishna steadies the pot and continues.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water splash, silver chime.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ చేతి కదలిక అద్దం తప్పించుకుందేంటి?",
+                "start_frame": 1192,
+                "end_frame": 1299,
+                "start_timecode": "00:39.733",
+                "end_timecode": "00:43.300",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Corridor",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps, mirror fold.",
+        "shots": [
+          {
+            "id": "E040_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1929,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.300",
+            "duration_frames": 429,
+            "duration_seconds": 14.3,
+            "action": "Corridor she tests angles politely, asking him to stand briefly; Krishna complies while holding jar.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, mirror fold.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీకు జవాబు దొరికితే చెప్పు. నాకు కూడా తెలియదు.",
+                "start_frame": 1575,
+                "end_frame": 1725,
+                "start_timecode": "00:52.500",
+                "end_timecode": "00:57.500",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E040_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1929,
+            "end_frame": 2542,
+            "start_timecode": "01:04.300",
+            "end_timecode": "01:24.733",
+            "duration_frames": 613,
+            "duration_seconds": 20.433,
+            "action": "She walks around him, turning her mirror at different angles. Other students reflect normally; he is a blank space.",
+            "camera": "MS real/reflected empty space; no deception effects.",
+            "audio": "Footsteps, mirror fold.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ పేరు కృష్ణ కదా? నీ శక్తి ఏ తత్త్వానికి చెందింది?",
+                "start_frame": 2016,
+                "end_frame": 2205,
+                "start_timecode": "01:07.200",
+                "end_timecode": "01:13.500",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను నీళ్లు మోసే సేవకుణ్ని.",
+                "start_frame": 2219,
+                "end_frame": 2307,
+                "start_timecode": "01:13.967",
+                "end_timecode": "01:16.900",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E040_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2542,
+            "end_frame": 3000,
+            "start_timecode": "01:24.733",
+            "end_timecode": "01:40.000",
+            "duration_frames": 458,
+            "duration_seconds": 15.267,
+            "action": "Other trainees pass behind, their images clear. Ila turns mirror down before they notice difference, thoughtful.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, mirror fold.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "సమస్య అద్దంలో లేదు అనిపిస్తోంది. కానీ నువ్వు తప్పుచేశావని కాదు.",
+                "start_frame": 2618,
+                "end_frame": 2794,
+                "start_timecode": "01:27.267",
+                "end_timecode": "01:33.133",
+                "estimated_seconds": 5.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Balcony",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, distant practice staff, suspense.",
+        "shots": [
+          {
+            "id": "E040_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3404,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.467",
+            "duration_frames": 404,
+            "duration_seconds": 13.467,
+            "action": "Balcony late afternoon; Ila notes a projected path for other students, blank for Krishna, Chinni peers beside it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, distant practice staff, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం లేని చోట నా కళ్ళతోనే చూడాలి.",
+                "start_frame": 3075,
+                "end_frame": 3202,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:46.733",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E040_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3404,
+            "end_frame": 4116,
+            "start_timecode": "01:53.467",
+            "end_timecode": "02:17.200",
+            "duration_frames": 712,
+            "duration_seconds": 23.733,
+            "action": "Ila lets him pass, then studies the blank patch. Chinni briefly appears beside the mirror edge.",
+            "camera": "Long lens Krishna walking service stairs, insert cub ear.",
+            "audio": "Wind, distant practice staff, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ప్రతి ప్రశ్నకి సమాధానం చూపించే అద్దం నిన్ను చూసి ఎందుకు మౌనంగా ఉంది?",
+                "start_frame": 3484,
+                "end_frame": 3688,
+                "start_timecode": "01:56.133",
+                "end_timecode": "02:02.933",
+                "estimated_seconds": 6.8
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఇల మొదటిసారి భవిష్యత్తుకన్నా వర్తమానాన్ని గమనించడం మొదలుపెట్టింది.",
+                "start_frame": 3702,
+                "end_frame": 3900,
+                "start_timecode": "02:03.400",
+                "end_timecode": "02:10.000",
+                "estimated_seconds": 6.6
+              }
+            ]
+          },
+          {
+            "id": "E040_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4116,
+            "end_frame": 4500,
+            "start_timecode": "02:17.200",
+            "end_timecode": "02:30.000",
+            "duration_frames": 384,
+            "duration_seconds": 12.8,
+            "action": "She asks a servant about Krishna's arrival and hears only water duty. Karthik also watches from opposite balcony.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, distant practice staff, suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నువ్వూ ఆ బాలుడిని గమనిస్తున్నావా ఇలా?",
+                "start_frame": 4191,
+                "end_frame": 4298,
+                "start_timecode": "02:19.700",
+                "end_timecode": "02:23.267",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

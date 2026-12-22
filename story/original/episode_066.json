@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 66,
+    "title": "A Place for Three",
+    "title_te": "మూడో చోటు",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Southern road shelter · rain",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Rain, bowl set down, soft sorrow.",
+        "shots": [
+          {
+            "id": "E066_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 439,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.633",
+            "duration_frames": 439,
+            "duration_seconds": 14.633,
+            "action": "Road shelter rain, Shiva spreads cloth, gathers water in bowls, Chinni shivers. Krishna stares silently at second bowl.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain, bowl set down, soft sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "చలి ఎక్కువవుతోంది. కొంచెం కప్పుకో మామా.",
+                "start_frame": 88,
+                "end_frame": 200,
+                "start_timecode": "00:02.933",
+                "end_timecode": "00:06.667",
+                "estimated_seconds": 3.73
+              }
+            ],
+            "onscreen_title": {
+              "text": "066 · మూడో చోటు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E066_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 439,
+            "end_frame": 1030,
+            "start_timecode": "00:14.633",
+            "end_timecode": "00:34.333",
+            "duration_frames": 591,
+            "duration_seconds": 19.7,
+            "action": "The friends sit beneath a broken cart canopy. Shiva collects two bowls; Krishna instinctively looks for a third place for Lakshmi.",
+            "camera": "MS bowls, no need to rush grief.",
+            "audio": "Rain, bowl set down, soft sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాననీళ్లు తెచ్చాను మామా. కొంచెం తాగు.",
+                "start_frame": 541,
+                "end_frame": 653,
+                "start_timecode": "00:18.033",
+                "end_timecode": "00:21.767",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఆమె ఉంటే మజ్జిగ ఇచ్చేది.",
+                "start_frame": 667,
+                "end_frame": 755,
+                "start_timecode": "00:22.233",
+                "end_timecode": "00:25.167",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E066_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1030,
+            "end_frame": 1500,
+            "start_timecode": "00:34.333",
+            "end_timecode": "00:50.000",
+            "duration_frames": 470,
+            "duration_seconds": 15.667,
+            "action": "Krishna slides one bowl toward unused place out of habit, then realizes. Shiva quietly sets it upright and leaves it empty.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain, bowl set down, soft sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మకు కూడా ఒక గిన్నె పెట్టాలి అనిపించింది.",
+                "start_frame": 1122,
+                "end_frame": 1251,
+                "start_timecode": "00:37.400",
+                "end_timecode": "00:41.700",
+                "estimated_seconds": 4.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Shelter",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Rain and breathing, low strings.",
+        "shots": [
+          {
+            "id": "E066_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1966,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.533",
+            "duration_frames": 466,
+            "duration_seconds": 15.533,
+            "action": "Shelter Krishna questions flame and failure; he holds bare wrist where thread used to be. Shiva listens rather than defend.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain and breathing, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను బలంగా ఉన్నాను అనుకున్నా. ఆ బలం నా అమ్మమ్మను ఎందుకు నిలబెట్టలేదు?",
+                "start_frame": 1570,
+                "end_frame": 1778,
+                "start_timecode": "00:52.333",
+                "end_timecode": "00:59.267",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E066_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1966,
+            "end_frame": 2553,
+            "start_timecode": "01:05.533",
+            "end_timecode": "01:25.100",
+            "duration_frames": 587,
+            "duration_seconds": 19.567,
+            "action": "Krishna places the second bowl empty beside the diya. Chinni rests her head on his knee; Shiva stays silent beside him.",
+            "camera": "CU wrist, Shiva's steady presence.",
+            "audio": "Rain and breathing, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాత చెప్పిన శక్తి నాకుంది. అమ్మమ్మని ఎందుకు కాపాడలేకపోయాను?",
+                "start_frame": 2042,
+                "end_frame": 2212,
+                "start_timecode": "01:08.067",
+                "end_timecode": "01:13.733",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఆమె మనల్ని కాపాడింది. దాన్ని మరిచిపోవద్దు.",
+                "start_frame": 2226,
+                "end_frame": 2348,
+                "start_timecode": "01:14.200",
+                "end_timecode": "01:18.267",
+                "estimated_seconds": 4.07
+              }
+            ]
+          },
+          {
+            "id": "E066_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2553,
+            "end_frame": 3000,
+            "start_timecode": "01:25.100",
+            "end_timecode": "01:40.000",
+            "duration_frames": 447,
+            "duration_seconds": 14.9,
+            "action": "Shiva reminds him of children she saved, gently points to sleeping evacuees at safe shelter beyond. Krishna watches Chinni rest.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain and breathing, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్ల ప్రాణాలు ఆమె ధైర్యం వల్లే నిలిచాయి. అది ఓటమి కాదు.",
+                "start_frame": 2623,
+                "end_frame": 2812,
+                "start_timecode": "01:27.433",
+                "end_timecode": "01:33.733",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Road · early dawn",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Rain fades, mournful flute.",
+        "shots": [
+          {
+            "id": "E066_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3479,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.967",
+            "duration_frames": 479,
+            "duration_seconds": 15.967,
+            "action": "Early dawn, Krishna folds Lakshmi's white-stitched cloth, leaves empty bowl with flower, packs lamp. Shiva waits for him to choose first step.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain fades, mournful flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక నుంచి ఈ దీపం నా ప్రతిజ్ఞ. నేను దాన్ని వృథా చేయను.",
+                "start_frame": 3073,
+                "end_frame": 3281,
+                "start_timecode": "01:42.433",
+                "end_timecode": "01:49.367",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E066_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3479,
+            "end_frame": 4109,
+            "start_timecode": "01:55.967",
+            "end_timecode": "02:16.967",
+            "duration_frames": 630,
+            "duration_seconds": 21.0,
+            "action": "Shiva folds a dry cloth for Krishna and waits until he stands. They leave the empty bowl beside a small offering of wildflowers.",
+            "camera": "Wide two friends standing under clearing rain, shared path.",
+            "audio": "Rain fades, mournful flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంటికి వెళ్దామని మాటిచ్చాను. ఆమె లేకుండా ఎలా వెళ్దాం?",
+                "start_frame": 3559,
+                "end_frame": 3709,
+                "start_timecode": "01:58.633",
+                "end_timecode": "02:03.633",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "మనం ముందుగా బతకాలి మామా. తర్వాత ఇంటిని తిరిగి నిలబెడదాం.",
+                "start_frame": 3723,
+                "end_frame": 3893,
+                "start_timecode": "02:04.100",
+                "end_timecode": "02:09.767",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E066_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4109,
+            "end_frame": 4500,
+            "start_timecode": "02:16.967",
+            "end_timecode": "02:30.000",
+            "duration_frames": 391,
+            "duration_seconds": 13.033,
+            "action": "Krishna takes Shiva's hand and walks toward open clearing where memorial will be held. Chinni peers back at bowl.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rain fades, mournful flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మనం తిరిగి ఊరిని నిలబెట్టడానికి సిద్ధమవుదాం.",
+                "start_frame": 4180,
+                "end_frame": 4309,
+                "start_timecode": "02:19.333",
+                "end_timecode": "02:23.633",
+                "estimated_seconds": 4.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

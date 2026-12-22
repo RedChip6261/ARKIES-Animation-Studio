@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 86,
+    "title": "The Blind Corner",
+    "title_te": "గోడ మలుపు",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Fortress bend · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps, silver scrape.",
+        "shots": [
+          {
+            "id": "E086_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 414,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:13.800",
+            "duration_frames": 414,
+            "duration_seconds": 13.8,
+            "action": "Corridor fleeing party hears approaching guards; mirror shows blank magical future. Vishakha looks at Ila in concern.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, silver scrape.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "మన ముందున్న దారి సురక్షితమో ఎలా తెలుస్తుంది?",
+                "start_frame": 77,
+                "end_frame": 204,
+                "start_timecode": "00:02.567",
+                "end_timecode": "00:06.800",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "086 · గోడ మలుపు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E086_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 414,
+            "end_frame": 1063,
+            "start_timecode": "00:13.800",
+            "end_timecode": "00:35.433",
+            "duration_frames": 649,
+            "duration_seconds": 21.633,
+            "action": "The guards pursue Ila, Vishakha and the rescued sister. The magical mirror cannot show the future inside the hollow field.",
+            "camera": "OTS dark corner and real silver reflection.",
+            "audio": "Footsteps, silver scrape.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "అద్దం చూస్తే మనం తప్పించుకుంటామా ఇలా?",
+                "start_frame": 502,
+                "end_frame": 609,
+                "start_timecode": "00:16.733",
+                "end_timecode": "00:20.300",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "భవిష్యత్తు చూపించకపోతే పర్లేదు. ఇప్పుడు వెనక ఎవరు ఉన్నారో చూపిస్తుంది.",
+                "start_frame": 623,
+                "end_frame": 825,
+                "start_timecode": "00:20.767",
+                "end_timecode": "00:27.500",
+                "estimated_seconds": 6.73
+              }
+            ]
+          },
+          {
+            "id": "E086_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1063,
+            "end_frame": 1500,
+            "start_timecode": "00:35.433",
+            "end_timecode": "00:50.000",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "Ila positions mirror to see ordinary hallway behind corner, spots figures passing. She signals brief safe moment.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, silver scrape.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం మాయ చూపించకపోయినా నిజమైన ప్రతిబింబం చూపిస్తుంది.",
+                "start_frame": 1140,
+                "end_frame": 1290,
+                "start_timecode": "00:38.000",
+                "end_timecode": "00:43.000",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Corner",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Stone steps, relief mixed suspense.",
+        "shots": [
+          {
+            "id": "E086_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1994,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.467",
+            "duration_frames": 494,
+            "duration_seconds": 16.467,
+            "action": "They cross through open service passage, Karthik carries conch carefully. Vishakha steadies sister; Ila points to exit visible ahead.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone steps, relief mixed suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "అందరూ కలిసి కదలండి. ఏ వస్తువూ ప్రాణం కన్నా ముఖ్యం కాదు.",
+                "start_frame": 1582,
+                "end_frame": 1771,
+                "start_timecode": "00:52.733",
+                "end_timecode": "00:59.033",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E086_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1994,
+            "end_frame": 2586,
+            "start_timecode": "01:06.467",
+            "end_timecode": "01:26.200",
+            "duration_frames": 592,
+            "duration_seconds": 19.733,
+            "action": "Ila uses the mirror as a normal reflector around the stone bend. They spot guards turning away and cross into a service passage with Karthik.",
+            "camera": "Low tracking through passage, cut to guard shadows receding.",
+            "audio": "Stone steps, relief mixed suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఇప్పుడు! వాళ్లు మనల్ని చూడలేదు.",
+                "start_frame": 2091,
+                "end_frame": 2186,
+                "start_timecode": "01:09.700",
+                "end_timecode": "01:12.867",
+                "estimated_seconds": 3.17
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "త్వరగా బయటికి రండి. శంఖాన్ని తీసుకున్నాను.",
+                "start_frame": 2200,
+                "end_frame": 2322,
+                "start_timecode": "01:13.333",
+                "end_timecode": "01:17.400",
+                "estimated_seconds": 4.07
+              }
+            ]
+          },
+          {
+            "id": "E086_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2586,
+            "end_frame": 3000,
+            "start_timecode": "01:26.200",
+            "end_timecode": "01:40.000",
+            "duration_frames": 414,
+            "duration_seconds": 13.8,
+            "action": "They reach stairwell unharmed and check sister before leaving. Ila folds mirror, chooses path by actual signs.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone steps, relief mixed suspense.",
+            "dialogue": [
+              {
+                "speaker_te": "చెల్లి",
+                "text_te": "అక్కా, మనం నిజంగానే బయటికి వెళ్తున్నామా?",
+                "start_frame": 2666,
+                "end_frame": 2783,
+                "start_timecode": "01:28.867",
+                "end_timecode": "01:32.767",
+                "estimated_seconds": 3.9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Outer stairs",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, signal chime, alarm build.",
+        "shots": [
+          {
+            "id": "E086_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3450,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.000",
+            "duration_frames": 450,
+            "duration_seconds": 15.0,
+            "action": "Outer stairs they see clouds darkening toward city, conch contained. Vishakha explains Emperor preparing separate siege.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, signal chime, alarm build.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఈ శంఖం పోయినా అతని శూన్య సేన ఆగదు. నగరాన్ని హెచ్చరించాలి.",
+                "start_frame": 3070,
+                "end_frame": 3259,
+                "start_timecode": "01:42.333",
+                "end_timecode": "01:48.633",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E086_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3450,
+            "end_frame": 4118,
+            "start_timecode": "01:55.000",
+            "end_timecode": "02:17.267",
+            "duration_frames": 668,
+            "duration_seconds": 22.267,
+            "action": "Vishakha carries her sister while Karthik secures the conch. The escaping party sees dark clouds gathering toward Akashanagari.",
+            "camera": "Wide storm direction, MS Karthik signaling allied scouts.",
+            "audio": "Wind, signal chime, alarm build.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "అతను మనం ద్రోహం చేశామని తెలుసుకున్నాడు.",
+                "start_frame": 3529,
+                "end_frame": 3641,
+                "start_timecode": "01:57.633",
+                "end_timecode": "02:01.367",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అయితే నగరాన్ని హెచ్చరించాలి!",
+                "start_frame": 3655,
+                "end_frame": 3741,
+                "start_timecode": "02:01.833",
+                "end_timecode": "02:04.700",
+                "estimated_seconds": 2.87
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "శంఖం దొరికింది. కానీ శూన్య సేన ముందే బయలుదేరింది.",
+                "start_frame": 3755,
+                "end_frame": 3905,
+                "start_timecode": "02:05.167",
+                "end_timecode": "02:10.167",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E086_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4118,
+            "end_frame": 4500,
+            "start_timecode": "02:17.267",
+            "end_timecode": "02:30.000",
+            "duration_frames": 382,
+            "duration_seconds": 12.733,
+            "action": "Ila sends urgent magical messenger light; group follows retreat route. Cut to Akashanagari bells.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, signal chime, alarm build.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "వాళ్లు సిద్ధం అయ్యేలోపు మన వార్త చేరాలి!",
+                "start_frame": 4187,
+                "end_frame": 4314,
+                "start_timecode": "02:19.567",
+                "end_timecode": "02:23.800",
+                "estimated_seconds": 4.23
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

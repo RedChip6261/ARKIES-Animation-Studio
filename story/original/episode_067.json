@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 67,
+    "title": "Funeral Fires",
+    "title_te": "చితి బూడిద",
+    "arc": 7,
+    "arc_title": "The Wandering Realms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Southern road clearing · dawn",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, memorial flame, gentle veena.",
+        "shots": [
+          {
+            "id": "E067_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 537,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.900",
+            "duration_frames": 537,
+            "duration_seconds": 17.9,
+            "action": "Dawn clearing survivors place wildflowers near symbolic memorial, Krishna lights a small flame with diya; Shiva joins hands respectfully.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, memorial flame, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా, నీ చేతి మజ్జిగ రుచి మర్చిపోలేను.",
+                "start_frame": 72,
+                "end_frame": 203,
+                "start_timecode": "00:02.400",
+                "end_timecode": "00:06.767",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు చెప్పిన మంచి మాటలు మనతో ఉంటాయి.",
+                "start_frame": 217,
+                "end_frame": 344,
+                "start_timecode": "00:07.233",
+                "end_timecode": "00:11.467",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "067 · చితి బూడిద",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E067_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 537,
+            "end_frame": 1097,
+            "start_timecode": "00:17.900",
+            "end_timecode": "00:36.567",
+            "duration_frames": 560,
+            "duration_seconds": 18.667,
+            "action": "The boys light a small memorial fire for Lakshmi using a village custom. Krishna places her remaining cloth scrap beside the flame.",
+            "camera": "CU cloth scrap near lamp; slow wide memorial.",
+            "audio": "Wind, memorial flame, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా, నువ్వు చెప్పినట్టు ఇంటికి తిరిగి వస్తాను.",
+                "start_frame": 617,
+                "end_frame": 760,
+                "start_timecode": "00:20.567",
+                "end_timecode": "00:25.333",
+                "estimated_seconds": 4.77
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ ప్రేమను ఎవరూ తీసుకోలేరు మామా.",
+                "start_frame": 774,
+                "end_frame": 881,
+                "start_timecode": "00:25.800",
+                "end_timecode": "00:29.367",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E067_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1097,
+            "end_frame": 1500,
+            "start_timecode": "00:36.567",
+            "end_timecode": "00:50.000",
+            "duration_frames": 403,
+            "duration_seconds": 13.433,
+            "action": "Krishna sets down empty bowl, bows quietly. Shiva steps back to give space while Chinni waits by his feet.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, memorial flame, gentle veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను కాపాడలేకపోయానన్న బాధ నాకు ఉంది అమ్మమ్మా.",
+                "start_frame": 1168,
+                "end_frame": 1307,
+                "start_timecode": "00:38.933",
+                "end_timecode": "00:43.567",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Clearing · later",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Soft embers, birds, sorrow.",
+        "shots": [
+          {
+            "id": "E067_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1943,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.767",
+            "duration_frames": 443,
+            "duration_seconds": 14.767,
+            "action": "Later ash warmth, Krishna rubs ash between fingers; Shiva offers water and asks permission before touching him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft embers, birds, sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "కాసేపు ఇక్కడే ఉండాలనిపిస్తే ఉండు. నేను తొందరపెట్టను.",
+                "start_frame": 1579,
+                "end_frame": 1728,
+                "start_timecode": "00:52.633",
+                "end_timecode": "00:57.600",
+                "estimated_seconds": 4.97
+              }
+            ]
+          },
+          {
+            "id": "E067_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1943,
+            "end_frame": 2555,
+            "start_timecode": "01:04.767",
+            "end_timecode": "01:25.167",
+            "duration_frames": 612,
+            "duration_seconds": 20.4,
+            "action": "The memorial fire fades. Krishna holds warm ash in his palm, and Shiva offers water to wash it off.",
+            "camera": "MS two boys and bowl, quiet hold on real acting.",
+            "audio": "Soft embers, birds, sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "చెయ్యి కడుక్కో రా. ప్రయాణం చేయాలి.",
+                "start_frame": 2033,
+                "end_frame": 2145,
+                "start_timecode": "01:07.767",
+                "end_timecode": "01:11.500",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈరోజు వద్దు. ఇంకొంచెం సేపు ఆమె దగ్గర ఉన్నట్టుండనివ్వు.",
+                "start_frame": 2159,
+                "end_frame": 2313,
+                "start_timecode": "01:11.967",
+                "end_timecode": "01:17.100",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E067_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2555,
+            "end_frame": 3000,
+            "start_timecode": "01:25.167",
+            "end_timecode": "01:40.000",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "Krishna nods, keeps hand open to ash, then closes eyes and takes Shiva's offered cloth instead of washing.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft embers, birds, sorrow.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కొంచెం సేపు ఇంకోసారి ఆమెతో ఉన్నట్టు ఉంటుంది రా.",
+                "start_frame": 2636,
+                "end_frame": 2782,
+                "start_timecode": "01:27.867",
+                "end_timecode": "01:32.733",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Road",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Cane, breeze, solemn note.",
+        "shots": [
+          {
+            "id": "E067_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3433,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.433",
+            "duration_frames": 433,
+            "duration_seconds": 14.433,
+            "action": "Road pack up, distant cane tap; Chinni turns, Krishna sees Tata approaching exhausted and grief-stricken.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cane, breeze, solemn note.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "తాత రుద్రయ్య! మీరు ఇక్కడికి ఎలా?",
+                "start_frame": 3087,
+                "end_frame": 3199,
+                "start_timecode": "01:42.900",
+                "end_timecode": "01:46.633",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E067_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3433,
+            "end_frame": 4052,
+            "start_timecode": "01:54.433",
+            "end_timecode": "02:15.067",
+            "duration_frames": 619,
+            "duration_seconds": 20.633,
+            "action": "The friends pack the diya away. Footsteps approach: Tata Rudrayya appears carrying his cracked bell, grief heavy on his face.",
+            "camera": "Slow reveal mentor with cracked bell.",
+            "audio": "Cane, breeze, solemn note.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "కృష్ణా...",
+                "start_frame": 3537,
+                "end_frame": 3594,
+                "start_timecode": "01:57.900",
+                "end_timecode": "01:59.800",
+                "estimated_seconds": 1.9
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా! మీరు ఎక్కడున్నారు? అమ్మమ్మని ఎందుకు కాపాడలేకపోయాం?",
+                "start_frame": 3608,
+                "end_frame": 3772,
+                "start_timecode": "02:00.267",
+                "end_timecode": "02:05.733",
+                "estimated_seconds": 5.47
+              }
+            ]
+          },
+          {
+            "id": "E067_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4052,
+            "end_frame": 4500,
+            "start_timecode": "02:15.067",
+            "end_timecode": "02:30.000",
+            "duration_frames": 448,
+            "duration_seconds": 14.933,
+            "action": "Krishna stands, walks toward him with unanswered questions. Tata bows his head before memorial instead of speaking first.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cane, breeze, solemn note.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా, ఈ చీకటిని ముందే ఆపలేకపోయామా?",
+                "start_frame": 4143,
+                "end_frame": 4255,
+                "start_timecode": "02:18.100",
+                "end_timecode": "02:21.833",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

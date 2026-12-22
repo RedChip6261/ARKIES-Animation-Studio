@@ -1,0 +1,1402 @@
+{
+  "release": "ARKIES_Studio_v1.2.0",
+  "status": "Development checkpoint. The original Sunforge benchmark is approved. Episode and cast work remains under review.",
+  "reference": {
+    "source_sha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
+    "reference_sha256": "cfa2cb8172432027963758142bd6f3be412d27aba733ae7595c0c6a4d6147b81",
+    "new_render_sha256": "cfa2cb8172432027963758142bd6f3be412d27aba733ae7595c0c6a4d6147b81",
+    "mp4_byte_identical": true,
+    "frames_matching_reference": 604,
+    "unique_decoded_frames": 604,
+    "adjacent_duplicates": 0
+  },
+  "cast": {
+    "frames": [
+      38,
+      97,
+      180,
+      245,
+      370,
+      440,
+      532
+    ],
+    "variants": {
+      "krishna": 45915,
+      "shiva": 54578,
+      "guru": 48781,
+      "boy": 38553,
+      "student": 38971,
+      "ila": 52735,
+      "tata": 47934,
+      "krishnaThread": 46469
+    },
+    "samples": 63
+  },
+  "performance": {
+    "poses": 5883,
+    "samples": 303,
+    "limits": "Each motion 48 Hz at local clock. Arm and leg lengths and rotations excluding fingers. Floor and arm versus wall on sampled meshes only. Plant means both consecutive ankle heights within .001 of 21.99.",
+    "failures": []
+  },
+  "contact": {
+    "results": [
+      {
+        "character": "krishna",
+        "motion": "stone",
+        "start": 0,
+        "end": 74,
+        "penetration": 0,
+        "frame": null,
+        "index": 0,
+        "centerError": 2.842170943040401e-14,
+        "normalError": 2.220446049250313e-16,
+        "issues": 0
+      },
+      {
+        "character": "krishna",
+        "motion": "withdraw",
+        "start": 0,
+        "end": 75,
+        "penetration": 0,
+        "frame": null,
+        "index": 0,
+        "centerError": 0,
+        "normalError": 2.220446049250313e-16,
+        "issues": 0
+      },
+      {
+        "character": "shiva",
+        "motion": "stoneOne",
+        "start": 0,
+        "end": 74,
+        "penetration": 0,
+        "frame": null,
+        "index": 0,
+        "centerError": 2.842170943040401e-14,
+        "normalError": 2.220446049250313e-16,
+        "issues": 0
+      },
+      {
+        "character": "shiva",
+        "motion": "wipe",
+        "start": 0,
+        "end": 136,
+        "penetration": 0,
+        "frame": null,
+        "index": 0,
+        "centerError": 2.842170943040401e-14,
+        "normalError": 2.220446049250313e-16,
+        "issues": 0
+      }
+    ],
+    "failed": false
+  },
+  "canon": {
+    "scope": "Data integrity, cue ranges, source checksums, role IDs and editorial references. Voice sync and images require separate production QA.",
+    "episodes": 108,
+    "scenes": 324,
+    "shotBlocks": 972,
+    "dialogueLines": 1496,
+    "speakerLabels": 43,
+    "durationSeconds": 16200,
+    "fpsChecked": [
+      24,
+      30,
+      48
+    ],
+    "continuityEvents": 37,
+    "E001StagingBlocks": 9,
+    "originalEpisodesHashChecked": 108
+  },
+  "episode1": {
+    "target": "E001",
+    "sampledFrames": 7200,
+    "actorPoses": 10156,
+    "wallArmMeshes": 899,
+    "wallPenetration": 0,
+    "unmeasured": [],
+    "largestAdjacentTranslation": 12.396797272343418,
+    "largestAdjacentAngle": 11.430797756261518,
+    "largestLengthError": 1.7053025658242404e-13,
+    "clamps": 0,
+    "issues": [],
+    "valid": true,
+    "scope": "Pose-only local transforms, no camera, no expression, no dialogue. Deltas exclude cut boundaries. Arm-wall evaluation uses the static z = -180 courtyard stone."
+  },
+  "editor": {
+    "webglLibrary": "180",
+    "sourceKitVerified": true,
+    "episodes": 108,
+    "captions": 1496,
+    "samples": 246,
+    "edits": "cut, curve, ordering, unassigned and protected path tests passed",
+    "cuts": 54
+  },
+  "browser": [
+    "Open {'episodeId': 'PERF', 'fps': 48, 'frames': 576, 'duration': 12, 'unassigned': [], 'ready': True}",
+    "['step', 'split', 'undo', 'redo', 'motion', 'curve', 'queue', 'script lock', '54 cuts', 'Telugu']",
+    "Phone {'w': 412, 'viewport': 412, 'canvas': 622}",
+    "GL WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  ],
+  "reviewedLayoutFrames": 54,
+  "visualReview": "All 54 cuts sampled. See qa/layout. The opening and walking cameras were moved after a separate review of the first 60 seconds found two obstructions. The final walk and dust wipe were revised for continuity. See qa/look and the before and after camera comparison under qa/episode.",
+  "study": {
+    "sha256": "93df2e7d1c8d17a228e1a0a68b59a9ae8abe293e6246a4d267540acebe41b59c",
+    "technical_pass": true,
+    "faststart": true,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "nb_frames": "288",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "nb_frames": "564"
+      }
+    ],
+    "decoded_frames": 288,
+    "duplicate_at": [],
+    "near_freeze_ranges": [],
+    "luma_change_at": [
+      55,
+      232
+    ],
+    "audio_minus_video_seconds": 0.0,
+    "errors": [],
+    "review": [
+      "luma_change_at"
+    ]
+  },
+  "studyTracks": {
+    "samples": 288,
+    "samples_with_pose_data": 288,
+    "adjacent_flat_foot_pairs": 676,
+    "maxima": {
+      "camera": {
+        "value": 8.636153,
+        "frame48": 280,
+        "actor": "camera"
+      },
+      "camera_pan": {
+        "value": 0.563336,
+        "frame48": 56,
+        "actor": "camera"
+      },
+      "head": {
+        "value": 1.148582,
+        "frame48": 254,
+        "actor": "shiva[0]"
+      },
+      "root": {
+        "value": 0.213336,
+        "frame48": 14,
+        "actor": "krishna[0]"
+      },
+      "head_turn": {
+        "value": 0.429307,
+        "frame48": 254,
+        "actor": "shiva[0]"
+      },
+      "feet": {
+        "value": 0.0,
+        "frame48": 574,
+        "actor": "krishna[0] right"
+      },
+      "plant_drift": {
+        "value": 0.0,
+        "frame48": 574,
+        "actor": "krishna[0] right"
+      },
+      "palms": {
+        "value": 7.799665,
+        "frame48": 144,
+        "actor": "shiva[0] left"
+      },
+      "knees": {
+        "value": 0.330269,
+        "frame48": 472,
+        "actor": "krishna[0] right"
+      },
+      "elbows": {
+        "value": 5.723519,
+        "frame48": 146,
+        "actor": "shiva[0] left"
+      }
+    },
+    "thresholds": {
+      "camera": 90,
+      "camera_pan": 5,
+      "plant_drift": 0.5,
+      "head": 30,
+      "head_turn": 13,
+      "root": 25,
+      "palms": 54,
+      "feet": 36,
+      "elbows": 39,
+      "knees": 28
+    },
+    "identity_change_at": [],
+    "inspect_frame48": {},
+    "scope": "Only adjacent same-shot samples. Distances are pattern units per 48 Hz tick. Angles are degrees per tick. Plant drift uses world ankle XZ and actor-flat foot markers. Deliberate moves may trigger review. Contact skin, garment penetration and heel roll need visual review."
+  },
+  "studyReview": "Output indices 55 and 232 match cuts into Shiva and the courtyard-to-pair change. No within-shot time, brightness or freeze correction indicated. The five-cut performance has original music. Its capture build predates the final UI wrapper and uses the same staged pose data.",
+  "pipelineTests": "27 Python tests passed, including capture, local queue, visibility and recovery tests. See qa/all-tests.txt.",
+  "limits": [
+    "Technical sampling and visual review do not establish acceptance.",
+    "Full resolution E001 delivery and publication approval remain pending.",
+    "No finished episodes E002 through E108.",
+    "Debian with Chromium SwiftShader tested. Android, Mac and Gemini Spark unverified."
+  ],
+  "writing": {
+    "frames": 81,
+    "contactFrames": 33,
+    "tipError": 5.684341886080802e-14,
+    "anchorError": 6.355287432313019e-14,
+    "handBoneError": 1.2710574864626038e-13,
+    "lengthError": 5.684341886080802e-14,
+    "closestHandToInk": 5.7323559570312455,
+    "maxWristBendDeg": 23.091852272607504,
+    "largestWristStepDeg": 0.6553955078204161,
+    "minShaftClearance": [
+      0.0020315903147636316,
+      0.002032743236856538,
+      1.3491115840937216,
+      7.2973043796544665,
+      0.0020358327252416597
+    ],
+    "maxShaftClearance": [
+      0.0020500502543738808,
+      0.0020490013220801906,
+      1.3491203403889043,
+      7.297318291867279,
+      0.00204405590316159
+    ]
+  },
+  "cloth": {
+    "frames": 110,
+    "locked": 39,
+    "maxAnchorDrift": 1.5371644346945966e-05,
+    "maxForearmError": 5.684341886080802e-14,
+    "maxUpperArmError": 4.263256414560601e-14,
+    "maxBendDegrees": 21.40115502521679,
+    "maxRotationDegrees": 9.523297447862072,
+    "maxWristStep": 10.826342444870189,
+    "indexGap": 0.4859112483451728,
+    "thumbGap": 0.2398458985676981,
+    "intersections": 0,
+    "otherArm": 0,
+    "otherCostume": 0,
+    "ownForearmCostume": 0
+  },
+  "blender": {
+    "node": "v24.24.0",
+    "reload": [
+      {
+        "actors": [
+          "shiva",
+          "guru"
+        ],
+        "blender": "4.3.2",
+        "cameraPositionErrorM": 0.0,
+        "cameraQuaternionComponentError": 0.0,
+        "count": 54,
+        "cut": 7,
+        "episode": "E001",
+        "jointErrorM": 0.0,
+        "jointSamples": 376,
+        "joints": 94,
+        "lensErrorDegrees": 2.4967859246771695e-06,
+        "positionErrorM": 0.0,
+        "positionSamples": 96,
+        "probedFrames": [
+          0,
+          1,
+          27,
+          53
+        ],
+        "projectionErrorPx": 0.0008949600190533147,
+        "projections": 96,
+        "triangles": 196804,
+        "vertices": 103359
+      },
+      {
+        "actors": [
+          "krishna",
+          "krishna"
+        ],
+        "blender": "4.3.2",
+        "cameraPositionErrorM": 0.0,
+        "cameraQuaternionComponentError": 0.0,
+        "count": 5,
+        "cut": 5,
+        "episode": "PERF",
+        "jointErrorM": 0.0,
+        "jointSamples": 376,
+        "joints": 94,
+        "lensErrorDegrees": 1.1762869966958078e-06,
+        "positionErrorM": 0.0,
+        "positionSamples": 96,
+        "probedFrames": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "projectionErrorPx": 0.00037133743514772277,
+        "projections": 96,
+        "triangles": 175208,
+        "vertices": 92938
+      }
+    ],
+    "checks": [
+      "two moved folders reloaded with relative PC2",
+      "edited project with repeated actor and lens keys",
+      "random-access PC2 sample matched full bake",
+      "existing cache folder protected",
+      "existing scene protected",
+      "cut overflow, empty cast and unassigned script rejected"
+    ]
+  },
+  "localQueue": [
+    "Live local worker PERF_01 done 3 Ready for review",
+    "PERF_01.mp4 45497",
+    "PERF_01.contact.jpg 80271",
+    "PERF_01.qa.json 2975",
+    "PERF_01.frames.json 7476",
+    "Browser submission and all four authenticated result downloads verified."
+  ],
+  "verifiedAssets": {
+    "kit_sha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
+    "renderer_sha256": "12a486d25b40a83f1666d1d84b42dfc359769994374cd869e622bde3571ef537",
+    "studio_sha256": "73bd0df528f811f5d55c0bd7ffdb997963f108a27b518db15f73d6fce2caf3bb",
+    "initialCapture": "5a605837f739a5290aa1e255d5f36b1b8b46d9b3a7ba08f5b35bc5565a74ba52",
+    "currentCapture": "73bd0df528f811f5d55c0bd7ffdb997963f108a27b518db15f73d6fce2caf3bb"
+  },
+  "reviewSets": [
+    "stairs",
+    "river",
+    "cave"
+  ],
+  "librarySheets": [
+    "ARKIES_krishna_sheet.jpg"
+  ],
+  "lookChecks": {
+    "paths": [
+      {
+        "label": "frame4652",
+        "frame": 4652,
+        "triangles": 406788,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "7bba67cba0e4aec7b72b7c70f9c78a05addfb10da22c97eecc357f6aa8a9a206",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame4711",
+        "frame": 4711,
+        "triangles": 406124,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "7085cd8aae00ef6d767e9a628a4e01cab99a6dd21453697cfacd1b0fcbd09f7f",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame4712",
+        "frame": 4712,
+        "triangles": 404431,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "692f3ac03008f6cdf2062e14d562be60e65be90d38410221d58d51576003b35d",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame4746",
+        "frame": 4746,
+        "triangles": 404431,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "bb50afcff68512041bc467614e05e53b19572b4e087b6158f4175c3180a9fb6c",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame4799",
+        "frame": 4799,
+        "triangles": 410490,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "0791f5868024aea6c19abebae27b32cba10b41636b1945412e0893c0011dc125",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame4800",
+        "frame": 4800,
+        "triangles": 28866,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "4e6d67d30a1ba5f1ab4eaac84807681d891fde9681ae6269e3ce287dd6fc240d",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5045",
+        "frame": 5045,
+        "triangles": 31581,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "eb8dd58c853107165bb73c137b3a68bca82a6016c1f987d5d1dfd7f5ea0de8bc",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5320",
+        "frame": 5320,
+        "triangles": 230128,
+        "warnings": [],
+        "vertices": 54578,
+        "hash": "9789f9e19dfb4c3327f697369723dcf012fb500a2131cb3a5371f6d7d829da52",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5410",
+        "frame": 5410,
+        "triangles": 230514,
+        "warnings": [],
+        "vertices": 54578,
+        "hash": "6c0ee4baf4c353bcb282c265b3b9c4b222bf8b2b36a47037a9363b7a8b12a348",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5433",
+        "frame": 5433,
+        "triangles": 233026,
+        "warnings": [],
+        "vertices": 54578,
+        "hash": "93340aac79a21c56d40a51c7e1a03164bae90d159a32370b0af99926a249744c",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5501",
+        "frame": 5501,
+        "triangles": 224064,
+        "warnings": [],
+        "vertices": 54578,
+        "hash": "3d052073e3739a9beac55d53a5ad81995e1f4c88f18c8cc3b695115469b2b521",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5566",
+        "frame": 5566,
+        "triangles": 224064,
+        "warnings": [],
+        "vertices": 54578,
+        "hash": "6fe4cf39577c5c36cd249e75df48cac6d72b3ff5d7f5c41f3c7fde5df52562d6",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame5651",
+        "frame": 5651,
+        "triangles": 30604,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "86f2567a0525773d6675e3ea1d8ab60120aa10116820a9a4ead0ad889774c8c2",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame6549",
+        "frame": 6549,
+        "triangles": 191473,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "51bd7207233561643f81fae815f635b2c2f013b8db5f2ae8d2d9752229e165f9",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame6592",
+        "frame": 6592,
+        "triangles": 191473,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "5d039eb5b4bf44d2f3d30384fb52e1b20b9fb7f09f870f6fe0c9d865e5fcb89b",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "frame6638",
+        "frame": 6638,
+        "triangles": 202819,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "d1b60eb67f301cf7b5d98c73f816ee49e278f0c28af0e44718d27bab2fe37ca0",
+        "blur": null,
+        "focus": null
+      }
+    ],
+    "grasp": [
+      {
+        "label": "close",
+        "frame": 4092,
+        "triangles": 405772,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "5d3d6adbc5466ccdb5c860a359a41ca94021c455d7d97a6f2bf7d01060585c7a",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp0",
+        "frame": 4028,
+        "triangles": 399538,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "31f1504c492421743d0dd775d52af89351fd52d3e0a2fc9fb749987d195d147f",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp26",
+        "frame": 4054,
+        "triangles": 399538,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "6fe7e292f44c3b5e6903cc1e0b54bd78fbb942e5b48b3002a0fba41afb9b334c",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp44",
+        "frame": 4072,
+        "triangles": 399538,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "0f46469f16b373b988994d9bff0d4a679fc40ac3bcab63ee14c117d1ad745db4",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp64",
+        "frame": 4092,
+        "triangles": 406124,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "775817c8608f988f0a20138b885866d098759075009890bd2bc54e25c7c7c832",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp84",
+        "frame": 4112,
+        "triangles": 406124,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "d3f31fb8fcd86008172279c867e5002afe0fc8ea21e3f15be689d297c92f3667",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp101",
+        "frame": 4129,
+        "triangles": 405610,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "9050bffe340548115cbf7522ea323623d11dd01caf0372aea89d3d740c3f23f3",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "grasp109",
+        "frame": 4137,
+        "triangles": 405610,
+        "warnings": [],
+        "vertices": 101047,
+        "hash": "7df1efb37c90698216c0d4d49f69e682a64f1e7ccf1782a1183630fb59d02a97",
+        "blur": null,
+        "focus": null
+      }
+    ],
+    "pen": [
+      {
+        "label": "pen0",
+        "frame": 1799,
+        "triangles": 193574,
+        "warnings": [],
+        "vertices": 48781,
+        "hash": "e5b74855896f1430f75aa8f69c791da56f4aaafa119a6878e42c7b8d52bbdf2c",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pen25",
+        "frame": 1824,
+        "triangles": 193574,
+        "warnings": [],
+        "vertices": 48781,
+        "hash": "24dbe9ce845650647b2452f4b1e5c56d28572a9e80d3c83bd0b6961686bcb5f4",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pen42",
+        "frame": 1841,
+        "triangles": 193576,
+        "warnings": [],
+        "vertices": 48781,
+        "hash": "7c5f98609c0653af7b964781f5a341c358828655c10b488ff14de51c7ec2d344",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pen57",
+        "frame": 1856,
+        "triangles": 193576,
+        "warnings": [],
+        "vertices": 48781,
+        "hash": "f884fa0aa9f9ddbfc07ed9dd40ece8b1a2c1960cac2c04bac8589da8ff8046fc",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pen80",
+        "frame": 1879,
+        "triangles": 193576,
+        "warnings": [],
+        "vertices": 48781,
+        "hash": "9240bd4a71cb257a5be9b0c155760ae870f344853d4448150b22ebd1ed0f989e",
+        "blur": null,
+        "focus": null
+      }
+    ],
+    "land": [
+      {
+        "label": "stairs0",
+        "frame": 420,
+        "triangles": 96766,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "4ef147463756efabc7a48a973c69cce5af1ede4e684c24fe0e9ba5e0e7d38734",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "stairs1",
+        "frame": 446,
+        "triangles": 268142,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "2e3926477885b7fef7f029fc04cd44b7407a2f82a6dbcb7c941e26913e3cb08b",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "river0",
+        "frame": 420,
+        "triangles": 101186,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "90c3ab79c14c9ec3036c701b46285f00d8288db5c8efae574c0e4df18e2a6e19",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "river1",
+        "frame": 446,
+        "triangles": 272562,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "e782bbbd2b99729d89a8639636cca32acb98a220acac6fd75c2bbdfa66a21bc6",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "cave0",
+        "frame": 420,
+        "triangles": 68381,
+        "warnings": [],
+        "vertices": 0,
+        "hash": "e5928e7273ec13647c4239fa4ad9118bddafe3e2c62bd24d43ff33b72556c4bf",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "cave1",
+        "frame": 446,
+        "triangles": 239757,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "6443a79a72825552dcbe6220e801fa0fc021d9b3e37c245e07b0273d4eab6d39",
+        "blur": null,
+        "focus": null
+      }
+    ],
+    "fx": [
+      {
+        "label": "normal",
+        "frame": 439,
+        "triangles": 190632,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "be8bd864fe4d7b84c9716ac2cb4479243366ffbb47390f4bea7a33b97d0fa515",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "blur",
+        "frame": 439,
+        "triangles": 190632,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "911a6c26cb29418ec80f12b4681dfe757f34a07c0a466f04d512b7a47d3e5cbf",
+        "blur": 4.666666666666667,
+        "focus": 606
+      },
+      {
+        "label": "rack",
+        "frame": 439,
+        "triangles": 190632,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "079b11c82caf00908bc37207b2dc6e8db687c4991614f93d36c6f5dc17a1232c",
+        "blur": 4.666666666666667,
+        "focus": 1436
+      },
+      {
+        "label": "glow",
+        "frame": 439,
+        "triangles": 190632,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "5b01dd45aa6672750eb0383117da85c7231a7a23220ce5e580f8cde88aec7a7a",
+        "blur": 4.666666666666667,
+        "focus": 606
+      },
+      {
+        "label": "return",
+        "frame": 439,
+        "triangles": 190632,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "be8bd864fe4d7b84c9716ac2cb4479243366ffbb47390f4bea7a33b97d0fa515",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "sword417",
+        "frame": 417,
+        "triangles": 195185,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "328bfcbfb81019e611bf448fc8f08a9b1de87d46e779b5f3552bed06bd4dd24f",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "sword435",
+        "frame": 435,
+        "triangles": 195185,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "97ee2484536ea6f98372a35cc6cab4c9c9ac2aaf97080489f1e49fc4d02c0357",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "sword460",
+        "frame": 460,
+        "triangles": 195185,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "1c7bbba34208a2ac52f1d8fa0872122977e962162908625f2c94b4c4f726a8ed",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pulse",
+        "frame": 6548,
+        "triangles": 191473,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "363aa968b430f3fec78eab79e84e5caa756794a358d6d196a61bc5a6eee53a0f",
+        "blur": null,
+        "focus": null
+      },
+      {
+        "label": "pulseAuto",
+        "frame": 6548,
+        "triangles": 191473,
+        "warnings": [],
+        "vertices": 46469,
+        "hash": "363aa968b430f3fec78eab79e84e5caa756794a358d6d196a61bc5a6eee53a0f",
+        "blur": null,
+        "focus": null
+      }
+    ]
+  },
+  "Nirbala_Test_15s": {
+    "sha256": "88c9fb714da0999277b4d0ac7a6e38824673ffcd0c259d613b12db0dedbb5dfa",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "15.000000",
+        "nb_frames": "360",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "15.000000",
+        "nb_frames": "705"
+      }
+    ],
+    "technical_pass": true,
+    "decoded_frames": 360,
+    "faststart": true,
+    "duplicate_at": [],
+    "luma_change_at": [
+      74,
+      138,
+      192,
+      248,
+      290
+    ],
+    "near_freeze_ranges": [],
+    "max_pts_error_seconds": 3e-07,
+    "audio_minus_video_seconds": 0.0,
+    "review": [
+      "luma_change_at"
+    ],
+    "review_frame48": [],
+    "tracking": {
+      "samples": 360,
+      "samples_with_pose_data": 360,
+      "adjacent_flat_foot_pairs": 791,
+      "maxima": {
+        "camera": {
+          "value": 5.655675,
+          "frame48": 774,
+          "actor": "camera"
+        },
+        "camera_pan": {
+          "value": 0.208191,
+          "frame48": 1076,
+          "actor": "camera"
+        },
+        "head": {
+          "value": 5.386615,
+          "frame48": 1116,
+          "actor": "krishna[0]"
+        },
+        "root": {
+          "value": 4.592204,
+          "frame48": 1028,
+          "actor": "krishna[0]"
+        },
+        "head_turn": {
+          "value": 0.456402,
+          "frame48": 1008,
+          "actor": "guru[0]"
+        },
+        "feet": {
+          "value": 16.213516,
+          "frame48": 1062,
+          "actor": "krishna[0] left"
+        },
+        "plant_drift": {
+          "value": 2.6e-05,
+          "frame48": 1058,
+          "actor": "krishna[0] right"
+        },
+        "palms": {
+          "value": 17.350304,
+          "frame48": 1060,
+          "actor": "krishna[0] right"
+        },
+        "knees": {
+          "value": 10.797785,
+          "frame48": 1060,
+          "actor": "krishna[0] left"
+        },
+        "elbows": {
+          "value": 11.293506,
+          "frame48": 1108,
+          "actor": "krishna[0] right"
+        }
+      },
+      "thresholds": {
+        "camera": 90,
+        "camera_pan": 5,
+        "plant_drift": 0.5,
+        "head": 30,
+        "head_turn": 13,
+        "root": 25,
+        "palms": 54,
+        "feet": 36,
+        "elbows": 39,
+        "knees": 28
+      },
+      "identity_change_at": [],
+      "inspect_frame48": {},
+      "scope": "Only adjacent same-shot samples. Distances are pattern units per 48 Hz tick. Angles are degrees per tick. Plant drift uses world ankle XZ and actor-flat foot markers. Deliberate moves may trigger review. Contact skin, garment penetration and heel roll need visual review."
+    }
+  },
+  "Nirbala_Opening_60s": {
+    "sha256": "10e94ce64a7ddffccab189424be143e9fb05169c4a2d73252fbbf75f7ab6f988",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "60.000000",
+        "nb_frames": "1440",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "60.000000",
+        "nb_frames": "2814"
+      }
+    ],
+    "technical_pass": true,
+    "decoded_frames": 1440,
+    "faststart": true,
+    "duplicate_at": [],
+    "luma_change_at": [
+      47,
+      326,
+      373,
+      447,
+      511,
+      565,
+      621,
+      663,
+      797,
+      984,
+      1078,
+      1122,
+      1240,
+      1415
+    ],
+    "near_freeze_ranges": [],
+    "max_pts_error_seconds": 3e-07,
+    "audio_minus_video_seconds": 0.0,
+    "review": [
+      "luma_change_at"
+    ],
+    "review_frame48": [],
+    "tracking": {
+      "samples": 1440,
+      "samples_with_pose_data": 1440,
+      "adjacent_flat_foot_pairs": 4107,
+      "maxima": {
+        "camera": {
+          "value": 8.602117,
+          "frame48": 696,
+          "actor": "camera"
+        },
+        "camera_pan": {
+          "value": 0.359252,
+          "frame48": 2440,
+          "actor": "camera"
+        },
+        "head": {
+          "value": 5.70208,
+          "frame48": 654,
+          "actor": "shiva[0]"
+        },
+        "root": {
+          "value": 4.831431,
+          "frame48": 730,
+          "actor": "shiva[0]"
+        },
+        "head_turn": {
+          "value": 1.907823,
+          "frame48": 2616,
+          "actor": "student[1]"
+        },
+        "feet": {
+          "value": 16.956608,
+          "frame48": 716,
+          "actor": "shiva[0] right"
+        },
+        "plant_drift": {
+          "value": 2.9e-05,
+          "frame48": 2314,
+          "actor": "krishna[0] right"
+        },
+        "palms": {
+          "value": 18.3776,
+          "frame48": 738,
+          "actor": "shiva[0] right"
+        },
+        "knees": {
+          "value": 11.284467,
+          "frame48": 688,
+          "actor": "shiva[0] left"
+        },
+        "elbows": {
+          "value": 11.900385,
+          "frame48": 690,
+          "actor": "shiva[0] right"
+        }
+      },
+      "thresholds": {
+        "camera": 90,
+        "camera_pan": 5,
+        "plant_drift": 0.5,
+        "head": 30,
+        "head_turn": 13,
+        "root": 25,
+        "palms": 54,
+        "feet": 36,
+        "elbows": 39,
+        "knees": 28
+      },
+      "identity_change_at": [],
+      "inspect_frame48": {},
+      "scope": "Only adjacent same-shot samples. Distances are pattern units per 48 Hz tick. Angles are degrees per tick. Plant drift uses world ankle XZ and actor-flat foot markers. Deliberate moves may trigger review. Contact skin, garment penetration and heel roll need visual review."
+    }
+  },
+  "selectedJoins": {
+    "timebase": 48,
+    "scope": "Selected matching world anchors and one planted wrist. Excludes posture, gaze, footsteps, off-camera acting and lens continuity.",
+    "pairs": [
+      {
+        "from": 4711,
+        "to": 4712,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -315.2913436264111,
+          0,
+          275.3687221203885
+        ],
+        "after": [
+          -317.16068830842636,
+          0,
+          277.5275138761344
+        ],
+        "distance": 2.8556665395061605,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 4711,
+        "to": 4712,
+        "id": "shiva",
+        "point": "anchor",
+        "before": [
+          -94.30160337422971,
+          0,
+          285.22954062541476
+        ],
+        "after": [
+          -95.88444016023867,
+          0,
+          287.5300010833624
+        ],
+        "distance": 2.7923987196895323,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 5499,
+        "to": 5500,
+        "id": "shiva",
+        "point": "wrist",
+        "before": [
+          15.000000000000021,
+          392.1,
+          -172.62941176470588
+        ],
+        "after": [
+          15.000000000000028,
+          392.1,
+          -172.62941176470588
+        ],
+        "distance": 7.105427357601002e-15,
+        "limit": 0.5,
+        "pass": true
+      },
+      {
+        "from": 6329,
+        "to": 6330,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -268,
+          0,
+          326
+        ],
+        "after": [
+          -268,
+          0,
+          326
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6329,
+        "to": 6330,
+        "id": "shiva",
+        "point": "anchor",
+        "before": [
+          -50,
+          0,
+          288
+        ],
+        "after": [
+          -50,
+          0,
+          288
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6473,
+        "to": 6474,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -311.12046620938725,
+          0,
+          632.8180596813655
+        ],
+        "after": [
+          -311,
+          0,
+          633
+        ],
+        "distance": 0.2182072114961964,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6473,
+        "to": 6810,
+        "id": "shiva",
+        "point": "anchor",
+        "before": [
+          -95.40331442047247,
+          0,
+          611.0613687233202
+        ],
+        "after": [
+          -95,
+          0,
+          611
+        ],
+        "distance": 0.407956666771117,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6535,
+        "to": 6536,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -311,
+          0,
+          633
+        ],
+        "after": [
+          -311,
+          0,
+          633
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6639,
+        "to": 6640,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -311,
+          0,
+          633
+        ],
+        "after": [
+          -311,
+          0,
+          633
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 6809,
+        "to": 6810,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -311,
+          0,
+          633
+        ],
+        "after": [
+          -311,
+          0,
+          633
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      },
+      {
+        "from": 7041,
+        "to": 7042,
+        "id": "krishna",
+        "point": "anchor",
+        "before": [
+          -311,
+          0,
+          633
+        ],
+        "after": [
+          -311,
+          0,
+          633
+        ],
+        "distance": 0,
+        "limit": 4,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "openingReview": {
+    "release": "1.2.0",
+    "name": "Nirbala_Opening_60s.mp4",
+    "sha256": "10e94ce64a7ddffccab189424be143e9fb05169c4a2d73252fbbf75f7ab6f988",
+    "proofFrames": 1440,
+    "cacheFrames": 1680,
+    "totalWorkprintFrames": 3600,
+    "reviewedShots": 54,
+    "lumaReview": {
+      "flagged": [
+        47,
+        326,
+        373,
+        447,
+        511,
+        565,
+        621,
+        663,
+        797,
+        984,
+        1078,
+        1122,
+        1240,
+        1415
+      ],
+      "notACut": []
+    },
+    "captureDuplicateFrames": [],
+    "visibilityFlags": 0,
+    "trackFlags": {},
+    "approvedForPublication": false,
+    "proofSourceKeys": {
+      "courtyard": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "opening": "29b12d672f305c902e280e77b371ea53a52cfbbf3613d95d1f86458746e0db3c",
+      "current": "1e322396f7686befbda3e2c8775517e16b8347e386668ed313b9b384e47cec34"
+    },
+    "checks": {
+      "opening": {
+        "94": true,
+        "96": true,
+        "1200": true,
+        "2372": true
+      },
+      "feet": {
+        "2480": true,
+        "2482": true,
+        "2484": true,
+        "2486": true,
+        "2488": true,
+        "2490": true,
+        "2492": true,
+        "2494": true,
+        "96": true,
+        "1186": true,
+        "2372": true,
+        "2650": true,
+        "2874": true
+      }
+    }
+  },
+  "visibility": {
+    "decoded_frames": 1440,
+    "fps": 24.0,
+    "flagged_frames": 0,
+    "thresholds": {
+      "gray_edge_step": 14,
+      "edge_density": 0.085,
+      "luma_sigma": 12,
+      "handle_seconds": 0.5
+    },
+    "scope": "Review hints for constant-rate video. Picture and frame48 ranges are inclusive. Seconds are clip-relative with an exclusive end. Wipes and sparse artwork may trigger flags. Detailed obstructions may escape detection. Review the clip even when no frames are flagged.",
+    "review": [],
+    "movie": "assembled.mp4",
+    "sha256": "10e94ce64a7ddffccab189424be143e9fb05169c4a2d73252fbbf75f7ab6f988",
+    "frame_log": "Nirbala_Opening_60s.frames.json"
+  },
+  "reviewProof": "python3 tools/recover.py --proof --out renders/Nirbala_opening",
+  "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint."
+}

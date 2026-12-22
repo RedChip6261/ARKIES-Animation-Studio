@@ -1,0 +1,32 @@
+test_cancel_waiting_and_running_then_retry (test_launcher.Loopback.test_cancel_waiting_and_running_then_retry) ... ok
+test_failure_continues_batch_and_reports (test_launcher.Loopback.test_failure_continues_batch_and_reports) ... ok
+test_loopback_and_request_boundaries (test_launcher.Loopback.test_loopback_and_request_boundaries) ... ok
+test_reject_stale_and_damaged_outputs (test_launcher.Loopback.test_reject_stale_and_damaged_outputs) ... ok
+test_allowed_ranges_and_ui_snapshot (test_launcher.Validation.test_allowed_ranges_and_ui_snapshot) ... ok
+test_job_validation (test_launcher.Validation.test_job_validation) ... ok
+test_single_frame_tail (test_pipeline.Encode.test_single_frame_tail) ... ok
+test_bad_inputs (test_pipeline.Timeline.test_bad_inputs) ... ok
+test_cache_integrity (test_pipeline.Timeline.test_cache_integrity) ... ok
+test_full_clock (test_pipeline.Timeline.test_full_clock) ... ok
+test_missing_content (test_pipeline.Timeline.test_missing_content) ... ok
+test_motion_review (test_pipeline.Timeline.test_motion_review) ... ok
+test_odd_range (test_pipeline.Timeline.test_odd_range) ... ok
+test_qa_indices (test_pipeline.Timeline.test_qa_indices) ... ok
+test_bad_key (test_recovery.Reel.test_bad_key) ... ok
+test_broken_clip (test_recovery.Reel.test_broken_clip) ... ok
+test_mismatched_recipe (test_recovery.Reel.test_mismatched_recipe) ... ok
+test_modified_receipt (test_recovery.Reel.test_modified_receipt) ... ok
+test_partial_chunk (test_recovery.Reel.test_partial_chunk) ... ok
+test_substitute_only_selected_pictures (test_recovery.Reel.test_substitute_only_selected_pictures) ... ok
+test_wrong_offset (test_recovery.Reel.test_wrong_offset) ... ok
+test_caption_and_title_do_not_hide_blocked_lens (test_visibility.Visibility.test_caption_and_title_do_not_hide_blocked_lens) ... ok
+test_detail_and_low_contrast (test_visibility.Visibility.test_detail_and_low_contrast) ... ok
+test_no_sidecar (test_visibility.Visibility.test_no_sidecar) ... ok
+test_reject_inconsistent_timing (test_visibility.Visibility.test_reject_inconsistent_timing) ... ok
+test_row_wrap_and_smooth_gradients (test_visibility.Visibility.test_row_wrap_and_smooth_gradients) ... ok
+test_shot_boundaries_and_handles (test_visibility.Visibility.test_shot_boundaries_and_handles) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 19.675s
+
+OK

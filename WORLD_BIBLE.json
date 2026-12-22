@@ -1,0 +1,1496 @@
+{
+  "series": "అదృశ్య అగ్ని",
+  "sourceManifest": "story/sources/references.json",
+  "conflicts": "story/conflicts.json",
+  "timeline": "story/continuity.json",
+  "name": "Bharatavarsha",
+  "source": "story/sources/world.md",
+  "scope": "World reference, story rules and production locations. This index makes no assertion about which sets have geometry.",
+  "visualDirection": "The uploaded Sunforge Three.js cel renderer defines the style. The world sheet supplies setting, atmosphere, palette and camera references.",
+  "premise": "A land shaped like a lotus: five kingdoms around a sacred centre, ringed by wilderness, with the Nine Hells beneath. Legends say the first sages drew *Shakti* from the five elements and the world has been divided by it ever since.",
+  "coreTruth": "Shakti flows through 72,000 *nadis*. Most people can open a few. A *Pūrṇa-Nādi* body can open all, and is said to be a myth.",
+  "tone": "Epic, mythic, earthy. Village warmth and temple stillness against huge elemental battles.",
+  "power": {
+    "Shakti sources": "Body (*Anna*), breath (*Prāṇa*), mind (*Manas*), spirit (*Ātma*).",
+    "The 5 Elements (paths)": "Earth (*Pṛthvī*), Water (*Jala*), Fire (*Agni*), Wind (*Vāyu*), Sky (*Ākāśa*, voice and space). Rare paths: Poison (*Viṣa*), Time (*Kāla*). Most people open one path. Krishna can open all.",
+    "Opening nadis": "Training, meditation, breath work (*prāṇāyāma*), and battle all open nadis. Each opened nadi gives a small power increase and a visible mark.",
+    "Visible signs of power": "Aura colour matches the element. Higher realms have glowing *chakra marks* on the body that appear only when power is active."
+  },
+  "levels": [
+    {
+      "level": 1,
+      "name": "Mūla (root)",
+      "description": "Body forging. Stone-hard skin, heavy strength. Typical age: 10 to 16."
+    },
+    {
+      "level": 2,
+      "name": "Svādhi (flow)",
+      "description": "Speed, fluid movement, first elemental release."
+    },
+    {
+      "level": 3,
+      "name": "Maṇi (fire jewel)",
+      "description": "Inner flame. Real elemental attacks. The village hero level."
+    },
+    {
+      "level": 4,
+      "name": "Anāhata (heart)",
+      "description": "Wind and resonance. Bond with one weapon."
+    },
+    {
+      "level": 5,
+      "name": "Viśuddha (voice)",
+      "description": "Mantra power. Words become weapons."
+    },
+    {
+      "level": 6,
+      "name": "Ājñā (third eye)",
+      "description": "Foresight, battlefield awareness, illusion breaking."
+    },
+    {
+      "level": 7,
+      "name": "Sahasrāra (thousand petals)",
+      "description": "A personal domain, a small world that obeys the cultivator."
+    },
+    {
+      "level": 8,
+      "name": "Mokṣa-Dvāra (gate of release)",
+      "description": "Near-immortal, beyond ordinary time and death."
+    },
+    {
+      "level": 9,
+      "name": "Brahmā",
+      "description": "Creation and destruction. Only a handful ever recorded."
+    }
+  ],
+  "padasPerLevel": 9,
+  "trials": {
+    "Breakthrough trials": "To step into a new realm, a cultivator faces a *Pariksha*, a personal trial shaped by their own fear. Krishna's trials are always about letting go, never about winning.",
+    "Power rule for the story": "Every gain costs something (time, a relationship, a memory). Krishna's secret growth costs him sleep, safety and honesty with Shiva."
+  },
+  "factions": [
+    "**Tejaswi Peetham (the Academy):** Trains young cultivators. Ranks students by realm. Rigid and proud.",
+    "**Agni Sampradaya (Fire Lineage):** Karthik's house tradition. Open flame, public glory.",
+    "**Jala Mandali (Water Circle):** Ila's school of foresight and flow.",
+    "**Prithvi Gana (Earth Host):** Village guardians, Shiva's tradition.",
+    "**Shunya Sangha (Order of the Void):** Kalanemi's army. Their symbol is a circle with no centre.",
+    "**Vanara Spirits:** Small nature spirits who bond to the pure of heart. Chinni is one."
+  ],
+  "artifacts": [
+    "**Common:** Wooden bows, iron staffs, cloth charms.",
+    "**Named weapons:** Bound to a cultivator at Realm 4. Each has a personality. (Gajadanta, Suryakiran.)",
+    "**Sacred relics:** The Silent Conch, the Seven Bells, the Unlit Diya.",
+    "**The Unlit Diya:** Krishna's clay lamp. It is the key to unsealing his nadis, and it lights only when he stops fighting for himself."
+  ],
+  "places": [
+    {
+      "id": "pallavapadu",
+      "name": "Pallavapadu (Krishna's village)",
+      "Look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+      "Palette": "terracotta, ochre, leaf green.",
+      "Mood": "Warm, humble, a little forgotten.",
+      "Key events": "Krishna's ordinary life, the village trials (Arc 3), its fall (Arc 6).",
+      "Camera notes": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+    },
+    {
+      "id": "marri_mandapam",
+      "name": "The Forgotten Banyan Temple (Marri Mandapam)",
+      "Look": "A ruined stone temple swallowed by one giant banyan tree, hanging roots like curtains, glowing fireflies at night.",
+      "Palette": "moss green, moonlight blue, ember orange.",
+      "Mood": "Hidden, sacred, secret.",
+      "Key events": "Krishna's night training (Arcs 1 and 2), Tata Rudrayya's lessons.",
+      "Camera notes": "Slow push-ins, light shafts through roots, ember particles rising."
+    },
+    {
+      "id": "tejaswi_peetham",
+      "name": "Tejaswi Peetham (the Academy)",
+      "Look": "White marble halls on a cliff, saffron flags, practice courts, a giant bronze gong.",
+      "Palette": "white, saffron, bronze.",
+      "Mood": "Proud, ordered, competitive.",
+      "Key events": "Arc 4 (entrance trials, rivalry with Karthik, friendship with Ila).",
+      "Camera notes": "Symmetry, high wide shots to show hierarchy."
+    },
+    {
+      "id": "five_kingdoms",
+      "name": "The Five Kingdoms",
+      "Key events": "The wandering arc (Arc 7) and the war of five kingdoms (Arc 8).",
+      "kingdoms": [
+        "**Suryavarta (Fire):** Sandstone capital, golden domes, forges. Karthik's homeland.",
+        "**Jalapura (Water):** A city of canals and floating markets. Ila's homeland.",
+        "**Vayudurga (Wind):** Fortress cities on cliffs, banner-covered. Home of the best archers.",
+        "**Prithvigiri (Earth):** Mountain cities carved into rock. Shiva's ancestors.",
+        "**Akashanagari (Sky):** A temple city above the clouds, ruled by mantra masters."
+      ]
+    },
+    {
+      "id": "desert_of_echoes",
+      "name": "The Desert of Echoes",
+      "Look": "Wind-carved dunes, buried statues, sounds that repeat from nowhere.",
+      "Mood": "Disorienting, lonely.",
+      "Key events": "Krishna's trial for Viśuddha (voice) realm."
+    },
+    {
+      "id": "shunya_durg",
+      "name": "Śūnya Durg (the Hollow Citadel)",
+      "Look": "A black iron fortress with no windows, built around a huge empty courtyard. No shadows fall inside.",
+      "Palette": "black, dried red, ash white.",
+      "Mood": "Cold, silent, wrong.",
+      "Key events": "Kalanemi's seat. Final battles of Arcs 8 and 10."
+    },
+    {
+      "id": "sahasrara_shikhara",
+      "name": "Sahasrāra Śikhara (the Thousand-Petal Peak)",
+      "Look": "A mountain whose summit is shaped like an open lotus, with glowing petals of stone.",
+      "Palette": "gold, white, deep sky blue.",
+      "Mood": "Awe, silence, challenge.",
+      "Key events": "Arc 9. Krishna's Sahasrāra breakthrough."
+    },
+    {
+      "id": "patala_dvara",
+      "name": "Pātāla-Dvāra (the Nine Hells Gate)",
+      "Look": "A crack in the earth with lava light below, chains of red stone, whispers.",
+      "Mood": "Dread, loss.",
+      "Key events": "Devadatta's disappearance and return."
+    }
+  ],
+  "dailyLife": [
+    "**Greeting:** Palms together, a small nod. Cultivators also touch the earth.",
+    "**Festivals:** *Agni Utsav* (fire festival, tournaments), *Deepa Rathri* (night of lamps, emotional beats).",
+    "**Food:** Millet rotis, buttermilk, roasted peanuts, jaggery. Food is love.",
+    "**Money:** Copper *paisa*, silver *tanka*, gold *mohur*. Shakti crystals are also currency for cultivators.",
+    "**Proverb (recurring):** \"A lamp does not shout, it only lights.\""
+  ],
+  "spiritBeasts": [
+    "**Vanara spirits** (small, playful, bond to the pure of heart)",
+    "**Gaja-Rakshasa** (stone elephants, Earth path guardians)",
+    "**Naga-Ka** (poison serpents, Vishakha's allies)",
+    "**Garuda-kin** (giant eagles, Wind path mounts)"
+  ],
+  "legacyRules": [
+    "Krishna's real power is never shown to Shiva before Arc 5.",
+    "The Unlit Diya never lights until Arc 5.",
+    "Every realm breakthrough has a trial and a cost.",
+    "No one outside Realm 8 can survive Kalanemi's Hollow Sphere.",
+    "Elements never contradict: fire cannot be put out by wind alone, water cannot beat earth by force."
+  ],
+  "episodeLocations": [
+    {
+      "scene": "E001_S1",
+      "label": "Village testing courtyard · morning"
+    },
+    {
+      "scene": "E001_S2",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E001_S3",
+      "label": "Courtyard exit"
+    },
+    {
+      "scene": "E002_S1",
+      "label": "Lakshmi's courtyard · midday"
+    },
+    {
+      "scene": "E002_S2",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E002_S3",
+      "label": "Kitchen doorway"
+    },
+    {
+      "scene": "E003_S1",
+      "label": "Village footpath · afternoon"
+    },
+    {
+      "scene": "E003_S2",
+      "label": "Under a tree"
+    },
+    {
+      "scene": "E003_S3",
+      "label": "Pathside"
+    },
+    {
+      "scene": "E004_S1",
+      "label": "Village test stone · next morning"
+    },
+    {
+      "scene": "E004_S2",
+      "label": "Testing dais"
+    },
+    {
+      "scene": "E004_S3",
+      "label": "Dais steps"
+    },
+    {
+      "scene": "E005_S1",
+      "label": "Village road · noon"
+    },
+    {
+      "scene": "E005_S2",
+      "label": "Roadside"
+    },
+    {
+      "scene": "E005_S3",
+      "label": "Departing caravan"
+    },
+    {
+      "scene": "E006_S1",
+      "label": "Village pond · sunset"
+    },
+    {
+      "scene": "E006_S2",
+      "label": "Pond bank"
+    },
+    {
+      "scene": "E006_S3",
+      "label": "Pond reflection"
+    },
+    {
+      "scene": "E007_S1",
+      "label": "Pond crossing · afternoon"
+    },
+    {
+      "scene": "E007_S2",
+      "label": "Crossing"
+    },
+    {
+      "scene": "E007_S3",
+      "label": "Far bank"
+    },
+    {
+      "scene": "E008_S1",
+      "label": "Krishna's room · midnight"
+    },
+    {
+      "scene": "E008_S2",
+      "label": "Forest edge"
+    },
+    {
+      "scene": "E008_S3",
+      "label": "Banyan approach"
+    },
+    {
+      "scene": "E009_S1",
+      "label": "Marri Mandapam · night"
+    },
+    {
+      "scene": "E009_S2",
+      "label": "Temple altar"
+    },
+    {
+      "scene": "E009_S3",
+      "label": "Entrance"
+    },
+    {
+      "scene": "E010_S1",
+      "label": "Temple doorway · night"
+    },
+    {
+      "scene": "E010_S2",
+      "label": "Pillar"
+    },
+    {
+      "scene": "E010_S3",
+      "label": "Altar"
+    },
+    {
+      "scene": "E011_S1",
+      "label": "Temple · following night"
+    },
+    {
+      "scene": "E011_S2",
+      "label": "Altar"
+    },
+    {
+      "scene": "E011_S3",
+      "label": "Temple passage"
+    },
+    {
+      "scene": "E012_S1",
+      "label": "Temple floor · night"
+    },
+    {
+      "scene": "E012_S2",
+      "label": "Moonlit altar"
+    },
+    {
+      "scene": "E012_S3",
+      "label": "Temple steps"
+    },
+    {
+      "scene": "E013_S1",
+      "label": "Lakshmi's courtyard · morning"
+    },
+    {
+      "scene": "E013_S2",
+      "label": "Courtyard bench"
+    },
+    {
+      "scene": "E013_S3",
+      "label": "Doorway · evening"
+    },
+    {
+      "scene": "E014_S1",
+      "label": "Temple · night"
+    },
+    {
+      "scene": "E014_S2",
+      "label": "Training floor"
+    },
+    {
+      "scene": "E014_S3",
+      "label": "Temple exit"
+    },
+    {
+      "scene": "E015_S1",
+      "label": "Village well · morning"
+    },
+    {
+      "scene": "E015_S2",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E015_S3",
+      "label": "Path"
+    },
+    {
+      "scene": "E016_S1",
+      "label": "Temple alcove · night"
+    },
+    {
+      "scene": "E016_S2",
+      "label": "Altar"
+    },
+    {
+      "scene": "E016_S3",
+      "label": "Temple steps"
+    },
+    {
+      "scene": "E017_S1",
+      "label": "Temple courtyard · dusk"
+    },
+    {
+      "scene": "E017_S2",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E017_S3",
+      "label": "Altar"
+    },
+    {
+      "scene": "E018_S1",
+      "label": "Ruined temple passage · night"
+    },
+    {
+      "scene": "E018_S2",
+      "label": "Passage"
+    },
+    {
+      "scene": "E018_S3",
+      "label": "Temple entrance"
+    },
+    {
+      "scene": "E019_S1",
+      "label": "Forest path · predawn"
+    },
+    {
+      "scene": "E019_S2",
+      "label": "Lakshmi's courtyard · dawn"
+    },
+    {
+      "scene": "E019_S3",
+      "label": "Kitchen"
+    },
+    {
+      "scene": "E020_S1",
+      "label": "Courtyard · evening"
+    },
+    {
+      "scene": "E020_S2",
+      "label": "Kitchen step"
+    },
+    {
+      "scene": "E020_S3",
+      "label": "Bedroom · night"
+    },
+    {
+      "scene": "E021_S1",
+      "label": "Village lane · midnight"
+    },
+    {
+      "scene": "E021_S2",
+      "label": "Banyan roots"
+    },
+    {
+      "scene": "E021_S3",
+      "label": "Forest edge · dawn"
+    },
+    {
+      "scene": "E022_S1",
+      "label": "Temple altar · night"
+    },
+    {
+      "scene": "E022_S2",
+      "label": "Altar"
+    },
+    {
+      "scene": "E022_S3",
+      "label": "Temple exit · dawn"
+    },
+    {
+      "scene": "E023_S1",
+      "label": "Village square · festival morning"
+    },
+    {
+      "scene": "E023_S2",
+      "label": "Registration table"
+    },
+    {
+      "scene": "E023_S3",
+      "label": "Stall · evening"
+    },
+    {
+      "scene": "E024_S1",
+      "label": "Registration booth · morning"
+    },
+    {
+      "scene": "E024_S2",
+      "label": "Booth"
+    },
+    {
+      "scene": "E024_S3",
+      "label": "Practice track"
+    },
+    {
+      "scene": "E025_S1",
+      "label": "Race course · afternoon"
+    },
+    {
+      "scene": "E025_S2",
+      "label": "Finish approach"
+    },
+    {
+      "scene": "E025_S3",
+      "label": "Finish line"
+    },
+    {
+      "scene": "E026_S1",
+      "label": "Race track · after the event"
+    },
+    {
+      "scene": "E026_S2",
+      "label": "Track marker"
+    },
+    {
+      "scene": "E026_S3",
+      "label": "Village street"
+    },
+    {
+      "scene": "E027_S1",
+      "label": "Archery ground · afternoon"
+    },
+    {
+      "scene": "E027_S2",
+      "label": "Archery line"
+    },
+    {
+      "scene": "E027_S3",
+      "label": "Spectator dais"
+    },
+    {
+      "scene": "E028_S1",
+      "label": "Sparring ring · day"
+    },
+    {
+      "scene": "E028_S2",
+      "label": "Ring"
+    },
+    {
+      "scene": "E028_S3",
+      "label": "Ring exit"
+    },
+    {
+      "scene": "E029_S1",
+      "label": "Lakshmi's courtyard · afternoon"
+    },
+    {
+      "scene": "E029_S2",
+      "label": "Doorway"
+    },
+    {
+      "scene": "E029_S3",
+      "label": "Courtyard evening"
+    },
+    {
+      "scene": "E030_S1",
+      "label": "Village road · morning"
+    },
+    {
+      "scene": "E030_S2",
+      "label": "Road crossing"
+    },
+    {
+      "scene": "E030_S3",
+      "label": "Porch"
+    },
+    {
+      "scene": "E031_S1",
+      "label": "Village stall · noon"
+    },
+    {
+      "scene": "E031_S2",
+      "label": "Pond bank"
+    },
+    {
+      "scene": "E031_S3",
+      "label": "Pond"
+    },
+    {
+      "scene": "E032_S1",
+      "label": "Festival arena · day"
+    },
+    {
+      "scene": "E032_S2",
+      "label": "Arena"
+    },
+    {
+      "scene": "E032_S3",
+      "label": "Arena edge"
+    },
+    {
+      "scene": "E033_S1",
+      "label": "Festival pavilion · afternoon"
+    },
+    {
+      "scene": "E033_S2",
+      "label": "Pavilion"
+    },
+    {
+      "scene": "E033_S3",
+      "label": "Village lane · sunset"
+    },
+    {
+      "scene": "E034_S1",
+      "label": "Lakshmi's courtyard · morning"
+    },
+    {
+      "scene": "E034_S2",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E034_S3",
+      "label": "Under the veranda"
+    },
+    {
+      "scene": "E035_S1",
+      "label": "Village tamarind tree · sunset"
+    },
+    {
+      "scene": "E035_S2",
+      "label": "Tree roots"
+    },
+    {
+      "scene": "E035_S3",
+      "label": "Path"
+    },
+    {
+      "scene": "E036_S1",
+      "label": "Marri Mandapam · night"
+    },
+    {
+      "scene": "E036_S2",
+      "label": "Altar"
+    },
+    {
+      "scene": "E036_S3",
+      "label": "Temple steps"
+    },
+    {
+      "scene": "E037_S1",
+      "label": "Road to Tejaswi Peetham · morning"
+    },
+    {
+      "scene": "E037_S2",
+      "label": "Water stairs"
+    },
+    {
+      "scene": "E037_S3",
+      "label": "Service entrance"
+    },
+    {
+      "scene": "E038_S1",
+      "label": "Academy courtyard · dawn"
+    },
+    {
+      "scene": "E038_S2",
+      "label": "Training doorway"
+    },
+    {
+      "scene": "E038_S3",
+      "label": "Service cell · night"
+    },
+    {
+      "scene": "E039_S1",
+      "label": "Academy gong hall · morning"
+    },
+    {
+      "scene": "E039_S2",
+      "label": "Gong platform"
+    },
+    {
+      "scene": "E039_S3",
+      "label": "Hall exit"
+    },
+    {
+      "scene": "E040_S1",
+      "label": "Academy water hall · afternoon"
+    },
+    {
+      "scene": "E040_S2",
+      "label": "Corridor"
+    },
+    {
+      "scene": "E040_S3",
+      "label": "Balcony"
+    },
+    {
+      "scene": "E041_S1",
+      "label": "Practice ring · afternoon"
+    },
+    {
+      "scene": "E041_S2",
+      "label": "Ring center"
+    },
+    {
+      "scene": "E041_S3",
+      "label": "Boundary"
+    },
+    {
+      "scene": "E042_S1",
+      "label": "Practice ring · afternoon"
+    },
+    {
+      "scene": "E042_S2",
+      "label": "Ring"
+    },
+    {
+      "scene": "E042_S3",
+      "label": "Ring steps"
+    },
+    {
+      "scene": "E043_S1",
+      "label": "Academy corridor · evening"
+    },
+    {
+      "scene": "E043_S2",
+      "label": "Bench"
+    },
+    {
+      "scene": "E043_S3",
+      "label": "Service room · night"
+    },
+    {
+      "scene": "E044_S1",
+      "label": "Ledger room · midnight"
+    },
+    {
+      "scene": "E044_S2",
+      "label": "Shelves"
+    },
+    {
+      "scene": "E044_S3",
+      "label": "Room doorway"
+    },
+    {
+      "scene": "E045_S1",
+      "label": "Ledger room · next night"
+    },
+    {
+      "scene": "E045_S2",
+      "label": "Bookshelves"
+    },
+    {
+      "scene": "E045_S3",
+      "label": "Corridor"
+    },
+    {
+      "scene": "E046_S1",
+      "label": "Academy courtyard · night"
+    },
+    {
+      "scene": "E046_S2",
+      "label": "Service arch"
+    },
+    {
+      "scene": "E046_S3",
+      "label": "Water courtyard"
+    },
+    {
+      "scene": "E047_S1",
+      "label": "Academy well · dawn"
+    },
+    {
+      "scene": "E047_S2",
+      "label": "Water line"
+    },
+    {
+      "scene": "E047_S3",
+      "label": "Infirmary entrance"
+    },
+    {
+      "scene": "E048_S1",
+      "label": "Infirmary · day"
+    },
+    {
+      "scene": "E048_S2",
+      "label": "Screened alcove"
+    },
+    {
+      "scene": "E048_S3",
+      "label": "Infirmary"
+    },
+    {
+      "scene": "E049_S1",
+      "label": "Service room · midnight"
+    },
+    {
+      "scene": "E049_S2",
+      "label": "Room doorway"
+    },
+    {
+      "scene": "E049_S3",
+      "label": "Bedside"
+    },
+    {
+      "scene": "E050_S1",
+      "label": "Academy corridor · night"
+    },
+    {
+      "scene": "E050_S2",
+      "label": "Ledger wing"
+    },
+    {
+      "scene": "E050_S3",
+      "label": "Alcove entrance"
+    },
+    {
+      "scene": "E051_S1",
+      "label": "Ledger alcove · night"
+    },
+    {
+      "scene": "E051_S2",
+      "label": "Alcove"
+    },
+    {
+      "scene": "E051_S3",
+      "label": "Doorway"
+    },
+    {
+      "scene": "E052_S1",
+      "label": "Ledger room · continuous"
+    },
+    {
+      "scene": "E052_S2",
+      "label": "Shelves"
+    },
+    {
+      "scene": "E052_S3",
+      "label": "Hall exit"
+    },
+    {
+      "scene": "E053_S1",
+      "label": "Academy bench · morning"
+    },
+    {
+      "scene": "E053_S2",
+      "label": "Bench"
+    },
+    {
+      "scene": "E053_S3",
+      "label": "Pondside training · dusk"
+    },
+    {
+      "scene": "E054_S1",
+      "label": "Quiet academy garden · night"
+    },
+    {
+      "scene": "E054_S2",
+      "label": "Garden"
+    },
+    {
+      "scene": "E054_S3",
+      "label": "Diya close"
+    },
+    {
+      "scene": "E055_S1",
+      "label": "Garden · night"
+    },
+    {
+      "scene": "E055_S2",
+      "label": "Garden path"
+    },
+    {
+      "scene": "E055_S3",
+      "label": "Service door"
+    },
+    {
+      "scene": "E056_S1",
+      "label": "Southern academy road · afternoon"
+    },
+    {
+      "scene": "E056_S2",
+      "label": "Roadside"
+    },
+    {
+      "scene": "E056_S3",
+      "label": "Academy stairs"
+    },
+    {
+      "scene": "E057_S1",
+      "label": "Pallavapadu · late afternoon"
+    },
+    {
+      "scene": "E057_S2",
+      "label": "Lane"
+    },
+    {
+      "scene": "E057_S3",
+      "label": "Pond-side houses"
+    },
+    {
+      "scene": "E058_S1",
+      "label": "Southern road · dusk"
+    },
+    {
+      "scene": "E058_S2",
+      "label": "Rocky path"
+    },
+    {
+      "scene": "E058_S3",
+      "label": "Village outskirts · night"
+    },
+    {
+      "scene": "E059_S1",
+      "label": "Village main street · night"
+    },
+    {
+      "scene": "E059_S2",
+      "label": "Lakshmi's courtyard"
+    },
+    {
+      "scene": "E059_S3",
+      "label": "Lane"
+    },
+    {
+      "scene": "E060_S1",
+      "label": "Village pond · night"
+    },
+    {
+      "scene": "E060_S2",
+      "label": "Bank"
+    },
+    {
+      "scene": "E060_S3",
+      "label": "Path behind Vishakha"
+    },
+    {
+      "scene": "E061_S1",
+      "label": "Pond-side hut · night"
+    },
+    {
+      "scene": "E061_S2",
+      "label": "Hut doorway"
+    },
+    {
+      "scene": "E061_S3",
+      "label": "Pond bank"
+    },
+    {
+      "scene": "E062_S1",
+      "label": "Village square · night"
+    },
+    {
+      "scene": "E062_S2",
+      "label": "Sphere boundary"
+    },
+    {
+      "scene": "E062_S3",
+      "label": "Courtyard"
+    },
+    {
+      "scene": "E063_S1",
+      "label": "Village square · continuous"
+    },
+    {
+      "scene": "E063_S2",
+      "label": "Sphere edge"
+    },
+    {
+      "scene": "E063_S3",
+      "label": "Square"
+    },
+    {
+      "scene": "E064_S1",
+      "label": "Village square · continuous"
+    },
+    {
+      "scene": "E064_S2",
+      "label": "Sphere edge"
+    },
+    {
+      "scene": "E064_S3",
+      "label": "Village steps"
+    },
+    {
+      "scene": "E065_S1",
+      "label": "Lakshmi's courtyard · night"
+    },
+    {
+      "scene": "E065_S2",
+      "label": "Lane"
+    },
+    {
+      "scene": "E065_S3",
+      "label": "Village boundary"
+    },
+    {
+      "scene": "E066_S1",
+      "label": "Southern road shelter · rain"
+    },
+    {
+      "scene": "E066_S2",
+      "label": "Shelter"
+    },
+    {
+      "scene": "E066_S3",
+      "label": "Road · early dawn"
+    },
+    {
+      "scene": "E067_S1",
+      "label": "Southern road clearing · dawn"
+    },
+    {
+      "scene": "E067_S2",
+      "label": "Clearing · later"
+    },
+    {
+      "scene": "E067_S3",
+      "label": "Road"
+    },
+    {
+      "scene": "E068_S1",
+      "label": "Roadside shelter · morning"
+    },
+    {
+      "scene": "E068_S2",
+      "label": "Shelter"
+    },
+    {
+      "scene": "E068_S3",
+      "label": "Road"
+    },
+    {
+      "scene": "E069_S1",
+      "label": "Road toward Akashanagari · day"
+    },
+    {
+      "scene": "E069_S2",
+      "label": "Wind shrine"
+    },
+    {
+      "scene": "E069_S3",
+      "label": "Mountain road"
+    },
+    {
+      "scene": "E070_S1",
+      "label": "Southern road · afternoon"
+    },
+    {
+      "scene": "E070_S2",
+      "label": "Road camp"
+    },
+    {
+      "scene": "E070_S3",
+      "label": "Road"
+    },
+    {
+      "scene": "E071_S1",
+      "label": "Southern trading road · evening"
+    },
+    {
+      "scene": "E071_S2",
+      "label": "Road"
+    },
+    {
+      "scene": "E071_S3",
+      "label": "Roadside · later"
+    },
+    {
+      "scene": "E072_S1",
+      "label": "Desert of Echoes · morning"
+    },
+    {
+      "scene": "E072_S2",
+      "label": "Dune passage"
+    },
+    {
+      "scene": "E072_S3",
+      "label": "Evening camp"
+    },
+    {
+      "scene": "E073_S1",
+      "label": "Desert dune · twilight"
+    },
+    {
+      "scene": "E073_S2",
+      "label": "Dune ridge"
+    },
+    {
+      "scene": "E073_S3",
+      "label": "Camp"
+    },
+    {
+      "scene": "E074_S1",
+      "label": "Desert shrine · dawn"
+    },
+    {
+      "scene": "E074_S2",
+      "label": "Shrine"
+    },
+    {
+      "scene": "E074_S3",
+      "label": "Dunes"
+    },
+    {
+      "scene": "E075_S1",
+      "label": "Shunya Durg · hidden chamber"
+    },
+    {
+      "scene": "E075_S2",
+      "label": "Prison corridor"
+    },
+    {
+      "scene": "E075_S3",
+      "label": "Chamber exit"
+    },
+    {
+      "scene": "E076_S1",
+      "label": "Desert pass · morning"
+    },
+    {
+      "scene": "E076_S2",
+      "label": "Pass"
+    },
+    {
+      "scene": "E076_S3",
+      "label": "Far side"
+    },
+    {
+      "scene": "E077_S1",
+      "label": "Akashanagari council hall · day"
+    },
+    {
+      "scene": "E077_S2",
+      "label": "Council center"
+    },
+    {
+      "scene": "E077_S3",
+      "label": "City terrace"
+    },
+    {
+      "scene": "E078_S1",
+      "label": "Suryavarta royal hall · day"
+    },
+    {
+      "scene": "E078_S2",
+      "label": "Throne steps"
+    },
+    {
+      "scene": "E078_S3",
+      "label": "Palace gate"
+    },
+    {
+      "scene": "E079_S1",
+      "label": "Jalapura canals · morning"
+    },
+    {
+      "scene": "E079_S2",
+      "label": "Canal"
+    },
+    {
+      "scene": "E079_S3",
+      "label": "Canal landing"
+    },
+    {
+      "scene": "E080_S1",
+      "label": "Vayudurga archery terrace · afternoon"
+    },
+    {
+      "scene": "E080_S2",
+      "label": "Terrace"
+    },
+    {
+      "scene": "E080_S3",
+      "label": "Watchtower"
+    },
+    {
+      "scene": "E081_S1",
+      "label": "Prithvigiri ancestral shrine · day"
+    },
+    {
+      "scene": "E081_S2",
+      "label": "Shrine floor"
+    },
+    {
+      "scene": "E081_S3",
+      "label": "Shrine terrace"
+    },
+    {
+      "scene": "E082_S1",
+      "label": "Akashanagari council · day"
+    },
+    {
+      "scene": "E082_S2",
+      "label": "Council center"
+    },
+    {
+      "scene": "E082_S3",
+      "label": "Council"
+    },
+    {
+      "scene": "E083_S1",
+      "label": "Akashanagari observatory · night"
+    },
+    {
+      "scene": "E083_S2",
+      "label": "Observatory"
+    },
+    {
+      "scene": "E083_S3",
+      "label": "Balcony"
+    },
+    {
+      "scene": "E084_S1",
+      "label": "Shunya Durg outer approach · night"
+    },
+    {
+      "scene": "E084_S2",
+      "label": "Fortress corridor"
+    },
+    {
+      "scene": "E084_S3",
+      "label": "Prison wall"
+    },
+    {
+      "scene": "E085_S1",
+      "label": "Shunya Durg prison · night"
+    },
+    {
+      "scene": "E085_S2",
+      "label": "Prison"
+    },
+    {
+      "scene": "E085_S3",
+      "label": "Gate alcove"
+    },
+    {
+      "scene": "E086_S1",
+      "label": "Fortress bend · night"
+    },
+    {
+      "scene": "E086_S2",
+      "label": "Corner"
+    },
+    {
+      "scene": "E086_S3",
+      "label": "Outer stairs"
+    },
+    {
+      "scene": "E087_S1",
+      "label": "Akashanagari · siege dawn"
+    },
+    {
+      "scene": "E087_S2",
+      "label": "City bridge"
+    },
+    {
+      "scene": "E087_S3",
+      "label": "Central tower"
+    },
+    {
+      "scene": "E088_S1",
+      "label": "Akashanagari central tower · continuous"
+    },
+    {
+      "scene": "E088_S2",
+      "label": "Evacuation ledge"
+    },
+    {
+      "scene": "E088_S3",
+      "label": "Ground below · dusk"
+    },
+    {
+      "scene": "E089_S1",
+      "label": "Refugee camp near Pātāla-Dvāra · night"
+    },
+    {
+      "scene": "E089_S2",
+      "label": "Ground shrine"
+    },
+    {
+      "scene": "E089_S3",
+      "label": "Camp"
+    },
+    {
+      "scene": "E090_S1",
+      "label": "Pātāla-Dvāra entrance · dawn"
+    },
+    {
+      "scene": "E090_S2",
+      "label": "Underground passage"
+    },
+    {
+      "scene": "E090_S3",
+      "label": "Deep gate"
+    },
+    {
+      "scene": "E091_S1",
+      "label": "Patala chamber · twilight-like darkness"
+    },
+    {
+      "scene": "E091_S2",
+      "label": "Chamber"
+    },
+    {
+      "scene": "E091_S3",
+      "label": "Stone ledge"
+    },
+    {
+      "scene": "E092_S1",
+      "label": "Patala chamber · continuous"
+    },
+    {
+      "scene": "E092_S2",
+      "label": "Chamber"
+    },
+    {
+      "scene": "E092_S3",
+      "label": "Ledge"
+    },
+    {
+      "scene": "E093_S1",
+      "label": "Patala chamber · morning-like glow"
+    },
+    {
+      "scene": "E093_S2",
+      "label": "Chamber"
+    },
+    {
+      "scene": "E093_S3",
+      "label": "Gate"
+    },
+    {
+      "scene": "E094_S1",
+      "label": "Base of Sahasrāra Śikhara · dawn"
+    },
+    {
+      "scene": "E094_S2",
+      "label": "Lotus stairs"
+    },
+    {
+      "scene": "E094_S3",
+      "label": "Summit platform"
+    },
+    {
+      "scene": "E095_S1",
+      "label": "Sahasrāra lotus court · visionary light"
+    },
+    {
+      "scene": "E095_S2",
+      "label": "Court"
+    },
+    {
+      "scene": "E095_S3",
+      "label": "Empty petal"
+    },
+    {
+      "scene": "E096_S1",
+      "label": "Sahasrāra platform · continuous"
+    },
+    {
+      "scene": "E096_S2",
+      "label": "Platform"
+    },
+    {
+      "scene": "E096_S3",
+      "label": "Stabilized steps"
+    },
+    {
+      "scene": "E097_S1",
+      "label": "Sahasrāra inner gate · luminous dawn"
+    },
+    {
+      "scene": "E097_S2",
+      "label": "Domain"
+    },
+    {
+      "scene": "E097_S3",
+      "label": "Summit"
+    },
+    {
+      "scene": "E098_S1",
+      "label": "Shunya Durg outer terrace · night"
+    },
+    {
+      "scene": "E098_S2",
+      "label": "Terrace"
+    },
+    {
+      "scene": "E098_S3",
+      "label": "Allied camp"
+    },
+    {
+      "scene": "E099_S1",
+      "label": "Shunya Durg gate · night"
+    },
+    {
+      "scene": "E099_S2",
+      "label": "Hollow courtyard"
+    },
+    {
+      "scene": "E099_S3",
+      "label": "Inner gate"
+    },
+    {
+      "scene": "E100_S1",
+      "label": "Fortress inner gate · continuous"
+    },
+    {
+      "scene": "E100_S2",
+      "label": "Gate"
+    },
+    {
+      "scene": "E100_S3",
+      "label": "Gate ledge"
+    },
+    {
+      "scene": "E101_S1",
+      "label": "Fortress passage · night"
+    },
+    {
+      "scene": "E101_S2",
+      "label": "Passage"
+    },
+    {
+      "scene": "E101_S3",
+      "label": "Service arch"
+    },
+    {
+      "scene": "E102_S1",
+      "label": "Fortress side chamber · continuous"
+    },
+    {
+      "scene": "E102_S2",
+      "label": "Chamber"
+    },
+    {
+      "scene": "E102_S3",
+      "label": "Gate console"
+    },
+    {
+      "scene": "E103_S1",
+      "label": "Final hall entrance · night"
+    },
+    {
+      "scene": "E103_S2",
+      "label": "Entrance"
+    },
+    {
+      "scene": "E103_S3",
+      "label": "Safe ledge"
+    },
+    {
+      "scene": "E104_S1",
+      "label": "Shunya inner passage · night"
+    },
+    {
+      "scene": "E104_S2",
+      "label": "Passage"
+    },
+    {
+      "scene": "E104_S3",
+      "label": "Passage"
+    },
+    {
+      "scene": "E105_S1",
+      "label": "Hollow throne hall · night"
+    },
+    {
+      "scene": "E105_S2",
+      "label": "Intersecting domains"
+    },
+    {
+      "scene": "E105_S3",
+      "label": "Throne hall"
+    },
+    {
+      "scene": "E106_S1",
+      "label": "Hollow throne · continuous"
+    },
+    {
+      "scene": "E106_S2",
+      "label": "Throne steps"
+    },
+    {
+      "scene": "E106_S3",
+      "label": "Throne"
+    },
+    {
+      "scene": "E107_S1",
+      "label": "Hollow throne room · continuous"
+    },
+    {
+      "scene": "E107_S2",
+      "label": "Throne"
+    },
+    {
+      "scene": "E107_S3",
+      "label": "Aftermath"
+    },
+    {
+      "scene": "E108_S1",
+      "label": "Pallavapadu · later, festival dusk"
+    },
+    {
+      "scene": "E108_S2",
+      "label": "Pond path"
+    },
+    {
+      "scene": "E108_S3",
+      "label": "Pond · night"
+    }
+  ],
+  "testingCourtyard": {
+    "source": "story/sources/Nirbala_Gemini_Repair.txt and E001_S1_B1",
+    "description": "Warm morning village courtyard with a blue stone, gold floral seal, marigold loop, teacher’s register, results board and exit. Cast and VFX rules appear in story/E001_staging.json."
+  },
+  "modelledSets": {
+    "status": "Physical designs for review. Association with later scenes requires staging.",
+    "ids": [
+      "terrace",
+      "courtyard",
+      "village",
+      "home",
+      "gurukul",
+      "training",
+      "pond",
+      "temple",
+      "forest",
+      "stairs",
+      "river",
+      "cave"
+    ],
+    "instructions": "docs/LANDSCAPES.md"
+  }
+}

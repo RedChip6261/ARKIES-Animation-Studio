@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 82,
+    "title": "The Alliance Council",
+    "title_te": "ఐక్యసభ",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Akashanagari council · day",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Hall murmurs, hopeful strings.",
+        "shots": [
+          {
+            "id": "E082_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 457,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.233",
+            "duration_frames": 457,
+            "duration_seconds": 15.233,
+            "action": "Council reassembled: testimony records from each kingdom laid in center, prince without ring and Ila take witness positions; Krishna sets diya.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hall murmurs, hopeful strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఐదు పీఠాలు విడివిడిగా ఉన్నాయి. కానీ ప్రమాదం ఒక్కటే.",
+                "start_frame": 83,
+                "end_frame": 233,
+                "start_timecode": "00:02.767",
+                "end_timecode": "00:07.767",
+                "estimated_seconds": 5.0
+              }
+            ],
+            "onscreen_title": {
+              "text": "082 · ఐక్యసభ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E082_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 457,
+            "end_frame": 1029,
+            "start_timecode": "00:15.233",
+            "end_timecode": "00:34.300",
+            "duration_frames": 572,
+            "duration_seconds": 19.067,
+            "action": "The five delegates gather again with testimony from Suryavarta, Jalapura, Vayudurga and Prithvigiri. Krishna places his lamp in the middle of the table.",
+            "camera": "Wide lamp and five delegates, slow orbit.",
+            "audio": "Hall murmurs, hopeful strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒక్కో రాజ్యానికి ఒంటరిగా ఎంత సమయం ఉంది? పల్లవపాడు లాంటి ఊరు మరోసారి పడకూడదు.",
+                "start_frame": 550,
+                "end_frame": 778,
+                "start_timecode": "00:18.333",
+                "end_timecode": "00:25.933",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E082_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1029,
+            "end_frame": 1500,
+            "start_timecode": "00:34.300",
+            "end_timecode": "00:50.000",
+            "duration_frames": 471,
+            "duration_seconds": 15.7,
+            "action": "Delegates request practical cooperation; allies propose shared warnings, evacuation aid and defense. Krishna doesn't demand control.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hall murmurs, hopeful strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ప్రతి రాజ్యం తన ప్రజల్ని కాపాడితే ఆ వెలుగు కలిసి పెద్దదవుతుంది.",
+                "start_frame": 1106,
+                "end_frame": 1291,
+                "start_timecode": "00:36.867",
+                "end_timecode": "00:43.033",
+                "estimated_seconds": 6.17
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Council center",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Royal seals, alliance drum rise.",
+        "shots": [
+          {
+            "id": "E082_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1978,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.933",
+            "duration_frames": 478,
+            "duration_seconds": 15.933,
+            "action": "Council center Ila places evidence and Karthik father's report; Shiva describes scouts. One delegate changes vote after hearing refugee testimony.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Royal seals, alliance drum rise.",
+            "dialogue": [
+              {
+                "speaker_te": "ప్రతినిధి",
+                "text_te": "పల్లవపాడు కథ మాత్రమే కాదు. ఇతర దారుల్లోనూ ఇదే సంకేతం కనిపించింది.",
+                "start_frame": 1578,
+                "end_frame": 1767,
+                "start_timecode": "00:52.600",
+                "end_timecode": "00:58.900",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E082_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1978,
+            "end_frame": 2602,
+            "start_timecode": "01:05.933",
+            "end_timecode": "01:26.733",
+            "duration_frames": 624,
+            "duration_seconds": 20.8,
+            "action": "Rather than brag, he describes the refugees and each kingdom's vulnerabilities. Karthik publicly supports him despite his lost signet.",
+            "camera": "Two-shot speakers and faces, insert seal.",
+            "audio": "Royal seals, alliance drum rise.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నేను యువరాజుగా కాదు, సాక్షిగా చెబుతున్నాను. ఇతను నిజం చెబుతున్నాడు.",
+                "start_frame": 2062,
+                "end_frame": 2242,
+                "start_timecode": "01:08.733",
+                "end_timecode": "01:14.733",
+                "estimated_seconds": 6.0
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "వేర్వేరు దారుల్ని ఒక నిర్ణయంగా కలపొచ్చు.",
+                "start_frame": 2256,
+                "end_frame": 2374,
+                "start_timecode": "01:15.200",
+                "end_timecode": "01:19.133",
+                "estimated_seconds": 3.93
+              }
+            ]
+          },
+          {
+            "id": "E082_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2602,
+            "end_frame": 3000,
+            "start_timecode": "01:26.733",
+            "end_timecode": "01:40.000",
+            "duration_frames": 398,
+            "duration_seconds": 13.267,
+            "action": "First mark placed onto pact, others follow; Krishna looks at flame rather than celebrate personal glory.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Royal seals, alliance drum rise.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "మనం ఇక శూన్యానికి ఒక్కొక్కరుగా ఎదురుపడం.",
+                "start_frame": 2676,
+                "end_frame": 2799,
+                "start_timecode": "01:29.200",
+                "end_timecode": "01:33.300",
+                "estimated_seconds": 4.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Council",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, mysterious chord.",
+        "shots": [
+          {
+            "id": "E082_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3420,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.000",
+            "duration_frames": 420,
+            "duration_seconds": 14.0,
+            "action": "Terrace scouts return with location of Shunya Durg and Silent Conch. Ila warns that mirror shows conflicting possible futures.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, mysterious chord.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "త్వరలో పెద్ద ప్రమాదం కనిపిస్తోంది. ఒకే దారి మాత్రం లేదు.",
+                "start_frame": 3068,
+                "end_frame": 3238,
+                "start_timecode": "01:42.267",
+                "end_timecode": "01:47.933",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E082_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3420,
+            "end_frame": 4104,
+            "start_timecode": "01:54.000",
+            "end_timecode": "02:16.800",
+            "duration_frames": 684,
+            "duration_seconds": 22.8,
+            "action": "One royal seal falls onto the alliance pact, then the remaining delegates agree to cooperate. Scouts identify the Shunya fortress.",
+            "camera": "WS route map to observatory, CU Krishna deliberation.",
+            "audio": "Wind, mysterious chord.",
+            "dialogue": [
+              {
+                "speaker_te": "ప్రతినిధి",
+                "text_te": "ఐదు రాజ్యాలు కలిసి సమాచారాన్ని, రక్షణను పంచుకుంటాయి.",
+                "start_frame": 3494,
+                "end_frame": 3643,
+                "start_timecode": "01:56.467",
+                "end_timecode": "02:01.433",
+                "estimated_seconds": 4.97
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ దీపం ఒక్కరి కోసం కాదు.",
+                "start_frame": 3657,
+                "end_frame": 3764,
+                "start_timecode": "02:01.900",
+                "end_timecode": "02:05.467",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఐదు నీడలు ఒక వెలుగు చుట్టూ చేరాయి.",
+                "start_frame": 3778,
+                "end_frame": 3905,
+                "start_timecode": "02:05.933",
+                "end_timecode": "02:10.167",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E082_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4104,
+            "end_frame": 4500,
+            "start_timecode": "02:16.800",
+            "end_timecode": "02:30.000",
+            "duration_frames": 396,
+            "duration_seconds": 13.2,
+            "action": "Krishna asks master to help him see choices more clearly, not guarantee victory. They head upstairs.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, mysterious chord.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు నిశ్చయమైన భవిష్యత్తు కాదు. సరైన నిర్ణయం కావాలి.",
+                "start_frame": 4169,
+                "end_frame": 4323,
+                "start_timecode": "02:18.967",
+                "end_timecode": "02:24.100",
+                "estimated_seconds": 5.13
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,3697 @@
+{
+  "id": "E001",
+  "fps": 48,
+  "frames": 7200,
+  "status": "working direction",
+  "cuts": [
+    {
+      "start": 0,
+      "end": 94,
+      "label": "The test courtyard",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -203,
+          "z": 307,
+          "yaw": 42,
+          "motion": "reach",
+          "expression": "worry",
+          "seed": 1,
+          "headPitch": 14
+        },
+        {
+          "id": "shiva",
+          "x": 64,
+          "z": 330,
+          "yaw": -43,
+          "motion": "beckon",
+          "expression": "smile",
+          "seed": 4
+        },
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 17
+        },
+        {
+          "id": "student",
+          "x": -404,
+          "z": 64,
+          "yaw": 52,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -28,
+        "el": 24,
+        "dist": 2150,
+        "x": 0,
+        "y": 310,
+        "z": 78
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.el": [
+          {
+            "f": 0,
+            "v": 15.7,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 10,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 2480,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 2190,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 14,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 7,
+            "ease": "smooth"
+          }
+        ],
+        "camera.y": [
+          {
+            "f": 0,
+            "v": 333,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 346,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 94,
+      "end": 266,
+      "label": "Come forward",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 64,
+          "z": 330,
+          "yaw": -43,
+          "motion": "beckon",
+          "expression": "smile",
+          "seed": 4
+        },
+        {
+          "id": "krishna",
+          "x": -203,
+          "z": 307,
+          "yaw": 42,
+          "motion": "reach",
+          "expression": "worry",
+          "seed": 1,
+          "headPitch": 14
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -15,
+        "el": 1,
+        "dist": 564
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -12,
+            "ease": "smooth"
+          },
+          {
+            "f": 171,
+            "v": -25,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 634,
+            "ease": "smooth"
+          },
+          {
+            "f": 171,
+            "v": 490,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 86,
+            "v": -8,
+            "ease": "smooth"
+          },
+          {
+            "f": 171,
+            "v": 5,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeX": [
+          {
+            "f": 0,
+            "v": -0.4,
+            "ease": "smooth"
+          },
+          {
+            "f": 171,
+            "v": -0.7,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 266,
+      "end": 389,
+      "label": "A quiet promise",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -203,
+          "z": 307,
+          "yaw": 42,
+          "motion": "reach",
+          "expression": "worry",
+          "seed": 1,
+          "headPitch": 14
+        },
+        {
+          "id": "shiva",
+          "x": 64,
+          "z": 330,
+          "yaw": -43,
+          "motion": "talk",
+          "expression": "smile",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 0,
+        "el": 3,
+        "dist": 1260,
+        "x": -56,
+        "y": 412,
+        "z": 303
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1520,
+            "ease": "smooth"
+          },
+          {
+            "f": 122,
+            "v": 1425,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 15,
+            "ease": "smooth"
+          },
+          {
+            "f": 122,
+            "v": -3,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 389,
+      "end": 552,
+      "label": "I will try",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -203,
+          "z": 307,
+          "yaw": 42,
+          "motion": "talk",
+          "expression": "resolve",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 18,
+        "el": 1,
+        "dist": 485
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 554,
+            "ease": "smooth"
+          },
+          {
+            "f": 162,
+            "v": 461,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeX": [
+          {
+            "f": 0,
+            "v": 0.6,
+            "ease": "smooth"
+          },
+          {
+            "f": 162,
+            "v": 0.05,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 6,
+            "ease": "smooth"
+          },
+          {
+            "f": 162,
+            "v": -2,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 552,
+      "end": 651,
+      "label": "Rehearsing the palm",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -203,
+          "z": 307,
+          "yaw": 42,
+          "motion": "reach",
+          "expression": "determined",
+          "seed": 1,
+          "offset": 82
+        }
+      ],
+      "camera": {
+        "mode": "hand",
+        "az": 84,
+        "el": 7,
+        "dist": 279
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.grip": [
+          {
+            "f": 0,
+            "v": 0.8,
+            "ease": "smooth"
+          },
+          {
+            "f": 49,
+            "v": 0.16,
+            "ease": "smooth"
+          },
+          {
+            "f": 98,
+            "v": 0,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 82,
+            "ease": "smooth"
+          },
+          {
+            "f": 98,
+            "v": 63,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0,
+      "side": "Near"
+    },
+    {
+      "start": 651,
+      "end": 746,
+      "label": "Next in line",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 434,
+          "yaw": 180,
+          "motion": "walk",
+          "expression": "neutral",
+          "seed": 4
+        },
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 17
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -53,
+        "el": 7,
+        "dist": 1390,
+        "x": 12,
+        "y": 343,
+        "z": 79
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1520,
+            "ease": "smooth"
+          },
+          {
+            "f": 94,
+            "v": 1230,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -49,
+            "ease": "smooth"
+          },
+          {
+            "f": 94,
+            "v": -68,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 746,
+      "end": 800,
+      "label": "Before the seal",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stoneOne",
+          "expression": "resolve",
+          "seed": 4
+        },
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 17
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -56,
+        "el": 6,
+        "dist": 1020,
+        "x": 0,
+        "y": 396,
+        "z": -85
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1120,
+            "ease": "smooth"
+          },
+          {
+            "f": 53,
+            "v": 920,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 800,
+      "end": 894,
+      "label": "Shiva • response",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stoneOne",
+          "expression": "resolve",
+          "seed": 4,
+          "offset": 54
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 67,
+        "el": 8,
+        "dist": 539,
+        "x": 48,
+        "y": 412,
+        "z": -147
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "stoneGlow": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 8,
+            "v": 0.45,
+            "ease": "smooth"
+          },
+          {
+            "f": 23,
+            "v": 1,
+            "ease": "smooth"
+          },
+          {
+            "f": 66,
+            "v": 0.78,
+            "ease": "smooth"
+          },
+          {
+            "f": 92,
+            "v": 0,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 593,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 425,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 66,
+            "ease": "smooth"
+          },
+          {
+            "f": 93,
+            "v": 58,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 894,
+      "end": 1022,
+      "label": "The teacher calls Krishna",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "talk",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 0
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -1,
+        "el": 3,
+        "dist": 612
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 642,
+            "ease": "smooth"
+          },
+          {
+            "f": 127,
+            "v": 514,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 4,
+            "ease": "smooth"
+          },
+          {
+            "f": 64,
+            "v": -7,
+            "ease": "smooth"
+          },
+          {
+            "f": 127,
+            "v": 6,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1022,
+      "end": 1130,
+      "label": "His turn",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 468,
+          "yaw": 180,
+          "motion": "walk",
+          "expression": "worry",
+          "seed": 1
+        },
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 17
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -65,
+        "el": 8,
+        "dist": 1500,
+        "x": 10,
+        "y": 285,
+        "z": 133
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -70,
+            "ease": "smooth"
+          },
+          {
+            "f": 107,
+            "v": -55,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1488,
+            "ease": "smooth"
+          },
+          {
+            "f": 107,
+            "v": 1320,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1130,
+      "end": 1242,
+      "label": "The promise",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "talk",
+          "expression": "determined",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 119,
+        "el": 3,
+        "dist": 376
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": -3,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 7,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 112,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 120,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 470,
+            "ease": "smooth"
+          },
+          {
+            "f": 111,
+            "v": 402,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1242,
+      "end": 1326,
+      "label": "Two palms",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stone",
+          "expression": "resolve",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -77,
+        "el": 9,
+        "dist": 870,
+        "x": 0,
+        "y": 420,
+        "z": -70
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 957,
+            "ease": "smooth"
+          },
+          {
+            "f": 83,
+            "v": 723,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -77,
+            "ease": "smooth"
+          },
+          {
+            "f": 83,
+            "v": -68,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1326,
+      "end": 1448,
+      "label": "Cold stone",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stone",
+          "expression": "worry",
+          "seed": 1,
+          "offset": 84
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 45,
+        "el": 12,
+        "dist": 641,
+        "x": 14,
+        "y": 411,
+        "z": -150
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 623,
+            "ease": "smooth"
+          },
+          {
+            "f": 121,
+            "v": 507,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 45,
+            "ease": "smooth"
+          },
+          {
+            "f": 121,
+            "v": 58,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1448,
+      "end": 1593,
+      "label": "No response",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stone",
+          "expression": "disappointed",
+          "seed": 1,
+          "offset": 206
+        }
+      ],
+      "camera": {
+        "mode": "face",
+        "az": -112,
+        "el": 2,
+        "dist": 327
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 357,
+            "ease": "smooth"
+          },
+          {
+            "f": 144,
+            "v": 261,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 144,
+            "v": 7,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeY": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 144,
+            "v": -0.7,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1593,
+      "end": 1720,
+      "label": "Wait for a sign",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stone",
+          "expression": "disappointed",
+          "seed": 1,
+          "offset": 351
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 84,
+        "el": 3,
+        "dist": 902,
+        "x": 0,
+        "y": 386,
+        "z": -83
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 906,
+            "ease": "smooth"
+          },
+          {
+            "f": 126,
+            "v": 1010,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1720,
+      "end": 1799,
+      "label": "Release",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "withdraw",
+          "expression": "disappointed",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -67,
+        "el": 7,
+        "dist": 727,
+        "x": 0,
+        "y": 417,
+        "z": -110
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 744,
+            "ease": "smooth"
+          },
+          {
+            "f": 78,
+            "v": 981,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1799,
+      "end": 1880,
+      "label": "One dash",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "guru",
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 9,
+          "write": true,
+          "x": 514,
+          "z": -392,
+          "yaw": -9,
+          "lean": 8,
+          "headPitch": 30,
+          "gazeY": -0.89,
+          "gazeX": -0.28
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 0,
+        "el": 73,
+        "dist": 660,
+        "x": 410,
+        "y": 330,
+        "z": -220
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "dash": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 25,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 57,
+            "v": 1,
+            "ease": "smooth"
+          }
+        ],
+        "camera.x": [
+          {
+            "f": 0,
+            "v": 410,
+            "ease": "smooth"
+          },
+          {
+            "f": 80,
+            "v": 436,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 789,
+            "ease": "smooth"
+          },
+          {
+            "f": 80,
+            "v": 765,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 0
+    },
+    {
+      "start": 1880,
+      "end": 1968,
+      "label": "The next child",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "guru",
+          "x": 406,
+          "z": -372,
+          "yaw": -18,
+          "motion": "talk",
+          "expression": "neutral",
+          "seed": 9,
+          "headPitch": 0
+        },
+        {
+          "id": "student",
+          "x": 0,
+          "z": 282,
+          "yaw": 150,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -7,
+        "el": 2,
+        "dist": 674
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 16,
+            "ease": "smooth"
+          },
+          {
+            "f": 87,
+            "v": 0,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 1968,
+      "end": 2155,
+      "label": "Again",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -192,
+          "z": 185,
+          "yaw": 37,
+          "motion": "talk",
+          "expression": "disappointed",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 19,
+        "el": 1,
+        "dist": 487
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 561,
+            "ease": "smooth"
+          },
+          {
+            "f": 186,
+            "v": 468,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 186,
+            "v": 16,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeY": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 186,
+            "v": -0.6,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2155,
+      "end": 2244,
+      "label": "The register",
+      "environment": "courtyard",
+      "actors": [],
+      "camera": {
+        "mode": "fixed",
+        "az": 0,
+        "el": 76,
+        "dist": 554,
+        "x": 434,
+        "y": 330,
+        "z": -189
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 617,
+            "ease": "smooth"
+          },
+          {
+            "f": 88,
+            "v": 509,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2244,
+      "end": 2400,
+      "label": "Step aside",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -79,
+          "z": 68,
+          "yaw": -26.6,
+          "motion": "walk",
+          "expression": "disappointed",
+          "seed": 1,
+          "headPitch": 13,
+          "speed": 0.47
+        },
+        {
+          "id": "student",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "idle",
+          "expression": "neutral",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -20,
+        "el": 5,
+        "dist": 1482,
+        "x": -211,
+        "y": 285,
+        "z": 196
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.x": [
+          {
+            "f": 0,
+            "v": -82,
+            "ease": "smooth"
+          },
+          {
+            "f": 155,
+            "v": -212,
+            "ease": "smooth"
+          }
+        ],
+        "camera.z": [
+          {
+            "f": 0,
+            "v": 77,
+            "ease": "smooth"
+          },
+          {
+            "f": 155,
+            "v": 355,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2400,
+      "end": 2480,
+      "label": "Through the circle",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -79,
+          "z": 68,
+          "yaw": -26.6,
+          "motion": "walk",
+          "expression": "disappointed",
+          "seed": 1,
+          "headPitch": 13,
+          "speed": 0.47,
+          "offset": 156
+        },
+        {
+          "id": "boy",
+          "x": 43,
+          "z": 504,
+          "yaw": -56,
+          "motion": "point",
+          "expression": "laugh",
+          "seed": 2
+        },
+        {
+          "id": "student",
+          "x": 202,
+          "z": 406,
+          "yaw": -43,
+          "motion": "laugh",
+          "expression": "smile",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "feet",
+        "az": 62,
+        "el": 5,
+        "dist": 493
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 27,
+            "ease": "smooth"
+          },
+          {
+            "f": 79,
+            "v": 46,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 541,
+            "ease": "smooth"
+          },
+          {
+            "f": 79,
+            "v": 680,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2480,
+      "end": 2637,
+      "label": "A mocking voice",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "boy",
+          "x": 43,
+          "z": 504,
+          "yaw": -56,
+          "motion": "point",
+          "expression": "laugh",
+          "seed": 2
+        },
+        {
+          "id": "student",
+          "x": 202,
+          "z": 406,
+          "yaw": -43,
+          "motion": "laugh",
+          "expression": "smile",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -31,
+        "el": 0,
+        "dist": 532
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 628,
+            "ease": "smooth"
+          },
+          {
+            "f": 156,
+            "v": 463,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headRoll": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 78,
+            "v": 8,
+            "ease": "smooth"
+          },
+          {
+            "f": 156,
+            "v": -3,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2637,
+      "end": 2830,
+      "label": "Let him pass",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -47,
+          "z": 272,
+          "yaw": 35,
+          "motion": "talk",
+          "expression": "determined",
+          "seed": 4
+        },
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "idle",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 7,
+        "el": 0,
+        "dist": 601
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 672,
+            "ease": "smooth"
+          },
+          {
+            "f": 192,
+            "v": 425,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -7,
+            "ease": "smooth"
+          },
+          {
+            "f": 192,
+            "v": 15,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 2,
+            "ease": "smooth"
+          },
+          {
+            "f": 96,
+            "v": -7,
+            "ease": "smooth"
+          },
+          {
+            "f": 192,
+            "v": 4,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2830,
+      "end": 2974,
+      "label": "No insult",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -47,
+          "z": 272,
+          "yaw": 35,
+          "motion": "talk",
+          "expression": "resolve",
+          "seed": 4,
+          "offset": 193
+        },
+        {
+          "id": "boy",
+          "x": 43,
+          "z": 504,
+          "yaw": -56,
+          "motion": "point",
+          "expression": "laugh",
+          "seed": 2
+        },
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "idle",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -27,
+        "el": 5,
+        "dist": 1547,
+        "x": -65,
+        "y": 370,
+        "z": 355
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -25,
+            "ease": "smooth"
+          },
+          {
+            "f": 143,
+            "v": -7,
+            "ease": "smooth"
+          }
+        ],
+        "camera.y": [
+          {
+            "f": 0,
+            "v": 346,
+            "ease": "smooth"
+          },
+          {
+            "f": 143,
+            "v": 402,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 2974,
+      "end": 3164,
+      "label": "He stays quiet",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "breathe",
+          "expression": "disappointed",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "face",
+        "az": 3,
+        "el": 2,
+        "dist": 309
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 1,
+            "ease": "smooth"
+          },
+          {
+            "f": 189,
+            "v": 9,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 346,
+            "ease": "smooth"
+          },
+          {
+            "f": 189,
+            "v": 282,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 3164,
+      "end": 3249,
+      "label": "Dust on his palm",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "rub",
+          "expression": "disappointed",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "chest",
+        "az": 42,
+        "el": 11,
+        "dist": 409
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 612,
+            "ease": "smooth"
+          },
+          {
+            "f": 84,
+            "v": 413,
+            "ease": "smooth"
+          }
+        ],
+        "camera.y": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 84,
+            "v": -9,
+            "ease": "smooth"
+          }
+        ],
+        "camera.z": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 84,
+            "v": 76,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 3249,
+      "end": 3434,
+      "label": "The taunt",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "boy",
+          "x": 43,
+          "z": 504,
+          "yaw": -56,
+          "motion": "talk",
+          "expression": "laugh",
+          "seed": 2
+        },
+        {
+          "id": "student",
+          "x": 202,
+          "z": 406,
+          "yaw": -43,
+          "motion": "laugh",
+          "expression": "smile",
+          "seed": 8
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -28,
+        "el": 2,
+        "dist": 602
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -31,
+            "ease": "smooth"
+          },
+          {
+            "f": 184,
+            "v": -45,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 690,
+            "ease": "smooth"
+          },
+          {
+            "f": 184,
+            "v": 532,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 3434,
+      "end": 3664,
+      "label": "Look at his hand",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -47,
+          "z": 272,
+          "yaw": 29,
+          "motion": "point",
+          "expression": "determined",
+          "seed": 4
+        },
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "rub",
+          "expression": "disappointed",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 16,
+        "el": 2,
+        "dist": 631
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 567,
+            "ease": "smooth"
+          },
+          {
+            "f": 229,
+            "v": 785,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 23,
+            "ease": "smooth"
+          },
+          {
+            "f": 229,
+            "v": 3,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 6,
+            "ease": "smooth"
+          },
+          {
+            "f": 115,
+            "v": -12,
+            "ease": "smooth"
+          },
+          {
+            "f": 229,
+            "v": -6,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 3664,
+      "end": 3814,
+      "label": "Let it go",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "talk",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -8,
+        "el": 0,
+        "dist": 525
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 10,
+            "ease": "smooth"
+          },
+          {
+            "f": 75,
+            "v": -5,
+            "ease": "smooth"
+          },
+          {
+            "f": 149,
+            "v": 3,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 3814,
+      "end": 4028,
+      "label": "The way out",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -48,
+          "z": 281,
+          "yaw": 37,
+          "motion": "idle",
+          "expression": "resolve",
+          "seed": 4
+        },
+        {
+          "id": "krishna",
+          "x": -254,
+          "z": 256,
+          "yaw": 25,
+          "motion": "idle",
+          "expression": "worry",
+          "seed": 1
+        },
+        {
+          "id": "boy",
+          "x": 126,
+          "z": 515,
+          "yaw": 40,
+          "motion": "walk",
+          "expression": "neutral",
+          "seed": 2
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 12,
+        "el": 9,
+        "dist": 1452,
+        "x": -85,
+        "y": 280,
+        "z": 340
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 21,
+            "ease": "smooth"
+          },
+          {
+            "f": 213,
+            "v": -4,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1620,
+            "ease": "smooth"
+          },
+          {
+            "f": 213,
+            "v": 1405,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 4028,
+      "end": 4138,
+      "label": "The saffron edge",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -224,
+          "z": 148,
+          "yaw": 0,
+          "motion": "pull",
+          "expression": "worry",
+          "seed": 1,
+          "shoulder": [
+            149,
+            346,
+            42
+          ]
+        },
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 148,
+          "yaw": -13,
+          "motion": "idle",
+          "expression": "resolve",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 12,
+        "el": 6,
+        "dist": 838,
+        "x": -92,
+        "y": 397,
+        "z": 169
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1058,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 918,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 21,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 3,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 7,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": 14,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": 23,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 25,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 5,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": 18,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": 14,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": -6,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeY": [
+          {
+            "f": 0,
+            "v": -0.53,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": -0.9,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": -0.2,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 0.44,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeX": [
+          {
+            "f": 0,
+            "v": 0.2,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": 0.62,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": 0.85,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 0.65,
+            "ease": "smooth"
+          }
+        ],
+        "actors.1.headYaw": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": -1,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": -14,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": -27,
+            "ease": "smooth"
+          }
+        ],
+        "actors.1.headPitch": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": 5,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": 22,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 6,
+            "ease": "smooth"
+          }
+        ],
+        "actors.1.gazeY": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": -0.67,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": -0.83,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": -0.2,
+            "ease": "smooth"
+          }
+        ],
+        "actors.1.gazeX": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 36,
+            "v": -0.17,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": -0.55,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": -0.7,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "grasp": true
+    },
+    {
+      "start": 4138,
+      "end": 4356,
+      "label": "A request",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -205,
+          "z": 148,
+          "yaw": 16,
+          "motion": "talk",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 1,
+        "el": 4,
+        "dist": 480
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.gazeX": [
+          {
+            "f": 0,
+            "v": 0.6,
+            "ease": "smooth"
+          },
+          {
+            "f": 109,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 217,
+            "v": 0.65,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 572,
+            "ease": "smooth"
+          },
+          {
+            "f": 217,
+            "v": 472,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 4356,
+      "end": 4652,
+      "label": "A friend answers",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 148,
+          "yaw": -42,
+          "motion": "talk",
+          "expression": "smile",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -22,
+        "el": 2,
+        "dist": 568
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 605,
+            "ease": "smooth"
+          },
+          {
+            "f": 295,
+            "v": 473,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 1,
+            "ease": "smooth"
+          },
+          {
+            "f": 148,
+            "v": 6,
+            "ease": "smooth"
+          },
+          {
+            "f": 295,
+            "v": -1,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 4652,
+      "end": 4712,
+      "label": "Together",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -205,
+          "z": 148,
+          "yaw": -40.89,
+          "motion": "walk",
+          "expression": "worry",
+          "seed": 1,
+          "speed": 0.659,
+          "headPitch": 6
+        },
+        {
+          "id": "shiva",
+          "x": 7,
+          "z": 138,
+          "yaw": -34.53,
+          "motion": "walk",
+          "expression": "neutral",
+          "seed": 4,
+          "offset": 5,
+          "speed": 0.612
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 4,
+        "el": 5,
+        "dist": 1440,
+        "x": -151,
+        "y": 295,
+        "z": 278
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.x": [
+          {
+            "f": 0,
+            "v": -105,
+            "ease": "smooth"
+          },
+          {
+            "f": 59,
+            "v": -226,
+            "ease": "smooth"
+          }
+        ],
+        "camera.z": [
+          {
+            "f": 0,
+            "v": 149,
+            "ease": "smooth"
+          },
+          {
+            "f": 59,
+            "v": 277,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1622,
+            "ease": "smooth"
+          },
+          {
+            "f": 59,
+            "v": 1660,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1
+    },
+    {
+      "start": 4712,
+      "end": 4800,
+      "label": "Toward the exit",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -205,
+          "z": 148,
+          "yaw": -40.89,
+          "motion": "walk",
+          "expression": "worry",
+          "seed": 1,
+          "speed": 0.659,
+          "headPitch": 6
+        },
+        {
+          "id": "shiva",
+          "x": 7,
+          "z": 138,
+          "yaw": -34.53,
+          "motion": "walk",
+          "expression": "neutral",
+          "seed": 4,
+          "offset": 5,
+          "speed": 0.612
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 145,
+        "el": 7,
+        "dist": 1534,
+        "x": -298,
+        "y": 316,
+        "z": 381
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.x": [
+          {
+            "f": 0,
+            "v": -211,
+            "ease": "smooth"
+          },
+          {
+            "f": 87,
+            "v": -347,
+            "ease": "smooth"
+          }
+        ],
+        "camera.z": [
+          {
+            "f": 0,
+            "v": 249,
+            "ease": "smooth"
+          },
+          {
+            "f": 87,
+            "v": 479,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -154,
+            "ease": "smooth"
+          },
+          {
+            "f": 87,
+            "v": -166,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "offset": 60
+    },
+    {
+      "start": 4800,
+      "end": 4875,
+      "label": "The list",
+      "environment": "courtyard",
+      "actors": [],
+      "camera": {
+        "mode": "fixed",
+        "az": 180,
+        "el": 1,
+        "dist": 1518,
+        "x": -520,
+        "y": 423,
+        "z": 720
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1650,
+            "ease": "smooth"
+          },
+          {
+            "f": 74,
+            "v": 1250,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1
+    },
+    {
+      "start": 4875,
+      "end": 5020,
+      "label": "Wait",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -229,
+          "z": 481,
+          "yaw": 159,
+          "motion": "talk",
+          "expression": "worry",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 138,
+        "el": 4,
+        "dist": 505
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 133,
+            "ease": "smooth"
+          },
+          {
+            "f": 144,
+            "v": 151,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": -12,
+            "ease": "smooth"
+          },
+          {
+            "f": 144,
+            "v": 7,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1
+    },
+    {
+      "start": 5020,
+      "end": 5115,
+      "label": "A streak of dust",
+      "environment": "courtyard",
+      "actors": [],
+      "camera": {
+        "mode": "fixed",
+        "az": -18,
+        "el": 6,
+        "dist": 681,
+        "x": 25,
+        "y": 425,
+        "z": -176
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 722,
+            "ease": "smooth"
+          },
+          {
+            "f": 94,
+            "v": 422,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "streak": 1
+    },
+    {
+      "start": 5115,
+      "end": 5320,
+      "label": "My handprints",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -482,
+          "z": 468,
+          "yaw": 120,
+          "motion": "talk",
+          "expression": "worry",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 98,
+        "el": 2,
+        "dist": 534
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 550,
+            "ease": "smooth"
+          },
+          {
+            "f": 204,
+            "v": 425,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "streak": 1
+    },
+    {
+      "start": 5320,
+      "end": 5434,
+      "label": "Back to the stone",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": -229,
+          "z": 481,
+          "yaw": 154.54,
+          "motion": "walk",
+          "expression": "worry",
+          "seed": 4,
+          "speed": 1.026
+        }
+      ],
+      "camera": {
+        "mode": "full",
+        "az": 26,
+        "el": 5,
+        "dist": 1500,
+        "x": 39,
+        "y": 21,
+        "z": -21
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.az": [
+          {
+            "f": 0,
+            "v": 25,
+            "ease": "smooth"
+          },
+          {
+            "f": 113,
+            "v": 51,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1690,
+            "ease": "smooth"
+          },
+          {
+            "f": 113,
+            "v": 1533,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "streak": 1
+    },
+    {
+      "start": 5434,
+      "end": 5500,
+      "label": "Look closer",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "stoneOne",
+          "expression": "worry",
+          "seed": 4,
+          "wipeLead": true
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 75,
+        "el": 10,
+        "dist": 894,
+        "x": 12,
+        "y": 417,
+        "z": -80
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 960,
+            "ease": "smooth"
+          },
+          {
+            "f": 65,
+            "v": 764,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "streak": 1
+    },
+    {
+      "start": 5500,
+      "end": 5628,
+      "label": "Wipe the dust",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 180,
+          "motion": "wipe",
+          "expression": "worry",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 54,
+        "el": 10,
+        "dist": 515,
+        "x": 52,
+        "y": 421,
+        "z": -147
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "prints": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 2,
+            "v": 0.1,
+            "ease": "smooth"
+          },
+          {
+            "f": 68,
+            "v": 1,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 550,
+            "ease": "smooth"
+          },
+          {
+            "f": 127,
+            "v": 455,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "streak": 1
+    },
+    {
+      "start": 5628,
+      "end": 5753,
+      "label": "Five traces",
+      "environment": "courtyard",
+      "actors": [],
+      "camera": {
+        "mode": "fixed",
+        "az": 13,
+        "el": 4,
+        "dist": 438,
+        "x": 47,
+        "y": 424,
+        "z": -179
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 474,
+            "ease": "smooth"
+          },
+          {
+            "f": 124,
+            "v": 366,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 5753,
+      "end": 5827,
+      "label": "What did I see",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "shiva",
+          "x": 0,
+          "z": 0,
+          "yaw": 133,
+          "motion": "talk",
+          "expression": "worry",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 96,
+        "el": 4,
+        "dist": 425
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 12,
+            "ease": "smooth"
+          },
+          {
+            "f": 73,
+            "v": -3,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 5827,
+      "end": 5969,
+      "label": "I want to know",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 351,
+          "yaw": 138,
+          "motion": "talk",
+          "expression": "resolve",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": 152,
+        "el": 4,
+        "dist": 483
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 548,
+            "ease": "smooth"
+          },
+          {
+            "f": 141,
+            "v": 469,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 5969,
+      "end": 6156,
+      "label": "The stone stays silent",
+      "environment": "courtyard",
+      "actors": [],
+      "camera": {
+        "mode": "fixed",
+        "az": -12,
+        "el": 4,
+        "dist": 900,
+        "x": 0,
+        "y": 398,
+        "z": -180
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 752,
+            "ease": "smooth"
+          },
+          {
+            "f": 186,
+            "v": 1310,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -14,
+            "ease": "smooth"
+          },
+          {
+            "f": 186,
+            "v": 8,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": true,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6156,
+      "end": 6330,
+      "label": "An unanswered question",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -268,
+          "z": 326,
+          "yaw": 12,
+          "motion": "breathe",
+          "expression": "worry",
+          "seed": 1
+        },
+        {
+          "id": "shiva",
+          "x": -50,
+          "z": 288,
+          "yaw": -23,
+          "motion": "idle",
+          "expression": "worry",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 4,
+        "el": 5,
+        "dist": 1255,
+        "x": -154,
+        "y": 393,
+        "z": 324
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1400,
+            "ease": "smooth"
+          },
+          {
+            "f": 173,
+            "v": 1138,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 4,
+            "ease": "smooth"
+          },
+          {
+            "f": 173,
+            "v": 12,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6330,
+      "end": 6474,
+      "label": "Leaving",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -268,
+          "z": 326,
+          "yaw": -8,
+          "motion": "walk",
+          "expression": "worry",
+          "seed": 1,
+          "speed": 0.5
+        },
+        {
+          "id": "shiva",
+          "x": -50,
+          "z": 288,
+          "yaw": -8,
+          "motion": "walk",
+          "expression": "neutral",
+          "seed": 4,
+          "speed": 0.5
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": 8,
+        "el": 7,
+        "dist": 1530,
+        "x": -182,
+        "y": 307,
+        "z": 466
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.x": [
+          {
+            "f": 0,
+            "v": -159,
+            "ease": "smooth"
+          },
+          {
+            "f": 143,
+            "v": -203,
+            "ease": "smooth"
+          }
+        ],
+        "camera.z": [
+          {
+            "f": 0,
+            "v": 306,
+            "ease": "smooth"
+          },
+          {
+            "f": 143,
+            "v": 622,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6474,
+      "end": 6536,
+      "label": "A pulse",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 633,
+          "yaw": 5,
+          "motion": "wrist",
+          "expression": "worry",
+          "seed": 1,
+          "curlSequence": true
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -10,
+        "el": 7,
+        "dist": 722
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 764,
+            "ease": "smooth"
+          },
+          {
+            "f": 61,
+            "v": 603,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6536,
+      "end": 6640,
+      "label": "The knot",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 633,
+          "yaw": 5,
+          "motion": "wrist",
+          "expression": "worry",
+          "seed": 1,
+          "curlSequence": true,
+          "offset": 62
+        }
+      ],
+      "camera": {
+        "mode": "wrist",
+        "az": -42,
+        "el": 26,
+        "dist": 199
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "glimmer",
+      "power": 0,
+      "keys": {
+        "power": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 12,
+            "v": 0.54,
+            "ease": "smooth"
+          },
+          {
+            "f": 23,
+            "v": 0.23,
+            "ease": "smooth"
+          },
+          {
+            "f": 31,
+            "v": 0.31,
+            "ease": "smooth"
+          },
+          {
+            "f": 42,
+            "v": 0,
+            "ease": "smooth"
+          }
+        ],
+        "camera.az": [
+          {
+            "f": 0,
+            "v": -48,
+            "ease": "smooth"
+          },
+          {
+            "f": 103,
+            "v": -26,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 250,
+            "ease": "smooth"
+          },
+          {
+            "f": 103,
+            "v": 304,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6640,
+      "end": 6810,
+      "label": "Only warmth",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 633,
+          "yaw": 5,
+          "motion": "wrist",
+          "expression": "worry",
+          "seed": 1,
+          "curlSequence": true,
+          "offset": 166
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -9,
+        "el": 4,
+        "dist": 487
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 169,
+            "v": -18,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 0,
+            "ease": "smooth"
+          },
+          {
+            "f": 169,
+            "v": 24,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeY": [
+          {
+            "f": 0,
+            "v": -0.82,
+            "ease": "smooth"
+          },
+          {
+            "f": 85,
+            "v": -0.33,
+            "ease": "smooth"
+          },
+          {
+            "f": 169,
+            "v": 0.22,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.gazeX": [
+          {
+            "f": 0,
+            "v": -0.45,
+            "ease": "smooth"
+          },
+          {
+            "f": 85,
+            "v": 0.23,
+            "ease": "smooth"
+          },
+          {
+            "f": 169,
+            "v": 0.79,
+            "ease": "smooth"
+          }
+        ],
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 559,
+            "ease": "smooth"
+          },
+          {
+            "f": 169,
+            "v": 440,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 6810,
+      "end": 7042,
+      "label": "The first secret",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 633,
+          "yaw": 18,
+          "motion": "idle",
+          "expression": "worry",
+          "seed": 1
+        },
+        {
+          "id": "shiva",
+          "x": -95,
+          "z": 611,
+          "yaw": -15,
+          "motion": "breathe",
+          "expression": "neutral",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "az": -6,
+        "el": 4,
+        "dist": 1270,
+        "x": -203,
+        "y": 413,
+        "z": 622
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 1132,
+            "ease": "smooth"
+          },
+          {
+            "f": 231,
+            "v": 1510,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headYaw": [
+          {
+            "f": 0,
+            "v": 16,
+            "ease": "smooth"
+          },
+          {
+            "f": 231,
+            "v": -4,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    },
+    {
+      "start": 7042,
+      "end": 7200,
+      "label": "Unspoken",
+      "environment": "courtyard",
+      "actors": [
+        {
+          "id": "krishna",
+          "x": -311,
+          "z": 633,
+          "yaw": 18,
+          "motion": "breathe",
+          "expression": "resolve",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -7,
+        "el": 2,
+        "dist": 481
+      },
+      "light": 0,
+      "wind": 0.75,
+      "fx": "none",
+      "power": 0.7,
+      "keys": {
+        "camera.dist": [
+          {
+            "f": 0,
+            "v": 579,
+            "ease": "smooth"
+          },
+          {
+            "f": 157,
+            "v": 528,
+            "ease": "smooth"
+          }
+        ],
+        "actors.0.headPitch": [
+          {
+            "f": 0,
+            "v": 8,
+            "ease": "smooth"
+          },
+          {
+            "f": 157,
+            "v": -2,
+            "ease": "smooth"
+          }
+        ]
+      },
+      "register": true,
+      "board": false,
+      "dash": 1,
+      "prints": 1
+    }
+  ]
+}

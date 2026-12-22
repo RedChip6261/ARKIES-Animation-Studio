@@ -1,0 +1,370 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 4,
+    "title": "The Test Stone",
+    "title_te": "పరీక్ష రాయి",
+    "arc": 1,
+    "arc_title": "The Sealed Boy",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village test stone · next morning",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Festival crowd, vibration, low breath; music briefly drops.",
+        "shots": [
+          {
+            "id": "E004_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 546,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:18.200",
+            "duration_frames": 546,
+            "duration_seconds": 18.2,
+            "action": "WS flags and testing dais; children demonstrate red, blue and gold glows; teacher points to colored marks on a ledger.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Festival crowd, vibration, low breath; music briefly drops.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "రాయికి స్పందించే ప్రతి వెలుగు ఒక లక్షణం. స్థాయి సాధనతో పెరుగుతుంది.",
+                "start_frame": 58,
+                "end_frame": 247,
+                "start_timecode": "00:01.933",
+                "end_timecode": "00:08.233",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా లోపల వెలుగు ఉంటే ఈరోజు తెలుస్తుందేమో.",
+                "start_frame": 261,
+                "end_frame": 388,
+                "start_timecode": "00:08.700",
+                "end_timecode": "00:12.933",
+                "estimated_seconds": 4.23
+              }
+            ],
+            "onscreen_title": {
+              "text": "004 · పరీక్ష రాయి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E004_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 546,
+            "end_frame": 1066,
+            "start_timecode": "00:18.200",
+            "end_timecode": "00:35.533",
+            "duration_frames": 520,
+            "duration_seconds": 17.333,
+            "action": "A formal public trial begins. The teacher demonstrates how a glowing stone identifies a cultivator's potential. Children touch it, and families applaud.",
+            "camera": "MS judge and waiting line; push toward Krishna's face as he steps up.",
+            "audio": "Festival crowd, vibration, low breath; music briefly drops.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "మీలోని ప్రాణశక్తి రాయికి తెలిస్తే మీ సాధన స్థాయి తెలుస్తుంది.",
+                "start_frame": 609,
+                "end_frame": 775,
+                "start_timecode": "00:20.300",
+                "end_timecode": "00:25.833",
+                "estimated_seconds": 5.53
+              },
+              {
+                "speaker_te": "కార్తీక్ అనుచరుడు",
+                "text_te": "ఎవరి రంగు ఎంత ప్రకాశిస్తుందో చూద్దాం!",
+                "start_frame": 789,
+                "end_frame": 896,
+                "start_timecode": "00:26.300",
+                "end_timecode": "00:29.867",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E004_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1066,
+            "end_frame": 1500,
+            "start_timecode": "00:35.533",
+            "end_timecode": "00:50.000",
+            "duration_frames": 434,
+            "duration_seconds": 14.467,
+            "action": "Krishna withdraws his palm; another child touches the same spot and it lights immediately. He checks his own palm, unable to understand.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Festival crowd, vibration, low breath; music briefly drops.",
+            "dialogue": [
+              {
+                "speaker_te": "బాలుడు",
+                "text_te": "చూడు! నా వంతులో వెంటనే వెలిగింది.",
+                "start_frame": 1125,
+                "end_frame": 1237,
+                "start_timecode": "00:37.500",
+                "end_timecode": "00:41.233",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వంతులోనే ఎందుకు లేదు?",
+                "start_frame": 1251,
+                "end_frame": 1339,
+                "start_timecode": "00:41.700",
+                "end_timecode": "00:44.633",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Testing dais",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Stone hum for others, laughter, distant drum decays.",
+        "shots": [
+          {
+            "id": "E004_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1921,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.033",
+            "duration_frames": 421,
+            "duration_seconds": 14.033,
+            "action": "OTS over spectators: a boy predicts Krishna will fail, Shiva shakes his head; Krishna steadies both hands in the center.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone hum for others, laughter, distant drum decays.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నవ్వుకోవడానికి ముందే నిర్ణయం తీసుకోకండి. ఒక్క అవకాశం ఇవ్వండి!",
+                "start_frame": 1566,
+                "end_frame": 1742,
+                "start_timecode": "00:52.200",
+                "end_timecode": "00:58.067",
+                "estimated_seconds": 5.87
+              }
+            ]
+          },
+          {
+            "id": "E004_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1921,
+            "end_frame": 2511,
+            "start_timecode": "01:04.033",
+            "end_timecode": "01:23.700",
+            "duration_frames": 590,
+            "duration_seconds": 19.667,
+            "action": "Krishna approaches the larger stone. He feels a faint heat behind his sternum but nothing reaches the surface. He begs for another breath.",
+            "camera": "ECU on cold stone, then teacher's face during the final breath.",
+            "audio": "Stone hum for others, laughter, distant drum decays.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వంతు అయిపోయిందా? ఇంకొక్క శ్వాస ఆగండి.",
+                "start_frame": 1994,
+                "end_frame": 2125,
+                "start_timecode": "01:06.467",
+                "end_timecode": "01:10.833",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "గురువు",
+                "text_te": "చాలు కృష్ణా. రాయి స్పందించలేదు.",
+                "start_frame": 2139,
+                "end_frame": 2231,
+                "start_timecode": "01:11.300",
+                "end_timecode": "01:14.367",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "గ్రామస్థుడు",
+                "text_te": "ఏళ్లుగా ఇదే కథ!",
+                "start_frame": 2245,
+                "end_frame": 2314,
+                "start_timecode": "01:14.833",
+                "end_timecode": "01:17.133",
+                "estimated_seconds": 2.3
+              }
+            ]
+          },
+          {
+            "id": "E004_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2511,
+            "end_frame": 3000,
+            "start_timecode": "01:23.700",
+            "end_timecode": "01:40.000",
+            "duration_frames": 489,
+            "duration_seconds": 16.3,
+            "action": "The teacher closes the ledger gently. Krishna bows and steps downward despite the jeers; Shiva's hand waits at the bottom.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone hum for others, laughter, distant drum decays.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "సాధన ఆపకు కృష్ణా. కానీ ఈ పరీక్ష ముగిసింది.",
+                "start_frame": 2577,
+                "end_frame": 2727,
+                "start_timecode": "01:25.900",
+                "end_timecode": "01:30.900",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇంకొక్కరోజు మళ్లీ వస్తాను.",
+                "start_frame": 2741,
+                "end_frame": 2821,
+                "start_timecode": "01:31.367",
+                "end_timecode": "01:34.033",
+                "estimated_seconds": 2.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Dais steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Paper rustle, evening birds, unresolved flute.",
+        "shots": [
+          {
+            "id": "E004_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3341,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.367",
+            "duration_frames": 341,
+            "duration_seconds": 11.367,
+            "action": "Low shot sandals descend, paper results flutter. Krishna notices a father congratulating a child and looks away.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper rustle, evening birds, unresolved flute.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒక్కసారి అయినా వాళ్లలా నా పేరు పిలిస్తే బాగుంటుంది.",
+                "start_frame": 3053,
+                "end_frame": 3199,
+                "start_timecode": "01:41.767",
+                "end_timecode": "01:46.633",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E004_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3341,
+            "end_frame": 4063,
+            "start_timecode": "01:51.367",
+            "end_timecode": "02:15.433",
+            "duration_frames": 722,
+            "duration_seconds": 24.067,
+            "action": "Krishna sees his own reflection in the polished surface, framed by laughing children. He walks away slowly while Shiva refuses to applaud anyone else.",
+            "camera": "CU reflection, cut to friend walking shoulder to shoulder.",
+            "audio": "Paper rustle, evening birds, unresolved flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "వాళ్ల నవ్వులు నీ భవిష్యత్తు కావు.",
+                "start_frame": 3399,
+                "end_frame": 3506,
+                "start_timecode": "01:53.300",
+                "end_timecode": "01:56.867",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మరి నా లోపల ఏం ఉందో నేనే తెలుసుకుంటా.",
+                "start_frame": 3520,
+                "end_frame": 3666,
+                "start_timecode": "01:57.333",
+                "end_timecode": "02:02.200",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "స్పందించని రాయి అతనికి ఓటమి అయింది. అదే ఓటమి అతని మొదటి ప్రశ్న అయింది.",
+                "start_frame": 3680,
+                "end_frame": 3908,
+                "start_timecode": "02:02.667",
+                "end_timecode": "02:10.267",
+                "estimated_seconds": 7.6
+              }
+            ]
+          },
+          {
+            "id": "E004_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4063,
+            "end_frame": 4500,
+            "start_timecode": "02:15.433",
+            "end_timecode": "02:30.000",
+            "duration_frames": 437,
+            "duration_seconds": 14.567,
+            "action": "Shiva picks up a fallen result strip and leaves it blank rather than marking defeat. Krishna looks toward the evening forest, squeezes his wrist.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Paper rustle, evening birds, unresolved flute.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "రేపటి సంగతి రేపు. నువ్వు నా మామావే.",
+                "start_frame": 4118,
+                "end_frame": 4249,
+                "start_timecode": "02:17.267",
+                "end_timecode": "02:21.633",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ ప్రశ్నకి జవాబు కనుక్కుంటా.",
+                "start_frame": 4263,
+                "end_frame": 4351,
+                "start_timecode": "02:22.100",
+                "end_timecode": "02:25.033",
+                "estimated_seconds": 2.93
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

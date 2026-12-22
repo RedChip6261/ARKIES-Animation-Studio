@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 93,
+    "title": "The Seal's Truth",
+    "title_te": "కవచం",
+    "arc": 9,
+    "arc_title": "The Sahasrāra Gate",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Patala chamber · morning-like glow",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Rope fibres, low tanpura.",
+        "shots": [
+          {
+            "id": "E093_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 462,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Devadatta retrieves rope from Shiva's return marks and forms two symbolic loops, asks Krishna to observe difference between binding and shield.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rope fibres, low tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ఒక ముడి దారిని మూసేస్తుంది. ఇంకో ముడి శత్రువు నుంచి కాపాడుతుంది.",
+                "start_frame": 74,
+                "end_frame": 263,
+                "start_timecode": "00:02.467",
+                "end_timecode": "00:08.767",
+                "estimated_seconds": 6.3
+              }
+            ],
+            "onscreen_title": {
+              "text": "093 · కవచం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E093_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 462,
+            "end_frame": 1100,
+            "start_timecode": "00:15.400",
+            "end_timecode": "00:36.667",
+            "duration_frames": 638,
+            "duration_seconds": 21.267,
+            "action": "Devadatta uses a rope to illustrate how an inner binding restrains, while an outward protective loop shields. Shiva compares it with Krishna's broken thread.",
+            "camera": "Macro hands with inward and outward loop, Krishna watches.",
+            "audio": "Rope fibres, low tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ముడి లోపలికి బిగిస్తే బంధం. బయటికి బిగిస్తే కవచం.",
+                "start_frame": 544,
+                "end_frame": 694,
+                "start_timecode": "00:18.133",
+                "end_timecode": "00:23.133",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "అంటే ఆ దారం శక్తిని బంధించలేదు, బయటివాళ్ల నుంచి దాచిందా?",
+                "start_frame": 708,
+                "end_frame": 878,
+                "start_timecode": "00:23.600",
+                "end_timecode": "00:29.267",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E093_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1100,
+            "end_frame": 1500,
+            "start_timecode": "00:36.667",
+            "end_timecode": "00:50.000",
+            "duration_frames": 400,
+            "duration_seconds": 13.333,
+            "action": "Shiva connects to seal, Krishna loosens demonstration rope himself. Father nods at his freedom.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rope fibres, low tanpura.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అది బంధంలా అనిపించింది. నిజంగా కవచం అంటావా నాన్నా?",
+                "start_frame": 1168,
+                "end_frame": 1318,
+                "start_timecode": "00:38.933",
+                "end_timecode": "00:43.933",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Chamber",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Cavern drip, remorse strings.",
+        "shots": [
+          {
+            "id": "E093_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1956,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.200",
+            "duration_frames": 456,
+            "duration_seconds": 15.2,
+            "action": "Father points to underground gate wards and explains he stayed to keep hostile influence from tracing seal. Krishna looks at aged scars.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cavern drip, remorse strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను ఇంట్లో బాగుండాలని నువ్వు ఇక్కడే ఉండిపోయావా?",
+                "start_frame": 1588,
+                "end_frame": 1717,
+                "start_timecode": "00:52.933",
+                "end_timecode": "00:57.233",
+                "estimated_seconds": 4.3
+              }
+            ]
+          },
+          {
+            "id": "E093_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1956,
+            "end_frame": 2562,
+            "start_timecode": "01:05.200",
+            "end_timecode": "01:25.400",
+            "duration_frames": 606,
+            "duration_seconds": 20.2,
+            "action": "Devadatta explains he stayed below to hold the hidden gate against the Hollow Emperor's influence and prevent the seal from being traced.",
+            "camera": "Wide chamber loneliness, CU father.",
+            "audio": "Cavern drip, remorse strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకోసం నువ్వు ఇక్కడే ఉండిపోయావా నాన్నా?",
+                "start_frame": 2053,
+                "end_frame": 2160,
+                "start_timecode": "01:08.433",
+                "end_timecode": "01:12.000",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నీ జీవితం నీదిగా ఉండాలని మాత్రమే కోరుకున్నాను.",
+                "start_frame": 2174,
+                "end_frame": 2301,
+                "start_timecode": "01:12.467",
+                "end_timecode": "01:16.700",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E093_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2562,
+            "end_frame": 3000,
+            "start_timecode": "01:25.400",
+            "end_timecode": "01:40.000",
+            "duration_frames": 438,
+            "duration_seconds": 14.6,
+            "action": "Devadatta does not demand praise; admits secrecy hurt both of them and held himself apart too long.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cavern drip, remorse strings.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "నిన్ను చూసుకోలేకపోయాను. నీతో ఉండకపోవడం నా బాధ.",
+                "start_frame": 2644,
+                "end_frame": 2777,
+                "start_timecode": "01:28.133",
+                "end_timecode": "01:32.567",
+                "estimated_seconds": 4.43
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Gate",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Steps, uplifting theme.",
+        "shots": [
+          {
+            "id": "E093_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3408,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.600",
+            "duration_frames": 408,
+            "duration_seconds": 13.6,
+            "action": "Door Krishna unties rope demonstration, takes lamp; Devadatta points to Sahasrāra path above and urges reunion with allies.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Steps, uplifting theme.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇప్పుడు మనం ముగ్గురం ఎక్కుదాం. చిన్ని కూడా ఉంది!",
+                "start_frame": 3070,
+                "end_frame": 3220,
+                "start_timecode": "01:42.333",
+                "end_timecode": "01:47.333",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E093_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3408,
+            "end_frame": 4133,
+            "start_timecode": "01:53.600",
+            "end_timecode": "02:17.767",
+            "duration_frames": 725,
+            "duration_seconds": 24.167,
+            "action": "Krishna unties the demonstration rope himself. Devadatta leads them to the stairway, saying the remaining path is Sahasrāra Śikhara.",
+            "camera": "Wide gate opening, tracking party together.",
+            "audio": "Steps, uplifting theme.",
+            "dialogue": [
+              {
+                "speaker_te": "దేవదత్త",
+                "text_te": "ఇక కవచం లేదు. నీ నిర్ణయాలే నీ రక్షణ.",
+                "start_frame": 3484,
+                "end_frame": 3634,
+                "start_timecode": "01:56.133",
+                "end_timecode": "02:01.133",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అయితే నా శక్తిని ఎలా వాడాలో నేనే నిర్ణయిస్తాను.",
+                "start_frame": 3648,
+                "end_frame": 3794,
+                "start_timecode": "02:01.600",
+                "end_timecode": "02:06.467",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "కృష్ణకి బంధంలా అనిపించినది నిజానికి కవచం.",
+                "start_frame": 3808,
+                "end_frame": 3926,
+                "start_timecode": "02:06.933",
+                "end_timecode": "02:10.867",
+                "estimated_seconds": 3.93
+              }
+            ]
+          },
+          {
+            "id": "E093_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4133,
+            "end_frame": 4500,
+            "start_timecode": "02:17.767",
+            "end_timecode": "02:30.000",
+            "duration_frames": 367,
+            "duration_seconds": 12.233,
+            "action": "Father follows Krishna's pace rather than lead alone; they leave return markings, no longer needing his isolation.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Steps, uplifting theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్నా, ఇక మన దారి ఒక్కటే.",
+                "start_frame": 4202,
+                "end_frame": 4314,
+                "start_timecode": "02:20.067",
+                "end_timecode": "02:23.800",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

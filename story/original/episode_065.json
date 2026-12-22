@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 65,
+    "title": "The Village Falls",
+    "title_te": "ఊరి పతనం",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Lakshmi's courtyard · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Soft embrace, silence, low lament.",
+        "shots": [
+          {
+            "id": "E065_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 446,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.867",
+            "duration_frames": 446,
+            "duration_seconds": 14.867,
+            "action": "Lakshmi's threshold she calls last children, pushes diya into Krishna's hands, tucks his sleeve over bare wrist lovingly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft embrace, silence, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను వదిలిపెట్టను. చిన్నప్పటినుంచి నువ్వే నాకు ఇల్లువి.",
+                "start_frame": 77,
+                "end_frame": 237,
+                "start_timecode": "00:02.567",
+                "end_timecode": "00:07.900",
+                "estimated_seconds": 5.33
+              }
+            ],
+            "onscreen_title": {
+              "text": "065 · ఊరి పతనం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E065_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 446,
+            "end_frame": 1051,
+            "start_timecode": "00:14.867",
+            "end_timecode": "00:35.033",
+            "duration_frames": 605,
+            "duration_seconds": 20.167,
+            "action": "Lakshmi seats herself firmly at the threshold and directs the last children toward Shiva. She pushes the wrapped diya into Krishna's hands.",
+            "camera": "CU her face, hands around lamp.",
+            "audio": "Soft embrace, silence, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "దీపం తీసుకో. వెనక్కి చూసే పని నాది.",
+                "start_frame": 535,
+                "end_frame": 666,
+                "start_timecode": "00:17.833",
+                "end_timecode": "00:22.200",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు కూడా రావాలి. నేను ఒక్కడిని వెళ్లను!",
+                "start_frame": 680,
+                "end_frame": 811,
+                "start_timecode": "00:22.667",
+                "end_timecode": "00:27.033",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E065_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1051,
+            "end_frame": 1500,
+            "start_timecode": "00:35.033",
+            "end_timecode": "00:50.000",
+            "duration_frames": 449,
+            "duration_seconds": 14.967,
+            "action": "Lakshmi embraces him briefly, then points to road with firm smile; Shiva supports children and waits.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Soft embrace, silence, low lament.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నువ్వు బతికితే నా కథ బతుకుతుంది బిడ్డా. దీపం తీసుకో.",
+                "start_frame": 1126,
+                "end_frame": 1296,
+                "start_timecode": "00:37.533",
+                "end_timecode": "00:43.200",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Lane",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Void muffled, rising strings.",
+        "shots": [
+          {
+            "id": "E065_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1967,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.567",
+            "duration_frames": 467,
+            "duration_seconds": 15.567,
+            "action": "Lane dark surge rises, Lakshmi steps between group and fantasy sphere. She expends final spiritual protection to maintain opening.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void muffled, rising strings.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "శివా, కృష్ణ చేతిని వదలొద్దు. నా మాట నిలబెట్టు!",
+                "start_frame": 1584,
+                "end_frame": 1739,
+                "start_timecode": "00:52.800",
+                "end_timecode": "00:57.967",
+                "estimated_seconds": 5.17
+              }
+            ]
+          },
+          {
+            "id": "E065_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1967,
+            "end_frame": 2585,
+            "start_timecode": "01:05.567",
+            "end_timecode": "01:26.167",
+            "duration_frames": 618,
+            "duration_seconds": 20.6,
+            "action": "The darkness surges again. Lakshmi uses her last spiritual strength to keep an opening long enough for Shiva, Krishna and the cub to escape with the lamp.",
+            "camera": "WS protective light at threshold, intercut boys moving clear.",
+            "audio": "Void muffled, rising strings.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నువ్వు బతకాలి బిడ్డా. వెలుగు ఇంకొకరికి ఇవ్వాలి.",
+                "start_frame": 2069,
+                "end_frame": 2202,
+                "start_timecode": "01:08.967",
+                "end_timecode": "01:13.400",
+                "estimated_seconds": 4.43
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, ఆమె మాట విను!",
+                "start_frame": 2216,
+                "end_frame": 2308,
+                "start_timecode": "01:13.867",
+                "end_timecode": "01:16.933",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E065_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2585,
+            "end_frame": 3000,
+            "start_timecode": "01:26.167",
+            "end_timecode": "01:40.000",
+            "duration_frames": 415,
+            "duration_seconds": 13.833,
+            "action": "Shiva guides Krishna and children out; Krishna turns repeatedly, unable to reach back before passage closes.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void muffled, rising strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా! వద్దు! మనం కలిసి వెళ్దాం!",
+                "start_frame": 2666,
+                "end_frame": 2782,
+                "start_timecode": "01:28.867",
+                "end_timecode": "01:32.733",
+                "estimated_seconds": 3.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Village boundary",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, falling ash, sorrow veena.",
+        "shots": [
+          {
+            "id": "E065_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3383,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.767",
+            "duration_frames": 383,
+            "duration_seconds": 12.767,
+            "action": "Boundary Krishna turns to empty threshold and pot, no graphic depiction. He falls to knees with diya safe; Shiva kneels beside him.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, falling ash, sorrow veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా! నీకు నేను తిరిగి వస్తానని మాటిచ్చాను!",
+                "start_frame": 3068,
+                "end_frame": 3201,
+                "start_timecode": "01:42.267",
+                "end_timecode": "01:46.700",
+                "estimated_seconds": 4.43
+              }
+            ]
+          },
+          {
+            "id": "E065_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3383,
+            "end_frame": 4071,
+            "start_timecode": "01:52.767",
+            "end_timecode": "02:15.700",
+            "duration_frames": 688,
+            "duration_seconds": 22.933,
+            "action": "Krishna turns back after reaching safety. Lakshmi is gone; her pot lies at the threshold. He breaks down as the village disappears behind the hollow veil.",
+            "camera": "CU pot, hand, tears, pull back to village darkened.",
+            "audio": "Wind, falling ash, sorrow veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా! అమ్మమ్మా!",
+                "start_frame": 3458,
+                "end_frame": 3526,
+                "start_timecode": "01:55.267",
+                "end_timecode": "01:57.533",
+                "estimated_seconds": 2.27
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "కృష్ణా... మనం తిరిగి వస్తాం.",
+                "start_frame": 3540,
+                "end_frame": 3641,
+                "start_timecode": "01:58.000",
+                "end_timecode": "02:01.367",
+                "estimated_seconds": 3.37
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఆ రాత్రి పల్లవపాడు పడిపోయింది. కృష్ణ తన ఇంటినీ, తన అమ్మమ్మనీ కోల్పోయాడు.",
+                "start_frame": 3655,
+                "end_frame": 3868,
+                "start_timecode": "02:01.833",
+                "end_timecode": "02:08.933",
+                "estimated_seconds": 7.1
+              }
+            ]
+          },
+          {
+            "id": "E065_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4071,
+            "end_frame": 4500,
+            "start_timecode": "02:15.700",
+            "end_timecode": "02:30.000",
+            "duration_frames": 429,
+            "duration_seconds": 14.3,
+            "action": "Shiva doesn't offer false reassurance; holds friend as rescued children huddle nearby. The tiny warm diya light persists.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, falling ash, sorrow veena.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నేను నీ పక్కనే ఉన్నా రా. నీ బాధను ఒంటరిగా మోసుకోకు.",
+                "start_frame": 4136,
+                "end_frame": 4325,
+                "start_timecode": "02:17.867",
+                "end_timecode": "02:24.167",
+                "estimated_seconds": 6.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

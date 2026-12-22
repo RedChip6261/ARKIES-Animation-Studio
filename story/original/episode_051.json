@@ -1,0 +1,334 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 51,
+    "title": "The Mirror Shows Fire",
+    "title_te": "అద్దంలో అగ్ని",
+    "arc": 5,
+    "arc_title": "The Hidden Flame",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Ledger alcove · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Silver flame, quiet tension.",
+        "shots": [
+          {
+            "id": "E051_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 517,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.233",
+            "duration_frames": 517,
+            "duration_seconds": 17.233,
+            "action": "Alcove: Ila pulls mirror out in surprise and asks Krishna to let her see the glow. Krishna nods reluctantly, shielding wound.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver flame, quiet tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఎవరూ చూడకూడదు ఇలా. నువ్వు మాటిస్తావా?",
+                "start_frame": 82,
+                "end_frame": 194,
+                "start_timecode": "00:02.733",
+                "end_timecode": "00:06.467",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నీ అనుమతి లేకుండా చెప్పను.",
+                "start_frame": 208,
+                "end_frame": 296,
+                "start_timecode": "00:06.933",
+                "end_timecode": "00:09.867",
+                "estimated_seconds": 2.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "051 · అద్దంలో అగ్ని",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E051_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 517,
+            "end_frame": 1064,
+            "start_timecode": "00:17.233",
+            "end_timecode": "00:35.467",
+            "duration_frames": 547,
+            "duration_seconds": 18.233,
+            "action": "Ila lifts her mirror toward Krishna's open hand. Instead of a face, it fills with a steady golden flame.",
+            "camera": "Macro mirror brightens with flame instead of face.",
+            "audio": "Silver flame, quiet tension.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఇన్నాళ్లకు నువ్వు కనిపిస్తావా? ఇది... అగ్ని!",
+                "start_frame": 604,
+                "end_frame": 739,
+                "start_timecode": "00:20.133",
+                "end_timecode": "00:24.633",
+                "estimated_seconds": 4.5
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "దయచేసి ఎవరికీ చెప్పకు.",
+                "start_frame": 753,
+                "end_frame": 828,
+                "start_timecode": "00:25.100",
+                "end_timecode": "00:27.600",
+                "estimated_seconds": 2.5
+              }
+            ]
+          },
+          {
+            "id": "E051_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1064,
+            "end_frame": 1500,
+            "start_timecode": "00:35.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "She lowers mirror, checks real palm, recognizes warmth from infirmary. Krishna admits he used his hidden gift.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silver flame, quiet tension.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నువ్వే వాళ్ళని కాపాడావా? ఇంతవరకూ ఎందుకు మాట్లాడలేదు?",
+                "start_frame": 1141,
+                "end_frame": 1290,
+                "start_timecode": "00:38.033",
+                "end_timecode": "00:43.000",
+                "estimated_seconds": 4.97
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Alcove",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth, cub chirp.",
+        "shots": [
+          {
+            "id": "E051_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 2024,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:07.467",
+            "duration_frames": 524,
+            "duration_seconds": 17.467,
+            "action": "Ila sets the mirror face down, offers clean cloth, asks if he needs healer. Krishna explains he cannot identify the complete power yet.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, cub chirp.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ శక్తి ఏంటో నాకు కూడా పూర్తిగా తెలియదు. బయటపడితే ప్రమాదం అంటున్నారు.",
+                "start_frame": 1585,
+                "end_frame": 1793,
+                "start_timecode": "00:52.833",
+                "end_timecode": "00:59.767",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E051_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 2024,
+            "end_frame": 2579,
+            "start_timecode": "01:07.467",
+            "end_timecode": "01:25.967",
+            "duration_frames": 555,
+            "duration_seconds": 18.5,
+            "action": "Krishna tries to lower his hand. The wounded lines pulse and Ila realizes who saved the academy.",
+            "camera": "MS wounded hands and caring reaction.",
+            "audio": "Cloth, cub chirp.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "బావిలోని విషాన్ని తొలగించింది నువ్వేనా?",
+                "start_frame": 2111,
+                "end_frame": 2213,
+                "start_timecode": "01:10.367",
+                "end_timecode": "01:13.767",
+                "estimated_seconds": 3.4
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వాళ్ల ప్రాణాలు పోతుంటే చూస్తూ ఉండలేకపోయాను.",
+                "start_frame": 2227,
+                "end_frame": 2345,
+                "start_timecode": "01:14.233",
+                "end_timecode": "01:18.167",
+                "estimated_seconds": 3.93
+              }
+            ]
+          },
+          {
+            "id": "E051_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2579,
+            "end_frame": 3000,
+            "start_timecode": "01:25.967",
+            "end_timecode": "01:40.000",
+            "duration_frames": 421,
+            "duration_seconds": 14.033,
+            "action": "She passes cloth, sees black seal. They agree no public announcement; Chinni turns toward door.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, cub chirp.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "రహస్యం కాపాడతాను. కానీ నీ స్నేహితుడితో మాట్లాడాలి.",
+                "start_frame": 2655,
+                "end_frame": 2793,
+                "start_timecode": "01:28.500",
+                "end_timecode": "01:33.100",
+                "estimated_seconds": 4.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Doorway",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Heartbeat, flame dies, cut.",
+        "shots": [
+          {
+            "id": "E051_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3383,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:52.767",
+            "duration_frames": 383,
+            "duration_seconds": 12.767,
+            "action": "Shiva stands at doorway, sees last flare and hears the request; Krishna turns slowly, speechless.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, flame dies, cut.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా దగ్గర దాచిన నిజం ఇదేనా?",
+                "start_frame": 3075,
+                "end_frame": 3182,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:46.067",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E051_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3383,
+            "end_frame": 4085,
+            "start_timecode": "01:52.767",
+            "end_timecode": "02:16.167",
+            "duration_frames": 702,
+            "duration_seconds": 23.4,
+            "action": "Ila turns toward a footstep. Shiva stands there, staring at Krishna's flame. Krishna's fingers close slowly.",
+            "camera": "Shot/reverse on stunned Shiva, Krishna and Ila.",
+            "audio": "Heartbeat, flame dies, cut.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా... ఇది ఎప్పటి నుంచి?",
+                "start_frame": 3466,
+                "end_frame": 3567,
+                "start_timecode": "01:55.533",
+                "end_timecode": "01:58.900",
+                "estimated_seconds": 3.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "శివా...",
+                "start_frame": 3581,
+                "end_frame": 3638,
+                "start_timecode": "01:59.367",
+                "end_timecode": "02:01.267",
+                "estimated_seconds": 1.9
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అద్దం అతని శక్తిని చూపించింది. శివ కళ్లలో మాత్రం అతని అబద్ధాలే కనిపించాయి.",
+                "start_frame": 3652,
+                "end_frame": 3860,
+                "start_timecode": "02:01.733",
+                "end_timecode": "02:08.667",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E051_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4085,
+            "end_frame": 4500,
+            "start_timecode": "02:16.167",
+            "end_timecode": "02:30.000",
+            "duration_frames": 415,
+            "duration_seconds": 13.833,
+            "action": "Ila quietly moves aside. Krishna closes flame and stands, leaving nothing to shield his expression.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Heartbeat, flame dies, cut.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మామా... నీకు అన్నీ చెప్పాల్సిన సమయం వచ్చింది.",
+                "start_frame": 4160,
+                "end_frame": 4299,
+                "start_timecode": "02:18.667",
+                "end_timecode": "02:23.300",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

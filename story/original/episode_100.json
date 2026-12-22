@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 100,
+    "title": "Karthik's Stand",
+    "title_te": "కార్తీక్ కాపలా",
+    "arc": 10,
+    "arc_title": "The Brahmā Choice",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078. Vishakha defects after rescuing her sister in episode 085; former antagonist is now an ally, not automatically forgiven. Tata is gravely wounded in episode 088; if present, keep his movement limited and assisted.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Fortress inner gate · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Stone strain, heroic pulse.",
+        "shots": [
+          {
+            "id": "E100_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 520,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:17.333",
+            "duration_frames": 520,
+            "duration_seconds": 17.333,
+            "action": "Gate mechanism repeats royal demand, Karthik remembers leaving ring on throne. He refuses to lie or command by inherited title.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone strain, heroic pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇక్కడ నా మాటకి ముద్ర లేదేమో. కానీ వాళ్లని పంపడానికి నా చేతులు ఉన్నాయి.",
+                "start_frame": 79,
+                "end_frame": 307,
+                "start_timecode": "00:02.633",
+                "end_timecode": "00:10.233",
+                "estimated_seconds": 7.6
+              }
+            ],
+            "onscreen_title": {
+              "text": "100 · కార్తీక్ కాపలా",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E100_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 520,
+            "end_frame": 1092,
+            "start_timecode": "00:17.333",
+            "end_timecode": "00:36.400",
+            "duration_frames": 572,
+            "duration_seconds": 19.067,
+            "action": "A royal-emblem mechanism demands a signet. Karthik's ring is still behind at Suryavarta. He refuses to claim false privilege.",
+            "camera": "Wide gate weight, low feet bracing fantasy strength.",
+            "audio": "Stone strain, heroic pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కాపలా స్వరం",
+                "text_te": "రాజముద్ర చూపించు!",
+                "start_frame": 605,
+                "end_frame": 659,
+                "start_timecode": "00:20.167",
+                "end_timecode": "00:21.967",
+                "estimated_seconds": 1.8
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నా దగ్గర ముద్ర లేదు. కానీ నా వాళ్లకి దారి ఇవ్వాలి.",
+                "start_frame": 673,
+                "end_frame": 862,
+                "start_timecode": "00:22.433",
+                "end_timecode": "00:28.733",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E100_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1092,
+            "end_frame": 1500,
+            "start_timecode": "00:36.400",
+            "end_timecode": "00:50.000",
+            "duration_frames": 408,
+            "duration_seconds": 13.6,
+            "action": "Karthik finds protective hold point in magical door and keeps it open with strength as allies pass, not a real-world method.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone strain, heroic pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "కార్తీక్, అవసరమైతే నేనూ ఇక్కడే ఉంటా.",
+                "start_frame": 1172,
+                "end_frame": 1284,
+                "start_timecode": "00:39.067",
+                "end_timecode": "00:42.800",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Gate",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Gate groan, drums.",
+        "shots": [
+          {
+            "id": "E100_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1969,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.633",
+            "duration_frames": 469,
+            "duration_seconds": 15.633,
+            "action": "Gate held; Krishna helps Ila and Vishakha through, looks back at prince straining. Karthik gestures him forward.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gate groan, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఈసారి నా సవాలు ఓడించడానికి కాదు. నీకు ముందుకు దారి ఇవ్వడానికి.",
+                "start_frame": 1576,
+                "end_frame": 1765,
+                "start_timecode": "00:52.533",
+                "end_timecode": "00:58.833",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E100_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1969,
+            "end_frame": 2599,
+            "start_timecode": "01:05.633",
+            "end_timecode": "01:26.633",
+            "duration_frames": 630,
+            "duration_seconds": 21.0,
+            "action": "He wedges the gate open with his strength and weapon as the others pass. Shiva starts to stay behind, but Karthik gestures for him to follow Krishna.",
+            "camera": "MS sweat and pained smile, tracking group crossing.",
+            "audio": "Gate groan, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇద్దరం నిలబడదాం యువరాజా!",
+                "start_frame": 2062,
+                "end_frame": 2142,
+                "start_timecode": "01:08.733",
+                "end_timecode": "01:11.400",
+                "estimated_seconds": 2.67
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇక యువరాజా అనకు. కార్తీక్ చాలు. నువ్వు కృష్ణ దగ్గరికి వెళ్లు.",
+                "start_frame": 2156,
+                "end_frame": 2349,
+                "start_timecode": "01:11.867",
+                "end_timecode": "01:18.300",
+                "estimated_seconds": 6.43
+              }
+            ]
+          },
+          {
+            "id": "E100_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2599,
+            "end_frame": 3000,
+            "start_timecode": "01:26.633",
+            "end_timecode": "01:40.000",
+            "duration_frames": 401,
+            "duration_seconds": 13.367,
+            "action": "Shiva wants to replace him, but Karthik says other guards on route can support his return. Shiva salutes him as equal.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Gate groan, drums.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నీ మాట మనం నిలబెడతాం కార్తీక్.",
+                "start_frame": 2678,
+                "end_frame": 2785,
+                "start_timecode": "01:29.267",
+                "end_timecode": "01:32.833",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Gate ledge",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Footstep support, triumphant accent.",
+        "shots": [
+          {
+            "id": "E100_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3457,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.233",
+            "duration_frames": 457,
+            "duration_seconds": 15.233,
+            "action": "Gate ledge Karthik uses stance, calls allied rear group via agreed signal, remembers once mocking Krishna's weak hands.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footstep support, triumphant accent.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఒకప్పుడు చేతి బలాన్ని మాత్రమే చూశాను. ఇప్పుడు ఎవరి చేతిని పట్టుకుంటామో అర్థమైంది.",
+                "start_frame": 3063,
+                "end_frame": 3287,
+                "start_timecode": "01:42.100",
+                "end_timecode": "01:49.567",
+                "estimated_seconds": 7.47
+              }
+            ]
+          },
+          {
+            "id": "E100_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3457,
+            "end_frame": 4114,
+            "start_timecode": "01:55.233",
+            "end_timecode": "02:17.133",
+            "duration_frames": 657,
+            "duration_seconds": 21.9,
+            "action": "Karthik holds the heavy barrier alone, giving the group a route forward while awaiting reinforcement. A former title mattered less than his action.",
+            "camera": "CU bare ring finger gripping staff, wide doorway he shelters.",
+            "audio": "Footstep support, triumphant accent.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఒకప్పుడు నిన్ను నా ముందు నిలబడమన్నాను కృష్ణా. ఇప్పుడు నీ వెనక దారి నేనే కాపాడుతున్నాను.",
+                "start_frame": 3528,
+                "end_frame": 3775,
+                "start_timecode": "01:57.600",
+                "end_timecode": "02:05.833",
+                "estimated_seconds": 8.23
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "బంగారు ఉంగరం లేని కార్తీక్ నిజమైన నాయకుడయ్యాడు.",
+                "start_frame": 3789,
+                "end_frame": 3923,
+                "start_timecode": "02:06.300",
+                "end_timecode": "02:10.767",
+                "estimated_seconds": 4.47
+              }
+            ]
+          },
+          {
+            "id": "E100_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4114,
+            "end_frame": 4500,
+            "start_timecode": "02:17.133",
+            "end_timecode": "02:30.000",
+            "duration_frames": 386,
+            "duration_seconds": 12.867,
+            "action": "As rear allies arrive to relieve him, he maintains passage until final friend clear. Cut toward Ila's uncertain corridor.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footstep support, triumphant accent.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "రాజముద్ర లేకపోయినా రాజధర్మం అతని చేతుల్లో నిలిచింది.",
+                "start_frame": 4178,
+                "end_frame": 4328,
+                "start_timecode": "02:19.267",
+                "end_timecode": "02:24.267",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

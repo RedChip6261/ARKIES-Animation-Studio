@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 77,
+    "title": "The Kings Refuse",
+    "title_te": "ఐదు పీఠాలు",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Akashanagari council hall · day",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Hall echo, royal murmurs.",
+        "shots": [
+          {
+            "id": "E077_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 447,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.900",
+            "duration_frames": 447,
+            "duration_seconds": 14.9,
+            "action": "Akashanagari hall aerial reveal floating pillars and cloud bridge; group enters council with evidence fragment and testimony.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hall echo, royal murmurs.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మేము ఊహతో రాలేదు. బతికి బయటపడ్డ మనుషుల మాటలతో వచ్చాం.",
+                "start_frame": 75,
+                "end_frame": 245,
+                "start_timecode": "00:02.500",
+                "end_timecode": "00:08.167",
+                "estimated_seconds": 5.67
+              }
+            ],
+            "onscreen_title": {
+              "text": "077 · ఐదు పీఠాలు",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E077_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 447,
+            "end_frame": 1081,
+            "start_timecode": "00:14.900",
+            "end_timecode": "00:36.033",
+            "duration_frames": 634,
+            "duration_seconds": 21.133,
+            "action": "Five kingdom delegates occupy ornate seats. Ila and Karthik present the Shunya mark and a damaged conch fragment recovered on the road.",
+            "camera": "Wide five seats, OTS evidence presented.",
+            "audio": "Hall echo, royal murmurs.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "పల్లవపాడు నాశనమైంది. కాలనేమి తిరిగి వచ్చాడు.",
+                "start_frame": 534,
+                "end_frame": 667,
+                "start_timecode": "00:17.800",
+                "end_timecode": "00:22.233",
+                "estimated_seconds": 4.43
+              },
+              {
+                "speaker_te": "ప్రతినిధి",
+                "text_te": "ఒక చిన్న ఊరి కథతో ఐదు రాజ్యాల్ని యుద్ధంలోకి దింపలేం.",
+                "start_frame": 681,
+                "end_frame": 847,
+                "start_timecode": "00:22.700",
+                "end_timecode": "00:28.233",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E077_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1081,
+            "end_frame": 1500,
+            "start_timecode": "00:36.033",
+            "end_timecode": "00:50.000",
+            "duration_frames": 419,
+            "duration_seconds": 13.967,
+            "action": "One delegate examines conch but hears no sound and dismisses it. Krishna watches without interruption.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Hall echo, royal murmurs.",
+            "dialogue": [
+              {
+                "speaker_te": "ప్రతినిధి",
+                "text_te": "శంఖం మోగడం లేదు. ఇది సాక్ష్యం ఎలా అవుతుంది?",
+                "start_frame": 1154,
+                "end_frame": 1304,
+                "start_timecode": "00:38.467",
+                "end_timecode": "00:43.467",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Council center",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Seal clacks, low tension.",
+        "shots": [
+          {
+            "id": "E077_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1958,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.267",
+            "duration_frames": 458,
+            "duration_seconds": 15.267,
+            "action": "Karthik asks delegates to listen to refugees, Ila demonstrates empty-circle mark and ordinary physical residue; no one wants conflict.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Seal clacks, low tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నిశ్శబ్దమే దాని లక్షణం. దాన్ని లేకపోవడంగా భావించకండి.",
+                "start_frame": 1582,
+                "end_frame": 1736,
+                "start_timecode": "00:52.733",
+                "end_timecode": "00:57.867",
+                "estimated_seconds": 5.13
+              }
+            ]
+          },
+          {
+            "id": "E077_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1958,
+            "end_frame": 2553,
+            "start_timecode": "01:05.267",
+            "end_timecode": "01:25.100",
+            "duration_frames": 595,
+            "duration_seconds": 19.833,
+            "action": "The conch fragment emits no sound. The delegates mistake that silence for an inactive relic. Karthik asks them to inspect surviving refugees.",
+            "camera": "Shot/reverse around council seats.",
+            "audio": "Seal clacks, low tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నిశ్శబ్దమే అతని ఆయుధం. అది లేనట్టుగా అనుకోకండి.",
+                "start_frame": 2051,
+                "end_frame": 2194,
+                "start_timecode": "01:08.367",
+                "end_timecode": "01:13.133",
+                "estimated_seconds": 4.77
+              },
+              {
+                "speaker_te": "ప్రతినిధి",
+                "text_te": "యువరాజా, ఆధారం ఇంకా కావాలి.",
+                "start_frame": 2208,
+                "end_frame": 2300,
+                "start_timecode": "01:13.600",
+                "end_timecode": "01:16.667",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E077_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2553,
+            "end_frame": 3000,
+            "start_timecode": "01:25.100",
+            "end_timecode": "01:40.000",
+            "duration_frames": 447,
+            "duration_seconds": 14.9,
+            "action": "They vote to delay immediate alliance pending evidence. Krishna asks whether one kingdom will investigate directly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Seal clacks, low tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ప్రమాదం వస్తున్నప్పుడు ఎదురు చూడటం కూడా నిర్ణయమే కదా?",
+                "start_frame": 2632,
+                "end_frame": 2787,
+                "start_timecode": "01:27.733",
+                "end_timecode": "01:32.900",
+                "estimated_seconds": 5.17
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "City terrace",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Wind, purposeful theme.",
+        "shots": [
+          {
+            "id": "E077_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3444,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:54.800",
+            "duration_frames": 444,
+            "duration_seconds": 14.8,
+            "action": "City terrace group frustrated; Krishna opens map and points to each home region. Shiva suggests going to councils personally.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, purposeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఒక్క సభలో మాట వినకపోతే ఒక్కో రాజ్యానికి వెళ్లి చూపిద్దాం.",
+                "start_frame": 3075,
+                "end_frame": 3241,
+                "start_timecode": "01:42.500",
+                "end_timecode": "01:48.033",
+                "estimated_seconds": 5.53
+              }
+            ]
+          },
+          {
+            "id": "E077_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3444,
+            "end_frame": 4132,
+            "start_timecode": "01:54.800",
+            "end_timecode": "02:17.733",
+            "duration_frames": 688,
+            "duration_seconds": 22.933,
+            "action": "The party leaves the hall frustrated. Krishna proposes visiting each kingdom to seek tangible support, not just plead.",
+            "camera": "Wide city and compass map, CU Karthik.",
+            "audio": "Wind, purposeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వాళ్లు మన మాట నమ్మకపోతే వాళ్లకి నిజం చూపిద్దాం.",
+                "start_frame": 3525,
+                "end_frame": 3671,
+                "start_timecode": "01:57.500",
+                "end_timecode": "02:02.367",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ముందుగా నీ రాజ్యానికి వెళ్దాం కార్తీక్.",
+                "start_frame": 3685,
+                "end_frame": 3792,
+                "start_timecode": "02:02.833",
+                "end_timecode": "02:06.400",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "ఐదు పీఠాలు ఇంకా విడిపోయే ఉన్నాయి.",
+                "start_frame": 3806,
+                "end_frame": 3913,
+                "start_timecode": "02:06.867",
+                "end_timecode": "02:10.433",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E077_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4132,
+            "end_frame": 4500,
+            "start_timecode": "02:17.733",
+            "end_timecode": "02:30.000",
+            "duration_frames": 368,
+            "duration_seconds": 12.267,
+            "action": "Karthik volunteers to confront father; puts hand over signet and looks toward capital road.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wind, purposeful theme.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నా నాన్న దగ్గర నుంచి మొదలుపెడదాం.",
+                "start_frame": 4202,
+                "end_frame": 4309,
+                "start_timecode": "02:20.067",
+                "end_timecode": "02:23.633",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

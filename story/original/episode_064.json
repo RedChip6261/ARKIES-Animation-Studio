@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 64,
+    "title": "The Seal Cracks",
+    "title_te": "తెగిన ముడి",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village square · continuous",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Thread snap, gold pulse.",
+        "shots": [
+          {
+            "id": "E064_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 466,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.533",
+            "duration_frames": 466,
+            "duration_seconds": 15.533,
+            "action": "Square Krishna tries putting cloth over thread to contain supernatural glow; Lakshmi steps toward him, signals urgently.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread snap, gold pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "దారం తెగకూడదు కృష్ణా! అది నీ కవచం!",
+                "start_frame": 90,
+                "end_frame": 221,
+                "start_timecode": "00:03.000",
+                "end_timecode": "00:07.367",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "064 · తెగిన ముడి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E064_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 466,
+            "end_frame": 1064,
+            "start_timecode": "00:15.533",
+            "end_timecode": "00:35.467",
+            "duration_frames": 598,
+            "duration_seconds": 19.933,
+            "action": "The golden flame climbs from Krishna's palm toward the black thread. Lakshmi sees the knot smoke and reaches for him.",
+            "camera": "ECU black fibers glow, slow-motion ash.",
+            "audio": "Thread snap, gold pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఆ ముడిని కాపాడు కృష్ణా!",
+                "start_frame": 571,
+                "end_frame": 659,
+                "start_timecode": "00:19.033",
+                "end_timecode": "00:21.967",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా చేతి నుంచి మంట ఆగట్లేదు!",
+                "start_frame": 673,
+                "end_frame": 780,
+                "start_timecode": "00:22.433",
+                "end_timecode": "00:26.000",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E064_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1064,
+            "end_frame": 1500,
+            "start_timecode": "00:35.467",
+            "end_timecode": "00:50.000",
+            "duration_frames": 436,
+            "duration_seconds": 14.533,
+            "action": "He opens fingers, turns away from villagers so flame doesn't spread. Thread finally snaps in miniature burst, exposing aura.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Thread snap, gold pulse.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అమ్మమ్మా! ఇది ఆగట్లేదు!",
+                "start_frame": 1160,
+                "end_frame": 1239,
+                "start_timecode": "00:38.667",
+                "end_timecode": "00:41.300",
+                "estimated_seconds": 2.63
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Sphere edge",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Void vibration, tense strings.",
+        "shots": [
+          {
+            "id": "E064_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1934,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.467",
+            "duration_frames": 434,
+            "duration_seconds": 14.467,
+            "action": "Kalanemi stiffens as pulse reaches his field, raises a hand and calls Devadatta's name. Krishna stares, disbelieving.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void vibration, tense strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "దేవదత్త దాచిన రవ్వ... చివరకు దొరికింది.",
+                "start_frame": 1583,
+                "end_frame": 1708,
+                "start_timecode": "00:52.767",
+                "end_timecode": "00:56.933",
+                "estimated_seconds": 4.17
+              }
+            ]
+          },
+          {
+            "id": "E064_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1934,
+            "end_frame": 2555,
+            "start_timecode": "01:04.467",
+            "end_timecode": "01:25.167",
+            "duration_frames": 621,
+            "duration_seconds": 20.7,
+            "action": "The thread breaks and turns to ash. Kalanemi's head snaps toward Krishna as a new pulse crosses the square.",
+            "camera": "Reverse shots Emperor and Krishna, macro bare wrist.",
+            "audio": "Void vibration, tense strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "కృష్ణా... దేవదత్త కుమారుడా. నిన్నే వెతుకుతున్నాను.",
+                "start_frame": 2028,
+                "end_frame": 2173,
+                "start_timecode": "01:07.600",
+                "end_timecode": "01:12.433",
+                "estimated_seconds": 4.83
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా నాన్న పేరు నీకెలా తెలుసు?!",
+                "start_frame": 2187,
+                "end_frame": 2299,
+                "start_timecode": "01:12.900",
+                "end_timecode": "01:16.633",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E064_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2555,
+            "end_frame": 3000,
+            "start_timecode": "01:25.167",
+            "end_timecode": "01:40.000",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "Krishna demands answer, steps toward boundary; Shiva stops him, reminding villagers still flee.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void vibration, tense strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాన్న ఎక్కడున్నాడు? నీకు ఆయన గురించి ఏం తెలుసు?!",
+                "start_frame": 2633,
+                "end_frame": 2788,
+                "start_timecode": "01:27.767",
+                "end_timecode": "01:32.933",
+                "estimated_seconds": 5.17
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Village steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Alarm, cloth, grief rising.",
+        "shots": [
+          {
+            "id": "E064_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3475,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.833",
+            "duration_frames": 475,
+            "duration_seconds": 15.833,
+            "action": "Lakshmi takes diya from momentarily stunned Krishna and places it back securely, pushes them toward lane with evacuation group.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Alarm, cloth, grief rising.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "నన్ను విను బిడ్డా. ఇప్పుడు గెలుపు కాదు, బతకడం ముఖ్యం.",
+                "start_frame": 3081,
+                "end_frame": 3255,
+                "start_timecode": "01:42.700",
+                "end_timecode": "01:48.500",
+                "estimated_seconds": 5.8
+              }
+            ]
+          },
+          {
+            "id": "E064_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3475,
+            "end_frame": 4049,
+            "start_timecode": "01:55.833",
+            "end_timecode": "02:14.967",
+            "duration_frames": 574,
+            "duration_seconds": 19.133,
+            "action": "Lakshmi puts the diya in Krishna's hands and points him toward the exit. Shiva grabs his shoulder as darkness closes in.",
+            "camera": "Two-shot Krishna resisting; wide dark circle expanding.",
+            "audio": "Alarm, cloth, grief rising.",
+            "dialogue": [
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ఇప్పుడే ప్రశ్నలు వద్దు. దీపం తీసుకుని వెళ్లు!",
+                "start_frame": 3566,
+                "end_frame": 3697,
+                "start_timecode": "01:58.867",
+                "end_timecode": "02:03.233",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను వదిలి వెళ్లను అమ్మమ్మా!",
+                "start_frame": 3711,
+                "end_frame": 3802,
+                "start_timecode": "02:03.700",
+                "end_timecode": "02:06.733",
+                "estimated_seconds": 3.03
+              }
+            ]
+          },
+          {
+            "id": "E064_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4049,
+            "end_frame": 4500,
+            "start_timecode": "02:14.967",
+            "end_timecode": "02:30.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Shiva grasps his friend's arm, asks Lakshmi to follow, but she looks toward last hidden children instead.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Alarm, cloth, grief rising.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "అమ్మమ్మా, మనతో రావాలి!",
+                "start_frame": 4128,
+                "end_frame": 4202,
+                "start_timecode": "02:17.600",
+                "end_timecode": "02:20.067",
+                "estimated_seconds": 2.47
+              },
+              {
+                "speaker_te": "అమ్మమ్మ",
+                "text_te": "ముందు పిల్లల్ని దాటించండి.",
+                "start_frame": 4216,
+                "end_frame": 4286,
+                "start_timecode": "02:20.533",
+                "end_timecode": "02:22.867",
+                "estimated_seconds": 2.33
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

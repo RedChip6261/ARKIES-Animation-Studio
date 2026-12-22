@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 47,
+    "title": "Poison in the Well",
+    "title_te": "బావిలో విషం",
+    "arc": 5,
+    "arc_title": "The Hidden Flame",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Academy well · dawn",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, anxious voices.",
+        "shots": [
+          {
+            "id": "E047_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 457,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.233",
+            "duration_frames": 457,
+            "duration_seconds": 15.233,
+            "action": "Dawn Krishna discovers magical corruption in leaf and water, not real toxin details. He sets sample aside to show healer.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, anxious voices.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ రంగు మామూలు కాదు. ఎవ్వరూ తాగకూడదు.",
+                "start_frame": 88,
+                "end_frame": 219,
+                "start_timecode": "00:02.933",
+                "end_timecode": "00:07.300",
+                "estimated_seconds": 4.37
+              }
+            ],
+            "onscreen_title": {
+              "text": "047 · బావిలో విషం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E047_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 457,
+            "end_frame": 1048,
+            "start_timecode": "00:15.233",
+            "end_timecode": "00:34.933",
+            "duration_frames": 591,
+            "duration_seconds": 19.7,
+            "action": "Krishna discovers leaves turning black in the well water, while Ila sees a dark reflection in a filled cup. Nearby servants are distributing drinks.",
+            "camera": "ECU darkening leaf, pan to line of cups.",
+            "audio": "Water, anxious voices.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ నీళ్లు ఇవ్వొద్దు! ఏదో కలిసింది.",
+                "start_frame": 559,
+                "end_frame": 671,
+                "start_timecode": "00:18.633",
+                "end_timecode": "00:22.367",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "గంట కొట్టి అందరినీ పిలవనా?",
+                "start_frame": 685,
+                "end_frame": 773,
+                "start_timecode": "00:22.833",
+                "end_timecode": "00:25.767",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E047_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1048,
+            "end_frame": 1500,
+            "start_timecode": "00:34.933",
+            "end_timecode": "00:50.000",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "Ila warns nearest students while Krishna carries message to Dronavarma. He sees one student unsteady.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, anxious voices.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "గిన్నెలు కింద పెట్టండి. వైద్యుడు వచ్చే వరకు ఆగండి!",
+                "start_frame": 1130,
+                "end_frame": 1280,
+                "start_timecode": "00:37.667",
+                "end_timecode": "00:42.667",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Water line",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Bell, controlled urgency, low strings.",
+        "shots": [
+          {
+            "id": "E047_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1987,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:06.233",
+            "duration_frames": 487,
+            "duration_seconds": 16.233,
+            "action": "WS healer and Acharya arrive; students supported to benches. Shiva fetches blankets and assists safely.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell, controlled urgency, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "వైద్యుడు",
+                "text_te": "అందరినీ సురక్షితంగా ఇక్కడికి తీసుకురండి. ఎవరి నాడి స్పందన తగ్గిందో చూస్తాను.",
+                "start_frame": 1574,
+                "end_frame": 1787,
+                "start_timecode": "00:52.467",
+                "end_timecode": "00:59.567",
+                "estimated_seconds": 7.1
+              }
+            ]
+          },
+          {
+            "id": "E047_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1987,
+            "end_frame": 2568,
+            "start_timecode": "01:06.233",
+            "end_timecode": "01:25.600",
+            "duration_frames": 581,
+            "duration_seconds": 19.367,
+            "action": "Krishna asks Ila to halt distribution first. They collect the unsafe pots and call for Dronavarma and the healer. Several students have already collapsed.",
+            "camera": "MS Krishna points toward contaminated cups, officials close well.",
+            "audio": "Bell, controlled urgency, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ముందుగా కుండలు ఆపు. ఇప్పటికే వాళ్లు తాగారు!",
+                "start_frame": 2077,
+                "end_frame": 2208,
+                "start_timecode": "01:09.233",
+                "end_timecode": "01:13.600",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "ద్రోణవర్మ",
+                "text_te": "వైద్యుణ్ని పిలవండి. బావిని మూసేయండి!",
+                "start_frame": 2222,
+                "end_frame": 2323,
+                "start_timecode": "01:14.067",
+                "end_timecode": "01:17.433",
+                "estimated_seconds": 3.37
+              }
+            ]
+          },
+          {
+            "id": "E047_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2568,
+            "end_frame": 3000,
+            "start_timecode": "01:25.600",
+            "end_timecode": "01:40.000",
+            "duration_frames": 432,
+            "duration_seconds": 14.4,
+            "action": "Krishna notices fictional dark residue and wonders if his flame can neutralize it. He won't act in front of crowd.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell, controlled urgency, low strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాత చెప్పిన మంట... ఈ శూన్యాన్ని తాకగలదేమో.",
+                "start_frame": 2647,
+                "end_frame": 2786,
+                "start_timecode": "01:28.233",
+                "end_timecode": "01:32.867",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Infirmary entrance",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Muffled infirmary, heartbeat.",
+        "shots": [
+          {
+            "id": "E047_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3473,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.767",
+            "duration_frames": 473,
+            "duration_seconds": 15.767,
+            "action": "Infirmary entrance, Shiva helps frightened student and sees Krishna's concern. Krishna asks healer to let him bring water to screened area.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Muffled infirmary, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, నువ్వు కూడా జాగ్రత్తగా ఉండు.",
+                "start_frame": 3070,
+                "end_frame": 3182,
+                "start_timecode": "01:42.333",
+                "end_timecode": "01:46.067",
+                "estimated_seconds": 3.73
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు చేయగల పని ఒకటుంది.",
+                "start_frame": 3196,
+                "end_frame": 3284,
+                "start_timecode": "01:46.533",
+                "end_timecode": "01:49.467",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E047_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3473,
+            "end_frame": 4054,
+            "start_timecode": "01:55.767",
+            "end_timecode": "02:15.133",
+            "duration_frames": 581,
+            "duration_seconds": 19.367,
+            "action": "Shiva helps carry a stricken student; he takes Krishna's shoulder briefly before going inside. Krishna watches dark spiritual residue pulse in the bowls.",
+            "camera": "OTS healing team busy, CU hidden palm glows.",
+            "audio": "Muffled infirmary, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మామా, ఎవరో మన పీఠాన్ని లక్ష్యంగా చేసుకున్నారు.",
+                "start_frame": 3550,
+                "end_frame": 3683,
+                "start_timecode": "01:58.333",
+                "end_timecode": "02:02.767",
+                "estimated_seconds": 4.43
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వీళ్లను కాపాడాలి. నా రహస్యం కన్నా ప్రాణాలు ముఖ్యం.",
+                "start_frame": 3697,
+                "end_frame": 3847,
+                "start_timecode": "02:03.233",
+                "end_timecode": "02:08.233",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E047_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4054,
+            "end_frame": 4500,
+            "start_timecode": "02:15.133",
+            "end_timecode": "02:30.000",
+            "duration_frames": 446,
+            "duration_seconds": 14.867,
+            "action": "He picks up safe replacement bowls under healer's direction, walks behind screen, Chinni alerts him to approaching footsteps.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Muffled infirmary, heartbeat.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అతని రహస్యం ఓడిపోతుందా, ప్రాణాలు నిలుస్తాయా? ఇప్పుడు నిర్ణయం అతనిదే.",
+                "start_frame": 4122,
+                "end_frame": 4318,
+                "start_timecode": "02:17.400",
+                "end_timecode": "02:23.933",
+                "estimated_seconds": 6.53
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

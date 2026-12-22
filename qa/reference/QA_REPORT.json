@@ -1,0 +1,122 @@
+{
+  "release": "Sunforge 1.0.0",
+  "source_sha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
+  "reference_sha256": "cfa2cb8172432027963758142bd6f3be412d27aba733ae7595c0c6a4d6147b81",
+  "new_render_sha256": "cfa2cb8172432027963758142bd6f3be412d27aba733ae7595c0c6a4d6147b81",
+  "mp4_byte_identical": true,
+  "decode_xerror": "passed",
+  "decoded_frame_count": 604,
+  "frames_matching_reference": 604,
+  "unique_decoded_frames": 604,
+  "adjacent_duplicates": 0,
+  "reproduction_byte_checks": {
+    "Krishna_360.html": true,
+    "qa/geometry.json": true,
+    "qa/poses.csv": true,
+    "qa/Krishna_Model_Check.jpg": true,
+    "data/preview.mp3": true,
+    "data/play.m4a": true,
+    "GLB_frame_001": true
+  },
+  "geometry": {
+    "frames": 604,
+    "bodyVertices": 45915,
+    "bones": 47,
+    "adjacentPlantedFootPairs": 615,
+    "extrema": {
+      "left": {
+        "value": 89.82978601777529,
+        "at": 533
+      },
+      "right": {
+        "value": 80.62128238082575,
+        "at": 185
+      },
+      "top": {
+        "value": 111.89643877605441,
+        "at": 228
+      },
+      "bottom": {
+        "value": 199.41011984592663,
+        "at": 603
+      },
+      "floor:minimum": {
+        "value": -0.10466129332780838,
+        "at": 75
+      },
+      "left:kneePole": {
+        "value": 23.747157530789874,
+        "at": 8
+      },
+      "right:kneePole": {
+        "value": 17.431107884074542,
+        "at": 83
+      },
+      "thigh:peakError": {
+        "value": 5.684341886080802e-14,
+        "at": 6
+      },
+      "shin:peakError": {
+        "value": 8.526512829121202e-14,
+        "at": 27
+      },
+      "arm:peakError": {
+        "value": 4.263256414560601e-14,
+        "at": 10
+      },
+      "forearm:peakError": {
+        "value": 5.684341886080802e-14,
+        "at": 262
+      },
+      "stanceXZDrift": {
+        "value": 0.00016987716819283916,
+        "at": 369
+      },
+      "headToFist": {
+        "value": 72.57174647817142,
+        "at": 492
+      },
+      "handToThigh": {
+        "value": 47.765753743694916,
+        "at": 153
+      }
+    }
+  },
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "48/1",
+        "duration": "12.583333",
+        "nb_frames": "604",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "12.583000",
+        "nb_frames": "591"
+      }
+    ],
+    "format": {
+      "duration": "12.583333",
+      "size": "24727078"
+    }
+  },
+  "blenderReload": "45915 vertices, max sample error in metres 0.0 camera: Director",
+  "viewer": [
+    "clock at 88",
+    "active ['Walk', 'Orbit']",
+    "webgl WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  ],
+  "os": "Debian 13; Chromium 138 ANGLE SwiftShader; Node 24.24; Blender 4.3.2"
+}

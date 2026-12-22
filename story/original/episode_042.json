@@ -1,0 +1,325 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 42,
+    "title": "The Dropped Duel",
+    "title_te": "జారిన దండ",
+    "arc": 4,
+    "arc_title": "The Academy Of Gurus",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Practice ring · afternoon",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Wood strikes, crowd, rising percussion.",
+        "shots": [
+          {
+            "id": "E042_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 484,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:16.133",
+            "duration_frames": 484,
+            "duration_seconds": 16.133,
+            "action": "Wide duel ring; Karthik initiates quick light strike, Krishna pivots almost perfectly then deliberately lags next block.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wood strikes, crowd, rising percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నీ కాళ్లకి దారి తెలుసు! చేతులు ఎందుకు ఆగుతున్నాయి?",
+                "start_frame": 90,
+                "end_frame": 240,
+                "start_timecode": "00:03.000",
+                "end_timecode": "00:08.000",
+                "estimated_seconds": 5.0
+              }
+            ],
+            "onscreen_title": {
+              "text": "042 · జారిన దండ",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E042_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 484,
+            "end_frame": 1082,
+            "start_timecode": "00:16.133",
+            "end_timecode": "00:36.067",
+            "duration_frames": 598,
+            "duration_seconds": 19.933,
+            "action": "Karthik attacks with a swift series of strikes. Krishna reads every movement but deliberately performs late, imperfect blocks.",
+            "camera": "Side pan strikes, inserts foot placement and grip.",
+            "audio": "Wood strikes, crowd, rising percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "తప్పించుకోగలవు. ఎందుకు చేయట్లేదు?",
+                "start_frame": 586,
+                "end_frame": 687,
+                "start_timecode": "00:19.533",
+                "end_timecode": "00:22.900",
+                "estimated_seconds": 3.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను మీతో సమానం కాదు యువరాజా.",
+                "start_frame": 701,
+                "end_frame": 808,
+                "start_timecode": "00:23.367",
+                "end_timecode": "00:26.933",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E042_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1082,
+            "end_frame": 1500,
+            "start_timecode": "00:36.067",
+            "end_timecode": "00:50.000",
+            "duration_frames": 418,
+            "duration_seconds": 13.933,
+            "action": "Krishna avoids without attacking, reduces visible speed. Karthik grows frustrated and asks him to swing honestly.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Wood strikes, crowd, rising percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేనింతకన్నా చేయలేను యువరాజా.",
+                "start_frame": 1172,
+                "end_frame": 1258,
+                "start_timecode": "00:39.067",
+                "end_timecode": "00:41.933",
+                "estimated_seconds": 2.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Ring",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Staff clatter, gong, silence.",
+        "shots": [
+          {
+            "id": "E042_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1952,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:05.067",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "OTS Karthik shifts to open flank, Krishna reads it; his fingers release staff instead of taking opening.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Staff clatter, gong, silence.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఇదిగో నీ అవకాశం!",
+                "start_frame": 1603,
+                "end_frame": 1672,
+                "start_timecode": "00:53.433",
+                "end_timecode": "00:55.733",
+                "estimated_seconds": 2.3
+              }
+            ]
+          },
+          {
+            "id": "E042_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1952,
+            "end_frame": 2538,
+            "start_timecode": "01:05.067",
+            "end_timecode": "01:24.600",
+            "duration_frames": 586,
+            "duration_seconds": 19.533,
+            "action": "A clear escape opens. Krishna intentionally drops his staff and falls to one knee. Dronavarma stops the duel.",
+            "camera": "ECU staff falls; gong stop on knee.",
+            "audio": "Staff clatter, gong, silence.",
+            "dialogue": [
+              {
+                "speaker_te": "ద్రోణవర్మ",
+                "text_te": "చాలు. పోటీ ముగిసింది.",
+                "start_frame": 2063,
+                "end_frame": 2136,
+                "start_timecode": "01:08.767",
+                "end_timecode": "01:11.200",
+                "estimated_seconds": 2.43
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "ఈ ఓటమిని నేను నమ్మను.",
+                "start_frame": 2150,
+                "end_frame": 2238,
+                "start_timecode": "01:11.667",
+                "end_timecode": "01:14.600",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E042_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2538,
+            "end_frame": 3000,
+            "start_timecode": "01:24.600",
+            "end_timecode": "01:40.000",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "He accepts loss without injury, Karthik steps back, stunned. Acharya ends match before further action.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Staff clatter, gong, silence.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నన్ను గెలిపించావు. కానీ ఎందుకో చెప్పలేదు.",
+                "start_frame": 2632,
+                "end_frame": 2744,
+                "start_timecode": "01:27.733",
+                "end_timecode": "01:31.467",
+                "estimated_seconds": 3.73
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Ring steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps, delicate sorrow motif.",
+        "shots": [
+          {
+            "id": "E042_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3339,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:51.300",
+            "duration_frames": 339,
+            "duration_seconds": 11.3,
+            "action": "Shiva retrieves the staff from dust and studies its handle; Krishna approaches with apologetic hand, Shiva steps back.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, delicate sorrow motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నువ్వు కోపంగా ఉన్నావని తెలుసు.",
+                "start_frame": 3068,
+                "end_frame": 3156,
+                "start_timecode": "01:42.267",
+                "end_timecode": "01:45.200",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E042_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3339,
+            "end_frame": 4041,
+            "start_timecode": "01:51.300",
+            "end_timecode": "02:14.700",
+            "duration_frames": 702,
+            "duration_seconds": 23.4,
+            "action": "Shiva saw Krishna release his grip. He retrieves the staff but does not offer his hand immediately.",
+            "camera": "Two-shot distance, no melodramatic movement.",
+            "audio": "Footsteps, delicate sorrow motif.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు ఓడిపోయినందుకు బాధపడట్లేదు. నువ్వే ఓటమిని ఎంచుకున్నావు కాబట్టి బాధగా ఉంది.",
+                "start_frame": 3411,
+                "end_frame": 3635,
+                "start_timecode": "01:53.700",
+                "end_timecode": "02:01.167",
+                "estimated_seconds": 7.47
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను చెప్పలేని కారణం ఉంది.",
+                "start_frame": 3649,
+                "end_frame": 3737,
+                "start_timecode": "02:01.633",
+                "end_timecode": "02:04.567",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నన్ను నమ్మలేనంత పెద్ద కారణమా?",
+                "start_frame": 3751,
+                "end_frame": 3847,
+                "start_timecode": "02:05.033",
+                "end_timecode": "02:08.233",
+                "estimated_seconds": 3.2
+              }
+            ]
+          },
+          {
+            "id": "E042_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4041,
+            "end_frame": 4500,
+            "start_timecode": "02:14.700",
+            "end_timecode": "02:30.000",
+            "duration_frames": 459,
+            "duration_seconds": 15.3,
+            "action": "Shiva places staff back on rack, says he wanted honesty not victory. Krishna fails to explain; Shiva walks away.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, delicate sorrow motif.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఓటమి గురించి కాదు మామా. నువ్వు నీకు నువ్వే అబద్ధం చెప్పడం గురించి.",
+                "start_frame": 4109,
+                "end_frame": 4317,
+                "start_timecode": "02:16.967",
+                "end_timecode": "02:23.900",
+                "estimated_seconds": 6.93
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 17,
+    "title": "The Cracked Bell",
+    "title_te": "చీలిన గంట",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Temple courtyard · dusk",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Cracked bronze note, brief sound drop, leaf landing.",
+        "shots": [
+          {
+            "id": "E017_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 550,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:18.333",
+            "duration_frames": 550,
+            "duration_seconds": 18.333,
+            "action": "Temple courtyard: Tata picks a dry leaf and raises the bell. Krishna attempts to lift his own hand with unnecessary haste; Tata signals him to wait.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cracked bronze note, brief sound drop, leaf landing.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "మోతని కాదు క్షణాన్ని చూడాలి నాయనా.",
+                "start_frame": 92,
+                "end_frame": 199,
+                "start_timecode": "00:03.067",
+                "end_timecode": "00:06.633",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒక్క ఆకు పడటంలో ఏముంది?",
+                "start_frame": 213,
+                "end_frame": 301,
+                "start_timecode": "00:07.100",
+                "end_timecode": "00:10.033",
+                "estimated_seconds": 2.93
+              }
+            ],
+            "onscreen_title": {
+              "text": "017 · చీలిన గంట",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E017_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 550,
+            "end_frame": 1040,
+            "start_timecode": "00:18.333",
+            "end_timecode": "00:34.667",
+            "duration_frames": 490,
+            "duration_seconds": 16.333,
+            "action": "Tata holds a falling banyan leaf above Krishna's palm and lifts the cracked bell. Chinni watches the leaf.",
+            "camera": "Macro leaf release; slow-motion perception only in the supernatural field.",
+            "audio": "Cracked bronze note, brief sound drop, leaf landing.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఆకు కిందపడేలోపు విను.",
+                "start_frame": 641,
+                "end_frame": 710,
+                "start_timecode": "00:21.367",
+                "end_timecode": "00:23.667",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఒక్క గంటతో ఏమవుతుంది?",
+                "start_frame": 724,
+                "end_frame": 794,
+                "start_timecode": "00:24.133",
+                "end_timecode": "00:26.467",
+                "estimated_seconds": 2.33
+              }
+            ]
+          },
+          {
+            "id": "E017_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1040,
+            "end_frame": 1500,
+            "start_timecode": "00:34.667",
+            "end_timecode": "00:50.000",
+            "duration_frames": 460,
+            "duration_seconds": 15.333,
+            "action": "After time resumes, Krishna catches the leaf in his palm and looks from the leaf to the still-swinging bell.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cracked bronze note, brief sound drop, leaf landing.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా కళ్ల ముందే క్షణం ఆగింది! నేనూ చేయగలనా?",
+                "start_frame": 1124,
+                "end_frame": 1274,
+                "start_timecode": "00:37.467",
+                "end_timecode": "00:42.467",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Courtyard",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Bell rests, breathing, quiet strings.",
+        "shots": [
+          {
+            "id": "E017_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1899,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.300",
+            "duration_frames": 399,
+            "duration_seconds": 13.3,
+            "action": "CU Tata's knuckles strain; Krishna notices face pale before Tata tries to conceal it. Chinni noses the old man's foot.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell rests, breathing, quiet strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తాతా, మీకు నొప్పిగా ఉందా? ముందుగా కూర్చోండి.",
+                "start_frame": 1571,
+                "end_frame": 1706,
+                "start_timecode": "00:52.367",
+                "end_timecode": "00:56.867",
+                "estimated_seconds": 4.5
+              }
+            ]
+          },
+          {
+            "id": "E017_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1899,
+            "end_frame": 2456,
+            "start_timecode": "01:03.300",
+            "end_timecode": "01:21.867",
+            "duration_frames": 557,
+            "duration_seconds": 18.567,
+            "action": "At the note, drifting dust and the leaf hang for one heartbeat. Only Tata's trembling fingers and Krishna's eyes move normally. Then the leaf drops.",
+            "camera": "MS Krishna supports arm without grabbing bell; insert tremor.",
+            "audio": "Bell rests, breathing, quiet strings.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "కాలమే ఆగిందా తాతా?",
+                "start_frame": 1980,
+                "end_frame": 2049,
+                "start_timecode": "01:06.000",
+                "end_timecode": "01:08.300",
+                "estimated_seconds": 2.3
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "కాదు. ఒక్క క్షణాన్ని మనం పొడిగించాం. దీన్ని ప్రతిసారి చేయలేం.",
+                "start_frame": 2063,
+                "end_frame": 2237,
+                "start_timecode": "01:08.767",
+                "end_timecode": "01:14.567",
+                "estimated_seconds": 5.8
+              }
+            ]
+          },
+          {
+            "id": "E017_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2456,
+            "end_frame": 3000,
+            "start_timecode": "01:21.867",
+            "end_timecode": "01:40.000",
+            "duration_frames": 544,
+            "duration_seconds": 18.133,
+            "action": "Tata sits, sets bell flat on stone and takes a small drink from Krishna. He admits it comes at a personal cost.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Bell rests, breathing, quiet strings.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "గంట మాయ కాదు. అది నా శక్తిని ఖర్చు చేస్తుంది.",
+                "start_frame": 2529,
+                "end_frame": 2699,
+                "start_timecode": "01:24.300",
+                "end_timecode": "01:29.967",
+                "estimated_seconds": 5.67
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇక అవసరం లేకుండా మోగించవద్దు.",
+                "start_frame": 2713,
+                "end_frame": 2804,
+                "start_timecode": "01:30.433",
+                "end_timecode": "01:33.467",
+                "estimated_seconds": 3.03
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Altar",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Water, bronze scrape, solemn bell motif.",
+        "shots": [
+          {
+            "id": "E017_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3392,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.067",
+            "duration_frames": 392,
+            "duration_seconds": 13.067,
+            "action": "Low side dolly altar; Tata asks Krishna when he would use a single heartbeat, Krishna thinks of someone falling.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, bronze scrape, solemn bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "నీకొక్క క్షణం అదనంగా ఉంటే ఏం చేస్తావు?",
+                "start_frame": 3072,
+                "end_frame": 3199,
+                "start_timecode": "01:42.400",
+                "end_timecode": "01:46.633",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E017_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3392,
+            "end_frame": 3995,
+            "start_timecode": "01:53.067",
+            "end_timecode": "02:13.167",
+            "duration_frames": 603,
+            "duration_seconds": 20.1,
+            "action": "Tata grips his aching wrist. Krishna brings water, noticing the old man's effort.",
+            "camera": "Two-shot with bell foreground, pause for thought.",
+            "audio": "Water, bronze scrape, solemn bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇది మళ్లీ చూపించకండి. మీ చెయ్యి వణుకుతోంది.",
+                "start_frame": 3465,
+                "end_frame": 3596,
+                "start_timecode": "01:55.500",
+                "end_timecode": "01:59.867",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "బాగా చూశావు. గెలిచే క్షణం కన్నా దాన్ని ఎవరికోసం వాడతావో ముఖ్యం.",
+                "start_frame": 3610,
+                "end_frame": 3799,
+                "start_timecode": "02:00.333",
+                "end_timecode": "02:06.633",
+                "estimated_seconds": 6.3
+              }
+            ]
+          },
+          {
+            "id": "E017_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 3995,
+            "end_frame": 4500,
+            "start_timecode": "02:13.167",
+            "end_timecode": "02:30.000",
+            "duration_frames": 505,
+            "duration_seconds": 16.833,
+            "action": "Krishna steadies the bell for Tata instead of taking it. A faint crack line catches the lamplight, foreshadowing its final use.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Water, bronze scrape, solemn bell motif.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా వాళ్లకి దారి ఇస్తాను తాతా. వాళ్లని కాపాడతాను.",
+                "start_frame": 4068,
+                "end_frame": 4218,
+                "start_timecode": "02:15.600",
+                "end_timecode": "02:20.600",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఆ మాట గుర్తుపెట్టుకో.",
+                "start_frame": 4232,
+                "end_frame": 4301,
+                "start_timecode": "02:21.067",
+                "end_timecode": "02:23.367",
+                "estimated_seconds": 2.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

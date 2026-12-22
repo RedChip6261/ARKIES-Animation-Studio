@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 84,
+    "title": "Raid on Śūnya Durg",
+    "title_te": "శూన్య దుర్గం",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Shunya Durg outer approach · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Silence, footsteps.",
+        "shots": [
+          {
+            "id": "E084_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 462,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.400",
+            "duration_frames": 462,
+            "duration_seconds": 15.4,
+            "action": "Night fortress approach, Ila and Karthik see damaged magical conch chamber on allied sketch, agree focus on recovery and prisoners, no needless fight.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silence, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "శంఖాన్ని తీసుకుని బయటికి రావాలి. ప్రమాదం పెరిగితే వెనక్కి వెళ్దాం.",
+                "start_frame": 77,
+                "end_frame": 253,
+                "start_timecode": "00:02.567",
+                "end_timecode": "00:08.433",
+                "estimated_seconds": 5.87
+              }
+            ],
+            "onscreen_title": {
+              "text": "084 · శూన్య దుర్గం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E084_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 462,
+            "end_frame": 1091,
+            "start_timecode": "00:15.400",
+            "end_timecode": "00:36.367",
+            "duration_frames": 629,
+            "duration_seconds": 20.967,
+            "action": "Ila and Karthik lead a small allied mission to recover the Silent Conch before it can silence an entire city. The fortress walls reflect no moonlight.",
+            "camera": "Wide fortress wall and dark sky, close anxious faces.",
+            "audio": "Silence, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "మన పని శంఖాన్ని బయటికి తీసుకురావడం. అవసరం లేని పోరాటం వద్దు.",
+                "start_frame": 548,
+                "end_frame": 737,
+                "start_timecode": "00:18.267",
+                "end_timecode": "00:24.567",
+                "estimated_seconds": 6.3
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "నా అద్దం లోపల దారిని చూపించట్లేదు.",
+                "start_frame": 751,
+                "end_frame": 858,
+                "start_timecode": "00:25.033",
+                "end_timecode": "00:28.600",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E084_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1091,
+            "end_frame": 1500,
+            "start_timecode": "00:36.367",
+            "end_timecode": "00:50.000",
+            "duration_frames": 409,
+            "duration_seconds": 13.633,
+            "action": "Ila tests mirror; inside field shows nothing. They proceed cautiously, staying together along fantasy corridor.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Silence, footsteps.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "అద్దం మౌనంగా ఉంది. కళ్లూ చెవులే మనకు తోడు.",
+                "start_frame": 1161,
+                "end_frame": 1311,
+                "start_timecode": "00:38.700",
+                "end_timecode": "00:43.700",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Fortress corridor",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Metal echo, ominous hum.",
+        "shots": [
+          {
+            "id": "E084_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 2015,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:07.167",
+            "duration_frames": 515,
+            "duration_seconds": 17.167,
+            "action": "Inside hallway conch chamber already open. Karthik raises hand to pause, Ila hears prison voice, follows carefully.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Metal echo, ominous hum.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆ తలుపు ముందే తెరిచి ఉంది. ఎవరో సహాయం కావాలని పిలుస్తున్నట్టు ఉంది.",
+                "start_frame": 1583,
+                "end_frame": 1791,
+                "start_timecode": "00:52.767",
+                "end_timecode": "00:59.700",
+                "estimated_seconds": 6.93
+              }
+            ]
+          },
+          {
+            "id": "E084_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 2015,
+            "end_frame": 2567,
+            "start_timecode": "01:07.167",
+            "end_timecode": "01:25.567",
+            "duration_frames": 552,
+            "duration_seconds": 18.4,
+            "action": "They find the conch chamber's lock already open. A trail of green cloth leads toward the prison wing.",
+            "camera": "OTS chamber empty lock, long lens prison passage.",
+            "audio": "Metal echo, ominous hum.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "మనకన్నా ముందు ఎవరో వచ్చారు.",
+                "start_frame": 2108,
+                "end_frame": 2196,
+                "start_timecode": "01:10.267",
+                "end_timecode": "01:13.200",
+                "estimated_seconds": 2.93
+              },
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "శంఖం దగ్గర నుంచి జాగ్రత్తగా వెళ్దాం.",
+                "start_frame": 2210,
+                "end_frame": 2317,
+                "start_timecode": "01:13.667",
+                "end_timecode": "01:17.233",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E084_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2567,
+            "end_frame": 3000,
+            "start_timecode": "01:25.567",
+            "end_timecode": "01:40.000",
+            "duration_frames": 433,
+            "duration_seconds": 14.433,
+            "action": "Karthik checks conch platform and stays where Ila can signal him, refuses to separate beyond sight.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Metal echo, ominous hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కార్తీక్",
+                "text_te": "నువ్వు చూడు. నేను ఇక్కడ దారి చూసుకుంటాను.",
+                "start_frame": 2649,
+                "end_frame": 2780,
+                "start_timecode": "01:28.300",
+                "end_timecode": "01:32.667",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Prison wall",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Faint cough, tension sting.",
+        "shots": [
+          {
+            "id": "E084_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3482,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:56.067",
+            "duration_frames": 482,
+            "duration_seconds": 16.067,
+            "action": "Prison wall, Vishakha calls sister with desperate voice; Ila recognizes general, Karthik waits to avoid harming innocent prisoner.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Faint cough, tension sting.",
+            "dialogue": [
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆమె శత్రువే. కానీ ఆమె పిలుస్తున్నది తన చెల్లినే కావచ్చు.",
+                "start_frame": 3084,
+                "end_frame": 3254,
+                "start_timecode": "01:42.800",
+                "end_timecode": "01:48.467",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E084_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3482,
+            "end_frame": 4091,
+            "start_timecode": "01:56.067",
+            "end_timecode": "02:16.367",
+            "duration_frames": 609,
+            "duration_seconds": 20.3,
+            "action": "Ila hears Vishakha call for her sister. Karthik signals that he will cover their retreat while Ila observes without attacking.",
+            "camera": "CU Ila lowering mirror, reveal silhouettes through bars.",
+            "audio": "Faint cough, tension sting.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "చెల్లీ! నా మాట వినిపిస్తోందా?",
+                "start_frame": 3578,
+                "end_frame": 3670,
+                "start_timecode": "01:59.267",
+                "end_timecode": "02:02.333",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "ఇల",
+                "text_te": "ఆగు కార్తీక్. ఆమె ఎవరో బయటికి తీసుకురావాలనుకుంటోంది.",
+                "start_frame": 3684,
+                "end_frame": 3833,
+                "start_timecode": "02:02.800",
+                "end_timecode": "02:07.767",
+                "estimated_seconds": 4.97
+              }
+            ]
+          },
+          {
+            "id": "E084_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4091,
+            "end_frame": 4500,
+            "start_timecode": "02:16.367",
+            "end_timecode": "02:30.000",
+            "duration_frames": 409,
+            "duration_seconds": 13.633,
+            "action": "They wait long enough to hear sister answer, then Ila chooses approach with open hand. Cut to Vishakha turning.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Faint cough, tension sting.",
+            "dialogue": [
+              {
+                "speaker_te": "విశాఖ",
+                "text_te": "ఎవరు అక్కడ? బయటికి రండి!",
+                "start_frame": 4177,
+                "end_frame": 4269,
+                "start_timecode": "02:19.233",
+                "end_timecode": "02:22.300",
+                "estimated_seconds": 3.07
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

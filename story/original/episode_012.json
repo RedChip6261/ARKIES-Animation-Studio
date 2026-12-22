@@ -1,0 +1,361 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 12,
+    "title": "Breath Count",
+    "title_te": "శ్వాసల లెక్క",
+    "arc": 2,
+    "arc_title": "The Night Temple",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Temple floor · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Pebbles tap, cub sneeze, temple night.",
+        "shots": [
+          {
+            "id": "E012_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 540,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:18.000",
+            "duration_frames": 540,
+            "duration_seconds": 18.0,
+            "action": "Top-down circles traced in ash; Tata gives Krishna small pebbles as symbolic counters. Krishna repeatedly looks at the unlit lamp.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pebbles tap, cub sneeze, temple night.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు రవ్వని పెద్ద మంటగా చేయడం నేర్పండి తాతా.",
+                "start_frame": 63,
+                "end_frame": 209,
+                "start_timecode": "00:02.100",
+                "end_timecode": "00:06.967",
+                "estimated_seconds": 4.87
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ముందు లెక్క తప్పకుండా మనసు నిలబెట్టుకోవడం నేర్చుకో.",
+                "start_frame": 223,
+                "end_frame": 368,
+                "start_timecode": "00:07.433",
+                "end_timecode": "00:12.267",
+                "estimated_seconds": 4.83
+              }
+            ],
+            "onscreen_title": {
+              "text": "012 · శ్వాసల లెక్క",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E012_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 540,
+            "end_frame": 1151,
+            "start_timecode": "00:18.000",
+            "end_timecode": "00:38.367",
+            "duration_frames": 611,
+            "duration_seconds": 20.367,
+            "action": "Tata draws circles in ash and asks Krishna to count the breaths in a fictional cultivation exercise. Krishna loses count when Chinni sneezes.",
+            "camera": "MS quiet lesson; cut to shifting moonlight and Chinni's sneeze.",
+            "audio": "Pebbles tap, cub sneeze, temple night.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "లెక్క తప్పితే మొదటి నుంచీ మొదలుపెట్టు.",
+                "start_frame": 609,
+                "end_frame": 716,
+                "start_timecode": "00:20.300",
+                "end_timecode": "00:23.867",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇన్ని సార్లా? నాకు బలం ఎప్పుడు వస్తుంది?",
+                "start_frame": 730,
+                "end_frame": 861,
+                "start_timecode": "00:24.333",
+                "end_timecode": "00:28.700",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "తొందరే నీ మొదటి శత్రువు.",
+                "start_frame": 875,
+                "end_frame": 963,
+                "start_timecode": "00:29.167",
+                "end_timecode": "00:32.100",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E012_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1151,
+            "end_frame": 1500,
+            "start_timecode": "00:38.367",
+            "end_timecode": "00:50.000",
+            "duration_frames": 349,
+            "duration_seconds": 11.633,
+            "action": "Krishna loses his place, pauses, then returns to the first pebble; instead of complaining he sets it down carefully.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Pebbles tap, cub sneeze, temple night.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మళ్లీ మొదలా? సరే. ఈసారి తొందరపడను.",
+                "start_frame": 1214,
+                "end_frame": 1330,
+                "start_timecode": "00:40.467",
+                "end_timecode": "00:44.333",
+                "estimated_seconds": 3.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Moonlit altar",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Rooster, soft fictional energy hum.",
+        "shots": [
+          {
+            "id": "E012_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1945,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.833",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "Dissolve changing lamps and moon position showing fictional training over time; Krishna's shoulders loosen, Tata observes without ringing.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rooster, soft fictional energy hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "రాత్రి గడిచింది. కృష్ణకి పోటీ పక్కనపడి తన శ్వాసే పాఠమైంది.",
+                "start_frame": 1574,
+                "end_frame": 1744,
+                "start_timecode": "00:52.467",
+                "end_timecode": "00:58.133",
+                "estimated_seconds": 5.67
+              }
+            ]
+          },
+          {
+            "id": "E012_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1945,
+            "end_frame": 2471,
+            "start_timecode": "01:04.833",
+            "end_timecode": "01:22.367",
+            "duration_frames": 526,
+            "duration_seconds": 17.533,
+            "action": "Hours pass. Krishna hears the dawn rooster and reaches the final count without moving his hand toward the diya.",
+            "camera": "Clockless time-lapse cut to face and dawn beyond arch.",
+            "audio": "Rooster, soft fictional energy hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "తొమ్మిది వందల తొంభై తొమ్మిది... వెయ్యి.",
+                "start_frame": 2027,
+                "end_frame": 2147,
+                "start_timecode": "01:07.567",
+                "end_timecode": "01:11.567",
+                "estimated_seconds": 4.0
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఈసారి గంట అవసరం రాలేదు.",
+                "start_frame": 2161,
+                "end_frame": 2249,
+                "start_timecode": "01:12.033",
+                "end_timecode": "01:14.967",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E012_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2471,
+            "end_frame": 3000,
+            "start_timecode": "01:22.367",
+            "end_timecode": "01:40.000",
+            "duration_frames": 529,
+            "duration_seconds": 17.633,
+            "action": "At the final count the diya vibrates; Tata lets silence complete the lesson. Krishna notices a warmth but doesn't chase it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Rooster, soft fictional energy hum.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేను కదలకపోయినా వేడి కదులుతోంది తాతా.",
+                "start_frame": 2548,
+                "end_frame": 2655,
+                "start_timecode": "01:24.933",
+                "end_timecode": "01:28.500",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "గమనించడం నేర్చుకున్నావు. అదే మొదటి గెలుపు.",
+                "start_frame": 2669,
+                "end_frame": 2791,
+                "start_timecode": "01:28.967",
+                "end_timecode": "01:33.033",
+                "estimated_seconds": 4.07
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Temple steps",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Morning birds, fabric rustle, faint rising tone.",
+        "shots": [
+          {
+            "id": "E012_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3514,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:57.133",
+            "duration_frames": 514,
+            "duration_seconds": 17.133,
+            "action": "WS temple steps; Tata hands Krishna water, points toward morning sky, Krishna gets up stiffly and stretches.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Morning birds, fabric rustle, faint rising tone.",
+            "dialogue": [
+              {
+                "speaker_te": "తాత",
+                "text_te": "ఇప్పుడు ఇంటికి వెళ్లి విశ్రాంతి తీసుకో. సాధన నీ జీవితాన్ని పాడుచేయకూడదు.",
+                "start_frame": 3059,
+                "end_frame": 3251,
+                "start_timecode": "01:41.967",
+                "end_timecode": "01:48.367",
+                "estimated_seconds": 6.4
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మీ మాట వింటాను తాతా.",
+                "start_frame": 3265,
+                "end_frame": 3353,
+                "start_timecode": "01:48.833",
+                "end_timecode": "01:51.767",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E012_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3514,
+            "end_frame": 4018,
+            "start_timecode": "01:57.133",
+            "end_timecode": "02:13.933",
+            "duration_frames": 504,
+            "duration_seconds": 16.8,
+            "action": "A tiny warmth spreads along Krishna's forearm. Tata warns him not to mistake endurance for mastery.",
+            "camera": "MS forearm under sleeve, then Chinni walking beside him.",
+            "audio": "Morning birds, fabric rustle, faint rising tone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నా చేతిలో మంట కదులుతోంది తాతా.",
+                "start_frame": 3577,
+                "end_frame": 3684,
+                "start_timecode": "01:59.233",
+                "end_timecode": "02:02.800",
+                "estimated_seconds": 3.57
+              },
+              {
+                "speaker_te": "తాత",
+                "text_te": "నాడి తలుపు దగ్గరికి వచ్చావు. ఇంకా తలుపు తెరుచుకోలేదు.",
+                "start_frame": 3698,
+                "end_frame": 3848,
+                "start_timecode": "02:03.267",
+                "end_timecode": "02:08.267",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E012_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4018,
+            "end_frame": 4500,
+            "start_timecode": "02:13.933",
+            "end_timecode": "02:30.000",
+            "duration_frames": 482,
+            "duration_seconds": 16.067,
+            "action": "Krishna tests his palm in the cool air; the line fades. He hides it beneath cloth as a distant village bell calls the morning.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Morning birds, fabric rustle, faint rising tone.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఈ రాత్రి తర్వాత నా శరీరం మారుతోందా?",
+                "start_frame": 4081,
+                "end_frame": 4208,
+                "start_timecode": "02:16.033",
+                "end_timecode": "02:20.267",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "మొదటి నాడి తలుపు కొద్దిగా తెరుచుకుంది.",
+                "start_frame": 4222,
+                "end_frame": 4329,
+                "start_timecode": "02:20.733",
+                "end_timecode": "02:24.300",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

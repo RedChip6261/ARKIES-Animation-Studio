@@ -1,0 +1,352 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 28,
+    "title": "The Dirty Match",
+    "title_te": "గంట తర్వాత",
+    "arc": 3,
+    "arc_title": "The Village Trials",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Right arm remains protected in sling during recovery; use uninjured left arm for lifting. Do not reset the injury between scenes. Ancient clay diya is still unlit; distinguish it from ordinary oil lamps and Krishna’s palm flame.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Sparring ring · day",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Staff taps, gong, sudden sinister drum.",
+        "shots": [
+          {
+            "id": "E028_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 542,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:18.067",
+            "duration_frames": 542,
+            "duration_seconds": 18.067,
+            "action": "WS practice ring; referee displays rules and staffs, Krishna salutes opponent, who shows contempt. Shiva makes an encouraging sign.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Staff taps, gong, sudden sinister drum.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "గంట మోగితే చేతులు ఆపాలి. ఇదే నియమం.",
+                "start_frame": 87,
+                "end_frame": 218,
+                "start_timecode": "00:02.900",
+                "end_timecode": "00:07.267",
+                "estimated_seconds": 4.37
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నాకు అర్థమైంది గురువుగారూ.",
+                "start_frame": 232,
+                "end_frame": 307,
+                "start_timecode": "00:07.733",
+                "end_timecode": "00:10.233",
+                "estimated_seconds": 2.5
+              }
+            ],
+            "onscreen_title": {
+              "text": "028 · గంట తర్వాత",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E028_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 542,
+            "end_frame": 1102,
+            "start_timecode": "00:18.067",
+            "end_timecode": "00:36.733",
+            "duration_frames": 560,
+            "duration_seconds": 18.667,
+            "action": "Krishna faces a rough contestant using a wooden training staff. He blocks gently and holds back his speed. The gong signals the match's end.",
+            "camera": "Tracking exchanges; CU Krishna deliberately soft blocks.",
+            "audio": "Staff taps, gong, sudden sinister drum.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "పోటీ ముగిసింది! దండలు దించండి.",
+                "start_frame": 644,
+                "end_frame": 736,
+                "start_timecode": "00:21.467",
+                "end_timecode": "00:24.533",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఓటమిని ఒప్పుకుంటున్నాను.",
+                "start_frame": 750,
+                "end_frame": 825,
+                "start_timecode": "00:25.000",
+                "end_timecode": "00:27.500",
+                "estimated_seconds": 2.5
+              }
+            ]
+          },
+          {
+            "id": "E028_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1102,
+            "end_frame": 1500,
+            "start_timecode": "00:36.733",
+            "end_timecode": "00:50.000",
+            "duration_frames": 398,
+            "duration_seconds": 13.267,
+            "action": "After gong, Krishna withdraws weapon from stance. Opponent sneers and steps forward when referee looks away.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Staff taps, gong, sudden sinister drum.",
+            "dialogue": [
+              {
+                "speaker_te": "పోటీదారుడు",
+                "text_te": "ఓటమి ఒప్పుకుంటే సరిపోతుందా?",
+                "start_frame": 1188,
+                "end_frame": 1268,
+                "start_timecode": "00:39.600",
+                "end_timecode": "00:42.267",
+                "estimated_seconds": 2.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Ring",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Crowd gasp, bell, restrained tension.",
+        "shots": [
+          {
+            "id": "E028_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1841,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:01.367",
+            "duration_frames": 341,
+            "duration_seconds": 11.367,
+            "action": "CU opponent strikes illegally; keep injury non-graphic. Krishna bends knees and protects his right arm. Shiva drops bow bag and runs.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd gasp, bell, restrained tension.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఆపు! పోటీ అయిపోయింది కదా!",
+                "start_frame": 1567,
+                "end_frame": 1659,
+                "start_timecode": "00:52.233",
+                "end_timecode": "00:55.300",
+                "estimated_seconds": 3.07
+              }
+            ]
+          },
+          {
+            "id": "E028_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1841,
+            "end_frame": 2513,
+            "start_timecode": "01:01.367",
+            "end_timecode": "01:23.767",
+            "duration_frames": 672,
+            "duration_seconds": 22.4,
+            "action": "The opponent strikes after the gong; Krishna's right arm buckles. Shiva rushes forward, furious, but Krishna catches his scarf with the uninjured hand.",
+            "camera": "Side action with referee stepping in; CU injured arm supported.",
+            "audio": "Crowd gasp, bell, restrained tension.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "గంట తర్వాత కొడతావా? ఆగు!",
+                "start_frame": 1915,
+                "end_frame": 2007,
+                "start_timecode": "01:03.833",
+                "end_timecode": "01:06.900",
+                "estimated_seconds": 3.07
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "వద్దు మామా. నా వల్ల నీ పోటీ పోకూడదు.",
+                "start_frame": 2021,
+                "end_frame": 2171,
+                "start_timecode": "01:07.367",
+                "end_timecode": "01:12.367",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "గురువు",
+                "text_te": "అతన్ని వెంటనే వైద్యుడి దగ్గరికి తీసుకెళ్లండి!",
+                "start_frame": 2185,
+                "end_frame": 2314,
+                "start_timecode": "01:12.833",
+                "end_timecode": "01:17.133",
+                "estimated_seconds": 4.3
+              }
+            ]
+          },
+          {
+            "id": "E028_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2513,
+            "end_frame": 3000,
+            "start_timecode": "01:23.767",
+            "end_timecode": "01:40.000",
+            "duration_frames": 487,
+            "duration_seconds": 16.233,
+            "action": "Krishna stops Shiva from retaliating; referee escorts offender out, officials fetch help. Krishna tries to hide wince.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Crowd gasp, bell, restrained tension.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీ పోటీని కూడా పోగొట్ట వద్దు మామా.",
+                "start_frame": 2578,
+                "end_frame": 2705,
+                "start_timecode": "01:25.933",
+                "end_timecode": "01:30.167",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "నువ్వు నొప్పిని కూడా ఎందుకు దాస్తున్నావు?",
+                "start_frame": 2719,
+                "end_frame": 2826,
+                "start_timecode": "01:30.633",
+                "end_timecode": "01:34.200",
+                "estimated_seconds": 3.57
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Ring exit",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Footsteps, crowd fade, plaintive veena.",
+        "shots": [
+          {
+            "id": "E028_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3401,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:53.367",
+            "duration_frames": 401,
+            "duration_seconds": 13.367,
+            "action": "MS Shiva guides Krishna toward shade; Chinni squeaks at dangling sleeve, referee checks student welfare.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, crowd fade, plaintive veena.",
+            "dialogue": [
+              {
+                "speaker_te": "గురువు",
+                "text_te": "వెంటనే కట్టుకట్టించండి. ఇక ఈరోజు పోటీ ఆడకు.",
+                "start_frame": 3073,
+                "end_frame": 3204,
+                "start_timecode": "01:42.433",
+                "end_timecode": "01:46.800",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E028_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3401,
+            "end_frame": 4049,
+            "start_timecode": "01:53.367",
+            "end_timecode": "02:14.967",
+            "duration_frames": 648,
+            "duration_seconds": 21.6,
+            "action": "Shiva helps Krishna off the platform while Karthik studies Krishna's deliberate restraint. Chinni follows the dangling arm anxiously.",
+            "camera": "Follow at safe distance; Karthik studies the ring from stands.",
+            "audio": "Footsteps, crowd fade, plaintive veena.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఎందుకు తప్పించుకోలేదు రా?",
+                "start_frame": 3484,
+                "end_frame": 3554,
+                "start_timecode": "01:56.133",
+                "end_timecode": "01:58.467",
+                "estimated_seconds": 2.33
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నేనూ తప్పు చేయకూడదని అనుకున్నా.",
+                "start_frame": 3568,
+                "end_frame": 3664,
+                "start_timecode": "01:58.933",
+                "end_timecode": "02:02.133",
+                "estimated_seconds": 3.2
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అతని రహస్యం ఈసారి అతని శరీరానికి ధర పెట్టింది.",
+                "start_frame": 3678,
+                "end_frame": 3824,
+                "start_timecode": "02:02.600",
+                "end_timecode": "02:07.467",
+                "estimated_seconds": 4.87
+              }
+            ]
+          },
+          {
+            "id": "E028_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4049,
+            "end_frame": 4500,
+            "start_timecode": "02:14.967",
+            "end_timecode": "02:30.000",
+            "duration_frames": 451,
+            "duration_seconds": 15.033,
+            "action": "Krishna looks back at staff, ashamed he let secrecy cause hurt. Shiva calls for Lakshmi, supporting uninjured side.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Footsteps, crowd fade, plaintive veena.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నిన్ను కాపాడాలని అనుకున్నా. ఇప్పుడు నువ్వే నన్ను మోస్తున్నావు.",
+                "start_frame": 4125,
+                "end_frame": 4295,
+                "start_timecode": "02:17.500",
+                "end_timecode": "02:23.167",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

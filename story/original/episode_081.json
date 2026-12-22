@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 81,
+    "title": "Prithvigiri",
+    "title_te": "పృథ్విగిరి",
+    "arc": 8,
+    "arc_title": "The War Of Five Kingdoms",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Black wrist seal is broken from episode 064 onward; no intact thread on Krishna. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity. Public reveal at episode 063: Krishna no longer pretends he has no power when saving others. Lakshmi is lost in episode 065; later appearances are memories or illusion only. Karthik’s royal signet was left with his father in episode 078.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Prithvigiri ancestral shrine · day",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Stone grit, earth tone.",
+        "shots": [
+          {
+            "id": "E081_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 445,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:14.833",
+            "duration_frames": 445,
+            "duration_seconds": 14.833,
+            "action": "Prithvigiri stone shrine, elder greets Shiva, asks to show mountain strength through ancestral stone. Shiva kneels to inspect base.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone grit, earth tone.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఇంత పెద్ద రాయి లేపడం ఒక్కటే పరీక్షనా తాతగారూ?",
+                "start_frame": 81,
+                "end_frame": 227,
+                "start_timecode": "00:02.700",
+                "end_timecode": "00:07.567",
+                "estimated_seconds": 4.87
+              }
+            ],
+            "onscreen_title": {
+              "text": "081 · పృథ్విగిరి",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E081_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 445,
+            "end_frame": 1048,
+            "start_timecode": "00:14.833",
+            "end_timecode": "00:34.933",
+            "duration_frames": 603,
+            "duration_seconds": 20.1,
+            "action": "Shiva is asked to lift an ancestral boulder. He notices a living root trapped under one side and stops his attempt.",
+            "camera": "Low angle huge stone, insert root trapped underneath.",
+            "audio": "Stone grit, earth tone.",
+            "dialogue": [
+              {
+                "speaker_te": "వృద్ధుడు",
+                "text_te": "పర్వత వంశానికి చెందినవాడివైతే ఈ రాయి లేపు.",
+                "start_frame": 535,
+                "end_frame": 662,
+                "start_timecode": "00:17.833",
+                "end_timecode": "00:22.067",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "శివ",
+                "text_te": "ముందు దీని కింద చిక్కుకున్న వేరుని విడిపించాలి.",
+                "start_frame": 676,
+                "end_frame": 803,
+                "start_timecode": "00:22.533",
+                "end_timecode": "00:26.767",
+                "estimated_seconds": 4.23
+              }
+            ]
+          },
+          {
+            "id": "E081_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1048,
+            "end_frame": 1500,
+            "start_timecode": "00:34.933",
+            "end_timecode": "00:50.000",
+            "duration_frames": 452,
+            "duration_seconds": 15.067,
+            "action": "He notices struggling root, halts attempt, asks Krishna to help brush soil. Elder watches patiently.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Stone grit, earth tone.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "దీన్ని లేపితే ఈ వేరు తెగిపోతుంది. ముందు దాన్ని విడిపిద్దాం.",
+                "start_frame": 1124,
+                "end_frame": 1294,
+                "start_timecode": "00:37.467",
+                "end_timecode": "00:43.133",
+                "estimated_seconds": 5.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Shrine floor",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Deep heartbeat, gentle chime.",
+        "shots": [
+          {
+            "id": "E081_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1894,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:03.133",
+            "duration_frames": 394,
+            "duration_seconds": 13.133,
+            "action": "Krishna clears soil gently; Shiva supports root and moves it free without shifting the massive stone. Palm pulses earthy gold.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Deep heartbeat, gentle chime.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "నీ చేతిలో ఏదో స్పందిస్తోంది మామా!",
+                "start_frame": 1577,
+                "end_frame": 1684,
+                "start_timecode": "00:52.567",
+                "end_timecode": "00:56.133",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E081_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1894,
+            "end_frame": 2571,
+            "start_timecode": "01:03.133",
+            "end_timecode": "01:25.700",
+            "duration_frames": 677,
+            "duration_seconds": 22.567,
+            "action": "Krishna helps clear soil gently. Shiva cradles the root without shifting the enormous stone; a rhythmic warmth pulses in his palm.",
+            "camera": "Macro pulse, ancient inscription lights in fantasy effect.",
+            "audio": "Deep heartbeat, gentle chime.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "రాయి కదలలేదు. నీ చేతిలో మాత్రం స్పందన ఉంది.",
+                "start_frame": 1980,
+                "end_frame": 2130,
+                "start_timecode": "01:06.000",
+                "end_timecode": "01:11.000",
+                "estimated_seconds": 5.0
+              },
+              {
+                "speaker_te": "వృద్ధుడు",
+                "text_te": "అదే పర్వత హృదయం. కొండని గెలిచేవాడికి కాదు, దాన్ని కాపాడేవాడికి వస్తుంది.",
+                "start_frame": 2144,
+                "end_frame": 2340,
+                "start_timecode": "01:11.467",
+                "end_timecode": "01:18.000",
+                "estimated_seconds": 6.53
+              }
+            ]
+          },
+          {
+            "id": "E081_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2571,
+            "end_frame": 3000,
+            "start_timecode": "01:25.700",
+            "end_timecode": "01:40.000",
+            "duration_frames": 429,
+            "duration_seconds": 14.3,
+            "action": "Elder explains Mountain Heart protects living things, not a mere lifting power; Shiva realizes meaning.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Deep heartbeat, gentle chime.",
+            "dialogue": [
+              {
+                "speaker_te": "వృద్ధుడు",
+                "text_te": "కొండను మోయగలవాడు కాదు, దానిపై జీవాన్ని కాపాడేవాడే వారసుడు.",
+                "start_frame": 2644,
+                "end_frame": 2804,
+                "start_timecode": "01:28.133",
+                "end_timecode": "01:33.467",
+                "estimated_seconds": 5.33
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Shrine terrace",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Earth hum, uplifting percussion.",
+        "shots": [
+          {
+            "id": "E081_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3460,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.333",
+            "duration_frames": 460,
+            "duration_seconds": 15.333,
+            "action": "Terrace Shiva practices a small shield to block falling gravel from path, then lets it dissolve. Krishna watches delighted.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Earth hum, uplifting percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నా బాణంలా ఇది దాడికి కాదు. నిలబెట్టడానికి పనికొస్తుంది.",
+                "start_frame": 3084,
+                "end_frame": 3234,
+                "start_timecode": "01:42.800",
+                "end_timecode": "01:47.800",
+                "estimated_seconds": 5.0
+              }
+            ]
+          },
+          {
+            "id": "E081_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3460,
+            "end_frame": 4062,
+            "start_timecode": "01:55.333",
+            "end_timecode": "02:15.400",
+            "duration_frames": 602,
+            "duration_seconds": 20.067,
+            "action": "Shiva senses surrounding stone, not as an object to command but as shelter. He promises to use his power for the villages.",
+            "camera": "WS shield, safe clearing, embrace.",
+            "audio": "Earth hum, uplifting percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఈ బలం నా కోసం మాత్రమే కాదు.",
+                "start_frame": 3556,
+                "end_frame": 3683,
+                "start_timecode": "01:58.533",
+                "end_timecode": "02:02.767",
+                "estimated_seconds": 4.23
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "అది మనందరికీ కవచం అవుతుంది మామా.",
+                "start_frame": 3697,
+                "end_frame": 3804,
+                "start_timecode": "02:03.233",
+                "end_timecode": "02:06.800",
+                "estimated_seconds": 3.57
+              }
+            ]
+          },
+          {
+            "id": "E081_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4062,
+            "end_frame": 4500,
+            "start_timecode": "02:15.400",
+            "end_timecode": "02:30.000",
+            "duration_frames": 438,
+            "duration_seconds": 14.6,
+            "action": "Elder sends ancestral token to alliance council, Shiva accepts responsibility. Return path toward Akashanagari.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Earth hum, uplifting percussion.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "మా ఊరిని కాపాడలేకపోయాం. ఇక మిగిలిన ఊర్లని కాపాడాలి.",
+                "start_frame": 4140,
+                "end_frame": 4290,
+                "start_timecode": "02:18.000",
+                "end_timecode": "02:23.000",
+                "estimated_seconds": 5.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}

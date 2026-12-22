@@ -1,0 +1,316 @@
+{
+  "format": {
+    "orientation": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "episode_duration_frames": 4500,
+    "episode_duration_seconds": 150,
+    "timecode": "MM:SS.mmm (frame boundaries rounded to nearest millisecond); integer frames are authoritative",
+    "scene_duration_seconds": 50,
+    "scenes_per_episode": 3,
+    "shot_blocks_per_scene": 3
+  },
+  "episode": {
+    "number": 62,
+    "title": "The Hollow Sphere",
+    "title_te": "శూన్య గోళం",
+    "arc": 6,
+    "arc_title": "The Fall Of The Village",
+    "duration_frames": 4500,
+    "duration_seconds": 150,
+    "fps": 30,
+    "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret. Ancient diya awakened in episode 054; protect its steady supernatural flame and maintain prop continuity.",
+    "scenes": [
+      {
+        "scene": 1,
+        "location": "Village square · night",
+        "start_frame": 0,
+        "end_frame": 1500,
+        "duration_seconds": 50,
+        "audio_palette": "Muffled ambience, ominous bass.",
+        "shots": [
+          {
+            "id": "E062_S1_B1",
+            "beat": "Opening / setup",
+            "start_frame": 0,
+            "end_frame": 463,
+            "start_timecode": "00:00.000",
+            "end_timecode": "00:15.433",
+            "duration_frames": 463,
+            "duration_seconds": 15.433,
+            "action": "Square gathering, flames lose crackles and dark circle appears; Kalanemi steps within, not rushed. Villagers withdraw as air stills.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Muffled ambience, ominous bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఈ మంటలన్నీ ఎంత చిన్నవి. వెలుగుకి ఎంత గర్వమో.",
+                "start_frame": 85,
+                "end_frame": 235,
+                "start_timecode": "00:02.833",
+                "end_timecode": "00:07.833",
+                "estimated_seconds": 5.0
+              }
+            ],
+            "onscreen_title": {
+              "text": "062 · శూన్య గోళం",
+              "start_frame": 15,
+              "end_frame": 120,
+              "overlay": true
+            }
+          },
+          {
+            "id": "E062_S1_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 463,
+            "end_frame": 1053,
+            "start_timecode": "00:15.433",
+            "end_timecode": "00:35.100",
+            "duration_frames": 590,
+            "duration_seconds": 19.667,
+            "action": "Kalanemi, the Hollow Emperor, appears inside a floating circle of dark energy. The flames in surrounding stoves move without a crackle.",
+            "camera": "WS circle silhouette, CU Krishna holding flame.",
+            "audio": "Muffled ambience, ominous bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "శబ్దమూ, శక్తీ... చివరికి అన్నీ నిశ్శబ్దమే.",
+                "start_frame": 558,
+                "end_frame": 693,
+                "start_timecode": "00:18.600",
+                "end_timecode": "00:23.100",
+                "estimated_seconds": 4.5
+              },
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇందుకు మా ఊరే ఎందుకు?",
+                "start_frame": 707,
+                "end_frame": 795,
+                "start_timecode": "00:23.567",
+                "end_timecode": "00:26.500",
+                "estimated_seconds": 2.93
+              }
+            ]
+          },
+          {
+            "id": "E062_S1_B3",
+            "beat": "Response / transition",
+            "start_frame": 1053,
+            "end_frame": 1500,
+            "start_timecode": "00:35.100",
+            "end_timecode": "00:50.000",
+            "duration_frames": 447,
+            "duration_seconds": 14.9,
+            "action": "Krishna stands outside boundary, asks why village was attacked. Emperor looks at diya without revealing his target yet.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Muffled ambience, ominous bass.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "బలమున్నవాడు బలహీనుల దగ్గరికి ఎందుకు వచ్చాడు?",
+                "start_frame": 1136,
+                "end_frame": 1275,
+                "start_timecode": "00:37.867",
+                "end_timecode": "00:42.500",
+                "estimated_seconds": 4.63
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "location": "Sphere boundary",
+        "start_frame": 1500,
+        "end_frame": 3000,
+        "duration_seconds": 50,
+        "audio_palette": "Void tone, distorted bell.",
+        "shots": [
+          {
+            "id": "E062_S2_B1",
+            "beat": "Opening / setup",
+            "start_frame": 1500,
+            "end_frame": 1939,
+            "start_timecode": "00:50.000",
+            "end_timecode": "01:04.633",
+            "duration_frames": 439,
+            "duration_seconds": 14.633,
+            "action": "A banner touches fantasy sphere and dissolves into shadow; Shiva takes Krishna's arm and points out safe boundary.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void tone, distorted bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "ఆ గీత దాటితే శక్తి పోతోంది. తొందరపడకు.",
+                "start_frame": 1583,
+                "end_frame": 1714,
+                "start_timecode": "00:52.767",
+                "end_timecode": "00:57.133",
+                "estimated_seconds": 4.37
+              }
+            ]
+          },
+          {
+            "id": "E062_S2_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 1939,
+            "end_frame": 2560,
+            "start_timecode": "01:04.633",
+            "end_timecode": "01:25.333",
+            "duration_frames": 621,
+            "duration_seconds": 20.7,
+            "action": "A fallen banner disintegrates into darkness when it touches the sphere. Shiva stops at its edge; Krishna holds the diya steady.",
+            "camera": "Low boundary line, reverse Kalanemi.",
+            "audio": "Void tone, distorted bell.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "లోపలికి అడుగు వేయకు. మన శక్తి పనిచేయకపోవచ్చు.",
+                "start_frame": 2034,
+                "end_frame": 2177,
+                "start_timecode": "01:07.800",
+                "end_timecode": "01:12.567",
+                "estimated_seconds": 4.77
+              },
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "మీలో ఎవరో నాకు తెలియకుండా వెలుగుతున్నారు.",
+                "start_frame": 2191,
+                "end_frame": 2303,
+                "start_timecode": "01:13.033",
+                "end_timecode": "01:16.767",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E062_S2_B3",
+            "beat": "Response / transition",
+            "start_frame": 2560,
+            "end_frame": 3000,
+            "start_timecode": "01:25.333",
+            "end_timecode": "01:40.000",
+            "duration_frames": 440,
+            "duration_seconds": 14.667,
+            "action": "Emperor orders Vishakha to step back; Krishna notices trapped people behind sphere. He weighs risk.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Void tone, distorted bell.",
+            "dialogue": [
+              {
+                "speaker_te": "కాలనేమి",
+                "text_te": "ఆ మంటని దాచినవాడు నాకు ఎదురుగా వచ్చేవరకు ఆగుతా.",
+                "start_frame": 2639,
+                "end_frame": 2785,
+                "start_timecode": "01:27.967",
+                "end_timecode": "01:32.833",
+                "estimated_seconds": 4.87
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "location": "Courtyard",
+        "start_frame": 3000,
+        "end_frame": 4500,
+        "duration_seconds": 50,
+        "audio_palette": "Cloth, gold flame sting.",
+        "shots": [
+          {
+            "id": "E062_S3_B1",
+            "beat": "Opening / setup",
+            "start_frame": 3000,
+            "end_frame": 3454,
+            "start_timecode": "01:40.000",
+            "end_timecode": "01:55.133",
+            "duration_frames": 454,
+            "duration_seconds": 15.133,
+            "action": "Courtyard Krishna watches a drained farmer reach hand toward edge. He slowly unwraps lamp while Shiva prepares route.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, gold flame sting.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "మామా, నా వెలుగు బయటపడినా పర్లేదు. వాళ్లని కాపాడాలి.",
+                "start_frame": 3081,
+                "end_frame": 3236,
+                "start_timecode": "01:42.700",
+                "end_timecode": "01:47.867",
+                "estimated_seconds": 5.17
+              }
+            ]
+          },
+          {
+            "id": "E062_S3_B2",
+            "beat": "Principal action / exchanges",
+            "start_frame": 3454,
+            "end_frame": 4075,
+            "start_timecode": "01:55.133",
+            "end_timecode": "02:15.833",
+            "duration_frames": 621,
+            "duration_seconds": 20.7,
+            "action": "Vishakha withdraws behind the Emperor. Krishna sees trapped villagers and realizes the protected flame is not enough if he stays hidden.",
+            "camera": "CU cloth unwrapping, wide sphere and people.",
+            "audio": "Cloth, gold flame sting.",
+            "dialogue": [
+              {
+                "speaker_te": "కృష్ణ",
+                "text_te": "ఇప్పటివరకు దాచుకున్నా. ఇంకెంతమందిని ఇలా చూస్తూ ఉండాలి?",
+                "start_frame": 3546,
+                "end_frame": 3700,
+                "start_timecode": "01:58.200",
+                "end_timecode": "02:03.333",
+                "estimated_seconds": 5.13
+              },
+              {
+                "speaker_te": "కథకుడు",
+                "text_te": "అతని మొదటి బహిరంగ పోరాటం మొదలుకానుంది.",
+                "start_frame": 3714,
+                "end_frame": 3826,
+                "start_timecode": "02:03.800",
+                "end_timecode": "02:07.533",
+                "estimated_seconds": 3.73
+              }
+            ]
+          },
+          {
+            "id": "E062_S3_B3",
+            "beat": "Response / transition",
+            "start_frame": 4075,
+            "end_frame": 4500,
+            "start_timecode": "02:15.833",
+            "end_timecode": "02:30.000",
+            "duration_frames": 425,
+            "duration_seconds": 14.167,
+            "action": "Shiva nods, signals villagers toward him. Flame begins to rise and Kalanemi turns his face toward it.",
+            "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+            "audio": "Cloth, gold flame sting.",
+            "dialogue": [
+              {
+                "speaker_te": "శివ",
+                "text_te": "నేను దారి చూసుకుంటాను. నువ్వు ఒక్కడివి కాదు.",
+                "start_frame": 4154,
+                "end_frame": 4285,
+                "start_timecode": "02:18.467",
+                "end_timecode": "02:22.833",
+                "estimated_seconds": 4.37
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Adaptation of the existing 108-episode screenplay, preserving titles, arc sequence, story spine, and ending. Expanded staging and conversations are new.",
+    "Each numbered beat is a continuous editorial sequence; it may contain the specified internal cuts. Adjacent beats showing the same action are contiguous coverage, not a repeated performance.",
+    "Dialogue and narration are Telugu; visual directions and audio cues are English.",
+    "Exact 150-second edit schedule. Voice windows are planning estimates, not measurements from recorded or synthesized Telugu audio. Adjust delivery and cutting within the existing 4,500-frame runtime after actual recordings.",
+    "No pre-roll, logos, intro or credits added beyond the scheduled duration. Overlay the episode title during opening beat; let final transition/cliffhanger land inside the last beat.",
+    "Fantasy cultivation effects, fictional magical medicine and combat are narrative devices, not real-world instructions."
+  ]
+}
