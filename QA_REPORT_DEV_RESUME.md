@@ -1,0 +1,52 @@
+# ARKIES Studio — `dev/v1.2.0-resume` Verification & QA Checkpoint
+
+**Date:** 2026-12-22
+**Branch:** `dev/v1.2.0-resume` (branched from immutable tag `v1.2.0` / `df815d6`)
+**Role:** Code_Zero (Technical Director / Independent QA)
+**Environment:** Ubuntu 24.04, 4 vCPU, 15 GiB RAM, CPU-only (SwiftShader WebGL 2), Node `v22.23.5`, Python `3.12.16`, Google Chrome `158.0.8127.36`, FFmpeg `6.1.1-3ubuntu5`
+
+## 1. Automated Verification Summary (All Passed)
+| Check | Command | Result |
+|---|---|---|
+| Release Integrity | `python3 tools/verify_release.py` | **473/473** `SHA256SUMS` verified |
+| Python Unit Tests | `python3 -m unittest discover -s tests -v` | **27/27 OK** (including `test_single_frame_tail` after installing FFmpeg) |
+| Core Engine & Canon | `npm test` (`tools/test.mjs`) | Three.js `r180`, `sourceKitVerified: true`, 108 episodes, 1,496 captions, 54 E001 cuts, 246 samples |
+| Character Geometry | `node tools/character_test.mjs` | **8/8** variants match exact vertex counts (63 samples) |
+| Cut-Join Continuity | `node tools/seam-audit.mjs projects/E001.json` | **11/11** cut joins PASS |
+| Performance Audit | `node tools/performance-audit.mjs` | **5,883** poses, 303 samples, **0 failures** (zero diff vs `qa/performance.json`) |
+| Contact Audit | `node tools/contact-audit.mjs` | **0 issues**, 0 penetration (zero diff vs `qa/contacts.json`) |
+| Writing Audit | `node tools/writing-audit.mjs` | `handBoneError: 1.27e-13`, `lengthError: 5.68e-14`, `closestHandToInk: 5.73` |
+| Grasp Audit | `node tools/grasp-audit.mjs` | 110 frames, 39 locked, **0 intersections**, `maxAnchorDrift: 1.54e-5` |
+| E001 Motion Audit | `node tools/episode-motion-audit.mjs` | 7,200 frames, 10,156 poses, **0 wall penetrations**, 0 clamps, `valid: true` |
+
+## 2. Live Headless Chrome (SwiftShader WebGL 2) Benchmark
+- **`Krishna_360.html`**: WebGL 2 (`WebGL 2.0 (OpenGL ES 3.0 Chromium)`) live; playback advanced smoothly from frame 0 to **89** (`1.85 / 12.58`), **0 errors**.
+- **`ARKIES_Studio.html`**: Workbench UI loaded cleanly with `arkies` API available, **0 errors**. E001 session opened (`7200` ticks @ 48 Hz, `ready: true`, **0 errors**).
+- **`tools/recover.py --proof`**: Reassembled all **1,440** validated opening frames (30 chunks) + fresh 48 kHz AAC audio (`peakDbFS: -2.61`, `rmsDbFS: -21.88`, 21 dialogue lines, 0 missing takes) into a 60.000s MP4 (`360×640`, `24/1`).
+- **`tools/recover.py` (full resume guard)**: Correctly refused to mix versions (`ValueError: FFmpeg differs`). Cached chunks in `production/resume/.chunks/` were encoded with `ffmpeg 7.1.6-0+deb13u1` / `Chromium 138.0.7204.0`, whereas this VM runs `ffmpeg 6.1.1-3ubuntu5` / `Chrome 158.0.8127.36`.
+- **2-Second End-to-End Render Probe (`E001`, ticks `3360..3456` = frames `1680..1727` @ 24 fps, `360×640`):**
+  - Capture: **39.1s** (`0.815s/frame`); total wall time incl. audio mix + QA: **45.09s** (`0.94s/frame`).
+  - QA result: `technical_pass: true`, `errors: []`, `review: []`, `max_pts_error_seconds: 3e-07`, `48/48` frames, `0` duplicates, `0` low-contrast/freeze ranges.
+  - Projected full fresh single-version E001 render (`3,600` frames @ `360×640`, 24 fps): **~49–56 min** on this 4-vCPU VM.
+
+## 3. Independent Visual QA Findings (Actionable Defect List)
+Inspected: `qa/layout/E001_contact.jpg`, `qa/episode/Nirbala_Opening_60s.contact.jpg`, `qa/episode/Camera_review.jpg`, `qa/cast/Cast.jpg`, `qa/sheets/ARKIES_krishna_sheet.jpg`, `qa/look/walk_review.jpg`, `qa/look/wipe_review.jpg`, `qa/look/grasp64.jpg`, `qa/look/pen42.jpg`, live `Krishna_360.html` / `ARKIES_Studio.html` captures, and fresh 2s probe contact sheet (`1680..1727`).
+
+1. **Shoulder Cap Deformation (`Rig Agent` — High):** In `qa/look/grasp64.jpg` (Krishna's raised left arm reaching for Shiva's saffron hem) and `qa/look/walk_review.jpg` (Shiva's sleeveless shoulders), deltoid/shoulder caps appear sharply pinched or boxy relative to the torso silhouette.
+2. **Teacher Hair Crown Radial UV/Topology Artifact (`Art Agent` — Medium):** In the top-down writing close-up (`qa/look/pen42.jpg`), the teacher's crown displays visible radial pinwheel spokes.
+3. **Background Student Silhouette Overlap at ~70s (`Direction Agent` — Medium):** In the fresh probe (`E001` ticks `3360..3456`), the background student's head aligns tightly behind the teasing boy's left shoulder, creating a tangent/twin-head overlap. Offset slightly in X/Z or yaw for clean silhouette separation.
+4. **Shared Cast Body Construction (`Art/Rig Agent` — Medium, tracked in `KNOWN_ISSUES.md`):** `Ila` and `Tata Rudrayya` still share the common athletic body construction; dedicated female and elderly anatomy refinements remain pending approval.
+5. **Canon Conflicts (`Canon Agent` — Review Required):** All 7 items in `story/conflicts.json` reviewed:
+   - Costume/style → Sunforge kit authoritative (resolved direction).
+   - Seal → **RIGHT wrist** (waist knot stays left; resolved direction).
+   - Sleeves → Loose saffron edge in E001; **later episodes unresolved** for sleeveless designs.
+   - Bare feet → Default bare feet; E015/E021/E058 sandal actions need staging decisions.
+   - Ancient lamp → Distinguish ordinary lamp vs E009/E054 ancient diya.
+   - Summary vs scene → Follow within-episode actions before carrying forward outcomes (E028, E054, E063–E065, E078, E085, E088, E101, E103, E107).
+   - Tata's bell → Brass vs bronze unresolved; keep cracked.
+6. **Verified Fixes Preserved:** `Camera_review.jpg` confirms Cut 01 (lowered below canopy) and Cut 22 (tracking lens cleared from foreground student) are clean. `ARKIES_krishna_sheet.jpg` confirms consistent 0°/40°/90°/180° turnarounds, 12 expressions, 4 Telugu visemes, and 8 left-hand poses. `Nirbala_Opening_60s.tracks.json` reports `plant_drift: 2.9e-5` (threshold `0.5`) and `0` visibility flags.
+
+## 4. Next Decision Gate
+- **Option A:** Fix prioritized visual defects (1–3 above) on `dev/v1.2.0-resume` and re-run audits before committing ~49–56 min to a full single-version 3,600-frame E001 workprint render.
+- **Option B:** Launch a clean, single-version fresh 3,600-frame E001 workprint (`tools/render_studio.py E001 --fps 24 --width 360 --chunk 48 --name Nirbala_E001_Fresh --require-dialogue`) now using this VM's `Chrome 158` + `FFmpeg 6.1.1` (~49–56 min).
+- **Note:** Final 1080×1920 master remains gated on workprint approval and isolated licensed dialogue takes where edits require them.
