@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-12-22T18:12:42Z",
+  "branch": "dev/v1.2.0-resume",
+  "head": "973f5f5",
+  "dirty_files": [
+    "M .agent/skills/arkies-production/SKILL.md",
+    " M .gitignore",
+    "?? production/context/",
+    "?? tests/test_ctx.py",
+    "?? tools/ctx/"
+  ],
+  "index": {
+    "files": 226,
+    "chunks": 832,
+    "cache_entries": 10
+  },
+  "latest_milestone": {
+    "commit_sha": "973f5f5",
+    "branch": "dev/v1.2.0-resume",
+    "title": "Code_Zero SQLite FTS5 context system verified + Option A fixes",
+    "status": "completed",
+    "verification": "test_ctx 5/5 OK, QA 9/9 PASS (9/9 cache HIT), Option A visually verified",
+    "next_action": "Refine Ila/Tata body silhouettes or launch fresh 3600-frame E001 workprint render"
+  },
+  "next_action": "Refine Ila/Tata body silhouettes or launch fresh 3600-frame E001 workprint render",
+  "open_issues": [
+    {
+      "id": 3,
+      "severity": "low",
+      "owner": "render",
+      "summary": "Fresh single-version 3600-frame E001 workprint pending (~49-56 min @ 360x640, 24 fps on Chrome 158 + FFmpeg 6.1.1).",
+      "file_ref": "tools/render_studio.py",
+      "status": "open"
+    },
+    {
+      "id": 2,
+      "severity": "medium",
+      "owner": "canon",
+      "summary": "Unresolved conflicts: later-episode sleeve actions, sandal staging (E015/E021/E058), ordinary vs ancient diya (E009/E054), Tata bell metal.",
+      "file_ref": "story/conflicts.json",
+      "status": "open"
+    },
+    {
+      "id": 1,
+      "severity": "medium",
+      "owner": "art",
+      "summary": "Ila and Tata Rudrayya share common athletic body mesh; need female and elderly silhouette differentiation.",
+      "file_ref": "src/cast.js",
+      "status": "open"
+    }
+  ],
+  "active_decisions": [
+    {
+      "topic": "Context optimization",
+      "decision": "Use tools/ctx/arkies_ctx.py (SQLite FTS5 + SHA-256 cache) and bash tools/ctx/recover.sh for all retrieval, QA, and checkpoints.",
+      "status": "active"
+    },
+    {
+      "topic": "Single-version E001 render",
+      "decision": "Do not mix cached ffmpeg 7.1.6 / Chromium 138 chunks with VM ffmpeg 6.1.1 / Chrome 158; run fresh clean E001 render via tools/render_studio.py when ready.",
+      "status": "active"
+    },
+    {
+      "topic": "Baseline preservation",
+      "decision": "Keep main, tag v1.2.0 (df815d6), baseline/approved.zip, and Krishna_360.html immutable; do all work on dev/v1.2.0-resume.",
+      "status": "active"
+    }
+  ]
+}
