@@ -47,6 +47,7 @@ import {
 const navy = 0x1c2644;
 function vest(m, k) {
   const d=design(k),{skin,vest:cloth,trim:gold}=d,navy=d.id==="krishna"?0x1c2644:rgb(cloth,.71);
+  const isIla=d.id==="ila",isTata=d.id==="tata";
   // Waist and ribcage have different rotations. A gradient rotation across
   // the waist prevents the shoulders pulling the hem around during a punch.
   const rest = (y) => k.hips.clone().slerp(k.upper, sm(-35, 131, y));
@@ -63,19 +64,41 @@ function vest(m, k) {
       ga(u, 62, 21);
     const hem = sin(6 * a + 0.7) * 0.64 * sm(17, -25, u);
     p.x += x * (t + hem - 1.1 * l);
-    p.z += c * (t + hem + 2.15 * ga(u, 125, 20) * ga(abs(x), 0.57, 0.32));
+    p.z += c * (t + hem + (isTata?-2.2*sm(141,126,u):isIla?1.0:2.15) * ga(u, 125, 20) * ga(abs(x), 0.57, 0.32));
     p.z -=
       c *
       (0.83 * ga(x, 0, 0.09) * l +
-        1.2 * ga(u, 103 + 6 * x * x, 3.7) +
+        (isIla?0.35:1.2) * ga(u, 103 + 6 * x * x, 3.7) +
         1.13 * ga(u, 65 + 15 * x, 3.7));
+    if (isIla) {
+      // Slim waist taper, gentle hip flare, and restrained bust contour.
+      const waist = ga(u, 70, 22);
+      const hips = sm(46, 15, u);
+      p.x *= 1 - 0.14 * waist + 0.08 * hips;
+      p.z *= 1 - 0.10 * waist + 0.04 * hips;
+      p.z += max(0, c) * 4.8 * ga(u, 118, 11) * ga(abs(x), 0.42, 0.36);
+    } else if (isTata) {
+      // Stooped elder kyphosis, narrowed mid-ribs (faded before y=139 armhole seam), softer abdomen.
+      const belly = ga(u, 48, 22);
+      const stoop = ga(u, 118, 22) * sm(141, 128, u);
+      p.x *= 1 + 0.06 * belly - 0.05 * sm(68, 108, u) * sm(140, 120, u);
+      p.z += max(0, c) * 5.6 * belly - max(0, -c) * 6.0 * stoop;
+    }
     const d = c * (-1.3 + 1.15 * sin(a * 4)) * sm(8, -18, u);
     p.y += d;
-    const col = fade(
+    let col = fade(
       cloth,
       navy,
       0.27 * ga(x, 0, 0.16) + 0.25 * sm(0.88, 1, abs(x)),
     );
+    if (isTata && c > 0.35 && x < -0.08 && u > 86 && u < 140) {
+      // Subtle old burn scars across Tata's exposed right chest (no extra vertices).
+      const band1 = ga(u - (116 + x * 24 + 2.8 * sin(x * 16)), 0, 2.9);
+      const band2 = ga(u - (102 + x * 18 - 2.2 * cos(x * 19)), 0, 2.1);
+      const mask = sm(0.35, 0.65, c) * sm(-0.08, -0.26, x) * sm(-0.88, -0.62, x);
+      const scar = min(1, (band1 + 0.72 * band2) * mask);
+      if (scar > 0.02) col = fade(col, 0xc99c82, 0.58 * scar);
+    }
     return [
       fabric(p),
       s *
@@ -83,7 +106,7 @@ function vest(m, k) {
           t * 0.021 -
           0.18 * ga(u, 12, 9) -
           0.14 * ga(u, 52, 7) -
-          0.084 * ga(u, 104 + 5 * x * x, 3)),
+          (isIla?0.02:0.084) * ga(u, 104 + 5 * x * x, 3)),
       col,
     ];
   };
@@ -235,9 +258,18 @@ function sash(m, k) {
   const q = k.hips.clone().slerp(k.upper, 0.58);
   m.move(local(k.root, q), () => {
     const panel = (p, a, f, v) => {
-      const x = sin(a);
+      const x = sin(a), c = cos(a);
+      if (d.id === "ila") {
+        const hip = sm(44, 15, p.y);
+        p.x *= mix(0.94, 1.07, hip);
+        p.z *= mix(0.95, 1.04, hip);
+      } else if (d.id === "tata") {
+        const belly = ga(p.y, 44, 18);
+        p.x *= 1 + 0.05 * belly;
+        p.z += max(0, c) * 4.4 * belly;
+      }
       p.y += x * 3 + sin(3 * a + f * 2) * 0.71 + sin(2 * a + 0.5) * 0.29;
-      p.z += cos(a) * sin(a * 4 + p.y * 0.23) * 0.8;
+      p.z += c * sin(a * 4 + p.y * 0.23) * 0.8;
       return [p, v];
     };
     const bands = [

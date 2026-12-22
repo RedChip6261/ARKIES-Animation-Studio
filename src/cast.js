@@ -7,8 +7,8 @@ const people = {
   guru: {label:"Village teacher",scale:[1.02,1.02,1.02], vest:0xd5b581, dhoti:0xe3c38e, sash:0x704435, trim:0x784232, skin:0xa66442, hem:0x884834, build:.932, hair:0x544c4a, knot:1, wrap:0xdb7b26, stripe:0x713920, source:"E001 teacher · proposed wardrobe"},
   boy: {label:"Teasing boy",scale:[.905,.93,.93], vest:0x4f7254, dhoti:0xe0bf8f, sash:0x63412b, trim:0x344c3b, skin:0xa05a38, hem:0x7c5935, build:.89, hair:0x241821, knot:1, plain:true, source:"E001 schoolboy · proposed wardrobe"},
   student: {label:"Testing student",scale:[.865,.90,.90], vest:0x994939, dhoti:0xd8b277, sash:0x714828, trim:0x73342f, skin:0xc97843, hem:0x945129, build:.82, hair:0x362222, knot:-1, plain:true, source:"E001 pupil · proposed wardrobe"},
-  ila: {label:"Ila",scale:[.86,.964,.94], vest:0x527aa3, dhoti:0x99c7e1, sash:0x395e7f, trim:0xddf3fc, skin:0xb77550, hem:0x4a7298, build:.79, hair:0x232039, knot:-1, wrap:0xa9d7ec, stripe:0x437ca4, source:"Cast sheets · proposed model"},
-  tata: {label:"Tata Rudrayya",scale:[.94,.975,.96], vest:0xa46847, dhoti:0xe8dcc2, sash:0x517085, trim:0xa46847, skin:0xa46847, hem:0xa89777, build:.84, hair:0xddd5bc, knot:-1, wrap:0x7793a1, stripe:0xd0c6ac, source:"Cast sheets · proposed model"}
+  ila: {label:"Ila",scale:[.84,.964,.93], vest:0x527aa3, dhoti:0x99c7e1, sash:0x395e7f, trim:0xddf3fc, skin:0xb77550, hem:0x4a7298, build:.72, hair:0x232039, knot:-1, wrap:0xa9d7ec, stripe:0x437ca4, source:"Cast sheets · proposed model"},
+  tata: {label:"Tata Rudrayya",scale:[.93,.95,.96], vest:0xa46847, dhoti:0xe8dcc2, sash:0x517085, trim:0xa46847, skin:0xa46847, hem:0xa89777, build:.76, hair:0xddd5bc, knot:-1, wrap:0x7793a1, stripe:0xd0c6ac, source:"Cast sheets · proposed model"}
 };
 export const characterIds=Object.freeze(Object.keys(people));
 export function characterSpec(id="krishna"){

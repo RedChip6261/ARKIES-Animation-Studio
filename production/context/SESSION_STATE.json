@@ -1,29 +1,39 @@
 {
-  "updated_at": "2026-12-22T18:12:42Z",
+  "updated_at": "2026-12-22T18:44:48Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "973f5f5",
+  "head": "6e58f5f",
   "dirty_files": [
-    "M .agent/skills/arkies-production/SKILL.md",
-    " M .gitignore",
-    "?? production/context/",
-    "?? tests/test_ctx.py",
-    "?? tools/ctx/"
+    "M ARKIES_Studio.html",
+    " M QA_REPORT_DEV_RESUME.md",
+    " M production/context/arkies_index.db",
+    " M src/cast.js",
+    " M src/costume.js",
+    " M src/drape.js",
+    " M src/groom.js"
   ],
   "index": {
     "files": 226,
-    "chunks": 832,
-    "cache_entries": 10
+    "chunks": 833,
+    "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "973f5f5",
+    "commit_sha": "6e58f5f",
     "branch": "dev/v1.2.0-resume",
-    "title": "Code_Zero SQLite FTS5 context system verified + Option A fixes",
+    "title": "Differentiate Ila and Tata Rudrayya body silhouettes",
     "status": "completed",
-    "verification": "test_ctx 5/5 OK, QA 9/9 PASS (9/9 cache HIT), Option A visually verified",
-    "next_action": "Refine Ila/Tata body silhouettes or launch fresh 3600-frame E001 workprint render"
+    "verification": "QA 9/9 PASS (py_tests HIT), ila=52735/tata=47934 verts, turnarounds visually verified",
+    "next_action": "Run fresh single-version 3600-frame E001 workprint render (Chrome 158 + FFmpeg 6.1.1)"
   },
-  "next_action": "Refine Ila/Tata body silhouettes or launch fresh 3600-frame E001 workprint render",
+  "next_action": "Run fresh single-version 3600-frame E001 workprint render (Chrome 158 + FFmpeg 6.1.1)",
   "open_issues": [
+    {
+      "id": 4,
+      "severity": "low",
+      "owner": "art",
+      "summary": "Pre-existing vest() neckline/armhole trim ring visible on bare-chested Tata Rudrayya (from v1.2.0 baseline).",
+      "file_ref": "src/costume.js",
+      "status": "open"
+    },
     {
       "id": 3,
       "severity": "low",
@@ -38,14 +48,6 @@
       "owner": "canon",
       "summary": "Unresolved conflicts: later-episode sleeve actions, sandal staging (E015/E021/E058), ordinary vs ancient diya (E009/E054), Tata bell metal.",
       "file_ref": "story/conflicts.json",
-      "status": "open"
-    },
-    {
-      "id": 1,
-      "severity": "medium",
-      "owner": "art",
-      "summary": "Ila and Tata Rudrayya share common athletic body mesh; need female and elderly silhouette differentiation.",
-      "file_ref": "src/cast.js",
       "status": "open"
     }
   ],

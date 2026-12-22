@@ -18,7 +18,17 @@ function hairCap(m,d){
     const r=(b,h,t,w,g)=>[b*x+t*z,h,b*z-t*x-4,w,g];
     const tint=rgb(d.hair,cropped?(.98+.04*sin(4*j)):(.98+.14*sin(4*j)));
     const top=sh?68:cropped?63:66;
-    if(cropped){
+    if(d.id==="tata"){
+      tuft(m,[
+        r(6,54.5,0,2.2,1.0),
+        r(18,55.2,0,4.8,1.5),
+        r(27.5,51.5+1.8*s,1,6.8,2.0),
+        r(31.2,35+9.5*s+rnd*1.3,1,6.6,2.0),
+        r(30,20+19*s+rnd*2,-1,6.0,1.9),
+        r(27,10.5+23.5*s+rnd*2.5,-hook*.7,3.6,1.5),
+        r(24+rnd*1.5,7+31*s+rnd*3,-hook*1.4,.01,.01),
+      ],tint,V(x,.05,z),.02);
+    }else if(cropped){
       tuft(m,[
         r(5,54,0,2.2,1.0),
         r(16,51,0,3.6,1.2),

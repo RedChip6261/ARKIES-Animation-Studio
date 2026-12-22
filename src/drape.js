@@ -44,9 +44,13 @@ export function angavastram(m,k,d){
     let z=cz+span*sz+nz*thickness;
     // Slide over the ribcage instead of cutting a flat diagonal through it.
     if (j<48) {
-      const rx=52+11*sm(70,123,y),rz=38+6*sm(74,108,y);
+      let rx=52+11*sm(70,123,y),rz=38+6*sm(74,108,y);
+      if(d.id==="ila"){rx-=6.5*ga(y,70,22);rz-=3.5*ga(y,70,22);}
+      else if(d.id==="tata"){rx+=3*ga(y,48,22)-3*sm(80,140,y);rz+=5.2*ga(y,48,22);}
       const envelope=rz*Math.sqrt(Math.max(.01,1-(x/rx)**2));
       z=mix(z,Math.max(z,4+thickness+envelope),sm(19,43,y)*sm(169,145,y));
+    }else if(d.id==="tata"){
+      z-=6.0*ga(y,126,26);
     }
     const swing=free*free;
     x+=swing*(7*sin(phase-t*11)+4*cos(7*t+phase*.5)+14*drive);
