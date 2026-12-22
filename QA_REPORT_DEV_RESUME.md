@@ -62,3 +62,16 @@ Inspected: `qa/layout/E001_contact.jpg`, `qa/episode/Nirbala_Opening_60s.contact
 2. **Tata Rudrayya (`src/cast.js`, `src/costume.js`, `src/drape.js`, `src/groom.js`):** Leaner elder arm build (`0.76`) and slightly shorter height (`[0.93, 0.95, 0.96]`); stooped upper-back kyphosis, narrowed mid-ribs (faded before `y=139` armhole seam), hollowed upper chest, softer elder lower abdomen + matching sash fit, subtle old burn scars painted via vertex color on exposed right chest (zero extra vertices), rear/front `angavastram` clearance, and smoother white hairline tuft transition. Exact vertex count preserved (`tata: 47934`). Visually verified clean at `0°`, `40°`, `86°`, `180°`, and `+3°`.
 3. **Note logged (low priority):** Pre-existing `vest()` armhole/neck ring remains visible as a faint seam line on bare-chested Tata (`src/costume.js:210`), present in the original v1.2.0 baseline.
 4. **Verification:** Rebuilt `ARKIES_Studio.html` (`5,217,147` bytes via `arkies_ctx.py exec`). Cached `arkies_ctx.py qa`: **9/9 PASS** (`py_tests` cache **HIT** `0.0ms`, 8/9 invalidated cleanly on `src/*.js` edit and passed, **84.2%** output filtered).
+
+## 7. Full Single-Version E001 Workprint Render Complete (`Nirbala_E001_Workprint.mp4`)
+- **Output Path (local VM):** `renders/Nirbala_E001_Workprint.mp4` (`69 MB`, `360×640`, `24 fps`, `150.000s`, H.264 `yuv420p` + AAC `48 kHz` stereo)
+- **SHA-256:** `9f412d37e6b8d492e3829f21edc8549a185d01b0d78a78ba40dd27f5c9911d59`
+- **Toolchain:** Single-version `Chrome 158.0.8127.36` + `FFmpeg 6.1.1-3ubuntu5` + rebuilt `ARKIES_Studio.html` (`80d4268`, includes Option A fixes + Issue #1 Ila/Tata rigs)
+- **Status:** `rendered` + `visually_reviewed` (workprint; `approvedForPublication: false` pending user audio/playback review before `1080×1920` master)
+- **Measured QA:**
+  - `qa.json`: `technical_pass: true`, `errors: []`, `decoded_frames: 3600`, `duplicate_at: []`, `near_freeze_ranges: []`, `low_contrast_ranges: []`, `max_pts_error_seconds: 3e-7`, `audio_minus_video_seconds: 0.0`, `mean_vol: -21.9 dBFS`, `max_vol: -2.6 dBFS`, `review: ['luma_change_at', 'scene warnings']` (`21` luma cuts + `7` tight-camera warning ticks starting at `3236`)
+  - `visibility.json`: **`0` of `3,600` pictures flagged**
+  - `tracks.json`: **`3,600` samples with pose data**, **`9,101` adjacent flat-foot pairs**, `plant_drift: 0.00145` (threshold `0.5`), `identity_change_at: []`, `inspect_frame48: {}`
+  - **Audio:** `21` Telugu dialogue cues, `0` missing takes (`peakDbFS: -2.61`, `rmsDbFS: -21.88`)
+- **Visual Spot Review:** Inspected full `Nirbala_E001_Workprint.contact.jpg` (54 cuts) plus extracted MP4 frames at `75s`, `85s`, `114s`, `132s`, `140s`, and `148s`. Smooth shoulders, clean saffron hem grasp, clean dust wipe palm contact, grounded exit walk, smooth teacher crown, crisp Telugu captions, and separated `boy`/`student` framing confirmed.
+- **Note on Asset Storage:** MP4 (`69 MB`) and raw `.frames.json` (`12 MB`) kept local on VM (`renders/.chunks/` gitignored); lightweight QA reports + contact sheet committed to `dev/v1.2.0-resume`.

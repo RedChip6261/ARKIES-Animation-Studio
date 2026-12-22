@@ -1,45 +1,47 @@
 {
-  "updated_at": "2026-12-22T18:44:48Z",
+  "updated_at": "2026-12-22T19:29:03Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "6e58f5f",
+  "head": "80d4268",
   "dirty_files": [
-    "M ARKIES_Studio.html",
+    "M .gitignore",
     " M QA_REPORT_DEV_RESUME.md",
     " M production/context/arkies_index.db",
-    " M src/cast.js",
-    " M src/costume.js",
-    " M src/drape.js",
-    " M src/groom.js"
+    "?? renders/Nirbala_E001_Workprint.contact.jpg",
+    "?? renders/Nirbala_E001_Workprint.frames.json",
+    "?? renders/Nirbala_E001_Workprint.mp4",
+    "?? renders/Nirbala_E001_Workprint.qa.json",
+    "?? renders/Nirbala_E001_Workprint.tracks.json",
+    "?? renders/Nirbala_E001_Workprint.visibility.json"
   ],
   "index": {
     "files": 226,
-    "chunks": 833,
+    "chunks": 834,
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "6e58f5f",
+    "commit_sha": "80d4268",
     "branch": "dev/v1.2.0-resume",
-    "title": "Differentiate Ila and Tata Rudrayya body silhouettes",
+    "title": "Full 3600-frame E001 workprint rendered and QA-reviewed",
     "status": "completed",
-    "verification": "QA 9/9 PASS (py_tests HIT), ila=52735/tata=47934 verts, turnarounds visually verified",
-    "next_action": "Run fresh single-version 3600-frame E001 workprint render (Chrome 158 + FFmpeg 6.1.1)"
+    "verification": "technical_pass=true, 0/3600 visibility flags, plant_drift=0.00145, AV drift=0.0s, visual spot check clean",
+    "next_action": "User reviews Nirbala_E001_Workprint.mp4; approve 1080x1920 master or request shot notes"
   },
-  "next_action": "Run fresh single-version 3600-frame E001 workprint render (Chrome 158 + FFmpeg 6.1.1)",
+  "next_action": "User reviews Nirbala_E001_Workprint.mp4; approve 1080x1920 master or request shot notes",
   "open_issues": [
+    {
+      "id": 5,
+      "severity": "medium",
+      "owner": "user",
+      "summary": "E001 workprint rendered (3600f, 0 visibility flags, 0.0s AV drift); awaiting human audio/playback review before 1080x1920 master.",
+      "file_ref": "renders/Nirbala_E001_Workprint.mp4",
+      "status": "open"
+    },
     {
       "id": 4,
       "severity": "low",
       "owner": "art",
       "summary": "Pre-existing vest() neckline/armhole trim ring visible on bare-chested Tata Rudrayya (from v1.2.0 baseline).",
       "file_ref": "src/costume.js",
-      "status": "open"
-    },
-    {
-      "id": 3,
-      "severity": "low",
-      "owner": "render",
-      "summary": "Fresh single-version 3600-frame E001 workprint pending (~49-56 min @ 360x640, 24 fps on Chrome 158 + FFmpeg 6.1.1).",
-      "file_ref": "tools/render_studio.py",
       "status": "open"
     },
     {
