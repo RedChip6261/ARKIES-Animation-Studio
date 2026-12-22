@@ -16,16 +16,29 @@ function hairCap(m,d){
   for(let j=0;j<n;j++){
     const a=(j+.47)*TAU/n,x=sin(a),z=cos(a),s=sm(-.65,.58,z),rnd=sin(9.1*j+3.35),hook=sh?7.2:2.6;
     const r=(b,h,t,w,g)=>[b*x+t*z,h,b*z-t*x-4,w,g];
-    const tint=rgb(d.hair,.98+.14*sin(4*j));
+    const tint=rgb(d.hair,cropped?(.98+.04*sin(4*j)):(.98+.14*sin(4*j)));
     const top=sh?68:cropped?63:66;
-    tuft(m,[
-      r(4,top,-3,4,1),r(18,top-3,2,7,sh?5.3:3.5),
-      r(29,top-12+4*s,5,8.6,sh?6.6:4),
-      r(cropped?31:34,32+12*s+rnd*2,3,sh?9.3:7.2,sh?6:3),
-      r(cropped?30:33,19+20*s+rnd*3,-1,7,sh?5:3),
-      r(cropped?27:31,10+24*s+rnd*3,-hook,4,sh?3.5:2.2),
-      r((cropped?24:34)+rnd*2,(cropped?7:3)+31*s+rnd*4, -hook*1.76,.01,.01),
-    ],tint,V(x,.05,z));
+    if(cropped){
+      tuft(m,[
+        r(5,54,0,2.2,1.0),
+        r(16,51,0,3.6,1.2),
+        r(27,45+2.5*s,1,6.4,1.9),
+        r(31.2,33+10.5*s+rnd*1.4,1,6.8,2.1),
+        r(30,20+19*s+rnd*2,-1,6.2,1.9),
+        r(27,10.5+23.5*s+rnd*2.5,-hook*.7,3.6,1.5),
+        r(24+rnd*1.5,7+31*s+rnd*3,-hook*1.4,.01,.01),
+      ],tint,V(x,.05,z),.02);
+    }else{
+      tuft(m,[
+        r(4,top,-3,4,1),
+        r(18,top-3,2,7,sh?5.3:3.5),
+        r(29,top-12+4*s,5,8.6,sh?6.6:4),
+        r(34,32+12*s+rnd*2,3,sh?9.3:7.2,sh?6:3),
+        r(33,19+20*s+rnd*3,-1,7,sh?5:3),
+        r(31,10+24*s+rnd*3,-hook,4,sh?3.5:2.2),
+        r(34+rnd*2,3+31*s+rnd*4, -hook*1.76,.01,.01),
+      ],tint,V(x,.05,z),.49);
+    }
   }
 }
 function curls(m,d){

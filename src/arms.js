@@ -198,11 +198,11 @@ export function arms(m, k) {
       [64, 16.65, 18.32],
       [73, 18.36, 20.6],
       [86, 21.2, 23],
-      [97, 22.44, 23.4],
-      [105, 21.76, 22.4],
-      [113, 18.46, 19.2],
-      [119, 12.54, 13.4],
-      [122, 6, 6.5],
+      [97, 21.8, 22.8],
+      [105, 20.5, 21.3],
+      [113, 16.9, 17.8],
+      [119, 10.6, 11.4],
+      [122, 4.9, 5.4],
       [123, 0.1, 0.1],
     ];
     const a0 = dif(S, E).normalize(),
@@ -227,11 +227,13 @@ export function arms(m, k) {
         center.addScaledVector(dif(a0, a1), ga(h, 0, 12) * 1.5);
         const bicep = ga(h, 43, 17) * max(z, 0);
         const carve = ga(h, 64 + x * s * 6, 5) * ga(x * s, 0.68, 0.32);
-        const r = (1 - 0.034 * carve)*(1+(build-1)*sm(-24,42,h)*sm(130,85,h));
-        // transition to an inward, broader cap at the acromion
-        const cap = sm(99, 126, h);
+        const r = (1 - 0.034 * carve)*(1+(build-1)*sm(-24,42,h)*sm(122,72,h));
+        // transition to an inward, rounded cap at the acromion; relax the offset
+        // as the arm raises across the chest so the rotated cap does not pinch.
+        const cap = sm(95, 124, h);
+        const restDrop = sm(0.2, 0.85, a0.y);
         let pos = V(
-          x * w * r - s * cap * 6,
+          x * w * r - s * cap * mix(1.5, 5.6, restDrop),
           0,
           z * (d * r + 1.5 * bicep * flex) -
             2.3 * ga(h, 2, 9) -
