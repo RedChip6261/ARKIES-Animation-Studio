@@ -1,34 +1,25 @@
 {
-  "updated_at": "2026-12-23T01:08:16Z",
+  "updated_at": "2026-12-23T02:58:08Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "1d5a7ae",
+  "head": "46c8ec4",
   "dirty_files": [
-    "M ARKIES_Studio.html",
-    " M QA_REPORT_DEV_RESUME.md",
-    " M production/context/arkies_index.db",
-    " M projects/E001.json",
-    " M src/effects.js",
-    " M src/optics.js",
-    " M src/places.js",
-    "?? audio/rebuild_e001_audio.py",
-    "?? audio/voices_v2/",
     "?? renders/Nirbala_E001_Workprint.frames.json",
     "?? renders/Nirbala_E001_Workprint.mp4"
   ],
   "index": {
-    "files": 226,
-    "chunks": 837,
+    "files": 227,
+    "chunks": 839,
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "1d5a7ae",
+    "commit_sha": "46c8ec4",
     "branch": "dev/v1.2.0-resume",
-    "title": "E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified",
+    "title": "E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4)",
     "status": "completed",
-    "verification": "QA 9/9 PASS, Krishna F0 234Hz->151Hz, 1080p Pass 2 visually clean, bench 2.67s/f",
-    "next_action": "User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)"
+    "verification": "build:studio PASS; arkies_ctx qa 9/9 PASS; 11x 1080x1920 v3 frames inspected; audio/voices_v3/E001.m4a matched & clean (-22.0 dB mean / -4.1 dB max); pushed 46c8ec4 to dev/v1.2.0-resume",
+    "next_action": "Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render."
   },
-  "next_action": "User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)",
+  "next_action": "Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render.",
   "open_issues": [
     {
       "id": 5,

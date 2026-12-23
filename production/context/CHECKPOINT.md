@@ -1,9 +1,9 @@
 # ARKIES Code_Zero Checkpoint
-- **Updated:** 2026-12-23T01:08:16Z
-- **Branch / HEAD:** `dev/v1.2.0-resume` @ `1d5a7ae` (11 dirty)
-- **Index:** 226 files, 837 FTS5 chunks, 11 cache entries
-- **Latest milestone:** [completed] E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified — QA 9/9 PASS, Krishna F0 234Hz->151Hz, 1080p Pass 2 visually clean, bench 2.67s/f
-- **Next action:** User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)
+- **Updated:** 2026-12-23T02:58:08Z
+- **Branch / HEAD:** `dev/v1.2.0-resume` @ `46c8ec4` (2 dirty)
+- **Index:** 227 files, 839 FTS5 chunks, 11 cache entries
+- **Latest milestone:** [completed] E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4) — build:studio PASS; arkies_ctx qa 9/9 PASS; 11x 1080x1920 v3 frames inspected; audio/voices_v3/E001.m4a matched & clean (-22.0 dB mean / -4.1 dB max); pushed 46c8ec4 to dev/v1.2.0-resume
+- **Next action:** Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render.
 
 ## Open Issues
 - [#5 medium/user] E001 workprint rendered (3600f, 0 visibility flags, 0.0s AV drift); awaiting human audio/playback review before 1080x1920 master. (`renders/Nirbala_E001_Workprint.mp4`)
@@ -16,6 +16,7 @@
 - **Baseline preservation:** Keep main, tag v1.2.0 (df815d6), baseline/approved.zip, and Krishna_360.html immutable; do all work on dev/v1.2.0-resume.
 
 ## Recent Milestones
+- `46c8ec4` [completed] E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4)
 - `1d5a7ae` [completed] E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified
 - `80d4268` [completed] Full 3600-frame E001 workprint rendered and QA-reviewed
 - `6e58f5f` [completed] Differentiate Ila and Tata Rudrayya body silhouettes
