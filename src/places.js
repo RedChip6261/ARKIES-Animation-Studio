@@ -572,6 +572,15 @@ function build(id,group,mat,U){
   for(const u of [-735,-462,462,735])box('Carved pier',x+u,z,185,185,h)
   bounds.push({name:'Lintel',min:[x-910,h,z-150],max:[x+910,h+492,z+150]})
  }
+ const lamp=(x,z,h=150)=>asset('Brass lamp stand',x,z,0,b=>{
+  b.lathe(0,0,0,[[0,28],[12,24],[24,10],[h-24,9],[h-12,24],[h,36],[h+8,34],[h+12,18,.5]],gold,10);
+  b.lathe(0,h+10,0,[[0,10,1.2],[14,13,1.35],[32,5,1.5],[42,0,1.6]],0xffc65a,8);
+ });
+ const jarSet=(x,z,a=0)=>asset('Terracotta pots',x,z,a,b=>{
+  for(const [ox,oz,s] of [[-46,0,1],[34,26,.78],[4,-34,.62]]){
+   b.lathe(ox,0,oz,[[0,24*s],[24*s,38*s],[56*s,36*s],[82*s,18*s],[90*s,24*s],[94*s,17*s,.4]],red,12);
+  }
+ });
  if(LANDSCAPES.some(([name])=>id===name)){
   landscape(id,{group,U,r,asset,gate,tamarind,box,border,bounds});
  }else if(id==='courtyard'){
@@ -579,15 +588,31 @@ function build(id,group,mat,U){
   for(const s of [-1,1]){
    house(s*1950,-2340,-s*.72,s===-1);house(s*2700,620,-s*1.52,s===1);
    tamarind(s*1140,-2550,s===-1?1775:1410);tamarind(s*1720,2240,1610);
-   border(s*1330,-2070);border(s*1590,1810);border(s*2020,-80,-s*1.47)
+   border(s*1330,-2070);border(s*1590,1810);border(s*2020,-80,-s*1.47);
+   lamp(s*465,-165,162);lamp(s*520,2850,178);jarSet(s*1190,1150,s*.4);
   }
+  asset('Marigold petals',0,0,0,b=>{
+   for(let i=0;i<56;i++){
+    const ang=TAU*i/56+r(-.08,.08),rad=r(280,590),px=rad*cos(ang),pz=rad*sin(ang)-80;
+    const sz=r(7,13),col=i%3===0?0xff8c24:i%3===1?0xffc633:0xd9482e;
+    b.tri([px,2,pz],[px+sz,2,pz+sz*.5],[px-sz*.4,3,pz+sz],col,1.05);
+   }
+  });
   asset('Welcome pennants',0,-2168,0,b=>toran(b,1110,0,2860,r,true));
+  asset('Exit pennants',0,2680,0,b=>toran(b,1160,0,2640,r,true));
   const boardGroup=new T.Group();boardGroup.name='Results';group.add(boardGroup);board(boardGroup,mat);box('Noticeboard',-520,736,456,58,636)
  }else if(id==='village'||id==='home'){
   const d=id==='home'?1820:2500;
   for(const s of [-1,1]){
-   for(let j=-1;j<=1;j++)house(s*d,j*2120,-s*1.54,(j+s)%2===0);
-   tamarind(s*(d-720),s*1030,1700);border(s*(d-1060),-910,-s*1.56)
+   for(let j=-1;j<=1;j++){
+    house(s*d,j*2120,-s*1.54,(j+s)%2===0);
+    if(id==='village'){
+     lamp(s*(d-920),j*1420+240,158);
+     jarSet(s*(d-980),j*2120-480,s*1.4);
+    }
+   }
+   tamarind(s*(d-720),s*1030,1700);border(s*(d-1060),-910,-s*1.56);
+   if(id==='village')border(s*(d-1040),1340,-s*1.55);
   }
   if(id==='home'){
    house(-90,-2430,.04,true);border(755,-1300);
@@ -595,7 +620,18 @@ function build(id,group,mat,U){
     for(const x of [-59,79])b.lathe(x,0,0,[[0,41],[36,64],[87,61],[126,29],[136,39],[141,31],[128,18,.36],[122,0,.23]],red,18);
     b.box(0,0,296,434,104,118,teak)
    });
-  }else arch(180,-5210,847)
+  }else{
+   arch(180,-5210,847);
+   asset('Lane pennants north',0,-1680,0,b=>toran(b,1140,0,2720,r,true));
+   asset('Lane pennants mid',0,420,0,b=>toran(b,1140,0,2680,r,true));
+   asset('Lane pennants south',0,2380,0,b=>toran(b,1140,0,2720,r,true));
+   asset('Lane stones',0,0,0,b=>{
+    for(const s of [-1,1])for(let j=-12;j<=12;j++){
+     const pz=j*310,px=s*(1140+r(-18,18));
+     b.box(px,0,pz,78,24,185,slate,r(.82,1.08));
+    }
+   });
+  }
  }else if(id==='temple'||id==='forest'){
   for(const s of [-1,1]){
    for(let j=-2;j<=2;j++)tamarind(s*r(1340,2450),j*1380,r(1420,2550));

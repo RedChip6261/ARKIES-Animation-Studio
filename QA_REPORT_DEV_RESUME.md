@@ -75,3 +75,17 @@ Inspected: `qa/layout/E001_contact.jpg`, `qa/episode/Nirbala_Opening_60s.contact
   - **Audio:** `21` Telugu dialogue cues, `0` missing takes (`peakDbFS: -2.61`, `rmsDbFS: -21.88`)
 - **Visual Spot Review:** Inspected full `Nirbala_E001_Workprint.contact.jpg` (54 cuts) plus extracted MP4 frames at `75s`, `85s`, `114s`, `132s`, `140s`, and `148s`. Smooth shoulders, clean saffron hem grasp, clean dust wipe palm contact, grounded exit walk, smooth teacher crown, crisp Telugu captions, and separated `boy`/`student` framing confirmed.
 - **Note on Asset Storage:** MP4 (`69 MB`) and raw `.frames.json` (`12 MB`) kept local on VM (`renders/.chunks/` gitignored); lightweight QA reports + contact sheet committed to `dev/v1.2.0-resume`.
+
+## 8. E001 v2 Upgrades — Audio Rebuild, Village Re-Staging, Set Detail, VFX & 1080p Verification
+- **Audio Rebuild (`audio/rebuild_e001_audio.py` -> `audio/voices_v2/E001.{m4a,mp3,json}`; original `audio/voices/E001.m4a` untouched):**
+  - Open-source `htdemucs` vocal isolation removed the baked muddy drone (`gap_0_1.8`: `-33.9 dB` -> `-83.3 dB` vocals; `gap_12_18`: `-33.8 dB` -> `-64.5 dB`).
+  - Adaptive formant-preserving `rubberband` pitch shift + chest warmth EQ moved all 8 Krishna lines from female range (`median 234.0 Hz`, peaks `307.7 Hz`) to youthful male hero range (`145.7–183.9 Hz`).
+  - Synthesized new `48 kHz` stereo Pallavapadu score & foley (D-based tanpura, bansuri pentatonic melody, morning birds, Shiva stone shimmer + bell, canon dry silence on Krishna's failed test, bowed emotional strings, cloth wipe foley, heartbeat, bronze temple bell overtone, EBU R128 `-16 LUFS` / `-1.5 dBTP`).
+- **Multi-Location Re-Staging (`projects/E001.json`):** Moved **21 of 54 cuts** (`22–35` taunt/reassurance & `47–53` dusk walk home) into **`village` (Pallavapadu lane)** while preserving `courtyard` for opening, stone tests, register, results board, and dust-wipe return. All `tools/test.mjs` invariants preserved.
+- **Set Detail & VFX (`src/places.js`, `src/effects.js`, `src/optics.js`):**
+  - Added brass oil lamp stands, terracotta water pots, marigold petals around the stone circle, courtyard exit pennants (moved to `z=2680` to clear Cut 0), village lane overhead pennants (`y=1140`), and stone lane curbs.
+  - Enabled real WebGL2 depth-of-field (`defocus: 0.0–3.2`), tuned bloom threshold (`0.87..1.0`, clean skin/dhoti without white wash), upgraded `mandala` glow (Cut 7), delicate golden shimmering `dust` motes, subtle dusk `mist`, and warm radial-ray `glimmer` (Cut 50).
+- **Verification & Measured 1080×1920 Throughput:**
+  - Rebuilt `ARKIES_Studio.html` (`5,219,947` bytes); `arkies_ctx.py qa` **9/9 PASS** (`py_tests` HIT `0.0ms`, `84.2%` filtered).
+  - Visually inspected 8 `1080×1920` preview frames + 5 Pass 2 polish frames (`c00`, `c07`, `c48`, `c50`, `c52`): Cut 0 foreground bar removed, clean mandala bloom, clean white dhoti/vest, crisp Telugu subtitles, village lane framing clean.
+  - Measured `1080×1920` render speed with VFX/bloom/DoF on this 4-vCPU SwiftShader VM: **`2.67s/frame`** (`3,600f @ 24 fps` ≈ `160 min` / `2.7 h`; **`7,200f @ 48 fps` ≈ `320 min` / `5.3 h`**).

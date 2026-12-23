@@ -24,7 +24,7 @@ export function optics(renderer) {
       }
       vec3 source(vec3 rgb){
         float power=dot(rgb,vec3(.22,.61,.17));
-        return rgb*smoothstep(.77,.99,power);
+        return rgb*smoothstep(.87,1.0,power);
       }
       void main(){
         vec3 col=texture2D(sceneMap,st).rgb;

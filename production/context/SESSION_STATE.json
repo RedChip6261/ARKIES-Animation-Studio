@@ -1,32 +1,34 @@
 {
-  "updated_at": "2026-12-22T19:29:03Z",
+  "updated_at": "2026-12-23T01:08:16Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "80d4268",
+  "head": "1d5a7ae",
   "dirty_files": [
-    "M .gitignore",
+    "M ARKIES_Studio.html",
     " M QA_REPORT_DEV_RESUME.md",
     " M production/context/arkies_index.db",
-    "?? renders/Nirbala_E001_Workprint.contact.jpg",
+    " M projects/E001.json",
+    " M src/effects.js",
+    " M src/optics.js",
+    " M src/places.js",
+    "?? audio/rebuild_e001_audio.py",
+    "?? audio/voices_v2/",
     "?? renders/Nirbala_E001_Workprint.frames.json",
-    "?? renders/Nirbala_E001_Workprint.mp4",
-    "?? renders/Nirbala_E001_Workprint.qa.json",
-    "?? renders/Nirbala_E001_Workprint.tracks.json",
-    "?? renders/Nirbala_E001_Workprint.visibility.json"
+    "?? renders/Nirbala_E001_Workprint.mp4"
   ],
   "index": {
     "files": 226,
-    "chunks": 834,
+    "chunks": 837,
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "80d4268",
+    "commit_sha": "1d5a7ae",
     "branch": "dev/v1.2.0-resume",
-    "title": "Full 3600-frame E001 workprint rendered and QA-reviewed",
+    "title": "E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified",
     "status": "completed",
-    "verification": "technical_pass=true, 0/3600 visibility flags, plant_drift=0.00145, AV drift=0.0s, visual spot check clean",
-    "next_action": "User reviews Nirbala_E001_Workprint.mp4; approve 1080x1920 master or request shot notes"
+    "verification": "QA 9/9 PASS, Krishna F0 234Hz->151Hz, 1080p Pass 2 visually clean, bench 2.67s/f",
+    "next_action": "User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)"
   },
-  "next_action": "User reviews Nirbala_E001_Workprint.mp4; approve 1080x1920 master or request shot notes",
+  "next_action": "User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)",
   "open_issues": [
     {
       "id": 5,

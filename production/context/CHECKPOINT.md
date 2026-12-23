@@ -1,9 +1,9 @@
 # ARKIES Code_Zero Checkpoint
-- **Updated:** 2026-12-22T19:29:03Z
-- **Branch / HEAD:** `dev/v1.2.0-resume` @ `80d4268` (9 dirty)
-- **Index:** 226 files, 834 FTS5 chunks, 11 cache entries
-- **Latest milestone:** [completed] Full 3600-frame E001 workprint rendered and QA-reviewed — technical_pass=true, 0/3600 visibility flags, plant_drift=0.00145, AV drift=0.0s, visual spot check clean
-- **Next action:** User reviews Nirbala_E001_Workprint.mp4; approve 1080x1920 master or request shot notes
+- **Updated:** 2026-12-23T01:08:16Z
+- **Branch / HEAD:** `dev/v1.2.0-resume` @ `1d5a7ae` (11 dirty)
+- **Index:** 226 files, 837 FTS5 chunks, 11 cache entries
+- **Latest milestone:** [completed] E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified — QA 9/9 PASS, Krishna F0 234Hz->151Hz, 1080p Pass 2 visually clean, bench 2.67s/f
+- **Next action:** User listens to E001_v2.mp3 & views 48fps showcase clip; then confirm full 1080x1920 render (48fps ~5.3h or 24fps ~2.7h)
 
 ## Open Issues
 - [#5 medium/user] E001 workprint rendered (3600f, 0 visibility flags, 0.0s AV drift); awaiting human audio/playback review before 1080x1920 master. (`renders/Nirbala_E001_Workprint.mp4`)
@@ -16,6 +16,7 @@
 - **Baseline preservation:** Keep main, tag v1.2.0 (df815d6), baseline/approved.zip, and Krishna_360.html immutable; do all work on dev/v1.2.0-resume.
 
 ## Recent Milestones
+- `1d5a7ae` [completed] E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified
 - `80d4268` [completed] Full 3600-frame E001 workprint rendered and QA-reviewed
 - `6e58f5f` [completed] Differentiate Ila and Tata Rudrayya body silhouettes
 - `973f5f5` [completed] Code_Zero SQLite FTS5 context system verified + Option A fixes
