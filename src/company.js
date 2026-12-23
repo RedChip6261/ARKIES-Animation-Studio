@@ -171,9 +171,24 @@ export function company(canvas){
    overlay(markers,true,renderer,camera);
   }
   const eye=camera.position;
+  const hitSegment=(a,b,box,pad=4)=>{
+   const mn=[box.min.x+pad,box.min.y+pad,box.min.z+pad],mx=[box.max.x-pad,box.max.y-pad,box.max.z-pad];
+   if(mn[0]>=mx[0]||mn[1]>=mx[1]||mn[2]>=mx[2])return false;
+   let t0=0.02,t1=0.96;const s=[a.x,a.y,a.z],d=[b.x-a.x,b.y-a.y,b.z-a.z];
+   for(let i=0;i<3;i++){
+    if(Math.abs(d[i])<1e-6){if(s[i]<mn[i]||s[i]>mx[i])return false}
+    else{let u=(mn[i]-s[i])/d[i],v=(mx[i]-s[i])/d[i];if(u>v)[u,v]=[v,u];t0=Math.max(t0,u);t1=Math.min(t1,v);if(t0>t1)return false}
+   }
+   return true;
+  };
+  const touchingStone=active.some(a=>['stone','stoneOne','wipe','withdraw'].includes(a.action.motion));
   for(const b of places.bounds||[]){
    const rect=new T.Box3(V(...b.min),V(...b.max));
-   if(rect.containsPoint(eye))warnings.push('Camera inside '+b.name)
+   if(rect.containsPoint(eye))warnings.push('Camera inside '+b.name);
+   else if(!(touchingStone&&b.name==='Shakti Stone')){
+    const targetPt=selected&&['face','portrait','chest'].includes(m.mode)?selected.face:look;
+    if(hitSegment(eye,targetPt,rect))warnings.push('Camera occluded by '+b.name);
+   }
   }
   if(selected&&['face','portrait','full','chest'].includes(m.mode)){
    const p=selected.face.clone().project(camera);

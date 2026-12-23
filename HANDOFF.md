@@ -27,7 +27,7 @@ python3 tools/ctx/arkies_ctx.py qa
 | Path | Contents |
 |---|---|
 | `src/` | Three.js `r180` WebGL2 engine (`arms`, `cast`, `company`, `costume`, `drape`, `effects`, `groom`, `optics`, `places`, `weave`, ...) |
-| `ARKIES_Studio.html` | Built standalone studio bundle (`npm run build:studio`, `5.22 MB`) |
+| `ARKIES_Studio.html` | Built standalone studio bundle (`npm run studio`, `5.22 MB`) |
 | `Krishna_360.html` | Immutable approved Krishna turnaround benchmark |
 | `baseline/approved.zip` | Frozen Sunforge benchmark kit |
 | `projects/E001.json` | Episode 1 editorial timeline (54 cuts, 150s, courtyard + Pallavapadu village lane) |
@@ -50,7 +50,7 @@ python3 tools/ctx/arkies_ctx.py qa
 ## 5. Build, Verify & Render Commands
 ```bash
 # Rebuild studio bundle after editing src/ or projects/
-npm run build:studio
+npm run studio
 
 # Fast incremental Code_Zero QA (9 checks, SHA-256 cached)
 python3 tools/ctx/arkies_ctx.py qa

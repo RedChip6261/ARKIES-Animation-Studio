@@ -1,26 +1,43 @@
 {
-  "updated_at": "2026-12-23T03:33:52Z",
+  "updated_at": "2026-12-23T07:44:48Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "44bd960",
+  "head": "5b607f8",
   "dirty_files": [
-    "M .agent/skills/arkies-production/SKILL.md",
-    " M HANDOFF.md",
-    " M production/context/arkies_index.db"
+    "M  ARKIES_Studio.html",
+    "M  HANDOFF.md",
+    "M  KNOWN_ISSUES.md",
+    "M  QA_REPORT_DEV_RESUME.md",
+    " M production/context/arkies_index.db",
+    "A  qa/E001-editorial-audit.json",
+    "A  qa/E001-occlusion-sweep.json",
+    "A  qa/portability-report.json",
+    "A  qa/v3_issues_fix/e001_c13_face.jpg",
+    "A  qa/v3_issues_fix/e001_c25_face.jpg",
+    "A  qa/v3_issues_fix/tata_40deg.jpg",
+    "A  qa/v3_issues_fix/tata_back.jpg",
+    "A  qa/v3_issues_fix/tata_front.jpg",
+    "M  src/arms.js",
+    "M  src/company.js",
+    "M  src/costume.js",
+    "M  src/performance.js",
+    "M  src/speech.js",
+    "A  tools/audit_e001_editorial.mjs",
+    "A  tools/audit_portability.py"
   ],
   "index": {
-    "files": 227,
-    "chunks": 842,
+    "files": 229,
+    "chunks": 849,
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "44bd960",
+    "commit_sha": "5b607f8",
     "branch": "dev/v1.2.0-resume",
-    "title": "Persist mandatory GitHub sync policy in skill, handoff docs, and decision log",
+    "title": "Fix & audit KNOWN_ISSUES: Tata trim/arms, IK guards, 3D occlusion sweep, editorial & portability audits",
     "status": "completed",
-    "verification": "Updated .agent/skills/arkies-production/SKILL.md, HANDOFF.md, persistent arkies-production skill, CHECKSUMS.sha256, and MANIFEST.json",
-    "next_action": "Await user direction (e.g. render Nirbala_E001_v3_Showcase_48fps.mp4 and push immediately to GitHub)."
+    "verification": "npm run studio PASS (5223094B); arkies_ctx qa 9/9 PASS; 54-cut occlusion/IK sweep 0/54 warnings; editorial audit 54 cuts/21-21 alignment OK; Tata & E001 tight crops visually verified",
+    "next_action": "Render & push Nirbala_E001_v3_Showcase_48fps.mp4 for real-time review of walk + dust wipe + te-IN-MohanNeural Krishna voice."
   },
-  "next_action": "Await user direction (e.g. render Nirbala_E001_v3_Showcase_48fps.mp4 and push immediately to GitHub).",
+  "next_action": "Render & push Nirbala_E001_v3_Showcase_48fps.mp4 for real-time review of walk + dust wipe + te-IN-MohanNeural Krishna voice.",
   "open_issues": [
     {
       "id": 5,

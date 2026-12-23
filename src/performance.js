@@ -21,7 +21,8 @@ function chain(start,end,pole,a,b,report,label){
   const y=d>1e-7?delta.divideScalar(d):V(0,-1,0);
   const along=(a*a-b*b+reach*reach)/(2*reach);
   const h=sqrt(max(0,a*a-along*along));
-  let perp=plus(pole,y,-pole.dot(y));
+  const safePole=(Number.isFinite(pole?.x)&&Number.isFinite(pole?.y)&&Number.isFinite(pole?.z))?pole:V(0,0,-1);
+  let perp=plus(safePole,y,-safePole.dot(y));
   if(perp.lengthSq()<1e-8)perp=cross(y,abs(y.x)<.85?X:Z);
   const mid=plus(plus(start,y,along),perp.normalize(),h);
   return [mid,plus(start,y,reach)];
@@ -32,6 +33,10 @@ function legPose(k,j,p,foot,toe,pole){
 }
 function armPose(k,j,S,W,pole,grip,drive=0){
   const [E,F]=chain(S,W,pole,99,88,k.report,sideName(j)+" wrist");
+  // Report deep arm-to-torso self-intersection without altering approved contacts.
+  const rel=dif(F,k.root).applyQuaternion(k.upper.clone().invert());
+  if(rel.y>20&&rel.y<132&&(rel.x*rel.x)/(34*34)+(rel.z*rel.z)/(22*22)<1)
+    k.report.push(sideName(j)+" wrist inside inner torso");
   const U=boneQ(dif(S,E).normalize()),L=boneQ(dif(E,F).normalize()),side=j?-1:1;
   return {n:sideName(j),side,S,E,W:F,U,L,grip,drive,handQ:L.clone().multiply(rot(2,-side*8,-side*3))};
 }
@@ -39,7 +44,9 @@ function armPose(k,j,S,W,pole,grip,drive=0){
 function orient(side,normal,fingers){
   let x=normal.clone().normalize().multiplyScalar(-side);
   let y=fingers.clone().normalize().negate();
-  let z=cross(x,y).normalize();
+  let z=cross(x,y);
+  if(z.lengthSq()<1e-8)z=cross(x,abs(x.x)<.85?X:Z);
+  z.normalize();
   return Q().setFromRotationMatrix(new T.Matrix4().makeBasis(x,cross(z,x),z));
 }
 function contacts(a) {

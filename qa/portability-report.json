@@ -1,0 +1,27 @@
+{
+  "os": "Linux",
+  "release": "6.18.65",
+  "machine": "x86_64",
+  "cpu_cores": 4,
+  "memory_gib": 15.64,
+  "python": "3.12.16",
+  "node": "v22.23.5",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "chrome": "Google Chrome 158.0.8127.36",
+  "recommended_workers": 1,
+  "recommended_chunk": 24,
+  "mixed_version_chunk_warnings": [
+    "production/resume/.chunks/1e322396f7686befbda3e2c8775517e16b8347e386668ed313b9b384e47cec34/recipe.json: ffmpeg mismatch (ffmpeg version 7.1.6-0+deb13u1 C vs ffmpeg version 6.1.1-3ubuntu5 Co)",
+    "production/resume/.chunks/1e322396f7686befbda3e2c8775517e16b8347e386668ed313b9b384e47cec34/recipe.json: chromium mismatch (138.0.7204.0 vs Google Chrome 158.0.8127.36)",
+    "production/resume/.chunks/29b12d672f305c902e280e77b371ea53a52cfbbf3613d95d1f86458746e0db3c/recipe.json: ffmpeg mismatch (ffmpeg version 7.1.6-0+deb13u1 C vs ffmpeg version 6.1.1-3ubuntu5 Co)",
+    "production/resume/.chunks/29b12d672f305c902e280e77b371ea53a52cfbbf3613d95d1f86458746e0db3c/recipe.json: chromium mismatch (138.0.7204.0 vs Google Chrome 158.0.8127.36)",
+    "production/resume/.chunks/9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e/recipe.json: ffmpeg mismatch (ffmpeg version 7.1.6-0+deb13u1 C vs ffmpeg version 6.1.1-3ubuntu5 Co)",
+    "production/resume/.chunks/9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e/recipe.json: chromium mismatch (138.0.7204.0 vs Google Chrome 158.0.8127.36)"
+  ],
+  "platform_matrix": {
+    "linux_debian_ubuntu_swiftshader_webgl2": "verified_here",
+    "macos_metal_or_angle": "unverified_no_hardware",
+    "android_physical_termux_or_chrome": "unverified_no_hardware",
+    "low_spec_2core_8gb": "unverified_no_hardware (use --workers 1 --chunk 12 --width 540)"
+  }
+}

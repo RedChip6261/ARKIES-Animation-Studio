@@ -154,7 +154,7 @@ function vest(m, k) {
         z * (29 + 12 * v + 6 * b) + 1.1,
       ),
     );
-    const w = V(1.3 * x, 1.38, 1.45 * z);
+    const w = isTata ? V(0, 0, 0) : V(1.3 * x, 1.38, 1.45 * z);
     const inner = end
       .clone()
       .sub(V(3.4 * x, -2.2 - 2.9 * v, 3.4 * z + 1.2 * v));
@@ -201,7 +201,7 @@ function vest(m, k) {
   const P = Array.from({ length: 56 }, (_, i) => collar(i / 56));
   for (const [lo, hi, c, edge, val] of [
     [0, 7, cloth, 0.8, 0.03],
-    [7, 11, gold, 0.54, 0.24],
+    [7, 11, isTata ? skin : gold, isTata ? 0.78 : 0.54, isTata ? 0.04 : 0.24],
     [11, 18, skin, 0.78, 0.04],
   ]) {
     m.grid(
@@ -215,12 +215,14 @@ function vest(m, k) {
           l =
             0.92 -
             0.18 * sm(14, 17, b) -
-            0.11 * ga(b, 11, 1.5) -
-            0.09 * ga(b, 13, 1.2) * ga(abs(sin(TAU * u)), 0.62, 0.14);
+            (isTata ? 0 : 0.11 * ga(b, 11, 1.5) +
+            0.09 * ga(b, 13, 1.2) * ga(abs(sin(TAU * u)), 0.62, 0.14));
         }
         if (lo === 7) {
-          color =
-            d.id==="krishna"?(b === 7 ? 0x9e5724 : b === 8 ? amber : b === 10 ? gold : 0xd69339):rgb(gold,b===8?1.12:.94);
+          color = isTata
+            ? skin
+            : d.id==="krishna"?(b === 7 ? 0x9e5724 : b === 8 ? amber : b === 10 ? gold : 0xd69339):rgb(gold,b===8?1.12:.94);
+          if (isTata) l = 0.92;
         }
         return [P[i][b].clone(), l, color];
       },
@@ -235,19 +237,27 @@ function vest(m, k) {
       (p) => upper(q(p)),
       () => {
         m.loft(
-          [
-            [-6, 29.7, 26.1],
-            [-2, 30, 27.2],
-            [1.6, 30.1, 27.2],
-            [3.4, 29.3, 26.7],
-            [4, 28.55, 25],
-          ],
-          navy,
-          0.44,
-          0.05,
+          isTata
+            ? [
+                [-6, 28.4, 24.8],
+                [-2, 28.6, 25.0],
+                [1.6, 28.4, 24.8],
+                [3.4, 28.0, 24.4],
+                [4, 27.6, 23.9],
+              ]
+            : [
+                [-6, 29.7, 26.1],
+                [-2, 30, 27.2],
+                [1.6, 30.1, 27.2],
+                [3.4, 29.3, 26.7],
+                [4, 28.55, 25],
+              ],
+          isTata ? skin : navy,
+          isTata ? 0.91 : 0.44,
+          isTata ? 0.048 : 0.05,
           32,
           2,
-          (p, a, f, r) => [p, 1, f < 0.4 ? cloth : gold],
+          (p, a, f, r) => [p, 1, isTata ? skin : f < 0.4 ? cloth : gold],
         );
       },
     );

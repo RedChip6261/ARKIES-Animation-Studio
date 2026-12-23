@@ -49,3 +49,18 @@ export function speechAt(cues,t) {
   if(next&&next.start===x.end&&x.end-t<span){other=next;b=.5*(1-(x.end-t)/span)}
   return {viseme:x.viseme,mouth:x.mouth??1,coarticulation:other?{viseme:other.viseme,mouth:other.mouth??1,blend:b}:null};
 }
+export function validateAlignment(cues, durationSecs) {
+  const issues=[];
+  if(!Array.isArray(cues)||!cues.length)return {ok:false,issues:['Empty alignment']};
+  let prevEnd=0;
+  for(let i=0;i<cues.length;i++){
+    const c=cues[i];
+    if(!VISEMES.includes(c.viseme))issues.push(`cue[${i}] unknown viseme ${c.viseme}`);
+    if(!(Number.isFinite(c.start)&&Number.isFinite(c.end)&&c.end>=c.start))issues.push(`cue[${i}] invalid interval`);
+    if(c.start<prevEnd-1e-4)issues.push(`cue[${i}] overlaps previous`);
+    if(Number.isFinite(durationSecs)&&c.end>durationSecs+0.05)issues.push(`cue[${i}] exceeds duration`);
+    prevEnd=Math.max(prevEnd,c.end||0);
+  }
+  return {ok:issues.length===0,cues:cues.length,issues};
+}
+

@@ -225,9 +225,11 @@ export function arms(m, k) {
           c1 = plus(E, a0, h);
         let center = mixv(c0, c1, delta);
         center.addScaledVector(dif(a0, a1), ga(h, 0, 12) * 1.5);
-        const bicep = ga(h, 43, 17) * max(z, 0);
+        const isTata = d.id === "tata";
+        const bicep = ga(h, 43, 17) * max(z, 0) * (isTata ? 0.35 : 1);
         const carve = ga(h, 64 + x * s * 6, 5) * ga(x * s, 0.68, 0.32);
-        const r = (1 - 0.034 * carve)*(1+(build-1)*sm(-24,42,h)*sm(122,72,h));
+        const elderLean = isTata ? 1 - 0.08 * sm(40, -68, h) : 1;
+        const r = (1 - 0.034 * carve)*(1+(build-1)*sm(-24,42,h)*sm(122,72,h))*elderLean;
         // transition to an inward, rounded cap at the acromion; relax the offset
         // as the arm raises across the chest so the rotated cap does not pinch.
         const cap = sm(95, 124, h);
@@ -235,7 +237,7 @@ export function arms(m, k) {
         let pos = V(
           x * w * r - s * cap * mix(1.5, 5.6, restDrop),
           0,
-          z * (d * r + 1.5 * bicep * flex) -
+          z * (d * r + (isTata ? 0.5 : 1.5) * bicep * flex) -
             2.3 * ga(h, 2, 9) -
             0.9 * ga(h, 87, 23),
         );

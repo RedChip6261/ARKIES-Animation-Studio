@@ -107,3 +107,19 @@ Inspected: `qa/layout/E001_contact.jpg`, `qa/episode/Nirbala_Opening_60s.contact
   - Rebuilt `ARKIES_Studio.html` (`5,221,844` bytes); `arkies_ctx.py qa` **9/9 PASS** (`Errors: 0 []`, `84.2%` filtered).
   - Visually inspected **11 `1080×1920` v3 frames** (`c00_open`, `c07_stone_early`, `c07_stone3d`, `c07_stone_peak`, `c42_wipe`, `c42_wipe_mid`, `c48_walk`, `c50_spark`, `c50_peak12`, `c50_pulse31`, `c52_twilight`) — all clean, saved 6-panel contact sheet at `renders/Nirbala_E001_v3_1080p_Contact.jpg` (`661K`).
 
+## 10. Open-Issues Audit & Engineering Mitigations
+- **Tata Rudrayya Bare-Chest Trim Fix & Elder Arm Anatomy (`src/costume.js`, `src/arms.js`):**
+  - Removed raised collar lip (`w = V(0,0,0)`), matched `lo=7` band to bare skin (`edge=0.78, val=0.04, l=0.92`), suppressed collar-shadow bands, and blended armhole cuff flush to skin (`skin, 0.91, 0.048`); exact `47,934` verts preserved.
+  - Added lean elder forearm taper (`0.92×` distal) and softer bicep bulge (`0.35×`) for Tata only. Visually verified in `qa/v3_issues_fix/tata_{front,40deg,back}.jpg` (faint hairline mesh seam at clavicle remains cosmetic until dedicated elder body mesh).
+- **Hardened Analytic IK & Alignment Validator (`src/performance.js`, `src/speech.js`):**
+  - Guarded `chain()` against non-finite poles, guarded `orient()` against collinear `cross(x,y)`, added inner-torso penetration warning in `armPose()`. Approved `src/driver.js` (`SUN`) untouched.
+  - Added `validateAlignment(cues, durationSecs)` in `src/speech.js` ready for future forced phoneme alignments.
+- **3D Ray-AABB Camera Occlusion Check (`src/company.js`) & 54-Cut Sweep (`qa/E001-occlusion-sweep.json`):**
+  - Replaced point-in-box-only warning with full slab-method 3D segment-AABB check between `eye` and `look`/`selected.face` against `places.bounds`.
+  - Swept midpoints of **all 54 E001 cuts**: **`0/54` occlusion/IK warnings, `0` Chrome errors**.
+- **Deterministic Audits (`tools/audit_e001_editorial.mjs`, `tools/audit_portability.py`):**
+  - `qa/E001-editorial-audit.json`: `ok: true`, `54` cuts, `boardEarly: 0`, `flips: 0`, `gazeCuts: 7`, `alignment: 21/21`. Tight face crops (`13`: `327`, `25`: `309`) visually verified clean (`qa/v3_issues_fix/e001_c{13,25}_face.jpg`).
+  - `qa/portability-report.json`: Linux x86_64 (`4 vCPU`, `15.64 GiB`, Chrome `158`, FFmpeg `6.1.1`) verified; caught `6` legacy `production/resume/.chunks/` version mismatches (`ffmpeg 7.1.6` / `Chromium 138`). macOS, physical Android, and 2-core/8 GB hosts remain unverified (no physical hardware).
+- **QA:** `npm run studio` PASS (`5,223,094` bytes); `arkies_ctx.py qa` **9/9 PASS** (`84.2%` filtered).
+
+
