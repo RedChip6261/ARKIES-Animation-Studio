@@ -177,7 +177,7 @@
       55,
       232
     ],
-    "audio_minus_video_seconds": 0.0,
+    "audio_minus_video_seconds": 0,
     "errors": [],
     "review": [
       "luma_change_at"
@@ -214,12 +214,12 @@
         "actor": "shiva[0]"
       },
       "feet": {
-        "value": 0.0,
+        "value": 0,
         "frame48": 574,
         "actor": "krishna[0] right"
       },
       "plant_drift": {
-        "value": 0.0,
+        "value": 0,
         "frame48": 574,
         "actor": "krishna[0] right"
       },
@@ -313,16 +313,16 @@
           "guru"
         ],
         "blender": "4.3.2",
-        "cameraPositionErrorM": 0.0,
-        "cameraQuaternionComponentError": 0.0,
+        "cameraPositionErrorM": 0,
+        "cameraQuaternionComponentError": 0,
         "count": 54,
         "cut": 7,
         "episode": "E001",
-        "jointErrorM": 0.0,
+        "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
         "lensErrorDegrees": 2.4967859246771695e-06,
-        "positionErrorM": 0.0,
+        "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
           0,
@@ -341,16 +341,16 @@
           "krishna"
         ],
         "blender": "4.3.2",
-        "cameraPositionErrorM": 0.0,
-        "cameraQuaternionComponentError": 0.0,
+        "cameraPositionErrorM": 0,
+        "cameraQuaternionComponentError": 0,
         "count": 5,
         "cut": 5,
         "episode": "PERF",
-        "jointErrorM": 0.0,
+        "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
         "lensErrorDegrees": 1.1762869966958078e-06,
-        "positionErrorM": 0.0,
+        "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
           0,
@@ -899,7 +899,7 @@
     ],
     "near_freeze_ranges": [],
     "max_pts_error_seconds": 3e-07,
-    "audio_minus_video_seconds": 0.0,
+    "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
     ],
@@ -1027,7 +1027,7 @@
     ],
     "near_freeze_ranges": [],
     "max_pts_error_seconds": 3e-07,
-    "audio_minus_video_seconds": 0.0,
+    "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
     ],
@@ -1365,6 +1365,9 @@
         "2372": true
       },
       "feet": {
+        "96": true,
+        "1186": true,
+        "2372": true,
         "2480": true,
         "2482": true,
         "2484": true,
@@ -1373,9 +1376,6 @@
         "2490": true,
         "2492": true,
         "2494": true,
-        "96": true,
-        "1186": true,
-        "2372": true,
         "2650": true,
         "2874": true
       }
@@ -1383,7 +1383,7 @@
   },
   "visibility": {
     "decoded_frames": 1440,
-    "fps": 24.0,
+    "fps": 24,
     "flagged_frames": 0,
     "thresholds": {
       "gray_edge_step": 14,
@@ -1398,5 +1398,418 @@
     "frame_log": "Nirbala_Opening_60s.frames.json"
   },
   "reviewProof": "python3 tools/recover.py --proof --out renders/Nirbala_opening",
-  "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint."
+  "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint.",
+  "upgradeVersion": "2.0.0-cinematic",
+  "updatedAt": "2026-12-23T15:59:18.358344+00:00",
+  "pipelineStages": [
+    {
+      "index": 1,
+      "id": "story_screenplay",
+      "owner": "CanonAgent",
+      "status": "passed",
+      "durationMs": 19.3,
+      "summary": "108 episodes, 324 scenes, 972 beats, 1496 Telugu lines validated",
+      "metrics": {
+        "episodes": 108,
+        "scenes": 324,
+        "beats": 972,
+        "dialogueLines": 1496
+      }
+    },
+    {
+      "index": 2,
+      "id": "character_anatomy",
+      "owner": "AnatomyAgent",
+      "status": "passed",
+      "durationMs": 40.6,
+      "summary": "Approved Krishna baseline verified (9a282c8eeae5…), 7 cast variants preserved",
+      "metrics": {
+        "baselineSha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
+        "baselineIntact": true,
+        "castCount": 7,
+        "scales": {
+          "krishna": [
+            1,
+            1,
+            1
+          ],
+          "shiva": [
+            1.1428571428571428,
+            1.0529411764705883,
+            1.0529411764705883
+          ],
+          "guru": [
+            1.02,
+            1.02,
+            1.02
+          ],
+          "boy": [
+            0.905,
+            0.93,
+            0.93
+          ],
+          "student": [
+            0.865,
+            0.9,
+            0.9
+          ],
+          "ila": [
+            0.86,
+            0.964,
+            0.94
+          ],
+          "tata": [
+            0.94,
+            0.975,
+            0.96
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "id": "rigging",
+      "owner": "RigAgent",
+      "status": "passed",
+      "durationMs": 33.3,
+      "summary": "47-bone skeleton, dual IK/FK arms & legs, 9 hand presets, 12 expressions",
+      "metrics": {
+        "boneCount": 47,
+        "handPresets": [
+          "auto",
+          "relaxed",
+          "open",
+          "spread",
+          "fist",
+          "point",
+          "support",
+          "sword",
+          "pinch"
+        ],
+        "expressions": [
+          "neutral",
+          "determined",
+          "disappointed",
+          "shocked",
+          "smile",
+          "pain",
+          "resolve",
+          "blink",
+          "awakening",
+          "angry",
+          "worry",
+          "laugh"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "id": "animation",
+      "owner": "AnimationAgent",
+      "status": "passed",
+      "durationMs": 112.4,
+      "summary": "35 motions × 3 samples (105 poses) valid, smooth emotion blend & gaze coupling verified",
+      "metrics": {
+        "motions": 35,
+        "posesTested": 105,
+        "clampWarnings": 0
+      }
+    },
+    {
+      "index": 5,
+      "id": "environment",
+      "owner": "EnvironmentAgent",
+      "status": "passed",
+      "durationMs": 0.3,
+      "summary": "12 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready",
+      "metrics": {
+        "environments": [
+          "terrace",
+          "courtyard",
+          "village",
+          "home",
+          "gurukul",
+          "training",
+          "pond",
+          "temple",
+          "forest",
+          "stairs",
+          "river",
+          "cave"
+        ],
+        "count": 12,
+        "contactShadows": true
+      }
+    },
+    {
+      "index": 6,
+      "id": "lighting_shaders",
+      "owner": "ShaderAgent",
+      "status": "passed",
+      "durationMs": 0.7,
+      "summary": "Three.js r180 custom anime cel shader, face shadow control, variable ink, AO, ACES, DoF, dual bloom, 3D Agni FX",
+      "metrics": {
+        "multiBandCel": true,
+        "faceShadowControl": true,
+        "variableInk": true,
+        "ambientOcclusion": true,
+        "subsurfaceTerminator": true,
+        "hairAngelRing": true,
+        "aerialPerspective": true,
+        "agni3DFX": true,
+        "acesFilmic": true,
+        "dualRadiusBloom": true,
+        "motionBlur": true,
+        "threeRevision": "180"
+      }
+    },
+    {
+      "index": 7,
+      "id": "cinematography",
+      "owner": "CinematographyAgent",
+      "status": "passed",
+      "durationMs": 7.5,
+      "summary": "BENCH15 (4 cuts, 15.0s) & E001 (54 cuts, 150.0s) camera tracks verified",
+      "metrics": {
+        "bench15Cuts": 4,
+        "e001Cuts": 54,
+        "cameraSamples": 174
+      }
+    },
+    {
+      "index": 8,
+      "id": "telugu_audio_lipsync",
+      "owner": "AudioAgent",
+      "status": "passed",
+      "durationMs": 188.7,
+      "summary": "Telugu font OK, BENCH15 AAC 48000 Hz 15.00s, 35 visemes verified",
+      "metrics": {
+        "fontReady": true,
+        "bench15Duration": 15,
+        "bench15Codec": "aac",
+        "bench15SampleRate": 48000,
+        "e001Duration": 150,
+        "sampleVisemeCount": 35
+      }
+    },
+    {
+      "index": 9,
+      "id": "rendering",
+      "owner": "RenderAgent",
+      "status": "passed",
+      "durationMs": 0.3,
+      "summary": "5 quality levels active (default L4: 1080×1920 @ 1.5× SS, L5: native 2160×3840), studio HTML 5.24 MB",
+      "metrics": {
+        "defaultLevel": 4,
+        "levels": {
+          "1": {
+            "level": 1,
+            "id": "draft",
+            "label": "Draft (480p)",
+            "width": 480,
+            "height": 854,
+            "fps": 24,
+            "supersample": 1,
+            "internalWidth": 480,
+            "internalHeight": 854,
+            "msaa": 0,
+            "fxaa": false,
+            "faceShadowControl": false,
+            "multiBandCel": true,
+            "variableInk": false,
+            "ambientOcclusion": false,
+            "contactShadows": false,
+            "dof": false,
+            "bloom": 0,
+            "motionBlur": 0,
+            "colorGrading": false,
+            "crf": 24,
+            "preset": "veryfast",
+            "audioBitrate": "128k",
+            "losslessFrames": false
+          },
+          "2": {
+            "level": 2,
+            "id": "test",
+            "label": "Animation Testing (720p)",
+            "width": 720,
+            "height": 1280,
+            "fps": 24,
+            "supersample": 1,
+            "internalWidth": 720,
+            "internalHeight": 1280,
+            "msaa": 2,
+            "fxaa": true,
+            "faceShadowControl": true,
+            "multiBandCel": true,
+            "variableInk": true,
+            "ambientOcclusion": true,
+            "contactShadows": true,
+            "dof": false,
+            "bloom": 0.18,
+            "motionBlur": 0,
+            "colorGrading": true,
+            "crf": 20,
+            "preset": "medium",
+            "audioBitrate": "160k",
+            "losslessFrames": false
+          },
+          "3": {
+            "level": 3,
+            "id": "production",
+            "label": "Production (1080p)",
+            "width": 1080,
+            "height": 1920,
+            "fps": 24,
+            "supersample": 1,
+            "internalWidth": 1080,
+            "internalHeight": 1920,
+            "msaa": 4,
+            "fxaa": true,
+            "faceShadowControl": true,
+            "multiBandCel": true,
+            "variableInk": true,
+            "ambientOcclusion": true,
+            "contactShadows": true,
+            "dof": true,
+            "bloom": 0.28,
+            "motionBlur": 0.15,
+            "colorGrading": true,
+            "crf": 18,
+            "preset": "slow",
+            "audioBitrate": "192k",
+            "losslessFrames": true
+          },
+          "4": {
+            "level": 4,
+            "id": "cinematic",
+            "label": "Cinematic (1080p Supersampled)",
+            "width": 1080,
+            "height": 1920,
+            "fps": 24,
+            "supersample": 1.5,
+            "internalWidth": 1620,
+            "internalHeight": 2880,
+            "msaa": 0,
+            "fxaa": false,
+            "faceShadowControl": true,
+            "multiBandCel": true,
+            "variableInk": true,
+            "ambientOcclusion": true,
+            "contactShadows": true,
+            "dof": true,
+            "bloom": 0.34,
+            "motionBlur": 0.22,
+            "colorGrading": true,
+            "crf": 17,
+            "preset": "slow",
+            "audioBitrate": "192k",
+            "losslessFrames": true
+          },
+          "5": {
+            "level": 5,
+            "id": "master",
+            "label": "Master (Native 4K 2160x3840)",
+            "width": 2160,
+            "height": 3840,
+            "fps": 24,
+            "supersample": 1,
+            "internalWidth": 2160,
+            "internalHeight": 3840,
+            "msaa": 4,
+            "fxaa": false,
+            "faceShadowControl": true,
+            "multiBandCel": true,
+            "variableInk": true,
+            "ambientOcclusion": true,
+            "contactShadows": true,
+            "dof": true,
+            "bloom": 0.36,
+            "motionBlur": 0.25,
+            "colorGrading": true,
+            "crf": 16,
+            "preset": "slow",
+            "audioBitrate": "192k",
+            "losslessFrames": true
+          }
+        },
+        "studioHtmlBytes": 5244977
+      }
+    },
+    {
+      "index": 10,
+      "id": "visual_qa",
+      "owner": "QAAgent",
+      "status": "passed",
+      "durationMs": 122.5,
+      "summary": "BENCH15 L4 1080×1920 h264/yuv420p 360f + aac 48000Hz (technical_pass=true)",
+      "metrics": {
+        "benchmarkPresent": true,
+        "movie": "renders/bench/BENCH15_Cinematic_L4.mp4",
+        "contactSheet": "renders/bench/BENCH15_Cinematic_L4.contact.jpg",
+        "video": {
+          "codec": "h264",
+          "pixFmt": "yuv420p",
+          "width": 1080,
+          "height": 1920,
+          "frames": 360,
+          "fps": "24/1"
+        },
+        "audio": {
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        "durationSec": 15,
+        "sizeBytes": 21489224,
+        "technicalPass": true,
+        "reviewFlags": [
+          "luma_change_at"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "id": "performance_optimization",
+      "owner": "OptimizationAgent",
+      "status": "passed",
+      "durationMs": 0.2,
+      "summary": "Offline single-file bundle 5.24 MB, SHA-256 chunk resume, zero paid APIs",
+      "metrics": {
+        "studioBytes": 5244977,
+        "chunkedResume": true,
+        "statelessDeterministic": true,
+        "paidApisUsed": false
+      }
+    },
+    {
+      "index": 12,
+      "id": "production_continuity",
+      "owner": "ContinuityAgent",
+      "status": "passed",
+      "durationMs": 0.4,
+      "summary": "6/6 continuity records present",
+      "metrics": {
+        "present": [
+          "AGENTS.md",
+          "PROJECT_STATE.md",
+          "QUALITY_STANDARD.md",
+          "ASSET_MANIFEST.json",
+          "QA_REPORT.json",
+          "CHANGELOG.md"
+        ],
+        "missing": []
+      }
+    }
+  ],
+  "allCriticalStagesPassed": true,
+  "visualApproval": {
+    "status": "approved",
+    "approvedBy": "user",
+    "approvedAt": "2026-12-23T15:59:18.358303+00:00",
+    "deliverable": "renders/bench/BENCH15_Cinematic_L4.mp4",
+    "sha256": "b29e97dadc23947d01fbf66e664c8ec0e24104f3aff25029f817d3c6c4a5d557",
+    "googleDriveUrl": "https://drive.google.com/file/d/1funmv4A1Xf3_QWyyEhlCo8GN7m7_rr2L/view?usp=drivesdk",
+    "note": "User confirmed: \"This time visuals are good so push it to the git\""
+  }
 }

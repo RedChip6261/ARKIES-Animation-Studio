@@ -7,11 +7,19 @@ import {MOTIONS,perform} from '../src/performance.js';
 import {T} from '../src/weave.js';
 import {characterIds} from '../src/cast.js';
 import {PLACES} from '../src/places.js';
+import {QUALITY_LEVELS,DEFAULT_QUALITY_LEVEL,getQualityPreset} from '../src/quality.js';
+import {FX} from '../src/effects.js';
 const digest=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 const ref=JSON.parse(fs.readFileSync('qa/reference/QA_REPORT.json'));
 assert.equal(ref.source_sha256,digest('baseline/approved.zip'));
 assert.equal(T.REVISION,'180');
-assert.equal(list.length,110);
+assert.equal(list.length,111);
+assert.equal(DEFAULT_QUALITY_LEVEL,4);
+assert.equal(Object.keys(QUALITY_LEVELS).length,5);
+assert.equal(getQualityPreset(4).internalWidth,1620);
+assert.equal(getQualityPreset(5).width,2160);
+assert.equal(getQualityPreset(5).supersample,1.0);
+assert(FX.includes('agni'));
 const P=fresh();
 let n=0, captions=0, samples=0;
 for(const ep of list){
@@ -26,7 +34,7 @@ for(const ep of list){
 validate(P);assert.equal(captions,1496);assert.equal(n,108);
 const d=createDriver();
 assert.equal(Object.keys(d.B).length,47);
-for(const id of ['E001','PERF','SUN']){
+for(const id of ['E001','PERF','SUN','BENCH15']){
  const e=P.edits[id];
  for(const c of e.cuts){
   assert(PLACES.some(q=>q.id===c.environment));
@@ -50,4 +58,4 @@ assert(split(e,44));validate({...P,edits:{E001:e}});
 key(s,'light',0,0,'linear');key(s,'light',40,1);assert.equal(sample(s.keys.light,20),.5);
 assert.throws(()=>read({},'__proto__.x'));
 const bad=base('E003');bad.cuts[0].start=6;assert.throws(()=>validate({...P,edits:{E003:bad}}));
-console.log(JSON.stringify({webglLibrary:T.REVISION,sourceKitVerified:true,episodes:n,captions,samples,edits:'cut, curve, ordering, unassigned and protected path tests passed',cuts:P.edits.E001.cuts.length},null,2))
+console.log(JSON.stringify({webglLibrary:T.REVISION,sourceKitVerified:true,episodes:n,captions,samples,qualityLevels:5,defaultLevel:DEFAULT_QUALITY_LEVEL,benchmarkReady:true,edits:'cut, curve, ordering, unassigned and protected path tests passed',cuts:P.edits.E001.cuts.length},null,2))

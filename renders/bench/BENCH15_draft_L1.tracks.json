@@ -1,0 +1,72 @@
+{
+  "samples": 360,
+  "samples_with_pose_data": 360,
+  "adjacent_flat_foot_pairs": 602,
+  "maxima": {
+    "camera": {
+      "value": 12.363044,
+      "frame48": 250,
+      "actor": "camera"
+    },
+    "camera_pan": {
+      "value": 0.565034,
+      "frame48": 268,
+      "actor": "camera"
+    },
+    "head": {
+      "value": 5.380255,
+      "frame48": 186,
+      "actor": "krishna[0]"
+    },
+    "root": {
+      "value": 4.592204,
+      "frame48": 190,
+      "actor": "krishna[0]"
+    },
+    "head_turn": {
+      "value": 0.76104,
+      "frame48": 376,
+      "actor": "krishna[0]"
+    },
+    "feet": {
+      "value": 16.213516,
+      "frame48": 224,
+      "actor": "krishna[0] left"
+    },
+    "plant_drift": {
+      "value": 2.6e-05,
+      "frame48": 220,
+      "actor": "krishna[0] right"
+    },
+    "palms": {
+      "value": 17.350304,
+      "frame48": 222,
+      "actor": "krishna[0] right"
+    },
+    "knees": {
+      "value": 10.797785,
+      "frame48": 222,
+      "actor": "krishna[0] left"
+    },
+    "elbows": {
+      "value": 11.293506,
+      "frame48": 318,
+      "actor": "krishna[0] right"
+    }
+  },
+  "thresholds": {
+    "camera": 90,
+    "camera_pan": 5,
+    "plant_drift": 0.5,
+    "head": 30,
+    "head_turn": 13,
+    "root": 25,
+    "palms": 54,
+    "feet": 36,
+    "elbows": 39,
+    "knees": 28
+  },
+  "identity_change_at": [],
+  "inspect_frame48": {},
+  "scope": "Only adjacent same-shot samples. Distances are pattern units per 48 Hz tick. Angles are degrees per tick. Plant drift uses world ankle XZ and actor-flat foot markers. Deliberate moves may trigger review. Contact skin, garment penetration and heel roll need visual review."
+}

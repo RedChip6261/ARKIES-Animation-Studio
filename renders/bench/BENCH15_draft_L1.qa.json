@@ -1,0 +1,114 @@
+{
+  "technical_pass": true,
+  "errors": [],
+  "review": [
+    "luma_change_at"
+  ],
+  "faststart": true,
+  "sha256": "38cbf3723ebd8cc4b06da215ec304ff4e6b21499059c4c83f42cf785ec92766b",
+  "max_pts_error_seconds": 3e-07,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 480,
+      "height": 854,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "360"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "contact_frames": [
+    0,
+    24,
+    45,
+    48,
+    72,
+    96,
+    120,
+    133,
+    144,
+    168,
+    191,
+    204,
+    215,
+    239,
+    263,
+    287,
+    296,
+    311,
+    335,
+    359
+  ],
+  "decoded_frames": 360,
+  "duplicate_at": [],
+  "near_freeze_ranges": [],
+  "low_contrast_ranges": [],
+  "luma_change_at": [
+    92,
+    234
+  ],
+  "mean_luma_range": [
+    82.46,
+    160.75
+  ],
+  "mean_volume_dBFS": -22.2,
+  "max_volume_dBFS": -4.3,
+  "audio_minus_video_seconds": 0.0,
+  "scope": "Decoded video, timestamps, audio duration/levels and temporal review flags. Manual shot, anatomy, captions and dialogue review still required.",
+  "job": {
+    "width": 480,
+    "fps": 24,
+    "start": 0,
+    "end": 720,
+    "subtitles": true,
+    "quality": 1,
+    "format": "jpeg",
+    "episodeId": "BENCH15",
+    "name": "BENCH15_draft_L1",
+    "height": 854
+  },
+  "recipe": {
+    "html": "314a73ba3e371df22543c3ee0bfce4175e7cf6d26158ce88c8f208af87dfc23f",
+    "project": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "driver": "d13c995605aea55d9683cad759024db5e6cd902c43666558d83741b04a4c4958",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "chromium": "159.0.8154.6",
+    "chunk": 96,
+    "crf": 24,
+    "preset": "veryfast",
+    "job": {
+      "width": 480,
+      "fps": 24,
+      "start": 0,
+      "end": 720,
+      "subtitles": true,
+      "quality": 1,
+      "format": "jpeg",
+      "episodeId": "BENCH15",
+      "name": "BENCH15_draft_L1",
+      "height": 854
+    }
+  },
+  "reused_frames": 0,
+  "audio": {
+    "source": "audio/voices/BENCH15.m4a",
+    "mode": "master"
+  },
+  "unassigned": [],
+  "capture_duplicate_at": [],
+  "review_frame48": [],
+  "elapsed_seconds": 238.54
+}

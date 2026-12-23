@@ -29,16 +29,34 @@ def identity(value):
     return hashlib.sha256(text.encode()).hexdigest()
 
 
+QUALITY_LEVELS = {
+    1: dict(id="draft", width=480, height=854, fps=24, supersample=1.0, crf=24, preset="veryfast", audio_bitrate="128k", fmt="jpeg"),
+    2: dict(id="test", width=720, height=1280, fps=24, supersample=1.0, crf=20, preset="medium", audio_bitrate="160k", fmt="jpeg"),
+    3: dict(id="production", width=1080, height=1920, fps=24, supersample=1.0, crf=18, preset="slow", audio_bitrate="192k", fmt="png"),
+    4: dict(id="cinematic", width=1080, height=1920, fps=24, supersample=1.5, crf=17, preset="slow", audio_bitrate="192k", fmt="png"),
+    5: dict(id="master", width=2160, height=3840, fps=24, supersample=1.0, crf=16, preset="slow", audio_bitrate="192k", fmt="png"),
+}
+
+
 def settings(entry, args):
     eid = entry["episodeId"]
-    if not isinstance(eid, str) or not re.fullmatch(r"SUN|PERF|E\d{3}", eid):
-        raise ValueError("Expected SUN, PERF or an episode such as E001")
+    if not isinstance(eid, str) or not re.fullmatch(r"SUN|PERF|BENCH15|E\d{3}", eid):
+        raise ValueError("Expected SUN, PERF, BENCH15 or an episode such as E001")
     name = entry.get("name") or eid
     if not isinstance(name, str) or name.startswith(".") or re.search(r"[/\\\x00-\x1f]", name):
         raise ValueError("Job name must be a filename stem")
-    base = dict(width=args.width, fps=args.fps, start=args.start, end=args.end,
-                subtitles=not args.no_subtitles)
-    base.update({k: entry[k] for k in base if k in entry})
+    q_level = entry.get("quality", args.quality)
+    qp = QUALITY_LEVELS[q_level] if q_level else None
+    base = dict(
+        width=args.width if args.width is not None else (qp["width"] if qp else 1080),
+        fps=args.fps if args.fps is not None else (qp["fps"] if qp else 24),
+        start=args.start,
+        end=args.end,
+        subtitles=not args.no_subtitles,
+        quality=q_level or 4,
+        format=args.frame_format or (qp["fmt"] if qp else "png"),
+    )
+    base.update({k: entry[k] for k in ("width", "fps", "start", "end", "subtitles", "quality", "format") if k in entry})
     for key in ("width", "fps", "start", "end"):
         if key == "end" and base[key] in (None, ""):
             base[key] = None
@@ -49,7 +67,8 @@ def settings(entry, args):
     w = base["width"]
     if w < 2 or w % 2 or base["fps"] not in (24, 48):
         raise ValueError("Width must be positive and even. Use 24 or 48 fps.")
-    base.update(episodeId=eid, name=name, height=2 * round(w * 8 / 9))
+    h = qp["height"] if (qp and w == qp["width"]) else 2 * round(w * 8 / 9)
+    base.update(episodeId=eid, name=name, height=h)
     return base
 
 
@@ -82,28 +101,50 @@ def cached(path, frames):
 
 def capture(page, job, frames, path, errors, args):
     partial = path.with_suffix(".part.mp4")
-    opts = {k: job[k] for k in ("width", "height", "subtitles")}
-    # One input packet per sampled pose. No JPEG directory or wall-clock capture.
-    # Keep PTS == DTS so even a one-picture final segment can be joined
-    # without a reorder delay changing avg_frame_rate or the audio alignment.
+    fmt = job.get("format", "png")
+    is_png = fmt == "png"
+    opts = dict(
+        width=job["width"],
+        height=job["height"],
+        outWidth=job["width"],
+        outHeight=job["height"],
+        subtitles=job["subtitles"],
+        quality=job.get("quality", 4),
+        format=fmt,
+    )
+    in_codec = "png" if is_png else "mjpeg"
+    vf = (
+        "scale=out_color_matrix=bt709,format=yuv420p,setsar=1"
+        if is_png
+        else "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1"
+    )
     cmd = FF + ["-filter_threads", "1", "-f", "image2pipe", "-framerate", str(job["fps"]),
-                "-vcodec", "mjpeg", "-i", "pipe:0", "-an", "-vf",
-                "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1",
+                "-vcodec", in_codec, "-i", "pipe:0", "-an", "-vf", vf,
                 "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709",
                 "-c:v", "libx264", "-bf", "0", "-crf", str(args.crf), "-preset", args.preset, "-threads", "2",
                 "-video_track_timescale", "48000", "-movie_timescale", "48000", str(partial)]
     rows = []
+    save_dir = args.save_frames.resolve() if args.save_frames else None
+    if save_dir:
+        save_dir.mkdir(parents=True, exist_ok=True)
     proc = sp.Popen(cmd, stdin=sp.PIPE)
     try:
         for frame in frames:
             stats, data = page.evaluate("([f,o]) => window.arkies.snap(f,o)", [frame, opts])
             if errors:
                 raise RuntimeError(errors[-1])
-            jpg = base64.b64decode(data, validate=True)
-            if not jpg.startswith(b"\xff\xd8") or not jpg.endswith(b"\xff\xd9"):
-                raise RuntimeError(f"Invalid captured frame {frame}")
-            proc.stdin.write(jpg)
-            rows.append(dict(frame48=frame, jpegSha256=hashlib.sha256(jpg).hexdigest(), stats=stats))
+            raw = base64.b64decode(data, validate=True)
+            if is_png:
+                if not raw.startswith(b"\x89PNG\r\n\x1a\n"):
+                    raise RuntimeError(f"Invalid PNG frame {frame}")
+            else:
+                if not raw.startswith(b"\xff\xd8") or not raw.endswith(b"\xff\xd9"):
+                    raise RuntimeError(f"Invalid JPEG frame {frame}")
+            if save_dir:
+                ext = "png" if is_png else "jpg"
+                (save_dir / f"frame_{frame:06d}.{ext}").write_bytes(raw)
+            proc.stdin.write(raw)
+            rows.append(dict(frame48=frame, jpegSha256=hashlib.sha256(raw).hexdigest(), stats=stats))
         proc.stdin.close()
         if proc.wait():
             raise RuntimeError("FFmpeg chunk encode failed")
@@ -124,6 +165,8 @@ def capture(page, job, frames, path, errors, args):
 def soundtrack(folder, job, script, args):
     if job["episodeId"] == "SUN":
         return ROOT / "data/play.m4a", {"source": "data/play.m4a"}
+    if job["episodeId"] == "BENCH15":
+        return ROOT / "audio/voices/BENCH15.m4a", {"source": "audio/voices/BENCH15.m4a", "mode": "master"}
     script_path = folder / "script.json"
     save(script_path, script)
     dest = folder / job["episodeId"]
@@ -157,7 +200,7 @@ def mux(folder, pieces, sound, job, nframes, full):
     cmd = FF + ["-f", "concat", "-safe", "1", "-i", str(listing), "-i", str(sound),
                 "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-video_track_timescale", "48000",
                 "-movie_timescale", "48000", "-movflags", "+faststart"]
-    if job["episodeId"] == "SUN" and full:
+    if job["episodeId"] in ("SUN", "BENCH15") and full:
         cmd += ["-c:a", "copy"]
     else:
         # Each 48 Hz timeline frame is exactly 1,000 samples on the studio bus.
@@ -260,21 +303,25 @@ def render(job, project, args):
 
 def parser():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("episode", nargs="?", help="SUN or E001 through E108")
+    p.add_argument("episode", nargs="?", help="SUN, PERF, BENCH15 or E001 through E108")
     p.add_argument("--project", type=Path, help="JSON project exported by the editor")
     p.add_argument("--queue", type=Path, help="JSON render queue exported by the editor")
     p.add_argument("--html", type=Path, default=ROOT / "ARKIES_Studio.html")
     p.add_argument("--out", type=Path, default=Path("renders"))
     p.add_argument("--name", help="Output filename stem for a single job")
-    p.add_argument("--width", type=int, default=1080)
-    p.add_argument("--fps", type=int, default=48, choices=(24, 48))
+    p.add_argument("--quality", type=int, choices=(1, 2, 3, 4, 5), default=4,
+                   help="1:480p draft, 2:720p test, 3:1080p prod, 4:1080p supersampled (default), 5:native 4K")
+    p.add_argument("--width", type=int, help="Override preset output width")
+    p.add_argument("--fps", type=int, choices=(24, 48), help="Override preset frame rate")
+    p.add_argument("--frame-format", choices=("png", "jpeg"), help="Intermediate frame format (default from quality)")
+    p.add_argument("--save-frames", type=Path, help="Optionally persist intermediate lossless frames to directory")
     p.add_argument("--start", type=int, default=0, help="First frame, always 48 Hz")
     p.add_argument("--end", type=int, help="Exclusive last boundary, always 48 Hz")
     p.add_argument("--no-subtitles", action="store_true")
     p.add_argument("--chunk", type=int, default=96, help="Output pictures per checkpoint")
     p.add_argument("--fresh", action="store_true", help="Ignore any reusable chunks")
-    p.add_argument("--crf", type=int, default=15)
-    p.add_argument("--preset", choices=("veryfast", "fast", "medium", "slow"), default="fast")
+    p.add_argument("--crf", type=int, help="Override preset CRF (16-18 recommended for Level 3-5)")
+    p.add_argument("--preset", choices=("veryfast", "fast", "medium", "slow"), help="Override preset x264 speed")
     p.add_argument("--audio", choices=("auto", "master", "score", "takes"), default="auto")
     p.add_argument("--voices", type=Path)
     p.add_argument("--require-dialogue", action="store_true", help="Fail on missing episode voice takes")
@@ -288,6 +335,11 @@ def main():
     a = p.parse_args()
     if bool(a.episode) == bool(a.queue):
         p.error("Specify an episode or --queue")
+    qp = QUALITY_LEVELS[a.quality]
+    if a.crf is None:
+        a.crf = qp["crf"]
+    if a.preset is None:
+        a.preset = qp["preset"]
     if a.chunk < 1 or not 0 <= a.crf <= 51:
         p.error("Chunk must be positive and CRF in 0–51")
     q = read(a.queue) if a.queue else {"jobs": [dict(episodeId=a.episode, name=a.name)]}
