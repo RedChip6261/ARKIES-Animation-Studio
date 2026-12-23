@@ -1,7 +1,7 @@
 {
   "project": "ARKIES Animation Studio",
   "series": "Adrishya Agni (అదృశ్య అగ్ని)",
-  "generated_at_utc": "2026-12-23T03:18:44.897427+00:00",
+  "generated_at_utc": "2026-12-23T03:33:57.482907+00:00",
   "repository_url": "https://github.com/RedChip6261/ARKIES-Animation-Studio",
   "visibility": "PUBLIC",
   "branch": "dev/v1.2.0-resume",
@@ -10,7 +10,7 @@
   "github_release_status": "unavailable_via_proxy (uploads.github.com returned HTTP 401; all assets stored directly in Git instead)",
   "summary": {
     "git_file_count": 548,
-    "git_total_bytes": 425451362,
+    "git_total_bytes": 425451574,
     "git_total_mib": 405.74,
     "secret_scan_hits": 0,
     "git_lfs_used": false,
@@ -20,8 +20,8 @@
   "files": [
     {
       "path": ".agent/skills/arkies-production/SKILL.md",
-      "size_bytes": 3146,
-      "sha256": "d18f3b1bc60310a53f398a9675302e9ac30712c0e1d42075905883efa10a3eb3",
+      "size_bytes": 3406,
+      "sha256": "7f47cd9b1ab1538603c869fb5a1339f6e473259c362f55d0381a580f028a2e34",
       "storage": "git",
       "location": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/dev/v1.2.0-resume/.agent/skills/arkies-production/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/RedChip6261/ARKIES-Animation-Studio/dev/v1.2.0-resume/.agent/skills/arkies-production/SKILL.md",
@@ -83,8 +83,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "size_bytes": 6391,
-      "sha256": "61933fcd0651f1b88106337e30094169834f785aa2a91fc786673c75ce52b2ab",
+      "size_bytes": 6764,
+      "sha256": "a22cf095cd8697f426e0e1fb0bb00a15782ee86d0fd7e0500a2a08b96d704d7b",
       "storage": "git",
       "location": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/dev/v1.2.0-resume/HANDOFF.md",
       "raw_url": "https://raw.githubusercontent.com/RedChip6261/ARKIES-Animation-Studio/dev/v1.2.0-resume/HANDOFF.md",
@@ -731,8 +731,8 @@
     },
     {
       "path": "production/context/CHECKPOINT.md",
-      "size_bytes": 2222,
-      "sha256": "3e1e56dace553730085e8760149692494a0286108fac5c3139533f3af6d76f17",
+      "size_bytes": 2511,
+      "sha256": "b14cdc67d7c43ab4afdb0584c3b92de3963e4b2cc051b228d8203ed61ab0b8c5",
       "storage": "git",
       "location": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/dev/v1.2.0-resume/production/context/CHECKPOINT.md",
       "raw_url": "https://raw.githubusercontent.com/RedChip6261/ARKIES-Animation-Studio/dev/v1.2.0-resume/production/context/CHECKPOINT.md",
@@ -740,8 +740,8 @@
     },
     {
       "path": "production/context/SESSION_STATE.json",
-      "size_bytes": 3595,
-      "sha256": "c1f78dde4c4070979e235e8bff7ff4165821b5a1176f707cac8ca6486e71c26f",
+      "size_bytes": 2885,
+      "sha256": "78a305bb94be2863c4eac79dd07166657d646453c5ef5aac829e437c2572fd49",
       "storage": "git",
       "location": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/dev/v1.2.0-resume/production/context/SESSION_STATE.json",
       "raw_url": "https://raw.githubusercontent.com/RedChip6261/ARKIES-Animation-Studio/dev/v1.2.0-resume/production/context/SESSION_STATE.json",
@@ -750,7 +750,7 @@
     {
       "path": "production/context/arkies_index.db",
       "size_bytes": 3866624,
-      "sha256": "0bc9d41dadef6465add1bac4d30c66af4c4ed5ba602065fa7dc982500a4907e6",
+      "sha256": "c7979fe35a50487b52da5e8475321eeaf37596304305b36125ec9297a3fd8a1f",
       "storage": "git",
       "location": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/dev/v1.2.0-resume/production/context/arkies_index.db",
       "raw_url": "https://raw.githubusercontent.com/RedChip6261/ARKIES-Animation-Studio/dev/v1.2.0-resume/production/context/arkies_index.db",

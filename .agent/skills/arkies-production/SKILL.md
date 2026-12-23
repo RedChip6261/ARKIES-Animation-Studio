@@ -22,7 +22,7 @@ Read `MASTER_PROMPT.md` at repository root and run `bash tools/ctx/recover.sh` f
 3. Build: apply incremental patches only; preserve pinned Three.js `r180`, organic anatomy, cel shading, natural motion, Telugu dialogue, and 2.5D staging. Never sacrifice animation quality for token savings.
 4. Test: run deterministic `arkies_ctx.py qa` first (SHA-256 cached). Rebuild `ARKIES_Studio.html` (`npm run studio`) when source/project changes, then run targeted visual review in headless Chrome on affected frames. If unable to inspect, mark blocked.
 5. Repair: assign defect to responsible role (canon, rig, animation, direction, FX, audio, render). Max 3 bounded repair attempts before recording evidence and escalating.
-6. Checkpoint: run `arkies_ctx.py checkpoint`, update `QA_REPORT_DEV_RESUME.md` when visual QA runs, commit and push on feature branch (`dev/v1.2.0-resume`). Never claim token savings without measured `metrics` output.
+6. Checkpoint & Sync: **EVERYTHING must be synced to the GitHub repo** (`origin/dev/v1.2.0-resume`) — never leave completed source edits, audio, renders, QA artifacts, docs, or checkpoints local-only. After each milestone, run `arkies_ctx.py checkpoint`, update `QA_REPORT_DEV_RESUME.md` / `CHECKSUMS.sha256` / `MANIFEST.json` (use lossless `<=7.5 MiB` split chunks under `archives/` when needed), commit, and push. Never claim token savings without measured `metrics` output.
 7. Gate: stop for approval of major visual redesigns, completed Episode 1 master, and `main` merges.
 
 ## Status vocabulary

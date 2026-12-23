@@ -21,6 +21,7 @@ python3 tools/ctx/arkies_ctx.py qa
 - **NEVER** move existing files in `src/`, `projects/`, `audio/`, `story/`, `tools/` in ways that break imports or `tools/test.mjs` invariants.
 - **Free/open-source tools only.** No paid APIs, no unauthorized Drive uploads, no fabricated canon or fake assets.
 - **Always visually inspect rendered frames** after shader/VFX/rig edits before claiming a visual fix passed.
+- **ALWAYS sync everything to the GitHub repo** (`origin/dev/v1.2.0-resume`): every completed code change, audio file, render/preview, QA report, checkpoint, doc, and archive must be committed and pushed (with `CHECKSUMS.sha256` and `MANIFEST.json` kept up to date; split files `>50–75 MiB` or for Antigravity uploads into `<=7.5 MiB` lossless chunks under `archives/`).
 
 ## 3. Repository Map (Preserved Paths)
 | Path | Contents |

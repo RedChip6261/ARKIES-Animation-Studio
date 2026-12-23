@@ -1,27 +1,10 @@
 {
-  "updated_at": "2026-12-23T03:18:42Z",
+  "updated_at": "2026-12-23T03:33:52Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "db9b548",
+  "head": "44bd960",
   "dirty_files": [
-    "M  HANDOFF.md",
-    "M  PROJECT_STATE.md",
-    "A  archives/qa_passes/ARKIES_QA_Pass_Captures.tar.gz",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_000.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_001.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_002.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_003.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_004.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_005.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_006.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_007.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_008.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_009.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_010.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_011.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_012.bin",
-    "A  archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_013.bin",
-    "A  archives/split_v1.2.0/RELEASE_CHECKSUMS.sha256",
-    "A  archives/stems/ARKIES_E001_Demucs_Stems.tar.gz",
+    "M .agent/skills/arkies-production/SKILL.md",
+    " M HANDOFF.md",
     " M production/context/arkies_index.db"
   ],
   "index": {
@@ -30,14 +13,14 @@
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "db9b548",
+    "commit_sha": "44bd960",
     "branch": "dev/v1.2.0-resume",
-    "title": "Complete GitHub sync: split v1.2.0 archive, demucs stems, QA captures, manifest & checksums",
+    "title": "Persist mandatory GitHub sync policy in skill, handoff docs, and decision log",
     "status": "completed",
-    "verification": "All large archives stored in Git (uploads.github.com returned HTTP 401 in remote proxy); reconstruct.sh verified 14/14 parts byte-exact",
-    "next_action": "Verify fresh clone integrity against CHECKSUMS.sha256 and MANIFEST.json"
+    "verification": "Updated .agent/skills/arkies-production/SKILL.md, HANDOFF.md, persistent arkies-production skill, CHECKSUMS.sha256, and MANIFEST.json",
+    "next_action": "Await user direction (e.g. render Nirbala_E001_v3_Showcase_48fps.mp4 and push immediately to GitHub)."
   },
-  "next_action": "Verify fresh clone integrity against CHECKSUMS.sha256 and MANIFEST.json",
+  "next_action": "Await user direction (e.g. render Nirbala_E001_v3_Showcase_48fps.mp4 and push immediately to GitHub).",
   "open_issues": [
     {
       "id": 5,
@@ -65,6 +48,11 @@
     }
   ],
   "active_decisions": [
+    {
+      "topic": "git-sync-policy",
+      "decision": "Everything (source edits, audio, renders, previews, QA reports, docs, checkpoints, archives) must be synced to origin/dev/v1.2.0-resume with updated CHECKSUMS.sha256 and MANIFEST.json; split large files <=7.5 MiB when required.",
+      "status": "active"
+    },
     {
       "topic": "Context optimization",
       "decision": "Use tools/ctx/arkies_ctx.py (SQLite FTS5 + SHA-256 cache) and bash tools/ctx/recover.sh for all retrieval, QA, and checkpoints.",
