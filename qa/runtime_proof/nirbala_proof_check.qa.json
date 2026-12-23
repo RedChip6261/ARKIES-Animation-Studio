@@ -1,0 +1,798 @@
+{
+  "technical_pass": true,
+  "errors": [],
+  "review": [
+    "luma_change_at"
+  ],
+  "faststart": true,
+  "sha256": "932f879373c3ea564d4068acd0ce676ab1fe0e240456377ff83fe3daa09e1bc8",
+  "max_pts_error_seconds": 3e-07,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 360,
+      "height": 640,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "60.000000",
+      "nb_frames": "1440",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "60.000000",
+      "nb_frames": "2814"
+    }
+  ],
+  "contact_frames": [
+    0,
+    23,
+    89,
+    96,
+    163,
+    192,
+    235,
+    288,
+    300,
+    349,
+    384,
+    386,
+    423,
+    478,
+    480,
+    537,
+    576,
+    592,
+    641,
+    672,
+    693,
+    760,
+    767,
+    828,
+    863,
+    879,
+    919,
+    959,
+    961,
+    1030,
+    1055,
+    1099,
+    1151,
+    1160,
+    1219,
+    1247,
+    1279,
+    1343,
+    1366,
+    1427,
+    1439
+  ],
+  "decoded_frames": 1440,
+  "duplicate_at": [],
+  "near_freeze_ranges": [],
+  "low_contrast_ranges": [],
+  "luma_change_at": [
+    47,
+    326,
+    373,
+    447,
+    511,
+    565,
+    621,
+    663,
+    797,
+    984,
+    1078,
+    1122,
+    1240,
+    1415
+  ],
+  "mean_luma_range": [
+    84.22,
+    155.51
+  ],
+  "mean_volume_dBFS": -22.0,
+  "max_volume_dBFS": -3.1,
+  "audio_minus_video_seconds": 0.0,
+  "scope": "Decoded video, timestamps, audio duration/levels and temporal review flags. Manual shot, anatomy, captions and dialogue review still required.",
+  "job": {
+    "width": 360,
+    "fps": 24,
+    "start": 0,
+    "end": 2880,
+    "subtitles": true,
+    "episodeId": "E001",
+    "name": "Nirbala_E001_Workprint",
+    "height": 640
+  },
+  "sourceRecipe": {
+    "html": "73bd0df528f811f5d55c0bd7ffdb997963f108a27b518db15f73d6fce2caf3bb",
+    "project": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "driver": "e1b4b5da7dce70647776a49d69f8f40ef356b45fdb64a4777d8f58e6122d7999",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "chromium": "138.0.7204.0",
+    "chunk": 48,
+    "crf": 15,
+    "preset": "fast",
+    "job": {
+      "width": 360,
+      "fps": 24,
+      "start": 0,
+      "end": 7200,
+      "subtitles": true,
+      "episodeId": "E001",
+      "name": "Nirbala_E001_Workprint",
+      "height": 640
+    }
+  },
+  "sourceReceipts": 30,
+  "pictureSources": {
+    "0": {
+      "recipe": "29b12d672f305c902e280e77b371ea53a52cfbbf3613d95d1f86458746e0db3c",
+      "receipt": "1821c08a97a26ff400426b34b58baebffb8ae5ca8444a17e28eea3e4d4263b69",
+      "video": "eefba7cd26530a1cf49919c31ab21f8f76cbca4ca7ee724c7418acf1ba92dcfb"
+    },
+    "48": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "9623b18e775a178d8c457b5c5eeb43b075da4deb79d741d53d595175937d5c16",
+      "video": "bebad1f8a51395a5c9ba6dd77df703fa75bbee6eae0524d5c136b94e91973ec5"
+    },
+    "96": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "819a6c54f662550fb70cd97fd99b6915078060c96312e5c96a3e0c082e7042ec",
+      "video": "f8dba5ba2967cc37938309e022833108adaa66982d585cac3f846cdcf26b86b2"
+    },
+    "144": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "8f082d1eddf33aaac493136880fc1f33543054ad81f0d62a9e4b76ddcf6c7632",
+      "video": "430ecbcc31be80fcd9052ef405d379e5633d851a67fa3bc030d16f150576c052"
+    },
+    "192": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "1b45c8589502c7226650f6751b8f55fd69ab3fbd99a02679ed9262239e28c3d8",
+      "video": "432840733db2b855320536f8f43ad964ffc56e08f0c944b47e46cf6e4c6d9d50"
+    },
+    "240": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "2c26772fa5e23b5bc95f549336a75e0f72f613bfaf5f8bfd99851315f58e1364",
+      "video": "3b8baf173f87ad360b625521ff0103bf17211c5a2fc6ff2eb556fffd04c706e3"
+    },
+    "288": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "dad5a36d53548e62cbc55d93b01c99de0e13d3a9258bbb935edf2c2628c33b5e",
+      "video": "38841aafc49898ca6a574bfb721cb757841aa075dd86ae3df1bd6f596bcf7e87"
+    },
+    "336": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "4f0e9fa48c22d5fd9031c0a4f1dab305d27b95dcd61456f6fd6efa579eadc69f",
+      "video": "b8d1bb65caa4bf58eb0bcd69446bc5c6bd2f26e19aa6fd12d7d31b215eb1a39e"
+    },
+    "384": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "cff3577ce6a16441063c05a3cf9e7ef43a635868a2884cb1a4e88c60c539272b",
+      "video": "c88bac6cece0179c24463a6973c5cdd2c77fdf8a973450c7606976e81daee61a"
+    },
+    "432": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "95dad4fb44772c1dfb0fcd7c528f8af43d2d10005dd34898927a0e95f9725404",
+      "video": "a629ada0ae889c15809f45a4ce25ea3b740c807ef6fc5f1b945b26a9b4080141"
+    },
+    "480": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "a817699ee74a479b32da2d9f65820267afeb437209a7cbd784e20543386ad29f",
+      "video": "2b3b7f8386059f8f9eeb67d59a7f461124fde3162e38318dbb786f9366b99f96"
+    },
+    "528": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "149c8dcae64cbe2403c3e11bf0a4a806ded181eddb945f43e18ee28dba4431cf",
+      "video": "75ecf27c1fc52cbaf33e6040c141ced4cfe1fbd8db4c2b764ac2791826e6e741"
+    },
+    "576": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "b91d1657333b737ecf9fa476cfd833116855bac24207e6a1b76dadda371a41cf",
+      "video": "3f8795547dae1d252e242707f2c508ea2bc066bc92fa2c5f5c03e9ca62de219a"
+    },
+    "624": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "b3c36696766b9639be793d553c893f8e2d5cebff4c8bb49e464cf0e522957c65",
+      "video": "38023238f831a79be27cb9635c25707e8c0e18cd0293175304c13394b66c47ce"
+    },
+    "672": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "7112759124a871d64bc75eb7015743a32470f8c4b8a148410413f2d3d891def4",
+      "video": "fca3bd259a17472414d591c40e6b399e1c3dfa8a77d2e12439b1c60b971d0183"
+    },
+    "720": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "83bc9ec25a0df6c1104c54c1d75ba4fbc424bad5136fb0b86e1dcd6714d35276",
+      "video": "56d7f926d6fba756be79e23eb6b3dc840169f2d71dac246bb620e017c0e112c1"
+    },
+    "768": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "3b7ac210d96f2be8fe4579f834c8bfb07b7ee215ae921c26c8d3faeb80323d18",
+      "video": "425b51d586a2b80efe617ad869371482cd6aaa9c3104526d806ab97c02e8a4c1"
+    },
+    "816": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "6698ca87b0b580c7bdd5e4581d4a9545b1cb5960100d1f4a0045e732fb811075",
+      "video": "4970408b084ce188829585cf5b8c1c7571ecbce79ef410ffebaa1ea1c47cd208"
+    },
+    "864": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "286490aa543dd52a9a0b37eef4dd0d5549514dae6ce0529581901488e2e7e660",
+      "video": "b184e5662fcb8fb35bf66c89b4e21fae75957c5ccf4bf29a526a28114b1d5a37"
+    },
+    "912": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "e0eab4f011e7cd9da630317bf86cfe2e55ca0a0f949027b0d98c0a6ca04e838f",
+      "video": "de2e6507b3f1baf3865d03bd295c11ba2b34efb1c8e644786a7fbd2a3db5e002"
+    },
+    "960": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "694d3262ea21396b5b18e3165544a154d43fb5e162dff89baa1ef3acfaeececc",
+      "video": "c25114178da9b5d011001bd7ab764e97dd1fcee3bd833812a719e544bf23a9ba"
+    },
+    "1008": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "05783e9a493e274672b4da802336b1b2d1e009fe80b0ce419d26cf5ef9309440",
+      "video": "4a0e68084793e615b263946eeb2041435dcdfec4bf9d665c2e4aefa1c9240fde"
+    },
+    "1056": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "5e395f65f0dd8ed6b2b54e17040c59b31cff7add2db095c19f7d6d8aa5235519",
+      "video": "a072674a4e951f20ce7b9b9e0068c4c8657b254166403628691385d3bebeb90c"
+    },
+    "1104": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "8bc50c1c4d716fd1844801d05457e1cbf57e6ed6dc6060efdd6a77a72d0dba8e",
+      "video": "d340f1a676d67e85e26e39c008615c86006eaab7bd77c25fdef9da39dc9cb5bf"
+    },
+    "1152": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "3ad9f43c744d4e1d2c5cdd9bb30b6c0ab3d79af3e0e8b45e090def84d5f182e9",
+      "video": "8224476cf45005292759e59dadb2fac5dde197c005ce62d703dbf9cf1b43e22f"
+    },
+    "1200": {
+      "recipe": "1e322396f7686befbda3e2c8775517e16b8347e386668ed313b9b384e47cec34",
+      "receipt": "82ff0054f893f6f1f9cbcf10c1e418a4a8e8796c520209f122fa75d74f6e13bc",
+      "video": "0f1bbfbee168a9600ab9ef05eb235c980924e4ef755dbb161b52098672e52397"
+    },
+    "1248": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "1dad356e9547a4d6b859e53b5cb71e3c44494ab88fc2c818d60a37e5b1ada2e1",
+      "video": "f9b8e9c569e60e488cc2cce93833692b8a164d10aed897ce79a26ab76231f687"
+    },
+    "1296": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "dc8ca7ca105e822ea1d7fd3378e5b6e0cfa92e39fdb72cc536bd955e684bd979",
+      "video": "ba730af1f7b9b63c4346b55cdbd531887219baf466b0e59ee06ff43229b83aeb"
+    },
+    "1344": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "04f367e51a4cd628ab97df800ae39c8515a908db5adbdd185903eb398064601d",
+      "video": "1e8815b24c450c4f47f0d23888ef901d881ef36f48eade96b0959606dc6afddc"
+    },
+    "1392": {
+      "recipe": "9accd6ce29bb124d904ca826b00503480ce26dcdc2fd11f3e11c3060fb28066e",
+      "receipt": "e00c365e7af8fd5d43b6c667f3e5c844232f97cfee0017592f02418dc4695a8d",
+      "video": "10df8988287f7d33e46984bc757010b23f73d7965cb50b1bc907c2ba05081efd"
+    }
+  },
+  "audio": {
+    "id": "E001",
+    "mode": "master",
+    "fps": 48,
+    "frames": 7200,
+    "sampleRate": 48000,
+    "channels": 2,
+    "dialogueLines": 21,
+    "missingTakes": [],
+    "selection": "Matched indexed full mix",
+    "voiceFiles": {
+      "E001.m4a": "947b3b1079eafa716777df569f4b94e27522564b8a61ef9c731316fb9cc0162e"
+    },
+    "peakDbFS": -2.61,
+    "rmsDbFS": -21.88,
+    "seed": 62990,
+    "samplesPerChannel": 7200000,
+    "peak": 0.740056,
+    "rms": 0.0805018,
+    "dialogue": [
+      {
+        "id": "E001_S1_B1_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "నీ వంతు వచ్చాక భయపడకు మామా. నేను ఇక్కడే ఉంటా.",
+        "start": 94,
+        "end": 366,
+        "speechStart": 94,
+        "speechEnd": 272,
+        "phrases": [
+          {
+            "start": 94,
+            "end": 158,
+            "text_te": "నీ వంతు వచ్చాక"
+          },
+          {
+            "start": 166,
+            "end": 212,
+            "text_te": "భయపడకు మామా."
+          },
+          {
+            "start": 225,
+            "end": 272,
+            "text_te": "నేను ఇక్కడే ఉంటా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B1_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా.",
+        "start": 389,
+        "end": 542,
+        "speechStart": 389,
+        "speechEnd": 490,
+        "phrases": [
+          {
+            "start": 389,
+            "end": 490,
+            "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D1",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "తర్వాత కృష్ణ. నీ శక్తిని రాయిలోకి పంపించు.",
+        "start": 904,
+        "end": 1114,
+        "speechStart": 904,
+        "speechEnd": 1102,
+        "phrases": [
+          {
+            "start": 904,
+            "end": 960,
+            "text_te": "తర్వాత కృష్ణ."
+          },
+          {
+            "start": 975,
+            "end": 1102,
+            "text_te": "నీ శక్తిని రాయిలోకి పంపించు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "ఈసారి తప్పకుండా వెలుగుతుంది గురువుగారూ.",
+        "start": 1136,
+        "end": 1307,
+        "speechStart": 1136,
+        "speechEnd": 1239,
+        "phrases": [
+          {
+            "start": 1136,
+            "end": 1239,
+            "text_te": "ఈసారి తప్పకుండా వెలుగుతుంది గురువుగారూ."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B2_D3",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "ఏ స్పందనా లేదు.",
+        "start": 1330,
+        "end": 1440,
+        "speechStart": 1330,
+        "speechEnd": 1418,
+        "phrases": [
+          {
+            "start": 1330,
+            "end": 1418,
+            "text_te": "ఏ స్పందనా లేదు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B3_D1",
+        "characterId": "guru",
+        "speaker_te": "గురువు",
+        "text_te": "తర్వాతి వాళ్లు ముందుకు రండి.",
+        "start": 1813,
+        "end": 1954,
+        "speechStart": 1813,
+        "speechEnd": 1867,
+        "phrases": [
+          {
+            "start": 1813,
+            "end": 1867,
+            "text_te": "తర్వాతి వాళ్లు ముందుకు రండి."
+          }
+        ]
+      },
+      {
+        "id": "E001_S1_B3_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "నా పేరు దగ్గర మళ్లీ అడ్డగీతేనా?",
+        "start": 1976,
+        "end": 2147,
+        "speechStart": 1980,
+        "speechEnd": 2120,
+        "phrases": [
+          {
+            "start": 1980,
+            "end": 2035,
+            "text_te": "నా పేరు దగ్గర"
+          },
+          {
+            "start": 2055,
+            "end": 2120,
+            "text_te": "మళ్లీ అడ్డగీతేనా?"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B1_D1",
+        "characterId": "boy",
+        "speaker_te": "బాలుడు",
+        "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!",
+        "start": 2483,
+        "end": 2629,
+        "speechStart": 2484,
+        "speechEnd": 2573,
+        "phrases": [
+          {
+            "start": 2484,
+            "end": 2573,
+            "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B1_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "పక్కకు జరుగు. పాఠం నేర్చుకోవడానికి వచ్చాం, అవమానించడానికి కాదు.",
+        "start": 2651,
+        "end": 2939,
+        "speechStart": 2655,
+        "speechEnd": 2858,
+        "phrases": [
+          {
+            "start": 2655,
+            "end": 2689,
+            "text_te": "పక్కకు జరుగు."
+          },
+          {
+            "start": 2717,
+            "end": 2778,
+            "text_te": "పాఠం నేర్చుకోవడానికి వచ్చాం,"
+          },
+          {
+            "start": 2797,
+            "end": 2858,
+            "text_te": "అవమానించడానికి కాదు."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D1",
+        "characterId": "boy",
+        "speaker_te": "బాలుడు",
+        "text_te": "వీడికి కనీసం ప్రాణశక్తి కూడా లేదు!",
+        "start": 3251,
+        "end": 3422,
+        "speechStart": 3273,
+        "speechEnd": 3400,
+        "phrases": [
+          {
+            "start": 3273,
+            "end": 3317,
+            "text_te": "వీడికి కనీసం"
+          },
+          {
+            "start": 3324,
+            "end": 3400,
+            "text_te": "ప్రాణశక్తి కూడా లేదు!"
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "చీకటి రాయినే చూస్తారేం? వాడి చెయ్యి చూడండి.",
+        "start": 3445,
+        "end": 3654,
+        "speechStart": 3445,
+        "speechEnd": 3581,
+        "phrases": [
+          {
+            "start": 3445,
+            "end": 3514,
+            "text_te": "చీకటి రాయినే చూస్తారేం?"
+          },
+          {
+            "start": 3527,
+            "end": 3581,
+            "text_te": "వాడి చెయ్యి చూడండి."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B2_D3",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "వదిలెయ్ మామా. పద.",
+        "start": 3677,
+        "end": 3794,
+        "speechStart": 3677,
+        "speechEnd": 3782,
+        "phrases": [
+          {
+            "start": 3677,
+            "end": 3731,
+            "text_te": "వదిలెయ్ మామా."
+          },
+          {
+            "start": 3758,
+            "end": 3782,
+            "text_te": "పద."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B3_D1",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "వాళ్ల మాటకి నువ్వు గొడవపడితే నాకింకా బాధగా ఉంటుంది.",
+        "start": 4112,
+        "end": 4346,
+        "speechStart": 4112,
+        "speechEnd": 4340,
+        "phrases": [
+          {
+            "start": 4112,
+            "end": 4169,
+            "text_te": "వాళ్ల మాటకి"
+          },
+          {
+            "start": 4184,
+            "end": 4235,
+            "text_te": "నువ్వు గొడవపడితే"
+          },
+          {
+            "start": 4250,
+            "end": 4340,
+            "text_te": "నాకింకా బాధగా ఉంటుంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S2_B3_D2",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "సరే. కానీ నీ మీద నమ్మకం వదలను.",
+        "start": 4368,
+        "end": 4578,
+        "speechStart": 4403,
+        "speechEnd": 4559,
+        "phrases": [
+          {
+            "start": 4403,
+            "end": 4440,
+            "text_te": "సరే."
+          },
+          {
+            "start": 4453,
+            "end": 4476,
+            "text_te": "కానీ"
+          },
+          {
+            "start": 4489,
+            "end": 4559,
+            "text_te": "నీ మీద నమ్మకం వదలను."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B1_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "ఒక్క నిమిషం ఆగు. అక్కడ ఏదో గుర్తు ఉంది.",
+        "start": 4862,
+        "end": 5102,
+        "speechStart": 4866,
+        "speechEnd": 5004,
+        "phrases": [
+          {
+            "start": 4866,
+            "end": 4909,
+            "text_te": "ఒక్క నిమిషం ఆగు."
+          },
+          {
+            "start": 4935,
+            "end": 5004,
+            "text_te": "అక్కడ ఏదో గుర్తు ఉంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B1_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "రాయి మీదా? నా చేతి ముద్రలే కదా.",
+        "start": 5125,
+        "end": 5334,
+        "speechStart": 5125,
+        "speechEnd": 5303,
+        "phrases": [
+          {
+            "start": 5125,
+            "end": 5183,
+            "text_te": "రాయి మీదా?"
+          },
+          {
+            "start": 5216,
+            "end": 5303,
+            "text_te": "నా చేతి ముద్రలే కదా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D1",
+        "characterId": "shiva",
+        "speaker_te": "శివ",
+        "text_te": "రాయి చెప్పిందే నిజమైతే, నాకు తెలిసిన కృష్ణ ఎవడు?",
+        "start": 5565,
+        "end": 5805,
+        "speechStart": 5567,
+        "speechEnd": 5770,
+        "phrases": [
+          {
+            "start": 5567,
+            "end": 5644,
+            "text_te": "రాయి చెప్పిందే నిజమైతే,"
+          },
+          {
+            "start": 5694,
+            "end": 5770,
+            "text_te": "నాకు తెలిసిన కృష్ణ ఎవడు?"
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D2",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "నాకూ అదే తెలుసుకోవాలనుంది.",
+        "start": 5827,
+        "end": 5947,
+        "speechStart": 5827,
+        "speechEnd": 5923,
+        "phrases": [
+          {
+            "start": 5827,
+            "end": 5923,
+            "text_te": "నాకూ అదే తెలుసుకోవాలనుంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B2_D3",
+        "characterId": "narrator",
+        "speaker_te": "కథకుడు",
+        "text_te": "ఆ రోజు రాయి వెలగలేదు. కానీ దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది.",
+        "start": 5970,
+        "end": 6302,
+        "speechStart": 5970,
+        "speechEnd": 6302,
+        "phrases": [
+          {
+            "start": 5970,
+            "end": 6047,
+            "text_te": "ఆ రోజు రాయి వెలగలేదు."
+          },
+          {
+            "start": 6069,
+            "end": 6093,
+            "text_te": "కానీ"
+          },
+          {
+            "start": 6125,
+            "end": 6302,
+            "text_te": "దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B3_D1",
+        "characterId": "krishna",
+        "speaker_te": "కృష్ణ",
+        "text_te": "ఏదో వేడిగా అనిపించింది... ఏం లేదు. పద మామా.",
+        "start": 6536,
+        "end": 6797,
+        "speechStart": 6536,
+        "speechEnd": 6769,
+        "phrases": [
+          {
+            "start": 6536,
+            "end": 6626,
+            "text_te": "ఏదో వేడిగా అనిపించింది..."
+          },
+          {
+            "start": 6691,
+            "end": 6720,
+            "text_te": "ఏం లేదు."
+          },
+          {
+            "start": 6733,
+            "end": 6769,
+            "text_te": "పద మామా."
+          }
+        ]
+      },
+      {
+        "id": "E001_S3_B3_D2",
+        "characterId": "narrator",
+        "speaker_te": "కథకుడు",
+        "text_te": "అతడికి తెలియని ప్రశ్న అతనితో ఇంటికి నడిచింది.",
+        "start": 6819,
+        "end": 7034,
+        "speechStart": 6819,
+        "speechEnd": 7034,
+        "phrases": [
+          {
+            "start": 6819,
+            "end": 6915,
+            "text_te": "అతడికి తెలియని ప్రశ్న"
+          },
+          {
+            "start": 6938,
+            "end": 7034,
+            "text_te": "అతనితో ఇంటికి నడిచింది."
+          }
+        ]
+      }
+    ],
+    "audioCues": [],
+    "automaticFoley": [],
+    "sourceSha256": "6eeb2ce72b6f812841dd955757730cff0062c458ca6ecb473330c45e4b5750da",
+    "outputSha256": "b8fa97dab8e1259077dd57fedb2092bcde078a62930b93474850fa9a65f20f48",
+    "provenance": {
+      "source": "ARKIES_Vector_108/voices/E001.m4a",
+      "origin": "Nirbala earlier complete Telugu mix, identified by the ARKIES_Vector_108 project readme. Existing recording including music and FX. No dialogue isolation or new voice synthesis.",
+      "source_episode_sha256": "1031c7875dbfda42a906d1a1cbd662161bf53ef70e4f3ccb50fe253063658de3",
+      "source_master_sha256": "947b3b1079eafa716777df569f4b94e27522564b8a61ef9c731316fb9cc0162e",
+      "review_mp3_sha256": "11a09d346c2a1d5504c685f6aa02008d9fbe6f87cbc9ef3a990885fdeb007061",
+      "durationSeconds": 150,
+      "channels": 2,
+      "sampleRate": 48000,
+      "priorMeasuredLUFS": -21.4,
+      "priorMeasuredTruePeakDb": -5.6,
+      "phraseMethod": "Manually estimated from listening and 48 Hz energy windows. Phrase text follows canon. Individual phoneme lengths are approximations.",
+      "normalization": "Peaks are mono downmix per-frame maxima normalized to full mix maximum, activity uses per-phrase weighted energy of speech band and downmix."
+    },
+    "mix_sources": {
+      "mix.py": "47482b5e1991efa3ca1f3c0fd2330c8c508d286875dbbc2ac33a26808143a228",
+      "mixer.cpp": "a6ba7899ddbdf0602e076108a945f9326ff19be19149ab59df0e4cfeb90ccf7d"
+    }
+  },
+  "review_frame48": [],
+  "capture_duplicate_at": []
+}

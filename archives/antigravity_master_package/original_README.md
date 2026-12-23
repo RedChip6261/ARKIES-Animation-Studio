@@ -1,0 +1,2 @@
+# Install
+Copy MASTER_PROMPT.md and the hidden .agent folder into the existing ARKIES repository root. The .agent/skills layout is a proposed workspace convention; if your Antigravity installation uses a different skill directory, import SKILL.md through its skill settings or use the supported directory. Open the repository in Antigravity and paste MASTER_PROMPT.md into the agent. Supply original screenplay and approved benchmark assets separately; this package does not contain them or the engine. Do not initialize a replacement project if the existing one is available.

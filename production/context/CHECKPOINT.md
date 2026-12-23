@@ -1,9 +1,9 @@
 # ARKIES Code_Zero Checkpoint
-- **Updated:** 2026-12-23T02:58:08Z
-- **Branch / HEAD:** `dev/v1.2.0-resume` @ `46c8ec4` (2 dirty)
-- **Index:** 227 files, 839 FTS5 chunks, 11 cache entries
-- **Latest milestone:** [completed] E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4) — build:studio PASS; arkies_ctx qa 9/9 PASS; 11x 1080x1920 v3 frames inspected; audio/voices_v3/E001.m4a matched & clean (-22.0 dB mean / -4.1 dB max); pushed 46c8ec4 to dev/v1.2.0-resume
-- **Next action:** Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render.
+- **Updated:** 2026-12-23T03:14:18Z
+- **Branch / HEAD:** `dev/v1.2.0-resume` @ `b444282` (30 dirty)
+- **Index:** 227 files, 842 FTS5 chunks, 11 cache entries
+- **Latest milestone:** [syncing] Complete GitHub synchronization (archives, QA frames, reconstruct scripts, continuity docs, release) — 0 secret hits; backup branch backup/pre-sync-20261223 pushed; reconstruct.sh verified 14/14 parts byte-exact
+- **Next action:** Push sync commit, publish GitHub Release v1.2.0-resume-sync-20261223, run fresh-clone integrity verification
 
 ## Open Issues
 - [#5 medium/user] E001 workprint rendered (3600f, 0 visibility flags, 0.0s AV drift); awaiting human audio/playback review before 1080x1920 master. (`renders/Nirbala_E001_Workprint.mp4`)
@@ -16,6 +16,7 @@
 - **Baseline preservation:** Keep main, tag v1.2.0 (df815d6), baseline/approved.zip, and Krishna_360.html immutable; do all work on dev/v1.2.0-resume.
 
 ## Recent Milestones
+- `b444282` [syncing] Complete GitHub synchronization (archives, QA frames, reconstruct scripts, continuity docs, release)
 - `46c8ec4` [completed] E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4)
 - `1d5a7ae` [completed] E001 v2 audio (demucs+male Krishna+score), village staging, props & 1080p VFX verified
 - `80d4268` [completed] Full 3600-frame E001 workprint rendered and QA-reviewed

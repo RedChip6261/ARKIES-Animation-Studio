@@ -1,25 +1,43 @@
 {
-  "updated_at": "2026-12-23T02:58:08Z",
+  "updated_at": "2026-12-23T03:14:18Z",
   "branch": "dev/v1.2.0-resume",
-  "head": "46c8ec4",
+  "head": "b444282",
   "dirty_files": [
-    "?? renders/Nirbala_E001_Workprint.frames.json",
-    "?? renders/Nirbala_E001_Workprint.mp4"
+    "A  HANDOFF.md",
+    "M  PROJECT_STATE.md",
+    "A  archives/RELEASE_CHECKSUMS.sha256",
+    "A  archives/antigravity_master_package/ARKIES_Antigravity_Master_Package.zip",
+    "A  archives/antigravity_master_package/drive_manifest.tsv",
+    "A  archives/antigravity_master_package/original_PROJECT_STATE.md",
+    "A  archives/antigravity_master_package/original_QA_REPORT.md",
+    "A  archives/antigravity_master_package/original_README.md",
+    "A  archives/antigravity_master_package/original_SKILL.md",
+    " M production/context/arkies_index.db",
+    "A  qa/runtime_proof/krishna360_f0.png",
+    "A  qa/runtime_proof/krishna360_played.png",
+    "A  qa/runtime_proof/nirbala_proof_check.contact.jpg",
+    "A  qa/runtime_proof/nirbala_proof_check.qa.json",
+    "A  qa/runtime_proof/nirbala_proof_check.visibility.json",
+    "A  qa/runtime_proof/studio_home.png",
+    "A  qa/v3_1080p_frames/c00_open.jpg",
+    "A  qa/v3_1080p_frames/c07_stone3d.jpg",
+    "A  qa/v3_1080p_frames/c07_stone_early.jpg",
+    "A  qa/v3_1080p_frames/c07_stone_peak.jpg"
   ],
   "index": {
     "files": 227,
-    "chunks": 839,
+    "chunks": 842,
     "cache_entries": 11
   },
   "latest_milestone": {
-    "commit_sha": "46c8ec4",
+    "commit_sha": "b444282",
     "branch": "dev/v1.2.0-resume",
-    "title": "E001 v3: native Telugu male Krishna voice & depth-occluded VFX (46c8ec4)",
-    "status": "completed",
-    "verification": "build:studio PASS; arkies_ctx qa 9/9 PASS; 11x 1080x1920 v3 frames inspected; audio/voices_v3/E001.m4a matched & clean (-22.0 dB mean / -4.1 dB max); pushed 46c8ec4 to dev/v1.2.0-resume",
-    "next_action": "Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render."
+    "title": "Complete GitHub synchronization (archives, QA frames, reconstruct scripts, continuity docs, release)",
+    "status": "syncing",
+    "verification": "0 secret hits; backup branch backup/pre-sync-20261223 pushed; reconstruct.sh verified 14/14 parts byte-exact",
+    "next_action": "Push sync commit, publish GitHub Release v1.2.0-resume-sync-20261223, run fresh-clone integrity verification"
   },
-  "next_action": "Render Nirbala_E001_v3_Showcase_48fps.mp4 with v3 audio + VFX and await user approval before full 1080p48 master render.",
+  "next_action": "Push sync commit, publish GitHub Release v1.2.0-resume-sync-20261223, run fresh-clone integrity verification",
   "open_issues": [
     {
       "id": 5,
