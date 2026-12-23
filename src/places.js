@@ -339,10 +339,22 @@ function shakti(g,mat,U){
    void main(){
     vec2 q=P.xy-vec2(0.,410.);
     vec3 c=texture2D(stoneMap,t).rgb;
-    float mark=smoothstep(.068,.22,c.r-c.b);
-    float hot=exp(-.009*length(q));
+    float r=length(q);
+    float ang=atan(q.y,q.x);
+    float mark=smoothstep(.055,.21,c.r-c.b);
+    float hot=exp(-.0078*r);
+    float ring1=exp(-pow((r-mod(seconds*155.,240.))/11.,2.))*smoothstep(240.,140.,r);
+    float ring2=exp(-pow((r-mod(seconds*155.+120.,240.))/14.,2.))*smoothstep(240.,155.,r);
+    float rays=.55+.45*pow(max(0.,cos(ang*12.-seconds*1.6)),6.);
+    float inner=exp(-.00025*r*r)*rays;
+    float wisp=smoothstep(.45,.95,sin(q.x*.12+sin(q.y*.06-seconds*2.8)*1.8))*exp(-abs(q.x)*.008)*smoothstep(-160.,190.,q.y);
     c*=mix(vec3(1.),vec3(.46,.58,.83),night);
-    c+=blue*(vec3(.05,.41,.94)*hot*1.65+mark*vec3(.03,.54,.82))*(.98+.04*cos(11.*seconds));
+    vec3 energy=vec3(.07,.48,1.0)*hot*1.55
+      +mark*mix(vec3(.08,.76,1.0),vec3(.92,.97,1.0),smoothstep(140.,0.,r))*1.45
+      +vec3(.18,.82,1.0)*(ring1+ring2*.75)*(.55+.65*mark)
+      +vec3(.45,.91,1.0)*inner*.48
+      +vec3(.24,.78,1.0)*wisp*.20;
+    c+=blue*energy*(.96+.06*sin(9.*seconds));
     float a=pad(q,vec2(38.,28.),vec2(3.,4.3))+pad(q,vec2(46.5,32.8),vec2(3.3,4.1))
       +pad(q,vec2(55.,29.5),vec2(3.,4.3))+pad(q,vec2(65.2,23.),vec2(2.5,3.8))+pad(q,vec2(25.,11.),vec2(3.5,4.2));
     float clean=1.-smoothstep(8.+70.*prints,15.+70.*prints,q.x);

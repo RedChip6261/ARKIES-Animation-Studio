@@ -59,10 +59,10 @@
         "z": 78,
         "defocus": 1.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.el": [
           {
@@ -116,7 +116,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 94,
@@ -151,7 +151,7 @@
         "dist": 564,
         "defocus": 2.4
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -213,7 +213,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 266,
@@ -251,10 +251,10 @@
         "z": 303,
         "defocus": 1.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.dist": [
           {
@@ -284,7 +284,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 389,
@@ -309,7 +309,7 @@
         "dist": 485,
         "defocus": 2.4
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -354,7 +354,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 552,
@@ -380,7 +380,7 @@
         "dist": 279,
         "defocus": 3.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -419,7 +419,7 @@
       "board": false,
       "dash": 0,
       "side": "Near",
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 651,
@@ -457,10 +457,10 @@
         "z": 79,
         "defocus": 1.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.dist": [
           {
@@ -490,7 +490,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 746,
@@ -528,7 +528,7 @@
         "z": -85,
         "defocus": 1.8
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -549,7 +549,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 800,
@@ -576,12 +576,12 @@
         "x": 48,
         "y": 412,
         "z": -147,
-        "defocus": 1.8
+        "defocus": 1.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
-      "fx": "mandala",
-      "power": 0.88,
+      "fx": "none",
+      "power": 1.0,
       "keys": {
         "stoneGlow": [
           {
@@ -638,7 +638,8 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.65
+      "bloom": 0.42,
+      "stoneGlow": 1.0
     },
     {
       "start": 894,
@@ -664,7 +665,7 @@
         "dist": 660,
         "defocus": 2.4
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -702,7 +703,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1022,
@@ -740,10 +741,10 @@
         "z": 133,
         "defocus": 1.2
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.az": [
           {
@@ -773,7 +774,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 1130,
@@ -798,7 +799,7 @@
         "dist": 376,
         "defocus": 2.4
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -843,7 +844,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1242,
@@ -871,7 +872,7 @@
         "z": -70,
         "defocus": 1.8
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -904,7 +905,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1326,
@@ -933,7 +934,7 @@
         "z": -150,
         "defocus": 1.8
       },
-      "light": 0.06,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -966,7 +967,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1448,
@@ -992,7 +993,7 @@
         "dist": 327,
         "defocus": 3.2
       },
-      "light": 0.06,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -1037,7 +1038,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1593,
@@ -1066,7 +1067,7 @@
         "z": -83,
         "defocus": 1.8
       },
-      "light": 0.06,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -1087,7 +1088,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1720,
@@ -1115,7 +1116,7 @@
         "z": -110,
         "defocus": 1.8
       },
-      "light": 0.02,
+      "light": 0.0,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1136,7 +1137,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1799,
@@ -1169,7 +1170,7 @@
         "z": -220,
         "defocus": 0.0
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1219,7 +1220,7 @@
       "register": true,
       "board": false,
       "dash": 0,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1880,
@@ -1254,7 +1255,7 @@
         "dist": 720,
         "defocus": 2.4
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1275,7 +1276,7 @@
       "register": true,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 1968,
@@ -1300,7 +1301,7 @@
         "dist": 487,
         "defocus": 2.4
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1345,7 +1346,7 @@
       "register": true,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 2155,
@@ -1363,7 +1364,7 @@
         "z": -189,
         "defocus": 0.0
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1384,7 +1385,7 @@
       "register": true,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 2244,
@@ -1423,10 +1424,10 @@
         "z": 196,
         "defocus": 1.2
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.x": [
           {
@@ -1456,7 +1457,7 @@
       "register": true,
       "board": false,
       "dash": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 2400,
@@ -1502,10 +1503,10 @@
         "dist": 493,
         "defocus": 1.8
       },
-      "light": 0.08,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.az": [
           {
@@ -1535,7 +1536,7 @@
       "register": true,
       "board": false,
       "dash": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 2480,
@@ -1569,7 +1570,7 @@
         "dist": 580,
         "defocus": 2.4
       },
-      "light": 0.16,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1607,7 +1608,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 2637,
@@ -1641,7 +1642,7 @@
         "dist": 601,
         "defocus": 2.4
       },
-      "light": 0.175,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1691,7 +1692,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 2830,
@@ -1738,7 +1739,7 @@
         "z": 355,
         "defocus": 1.2
       },
-      "light": 0.19,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1771,7 +1772,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 2974,
@@ -1796,7 +1797,7 @@
         "dist": 309,
         "defocus": 3.2
       },
-      "light": 0.205,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -1829,7 +1830,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 3164,
@@ -1854,7 +1855,7 @@
         "dist": 409,
         "defocus": 3.2
       },
-      "light": 0.22,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1899,7 +1900,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 3249,
@@ -1933,7 +1934,7 @@
         "dist": 620,
         "defocus": 2.4
       },
-      "light": 0.235,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -1966,7 +1967,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 3434,
@@ -2000,7 +2001,7 @@
         "dist": 631,
         "defocus": 2.4
       },
-      "light": 0.25,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2050,7 +2051,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 3664,
@@ -2075,7 +2076,7 @@
         "dist": 525,
         "defocus": 2.4
       },
-      "light": 0.265,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -2101,7 +2102,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 3814,
@@ -2147,10 +2148,10 @@
         "z": 340,
         "defocus": 1.2
       },
-      "light": 0.28,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.az": [
           {
@@ -2180,7 +2181,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 4028,
@@ -2222,7 +2223,7 @@
         "z": 169,
         "defocus": 1.8
       },
-      "light": 0.295,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2432,7 +2433,7 @@
       "board": false,
       "dash": 1,
       "grasp": true,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 4138,
@@ -2457,7 +2458,7 @@
         "dist": 480,
         "defocus": 2.4
       },
-      "light": 0.31,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2495,7 +2496,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 4356,
@@ -2520,7 +2521,7 @@
         "dist": 568,
         "defocus": 2.4
       },
-      "light": 0.325,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2558,7 +2559,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 4652,
@@ -2599,10 +2600,10 @@
         "z": 278,
         "defocus": 1.2
       },
-      "light": 0.34,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.x": [
           {
@@ -2644,7 +2645,7 @@
       "register": false,
       "board": false,
       "dash": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 4712,
@@ -2685,10 +2686,10 @@
         "z": 381,
         "defocus": 1.2
       },
-      "light": 0.355,
+      "light": 0.02,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.x": [
           {
@@ -2731,7 +2732,7 @@
       "board": false,
       "dash": 1,
       "offset": 60,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 4800,
@@ -2749,7 +2750,7 @@
         "z": 720,
         "defocus": 0.0
       },
-      "light": 0.36,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2770,7 +2771,7 @@
       "register": true,
       "board": true,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 4875,
@@ -2795,7 +2796,7 @@
         "dist": 505,
         "defocus": 2.4
       },
-      "light": 0.374,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2828,7 +2829,7 @@
       "register": true,
       "board": true,
       "dash": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5020,
@@ -2846,7 +2847,7 @@
         "z": -176,
         "defocus": 0.0
       },
-      "light": 0.388,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2868,7 +2869,7 @@
       "board": true,
       "dash": 1,
       "streak": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5115,
@@ -2893,7 +2894,7 @@
         "dist": 534,
         "defocus": 2.4
       },
-      "light": 0.402,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -2915,7 +2916,7 @@
       "board": true,
       "dash": 1,
       "streak": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5320,
@@ -2944,10 +2945,10 @@
         "z": -21,
         "defocus": 1.8
       },
-      "light": 0.416,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.az": [
           {
@@ -2978,7 +2979,7 @@
       "board": true,
       "dash": 1,
       "streak": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 5434,
@@ -3007,7 +3008,7 @@
         "z": -80,
         "defocus": 1.8
       },
-      "light": 0.43,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -3029,7 +3030,7 @@
       "board": true,
       "dash": 1,
       "streak": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5500,
@@ -3055,12 +3056,12 @@
         "x": 52,
         "y": 421,
         "z": -147,
-        "defocus": 1.8
+        "defocus": 1.5
       },
-      "light": 0.444,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "wind",
-      "power": 0.38,
+      "power": 0.85,
       "keys": {
         "prints": [
           {
@@ -3096,7 +3097,7 @@
       "board": true,
       "dash": 1,
       "streak": 1,
-      "bloom": 0.18
+      "bloom": 0.12
     },
     {
       "start": 5628,
@@ -3114,7 +3115,7 @@
         "z": -179,
         "defocus": 0.0
       },
-      "light": 0.458,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -3136,7 +3137,7 @@
       "board": true,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5753,
@@ -3161,7 +3162,7 @@
         "dist": 425,
         "defocus": 2.4
       },
-      "light": 0.472,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -3183,7 +3184,7 @@
       "board": true,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5827,
@@ -3208,7 +3209,7 @@
         "dist": 483,
         "defocus": 2.4
       },
-      "light": 0.486,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -3230,7 +3231,7 @@
       "board": true,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     },
     {
       "start": 5969,
@@ -3248,10 +3249,10 @@
         "z": -180,
         "defocus": 1.8
       },
-      "light": 0.5,
+      "light": 0.04,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.dist": [
           {
@@ -3282,7 +3283,7 @@
       "board": true,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 6156,
@@ -3319,10 +3320,10 @@
         "z": 324,
         "defocus": 1.2
       },
-      "light": 0.52,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.dist": [
           {
@@ -3353,7 +3354,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 6330,
@@ -3392,10 +3393,10 @@
         "z": 466,
         "defocus": 1.2
       },
-      "light": 0.548,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.x": [
           {
@@ -3426,7 +3427,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 6474,
@@ -3452,7 +3453,7 @@
         "dist": 722,
         "defocus": 2.4
       },
-      "light": 0.576,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -3474,7 +3475,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.28
+      "bloom": 0.12
     },
     {
       "start": 6536,
@@ -3499,9 +3500,9 @@
         "az": -42,
         "el": 26,
         "dist": 199,
-        "defocus": 1.8
+        "defocus": 2.0
       },
-      "light": 0.604,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "glimmer",
       "power": 1.0,
@@ -3562,7 +3563,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.48
+      "bloom": 0.24
     },
     {
       "start": 6640,
@@ -3589,7 +3590,7 @@
         "dist": 487,
         "defocus": 2.4
       },
-      "light": 0.632,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "none",
       "power": 0.7,
@@ -3669,7 +3670,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.28
+      "bloom": 0.12
     },
     {
       "start": 6810,
@@ -3706,10 +3707,10 @@
         "z": 622,
         "defocus": 1.2
       },
-      "light": 0.66,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "dust",
-      "power": 0.36,
+      "power": 0.48,
       "keys": {
         "camera.dist": [
           {
@@ -3740,7 +3741,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.16
+      "bloom": 0.1
     },
     {
       "start": 7042,
@@ -3765,7 +3766,7 @@
         "dist": 481,
         "defocus": 2.4
       },
-      "light": 0.688,
+      "light": -0.06,
       "wind": 0.75,
       "fx": "mist",
       "power": 0.28,
@@ -3799,7 +3800,7 @@
       "board": false,
       "dash": 1,
       "prints": 1,
-      "bloom": 0.18
+      "bloom": 0.1
     }
   ]
 }

@@ -89,3 +89,21 @@ Inspected: `qa/layout/E001_contact.jpg`, `qa/episode/Nirbala_Opening_60s.contact
   - Rebuilt `ARKIES_Studio.html` (`5,219,947` bytes); `arkies_ctx.py qa` **9/9 PASS** (`py_tests` HIT `0.0ms`, `84.2%` filtered).
   - Visually inspected 8 `1080×1920` preview frames + 5 Pass 2 polish frames (`c00`, `c07`, `c48`, `c50`, `c52`): Cut 0 foreground bar removed, clean mandala bloom, clean white dhoti/vest, crisp Telugu subtitles, village lane framing clean.
   - Measured `1080×1920` render speed with VFX/bloom/DoF on this 4-vCPU SwiftShader VM: **`2.67s/frame`** (`3,600f @ 24 fps` ≈ `160 min` / `2.7 h`; **`7,200f @ 48 fps` ≈ `320 min` / `5.3 h`**).
+
+## 9. E001 v3 Upgrades — Native Telugu Male Neural Voice & Corrected VFX
+- **Krishna Voice Fix (`audio/rebuild_e001_audio_v3.py` -> `audio/voices_v3/E001.{m4a,mp3,json}`; v2 rubberband abandoned, original `audio/voices/E001.m4a` untouched):**
+  - Replaced all 8 Krishna dialogue lines (`idx 1, 3, 6, 11, 12, 15, 17, 19`) with genuine native Indian Telugu male neural TTS (`edge-tts` **`te-IN-MohanNeural`**, free, zero API key, zero pitch-shifting / robotic distortion).
+  - Zero time-stretching needed on any line (`raw_s == final_s`); natural male F0 range **`110.9–133.3 Hz`** (vs old female `234.0–307.7 Hz`).
+  - Kept clean `htdemucs`-isolated vocals for Shiva, Guru, Boy, Narrator + rebuilt `48 kHz` stereo Pallavapadu score & foley bed; `mix.find_master` returns `'Matched indexed full mix'`.
+  - Measured output: `audio/voices_v3/E001.m4a` (`3.6M`, `48 kHz` stereo AAC `195 kb/s`, `150.000s`, `mean_volume: -22.0 dB`, `max_volume: -4.1 dB`, zero clipping); `E001.mp3` (`2.3M`).
+- **VFX & Exposure Root-Cause Fixes (`src/places.js`, `src/effects.js`, `src/optics.js`, `projects/E001.json`):**
+  - Replaced 2D screen-space `mandala` overlay on Cut 7 (`Shiva • response`) with depth-occluded 3D `shakti()` stone shader (`stoneGlow: 1.0`, `fx: "none"`): concentric cyan-gold pulse rings, glowing carved veins, directional rays, strictly occluded behind Shiva's arm & hand.
+  - Upgraded `mode == 2` (`glimmer`, Cut 50 `The knot`): tight *Adrishya Agni* white-gold wrist spark, amber halo, 4-pt star flare, subtle rune ring, and 8 rising golden fire embers right on Krishna's black thread knot (`u.faces.value = 0` so close wrist isn't masked).
+  - Replaced stretched `mode == 11` dust streaks with crisp aspect-correct circular golden bokeh flecks (`exp(-dot(l,l)*190.)`).
+  - Replaced `mode == 15` horizontal VHS lines (Cut 42 `Wipe the dust`) with 6 soft curling warm chalk-powder dust puffs + fine speck trail.
+  - Fixed `2**c.light` overexposure bug in `projects/E001.json` (Cuts 22–53 reduced from `0.16..0.72` to `-0.06..0.04`); tightened bloom threshold in `src/optics.js` (`.87 -> .90`).
+  - Updated `tools/render_e001_1080p48.sh` to `--voices audio/voices_v3 --name Nirbala_E001_v3_1080p48` and purged stale v2 partial chunk cache.
+- **Verification:**
+  - Rebuilt `ARKIES_Studio.html` (`5,221,844` bytes); `arkies_ctx.py qa` **9/9 PASS** (`Errors: 0 []`, `84.2%` filtered).
+  - Visually inspected **11 `1080×1920` v3 frames** (`c00_open`, `c07_stone_early`, `c07_stone3d`, `c07_stone_peak`, `c42_wipe`, `c42_wipe_mid`, `c48_walk`, `c50_spark`, `c50_peak12`, `c50_pulse31`, `c52_twilight`) — all clean, saved 6-panel contact sheet at `renders/Nirbala_E001_v3_1080p_Contact.jpg` (`661K`).
+

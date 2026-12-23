@@ -18,14 +18,60 @@ void main(){
  vec2 v=(p-center)/max(.001,r);float d=length(v),a=atan(v.y,v.x),hot=0.;
  vec3 c=vec3(1.,.48,.11);float w=t*4.;
  float rip=sin(a*6.+w)*.045+sin(a*11.-w*2.)*.023;
- if(mode==2){float ray=.55+.45*pow(max(0.,cos(a*8.+t*2.4)),6.);hot=exp(-9.*d*d)*1.35+.55*exp(-2.1*d)*ray+.25*exp(-1.1*d);c=mix(vec3(1.,.58,.14),vec3(1.,.88,.48),exp(-5.*d*d));}
+ if(mode==2){
+  // Tight Adrishya Agni wrist seal spark: white-gold core, amber halo, subtle 4-pt star & rising embers.
+  float r2=dot(v,v);
+  float core=exp(-18.*r2)*1.65;
+  float halo=exp(-3.4*r2)*.68;
+  float star=(exp(-58.*abs(v.x))*exp(-6.*abs(v.y))+exp(-58.*abs(v.y))*exp(-6.*abs(v.x)))*.85*exp(-1.5*d);
+  float pulse=.82+.18*sin(t*7.5);
+  float rune=aa(d-.95,.055)*(.55+.45*sin(a*6.+t*3.2))*.72*exp(-.6*d);
+  float embers=0.;
+  for(int e=0;e<8;e++){
+   float fi=float(e);
+   float cyc=fract(t*.48+fi*.127);
+   vec2 ep=vec2(sin(fi*4.7+cyc*5.2)*(.32+cyc*.58),cyc*2.35-.15);
+   float er=length(v-ep);
+   embers+=exp(-70.*er*er)*(1.-cyc)*.95;
+  }
+  hot=(core+halo+star+rune+embers)*pulse;
+  c=mix(vec3(1.,.46,.08),vec3(1.,.95,.70),clamp(core*.65+star*.4+embers*.3,0.,1.));
+ }
  if(mode==3){float y=v.y; float q=length(vec2(v.x+.13*sin(7.*y-w*3.)*y,(y-.42)*.54));hot=exp(-q*4.)+aa(q-.29+.155*y+rip,.018)*.5+exp(-d*3.)*.65;}
  if(mode==4){hot=exp(-24.*abs(d-.36+rip))*.42+exp(-14.*abs(d-.66+2.*rip))*.19;c=vec3(.92,.8,.66);}
  if(mode==5||mode==6){float q=length(v*vec2(1.23,.58));hot=exp(-12.*abs(q-.85+rip))*.74+.08*exp(-q);if(mode==6){hot+=.9*exp(-57.*abs(q-.62+rip))*(.5+.5*sin(a*5.+w));c=vec3(.37,.79,1.);}}
  if(mode==7){a+=t*.24;hot=.95*aa(d-.94,.012)+.75*aa(d-1.02,.011)+.74*aa(d-.63,.012)+.95*aa(d-.425-.42*abs(cos(a*6.)),.013)+.72*aa(d-.5-.33*abs(sin(a*6.)),.011)+.28*exp(-1.8*d);hot+=.95*aa(d-.9,.025)*pow(abs(cos(a*24.)),12.)+.36*exp(-4.*abs(d-.85));c=mix(vec3(.22,.68,1.),vec3(.95,.88,.55),smoothstep(.45,.0,d));}
  if(mode==8){float s=phase;hot=exp(-36.*abs(d-s*1.45))*(1.-s)*1.5;}
  if(mode==9){float e=v.x-.045*sin(v.y*22.+w)-.03*cos(v.y*54.-w)-.17*sin(v.y*5.+w);hot=exp(-98.*abs(e))+.54*exp(-14.*abs(e));hot*=smoothstep(-.05,.1,v.y);c=vec3(.53,.71,1.);}
- if(mode==10||mode==11||mode==15){vec2 g=vec2(p.x+p.y*.14,p.y);if(mode==11)g.x+=.18*sin(t*.55+p.y*5.5);g+=vec2(mode==15?t*.6:mode==11?t*.03:0.,mode==10?t*.87:-t*.085);g*=mode==10?vec2(54.,9.):mode==15?vec2(4.,32.):vec2(14.,14.);vec2 cell=floor(g);float h=hash(cell);vec2 l=fract(g)-.5;if(mode==11){float tw=.5+.5*sin(t*2.8+h*41.);hot=step(.75,h)*exp(-dot(l,l)*64.)*tw*.58;c=mix(vec3(1.,.78,.42),vec3(1.,.93,.72),h);}else{hot=step(.75,h)*exp(-dot(l,l)*14.)*exp(-abs(mode==10?l.x:l.y)*28.);c=vec3(.7,.81,.98);}}
+ if(mode==10){vec2 g=vec2(p.x+p.y*.14,p.y+t*.87)*vec2(54.,9.);vec2 cell=floor(g);float h=hash(cell);vec2 l=fract(g)-.5;hot=step(.75,h)*exp(-dot(l,l)*14.)*exp(-abs(l.x)*28.);c=vec3(.7,.81,.98);}
+ if(mode==11){
+  // Crisp circular golden sunlight dust motes (aspect-correct, subtle & sparse).
+  vec2 g=vec2(p.x+.06*sin(t*.42+p.y*4.5)+t*.014,p.y-t*.032)*16.;
+  vec2 cell=floor(g);float h=hash(cell);
+  vec2 off=vec2(hash(cell+11.3),hash(cell+27.7))*.5-.25;
+  vec2 l=fract(g)-.5-off;
+  float tw=.45+.55*sin(t*2.4+h*37.);
+  hot=step(.82,h)*exp(-dot(l,l)*190.)*tw*.52;
+  c=mix(vec3(1.,.80,.46),vec3(1.,.94,.76),h);
+ }
+ if(mode==15){
+  // Soft warm chalk-powder dust wisps sweeping across the handprint (no horizontal scan lines).
+  vec2 dp=p-center;
+  float puff=0.;
+  for(int k=0;k<6;k++){
+   float fk=float(k);
+   float cyc=fract(t*.42+fk*.17);
+   vec2 wp=vec2(-.02+cyc*.24,.02*sin(cyc*4.5+fk*1.9)+(fk-2.5)*.022);
+   vec2 q=(dp-wp)*vec2(1.,2.1);
+   puff+=exp(-dot(q,q)*120.)*sin(3.14159*cyc)*.55;
+  }
+  float speck=0.;
+  vec2 sg=(dp+vec2(-t*.12,0.))*48.;
+  vec2 sc=floor(sg);float sh=hash(sc);vec2 sl=fract(sg)-.5;
+  speck=step(.86,sh)*exp(-dot(sl,sl)*120.)*exp(-dot(dp,dp)*26.)*.7;
+  hot=(puff+speck)*.75;
+  c=vec3(.96,.88,.72);
+ }
  if(mode==12){hot=(.47+.3*sin(p.x*9.+p.y*12.+t)+.23*sin(p.y*34.-t*.73))*.46*(1.-p.y);c=vec3(.81,.77,.84);}
  if(mode==13){hot=pow(max(0.,sin(107.*a+sin(56.*a)*3.+w)),14.)*smoothstep(.18,.61,length(p-vec2(aspect*.5,.5)))*.71;c=vec3(1.,.87,.56);}
  if(mode==14){float di=length(v*vec2(1.,4.));hot=pow(max(0.,cos(di*33.-t*6.)),12.)*exp(-di*1.4)*.9;c=vec3(.62,.78,1.);}
@@ -59,9 +105,9 @@ export function effects(scene){
   const center=mode===5||mode===6?selected.chest:mode===14?selected.foot:target;
   u.center.value.copy(project(center));u.start.value.copy(project(point));u.tip.value.copy(project(point.clone().addScaledVector(dir,228)));
   if(mode===17)u.tip.value.copy(project(selected.map(A.E)));
-  u.r.value=(mode===2?15:mode===5||mode===6?227:mode===7?142:93)*h/Math.max(12,center.distanceTo(cam.position));
+  u.r.value=(mode===2?22:mode===5||mode===6?227:mode===7?142:93)*h/Math.max(12,center.distanceTo(cam.position));
   u.t.value=f/48;u.amp.value=c.power;u.mode.value=mode;u.aspect.value=asp;u.phase.value=(f%34)/34;
   let count=0;for(const a of cast){const p=project(a.face);u.heads.value[count++].set(p.x,p.y,47*h/a.face.distanceTo(cam.position))}
-  u.faces.value=count;
+  u.faces.value=mode===2?0:count;
  }
 }
