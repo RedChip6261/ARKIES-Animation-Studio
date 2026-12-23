@@ -4,7 +4,7 @@
 **Series:** *Adrishya Agni* / అదృశ్య అగ్ని (108 episodes, 324 scenes, 972 shot blocks)  
 **Repository:** `https://github.com/RedChip6261/ARKIES-Animation-Studio` (PUBLIC)  
 **Active Branch:** `dev/v1.2.0-resume` (frozen baseline preserved on `main`, tag `v1.2.0` @ `df815d6`, safety backup `backup/pre-sync-20261223` @ `b444282`)  
-**Release Tag (large assets & ≤7.5 MiB split archives):** `v1.2.0-resume-sync-20261223`
+**Large Asset Storage:** Directly in Git under `archives/split_v1.2.0/` (14 lossless `≤7.5 MiB` chunks), `archives/stems/`, `archives/qa_passes/`, `renders/` (`uploads.github.com` returned HTTP 401 in remote sandbox proxy; all assets verified in Git instead).
 
 ---
 

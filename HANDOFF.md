@@ -66,20 +66,21 @@ bash tools/render_e001_1080p48.sh 520
 python3 -c "import sys,json; from pathlib import Path; sys.path.insert(0,'audio'); import mix; m=json.load(open('audio/voices_v3/E001.json')); print(mix.find_master(Path('audio/voices_v3'),'E001',7200,m['dialogue'])[1])"
 ```
 
-## 6. Reconstructing Large / Split Release Archives
-Large packages and `≤7.5 MiB` lossless split chunks live on GitHub Release **`v1.2.0-resume-sync-20261223`**:
-```bash
-# Download release assets into a folder (or use gh release download)
-gh release download v1.2.0-resume-sync-20261223 --repo RedChip6261/ARKIES-Animation-Studio -D ./release_assets
+## 6. Reconstructing Large / Split Archives
+All large archives and `≤7.5 MiB` lossless split chunks are committed directly inside Git (no Git LFS or `uploads.github.com` Release download required):
+- `archives/split_v1.2.0/ARKIES_Studio_v1.2.0.part_000.bin` .. `part_013.bin` (`98.62 MiB` reconstructed)
+- `archives/stems/ARKIES_E001_Demucs_Stems.tar.gz` (`34 MiB` isolated vocal/instrumental stems)
+- `archives/qa_passes/ARKIES_QA_Pass_Captures.tar.gz` (`14 MiB` historical visual QA frames)
 
+```bash
 # Linux / macOS / Android Termux:
-bash scripts/reconstruct.sh ./release_assets
+bash scripts/reconstruct.sh archives/split_v1.2.0
 
 # Windows CMD:
-scripts\reconstruct.bat .\release_assets
+scripts\reconstruct.bat archives\split_v1.2.0
 
 # Windows PowerShell:
-powershell -ExecutionPolicy Bypass -File scripts\reconstruct.ps1 -Dir .\release_assets
+powershell -ExecutionPolicy Bypass -File scripts\reconstruct.ps1 -Dir archives\split_v1.2.0
 ```
 Expected `ARKIES_Studio_v1.2.0.zip` SHA-256: `7a423bcfd4142c0127850bfb0bf1b3c9f24cd45fd4d062677ab46e3ce37ba4ab`.
 
