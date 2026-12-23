@@ -291,7 +291,7 @@
   "cloth": {
     "frames": 110,
     "locked": 39,
-    "maxAnchorDrift": 0.000015371644346945966,
+    "maxAnchorDrift": 1.5371644346945966e-05,
     "maxForearmError": 5.684341886080802e-14,
     "maxUpperArmError": 4.263256414560601e-14,
     "maxBendDegrees": 21.40115502521679,
@@ -321,7 +321,7 @@
         "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
-        "lensErrorDegrees": 0.0000024967859246771695,
+        "lensErrorDegrees": 2.4967859246771695e-06,
         "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
@@ -349,7 +349,7 @@
         "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
-        "lensErrorDegrees": 0.0000011762869966958078,
+        "lensErrorDegrees": 1.1762869966958078e-06,
         "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
@@ -898,7 +898,7 @@
       290
     ],
     "near_freeze_ranges": [],
-    "max_pts_error_seconds": 3e-7,
+    "max_pts_error_seconds": 3e-07,
     "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
@@ -940,7 +940,7 @@
           "actor": "krishna[0] left"
         },
         "plant_drift": {
-          "value": 0.000026,
+          "value": 2.6e-05,
           "frame48": 1058,
           "actor": "krishna[0] right"
         },
@@ -1026,7 +1026,7 @@
       1415
     ],
     "near_freeze_ranges": [],
-    "max_pts_error_seconds": 3e-7,
+    "max_pts_error_seconds": 3e-07,
     "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
@@ -1068,7 +1068,7 @@
           "actor": "shiva[0] right"
         },
         "plant_drift": {
-          "value": 0.000029,
+          "value": 2.9e-05,
           "frame48": 2314,
           "actor": "krishna[0] right"
         },
@@ -1400,7 +1400,7 @@
   "reviewProof": "python3 tools/recover.py --proof --out renders/Nirbala_opening",
   "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint.",
   "upgradeVersion": "2.0.0-cinematic",
-  "updatedAt": "2026-12-23T15:34:00.894Z",
+  "updatedAt": "2026-12-23T15:59:18.358344+00:00",
   "pipelineStages": [
     {
       "index": 1,
@@ -1802,5 +1802,14 @@
       }
     }
   ],
-  "allCriticalStagesPassed": true
+  "allCriticalStagesPassed": true,
+  "visualApproval": {
+    "status": "approved",
+    "approvedBy": "user",
+    "approvedAt": "2026-12-23T15:59:18.358303+00:00",
+    "deliverable": "renders/bench/BENCH15_Cinematic_L4.mp4",
+    "sha256": "b29e97dadc23947d01fbf66e664c8ec0e24104f3aff25029f817d3c6c4a5d557",
+    "googleDriveUrl": "https://drive.google.com/file/d/1funmv4A1Xf3_QWyyEhlCo8GN7m7_rr2L/view?usp=drivesdk",
+    "note": "User confirmed: \"This time visuals are good so push it to the git\""
+  }
 }

@@ -3,12 +3,12 @@
 **Production checkpoint, 23 December 2026**  
 Series • Adrishya Agni / అదృశ్య అగ్ని  
 Branch • `upgrade/cinematic-level4` (preserves `main` `df815d6` and `baseline/approved.zip` untouched)  
-Editorial state • Approved Krishna baseline preserved. **15-second Level 4 Cinematic Benchmark (`BENCH15`) rendered, QA-verified (`12/12` pipeline stages passed), and ready for user approval** before expanding to full Episode 1 / 108 chapters.
+Editorial state • Approved Krishna baseline preserved. **15-second Level 4 Cinematic Benchmark (`BENCH15`) rendered, QA-verified (`12/12` pipeline stages passed), and visually APPROVED by user (23 December 2026)** — ready to expand to full Episode 1 / 108 chapters.
 
 | Benchmark Deliverable | Path | Verified Specs |
 |---|---|---|
-| Level 4 MP4 (Default) | `renders/bench/BENCH15_Cinematic_L4.mp4` | `1080×1920`, `24 fps`, `360f`, `15.00 s`, H.264 `yuv420p` CRF 17 `slow` (from `1620×2880` 1.5× SSAA lossless PNGs), AAC 48 kHz `194 kbps`, 21.49 MB, SHA-256 `b29e97dadc23…` |
-| Contact Sheet (L4) | `renders/bench/BENCH15_Cinematic_L4.contact.jpg` | Visually inspected across all 4 shots |
+| Level 4 MP4 (Default, **Approved**) | `renders/bench/BENCH15_Cinematic_L4.mp4` | `1080×1920`, `24 fps`, `360f`, `15.00 s`, H.264 `yuv420p` CRF 17 `slow` (from `1620×2880` 1.5× SSAA lossless PNGs), AAC 48 kHz `194 kbps`, 21.49 MB, SHA-256 `b29e97dadc23…` — [Google Drive copy](https://drive.google.com/file/d/1funmv4A1Xf3_QWyyEhlCo8GN7m7_rr2L/view?usp=drivesdk) |
+| Contact Sheet (L4) | `renders/bench/BENCH15_Cinematic_L4.contact.jpg` | Visually inspected & approved across all 4 shots |
 | Level 1 Draft Contact | `renders/bench/BENCH15_draft_L1.contact.jpg` | Used for framing & Agni FX tuning prior to L4 |
 | Motion Diagnostics | `renders/bench/BENCH15_Cinematic_L4.tracks.json` | 360 pose samples, `Inspect [] actor changes 0` |
 | Technical QA | `renders/bench/BENCH15_Cinematic_L4.qa.json` | `technical_pass: true`, `errors: []`, `capture_duplicate_at: []` |
