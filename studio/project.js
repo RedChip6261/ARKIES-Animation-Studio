@@ -2,13 +2,20 @@
 import scripts from '../story/episodes.json' with {type:'json'};
 import episodeOne from '../projects/E001.json' with {type:'json'};
 import preview from '../projects/PERF.json' with {type:'json'};
+import bench15 from '../projects/BENCH15.json' with {type:'json'};
+import bench15Wave from '../audio/voices/BENCH15.json' with {type:'json'};
 export const copy = x=>structuredClone(x);
 export function fresh(name='Adrishya Agni'){return {format:'arkies/1',name,revision:1,active:'E001',edits:{},queue:[]}}
-export const list=[{id:'SUN',title:'Sunforge',title_te:'',frames:604},{id:'PERF',title:'Character study',title_te:'',frames:preview.frames},...scripts];
+export const list=[{id:'SUN',title:'Sunforge',title_te:'',frames:604},{id:'PERF',title:'Character study',title_te:'',frames:preview.frames},{id:'BENCH15',title:bench15.title,title_te:bench15.title_te,frames:bench15.frames},...scripts];
 export function cut(start,end,character='krishna',motion='idle',environment='terrace'){
  return {start,end,label:'New shot',environment,actors:character?[{id:character,motion,x:0,z:0,yaw:0,expression:'neutral',hand:'auto'}]:[],camera:{mode:'full',az:0,el:4,dist:1370},light:0,wind:1,fx:'none',power:0.7,keys:{}}
 }
 export function base(id){
+ if(id==='BENCH15'){
+  const n=bench15.frames;
+  const shots=[{id:'BENCH15',beat:'15s Cinematic Benchmark',start:0,end:n,onscreen_title:{start:0,end:110,text:'అదృశ్య అగ్ని • బెంచ్‌మార్క్'},dialogue:copy(bench15Wave.dialogue),action:'Facial close-up, full-body walk, hand gesture, golden Adrishya Agni manifestation, Telugu dialogue.'}];
+  return {id:'BENCH15',title:bench15.title,title_te:bench15.title_te,frames:n,duration:n/48,fps:48,scenes:[{id:'BENCH15',scene:1,location:'Pallavapadu Courtyard',start:0,end:n,shots}],cuts:copy(bench15.cuts),audioCues:[],voiceEnvelope:{dialogue:copy(bench15Wave.dialogue),activity:bench15Wave.activity}}
+ }
  if(id==='SUN'||id==='PERF'){
   const info=list.find(a=>a.id===id),n=info.frames;
   const shots=[{id,beat:info.title,start:0,end:n,dialogue:[],action:id==='SUN'?'Approved 604-frame walk, run, jump and four strikes.':'Character performance reel. Outside series continuity.'}];

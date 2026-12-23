@@ -112,7 +112,8 @@ const palmDown=V(0,-1,0);
 const handPresets={
  relaxed:[.095,.115,.14,.19,.12],open:[0,0,.02,.032,.02],spread:[0,0,0,0,0],
  fist:[1,1,1,1,1],point:[0,.84,.9,.95,.78],support:[.21,.27,.32,.33,.28],
- sword:[.71,.77,.81,.81,.75],pinch:[.48,.22,.32,.43,.6]
+ sword:[.71,.77,.81,.81,.75],pinch:[.48,.22,.32,.43,.6],
+ agni:[.12,.06,.18,.68,.82]
 };
 function standing(driver,fr,motion,o){
   const k=driver.pose(0),t=fr/48,phase=(o.seed||0)*2.39996+(o.character==="shiva"?1.28:0);
@@ -252,7 +253,10 @@ const shapes={rest:[0,1],A:[1,1],I:[.36,1.18],O:[.78,.63],U:[.54,.54],
  M:[0,.90],E:[.6,1.12],F:[.13,.95],S:[.19,1.04],L:[.37,.94]};
 function expression(k,o) {
  const {t}=k;
- const [lift,brow,lid,smile,gap]=acting[k.expression]||acting.neutral;
+ const cur=acting[k.expression]||acting.neutral;
+ const prev=o.fromExpression&&acting[o.fromExpression]?acting[o.fromExpression]:cur;
+ const eb=o.fromExpression?sm(0,1,sat(o.expressionBlend??1)):1;
+ const [lift,brow,lid,smile,gap]=cur.map((v,i)=>mix(prev[i],v,eb));
  const c=o.coarticulation, v=o.viseme||"rest",g=o.mouth??(v==="rest"?0:1);
  function shape(id,w){
    const [open,width]=shapes[id]||shapes.rest;
@@ -276,9 +280,18 @@ function expression(k,o) {
  k.blink=sat(o.blink??(k.expression==="blink"?1:k.motion==="meditate"?.995:auto));
  let focusX=0,focusY=0;
  if(o.lookAt){
-   const g=V(...o.lookAt).sub(local(k.root,k.upper)(V(0,201,7))).applyQuaternion(k.headQ.clone().invert());
-   focusX=Math.atan2(g.x,max(1,g.z))/.56;
-   focusY=Math.atan2(g.y-22,max(1,g.z))/.38;
+   const headWorld=local(k.root,k.upper)(V(0,201,7));
+   const g=V(...o.lookAt).sub(headWorld).applyQuaternion(k.headQ.clone().invert());
+   const rawX=Math.atan2(g.x,max(1,g.z));
+   const rawY=Math.atan2(g.y-22,max(1,g.z));
+   // Subtle gaze-driven head coupling (eyes lead, head gently follows ~34%).
+   if(o.headFollow!==false&&k.motion!=="sunforge"){
+     const yawFollow=limit(rawX*19.5,-20,20);
+     const pitchFollow=limit(-rawY*12.0,-12,12);
+     k.headQ.multiply(rot(pitchFollow,yawFollow,0));
+   }
+   focusX=rawX/.56;
+   focusY=rawY/.38;
  }
  const eyeX=limit(o.gazeX??focusX,-1,1)*3.1+.24*Math.tanh(sin(t*2.57+seed)*5);
  const eyeY=limit(o.gazeY??focusY,-1,1)*1.52+.12*cos(t*3.1+seed);

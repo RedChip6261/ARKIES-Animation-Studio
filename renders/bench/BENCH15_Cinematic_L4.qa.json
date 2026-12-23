@@ -1,0 +1,80 @@
+{
+  "technical_pass": true,
+  "errors": [],
+  "review": [
+    "luma_change_at"
+  ],
+  "faststart": true,
+  "sha256": "b29e97dadc23947d01fbf66e664c8ec0e24104f3aff25029f817d3c6c4a5d557",
+  "max_pts_error_seconds": 3e-07,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "360"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "contact_frames": [
+    0,
+    24,
+    45,
+    48,
+    72,
+    96,
+    120,
+    133,
+    144,
+    168,
+    191,
+    204,
+    215,
+    239,
+    263,
+    287,
+    296,
+    311,
+    335,
+    359
+  ],
+  "decoded_frames": 360,
+  "duplicate_at": [],
+  "near_freeze_ranges": [],
+  "low_contrast_ranges": [],
+  "luma_change_at": [
+    92,
+    234
+  ],
+  "mean_luma_range": [
+    87.34,
+    155.02
+  ],
+  "mean_volume_dBFS": -22.2,
+  "max_volume_dBFS": -4.3,
+  "audio_minus_video_seconds": 0.0,
+  "scope": "Decoded video, timestamps, audio duration/levels and temporal review flags. Manual shot, anatomy, captions and dialogue review still required.",
+  "qualityLevel": 4,
+  "internalResolution": "1620x2880",
+  "outputResolution": "1080x1920",
+  "supersample": 1.5,
+  "intermediateFormat": "png (lossless)",
+  "crf": 17,
+  "preset": "slow",
+  "audioSource": "audio/voices/BENCH15.m4a",
+  "capture_duplicate_at": []
+}

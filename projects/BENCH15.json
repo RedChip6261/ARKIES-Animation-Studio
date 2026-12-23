@@ -1,0 +1,203 @@
+{
+  "id": "BENCH15",
+  "title": "Cinematic Benchmark (15s)",
+  "title_te": "అదృశ్య అగ్ని • పరీక్ష",
+  "frames": 720,
+  "duration": 15.0,
+  "fps": 48,
+  "cuts": [
+    {
+      "start": 0,
+      "end": 184,
+      "label": "1 · Facial Close-Up & Dialogue",
+      "environment": "courtyard",
+      "board": false,
+      "register": false,
+      "stoneGlow": 0,
+      "wind": 1.15,
+      "light": 0.08,
+      "sun": -28,
+      "fx": "dust",
+      "power": 0.28,
+      "bloom": 0.16,
+      "side": "Far",
+      "actors": [
+        {
+          "id": "krishna",
+          "motion": "talk",
+          "expression": "resolve",
+          "fromExpression": "determined",
+          "expressionBlend": 0.0,
+          "x": 0,
+          "y": 0,
+          "z": 260,
+          "yaw": 12,
+          "thread": true,
+          "lookAt": [40, 495, 620],
+          "hand": "relaxed"
+        }
+      ],
+      "camera": {
+        "mode": "face",
+        "az": -16,
+        "el": -1,
+        "dist": 455,
+        "fov": 28,
+        "y": -4,
+        "defocus": 5.2,
+        "focusOffset": 0
+      },
+      "keys": {
+        "camera.az": [{"f": 0, "v": -16}, {"f": 183, "v": 14}],
+        "camera.el": [{"f": 0, "v": -1}, {"f": 183, "v": 4}],
+        "camera.dist": [{"f": 0, "v": 455}, {"f": 183, "v": 395}],
+        "actors.0.expressionBlend": [{"f": 0, "v": 0}, {"f": 120, "v": 1}]
+      }
+    },
+    {
+      "start": 184,
+      "end": 352,
+      "label": "2 · Full-Body Walk & Village",
+      "environment": "courtyard",
+      "board": false,
+      "register": false,
+      "stoneGlow": 0,
+      "wind": 1.45,
+      "light": 0.06,
+      "sun": -22,
+      "fx": "dust",
+      "power": 0.28,
+      "bloom": 0.18,
+      "side": "Far",
+      "actors": [
+        {
+          "id": "krishna",
+          "motion": "walk",
+          "expression": "determined",
+          "x": 0,
+          "y": 0,
+          "z": 40,
+          "yaw": 0,
+          "thread": true,
+          "lookAt": [0, 480, 900],
+          "hand": "relaxed"
+        }
+      ],
+      "camera": {
+        "mode": "full",
+        "az": 32,
+        "el": -2,
+        "dist": 1200,
+        "fov": 34,
+        "y": 14,
+        "defocus": 2.4,
+        "focusOffset": 0
+      },
+      "keys": {
+        "camera.az": [{"f": 0, "v": 32}, {"f": 167, "v": -26}],
+        "camera.el": [{"f": 0, "v": -2}, {"f": 167, "v": 7}],
+        "camera.dist": [{"f": 0, "v": 1200}, {"f": 167, "v": 970}]
+      }
+    },
+    {
+      "start": 352,
+      "end": 468,
+      "label": "3 · Hand Gesture & Seal Thread",
+      "environment": "courtyard",
+      "board": false,
+      "register": false,
+      "stoneGlow": 0,
+      "wind": 1.6,
+      "light": 0.02,
+      "sun": -34,
+      "fx": "glimmer",
+      "power": 0.14,
+      "bloom": 0.26,
+      "side": "Far",
+      "actors": [
+        {
+          "id": "krishna",
+          "motion": "wrist",
+          "expression": "shocked",
+          "x": 0,
+          "y": 0,
+          "z": 240,
+          "yaw": 0,
+          "thread": true,
+          "curlSequence": true
+        }
+      ],
+      "camera": {
+        "mode": "wrist",
+        "az": -96,
+        "el": 11,
+        "dist": 405,
+        "fov": 27,
+        "x": -18,
+        "y": -6,
+        "defocus": 6.2,
+        "focusOffset": 0
+      },
+      "keys": {
+        "camera.az": [{"f": 0, "v": -96}, {"f": 115, "v": -66}],
+        "camera.el": [{"f": 0, "v": 11}, {"f": 115, "v": 17}],
+        "camera.dist": [{"f": 0, "v": 405}, {"f": 115, "v": 340}],
+        "power": [{"f": 0, "v": 0.10}, {"f": 56, "v": 0.52}, {"f": 115, "v": 0.85}],
+        "bloom": [{"f": 0, "v": 0.20}, {"f": 115, "v": 0.34}]
+      }
+    },
+    {
+      "start": 468,
+      "end": 720,
+      "label": "4 · Golden Adrishya Agni",
+      "environment": "courtyard",
+      "board": false,
+      "register": false,
+      "stoneGlow": 0,
+      "wind": 2.2,
+      "light": -0.05,
+      "night": 0.24,
+      "sun": -38,
+      "fx": "agni",
+      "power": 0.35,
+      "bloom": 0.28,
+      "side": "Far",
+      "actors": [
+        {
+          "id": "krishna",
+          "motion": "awaken",
+          "expression": "awakening",
+          "fromExpression": "shocked",
+          "expressionBlend": 0.0,
+          "x": 0,
+          "y": 0,
+          "z": 240,
+          "yaw": 4,
+          "thread": true,
+          "hand": "agni",
+          "lookAt": [-60, 470, 820]
+        }
+      ],
+      "camera": {
+        "mode": "portrait",
+        "az": -16,
+        "el": 3,
+        "dist": 850,
+        "fov": 33,
+        "x": -34,
+        "y": -32,
+        "defocus": 3.8,
+        "focusOffset": 0
+      },
+      "keys": {
+        "camera.az": [{"f": 0, "v": -16}, {"f": 128, "v": -2}, {"f": 251, "v": 16}],
+        "camera.el": [{"f": 0, "v": 3}, {"f": 251, "v": -4}],
+        "camera.dist": [{"f": 0, "v": 850}, {"f": 120, "v": 980}, {"f": 251, "v": 1100}],
+        "camera.x": [{"f": 0, "v": -34}, {"f": 120, "v": -18}, {"f": 251, "v": 0}],
+        "power": [{"f": 0, "v": 0.32}, {"f": 100, "v": 0.82}, {"f": 200, "v": 0.74}, {"f": 251, "v": 0.60}],
+        "night": [{"f": 0, "v": 0.10}, {"f": 120, "v": 0.32}, {"f": 251, "v": 0.24}],
+        "actors.0.expressionBlend": [{"f": 0, "v": 0}, {"f": 96, "v": 1}]
+      }
+    }
+  ]
+}

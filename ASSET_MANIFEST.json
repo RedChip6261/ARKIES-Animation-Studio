@@ -1,0 +1,262 @@
+{
+  "version": "2.0.0-cinematic",
+  "generatedAt": "2026-12-23T15:36:23.634392+00:00",
+  "series": "Adrishya Agni (అదృశ్య అగ్ని)",
+  "threeRevision": "180",
+  "defaultQualityLevel": 4,
+  "assetCount": 36,
+  "assets": [
+    {
+      "path": "baseline/approved.zip",
+      "bytes": 7247458,
+      "sha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
+      "immutable": true,
+      "approved": true
+    },
+    {
+      "path": "vendor/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "immutable": true,
+      "approved": false
+    },
+    {
+      "path": "vendor/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "immutable": true,
+      "approved": false
+    },
+    {
+      "path": "audio/fonts/NotoSansTelugu-Bold.ttf",
+      "bytes": 202444,
+      "sha256": "34e3a81c02ea8474f00b1046cbb183461648fd253a56475140d6b025db828b5b",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "audio/voices/E001.m4a",
+      "bytes": 2486554,
+      "sha256": "947b3b1079eafa716777df569f4b94e27522564b8a61ef9c731316fb9cc0162e",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "audio/voices/E001.json",
+      "bytes": 86307,
+      "sha256": "88c2964d903ea4dd7d48aadf00546530cea61a201b6064d8c7d2b3bdf0169d85",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "audio/voices/BENCH15.m4a",
+      "bytes": 368555,
+      "sha256": "eb34e940964ac7bcd529a2e0e1d553e69b7ab068b16fa6ba58438645db2939e6",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "audio/voices/BENCH15.json",
+      "bytes": 8389,
+      "sha256": "0e50db040680418093b0a6437ee240520b1066ad5346f03141709be574adf687",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "projects/E001.json",
+      "bytes": 71059,
+      "sha256": "55922bd571501c18b4cd7ffa538e144c5474677ace3a72e986290f54f73f5986",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "projects/PERF.json",
+      "bytes": 6274,
+      "sha256": "db83558976d4c55d0056b5139315522dfe8077020b98b449fda62e97a3615953",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "projects/BENCH15.json",
+      "bytes": 5239,
+      "sha256": "c6b120fbc9cf55d4fe3a6aeaef74b4f96a6a99d6557486c2075795ba726b8304",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/quality.js",
+      "bytes": 3456,
+      "sha256": "23fdd8b49411acd68bd3661cb3d6cbdcfd01a58cf529ef3267397e3dbf6d64a7",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/animeShader.js",
+      "bytes": 8671,
+      "sha256": "8a97a9a2d2896443e54cf2a9832c374440c7b1ff0258e914ff4cbc304ba01545",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/optics.js",
+      "bytes": 9869,
+      "sha256": "b35c23d9561c8c308d475d21eb5f9d48a99a381bb0976790c5fa8b62bb2ac8d2",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/contactShadows.js",
+      "bytes": 3443,
+      "sha256": "00f1823ef4d3e9364d576538c2b2c751bdc003a474332c9b10855bde96b5a032",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/effects.js",
+      "bytes": 9728,
+      "sha256": "d373354c0974a9720871a8b1ec49e152c6a6e8f4e08fb020a7bb55f80e621278",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/company.js",
+      "bytes": 13904,
+      "sha256": "16d383f0f34092c8bb033a8d8d5ece6e2d4cd02239b1fbf961a766bb56e91efa",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/performance.js",
+      "bytes": 18339,
+      "sha256": "2f0418b4374f9ad2c1ff5b8891086f797b17adfbd9757f3223e42d3603ab148b",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/look.js",
+      "bytes": 4824,
+      "sha256": "c6e7f856714fcc5a9deac3619b5fe00a3483b2689f3f371fe43e915cda94ff17",
+      "immutable": true,
+      "approved": true
+    },
+    {
+      "path": "src/portrait.js",
+      "bytes": 17661,
+      "sha256": "033ba108fec94007cbca707a9b0e6b994d58c244a3e3493113095ae14cbd0e5a",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/arms.js",
+      "bytes": 8513,
+      "sha256": "3dc60cf936cfb41a0c88a41738c5de1993b3c0179f1ad21897942772090e9f46",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/groom.js",
+      "bytes": 5834,
+      "sha256": "5fd5fce5907400ab3d2dbaab55060c92c2841bd06dff6632b136cf8c649dabd5",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/cast.js",
+      "bytes": 4480,
+      "sha256": "abab4685e0a997a9254205f0b54bfc7a105168fcef5f66928d58391632eace7e",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/speech.js",
+      "bytes": 2598,
+      "sha256": "1ac7abd03b5e85b8410882e17c6036eefc84d36ac14294af47d0e415ba850c23",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/places.js",
+      "bytes": 30941,
+      "sha256": "002a19343c114f116404709ebc0a586814e3fae0cf7bd6da57b268031b64356a",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "src/landscapes.js",
+      "bytes": 15287,
+      "sha256": "dd6505ca1a919d7cd6af339692ca3d9dd411c0a10f3075984960334cafb4d935",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "studio/project.js",
+      "bytes": 5725,
+      "sha256": "3e3b97c8d07e6148f2febc349e4fb6c75122c812acf3908ee1815a4689dff10d",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "studio/session.js",
+      "bytes": 3527,
+      "sha256": "fd7c9a2d1c8f6f1233d958e909adb07f639c41cebfec13364e603b9e4a9b99e2",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "tools/render_studio.py",
+      "bytes": 17684,
+      "sha256": "d13c995605aea55d9683cad759024db5e6cd902c43666558d83741b04a4c4958",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "tools/render_parallel_l4.py",
+      "bytes": 7896,
+      "sha256": "a9f5730b40f389922d3f9884d1dc0d37805805a3c4f51c07fcd1ba28c0352fde",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "tools/pipeline.mjs",
+      "bytes": 13559,
+      "sha256": "3fee1d58ff25fb2ecd1bcbd892eced4164dfa23857a9633a360e9587e496ab8c",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "ARKIES_Studio.html",
+      "bytes": 5244977,
+      "sha256": "475acd11a260fe2ab77729b9e4d57c82d8d97abe7715a35a8487f2e2a2b9fac7",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "samples/Krishna_F001.glb",
+      "bytes": 2696504,
+      "sha256": "32467bc07d2171dbfdd488f030a499b6e9a505c724570debcb6bf535e721ff6c",
+      "immutable": false,
+      "approved": true
+    },
+    {
+      "path": "renders/bench/BENCH15_Cinematic_L4.mp4",
+      "bytes": 21489224,
+      "sha256": "b29e97dadc23947d01fbf66e664c8ec0e24104f3aff25029f817d3c6c4a5d557",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "renders/bench/BENCH15_Cinematic_L4.contact.jpg",
+      "bytes": 744103,
+      "sha256": "c4099ab73fd70cfd0c7870c9acbe8cf8511c4f1314c3d0173a49844ab777fb72",
+      "immutable": false,
+      "approved": false
+    },
+    {
+      "path": "renders/bench/BENCH15_draft_L1.contact.jpg",
+      "bytes": 711110,
+      "sha256": "41a54229b75005ccba57cfff59c88721449172f4d2d6df8b4f6f6b08efde7660",
+      "immutable": false,
+      "approved": false
+    }
+  ]
+}
