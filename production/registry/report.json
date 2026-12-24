@@ -1,0 +1,340 @@
+{
+  "format": "arkies-registry-report/1",
+  "digest": "019f2b3aa3ff799e5dffb0fd9e5452ba0656e41f709ad8dc311789073465863d",
+  "canon": {
+    "episodes": 108,
+    "scenes": 324,
+    "shots": 972,
+    "cues": 1496,
+    "cuts": 63,
+    "characters": 41,
+    "charactersWithModel": 7,
+    "modelledLocations": 12
+  },
+  "counts": {
+    "character": {
+      "total": 41,
+      "byStatus": {
+        "approved": 1,
+        "implemented": 6,
+        "planned": 7,
+        "missing": 27
+      }
+    },
+    "rig": {
+      "total": 1,
+      "byStatus": {
+        "implemented": 1
+      }
+    },
+    "costume": {
+      "total": 7,
+      "byStatus": {
+        "implemented": 7
+      }
+    },
+    "expression": {
+      "total": 12,
+      "byStatus": {
+        "implemented": 12
+      }
+    },
+    "handPose": {
+      "total": 9,
+      "byStatus": {
+        "implemented": 9
+      }
+    },
+    "motion": {
+      "total": 35,
+      "byStatus": {
+        "implemented": 35
+      }
+    },
+    "location": {
+      "total": 20,
+      "byStatus": {
+        "implemented": 12,
+        "planned": 8
+      }
+    },
+    "subzone": {
+      "total": 0,
+      "byStatus": {}
+    },
+    "prop": {
+      "total": 13,
+      "byStatus": {
+        "implemented": 6,
+        "planned": 7
+      }
+    },
+    "creature": {
+      "total": 0,
+      "byStatus": {}
+    },
+    "effect": {
+      "total": 19,
+      "byStatus": {
+        "implemented": 19
+      }
+    },
+    "voice": {
+      "total": 40,
+      "byStatus": {
+        "missing": 40
+      }
+    },
+    "audio": {
+      "total": 1498,
+      "byStatus": {
+        "implemented": 2,
+        "missing": 1496
+      }
+    },
+    "scene": {
+      "total": 324,
+      "byStatus": {
+        "implemented": 3,
+        "planned": 321
+      }
+    },
+    "shot": {
+      "total": 972,
+      "byStatus": {
+        "implemented": 9,
+        "planned": 963
+      }
+    },
+    "cut": {
+      "total": 63,
+      "byStatus": {
+        "implemented": 63
+      }
+    },
+    "episode": {
+      "total": 108,
+      "byStatus": {
+        "implemented": 1,
+        "planned": 107
+      }
+    },
+    "renderProfile": {
+      "total": 5,
+      "byStatus": {
+        "implemented": 5
+      }
+    }
+  },
+  "errors": [],
+  "honestlyIncomplete": {
+    "scenesWithoutSet": [
+      "scene:E005_S3",
+      "scene:E007_S2",
+      "scene:E009_S3",
+      "scene:E010_S2",
+      "scene:E013_S2",
+      "scene:E015_S2",
+      "scene:E017_S2",
+      "scene:E018_S2",
+      "scene:E020_S1",
+      "scene:E023_S2",
+      "scene:E024_S1",
+      "scene:E024_S2",
+      "scene:E025_S2",
+      "scene:E025_S3",
+      "scene:E029_S3",
+      "scene:E032_S1",
+      "scene:E032_S2",
+      "scene:E032_S3",
+      "scene:E033_S1",
+      "scene:E033_S2",
+      "scene:E034_S2",
+      "scene:E037_S3",
+      "scene:E038_S3",
+      "scene:E040_S3",
+      "scene:E043_S2",
+      "scene:E044_S2",
+      "scene:E045_S2",
+      "scene:E046_S2",
+      "scene:E048_S2",
+      "scene:E049_S3",
+      "scene:E050_S3",
+      "scene:E051_S2",
+      "scene:E052_S2",
+      "scene:E053_S2",
+      "scene:E054_S2",
+      "scene:E054_S3",
+      "scene:E055_S1",
+      "scene:E055_S3",
+      "scene:E057_S1",
+      "scene:E062_S3",
+      "scene:E063_S2",
+      "scene:E064_S2",
+      "scene:E066_S2",
+      "scene:E068_S2",
+      "scene:E069_S2",
+      "scene:E072_S1",
+      "scene:E072_S2",
+      "scene:E072_S3",
+      "scene:E073_S1",
+      "scene:E073_S2",
+      "scene:E073_S3",
+      "scene:E074_S1",
+      "scene:E074_S2",
+      "scene:E074_S3",
+      "scene:E075_S1",
+      "scene:E075_S3",
+      "scene:E076_S1",
+      "scene:E076_S2",
+      "scene:E076_S3",
+      "scene:E077_S2",
+      "scene:E078_S2",
+      "scene:E078_S3",
+      "scene:E080_S3",
+      "scene:E081_S1",
+      "scene:E081_S2",
+      "scene:E082_S1",
+      "scene:E082_S2",
+      "scene:E082_S3",
+      "scene:E083_S1",
+      "scene:E083_S2",
+      "scene:E083_S3",
+      "scene:E084_S1",
+      "scene:E084_S3",
+      "scene:E085_S1",
+      "scene:E085_S2",
+      "scene:E085_S3",
+      "scene:E086_S1",
+      "scene:E086_S2",
+      "scene:E086_S3",
+      "scene:E087_S1",
+      "scene:E087_S2",
+      "scene:E087_S3",
+      "scene:E088_S1",
+      "scene:E088_S2",
+      "scene:E088_S3",
+      "scene:E089_S1",
+      "scene:E089_S2",
+      "scene:E089_S3",
+      "scene:E090_S1",
+      "scene:E090_S2",
+      "scene:E090_S3",
+      "scene:E091_S1",
+      "scene:E091_S2",
+      "scene:E091_S3",
+      "scene:E092_S1",
+      "scene:E092_S2",
+      "scene:E092_S3",
+      "scene:E093_S1",
+      "scene:E093_S2",
+      "scene:E093_S3",
+      "scene:E094_S1",
+      "scene:E094_S2",
+      "scene:E094_S3",
+      "scene:E095_S1",
+      "scene:E095_S2",
+      "scene:E095_S3",
+      "scene:E096_S1",
+      "scene:E096_S2",
+      "scene:E096_S3",
+      "scene:E097_S1",
+      "scene:E097_S2",
+      "scene:E097_S3",
+      "scene:E098_S3",
+      "scene:E099_S1",
+      "scene:E099_S2",
+      "scene:E099_S3",
+      "scene:E100_S1",
+      "scene:E100_S2",
+      "scene:E100_S3",
+      "scene:E101_S1",
+      "scene:E101_S2",
+      "scene:E101_S3",
+      "scene:E102_S1",
+      "scene:E102_S2",
+      "scene:E102_S3",
+      "scene:E103_S2",
+      "scene:E103_S3",
+      "scene:E104_S1",
+      "scene:E104_S2",
+      "scene:E104_S3",
+      "scene:E105_S2",
+      "scene:E106_S1",
+      "scene:E106_S2",
+      "scene:E106_S3",
+      "scene:E107_S1",
+      "scene:E107_S2",
+      "scene:E107_S3",
+      "scene:E108_S1"
+    ],
+    "charactersWithoutModel": [
+      "character:karthik",
+      "character:kalanemi",
+      "character:vishakha",
+      "character:lakshmi",
+      "character:devadatta",
+      "character:dronavarma",
+      "character:chinni",
+      "character:narrator",
+      "character:villager",
+      "character:messenger",
+      "character:child",
+      "character:echo",
+      "character:guard",
+      "character:delegate",
+      "character:announcer",
+      "character:scribe",
+      "character:sister",
+      "character:king",
+      "character:wind_master",
+      "character:attendant",
+      "character:healer",
+      "character:elder",
+      "character:competitor",
+      "character:traveller",
+      "character:boatman",
+      "character:secret_voice",
+      "character:voice",
+      "character:illusion_voice",
+      "character:karthik_follower",
+      "character:mother",
+      "character:gatekeeper",
+      "character:spy",
+      "character:guard_voice",
+      "character:families"
+    ],
+    "cuesMissingAudio": 1496,
+    "locationsMetersPending": [
+      "location:terrace",
+      "location:courtyard",
+      "location:village",
+      "location:home",
+      "location:gurukul",
+      "location:training",
+      "location:pond",
+      "location:temple",
+      "location:forest",
+      "location:stairs",
+      "location:river",
+      "location:cave"
+    ]
+  },
+  "owners": {
+    "canon": "CanonAgent",
+    "art": "ArtDirectorAgent",
+    "character": "CharacterDesignAgent",
+    "anatomy": "AnatomyRigAgent",
+    "world": "WorldbuildingScaleAgent",
+    "environment": "EnvironmentPropAgent",
+    "continuity": "SceneContinuityAgent",
+    "performance": "PerformanceAgent",
+    "direction": "CinematicDirectorAgent",
+    "vfx": "VFXAgent",
+    "light": "LightingCompositingAgent",
+    "audio": "TeluguVoiceAudioAgent",
+    "render": "RenderPerformanceAgent",
+    "qa": "QARegressionAgent",
+    "integration": "BuildIntegrationAgent"
+  }
+}

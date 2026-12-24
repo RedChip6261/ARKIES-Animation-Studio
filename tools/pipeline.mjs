@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// ARKIES Animation Studio — 12-Stage Multi-Agent Production Pipeline Orchestrator.
+// ARKIES Animation Studio — 13-Stage Multi-Agent Production Pipeline Orchestrator.
 // Each stage independently validates its input and produces a structured pass/fail report
 // before handing off to the next stage. Generates QA_REPORT.json and ASSET_MANIFEST.json.
 import fs from 'node:fs';
@@ -15,6 +15,8 @@ import {FX} from '../src/effects.js';
 import {QUALITY_LEVELS, DEFAULT_QUALITY_LEVEL} from '../src/quality.js';
 import {animeVertexShader, animeFragmentShader} from '../src/animeShader.js';
 import {T} from '../src/weave.js';
+import {buildBundle} from './registry.mjs';
+import {ArtifactRegistry} from '../production/contracts.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const sha256 = f => createHash('sha256').update(fs.readFileSync(f)).digest('hex');
@@ -36,11 +38,11 @@ function runStage(index, id, owner, fn) {
     const details = fn();
     const ok = details.status !== 'failed';
     stages.push({index, id, owner, status: details.status || 'passed', durationMs: +(performance.now() - t0).toFixed(1), ...details});
-    console.log(`[${String(index).padStart(2, '0')}/12] ${(details.status || 'passed').toUpperCase().padEnd(10)} ${id} — ${details.summary}`);
+    console.log(`[${String(index).padStart(2, '0')}/13] ${(details.status || 'passed').toUpperCase().padEnd(10)} ${id} — ${details.summary}`);
     return ok;
   } catch (err) {
     stages.push({index, id, owner, status: 'failed', durationMs: +(performance.now() - t0).toFixed(1), summary: err.message, error: err.stack});
-    console.error(`[${String(index).padStart(2, '0')}/12] FAILED     ${id} — ${err.message}`);
+    console.error(`[${String(index).padStart(2, '0')}/13] FAILED     ${id} — ${err.message}`);
     return false;
   }
 }
@@ -277,6 +279,75 @@ runStage(12, 'production_continuity', 'ContinuityAgent', () => {
     metrics: {present, missing}
   };
 });
+
+// 13. Canonical Asset Registry (typed, versioned, cross-agent contracts)
+// Runs even when a media stage is blocked: it needs no encoder binary, and a stale
+// registry is a real failure that must never be hidden by an earlier failure.
+allOk = runStage(13, 'asset_registry', 'RegistryAgent', () => {
+  const {bundle, report} = buildBundle();
+  const issues = [];
+  const assetCount = Object.keys(bundle.assets).length;
+  if (bundle.errors.length) {
+    issues.push(`${bundle.errors.length} schema errors: ${bundle.errors.slice(0, 3).join('; ')}`);
+  }
+
+  // The committed registry must match a fresh build; otherwise downstream agents read stale ids.
+  const registryPath = path.join(ROOT, 'production/registry/registry.json');
+  let storedDigest = null;
+  if (!fs.existsSync(registryPath)) {
+    issues.push('production/registry/registry.json is missing; run `npm run registry`');
+  } else {
+    storedDigest = JSON.parse(fs.readFileSync(registryPath, 'utf8')).digest;
+    if (storedDigest !== bundle.digest) {
+      issues.push(`registry.json is stale (stored ${String(storedDigest).slice(0, 16)} != rebuilt ${bundle.digest.slice(0, 16)}); run \`npm run registry\``);
+    }
+  }
+
+  // Contract self-check: a changed upstream invalidates only its dependants, and the stale reference is refused.
+  const contracts = new ArtifactRegistry({now: () => '1970-01-01T00:00:00.000Z'});
+  contracts.define('character:krishna', {kind: 'character', owner: 'CharacterDesignAgent', content: {v: 1}});
+  contracts.define('motion:walk', {kind: 'motion', owner: 'PerformanceAgent', content: {v: 1}, dependsOn: ['character:krishna']});
+  contracts.define('shot:check', {kind: 'shot', owner: 'CinematicDirectorAgent', content: {v: 1}, dependsOn: ['motion:walk']});
+  contracts.define('location:courtyard', {kind: 'location', owner: 'EnvironmentPropAgent', content: {v: 1}});
+  contracts.update('character:krishna', {v: 2});
+  const affected = contracts.affected('character:krishna');
+  if (affected.join(',') !== 'motion:walk,shot:check') {
+    issues.push(`invalidation scope wrong: ${affected.join(',') || 'none'}`);
+  }
+  if (!contracts.isStale('motion:walk')) issues.push('stale downstream motion was not detected');
+  if (contracts.isStale('location:courtyard')) issues.push('unrelated location was wrongly invalidated');
+  let refused = false;
+  try {
+    contracts.setState('motion:walk', 'validated');
+  } catch (err) {
+    refused = /Cannot advance stale artifact/.test(err.message);
+  }
+  if (!refused) issues.push('stale reference was not rejected');
+
+  const passed = issues.length === 0;
+  return {
+    status: passed ? 'passed' : 'failed',
+    summary: passed
+      ? `${assetCount} assets, ${bundle.canon.episodes} episodes / ${bundle.canon.scenes} scenes / ${bundle.canon.shots} shots, digest ${bundle.digest.slice(0, 16)}, 0 schema errors`
+      : issues.join(' | '),
+    metrics: {
+      assets: assetCount,
+      digest: bundle.digest,
+      storedDigest,
+      schemaErrors: bundle.errors.length,
+      canon: bundle.canon,
+      staleCacheScope: affected,
+      staleReferenceRefused: refused,
+      honestlyIncomplete: {
+        scenesWithoutSet: report.honestlyIncomplete.scenesWithoutSet.length,
+        charactersWithoutModel: report.honestlyIncomplete.charactersWithoutModel.length,
+        cuesMissingAudio: report.honestlyIncomplete.cuesMissingAudio,
+        locationsMetersPending: report.honestlyIncomplete.locationsMetersPending.length,
+      },
+      issues,
+    }
+  };
+}) && allOk;
 
 // Write QA_REPORT.json (preserving reference metadata while adding v2.0 upgrade pipeline telemetry).
 const qaPath = path.join(ROOT, 'QA_REPORT.json');

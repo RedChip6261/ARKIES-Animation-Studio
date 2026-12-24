@@ -9,7 +9,7 @@ Pipeline Version: **2.0.0-cinematic** (Three.js r180, WebGL2, FFmpeg 6.x, Python
 - No paid APIs. Free and open-source tools only.
 - Visual quality is **never** marked `passed` without actual image inspection of contact sheets / frames.
 
-## 12 Specialized Pipeline Agents (`node tools/pipeline.mjs`)
+## 13 Specialized Pipeline Agents (`node tools/pipeline.mjs`)
 
 | # | Stage ID | Owner | Responsibility | Validation Gate |
 |---|---|---|---|---|
@@ -25,11 +25,13 @@ Pipeline Version: **2.0.0-cinematic** (Three.js r180, WebGL2, FFmpeg 6.x, Python
 | 10 | `visual_qa` | QAAgent | Codec/frame audit, contact sheet generation, human/visual inspection | `verify_movie.py`, `check_tracks.py`, real visual inspection |
 | 11 | `performance_optimization` | OptimizationAgent | Incremental build, SHA-256 chunk resume, asset caching | Bundle size & zero paid API audit |
 | 12 | `production_continuity` | ContinuityAgent | Manifests, reports, changelog, GitHub branch checkpoints | All 6 continuity docs present and up to date |
+| 13 | `asset_registry` | RegistryAgent | Typed, versioned registry of all assets, id resolution, cross-agent contracts | Fresh `registry.json` digest, 0 schema errors, bounded invalidation, stale reference refused |
 
 ## Workflow
 1. Run `npm run studio` after source changes to regenerate `ARKIES_Studio.html`.
 2. Run `npm test` to verify core canon, baseline hash, rig, and quality contracts.
-3. Run `node tools/pipeline.mjs --write` to validate all 12 stages and refresh `QA_REPORT.json`.
+3. Run `node tools/pipeline.mjs --write` to validate all 13 stages and refresh `QA_REPORT.json`.
+4. Run `npm run registry` after canon, cast or place changes; the registry stage fails while `production/registry/registry.json` is stale.
 4. Render at **Level 1 (`--quality 1`)** first to verify framing & pose before committing to **Level 4 (`--quality 4`)**.
 5. Visually inspect `.contact.jpg` sheets and key frames before marking any shot approved.
 6. Commit verified improvements incrementally to a branch (preserving `main` baseline).

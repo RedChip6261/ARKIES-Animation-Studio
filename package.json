@@ -12,7 +12,9 @@
     "blender": "node tools/blender/cache.mjs",
     "validate": "node tools/validate_glb.mjs",
     "studio": "node tools/studio.mjs",
-    "test": "node tools/test.mjs"
+    "registry": "node tools/registry.mjs --write",
+    "test": "node tools/test.mjs",
+    "test:registry": "node --test tests/registry.test.mjs"
   },
   "dependencies": {
     "gltf-validator": "^2.0.0-dev.3.10"
