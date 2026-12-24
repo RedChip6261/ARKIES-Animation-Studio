@@ -69,11 +69,11 @@ function curls(m,d){
 }
 function crop(m,d){
   const swept=d.id==="student";
-  if(!swept&&d.id!=="boy"&&d.id!=="ila")return;
+  if(!swept&&d.id!=="boy"&&d.id!=="ila"&&d.id!=="lakshmi")return;
   const s=swept?1:-1;
   for(let j=0;j<7;j++){
     const off=(j-3)*6.6;
-    const deep=(d.id==="ila"?4:swept?10:1)+2.7*sin(j*4);
+    const deep=(d.id==="ila"||d.id==="lakshmi"?4:swept?10:1)+2.7*sin(j*4);
     const curve=swept?11:5;
     const reach=off+curve;
     tuft(m,[[(off-curve)*s*.8,59,16,3,1.5],[(off-curve*.5)*s,55+2*sin(j),25,7,4.5],[off*s,48,31-Math.abs(off)*.3,6,4],[(reach-1)*s,43-deep*.5,32-Math.abs(reach)*.37,4.1,3],[s*(reach+2),38-deep,32-Math.abs(reach)*.41,.02,.02]],rgb(d.hair,1.16+.15*cos(5*j)));
@@ -90,8 +90,8 @@ export function groom(m,d){
     },()=>hairCap(m,d));
   }else hairCap(m,d);
   if(d.id==="shiva")curls(m,d);else crop(m,d);
-  if(d.id==="guru"||d.id==="ila"){
-    const y=d.id==="ila"?45:31;
+  if(d.id==="guru"||d.id==="ila"||d.id==="lakshmi"){
+    const y=d.id==="ila"?45:d.id==="lakshmi"?34:31;
     m.move(local(V(0,y,-36),rot(-18)),()=>{
       m.loft([[-15,1,2],[-11,11,9],[-4,15.3,13.5],[6,16.4,13.8],[12,11,10],[15,.02]],d.hair,.55,.043,24);
       for(let i=0;i<10;i++){

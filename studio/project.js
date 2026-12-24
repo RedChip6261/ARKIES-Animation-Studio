@@ -1,6 +1,7 @@
 // Project files are compact deltas. The delivered 108 scripts remain read-only.
 import scripts from '../story/episodes.json' with {type:'json'};
 import episodeOne from '../projects/E001.json' with {type:'json'};
+import episodeTwo from '../projects/E002.json' with {type:'json'};
 import preview from '../projects/PERF.json' with {type:'json'};
 import bench15 from '../projects/BENCH15.json' with {type:'json'};
 import bench15Wave from '../audio/voices/BENCH15.json' with {type:'json'};
@@ -24,7 +25,7 @@ export function base(id){
  }
  const e=copy(scripts.find(a=>a.id===id));
  if(!e)throw Error('Unknown episode ID');
- e.cuts=id==='E001'?copy(episodeOne.cuts):e.scenes.flatMap(s=>s.shots.map(b=>({...cut(b.start,b.end,null),label:b.beat,unassigned:true})));
+ e.cuts=id==='E001'?copy(episodeOne.cuts):id==='E002'?copy(episodeTwo.cuts):e.scenes.flatMap(s=>s.shots.map(b=>({...cut(b.start,b.end,null),label:b.beat,unassigned:true})));
  e.audioCues=[];return e;
 }
 export const lines=e=>e.scenes.flatMap(s=>s.shots.flatMap(b=>b.dialogue));

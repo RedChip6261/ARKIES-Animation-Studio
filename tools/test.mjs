@@ -27,14 +27,14 @@ for(const ep of list){
  P.edits[ep.id]=e;
  if(!ep.number)continue;
  assert.equal(e.frames,7200);assert.equal(e.scenes.length,3);assert.equal(beats(e).length,9);
- assert.equal(info(e).ready,e.number===1);
+ assert.equal(info(e).ready,e.number===1||e.number===2);
  captions+=lines(e).length;n++;
  for(const b of beats(e))assert.equal(at(beats(e),b.start).id,b.id);
 }
 validate(P);assert.equal(captions,1496);assert.equal(n,108);
 const d=createDriver();
 assert.equal(Object.keys(d.B).length,47);
-for(const id of ['E001','PERF','SUN','BENCH15']){
+for(const id of ['E001','E002','PERF','SUN','BENCH15']){
  const e=P.edits[id];
  for(const c of e.cuts){
   assert(PLACES.some(q=>q.id===c.environment));
