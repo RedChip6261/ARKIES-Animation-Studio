@@ -44,10 +44,10 @@ ${body}
 
 const charRows = characters.characters.map((c) => `<tr>
 <td><strong>${esc(c.label)}</strong><br><span class="muted">${esc(c.id)}</span></td>
-<td>${c.heightM.toFixed(3)} m<br><span class="muted">${esc(c.heightBasis)}</span></td>
-<td>${c.designTargetM ? `${c.designTargetM.toFixed(2)} m<br><span class="${Math.abs(c.designDeltaM) > 0.05 ? 'warn' : 'ok'}">${c.designDeltaM > 0 ? '+' : ''}${c.designDeltaM.toFixed(3)} m vs target</span>` : '<span class="muted">no target</span>'}</td>
+<td>${c.heightM.toFixed(3)} m<br><span class="muted">${esc(c.meshId)}</span><br><span class="muted">${esc(c.geometryHash)}</span></td>
+<td>${c.designTargetM ? `${c.designTargetM.toFixed(2)} m<br><span class="${Math.abs(c.designDeltaM) > 0.05 ? 'warn' : 'ok'}">${c.designDeltaM > 0 ? '+' : ''}${c.designDeltaM.toFixed(3)} m vs design</span>` : '<span class="muted">no target</span>'}</td>
 <td class="${c.approval === 'approved' ? 'ok' : 'warn'}">${esc(c.approval)}<br><span class="muted">${esc(c.status)}</span></td>
-<td>${Object.entries(c.palette).map(([k, v]) => `<span class="sw" style="background:${esc(v)}" title="${esc(k)} ${esc(v)}"></span>`).join('')}</td>
+<td>${c.palette ? Object.entries(c.palette).map(([k, v]) => `<span class="sw" style="background:${esc(v)}" title="${esc(k)} ${esc(v)}"></span>`).join('') : '<span class="warn">no wardrobe colours authored</span>'}</td>
 </tr>`).join('\n');
 
 const pendingRows = characters.pending.slice(0, 30).map((p) => `<tr><td>${esc(p.label)}</td><td class="muted">${esc(p.id)}</td><td class="warn">${esc(p.reason)}</td></tr>`).join('\n');

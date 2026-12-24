@@ -1,4 +1,18 @@
-# ARKIES Animation Studio • 2.1.0-upgrade (from 2.0.0-cinematic)
+# ARKIES Animation Studio • 2.1.1-upgrade (from 2.0.0-cinematic)
+
+**Cast engine checkpoint, 24 December 2026 — branch `upgrade/cinematic-quality-v2.1`**
+
+| Cast item | State | Where |
+|---|---|---|
+| Identity inventory, 41 identities | complete | `production/cast/profiles.mjs` |
+| Own anatomy | 14 of 41 | same file |
+| Independent meshes, unique hashes | 14 built, 0 approved | `production/cast/models.json` |
+| Alias / duplicate / approval checks | 9 tests pass | `tests/cast.test.mjs` |
+| Geometry proof, 14 × 5 views | rendered and reviewed | `qa/cast/cast-geometry-proof.png` |
+| Faces, hair, cloth, skin, rig binding | not built | — |
+| Turnarounds, expressions, movement tests | not built | — |
+
+Krishna keeps the approved GLB. Every other identity now has its own body or an honest pending reason; no identity is another identity scaled or morphed. The proof is a block-out and is **not** accepted as production art. Read [docs/CAST.md](docs/CAST.md).
 
 **Upgrade checkpoint, 24 December 2026 — branch `upgrade/cinematic-quality-v2.1`**
 

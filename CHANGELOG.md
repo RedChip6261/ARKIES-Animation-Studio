@@ -1,5 +1,17 @@
 # Releases
 
+## 2.1.1-upgrade • Independent cast engine (block-out)
+
+No identity is approved except Krishna.
+
+- **Shared-mesh cast removed.** `production/characters.mjs` no longer derives any height or body from Krishna's master model. Heights now come from each identity's own mesh.
+- **Full inventory (`production/cast/profiles.mjs`):** all 41 identities from `CHARACTER_BIBLE.json` — 11 named, 29 recurring roles, 1 narrator. Speaking individuals, background extras and voice-only roles are separated. Each identity carries story role, age, physique, facial anatomy, costume, hair, props, voice, realm and timeline.
+- **Own anatomy for 14 identities:** Krishna, Shiva, Tata, Lakshmi, Ila, Guru, the two students, Karthik, Kalanemi, Vishakha, Devadatta, Dronavarma and Chinni. 27 roles keep a pending reason and no invented body.
+- **Independent mesh builder (`src/anatomy.js`):** skull stations, neck, torso sections, shoulder and hip width, limb lengths, hands, feet, muscle, belly and stoop are per identity, in metres. Krishna's approved GLB is untouched.
+- **Model records (`production/cast/models.json`):** mesh ID, geometry hash, vertex count, measured bounds, proportions and same-scale silhouette per identity.
+- **Hard checks (`production/cast/models.mjs`, `tests/cast.test.mjs`):** an alias, a shared hash, an identical silhouette, a height that misses its design, a speaking identity without a voice, or an approval without a reviewed sheet fails the build. 9 tests.
+- **First geometry proof:** `qa/cast/cast-geometry-proof.png`, 14 identities × front, side, back, three-quarter and face. Reviewed and **rejected for production**: surfaces are faceted, faces have no eyes or lips, hands and feet are crude, and there is no hair, cloth, skin or rig binding yet. See `docs/CAST.md` for the exact list.
+
 ## 2.1.0-upgrade • Typed registry, metric system and Phase 2 sheets
 
 Branch `upgrade/cinematic-quality-v2.1`. `main` is untouched. No approval is claimed except Krishna.

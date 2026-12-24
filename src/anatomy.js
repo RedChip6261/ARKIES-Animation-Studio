@@ -1,0 +1,383 @@
+// ARKIES independent anatomy builder.
+//
+// Every identity gets its own body from its own numbers: skull stations, neck,
+// torso sections, shoulder and hip width, limb lengths, hand and foot size,
+// muscle, belly and stoop. Topology conventions are shared (ring strips, Y up,
+// +Z forward, metres), but no vertex comes from another character.
+//
+// Nothing here reads Krishna's mesh. The approved Krishna GLB stays untouched
+// and the studio does not use this builder for Krishna.
+//
+// Output is a plain non-indexed BufferGeometry in metres, plus measured bounds
+// and a geometry hash. It runs in Node with no DOM and no renderer.
+import * as T from '../vendor/three.module.min.js';
+
+const round = (n, p = 4) => Math.round(n * 10 ** p) / 10 ** p;
+const smooth = (a, b, t) => a + (b - a) * (t * t * (3 - 2 * t));
+const clamp01 = (t) => Math.min(1, Math.max(0, t));
+
+// Superellipse ring: exponent e makes a section rounder (2) or boxier (>2).
+function ring(cx, y, cz, rx, rz, n = 20, e = 2.4) {
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    const a = (Math.PI * 2 * i) / n;
+    const c = Math.cos(a), s = Math.sin(a);
+    out.push([
+      cx + rx * Math.sign(c) * Math.abs(c) ** (2 / e),
+      y,
+      cz + rz * Math.sign(s) * Math.abs(s) ** (2 / e),
+    ]);
+  }
+  return out;
+}
+
+function stitch(pos, ringA, ringB) {
+  const n = ringA.length;
+  for (let i = 0; i < n; i++) {
+    const j = (i + 1) % n;
+    const a = ringA[i], b = ringA[j], c = ringB[j], d = ringB[i];
+    pos.push(...a, ...b, ...c, ...a, ...c, ...d);
+  }
+}
+
+function cap(pos, ring, apex, up = true) {
+  const n = ring.length;
+  for (let i = 0; i < n; i++) {
+    const j = (i + 1) % n;
+    if (up) pos.push(...ring[i], ...ring[j], ...apex);
+    else pos.push(...ring[j], ...ring[i], ...apex);
+  }
+}
+
+// Tube along a polyline with per-station radius, used for neck and limbs.
+function tube(pos, stations, sides = 14, e = 2.2) {
+  let prev = null;
+  for (const [x, y, z, r] of stations) {
+    const next = ring(x, y, z, r, r, sides, e);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+  return prev;
+}
+
+// Skull profile: fractions of the head length, from chin (0) to crown (1).
+// width/depth are fractions of the identity's own skull width and depth.
+const SKULL_STATIONS = [
+  [0.00, 0.16, 0.44, 0.010],
+  [0.06, 0.46, 0.72, 0.020],
+  [0.13, 0.72, 0.86, 0.014],
+  [0.23, 0.84, 0.95, 0.006],
+  [0.34, 0.94, 1.00, 0.000],
+  [0.46, 1.00, 1.00, -0.004],
+  [0.58, 0.99, 0.99, -0.008],
+  [0.70, 0.93, 0.96, -0.012],
+  [0.82, 0.82, 0.90, -0.016],
+  [0.91, 0.62, 0.78, -0.020],
+  [0.96, 0.36, 0.56, -0.022],
+  [1.00, 0.10, 0.22, -0.024],
+];
+
+function head(pos, a) {
+  const {skull} = a;
+  const H = skull.lengthM;
+  const halfW = skull.widthM / 2;
+  const halfD = skull.depthM / 2;
+  const jaw = skull.jawWidthM / 2;
+  let prev = null;
+  for (const [t, wf, df, zf] of SKULL_STATIONS) {
+    // Jaw width wins low on the skull; brow ridge pushes the upper face forward.
+    const jawBlend = 1 - clamp01((t - 0.02) / 0.20);
+    const wx = smooth(halfW * wf, jaw, jawBlend);
+    const ridge = skull.browRidgeM * Math.exp(-(((t - 0.60) / 0.10) ** 2));
+    const next = ring(0, t * H, skull.depthM * zf + ridge, wx, halfD * df, 22, 2.25);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+  cap(pos, prev, [0, H, -0.02 * H]);
+  return {H};
+}
+
+// Nose: own wedge from the identity's nose length and width.
+function nose(pos, a) {
+  const {skull} = a;
+  const y0 = skull.lengthM * 0.38;
+  const len = skull.noseLengthM;
+  const w = skull.noseWidthM / 2;
+  let prev = null;
+  for (let i = 0; i <= 4; i++) {
+    const t = i / 4;
+    const y = y0 + t * len;
+    const rr = w * (0.42 + 0.58 * Math.sin(Math.PI * t)) * (1 - 0.25 * t);
+    const z = skull.depthM / 2 * 0.92 + Math.sin(Math.PI * t) * 0.012;
+    const next = ring(0, y, z, rr, rr * 0.8, 10, 2.0);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+}
+
+function ears(pos, a) {
+  const {skull} = a;
+  const halfW = skull.widthM / 2;
+  for (const side of [-1, 1]) {
+    let prev = null;
+    for (let i = 0; i <= 3; i++) {
+      const t = i / 3;
+      const y = skull.lengthM * (0.44 + 0.14 * t);
+      const rr = 0.010 * (1 - 0.35 * t);
+      const next = ring(side * (halfW + 0.004), y, -0.008 - 0.012 * t, rr, rr * 1.5, 8, 1.8);
+      if (prev) stitch(pos, prev, next);
+      prev = next;
+    }
+  }
+}
+
+function torso(pos, a) {
+  const {torso, neck} = a;
+  const L = torso.lengthM;
+  const hipY = a.limbs.legLengthM;
+  const sections = [
+    [0.00, torso.hipWidthM / 2 * 0.98, torso.chestDepthM * 0.44],
+    [0.18, torso.waistWidthM / 2 * 1.02, torso.chestDepthM * 0.42],
+    [0.38, torso.waistWidthM / 2, torso.chestDepthM * 0.44],
+    [0.56, torso.waistWidthM / 2 * 1.10, torso.chestDepthM * 0.50],
+    [0.74, torso.shoulderWidthM / 2 * 0.90, torso.chestDepthM * 0.54],
+    [0.88, torso.shoulderWidthM / 2 * 0.99, torso.chestDepthM * 0.50],
+    [1.00, torso.shoulderWidthM / 2 * 0.84, torso.chestDepthM * 0.42],
+  ];
+  let prev = null;
+  for (const [t, rx, rz] of sections) {
+    // Belly is its own authoring value, low on the torso and forward.
+    const belly = torso.belly * Math.exp(-(((t - 0.30) / 0.22) ** 2));
+    const y = hipY + t * L;
+    const next = ring(0, y, rz * belly * 0.55, rx * (1 + belly * 0.10), rz * (1 + belly * 0.34), 24, 2.7);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+  // Neck starts inside the torso and stops under the chin.
+  const shoulderY = hipY + L;
+  const neckTop = shoulderY + neck.lengthM;
+  const neckEnd = tube(pos, [
+    [0, shoulderY - 0.010, -0.004, neck.widthM * 0.66],
+    [0, shoulderY + neck.lengthM * 0.55, -0.002, neck.widthM * 0.55],
+    [0, neckTop, 0, neck.widthM * 0.52],
+  ], 16, 2.3);
+  cap(pos, neckEnd, [0, neckTop + 0.004, 0]);
+  return {hipY, shoulderY, neckTop};
+}
+
+function limbTube(pos, from, to, r0, r1, bend, sides = 12) {
+  const stations = [];
+  const n = 5;
+  for (let i = 0; i <= n; i++) {
+    const t = i / n;
+    const x = smooth(from[0], to[0], t);
+    const y = smooth(from[1], to[1], t) + Math.sin(Math.PI * t) * bend[1];
+    const z = smooth(from[2], to[2], t) + Math.sin(Math.PI * t) * bend[0];
+    stations.push([x, y, z, smooth(r0, r1, t)]);
+  }
+  tube(pos, stations, sides, 2.1);
+  return stations;
+}
+
+function arm(pos, a, side, hipY) {
+  const {torso, limbs} = a;
+  const shoulderY = hipY + torso.lengthM * 0.93;
+  const sx = side * (torso.shoulderWidthM / 2 - 0.012);
+  const upper = limbs.upperArmM;
+  const fore = limbs.forearmM;
+  const rUpper = 0.040 + 0.030 * torso.muscle + 0.004 * (a.weightKg / 70);
+  const rFore = 0.030 + 0.020 * torso.muscle + 0.003 * (a.weightKg / 70);
+  const elbow = [sx + side * upper * 0.05, shoulderY - upper * 0.96, 0.004];
+  const wrist = [elbow[0] + side * fore * 0.02, elbow[1] - fore * 0.97, 0.012];
+  limbTube(pos, [sx, shoulderY, 0], elbow, rUpper, rFore, [0.004, 0.004]);
+  limbTube(pos, elbow, wrist, rFore, 0.026, [0.006, 0.002]);
+  hand(pos, a, side, wrist);
+  return {wrist};
+}
+
+function hand(pos, a, side, wrist) {
+  const {handLengthM, handWidthM} = a.limbs;
+  const palmLen = handLengthM * 0.54;
+  const thick = 0.020 + 0.008 * a.torso.muscle;
+  const [wx, wy, wz] = wrist;
+  // Palm block.
+  const palm = [];
+  for (const [dy, w] of [[0, handWidthM / 2], [-palmLen, handWidthM / 2 * 1.04]]) {
+    palm.push([
+      [wx - w, wy + dy, wz - thick / 2],
+      [wx + w, wy + dy, wz - thick / 2],
+      [wx + w, wy + dy, wz + thick / 2],
+      [wx - w, wy + dy, wz + thick / 2],
+    ]);
+  }
+  const [top, bottom] = palm;
+  const faces = [[0, 1, 2, 3], [3, 2, 1, 0]];
+  const quad = (p0, p1, p2, p3) => {
+    pos.push(...p0, ...p1, ...p2, ...p0, ...p2, ...p3);
+  };
+  quad(top[0], top[1], top[2], top[3]);
+  quad(bottom[3], bottom[2], bottom[1], bottom[0]);
+  for (let i = 0; i < 4; i++) {
+    const j = (i + 1) % 4;
+    quad(top[i], top[j], bottom[j], bottom[i]);
+  }
+  // Four long fingers and one thumb, each a tapered tube with its own length.
+  const fingerLen = handLengthM - palmLen;
+  const fingerRad = 0.0085 + 0.0022 * a.torso.muscle;
+  const spread = 0.004;
+  for (let f = 0; f < 4; f++) {
+    const fx = wx + (f - 1.5) * (handWidthM * 0.24) + side * spread * (f - 1.5) * 0.25;
+    const len = fingerLen * [0.86, 1.0, 0.95, 0.78][f];
+    const start = [fx, wy - palmLen, wz + 0.002];
+    const end = [fx + side * 0.004, start[1] - len, wz + 0.010];
+    limbTube(pos, start, end, fingerRad, fingerRad * 0.72, [0.008, 0], 7);
+  }
+  const thumbStart = [wx + side * handWidthM * 0.52, wy - palmLen * 0.35, wz + 0.004];
+  const thumbEnd = [thumbStart[0] + side * fingerLen * 0.34, thumbStart[1] - fingerLen * 0.52, wz + 0.022];
+  limbTube(pos, thumbStart, thumbEnd, fingerRad * 1.15, fingerRad * 0.85, [0.010, 0], 7);
+}
+
+function leg(pos, a, side) {
+  const {limbs, torso} = a;
+  const hipY = limbs.legLengthM;
+  const hx = side * torso.hipWidthM * 0.26;
+  const kneeY = limbs.thighM;
+  const ankleY = Math.max(0.055, kneeY - limbs.shinM);
+  const rThigh = 0.055 + 0.030 * torso.muscle + 0.010 * (a.weightKg / 70);
+  const rCalf = 0.042 + 0.022 * torso.muscle + 0.008 * (a.weightKg / 70);
+  limbTube(pos, [hx, hipY, 0], [hx * 1.04, kneeY, 0.006], rThigh, rCalf, [0.004, 0]);
+  limbTube(pos, [hx * 1.04, kneeY, 0.006], [hx * 1.06, ankleY, 0.004], rCalf, 0.026, [0.004, 0]);
+  foot(pos, a, [hx * 1.06, ankleY, 0.004], side);
+  return {ankleY};
+}
+
+function foot(pos, a, ankle, side) {
+  const {footLengthM, footWidthM} = a.limbs;
+  const [ax, ay, az] = ankle;
+  const halfW = footWidthM / 2;
+  const heel = -footLengthM * 0.24;
+  const toe = footLengthM * 0.76;
+  const soleY = 0;
+  const rings = [
+    [heel, halfW * 0.72, ay * 0.22],
+    [heel * 0.2, halfW, ay * 0.75],
+    [toe * 0.45, halfW * 0.94, ay * 0.35],
+    [toe, halfW * 0.62, 0.012],
+  ];
+  let prev = null;
+  for (const [z, w, top] of rings) {
+    const y = soleY;
+    const pts = [
+      [ax - w, y, az + z],
+      [ax + w, y, az + z],
+      [ax + w * 0.86, y + top, az + z],
+      [ax - w * 0.86, y + top, az + z],
+    ];
+    const next = pts;
+    if (prev) {
+      for (let i = 0; i < 4; i++) {
+        const j = (i + 1) % 4;
+        pos.push(...prev[i], ...prev[j], ...next[j], ...prev[i], ...next[j], ...next[i]);
+      }
+    }
+    prev = next;
+  }
+  // Heel cap.
+  cap(pos, [[ax - halfW * 0.72, soleY, az + heel], [ax + halfW * 0.72, soleY, az + heel], [ax + halfW * 0.6, soleY + rings[0][2], az + heel], [ax - halfW * 0.6, soleY + rings[0][2], az + heel]], [ax, soleY + rings[0][2] * 0.5, az + heel - 0.004], false);
+}
+
+// Rotation about X for stoop: applied to the whole upper body.
+function applyStoop(pos, deg, pivotY) {
+  if (!deg) return;
+  const r = (deg * Math.PI) / 180;
+  const c = Math.cos(r), s = Math.sin(r);
+  for (let i = 0; i < pos.length; i += 3) {
+    const y = pos[i + 1] - pivotY;
+    const z = pos[i + 2];
+    pos[i + 1] = pivotY + y * c - z * s;
+    pos[i + 2] = y * s + z * c;
+  }
+}
+
+export function buildAnatomy(profile) {
+  if (!profile?.skull || !profile?.limbs) throw Error('buildAnatomy needs a full anatomy profile');
+  const pos = [];
+  const torsoInfo = torso(pos, profile);
+  arm(pos, profile, -1, torsoInfo.hipY);
+  arm(pos, profile, 1, torsoInfo.hipY);
+  leg(pos, profile, -1);
+  leg(pos, profile, 1);
+  const headStart = pos.length;
+  head(pos, profile);
+  nose(pos, profile);
+  ears(pos, profile);
+  // Lift the head onto the neck.
+  const headLift = torsoInfo.neckTop - profile.skull.lengthM * 0.0;
+  for (let i = headStart; i < pos.length; i += 3) pos[i + 1] += headLift;
+  applyStoop(pos, profile.ageMarks?.stoopDeg ?? 0, torsoInfo.hipY);
+
+  // Fit to the identity's declared stature. Proportions are already its own;
+  // this only closes the small gap between authored segment lengths and the
+  // design height, so the sole sits at y = 0 and the crown reaches heightM.
+  let minY = Infinity, maxY = -Infinity;
+  for (let i = 1; i < pos.length; i += 3) {
+    if (pos[i] < minY) minY = pos[i];
+    if (pos[i] > maxY) maxY = pos[i];
+  }
+  const naturalHeightM = maxY - minY;
+  const fit = profile.heightM / naturalHeightM;
+  for (let i = 0; i < pos.length; i += 3) {
+    pos[i] *= fit;
+    pos[i + 1] = (pos[i + 1] - minY) * fit;
+    pos[i + 2] *= fit;
+  }
+
+  const flat = Float32Array.from(pos);
+  const geometry = new T.BufferGeometry();
+  geometry.setAttribute('position', new T.Float32BufferAttribute(flat, 3));
+  geometry.computeVertexNormals();
+  geometry.computeBoundingBox();
+
+  const box = geometry.boundingBox;
+  const bounds = {
+    min: [round(box.min.x), round(box.min.y), round(box.min.z)],
+    max: [round(box.max.x), round(box.max.y), round(box.max.z)],
+    height: round(box.max.y - box.min.y),
+    width: round(box.max.x - box.min.x),
+    depth: round(box.max.z - box.min.z),
+  };
+  const hash = geometryHash(flat);
+  return {geometry, positions: flat, vertices: flat.length / 3, bounds, hash, naturalHeightM: round(naturalHeightM), fit: round(fit, 4)};
+}
+
+// Stable FNV-1a hash over the rounded vertex positions, plus the vertex count.
+export function geometryHash(positions) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < positions.length; i++) {
+    const q = Math.round(positions[i] * 10000);
+    h ^= q & 0xff; h = Math.imul(h, 0x01000193);
+    h ^= (q >>> 8) & 0xff; h = Math.imul(h, 0x01000193);
+    h ^= (q >>> 16) & 0xff; h = Math.imul(h, 0x01000193);
+    h ^= (q >>> 24) & 0xff; h = Math.imul(h, 0x01000193);
+  }
+  const n = positions.length / 3;
+  return `fnv1a:${(h >>> 0).toString(16).padStart(8, '0')}:${n}`;
+}
+
+// Independent face comparison: same-scale silhouette samples. Two identities
+// must differ here as well as in the hash.
+export function silhouetteSamples(positions, samples = 24) {
+  let minY = Infinity, maxY = -Infinity;
+  for (let i = 1; i < positions.length; i += 3) {
+    if (positions[i] < minY) minY = positions[i];
+    if (positions[i] > maxY) maxY = positions[i];
+  }
+  const out = new Array(samples).fill(0);
+  const step = (maxY - minY) / samples;
+  for (let i = 0; i < positions.length; i += 3) {
+    const band = Math.min(samples - 1, Math.max(0, Math.floor((positions[i + 1] - minY) / step)));
+    const r = Math.hypot(positions[i], positions[i + 2]);
+    if (r > out[band]) out[band] = r;
+  }
+  return out.map((v) => round(v, 3));
+}

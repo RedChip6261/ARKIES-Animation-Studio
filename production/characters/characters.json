@@ -1,35 +1,82 @@
 {
  "generatedBy": "production/characters.mjs",
- "masterModel": "samples/Krishna_F001.glb",
- "masterHeightM": 1.757,
- "sheets": 7,
+ "engine": "arkies-anatomy-v1",
+ "note": "Every revealable identity owns its own mesh. No identity derives from Krishna.",
+ "identities": 41,
+ "sheets": 14,
  "approved": 1,
- "rolesWithoutModel": 34,
+ "rolesWithoutModel": 27,
  "characters": [
   {
    "id": "character:krishna",
    "rigId": "krishna",
    "label": "Krishna",
-   "bibleName": "Krishna",
+   "category": "lead",
    "kind": "named",
+   "speaking": true,
+   "dialogueLines": 541,
    "status": "approved",
    "approval": "approved",
-   "rig": "Sunforge 47",
-   "heads": 7.5,
    "heightM": 1.757,
    "widthM": 0.557,
    "depthM": 0.675,
-   "heightBasis": "measured from the approved GLB, sole to top of hair",
+   "heightBasis": "measured from the approved GLB (sole to top of hair)",
    "heightMeasured": true,
    "designTargetM": 1.7,
-   "designDeltaM": 0.057,
-   "scale": [
-    1,
-    1,
-    1
+   "designDeltaM": 0,
+   "geometryHash": "glb:32467bc07d2171db",
+   "meshId": "mesh:krishna.glb",
+   "vertices": 8370,
+   "age": "16",
+   "storyRole": "Hero",
+   "physique": "lean adolescent, wiry",
+   "weightKg": 58,
+   "skull": {
+    "lengthM": 0.213,
+    "widthM": 0.148,
+    "depthM": 0.187,
+    "jawWidthM": 0.118,
+    "chinM": 0.058,
+    "browRidgeM": 0.006,
+    "noseLengthM": 0.05,
+    "noseWidthM": 0.031,
+    "eyeSpacingM": 0.062
+   },
+   "neck": {
+    "lengthM": 0.058,
+    "widthM": 0.092
+   },
+   "torso": {
+    "shoulderWidthM": 0.36,
+    "chestDepthM": 0.196,
+    "waistWidthM": 0.252,
+    "hipWidthM": 0.268,
+    "lengthM": 0.47,
+    "belly": 0.05,
+    "muscle": 0.42
+   },
+   "limbs": {
+    "armLengthM": 0.69,
+    "upperArmM": 0.3,
+    "forearmM": 0.25,
+    "handLengthM": 0.18,
+    "handWidthM": 0.082,
+    "legLengthM": 0.89,
+    "thighM": 0.43,
+    "shinM": 0.4,
+    "footLengthM": 0.243,
+    "footWidthM": 0.092
+   },
+   "ageMarks": {
+    "stoopDeg": 2,
+    "skinSag": 0
+   },
+   "hair": "black topknot, one left-side fall",
+   "costume": "indigo vest, ivory pleats, terracotta sash, seal thread on the right wrist",
+   "props": [
+    "unlit clay diya",
+    "black seal thread"
    ],
-   "morph": null,
-   "build": 1,
    "palette": {
     "vest": "#24335c",
     "dhoti": "#f4debb",
@@ -39,56 +86,92 @@
     "hem": "#842629",
     "hair": "#231f33"
    },
-   "wardrobe": {
-    "topknot": "seal-style knot",
-    "wrap": null,
-    "stripe": null,
-    "plain": false
-   },
+   "realm": "Sealed (no realm), secretly training",
+   "voice": "te.krishna",
+   "personality": "Observant, patient, quietly stubborn, and funny when he feels safe. He hides his strength not from fear but from a promise. He counts everything: steps, breaths, people's tells.",
    "referenceSheet": "qa/cast/krishna.jpg",
    "referencePresent": true,
-   "source": "Sunforge",
    "evidence": [
-    "qa/cast/krishna.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
+    "samples/Krishna_F001.glb (approved, untouched)",
+    "production/cast/models.json"
    ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1 / z-scale 1",
    "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model."
-   ]
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished."
+   ],
+   "approvedModelHeightM": 1.757,
+   "approvedModelFile": "samples/Krishna_F001.glb"
   },
   {
    "id": "character:shiva",
    "rigId": "shiva",
    "label": "Shiva",
-   "bibleName": "Shiva",
+   "category": "lead",
    "kind": "named",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": 7.8,
-   "heightM": 1.85,
-   "widthM": 0.637,
-   "depthM": 0.711,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 1.0529411764705883 (face tall morph 1 is a head proportion, not stature)",
-   "heightMeasured": false,
+   "speaking": true,
+   "dialogueLines": 275,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.79,
+   "widthM": 0.6825,
+   "depthM": 0.326,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.79 m)",
+   "heightMeasured": true,
    "designTargetM": 1.79,
-   "designDeltaM": 0.06,
-   "scale": [
-    1.1428571428571428,
-    1.0529411764705883,
-    1.0529411764705883
-   ],
-   "morph": {
-    "wide": 0.946,
-    "jaw": 0.155,
-    "chin": 1.25,
-    "nose": 1.03,
-    "cheek": 0.008,
-    "tall": 1
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:0386598f:8370",
+   "meshId": "mesh:shiva.anatomy",
+   "vertices": 8370,
+   "age": "16",
+   "storyRole": "Best friend, deuteragonist",
+   "physique": "broad farmer build, thick neck, heavy shoulders",
+   "weightKg": 73,
+   "skull": {
+    "lengthM": 0.232,
+    "widthM": 0.162,
+    "depthM": 0.198,
+    "jawWidthM": 0.14,
+    "chinM": 0.066,
+    "browRidgeM": 0.014,
+    "noseLengthM": 0.055,
+    "noseWidthM": 0.038,
+    "eyeSpacingM": 0.069
    },
-   "build": 1.125,
+   "neck": {
+    "lengthM": 0.052,
+    "widthM": 0.116
+   },
+   "torso": {
+    "shoulderWidthM": 0.458,
+    "chestDepthM": 0.245,
+    "waistWidthM": 0.31,
+    "hipWidthM": 0.286,
+    "lengthM": 0.5,
+    "belly": 0.18,
+    "muscle": 0.66
+   },
+   "limbs": {
+    "armLengthM": 0.74,
+    "upperArmM": 0.32,
+    "forearmM": 0.268,
+    "handLengthM": 0.199,
+    "handWidthM": 0.096,
+    "legLengthM": 0.93,
+    "thighM": 0.448,
+    "shinM": 0.412,
+    "footLengthM": 0.262,
+    "footWidthM": 0.104
+   },
+   "ageMarks": {
+    "stoopDeg": 1,
+    "skinSag": 0
+   },
+   "hair": "short cropped waves, vermilion tilak",
+   "costume": "saffron shoulder wrap, chest-baring dhoti, gold studs",
+   "props": [
+    "roasted peanuts",
+    "gravity arrows"
+   ],
    "palette": {
     "vest": "#643927",
     "dhoti": "#c35331",
@@ -98,297 +181,92 @@
     "hem": "#8a3624",
     "hair": "#2b2028"
    },
-   "wardrobe": {
-    "topknot": "side knot",
-    "wrap": "#f5a234",
-    "stripe": "#9c3820",
-    "plain": false
-   },
+   "realm": "Mūla 6",
+   "voice": "te.shiva",
+   "personality": "Loud, loyal, generous, brave, terrible at secrets. He believes in Krishna without any proof, and that belief is his greatest power.",
    "referenceSheet": "qa/cast/shiva.jpg",
    "referencePresent": true,
-   "source": "Character bible p. 2",
    "evidence": [
-    "qa/cast/shiva.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
    ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1.1428571428571428 / z-scale 1.0529411764705883",
    "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
-   ]
-  },
-  {
-   "id": "character:guru",
-   "rigId": "guru",
-   "label": "Village teacher",
-   "bibleName": "Guru",
-   "kind": "role",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": null,
-   "heightM": 1.792,
-   "widthM": 0.568,
-   "depthM": 0.689,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 1.02 (face tall morph 1.052 is a head proportion, not stature)",
-   "heightMeasured": false,
-   "designTargetM": null,
-   "designDeltaM": null,
-   "scale": [
-    1.02,
-    1.02,
-    1.02
-   ],
-   "morph": {
-    "wide": 0.986,
-    "jaw": 0.045,
-    "chin": 0.5,
-    "nose": 2.33,
-    "cheek": -0.026,
-    "tall": 1.052
-   },
-   "build": 0.932,
-   "palette": {
-    "vest": "#d5b581",
-    "dhoti": "#e3c38e",
-    "sash": "#704435",
-    "trim": "#784232",
-    "skin": "#a66442",
-    "hem": "#884834",
-    "hair": "#544c4a"
-   },
-   "wardrobe": {
-    "topknot": "seal-style knot",
-    "wrap": "#db7b26",
-    "stripe": "#713920",
-    "plain": false
-   },
-   "referenceSheet": "qa/cast/guru.jpg",
-   "referencePresent": true,
-   "source": "E001 teacher · proposed wardrobe",
-   "evidence": [
-    "qa/cast/guru.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
-   ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1.02 / z-scale 1.02",
-   "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
-   ]
-  },
-  {
-   "id": "character:boy",
-   "rigId": "boy",
-   "label": "Teasing boy",
-   "bibleName": "Boy",
-   "kind": "role",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": null,
-   "heightM": 1.634,
-   "widthM": 0.504,
-   "depthM": 0.628,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 0.93 (face tall morph 0.973 is a head proportion, not stature)",
-   "heightMeasured": false,
-   "designTargetM": null,
-   "designDeltaM": null,
-   "scale": [
-    0.905,
-    0.93,
-    0.93
-   ],
-   "morph": {
-    "wide": 1.024,
-    "jaw": 0.07,
-    "chin": -0.53,
-    "nose": -1.54,
-    "cheek": 0.046,
-    "tall": 0.973
-   },
-   "build": 0.89,
-   "palette": {
-    "vest": "#4f7254",
-    "dhoti": "#e0bf8f",
-    "sash": "#63412b",
-    "trim": "#344c3b",
-    "skin": "#a05a38",
-    "hem": "#7c5935",
-    "hair": "#241821"
-   },
-   "wardrobe": {
-    "topknot": "seal-style knot",
-    "wrap": null,
-    "stripe": null,
-    "plain": true
-   },
-   "referenceSheet": "qa/cast/boy.jpg",
-   "referencePresent": true,
-   "source": "E001 schoolboy · proposed wardrobe",
-   "evidence": [
-    "qa/cast/boy.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
-   ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.905 / z-scale 0.93",
-   "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
-   ]
-  },
-  {
-   "id": "character:student",
-   "rigId": "student",
-   "label": "Testing student",
-   "bibleName": "Student",
-   "kind": "role",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": null,
-   "heightM": 1.581,
-   "widthM": 0.482,
-   "depthM": 0.608,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 0.9 (face tall morph 1.036 is a head proportion, not stature)",
-   "heightMeasured": false,
-   "designTargetM": null,
-   "designDeltaM": null,
-   "scale": [
-    0.865,
-    0.9,
-    0.9
-   ],
-   "morph": {
-    "wide": 1.012,
-    "jaw": -0.075,
-    "chin": -0.21,
-    "nose": -0.67,
-    "cheek": -0.01,
-    "tall": 1.036
-   },
-   "build": 0.82,
-   "palette": {
-    "vest": "#994939",
-    "dhoti": "#d8b277",
-    "sash": "#714828",
-    "trim": "#73342f",
-    "skin": "#c97843",
-    "hem": "#945129",
-    "hair": "#362222"
-   },
-   "wardrobe": {
-    "topknot": "side knot",
-    "wrap": null,
-    "stripe": null,
-    "plain": true
-   },
-   "referenceSheet": "qa/cast/student.jpg",
-   "referencePresent": true,
-   "source": "E001 pupil · proposed wardrobe",
-   "evidence": [
-    "qa/cast/student.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
-   ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.865 / z-scale 0.9",
-   "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
-   ]
-  },
-  {
-   "id": "character:ila",
-   "rigId": "ila",
-   "label": "Ila",
-   "bibleName": "Ila",
-   "kind": "named",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": null,
-   "heightM": 1.694,
-   "widthM": 0.479,
-   "depthM": 0.635,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 0.964 (face tall morph 1.008 is a head proportion, not stature)",
-   "heightMeasured": false,
-   "designTargetM": null,
-   "designDeltaM": null,
-   "scale": [
-    0.86,
-    0.964,
-    0.94
-   ],
-   "morph": {
-    "wide": 1.052,
-    "jaw": -0.125,
-    "chin": -1.18,
-    "nose": -1.34,
-    "cheek": 0.02,
-    "tall": 1.008
-   },
-   "build": 0.79,
-   "palette": {
-    "vest": "#527aa3",
-    "dhoti": "#99c7e1",
-    "sash": "#395e7f",
-    "trim": "#ddf3fc",
-    "skin": "#b77550",
-    "hem": "#4a7298",
-    "hair": "#232039"
-   },
-   "wardrobe": {
-    "topknot": "side knot",
-    "wrap": "#a9d7ec",
-    "stripe": "#437ca4",
-    "plain": false
-   },
-   "referenceSheet": "qa/cast/ila.jpg",
-   "referencePresent": true,
-   "source": "Cast sheets · proposed model",
-   "evidence": [
-    "qa/cast/ila.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
-   ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.86 / z-scale 0.94",
-   "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
    ]
   },
   {
    "id": "character:tata",
    "rigId": "tata",
    "label": "Tata Rudrayya",
-   "bibleName": "Tata Rudrayya",
+   "category": "lead",
    "kind": "named",
-   "status": "implemented",
-   "approval": "draft",
-   "rig": "Sunforge 47",
-   "heads": null,
-   "heightM": 1.713,
-   "widthM": 0.524,
-   "depthM": 0.648,
-   "heightBasis": "derived: master 1.757 m × actor y-scale 0.975 (face tall morph 1.034 is a head proportion, not stature)",
-   "heightMeasured": false,
-   "designTargetM": null,
-   "designDeltaM": null,
-   "scale": [
-    0.94,
-    0.975,
-    0.96
-   ],
-   "morph": {
-    "wide": 1.028,
-    "jaw": 0.038,
-    "chin": 0.95,
-    "nose": 3.07,
-    "cheek": -0.07,
-    "tall": 1.034
+   "speaking": true,
+   "dialogueLines": 97,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.63,
+   "widthM": 0.511,
+   "depthM": 0.539,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.63 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.63,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:694ccec1:8370",
+   "meshId": "mesh:tata.anatomy",
+   "vertices": 8370,
+   "age": "70s (appears)",
+   "storyRole": "Hidden mentor",
+   "physique": "thin elderly frame, forward stoop, uneven right leg",
+   "weightKg": 54,
+   "skull": {
+    "lengthM": 0.226,
+    "widthM": 0.151,
+    "depthM": 0.196,
+    "jawWidthM": 0.104,
+    "chinM": 0.052,
+    "browRidgeM": 0.019,
+    "noseLengthM": 0.058,
+    "noseWidthM": 0.036,
+    "eyeSpacingM": 0.066
    },
-   "build": 0.84,
+   "neck": {
+    "lengthM": 0.062,
+    "widthM": 0.084
+   },
+   "torso": {
+    "shoulderWidthM": 0.33,
+    "chestDepthM": 0.18,
+    "waistWidthM": 0.25,
+    "hipWidthM": 0.262,
+    "lengthM": 0.455,
+    "belly": 0.08,
+    "muscle": 0.22
+   },
+   "limbs": {
+    "armLengthM": 0.66,
+    "upperArmM": 0.286,
+    "forearmM": 0.242,
+    "handLengthM": 0.184,
+    "handWidthM": 0.08,
+    "legLengthM": 0.845,
+    "thighM": 0.408,
+    "shinM": 0.372,
+    "footLengthM": 0.248,
+    "footWidthM": 0.088
+   },
+   "ageMarks": {
+    "stoopDeg": 14,
+    "skinSag": 0.72,
+    "whiteHair": true,
+    "limp": 0.08
+   },
+   "hair": "white stubble, thin white beard, bound hair",
+   "costume": "worn slate shoulder cloth with ivory edging, patched dhoti",
+   "props": [
+    "cracked brass bell"
+   ],
    "palette": {
     "vest": "#a46847",
     "dhoti": "#e8dcc2",
@@ -398,231 +276,1184 @@
     "hem": "#a89777",
     "hair": "#ddd5bc"
    },
-   "wardrobe": {
-    "topknot": "side knot",
-    "wrap": "#7793a1",
-    "stripe": "#d0c6ac",
-    "plain": false
-   },
+   "realm": "Mokṣa-Dvāra (hidden)",
+   "voice": "te.tata",
+   "personality": null,
    "referenceSheet": "qa/cast/tata.jpg",
    "referencePresent": true,
-   "source": "Cast sheets · proposed model",
    "evidence": [
-    "qa/cast/tata.jpg",
-    "samples/Krishna_F001.glb",
-    "src/cast.js"
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
    ],
-   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.94 / z-scale 0.96",
    "limits": [
-    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
-    "Wardrobe and face are proposed, not approved."
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:lakshmi",
+   "rigId": "lakshmi",
+   "label": "Ammamma Lakshmi",
+   "category": "lead",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 51,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.52,
+   "widthM": 0.4723,
+   "depthM": 0.3771,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.52 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.52,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:4ff7da9a:8370",
+   "meshId": "mesh:lakshmi.anatomy",
+   "vertices": 8370,
+   "age": "60s",
+   "storyRole": "Emotional anchor",
+   "physique": "small elderly woman, round soft torso, strong forearms",
+   "weightKg": 48,
+   "skull": {
+    "lengthM": 0.202,
+    "widthM": 0.139,
+    "depthM": 0.176,
+    "jawWidthM": 0.1,
+    "chinM": 0.049,
+    "browRidgeM": 0.008,
+    "noseLengthM": 0.046,
+    "noseWidthM": 0.03,
+    "eyeSpacingM": 0.059
+   },
+   "neck": {
+    "lengthM": 0.052,
+    "widthM": 0.078
+   },
+   "torso": {
+    "shoulderWidthM": 0.302,
+    "chestDepthM": 0.174,
+    "waistWidthM": 0.252,
+    "hipWidthM": 0.298,
+    "lengthM": 0.43,
+    "belly": 0.22,
+    "muscle": 0.26
+   },
+   "limbs": {
+    "armLengthM": 0.608,
+    "upperArmM": 0.262,
+    "forearmM": 0.224,
+    "handLengthM": 0.166,
+    "handWidthM": 0.076,
+    "legLengthM": 0.78,
+    "thighM": 0.372,
+    "shinM": 0.342,
+    "footLengthM": 0.222,
+    "footWidthM": 0.084
+   },
+   "ageMarks": {
+    "stoopDeg": 9,
+    "skinSag": 0.66,
+    "whiteHair": true
+   },
+   "hair": "white hair in a low bun",
+   "costume": "green cotton sari, faded border, bangles",
+   "props": [
+    "copper pot of buttermilk"
+   ],
+   "palette": null,
+   "realm": null,
+   "voice": "te.lakshmi",
+   "personality": null,
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:ila",
+   "rigId": "ila",
+   "label": "Ila",
+   "category": "lead",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 115,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.66,
+   "widthM": 0.5003,
+   "depthM": 0.2835,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.66 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.66,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:94d934e8:8370",
+   "meshId": "mesh:ila.anatomy",
+   "vertices": 8370,
+   "age": "16",
+   "storyRole": "Seer, heroine, academy rival turned ally",
+   "physique": "slim, long-limbed, upright carriage",
+   "weightKg": 50,
+   "skull": {
+    "lengthM": 0.208,
+    "widthM": 0.142,
+    "depthM": 0.18,
+    "jawWidthM": 0.104,
+    "chinM": 0.052,
+    "browRidgeM": 0.005,
+    "noseLengthM": 0.047,
+    "noseWidthM": 0.028,
+    "eyeSpacingM": 0.063
+   },
+   "neck": {
+    "lengthM": 0.07,
+    "widthM": 0.08
+   },
+   "torso": {
+    "shoulderWidthM": 0.328,
+    "chestDepthM": 0.18,
+    "waistWidthM": 0.224,
+    "hipWidthM": 0.274,
+    "lengthM": 0.472,
+    "belly": 0.03,
+    "muscle": 0.34
+   },
+   "limbs": {
+    "armLengthM": 0.7,
+    "upperArmM": 0.306,
+    "forearmM": 0.256,
+    "handLengthM": 0.178,
+    "handWidthM": 0.074,
+    "legLengthM": 0.884,
+    "thighM": 0.434,
+    "shinM": 0.396,
+    "footLengthM": 0.234,
+    "footWidthM": 0.082
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0
+   },
+   "hair": "long braid with a silver thread, kohl-lined eyes",
+   "costume": "pale moon-blue wrap cut for movement, scroll case at the hip",
+   "props": [
+    "hand mirror",
+    "scroll case"
+   ],
+   "palette": {
+    "vest": "#527aa3",
+    "dhoti": "#99c7e1",
+    "sash": "#395e7f",
+    "trim": "#ddf3fc",
+    "skin": "#b77550",
+    "hem": "#4a7298",
+    "hair": "#232039"
+   },
+   "realm": "Svādhi 3",
+   "voice": "te.ila",
+   "personality": "Brilliant, proud, lonely. She trusts proof, not people, and Krishna is the first person she cannot read.",
+   "referenceSheet": "qa/cast/ila.jpg",
+   "referencePresent": true,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:guru",
+   "rigId": "guru",
+   "label": "Guru",
+   "category": "recurring",
+   "kind": "role",
+   "speaking": true,
+   "dialogueLines": 19,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.66,
+   "widthM": 0.541,
+   "depthM": 0.333,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.66 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.66,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:384ad7e5:8370",
+   "meshId": "mesh:guru.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": null,
+   "physique": "middle-aged, soft middle, narrow shoulders",
+   "weightKg": 62,
+   "skull": {
+    "lengthM": 0.222,
+    "widthM": 0.15,
+    "depthM": 0.191,
+    "jawWidthM": 0.114,
+    "chinM": 0.056,
+    "browRidgeM": 0.011,
+    "noseLengthM": 0.054,
+    "noseWidthM": 0.034,
+    "eyeSpacingM": 0.064
+   },
+   "neck": {
+    "lengthM": 0.056,
+    "widthM": 0.098
+   },
+   "torso": {
+    "shoulderWidthM": 0.352,
+    "chestDepthM": 0.212,
+    "waistWidthM": 0.3,
+    "hipWidthM": 0.284,
+    "lengthM": 0.468,
+    "belly": 0.3,
+    "muscle": 0.28
+   },
+   "limbs": {
+    "armLengthM": 0.672,
+    "upperArmM": 0.29,
+    "forearmM": 0.244,
+    "handLengthM": 0.182,
+    "handWidthM": 0.086,
+    "legLengthM": 0.86,
+    "thighM": 0.416,
+    "shinM": 0.38,
+    "footLengthM": 0.246,
+    "footWidthM": 0.094
+   },
+   "ageMarks": {
+    "stoopDeg": 6,
+    "skinSag": 0.2,
+    "greying": true
+   },
+   "hair": "brushed-back greying hair, moustache",
+   "costume": "sand-coloured vest, amber shoulder cloth",
+   "props": [
+    "student register",
+    "pen"
+   ],
+   "palette": {
+    "vest": "#d5b581",
+    "dhoti": "#e3c38e",
+    "sash": "#704435",
+    "trim": "#784232",
+    "skin": "#a66442",
+    "hem": "#884834",
+    "hair": "#544c4a"
+   },
+   "realm": null,
+   "voice": "te.guru",
+   "personality": null,
+   "referenceSheet": "qa/cast/guru.jpg",
+   "referencePresent": true,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:boy",
+   "rigId": "boy",
+   "label": "Boy",
+   "category": "recurring",
+   "kind": "role",
+   "speaking": true,
+   "dialogueLines": 6,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.44,
+   "widthM": 0.4423,
+   "depthM": 0.2593,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.44 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.44,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:3979e745:8370",
+   "meshId": "mesh:boy.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": null,
+   "physique": "child, narrow chest, large head to body ratio",
+   "weightKg": 36,
+   "skull": {
+    "lengthM": 0.2,
+    "widthM": 0.142,
+    "depthM": 0.178,
+    "jawWidthM": 0.1,
+    "chinM": 0.044,
+    "browRidgeM": 0.004,
+    "noseLengthM": 0.04,
+    "noseWidthM": 0.028,
+    "eyeSpacingM": 0.061
+   },
+   "neck": {
+    "lengthM": 0.048,
+    "widthM": 0.074
+   },
+   "torso": {
+    "shoulderWidthM": 0.286,
+    "chestDepthM": 0.156,
+    "waistWidthM": 0.214,
+    "hipWidthM": 0.226,
+    "lengthM": 0.392,
+    "belly": 0.1,
+    "muscle": 0.24
+   },
+   "limbs": {
+    "armLengthM": 0.558,
+    "upperArmM": 0.236,
+    "forearmM": 0.198,
+    "handLengthM": 0.146,
+    "handWidthM": 0.068,
+    "legLengthM": 0.742,
+    "thighM": 0.352,
+    "shinM": 0.32,
+    "footLengthM": 0.206,
+    "footWidthM": 0.08
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0
+   },
+   "hair": "close crop",
+   "costume": "leaf-green vest, plain village cloth",
+   "props": [
+    "slate"
+   ],
+   "palette": {
+    "vest": "#4f7254",
+    "dhoti": "#e0bf8f",
+    "sash": "#63412b",
+    "trim": "#344c3b",
+    "skin": "#a05a38",
+    "hem": "#7c5935",
+    "hair": "#241821"
+   },
+   "realm": null,
+   "voice": "te.boy",
+   "personality": null,
+   "referenceSheet": "qa/cast/boy.jpg",
+   "referencePresent": true,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:student",
+   "rigId": "student",
+   "label": "Student",
+   "category": "recurring",
+   "kind": "role",
+   "speaking": true,
+   "dialogueLines": 2,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.58,
+   "widthM": 0.4919,
+   "depthM": 0.2606,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.58 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.58,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:b5180e02:8370",
+   "meshId": "mesh:student.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": null,
+   "physique": "lanky adolescent, thin arms, flat chest",
+   "weightKg": 46,
+   "skull": {
+    "lengthM": 0.214,
+    "widthM": 0.145,
+    "depthM": 0.184,
+    "jawWidthM": 0.108,
+    "chinM": 0.052,
+    "browRidgeM": 0.006,
+    "noseLengthM": 0.048,
+    "noseWidthM": 0.031,
+    "eyeSpacingM": 0.064
+   },
+   "neck": {
+    "lengthM": 0.064,
+    "widthM": 0.082
+   },
+   "torso": {
+    "shoulderWidthM": 0.322,
+    "chestDepthM": 0.172,
+    "waistWidthM": 0.226,
+    "hipWidthM": 0.246,
+    "lengthM": 0.436,
+    "belly": 0.04,
+    "muscle": 0.3
+   },
+   "limbs": {
+    "armLengthM": 0.652,
+    "upperArmM": 0.284,
+    "forearmM": 0.238,
+    "handLengthM": 0.172,
+    "handWidthM": 0.076,
+    "legLengthM": 0.836,
+    "thighM": 0.404,
+    "shinM": 0.372,
+    "footLengthM": 0.236,
+    "footWidthM": 0.084
+   },
+   "ageMarks": {
+    "stoopDeg": 1,
+    "skinSag": 0
+   },
+   "hair": "side-swept fringe",
+   "costume": "clay-red vest, plain village cloth",
+   "props": [
+    "testing slate"
+   ],
+   "palette": {
+    "vest": "#994939",
+    "dhoti": "#d8b277",
+    "sash": "#714828",
+    "trim": "#73342f",
+    "skin": "#c97843",
+    "hem": "#945129",
+    "hair": "#362222"
+   },
+   "realm": null,
+   "voice": "te.student",
+   "personality": null,
+   "referenceSheet": "qa/cast/student.jpg",
+   "referencePresent": true,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:karthik",
+   "rigId": "karthik",
+   "label": "Karthik",
+   "category": "supporting",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 77,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.82,
+   "widthM": 0.6543,
+   "depthM": 0.3398,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.82 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.82,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:9dfe47c2:8370",
+   "meshId": "mesh:karthik.anatomy",
+   "vertices": 8370,
+   "age": "17",
+   "storyRole": "Rival",
+   "physique": "tall athletic adolescent, trained shoulders, long legs",
+   "weightKg": 76,
+   "skull": {
+    "lengthM": 0.236,
+    "widthM": 0.158,
+    "depthM": 0.198,
+    "jawWidthM": 0.132,
+    "chinM": 0.06,
+    "browRidgeM": 0.016,
+    "noseLengthM": 0.058,
+    "noseWidthM": 0.034,
+    "eyeSpacingM": 0.068
+   },
+   "neck": {
+    "lengthM": 0.066,
+    "widthM": 0.104
+   },
+   "torso": {
+    "shoulderWidthM": 0.442,
+    "chestDepthM": 0.228,
+    "waistWidthM": 0.284,
+    "hipWidthM": 0.278,
+    "lengthM": 0.508,
+    "belly": 0.02,
+    "muscle": 0.7
+   },
+   "limbs": {
+    "armLengthM": 0.766,
+    "upperArmM": 0.334,
+    "forearmM": 0.278,
+    "handLengthM": 0.2,
+    "handWidthM": 0.092,
+    "legLengthM": 0.962,
+    "thighM": 0.466,
+    "shinM": 0.428,
+    "footLengthM": 0.268,
+    "footWidthM": 0.098
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0
+   },
+   "hair": "combed high, academy tie",
+   "costume": "academy white and saffron training wrap",
+   "props": [
+    "Suryakiran spear"
+   ],
+   "palette": null,
+   "realm": "Maṇi 2",
+   "voice": "te.karthik",
+   "personality": "Proud, disciplined, honourable. He despises weakness because he fears it in himself.",
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:kalanemi",
+   "rigId": "kalanemi",
+   "label": "Kalanemi",
+   "category": "supporting",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 33,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.97,
+   "widthM": 0.6815,
+   "depthM": 0.3363,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.97 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.97,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:4eabc3db:8370",
+   "meshId": "mesh:kalanemi.anatomy",
+   "vertices": 8370,
+   "age": "Unknown",
+   "storyRole": "Main villain",
+   "physique": "very tall, gaunt, long neck, broad hands",
+   "weightKg": 84,
+   "skull": {
+    "lengthM": 0.248,
+    "widthM": 0.15,
+    "depthM": 0.212,
+    "jawWidthM": 0.122,
+    "chinM": 0.07,
+    "browRidgeM": 0.024,
+    "noseLengthM": 0.066,
+    "noseWidthM": 0.032,
+    "eyeSpacingM": 0.07
+   },
+   "neck": {
+    "lengthM": 0.086,
+    "widthM": 0.092
+   },
+   "torso": {
+    "shoulderWidthM": 0.448,
+    "chestDepthM": 0.206,
+    "waistWidthM": 0.252,
+    "hipWidthM": 0.256,
+    "lengthM": 0.56,
+    "belly": 0,
+    "muscle": 0.52
+   },
+   "limbs": {
+    "armLengthM": 0.85,
+    "upperArmM": 0.372,
+    "forearmM": 0.308,
+    "handLengthM": 0.216,
+    "handWidthM": 0.098,
+    "legLengthM": 1.01,
+    "thighM": 0.492,
+    "shinM": 0.452,
+    "footLengthM": 0.276,
+    "footWidthM": 0.096
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0.1
+   },
+   "hair": "shaved scalp, dark brow tattoos",
+   "costume": "dark layered armour cloth, void trim",
+   "props": [
+    "Silent Conch"
+   ],
+   "palette": null,
+   "realm": "Brahmā (hollow)",
+   "voice": "te.kalanemi",
+   "personality": null,
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:vishakha",
+   "rigId": "vishakha",
+   "label": "Vishakha",
+   "category": "supporting",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 49,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.74,
+   "widthM": 0.5935,
+   "depthM": 0.3183,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.74 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.74,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:2ae7c8eb:8370",
+   "meshId": "mesh:vishakha.anatomy",
+   "vertices": 8370,
+   "age": "30s",
+   "storyRole": "Kalanemi's general, a tragic antagonist",
+   "physique": "tall, strong-shouldered woman, armoured carriage",
+   "weightKg": 66,
+   "skull": {
+    "lengthM": 0.216,
+    "widthM": 0.146,
+    "depthM": 0.186,
+    "jawWidthM": 0.112,
+    "chinM": 0.054,
+    "browRidgeM": 0.01,
+    "noseLengthM": 0.05,
+    "noseWidthM": 0.03,
+    "eyeSpacingM": 0.064
+   },
+   "neck": {
+    "lengthM": 0.062,
+    "widthM": 0.092
+   },
+   "torso": {
+    "shoulderWidthM": 0.396,
+    "chestDepthM": 0.212,
+    "waistWidthM": 0.262,
+    "hipWidthM": 0.288,
+    "lengthM": 0.492,
+    "belly": 0.03,
+    "muscle": 0.58
+   },
+   "limbs": {
+    "armLengthM": 0.716,
+    "upperArmM": 0.312,
+    "forearmM": 0.262,
+    "handLengthM": 0.186,
+    "handWidthM": 0.084,
+    "legLengthM": 0.916,
+    "thighM": 0.446,
+    "shinM": 0.408,
+    "footLengthM": 0.25,
+    "footWidthM": 0.09
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0.04
+   },
+   "hair": "tight battle braid",
+   "costume": "grey-violet general armour over dark cloth",
+   "props": [
+    "general blade",
+    "signal horn"
+   ],
+   "palette": null,
+   "realm": "Viśuddha 5",
+   "voice": "te.vishakha",
+   "personality": null,
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:devadatta",
+   "rigId": "devadatta",
+   "label": "Devadatta",
+   "category": "supporting",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 23,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.76,
+   "widthM": 0.5419,
+   "depthM": 0.262,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.76 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.76,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:e0348ea8:8370",
+   "meshId": "mesh:devadatta.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": "Mystery, later reveal",
+   "physique": "lean, narrow-hipped, hidden gait",
+   "weightKg": 62,
+   "skull": {
+    "lengthM": 0.222,
+    "widthM": 0.144,
+    "depthM": 0.19,
+    "jawWidthM": 0.11,
+    "chinM": 0.056,
+    "browRidgeM": 0.012,
+    "noseLengthM": 0.052,
+    "noseWidthM": 0.03,
+    "eyeSpacingM": 0.065
+   },
+   "neck": {
+    "lengthM": 0.066,
+    "widthM": 0.086
+   },
+   "torso": {
+    "shoulderWidthM": 0.352,
+    "chestDepthM": 0.184,
+    "waistWidthM": 0.242,
+    "hipWidthM": 0.25,
+    "lengthM": 0.492,
+    "belly": 0.02,
+    "muscle": 0.42
+   },
+   "limbs": {
+    "armLengthM": 0.722,
+    "upperArmM": 0.314,
+    "forearmM": 0.264,
+    "handLengthM": 0.188,
+    "handWidthM": 0.082,
+    "legLengthM": 0.93,
+    "thighM": 0.452,
+    "shinM": 0.414,
+    "footLengthM": 0.252,
+    "footWidthM": 0.088
+   },
+   "ageMarks": {
+    "stoopDeg": 3,
+    "skinSag": 0.06
+   },
+   "hair": "wrapped head cloth, no visible fringe",
+   "costume": "travel-worn ochre wrap, deep hood",
+   "props": [
+    "sealed letter"
+   ],
+   "palette": null,
+   "realm": null,
+   "voice": "te.devadatta",
+   "personality": null,
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:dronavarma",
+   "rigId": "dronavarma",
+   "label": "Acharya Dronavarma",
+   "category": "supporting",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 13,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 1.71,
+   "widthM": 0.6362,
+   "depthM": 0.3179,
+   "heightBasis": "measured from this identity's own generated mesh (design height 1.71 m)",
+   "heightMeasured": true,
+   "designTargetM": 1.71,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:d2f81b46:8370",
+   "meshId": "mesh:dronavarma.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": "Gatekeeper of the Academy",
+   "physique": "stocky older master, deep chest, short neck",
+   "weightKg": 78,
+   "skull": {
+    "lengthM": 0.228,
+    "widthM": 0.158,
+    "depthM": 0.194,
+    "jawWidthM": 0.128,
+    "chinM": 0.06,
+    "browRidgeM": 0.02,
+    "noseLengthM": 0.056,
+    "noseWidthM": 0.038,
+    "eyeSpacingM": 0.068
+   },
+   "neck": {
+    "lengthM": 0.05,
+    "widthM": 0.114
+   },
+   "torso": {
+    "shoulderWidthM": 0.424,
+    "chestDepthM": 0.238,
+    "waistWidthM": 0.312,
+    "hipWidthM": 0.294,
+    "lengthM": 0.478,
+    "belly": 0.26,
+    "muscle": 0.5
+   },
+   "limbs": {
+    "armLengthM": 0.694,
+    "upperArmM": 0.3,
+    "forearmM": 0.252,
+    "handLengthM": 0.19,
+    "handWidthM": 0.094,
+    "legLengthM": 0.878,
+    "thighM": 0.426,
+    "shinM": 0.388,
+    "footLengthM": 0.252,
+    "footWidthM": 0.098
+   },
+   "ageMarks": {
+    "stoopDeg": 5,
+    "skinSag": 0.34,
+    "greying": true
+   },
+   "hair": "cropped grey, full grey beard",
+   "costume": "academy master saffron sash over white",
+   "props": [
+    "gate staff"
+   ],
+   "palette": null,
+   "realm": "Ājñā 4",
+   "voice": "te.dronavarma",
+   "personality": "Strict, fair, bound by the rules. Rejects Krishna at first, and later bends the rules for him.",
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
+   ]
+  },
+  {
+   "id": "character:chinni",
+   "rigId": "chinni",
+   "label": "Chinni",
+   "category": "creature",
+   "kind": "named",
+   "speaking": true,
+   "dialogueLines": 3,
+   "status": "designed",
+   "approval": "unapproved",
+   "heightM": 0.42,
+   "widthM": 0.1796,
+   "depthM": 0.1303,
+   "heightBasis": "measured from this identity's own generated mesh (design height 0.42 m)",
+   "heightMeasured": true,
+   "designTargetM": 0.42,
+   "designDeltaM": 0,
+   "geometryHash": "fnv1a:eeee8a53:8370",
+   "meshId": "mesh:chinni.anatomy",
+   "vertices": 8370,
+   "age": null,
+   "storyRole": "Comic relief, emotional spark",
+   "physique": "small quadruped-capable spirit cub, long tail",
+   "weightKg": 2.4,
+   "skull": {
+    "lengthM": 0.086,
+    "widthM": 0.074,
+    "depthM": 0.082,
+    "jawWidthM": 0.048,
+    "chinM": 0.02,
+    "browRidgeM": 0.002,
+    "noseLengthM": 0.014,
+    "noseWidthM": 0.014,
+    "eyeSpacingM": 0.028
+   },
+   "neck": {
+    "lengthM": 0.026,
+    "widthM": 0.04
+   },
+   "torso": {
+    "shoulderWidthM": 0.108,
+    "chestDepthM": 0.084,
+    "waistWidthM": 0.092,
+    "hipWidthM": 0.098,
+    "lengthM": 0.168,
+    "belly": 0.12,
+    "muscle": 0.44
+   },
+   "limbs": {
+    "armLengthM": 0.176,
+    "upperArmM": 0.078,
+    "forearmM": 0.064,
+    "handLengthM": 0.048,
+    "handWidthM": 0.028,
+    "legLengthM": 0.166,
+    "thighM": 0.078,
+    "shinM": 0.064,
+    "footLengthM": 0.058,
+    "footWidthM": 0.028
+   },
+   "ageMarks": {
+    "stoopDeg": 0,
+    "skinSag": 0
+   },
+   "hair": "ember-orange fur, curled tail, cream muzzle",
+   "costume": "no clothing; ember-marked chest",
+   "props": [
+    "stolen peanuts"
+   ],
+   "palette": null,
+   "realm": null,
+   "voice": "te.chinni",
+   "personality": null,
+   "referenceSheet": null,
+   "referencePresent": false,
+   "evidence": [
+    "src/anatomy.js buildAnatomy()",
+    "production/cast/models.json"
+   ],
+   "limits": [
+    "Height and width are measured on the generated mesh, not on a printed model.",
+    "The mesh is a designed anatomy block-out: face detail, hair, cloth and rig binding are not finished.",
+    "No approval: this identity awaits a reviewed turnaround and renders."
    ]
   }
  ],
  "pending": [
   {
-   "id": "character:karthik",
-   "label": "Karthik",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:kalanemi",
-   "label": "Kalanemi",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:vishakha",
-   "label": "Vishakha",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:lakshmi",
-   "label": "Ammamma Lakshmi",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:devadatta",
-   "label": "Devadatta",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:dronavarma",
-   "label": "Acharya Dronavarma",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:chinni",
-   "label": "Chinni",
-   "kind": "named",
-   "reason": "Named role with no model. Needs a sheet before staging."
-  },
-  {
-   "id": "character:narrator",
-   "label": "Narrator",
-   "kind": "audio",
-   "reason": "Role identity only. No model, no sheet."
-  },
-  {
    "id": "character:villager",
    "label": "Villager",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
-  },
-  {
-   "id": "character:messenger",
-   "label": "Messenger",
-   "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:child",
    "label": "Child",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
+  },
+  {
+   "id": "character:messenger",
+   "label": "Messenger",
+   "category": "recurring",
+   "kind": "role",
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:echo",
    "label": "Echo",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:guard",
    "label": "Guard",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:delegate",
    "label": "Delegate",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:announcer",
    "label": "Announcer",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:scribe",
    "label": "Scribe",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:sister",
    "label": "Sister",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:king",
    "label": "King",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:wind_master",
    "label": "Wind Master",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:attendant",
    "label": "Attendant",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:healer",
    "label": "Healer",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:elder",
    "label": "Elder",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:competitor",
    "label": "Competitor",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:traveller",
    "label": "Traveller",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:boatman",
    "label": "Boatman",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:secret_voice",
    "label": "Secret Voice",
+   "category": "voice-only",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:voice",
    "label": "Voice",
+   "category": "voice-only",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:illusion_voice",
    "label": "Illusion Voice",
+   "category": "voice-only",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:karthik_follower",
    "label": "Karthik Follower",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:mother",
    "label": "Mother",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:gatekeeper",
    "label": "Gatekeeper",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:spy",
    "label": "Spy",
+   "category": "recurring",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:guard_voice",
    "label": "Guard Voice",
+   "category": "voice-only",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   },
   {
    "id": "character:families",
    "label": "Families",
+   "category": "background",
    "kind": "role",
-   "reason": "Role identity only. No model, no sheet."
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
+  },
+  {
+   "id": "character:narrator",
+   "label": "Narrator",
+   "category": "voice-only",
+   "kind": "audio",
+   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   }
  ]
 }

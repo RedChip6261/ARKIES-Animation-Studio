@@ -59,3 +59,16 @@ The build is FFmpeg 7.0.2 static for x86_64 Linux. The script checks the archive
 | `npm run test:phase2` | Height, scale board and location sheet checks |
 
 Rules: a height or extent without a measurement stays `metersPending`. Only Krishna is approved.
+
+## Independent cast engine
+
+Every identity owns its own mesh. `src/anatomy.js` builds a body from that identity's own numbers; no identity is another identity scaled, morphed or recoloured. Krishna keeps the approved GLB and is never rebuilt here.
+
+```bash
+node tools/cast_models.mjs --write     # build, hash, measure and check every identity
+node tools/cast_anatomy_json.mjs       # anatomy data for the proof page
+node tools/build_cast_proof.mjs        # bundle the geometry proof
+npm run test:cast                      # 9 checks: aliases, duplicates, heights, approvals
+```
+
+`production/cast/models.json` holds the mesh ID, geometry hash, measured bounds and silhouette per identity. `qa/cast/cast-geometry-proof.png` is the current proof: a block-out that is **not** approved. A missing or failed model blocks the scenes that need it. Read [docs/CAST.md](docs/CAST.md) before touching cast geometry.

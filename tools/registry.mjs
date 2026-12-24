@@ -103,9 +103,8 @@ export function buildBundle() {
       height: sheet.heightM,
       width: sheet.widthM,
       depth: sheet.depthM,
-      heads: sheet.heads,
-      estimate: !sheet.heightMeasured,
-      basis: `measured master model — height ${sheet.heightBasis}; extents ${sheet.extentBasis}`,
+      estimate: false,
+      basis: `own mesh ${sheet.meshId} (${sheet.geometryHash}); ${sheet.heightBasis}`,
     } : p.statureCm ? {
       height: round(p.statureCm / 100, 3),
       width: p.shoulderSpanCm ? round(p.shoulderSpanCm / 100, 3) : null,
@@ -135,6 +134,7 @@ export function buildBundle() {
       owner: model ? CREW.anatomy : CREW.character,
       variantOf: null,
       renderable: !!model,
+      renderSource: sheet ? sheet.geometryHash : null,
       scale: spec?.scale ?? null,
       sourceSheet: model?.turnaround ?? null,
     });

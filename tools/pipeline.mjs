@@ -17,7 +17,7 @@ import {animeVertexShader, animeFragmentShader} from '../src/animeShader.js';
 import {T} from '../src/weave.js';
 import {buildBundle} from './registry.mjs';
 import {buildLocationSheets} from '../production/world.mjs';
-import {buildCharacterSheets} from '../production/characters.mjs';
+import {buildCastReport} from '../production/cast/models.mjs';
 import {ArtifactRegistry} from '../production/contracts.mjs';
 import {probe as ffprobe, requireMedia, mediaStatus} from './media.mjs';
 
@@ -70,17 +70,19 @@ allOk &&= runStage(2, 'character_anatomy', 'AnatomyAgent', () => {
   const intact = zipHash === ref.source_sha256;
   if (!intact) throw Error('Approved baseline/approved.zip SHA-256 mismatch!');
   const scales = Object.fromEntries(characterIds.map(id => [id, characterScale(id)]));
-  // Phase 2: every renderable actor must carry a measured or derived height.
-  const sheets = buildCharacterSheets();
-  for (const c of sheets.characters) {
-    if (!(c.heightM > 1.4 && c.heightM < 2.0)) throw Error(`${c.rigId} height ${c.heightM} m is implausible`);
-    if (!c.heightMeasured && !/derived/.test(c.heightBasis)) throw Error(`${c.rigId} height basis is not stated`);
+  // Independent cast engine: every identity keeps its own mesh. Builds that
+  // copy another identity are a hard failure, not a warning.
+  const cast = buildCastReport();
+  if (cast.checks.problems.length) throw Error(`Cast checks failed: ${cast.checks.problems.join('; ')}`);
+  for (const m of cast.models) {
+    if (m.id !== 'krishna' && m.source === 'samples/Krishna_F001.glb') throw Error(`${m.id} uses Krishna's mesh`);
+    if (Math.abs(m.heightDeltaM) > 0.005) throw Error(`${m.id} height does not match its design`);
   }
-  const heights = Object.fromEntries(sheets.characters.map(c => [c.rigId, c.heightM]));
+  const heights = Object.fromEntries(cast.models.map(m => [m.id, m.bounds.height]));
   return {
     status: 'passed',
-    summary: `Approved Krishna baseline verified (${zipHash.slice(0, 12)}…), ${characterIds.length} cast variants preserved, sheet heights 1.581–1.850 m (Krishna measured, others derived)`,
-    metrics: {baselineSha256: zipHash, baselineIntact: intact, castCount: characterIds.length, scales, heights, masterHeightM: sheets.masterHeightM}
+    summary: `Approved Krishna baseline verified (${zipHash.slice(0, 12)}…), ${cast.built}/${cast.identities} identities have their own block-out mesh, ${cast.pendingAnatomy} pending anatomy, hashes and silhouettes unique, none approved except Krishna`,
+    metrics: {baselineSha256: zipHash, baselineIntact: intact, castCount: characterIds.length, scales, heights, built: cast.built, pending: cast.pendingAnatomy, nextInOrder: cast.nextInOrder}
   };
 });
 

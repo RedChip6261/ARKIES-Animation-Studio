@@ -5,7 +5,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import {buildCharacterSheets, variantHeight} from '../production/characters.mjs';
+import {buildCharacterSheets} from '../production/characters.mjs';
 import {buildScaleBoard, PX_PER_METER} from '../production/scale.mjs';
 import {buildLocationSheets} from '../production/world.mjs';
 import {SCALE_REFERENCES} from '../production/units.mjs';
@@ -20,43 +20,40 @@ test('measured model is metres with the sole at zero', () => {
   assert.ok(model.parts.length >= 4, 'every character mesh is measured');
 });
 
-test('character sheets cover the whole renderable cast', () => {
-  const {characters, sheets, approved} = buildCharacterSheets();
-  assert.equal(sheets, 7);
+test('character sheets describe each identity from its own mesh', () => {
+  const {characters, sheets, approved, identities} = buildCharacterSheets();
+  assert.equal(sheets, 14, '14 identities have their own mesh');
+  assert.equal(identities, 41);
   assert.equal(approved, 1, 'only Krishna is approved');
-  const ids = characters.map((c) => c.rigId);
-  assert.deepEqual(ids, ['krishna', 'shiva', 'guru', 'boy', 'student', 'ila', 'tata']);
+  assert.deepEqual(characters.slice(0, 4).map((c) => c.rigId), ['krishna', 'shiva', 'tata', 'lakshmi']);
+  const hashes = new Set();
   for (const c of characters) {
-    assert.ok(c.heightM > 1.4 && c.heightM < 2.0, `${c.rigId} height ${c.heightM} m is implausible`);
+    assert.ok(c.heightM > 0.3 && c.heightM < 2.1, `${c.rigId} height ${c.heightM} m`);
     assert.ok(c.heightBasis.length > 10, `${c.rigId} must state the height basis`);
-    assert.match(c.palette.vest, /^#[0-9a-f]{6}$/);
+    assert.match(c.geometryHash, /^(fnv1a:|glb:)/, `${c.rigId} must name its own geometry hash`);
     assert.ok(c.limits.length > 0, `${c.rigId} must state its limits`);
+    hashes.add(c.geometryHash);
   }
-  assert.equal(characters[0].heightMeasured, true, 'Krishna height is measured');
-  assert.ok(characters.slice(1).every((c) => !c.heightMeasured), 'variant heights are derived');
-});
-
-test('variant height follows the actor y-scale only', () => {
-  const shiva = variantHeight(1.757, 'shiva');
-  assert.ok(Math.abs(shiva.height - 1.757 * (179 / 170)) < 0.002, `shiva ${shiva.height}`);
-  assert.match(shiva.basis, /not stature/, 'face warp must not be counted as stature');
-  assert.throws(() => variantHeight(1.757, 'nobody'), /No 3D design/);
+  assert.equal(hashes.size, characters.length, 'no two identities share a mesh');
+  assert.ok(characters.every((c) => c.heightMeasured), 'every height is measured on its own mesh');
+  assert.ok(!JSON.stringify(characters).includes('derived: master'), 'no height derives from Krishna');
 });
 
 test('roles without a model stay pending with a reason', () => {
   const {pending, rolesWithoutModel} = buildCharacterSheets();
-  assert.ok(rolesWithoutModel > 20, `expected many pending roles, got ${rolesWithoutModel}`);
+  assert.equal(rolesWithoutModel, 27);
   for (const p of pending) assert.ok(p.reason.length > 10, `${p.id} needs a reason`);
 });
 
 test('scale board draws one true metric scale', () => {
   const {report, svg} = buildScaleBoard();
   assert.equal(report.pxPerMeter, PX_PER_METER);
-  assert.equal(report.actors.length, 7);
+  assert.equal(report.actors.length, 14, 'every built identity is on the board');
   for (const a of report.actors) {
     assert.ok(svg.includes(`${a.heightM.toFixed(2)} m`), `${a.id} label missing from the board`);
     const height = (a.heightM * PX_PER_METER).toFixed(1);
     assert.ok(svg.includes(`height="${height}"`), `${a.id} bar is not drawn at ${height} px`);
+    assert.match(a.geometryHash, /^(fnv1a:|glb:)/, `${a.id} must carry its own mesh hash`);
   }
   for (const ref of report.setReferences) {
     assert.ok(Object.values(SCALE_REFERENCES).includes(ref.heightM), `${ref.id} is not a published reference`);

@@ -10,6 +10,7 @@
 // Usage: node tools/measure_model.mjs [--write]
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const FILE = 'samples/Krishna_F001.glb';
@@ -70,6 +71,7 @@ const anchorCheck = {
 const report = {
   generatedBy: 'tools/measure_model.mjs',
   file: FILE,
+  sha256: createHash('sha256').update(buf).digest('hex'),
   method: 'Union of POSITION accessor min/max boxes in the approved GLB. The export is already in metres; nothing is rescaled.',
   unitSystem: UNIT_SYSTEM,
   meshes: (gltf.meshes ?? []).length,

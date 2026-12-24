@@ -11,7 +11,7 @@ import {buildCharacterSheets} from './characters.mjs';
 
 export const PX_PER_METER = 62;
 const GROUND_Y = 700;
-const WIDTH = 1480;
+const WIDTH = 1560;
 const HEIGHT = 830;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -20,15 +20,17 @@ function text(x, y, s, {size = 13, fill = '#d9d5e6', weight = 400, anchor = 'sta
   return `<text x="${x}" y="${y}" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${rot}>${esc(s)}</text>`;
 }
 
-function bar(x, width, meters, {fill = '#ffbf77', opacity = 1, label = '', sub = ''} = {}) {
+function bar(x, width, meters, {fill = '#ffbf77', opacity = 1, label = '', sub = '', turned = false} = {}) {
   const h = meters * PX_PER_METER;
   const y = GROUND_Y - h;
   const parts = [
     `<rect x="${x}" y="${y.toFixed(1)}" width="${width}" height="${h.toFixed(1)}" fill="${fill}" opacity="${opacity}" stroke="#191926" stroke-width="1"/>`,
-    text(x + width / 2, GROUND_Y + 20, label, {size: 12, anchor: 'middle', fill: '#fff1dd'}),
+    turned
+      ? text(x + width / 2 + 3, GROUND_Y + 16, label, {size: 10, anchor: 'end', fill: '#fff1dd', rotate: -55})
+      : text(x + width / 2, GROUND_Y + 20, label, {size: 12, anchor: 'middle', fill: '#fff1dd'}),
   ];
-  if (sub) parts.push(text(x + width / 2, GROUND_Y + 36, sub, {size: 10, anchor: 'middle', fill: '#8fd0c8'}));
-  parts.push(text(x + width / 2, y - 6, `${meters.toFixed(2)} m`, {size: 11, anchor: 'middle', fill: '#fff1dd', weight: 600}));
+  if (sub && !turned) parts.push(text(x + width / 2, GROUND_Y + 36, sub, {size: 10, anchor: 'middle', fill: '#8fd0c8'}));
+  parts.push(text(x + width / 2, y - 6, `${meters.toFixed(2)} m`, {size: 10, anchor: 'middle', fill: '#fff1dd', weight: 600}));
   return parts.join('\n');
 }
 
@@ -36,13 +38,15 @@ export function buildScaleBoard() {
   const characters = buildCharacterSheets();
   const refs = SCALE_REFERENCES;
 
+  // Every identity that owns a mesh is on the board, in build order.
   const actors = characters.characters.map((c, i) => ({
     id: c.rigId,
     label: c.label,
     heightM: c.heightM,
     basis: c.heightBasis,
     approval: c.approval,
-    x: 70 + i * 78,
+    geometryHash: c.geometryHash,
+    x: 70 + i * 50,
   }));
 
   const objects = [
@@ -54,7 +58,7 @@ export function buildScaleBoard() {
   ];
 
   const objectBars = objects.map((o, i) =>
-    bar(720 + i * 132, 96, o.heightM, {fill: '#7aa0b7', opacity: 0.85, label: o.label, sub: o.kind}));
+    bar(820 + i * 132, 96, o.heightM, {fill: '#7aa0b7', opacity: 0.85, label: o.label, sub: o.kind}));
 
   const gridLines = [];
   for (let m = 0; m <= 11; m++) {
@@ -72,17 +76,18 @@ ${text(58, 46, 'ARKIES ANIMATION STUDIO     /     ADRISHYA AGNI     /     METRIC
 ${text(40, 92, 'One metre grid. Every bar is drawn at true metric scale.', {size: 24, fill: '#fff1dd', weight: 600})}
 ${text(40, 118, `${PX_PER_METER} px = 1 m     /     Y up     /     actor origin at the sole     /     metres from production/units.mjs`, {size: 12, fill: '#bdbacb'})}
 ${gridLines.join('\n')}
-${text(70, 148, 'CAST (measured master, derived variants)', {size: 13, fill: '#bdbacb', weight: 600})}
-${text(720, 148, 'SET REFERENCES (production/units.mjs SCALE_REFERENCES)', {size: 13, fill: '#bdbacb', weight: 600})}
-${actors.map(a => bar(a.x, 56, a.heightM, {
+${text(70, 148, 'CAST — one own mesh per identity (measured, top of head)', {size: 13, fill: '#bdbacb', weight: 600})}
+${text(820, 148, 'SET REFERENCES (production/units.mjs SCALE_REFERENCES)', {size: 13, fill: '#bdbacb', weight: 600})}
+${actors.map(a => bar(a.x, 36, a.heightM, {
   fill: a.id === 'krishna' ? '#ffbf77' : '#c8a06a',
-  opacity: a.approval === 'approved' ? 1 : 0.72,
+  opacity: a.approval === 'approved' ? 1 : 0.78,
   label: a.label,
-  sub: a.approval === 'approved' ? 'approved' : 'proposed',
+  sub: a.approval === 'approved' ? 'approved' : 'designed',
+  turned: true,
 })).join('\n')}
 ${objectBars.join('\n')}
 <line x1="40" y1="${GROUND_Y}" x2="${WIDTH - 40}" y2="${GROUND_Y}" stroke="#fff1dd" stroke-width="2"/>
-${text(40, 772, 'Derived variant height = measured master × authoring y-scale. The master is the approved GLB, measured to the top of the hair.', {size: 11, fill: '#bdbacb'})}
+${text(40, 772, 'Each height is measured on that identity\'s own generated mesh. No identity is another identity scaled or morphed.', {size: 11, fill: '#bdbacb'})}
 ${text(40, 794, 'Approved: Krishna only. All other designs are proposed and stay unapproved in the registry.', {size: 11, fill: '#e0a05a'})}
 ${text(40, 816, 'Not on this board: the Sunforge terrace has no landmark bounds table, so its extent stays pending.', {size: 11, fill: '#8fd0c8'})}
 </svg>

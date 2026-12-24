@@ -16,57 +16,127 @@
    "id": "krishna",
    "label": "Krishna",
    "heightM": 1.757,
-   "basis": "measured from the approved GLB, sole to top of hair",
+   "basis": "measured from the approved GLB (sole to top of hair)",
    "approval": "approved",
+   "geometryHash": "glb:32467bc07d2171db",
    "x": 70
   },
   {
    "id": "shiva",
    "label": "Shiva",
-   "heightM": 1.85,
-   "basis": "derived: master 1.757 m × actor y-scale 1.0529411764705883 (face tall morph 1 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 148
-  },
-  {
-   "id": "guru",
-   "label": "Village teacher",
-   "heightM": 1.792,
-   "basis": "derived: master 1.757 m × actor y-scale 1.02 (face tall morph 1.052 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 226
-  },
-  {
-   "id": "boy",
-   "label": "Teasing boy",
-   "heightM": 1.634,
-   "basis": "derived: master 1.757 m × actor y-scale 0.93 (face tall morph 0.973 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 304
-  },
-  {
-   "id": "student",
-   "label": "Testing student",
-   "heightM": 1.581,
-   "basis": "derived: master 1.757 m × actor y-scale 0.9 (face tall morph 1.036 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 382
-  },
-  {
-   "id": "ila",
-   "label": "Ila",
-   "heightM": 1.694,
-   "basis": "derived: master 1.757 m × actor y-scale 0.964 (face tall morph 1.008 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 460
+   "heightM": 1.79,
+   "basis": "measured from this identity's own generated mesh (design height 1.79 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:0386598f:8370",
+   "x": 120
   },
   {
    "id": "tata",
    "label": "Tata Rudrayya",
-   "heightM": 1.713,
-   "basis": "derived: master 1.757 m × actor y-scale 0.975 (face tall morph 1.034 is a head proportion, not stature)",
-   "approval": "draft",
-   "x": 538
+   "heightM": 1.63,
+   "basis": "measured from this identity's own generated mesh (design height 1.63 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:694ccec1:8370",
+   "x": 170
+  },
+  {
+   "id": "lakshmi",
+   "label": "Ammamma Lakshmi",
+   "heightM": 1.52,
+   "basis": "measured from this identity's own generated mesh (design height 1.52 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:4ff7da9a:8370",
+   "x": 220
+  },
+  {
+   "id": "ila",
+   "label": "Ila",
+   "heightM": 1.66,
+   "basis": "measured from this identity's own generated mesh (design height 1.66 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:94d934e8:8370",
+   "x": 270
+  },
+  {
+   "id": "guru",
+   "label": "Guru",
+   "heightM": 1.66,
+   "basis": "measured from this identity's own generated mesh (design height 1.66 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:384ad7e5:8370",
+   "x": 320
+  },
+  {
+   "id": "boy",
+   "label": "Boy",
+   "heightM": 1.44,
+   "basis": "measured from this identity's own generated mesh (design height 1.44 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:3979e745:8370",
+   "x": 370
+  },
+  {
+   "id": "student",
+   "label": "Student",
+   "heightM": 1.58,
+   "basis": "measured from this identity's own generated mesh (design height 1.58 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:b5180e02:8370",
+   "x": 420
+  },
+  {
+   "id": "karthik",
+   "label": "Karthik",
+   "heightM": 1.82,
+   "basis": "measured from this identity's own generated mesh (design height 1.82 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:9dfe47c2:8370",
+   "x": 470
+  },
+  {
+   "id": "kalanemi",
+   "label": "Kalanemi",
+   "heightM": 1.97,
+   "basis": "measured from this identity's own generated mesh (design height 1.97 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:4eabc3db:8370",
+   "x": 520
+  },
+  {
+   "id": "vishakha",
+   "label": "Vishakha",
+   "heightM": 1.74,
+   "basis": "measured from this identity's own generated mesh (design height 1.74 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:2ae7c8eb:8370",
+   "x": 570
+  },
+  {
+   "id": "devadatta",
+   "label": "Devadatta",
+   "heightM": 1.76,
+   "basis": "measured from this identity's own generated mesh (design height 1.76 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:e0348ea8:8370",
+   "x": 620
+  },
+  {
+   "id": "dronavarma",
+   "label": "Acharya Dronavarma",
+   "heightM": 1.71,
+   "basis": "measured from this identity's own generated mesh (design height 1.71 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:d2f81b46:8370",
+   "x": 670
+  },
+  {
+   "id": "chinni",
+   "label": "Chinni",
+   "heightM": 0.42,
+   "basis": "measured from this identity's own generated mesh (design height 0.42 m)",
+   "approval": "unapproved",
+   "geometryHash": "fnv1a:eeee8a53:8370",
+   "x": 720
   }
  ],
  "setReferences": [

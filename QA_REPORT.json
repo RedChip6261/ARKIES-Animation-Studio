@@ -1400,14 +1400,14 @@
   "reviewProof": "python3 tools/recover.py --proof --out renders/Nirbala_opening",
   "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint.",
   "upgradeVersion": "2.0.0-cinematic",
-  "updatedAt": "2026-12-24T09:49:06.353Z",
+  "updatedAt": "2026-12-24T10:33:13.180Z",
   "pipelineStages": [
     {
       "index": 1,
       "id": "story_screenplay",
       "owner": "CanonAgent",
       "status": "passed",
-      "durationMs": 10.9,
+      "durationMs": 13.5,
       "summary": "108 episodes, 324 scenes, 972 beats, 1496 Telugu lines validated",
       "metrics": {
         "episodes": 108,
@@ -1421,8 +1421,8 @@
       "id": "character_anatomy",
       "owner": "AnatomyAgent",
       "status": "passed",
-      "durationMs": 9.7,
-      "summary": "Approved Krishna baseline verified (9a282c8eeae5…), 7 cast variants preserved, sheet heights 1.581–1.850 m (Krishna measured, others derived)",
+      "durationMs": 151.5,
+      "summary": "Approved Krishna baseline verified (9a282c8eeae5…), 14/41 identities have their own block-out mesh, 27 pending anatomy, hashes and silhouettes unique, none approved except Krishna",
       "metrics": {
         "baselineSha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
         "baselineIntact": true,
@@ -1465,15 +1465,24 @@
           ]
         },
         "heights": {
-          "krishna": 1.757,
-          "shiva": 1.85,
-          "guru": 1.792,
-          "boy": 1.634,
-          "student": 1.581,
-          "ila": 1.694,
-          "tata": 1.713
+          "krishna": 1.7,
+          "shiva": 1.79,
+          "tata": 1.63,
+          "lakshmi": 1.52,
+          "ila": 1.66,
+          "guru": 1.66,
+          "boy": 1.44,
+          "student": 1.58,
+          "karthik": 1.82,
+          "kalanemi": 1.97,
+          "vishakha": 1.74,
+          "devadatta": 1.76,
+          "dronavarma": 1.71,
+          "chinni": 0.42
         },
-        "masterHeightM": 1.757
+        "built": 14,
+        "pending": 27,
+        "nextInOrder": "villager"
       }
     },
     {
@@ -1481,7 +1490,7 @@
       "id": "rigging",
       "owner": "RigAgent",
       "status": "passed",
-      "durationMs": 19.3,
+      "durationMs": 19.2,
       "summary": "47-bone skeleton, dual IK/FK arms & legs, 9 hand presets, 12 expressions",
       "metrics": {
         "boneCount": 47,
@@ -1517,7 +1526,7 @@
       "id": "animation",
       "owner": "AnimationAgent",
       "status": "passed",
-      "durationMs": 67.2,
+      "durationMs": 41.8,
       "summary": "35 motions × 3 samples (105 poses) valid, smooth emotion blend & gaze coupling verified",
       "metrics": {
         "motions": 35,
@@ -1530,7 +1539,7 @@
       "id": "environment",
       "owner": "EnvironmentAgent",
       "status": "passed",
-      "durationMs": 21.7,
+      "durationMs": 25.9,
       "summary": "12 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready; 11 sets measured in metres, 1 pending",
       "metrics": {
         "environments": [
@@ -1561,7 +1570,7 @@
       "id": "lighting_shaders",
       "owner": "ShaderAgent",
       "status": "passed",
-      "durationMs": 0.5,
+      "durationMs": 0.6,
       "summary": "Three.js r180 custom anime cel shader, face shadow control, variable ink, AO, ACES, DoF, dual bloom, 3D Agni FX",
       "metrics": {
         "multiBandCel": true,
@@ -1583,7 +1592,7 @@
       "id": "cinematography",
       "owner": "CinematographyAgent",
       "status": "passed",
-      "durationMs": 5.2,
+      "durationMs": 5.3,
       "summary": "BENCH15 (4 cuts, 15.0s) & E001 (54 cuts, 150.0s) camera tracks verified",
       "metrics": {
         "bench15Cuts": 4,
@@ -1596,7 +1605,7 @@
       "id": "telugu_audio_lipsync",
       "owner": "AudioAgent",
       "status": "passed",
-      "durationMs": 75,
+      "durationMs": 70.7,
       "summary": "Telugu font OK, BENCH15 AAC 48000 Hz 15.00s, 35 visemes verified",
       "metrics": {
         "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
@@ -1614,7 +1623,7 @@
       "id": "rendering",
       "owner": "RenderAgent",
       "status": "passed",
-      "durationMs": 0.2,
+      "durationMs": 0.3,
       "summary": "5 quality levels active (default L4: 1080×1920 @ 1.5× SS, L5: native 2160×3840), studio HTML 5.24 MB",
       "metrics": {
         "defaultLevel": 4,
@@ -1758,7 +1767,7 @@
       "id": "visual_qa",
       "owner": "QAAgent",
       "status": "passed",
-      "durationMs": 51.8,
+      "durationMs": 56.7,
       "summary": "BENCH15 L4 1080×1920 h264/yuv420p 360f + aac 48000Hz (technical_pass=true)",
       "metrics": {
         "benchmarkPresent": true,
@@ -1804,7 +1813,7 @@
       "id": "production_continuity",
       "owner": "ContinuityAgent",
       "status": "passed",
-      "durationMs": 0.7,
+      "durationMs": 0.9,
       "summary": "6/6 continuity records present",
       "metrics": {
         "present": [
@@ -1823,12 +1832,12 @@
       "id": "asset_registry",
       "owner": "RegistryAgent",
       "status": "passed",
-      "durationMs": 99.1,
-      "summary": "3167 assets, 108 episodes / 324 scenes / 972 shots, digest 0713b100fe64338f, 0 schema errors",
+      "durationMs": 84.1,
+      "summary": "3167 assets, 108 episodes / 324 scenes / 972 shots, digest ec7b6843e8c5c7fb, 0 schema errors",
       "metrics": {
         "assets": 3167,
-        "digest": "0713b100fe64338f16cdbc601bf4f9806644a0e7b477e6084e6b6f80b905c902",
-        "storedDigest": "0713b100fe64338f16cdbc601bf4f9806644a0e7b477e6084e6b6f80b905c902",
+        "digest": "ec7b6843e8c5c7fb68c3e370e23277a09d9f135de7359c7250cd4714b3d6b519",
+        "storedDigest": "ec7b6843e8c5c7fb68c3e370e23277a09d9f135de7359c7250cd4714b3d6b519",
         "schemaErrors": 0,
         "canon": {
           "episodes": 108,
