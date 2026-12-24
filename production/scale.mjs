@@ -12,7 +12,7 @@ import {buildCharacterSheets} from './characters.mjs';
 export const PX_PER_METER = 62;
 const GROUND_Y = 700;
 const WIDTH = 1480;
-const HEIGHT = 800;
+const HEIGHT = 830;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function text(x, y, s, {size = 13, fill = '#d9d5e6', weight = 400, anchor = 'start', rotate = 0} = {}) {
@@ -82,9 +82,9 @@ ${actors.map(a => bar(a.x, 56, a.heightM, {
 })).join('\n')}
 ${objectBars.join('\n')}
 <line x1="40" y1="${GROUND_Y}" x2="${WIDTH - 40}" y2="${GROUND_Y}" stroke="#fff1dd" stroke-width="2"/>
-${text(40, 736, 'Derived variant height = measured master × authoring y-scale × tall morph factor. The master is the approved GLB, measured to the top of the hair.', {size: 11, fill: '#bdbacb'})}
-${text(40, 756, 'Approved: Krishna only. All other designs are proposed and stay unapproved in the registry.', {size: 11, fill: '#e0a05a'})}
-${text(40, 776, 'Not on this board: the Sunforge terrace has no landmark bounds table, so its extent stays pending.', {size: 11, fill: '#8fd0c8'})}
+${text(40, 772, 'Derived variant height = measured master × authoring y-scale. The master is the approved GLB, measured to the top of the hair.', {size: 11, fill: '#bdbacb'})}
+${text(40, 794, 'Approved: Krishna only. All other designs are proposed and stay unapproved in the registry.', {size: 11, fill: '#e0a05a'})}
+${text(40, 816, 'Not on this board: the Sunforge terrace has no landmark bounds table, so its extent stays pending.', {size: 11, fill: '#8fd0c8'})}
 </svg>
 `;
 
