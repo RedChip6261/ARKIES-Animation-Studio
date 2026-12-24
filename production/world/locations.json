@@ -1,0 +1,1348 @@
+{
+ "generatedBy": "production/world.mjs",
+ "unitSystem": {
+  "id": "sunforge-pattern-unit",
+  "axisUp": "Y",
+  "actorForward": "+Z",
+  "actorNear": "+X",
+  "anchorDescription": "planted bare foot at rig y=21.99 u equals CHARACTER_BIBLE anklePivotCm=8.0 cm",
+  "anchorUnits": 21.99,
+  "anchorMeters": 0.08
+ },
+ "measured": 11,
+ "measuredLandmarks": 180,
+ "pending": 1,
+ "locations": [
+  {
+   "id": "location:terrace",
+   "label": "Sunforge terrace",
+   "biblePlace": {
+    "id": "pallavapadu",
+    "name": "Pallavapadu (Krishna's village)",
+    "look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+    "palette": "terracotta, ochre, leaf green.",
+    "camera": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": null,
+   "metersPending": "The Sunforge terrace is the base scene, not a built set. It has no landmark bounds table.",
+   "landmarks": [],
+   "landmarkCount": 0,
+   "subzones": [],
+   "scenes": [],
+   "props": [],
+   "actorClearance": null
+  },
+  {
+   "id": "location:courtyard",
+   "label": "Shakti Stone courtyard",
+   "biblePlace": {
+    "id": "pallavapadu",
+    "name": "Pallavapadu (Krishna's village)",
+    "look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+    "palette": "terracotta, ochre, leaf green.",
+    "camera": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 24.52,
+    "height": 5.04,
+    "depth": 26.34,
+    "min": [
+     -12.26,
+     0,
+     -13.93
+    ],
+    "max": [
+     12.26,
+     5.04,
+     12.41
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 5.04,
+     "width": 0.77,
+     "depth": 0.77,
+     "topM": 5.04,
+     "footprintM2": 0.59
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.57,
+     "width": 0.7,
+     "depth": 0.7,
+     "topM": 4.57,
+     "footprintM2": 0.49
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.57,
+     "width": 0.7,
+     "depth": 0.7,
+     "topM": 4.57,
+     "footprintM2": 0.49
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4,
+     "width": 0.62,
+     "depth": 0.62,
+     "topM": 4,
+     "footprintM2": 0.38
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 7.87,
+     "depth": 7.69,
+     "topM": 3.64,
+     "footprintM2": 60.52
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.87,
+     "depth": 6.7,
+     "topM": 3.64,
+     "footprintM2": 32.63
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 7.87,
+     "depth": 7.69,
+     "topM": 3.64,
+     "footprintM2": 60.52
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.87,
+     "depth": 6.7,
+     "topM": 3.64,
+     "footprintM2": 32.63
+    }
+   ],
+   "landmarkCount": 20,
+   "subzones": [
+    "courtyard.test_stone",
+    "courtyard.boys_line",
+    "courtyard.exit_walk"
+   ],
+   "scenes": [
+    "scene:E001_S1",
+    "scene:E001_S2",
+    "scene:E001_S3",
+    "scene:E004_S1",
+    "scene:E004_S2",
+    "scene:E004_S3",
+    "scene:E027_S3"
+   ],
+   "props": [
+    "prop:register",
+    "prop:results_board",
+    "prop:shakti_pennants",
+    "prop:shakti_stone"
+   ],
+   "actorClearance": "24.52 m wide → about 20 actors at 1.2 m spacing; tallest landmark 5.04 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:village",
+   "label": "Pallavapadu lane",
+   "biblePlace": {
+    "id": "pallavapadu",
+    "name": "Pallavapadu (Krishna's village)",
+    "look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+    "palette": "terracotta, ochre, leaf green.",
+    "camera": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 22.93,
+    "height": 4.87,
+    "depth": 30.52,
+    "min": [
+     -11.47,
+     0,
+     -19.5
+    ],
+    "max": [
+     11.47,
+     4.87,
+     11.02
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 4.82,
+     "width": 0.74,
+     "depth": 0.74,
+     "topM": 4.82,
+     "footprintM2": 0.55
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.82,
+     "width": 0.74,
+     "depth": 0.74,
+     "topM": 4.82,
+     "footprintM2": 0.55
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    }
+   ],
+   "landmarkCount": 13,
+   "subzones": [],
+   "scenes": [
+    "scene:E003_S3",
+    "scene:E005_S1",
+    "scene:E005_S2",
+    "scene:E015_S1",
+    "scene:E015_S3",
+    "scene:E021_S1",
+    "scene:E023_S1",
+    "scene:E023_S3",
+    "scene:E030_S1",
+    "scene:E030_S2",
+    "scene:E031_S1",
+    "scene:E033_S3",
+    "scene:E035_S3",
+    "scene:E037_S1",
+    "scene:E041_S3",
+    "scene:E055_S2",
+    "scene:E056_S2",
+    "scene:E057_S2",
+    "scene:E058_S1",
+    "scene:E058_S2",
+    "scene:E058_S3",
+    "scene:E059_S3",
+    "scene:E060_S3",
+    "scene:E062_S1",
+    "scene:E062_S2",
+    "scene:E063_S1",
+    "scene:E063_S3",
+    "scene:E064_S1",
+    "scene:E064_S3",
+    "scene:E065_S2",
+    "scene:E065_S3",
+    "scene:E066_S1",
+    "scene:E066_S3",
+    "scene:E067_S3",
+    "scene:E068_S1",
+    "scene:E068_S3",
+    "scene:E069_S1",
+    "scene:E069_S3",
+    "scene:E070_S1",
+    "scene:E070_S2",
+    "scene:E070_S3",
+    "scene:E071_S1",
+    "scene:E071_S2",
+    "scene:E071_S3"
+   ],
+   "props": [],
+   "actorClearance": "22.93 m wide → about 19 actors at 1.2 m spacing; tallest landmark 4.82 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:home",
+   "label": "Lakshmi’s courtyard",
+   "biblePlace": {
+    "id": "pallavapadu",
+    "name": "Pallavapadu (Krishna's village)",
+    "look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+    "palette": "terracotta, ochre, leaf green.",
+    "camera": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 17.99,
+    "height": 4.82,
+    "depth": 22.26,
+    "min": [
+     -8.99,
+     0,
+     -11.24
+    ],
+    "max": [
+     8.99,
+     4.82,
+     11.02
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 4.82,
+     "width": 0.74,
+     "depth": 0.74,
+     "topM": 4.82,
+     "footprintM2": 0.55
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.82,
+     "width": 0.74,
+     "depth": 0.74,
+     "topM": 4.82,
+     "footprintM2": 0.55
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 4.74,
+     "depth": 6.61,
+     "topM": 3.64,
+     "footprintM2": 31.33
+    }
+   ],
+   "landmarkCount": 9,
+   "subzones": [
+    "home.courtyard",
+    "home.portrait_wall",
+    "home.kitchen_doorway"
+   ],
+   "scenes": [
+    "scene:E002_S1",
+    "scene:E002_S2",
+    "scene:E002_S3",
+    "scene:E008_S1",
+    "scene:E010_S1",
+    "scene:E013_S1",
+    "scene:E013_S3",
+    "scene:E019_S2",
+    "scene:E019_S3",
+    "scene:E020_S2",
+    "scene:E020_S3",
+    "scene:E029_S1",
+    "scene:E029_S2",
+    "scene:E030_S3",
+    "scene:E034_S1",
+    "scene:E034_S3",
+    "scene:E038_S2",
+    "scene:E044_S3",
+    "scene:E049_S2",
+    "scene:E051_S3",
+    "scene:E059_S2",
+    "scene:E061_S2",
+    "scene:E065_S1"
+   ],
+   "props": [
+    "prop:water_pot"
+   ],
+   "actorClearance": "17.99 m wide → about 14 actors at 1.2 m spacing; tallest landmark 4.82 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:gurukul",
+   "label": "Gurukul",
+   "biblePlace": {
+    "id": "tejaswi_peetham",
+    "name": "Tejaswi Peetham (the Academy)",
+    "look": "White marble halls on a cliff, saffron flags, practice courts, a giant bronze gong.",
+    "palette": "white, saffron, bronze.",
+    "camera": "Symmetry, high wide shots to show hierarchy."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 15.7,
+    "height": 5.23,
+    "depth": 22.34,
+    "min": [
+     -7.85,
+     0,
+     -10.77
+    ],
+    "max": [
+     7.85,
+     5.23,
+     11.57
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 5.08,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.08,
+     "footprintM2": 0.61
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.08,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.08,
+     "footprintM2": 0.61
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    }
+   ],
+   "landmarkCount": 26,
+   "subzones": [],
+   "scenes": [
+    "scene:E038_S1",
+    "scene:E039_S1",
+    "scene:E039_S2",
+    "scene:E039_S3",
+    "scene:E040_S2",
+    "scene:E043_S1",
+    "scene:E043_S3",
+    "scene:E044_S1",
+    "scene:E045_S1",
+    "scene:E045_S3",
+    "scene:E046_S1",
+    "scene:E047_S1",
+    "scene:E047_S3",
+    "scene:E048_S1",
+    "scene:E048_S3",
+    "scene:E049_S1",
+    "scene:E050_S1",
+    "scene:E050_S2",
+    "scene:E051_S1",
+    "scene:E052_S1",
+    "scene:E052_S3",
+    "scene:E053_S1",
+    "scene:E054_S1",
+    "scene:E056_S1",
+    "scene:E056_S3",
+    "scene:E075_S2",
+    "scene:E077_S1",
+    "scene:E078_S1",
+    "scene:E084_S2",
+    "scene:E103_S1",
+    "scene:E105_S1",
+    "scene:E105_S3"
+   ],
+   "props": [],
+   "actorClearance": "15.7 m wide → about 13 actors at 1.2 m spacing; tallest landmark 5.08 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:training",
+   "label": "Training ground",
+   "biblePlace": {
+    "id": "tejaswi_peetham",
+    "name": "Tejaswi Peetham (the Academy)",
+    "look": "White marble halls on a cliff, saffron flags, practice courts, a giant bronze gong.",
+    "palette": "white, saffron, bronze.",
+    "camera": "Symmetry, high wide shots to show hierarchy."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 15.7,
+    "height": 5.23,
+    "depth": 22.34,
+    "min": [
+     -7.85,
+     0,
+     -10.77
+    ],
+    "max": [
+     7.85,
+     5.23,
+     11.57
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 5.08,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.08,
+     "footprintM2": 0.61
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.08,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.08,
+     "footprintM2": 0.61
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Pier",
+     "height": 3.47,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 3.47,
+     "footprintM2": 0.5
+    }
+   ],
+   "landmarkCount": 26,
+   "subzones": [],
+   "scenes": [
+    "scene:E014_S2",
+    "scene:E024_S3",
+    "scene:E025_S1",
+    "scene:E026_S1",
+    "scene:E026_S2",
+    "scene:E027_S1",
+    "scene:E027_S2",
+    "scene:E028_S1",
+    "scene:E028_S2",
+    "scene:E028_S3",
+    "scene:E041_S1",
+    "scene:E041_S2",
+    "scene:E042_S1",
+    "scene:E042_S2",
+    "scene:E042_S3",
+    "scene:E067_S1",
+    "scene:E067_S2",
+    "scene:E077_S3",
+    "scene:E080_S1",
+    "scene:E080_S2",
+    "scene:E081_S3",
+    "scene:E098_S1",
+    "scene:E098_S2"
+   ],
+   "props": [],
+   "actorClearance": "15.7 m wide → about 13 actors at 1.2 m spacing; tallest landmark 5.08 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:pond",
+   "label": "Lotus pond",
+   "biblePlace": {
+    "id": "pallavapadu",
+    "name": "Pallavapadu (Krishna's village)",
+    "look": "Mud-brick houses, thatched roofs, a village pond, tamarind trees, red dust roads.",
+    "palette": "terracotta, ochre, leaf green.",
+    "camera": "Wide, golden-hour shots. Low angles on Krishna to show how small he feels."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 16.65,
+    "height": 7.04,
+    "depth": 21.95,
+    "min": [
+     -7.34,
+     0,
+     -17.45
+    ],
+    "max": [
+     9.32,
+     7.04,
+     4.5
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 7.04,
+     "width": 1.08,
+     "depth": 1.08,
+     "topM": 7.04,
+     "footprintM2": 1.17
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.02,
+     "width": 0.93,
+     "depth": 0.93,
+     "topM": 6.02,
+     "footprintM2": 0.86
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.02,
+     "width": 0.93,
+     "depth": 0.93,
+     "topM": 6.02,
+     "footprintM2": 0.86
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.6,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 4.6,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "House",
+     "height": 3.64,
+     "width": 7.72,
+     "depth": 6.67,
+     "topM": 3.64,
+     "footprintM2": 51.49
+    },
+    {
+     "name": "Carved pier",
+     "height": 2.82,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 2.82,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Carved pier",
+     "height": 2.82,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 2.82,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Carved pier",
+     "height": 2.82,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 2.82,
+     "footprintM2": 0.45
+    }
+   ],
+   "landmarkCount": 10,
+   "subzones": [],
+   "scenes": [
+    "scene:E006_S1",
+    "scene:E006_S2",
+    "scene:E006_S3",
+    "scene:E007_S1",
+    "scene:E007_S3",
+    "scene:E031_S2",
+    "scene:E031_S3",
+    "scene:E037_S2",
+    "scene:E040_S1",
+    "scene:E046_S3",
+    "scene:E047_S2",
+    "scene:E053_S3",
+    "scene:E057_S3",
+    "scene:E060_S1",
+    "scene:E060_S2",
+    "scene:E061_S1",
+    "scene:E061_S3",
+    "scene:E079_S1",
+    "scene:E079_S2",
+    "scene:E079_S3",
+    "scene:E108_S2",
+    "scene:E108_S3"
+   ],
+   "props": [],
+   "actorClearance": "16.65 m wide → about 13 actors at 1.2 m spacing; tallest landmark 7.04 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:temple",
+   "label": "Marri Mandapam",
+   "biblePlace": {
+    "id": "marri_mandapam",
+    "name": "The Forgotten Banyan Temple (Marri Mandapam)",
+    "look": "A ruined stone temple swallowed by one giant banyan tree, hanging roots like curtains, glowing fireflies at night.",
+    "palette": "moss green, moonlight blue, ember orange.",
+    "camera": "Slow push-ins, light shafts through roots, ember particles rising."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 16.3,
+    "height": 8.12,
+    "depth": 21,
+    "min": [
+     -9.21,
+     0,
+     -10.52
+    ],
+    "max": [
+     7.09,
+     8.12,
+     10.48
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 8.12,
+     "width": 1.25,
+     "depth": 1.25,
+     "topM": 8.12,
+     "footprintM2": 1.56
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.49,
+     "width": 1,
+     "depth": 1,
+     "topM": 6.49,
+     "footprintM2": 1
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.25,
+     "width": 0.96,
+     "depth": 0.96,
+     "topM": 6.25,
+     "footprintM2": 0.92
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.22,
+     "width": 0.96,
+     "depth": 0.96,
+     "topM": 6.22,
+     "footprintM2": 0.92
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.75,
+     "width": 0.89,
+     "depth": 0.89,
+     "topM": 5.75,
+     "footprintM2": 0.79
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.7,
+     "width": 0.88,
+     "depth": 0.88,
+     "topM": 5.7,
+     "footprintM2": 0.77
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.62,
+     "width": 0.87,
+     "depth": 0.87,
+     "topM": 5.62,
+     "footprintM2": 0.76
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.05,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.05,
+     "footprintM2": 0.61
+    }
+   ],
+   "landmarkCount": 16,
+   "subzones": [],
+   "scenes": [
+    "scene:E008_S3",
+    "scene:E009_S1",
+    "scene:E009_S2",
+    "scene:E010_S3",
+    "scene:E011_S1",
+    "scene:E011_S2",
+    "scene:E011_S3",
+    "scene:E012_S1",
+    "scene:E012_S2",
+    "scene:E012_S3",
+    "scene:E014_S1",
+    "scene:E014_S3",
+    "scene:E016_S1",
+    "scene:E016_S2",
+    "scene:E016_S3",
+    "scene:E017_S1",
+    "scene:E017_S3",
+    "scene:E018_S1",
+    "scene:E018_S3",
+    "scene:E021_S2",
+    "scene:E022_S1",
+    "scene:E022_S2",
+    "scene:E022_S3",
+    "scene:E036_S1",
+    "scene:E036_S2",
+    "scene:E036_S3"
+   ],
+   "props": [],
+   "actorClearance": "16.3 m wide → about 13 actors at 1.2 m spacing; tallest landmark 8.12 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:forest",
+   "label": "Forest path",
+   "biblePlace": {
+    "id": "marri_mandapam",
+    "name": "The Forgotten Banyan Temple (Marri Mandapam)",
+    "look": "A ruined stone temple swallowed by one giant banyan tree, hanging roots like curtains, glowing fireflies at night.",
+    "palette": "moss green, moonlight blue, ember orange.",
+    "camera": "Slow push-ins, light shafts through roots, ember particles rising."
+   },
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 16.3,
+    "height": 7.72,
+    "depth": 25.96,
+    "min": [
+     -9.21,
+     0,
+     -15.47
+    ],
+    "max": [
+     7.09,
+     7.72,
+     10.48
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 7.72,
+     "width": 1.19,
+     "depth": 1.19,
+     "topM": 7.72,
+     "footprintM2": 1.42
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.49,
+     "width": 1,
+     "depth": 1,
+     "topM": 6.49,
+     "footprintM2": 1
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.25,
+     "width": 0.96,
+     "depth": 0.96,
+     "topM": 6.25,
+     "footprintM2": 0.92
+    },
+    {
+     "name": "Tree trunk",
+     "height": 6.22,
+     "width": 0.96,
+     "depth": 0.96,
+     "topM": 6.22,
+     "footprintM2": 0.92
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.75,
+     "width": 0.89,
+     "depth": 0.89,
+     "topM": 5.75,
+     "footprintM2": 0.79
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.7,
+     "width": 0.88,
+     "depth": 0.88,
+     "topM": 5.7,
+     "footprintM2": 0.77
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.62,
+     "width": 0.87,
+     "depth": 0.87,
+     "topM": 5.62,
+     "footprintM2": 0.76
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.05,
+     "width": 0.78,
+     "depth": 0.78,
+     "topM": 5.05,
+     "footprintM2": 0.61
+    }
+   ],
+   "landmarkCount": 11,
+   "subzones": [],
+   "scenes": [
+    "scene:E003_S1",
+    "scene:E003_S2",
+    "scene:E008_S2",
+    "scene:E019_S1",
+    "scene:E021_S3",
+    "scene:E026_S3",
+    "scene:E035_S1",
+    "scene:E035_S2",
+    "scene:E059_S1"
+   ],
+   "props": [],
+   "actorClearance": "16.3 m wide → about 13 actors at 1.2 m spacing; tallest landmark 7.72 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:stairs",
+   "label": "Mountain stairway",
+   "biblePlace": null,
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 13.04,
+    "height": 7.32,
+    "depth": 19.67,
+    "min": [
+     -6.52,
+     0,
+     -12.85
+    ],
+    "max": [
+     6.52,
+     7.32,
+     6.82
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 7.32,
+     "width": 1.13,
+     "depth": 1.13,
+     "topM": 7.32,
+     "footprintM2": 1.28
+    },
+    {
+     "name": "Tree trunk",
+     "height": 7.32,
+     "width": 1.13,
+     "depth": 1.13,
+     "topM": 7.32,
+     "footprintM2": 1.28
+    },
+    {
+     "name": "Pavilion pier",
+     "height": 5.41,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 5.41,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Pavilion pier",
+     "height": 5.41,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 5.41,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Pavilion pier",
+     "height": 5.41,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 5.41,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Pavilion pier",
+     "height": 5.41,
+     "width": 0.67,
+     "depth": 0.67,
+     "topM": 5.41,
+     "footprintM2": 0.45
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.17,
+     "width": 0.79,
+     "depth": 0.79,
+     "topM": 5.17,
+     "footprintM2": 0.62
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.17,
+     "width": 0.79,
+     "depth": 0.79,
+     "topM": 5.17,
+     "footprintM2": 0.62
+    }
+   ],
+   "landmarkCount": 33,
+   "subzones": [],
+   "scenes": [],
+   "props": [],
+   "actorClearance": "13.04 m wide → about 10 actors at 1.2 m spacing; tallest landmark 7.32 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:river",
+   "label": "River and falls",
+   "biblePlace": null,
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 25.25,
+    "height": 8.98,
+    "depth": 18.27,
+    "min": [
+     -12.62,
+     0,
+     -12.62
+    ],
+    "max": [
+     12.62,
+     8.98,
+     5.64
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 8.98,
+     "width": 1.38,
+     "depth": 1.38,
+     "topM": 8.98,
+     "footprintM2": 1.9
+    },
+    {
+     "name": "Tree trunk",
+     "height": 8.98,
+     "width": 1.38,
+     "depth": 1.38,
+     "topM": 8.98,
+     "footprintM2": 1.9
+    },
+    {
+     "name": "Waterfall cliff",
+     "height": 5.72,
+     "width": 25.25,
+     "depth": 3.64,
+     "topM": 5.72,
+     "footprintM2": 91.91
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.64,
+     "width": 0.87,
+     "depth": 0.87,
+     "topM": 5.64,
+     "footprintM2": 0.76
+    },
+    {
+     "name": "Tree trunk",
+     "height": 5.64,
+     "width": 0.87,
+     "depth": 0.87,
+     "topM": 5.64,
+     "footprintM2": 0.76
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.59,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 4.59,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Tree trunk",
+     "height": 4.59,
+     "width": 0.71,
+     "depth": 0.71,
+     "topM": 4.59,
+     "footprintM2": 0.5
+    },
+    {
+     "name": "Riverside outcrop",
+     "height": 1.2,
+     "width": 7.78,
+     "depth": 2.32,
+     "topM": 1.2,
+     "footprintM2": 18.05
+    }
+   ],
+   "landmarkCount": 9,
+   "subzones": [],
+   "scenes": [],
+   "props": [],
+   "actorClearance": "25.25 m wide → about 21 actors at 1.2 m spacing; tallest landmark 8.98 m vs a 1.757 m actor."
+  },
+  {
+   "id": "location:cave",
+   "label": "Cave mouth",
+   "biblePlace": null,
+   "status": "implemented",
+   "approval": "draft",
+   "meters": {
+    "width": 13.23,
+    "height": 7.19,
+    "depth": 22.42,
+    "min": [
+     -6.61,
+     0,
+     -12.36
+    ],
+    "max": [
+     6.61,
+     7.19,
+     10.06
+    ],
+    "measured": true,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
+   "metersPending": null,
+   "landmarks": [
+    {
+     "name": "Tree trunk",
+     "height": 7.19,
+     "width": 1.11,
+     "depth": 1.11,
+     "topM": 7.19,
+     "footprintM2": 1.23
+    },
+    {
+     "name": "Tree trunk",
+     "height": 7.19,
+     "width": 1.11,
+     "depth": 1.11,
+     "topM": 7.19,
+     "footprintM2": 1.23
+    },
+    {
+     "name": "Cave wall",
+     "height": 4.77,
+     "width": 3.09,
+     "depth": 11.31,
+     "topM": 4.77,
+     "footprintM2": 34.95
+    },
+    {
+     "name": "Cave wall",
+     "height": 4.77,
+     "width": 3.09,
+     "depth": 11.31,
+     "topM": 4.77,
+     "footprintM2": 34.95
+    },
+    {
+     "name": "Cave mouth",
+     "height": 3.42,
+     "width": 3.34,
+     "depth": 4.55,
+     "topM": 3.42,
+     "footprintM2": 15.2
+    },
+    {
+     "name": "Cave mouth",
+     "height": 3.42,
+     "width": 3.34,
+     "depth": 4.55,
+     "topM": 3.42,
+     "footprintM2": 15.2
+    },
+    {
+     "name": "Cave ceiling",
+     "height": 1.71,
+     "width": 9.45,
+     "depth": 15.12,
+     "topM": 6.91,
+     "footprintM2": 142.88
+    }
+   ],
+   "landmarkCount": 7,
+   "subzones": [],
+   "scenes": [],
+   "props": [],
+   "actorClearance": "13.23 m wide → about 11 actors at 1.2 m spacing; tallest landmark 7.19 m vs a 1.757 m actor."
+  }
+ ],
+ "limits": [
+  "Extents are the set builder's own landmark bounds, converted to metres. They are not a physical build survey.",
+  "A set with no bounds table stays pending and is not claimed as metrically approved.",
+  "Bible descriptions are narrative; they do not set sizes."
+ ]
+}

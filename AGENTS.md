@@ -32,6 +32,30 @@ Pipeline Version: **2.0.0-cinematic** (Three.js r180, WebGL2, FFmpeg 6.x, Python
 2. Run `npm test` to verify core canon, baseline hash, rig, and quality contracts.
 3. Run `node tools/pipeline.mjs --write` to validate all 13 stages and refresh `QA_REPORT.json`.
 4. Run `npm run registry` after canon, cast or place changes; the registry stage fails while `production/registry/registry.json` is stale.
-4. Render at **Level 1 (`--quality 1`)** first to verify framing & pose before committing to **Level 4 (`--quality 4`)**.
-5. Visually inspect `.contact.jpg` sheets and key frames before marking any shot approved.
-6. Commit verified improvements incrementally to a branch (preserving `main` baseline).
+5. Run `npm run measure` then `npm run sheets` after cast or set geometry changes; these refresh `production/characters/`, `production/scale/` and `production/world/`.
+6. Render at **Level 1 (`--quality 1`)** first to verify framing & pose before committing to **Level 4 (`--quality 4`)**.
+7. Visually inspect `.contact.jpg` sheets and key frames before marking any shot approved.
+8. Commit verified improvements incrementally to a branch (preserving `main` baseline).
+
+## Media tools (FFmpeg / FFprobe)
+
+`tools/media.mjs` is the only place that picks the media binaries. Order: `ARKIES_FFMPEG` / `ARKIES_FFPROBE` override → `tools/bin/` → system PATH. Stage 08 and stage 10 fail with a clear message when no binary is found; they never skip a probe.
+
+Install the pinned static build into `tools/bin/` with no sudo:
+
+```bash
+bash tools/install-media.sh
+```
+
+The build is FFmpeg 7.0.2 static for x86_64 Linux. The script checks the archive and both binaries by SHA-256. `tools/bin/` is git-ignored, so each checkout installs it once.
+
+## Phase 2 sheets
+
+| Command | Output |
+|---|---|
+| `node tools/measure_model.mjs --write` | `production/characters/measured-model.json` — approved GLB extents in metres |
+| `node tools/measure_places.mjs --write` | `production/world/measured-bounds.json` — per-set landmark bounds in metres |
+| `node tools/sheets.mjs --write` | `production/characters/`, `production/scale/scale-board.svg`, `production/world/locations.*`, `production/phase2/index.html` |
+| `npm run test:phase2` | Height, scale board and location sheet checks |
+
+Rules: a height or extent without a measurement stays `metersPending`. Only Krishna is approved.

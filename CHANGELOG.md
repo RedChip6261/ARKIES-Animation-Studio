@@ -1,5 +1,19 @@
 # Releases
 
+## 2.1.0-upgrade • Typed registry, metric system and Phase 2 sheets
+
+Branch `upgrade/cinematic-quality-v2.1`. `main` is untouched. No approval is claimed except Krishna.
+
+- **13th pipeline stage (`tools/pipeline.mjs`):** `asset_registry` validates the generated registry on every run. It runs even when an earlier stage fails, so a stale registry is never hidden.
+- **Typed, versioned registry (`production/registry/schema.mjs`, `tools/registry.mjs`):** 3,167 assets with stable ids, state, owner, evidence and issues. 108 episodes / 324 scenes / 972 shots. Unbuilt sets and roles stay `planned` or `missing` with a named owner.
+- **Cross-agent contracts (`production/contracts.mjs`):** version, upstream hash, state (`draft`/`validated`/`approved`/`blocked`), stale-reference refusal, bounded invalidation and retries. 14 tests in `tests/registry.test.mjs`.
+- **One metric system (`production/units.mjs`):** anchor `21.99 pattern units = 0.08 m` → 1 m = 274.875 units, Y up. No per-shot rescaling.
+- **Media tool resolution (`tools/media.mjs`, `tools/install-media.sh`):** one resolver for FFmpeg and FFprobe with a pinned, checksum-verified static install into `tools/bin/`. Stage 08 and 10 now probe the real files; both fail loudly when no binary exists.
+- **Measured character model (`tools/measure_model.mjs`):** the approved GLB is authored in metres; Krishna measures 1.757 m to the top of the hair, 0.557 m wide, 0.675 m deep, sole at y=0.
+- **Measured sets (`tools/measure_places.mjs`):** every authored set builds under Node and reports its own landmark bounds. 11 sets and 180 landmarks are now in metres (courtyard 24.52 × 26.34 m, temple banyan 10.4 m). The Sunforge terrace has no bounds table and stays pending.
+- **Phase 2 sheets (`production/characters.mjs`, `production/scale.mjs`, `production/world.mjs`, `tools/sheets.mjs`):** character sheets for all 7 renderable actors, a true-scale metric board at 62 px per metre, and location sheets for every measured set. Heights 1.581–1.850 m: Krishna measured, variants derived from the actor y-scale.
+- **Open, logged honestly:** the terrace extent is unmeasured; 34 bible roles have no model; non-Krishna designs are proposed, not approved; set and actor heights derive from geometry, not from a printed survey.
+
 ## 2.0.0-cinematic • High-quality anime rendering upgrade & 15s Level 4 benchmark
 
 - **Preserved immutable baseline:** `baseline/approved.zip` (`9a282c8eeae5…`), legacy `SUN` shader path in `src/look.js`, and all 108 episodes (`324` scenes, `972` beats, `1,496` Telugu lines) remain untouched on `main` (`df815d6`).

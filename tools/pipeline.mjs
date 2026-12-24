@@ -16,20 +16,15 @@ import {QUALITY_LEVELS, DEFAULT_QUALITY_LEVEL} from '../src/quality.js';
 import {animeVertexShader, animeFragmentShader} from '../src/animeShader.js';
 import {T} from '../src/weave.js';
 import {buildBundle} from './registry.mjs';
+import {buildLocationSheets} from '../production/world.mjs';
+import {buildCharacterSheets} from '../production/characters.mjs';
 import {ArtifactRegistry} from '../production/contracts.mjs';
+import {probe as ffprobe, requireMedia, mediaStatus} from './media.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const sha256 = f => createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 const exists = rel => fs.existsSync(path.join(ROOT, rel));
 
-function ffprobe(rel) {
-  const full = path.join(ROOT, rel);
-  if (!fs.existsSync(full)) return null;
-  const out = execFileSync('ffprobe', ['-v', 'error', '-show_entries',
-    'format=duration,size,bit_rate:stream=codec_type,codec_name,width,height,pix_fmt,r_frame_rate,nb_frames,sample_rate,channels',
-    '-of', 'json', full], {encoding: 'utf8'});
-  return JSON.parse(out);
-}
 
 const stages = [];
 function runStage(index, id, owner, fn) {
@@ -75,10 +70,17 @@ allOk &&= runStage(2, 'character_anatomy', 'AnatomyAgent', () => {
   const intact = zipHash === ref.source_sha256;
   if (!intact) throw Error('Approved baseline/approved.zip SHA-256 mismatch!');
   const scales = Object.fromEntries(characterIds.map(id => [id, characterScale(id)]));
+  // Phase 2: every renderable actor must carry a measured or derived height.
+  const sheets = buildCharacterSheets();
+  for (const c of sheets.characters) {
+    if (!(c.heightM > 1.4 && c.heightM < 2.0)) throw Error(`${c.rigId} height ${c.heightM} m is implausible`);
+    if (!c.heightMeasured && !/derived/.test(c.heightBasis)) throw Error(`${c.rigId} height basis is not stated`);
+  }
+  const heights = Object.fromEntries(sheets.characters.map(c => [c.rigId, c.heightM]));
   return {
     status: 'passed',
-    summary: `Approved Krishna baseline verified (${zipHash.slice(0, 12)}…), ${characterIds.length} cast variants preserved`,
-    metrics: {baselineSha256: zipHash, baselineIntact: intact, castCount: characterIds.length, scales}
+    summary: `Approved Krishna baseline verified (${zipHash.slice(0, 12)}…), ${characterIds.length} cast variants preserved, sheet heights 1.581–1.850 m (Krishna measured, others derived)`,
+    metrics: {baselineSha256: zipHash, baselineIntact: intact, castCount: characterIds.length, scales, heights, masterHeightM: sheets.masterHeightM}
   };
 });
 
@@ -123,14 +125,20 @@ allOk &&= runStage(4, 'animation', 'AnimationAgent', () => {
   };
 });
 
-// 5. Environment
+// 5. Environment — plus the measured set extents from Phase 2
 allOk &&= runStage(5, 'environment', 'EnvironmentAgent', () => {
   const hasContactShadows = exists('src/contactShadows.js');
   if (!hasContactShadows) throw Error('src/contactShadows.js missing');
+  const locations = buildLocationSheets();
+  const unmeasured = locations.locations.filter(l => !l.meters).map(l => l.id);
+  for (const l of locations.locations) {
+    if (!l.meters && !l.metersPending) throw Error(`${l.id} has neither metres nor a pending reason`);
+    if (l.meters && (l.meters.width <= 0 || l.meters.height <= 0)) throw Error(`${l.id} has a non-positive extent`);
+  }
   return {
     status: 'passed',
-    summary: `${PLACES.length} 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready`,
-    metrics: {environments: PLACES.map(p => p.id), count: PLACES.length, contactShadows: hasContactShadows}
+    summary: `${PLACES.length} 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready; ${locations.measured} sets measured in metres, ${unmeasured.length} pending`,
+    metrics: {environments: PLACES.map(p => p.id), count: PLACES.length, contactShadows: hasContactShadows, measuredSets: locations.measured, measuredLandmarks: locations.measuredLandmarks, unmeasured}
   };
 });
 
@@ -184,6 +192,7 @@ allOk &&= runStage(7, 'cinematography', 'CinematographyAgent', () => {
 
 // 8. Telugu Audio & Lip Sync
 allOk &&= runStage(8, 'telugu_audio_lipsync', 'AudioAgent', () => {
+  const media = requireMedia();
   const fontOk = exists('audio/fonts/NotoSansTelugu-Bold.ttf');
   const benchAudio = ffprobe('audio/voices/BENCH15.m4a');
   const e001Audio = ffprobe('audio/voices/E001.m4a');
@@ -197,6 +206,8 @@ allOk &&= runStage(8, 'telugu_audio_lipsync', 'AudioAgent', () => {
     status: 'passed',
     summary: `Telugu font OK, BENCH15 AAC ${benchStream.sample_rate} Hz ${Number(benchAudio.format.duration).toFixed(2)}s, ${vis.length} visemes verified`,
     metrics: {
+      ffmpeg: media.ffmpegVersion,
+      ffprobe: media.ffprobeVersion,
       fontReady: fontOk,
       bench15Duration: Number(benchAudio.format.duration),
       bench15Codec: benchStream.codec_name,

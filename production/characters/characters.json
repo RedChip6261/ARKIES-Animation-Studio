@@ -1,0 +1,628 @@
+{
+ "generatedBy": "production/characters.mjs",
+ "masterModel": "samples/Krishna_F001.glb",
+ "masterHeightM": 1.757,
+ "sheets": 7,
+ "approved": 1,
+ "rolesWithoutModel": 34,
+ "characters": [
+  {
+   "id": "character:krishna",
+   "rigId": "krishna",
+   "label": "Krishna",
+   "bibleName": "Krishna",
+   "kind": "named",
+   "status": "approved",
+   "approval": "approved",
+   "rig": "Sunforge 47",
+   "heads": 7.5,
+   "heightM": 1.757,
+   "widthM": 0.557,
+   "depthM": 0.675,
+   "heightBasis": "measured from the approved GLB, sole to top of hair",
+   "heightMeasured": true,
+   "designTargetM": 1.7,
+   "designDeltaM": 0.057,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "morph": null,
+   "build": 1,
+   "palette": {
+    "vest": "#24335c",
+    "dhoti": "#f4debb",
+    "sash": "#ad3621",
+    "trim": "#e6a343",
+    "skin": "#c87b51",
+    "hem": "#842629",
+    "hair": "#231f33"
+   },
+   "wardrobe": {
+    "topknot": "seal-style knot",
+    "wrap": null,
+    "stripe": null,
+    "plain": false
+   },
+   "referenceSheet": "qa/cast/krishna.jpg",
+   "referencePresent": true,
+   "source": "Sunforge",
+   "evidence": [
+    "qa/cast/krishna.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1 / z-scale 1",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model."
+   ]
+  },
+  {
+   "id": "character:shiva",
+   "rigId": "shiva",
+   "label": "Shiva",
+   "bibleName": "Shiva",
+   "kind": "named",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": 7.8,
+   "heightM": 1.85,
+   "widthM": 0.637,
+   "depthM": 0.711,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 1.0529411764705883 (face tall morph 1 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": 1.79,
+   "designDeltaM": 0.06,
+   "scale": [
+    1.1428571428571428,
+    1.0529411764705883,
+    1.0529411764705883
+   ],
+   "morph": {
+    "wide": 0.946,
+    "jaw": 0.155,
+    "chin": 1.25,
+    "nose": 1.03,
+    "cheek": 0.008,
+    "tall": 1
+   },
+   "build": 1.125,
+   "palette": {
+    "vest": "#643927",
+    "dhoti": "#c35331",
+    "sash": "#7c2921",
+    "trim": "#c17c34",
+    "skin": "#c6814e",
+    "hem": "#8a3624",
+    "hair": "#2b2028"
+   },
+   "wardrobe": {
+    "topknot": "side knot",
+    "wrap": "#f5a234",
+    "stripe": "#9c3820",
+    "plain": false
+   },
+   "referenceSheet": "qa/cast/shiva.jpg",
+   "referencePresent": true,
+   "source": "Character bible p. 2",
+   "evidence": [
+    "qa/cast/shiva.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1.1428571428571428 / z-scale 1.0529411764705883",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  },
+  {
+   "id": "character:guru",
+   "rigId": "guru",
+   "label": "Village teacher",
+   "bibleName": "Guru",
+   "kind": "role",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": null,
+   "heightM": 1.792,
+   "widthM": 0.568,
+   "depthM": 0.689,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 1.02 (face tall morph 1.052 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": null,
+   "designDeltaM": null,
+   "scale": [
+    1.02,
+    1.02,
+    1.02
+   ],
+   "morph": {
+    "wide": 0.986,
+    "jaw": 0.045,
+    "chin": 0.5,
+    "nose": 2.33,
+    "cheek": -0.026,
+    "tall": 1.052
+   },
+   "build": 0.932,
+   "palette": {
+    "vest": "#d5b581",
+    "dhoti": "#e3c38e",
+    "sash": "#704435",
+    "trim": "#784232",
+    "skin": "#a66442",
+    "hem": "#884834",
+    "hair": "#544c4a"
+   },
+   "wardrobe": {
+    "topknot": "seal-style knot",
+    "wrap": "#db7b26",
+    "stripe": "#713920",
+    "plain": false
+   },
+   "referenceSheet": "qa/cast/guru.jpg",
+   "referencePresent": true,
+   "source": "E001 teacher · proposed wardrobe",
+   "evidence": [
+    "qa/cast/guru.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 1.02 / z-scale 1.02",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  },
+  {
+   "id": "character:boy",
+   "rigId": "boy",
+   "label": "Teasing boy",
+   "bibleName": "Boy",
+   "kind": "role",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": null,
+   "heightM": 1.634,
+   "widthM": 0.504,
+   "depthM": 0.628,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 0.93 (face tall morph 0.973 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": null,
+   "designDeltaM": null,
+   "scale": [
+    0.905,
+    0.93,
+    0.93
+   ],
+   "morph": {
+    "wide": 1.024,
+    "jaw": 0.07,
+    "chin": -0.53,
+    "nose": -1.54,
+    "cheek": 0.046,
+    "tall": 0.973
+   },
+   "build": 0.89,
+   "palette": {
+    "vest": "#4f7254",
+    "dhoti": "#e0bf8f",
+    "sash": "#63412b",
+    "trim": "#344c3b",
+    "skin": "#a05a38",
+    "hem": "#7c5935",
+    "hair": "#241821"
+   },
+   "wardrobe": {
+    "topknot": "seal-style knot",
+    "wrap": null,
+    "stripe": null,
+    "plain": true
+   },
+   "referenceSheet": "qa/cast/boy.jpg",
+   "referencePresent": true,
+   "source": "E001 schoolboy · proposed wardrobe",
+   "evidence": [
+    "qa/cast/boy.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.905 / z-scale 0.93",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  },
+  {
+   "id": "character:student",
+   "rigId": "student",
+   "label": "Testing student",
+   "bibleName": "Student",
+   "kind": "role",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": null,
+   "heightM": 1.581,
+   "widthM": 0.482,
+   "depthM": 0.608,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 0.9 (face tall morph 1.036 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": null,
+   "designDeltaM": null,
+   "scale": [
+    0.865,
+    0.9,
+    0.9
+   ],
+   "morph": {
+    "wide": 1.012,
+    "jaw": -0.075,
+    "chin": -0.21,
+    "nose": -0.67,
+    "cheek": -0.01,
+    "tall": 1.036
+   },
+   "build": 0.82,
+   "palette": {
+    "vest": "#994939",
+    "dhoti": "#d8b277",
+    "sash": "#714828",
+    "trim": "#73342f",
+    "skin": "#c97843",
+    "hem": "#945129",
+    "hair": "#362222"
+   },
+   "wardrobe": {
+    "topknot": "side knot",
+    "wrap": null,
+    "stripe": null,
+    "plain": true
+   },
+   "referenceSheet": "qa/cast/student.jpg",
+   "referencePresent": true,
+   "source": "E001 pupil · proposed wardrobe",
+   "evidence": [
+    "qa/cast/student.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.865 / z-scale 0.9",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  },
+  {
+   "id": "character:ila",
+   "rigId": "ila",
+   "label": "Ila",
+   "bibleName": "Ila",
+   "kind": "named",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": null,
+   "heightM": 1.694,
+   "widthM": 0.479,
+   "depthM": 0.635,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 0.964 (face tall morph 1.008 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": null,
+   "designDeltaM": null,
+   "scale": [
+    0.86,
+    0.964,
+    0.94
+   ],
+   "morph": {
+    "wide": 1.052,
+    "jaw": -0.125,
+    "chin": -1.18,
+    "nose": -1.34,
+    "cheek": 0.02,
+    "tall": 1.008
+   },
+   "build": 0.79,
+   "palette": {
+    "vest": "#527aa3",
+    "dhoti": "#99c7e1",
+    "sash": "#395e7f",
+    "trim": "#ddf3fc",
+    "skin": "#b77550",
+    "hem": "#4a7298",
+    "hair": "#232039"
+   },
+   "wardrobe": {
+    "topknot": "side knot",
+    "wrap": "#a9d7ec",
+    "stripe": "#437ca4",
+    "plain": false
+   },
+   "referenceSheet": "qa/cast/ila.jpg",
+   "referencePresent": true,
+   "source": "Cast sheets · proposed model",
+   "evidence": [
+    "qa/cast/ila.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.86 / z-scale 0.94",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  },
+  {
+   "id": "character:tata",
+   "rigId": "tata",
+   "label": "Tata Rudrayya",
+   "bibleName": "Tata Rudrayya",
+   "kind": "named",
+   "status": "implemented",
+   "approval": "draft",
+   "rig": "Sunforge 47",
+   "heads": null,
+   "heightM": 1.713,
+   "widthM": 0.524,
+   "depthM": 0.648,
+   "heightBasis": "derived: master 1.757 m × actor y-scale 0.975 (face tall morph 1.034 is a head proportion, not stature)",
+   "heightMeasured": false,
+   "designTargetM": null,
+   "designDeltaM": null,
+   "scale": [
+    0.94,
+    0.975,
+    0.96
+   ],
+   "morph": {
+    "wide": 1.028,
+    "jaw": 0.038,
+    "chin": 0.95,
+    "nose": 3.07,
+    "cheek": -0.07,
+    "tall": 1.034
+   },
+   "build": 0.84,
+   "palette": {
+    "vest": "#a46847",
+    "dhoti": "#e8dcc2",
+    "sash": "#517085",
+    "trim": "#a46847",
+    "skin": "#a46847",
+    "hem": "#a89777",
+    "hair": "#ddd5bc"
+   },
+   "wardrobe": {
+    "topknot": "side knot",
+    "wrap": "#7793a1",
+    "stripe": "#d0c6ac",
+    "plain": false
+   },
+   "referenceSheet": "qa/cast/tata.jpg",
+   "referencePresent": true,
+   "source": "Cast sheets · proposed model",
+   "evidence": [
+    "qa/cast/tata.jpg",
+    "samples/Krishna_F001.glb",
+    "src/cast.js"
+   ],
+   "extentBasis": "master extents 0.557 m wide × 0.675 m deep × x-scale 0.94 / z-scale 0.96",
+   "limits": [
+    "Height follows the approved master mesh scale. It is not a physical measurement of a printed model.",
+    "Wardrobe and face are proposed, not approved."
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "id": "character:karthik",
+   "label": "Karthik",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:kalanemi",
+   "label": "Kalanemi",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:vishakha",
+   "label": "Vishakha",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:lakshmi",
+   "label": "Ammamma Lakshmi",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:devadatta",
+   "label": "Devadatta",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:dronavarma",
+   "label": "Acharya Dronavarma",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:chinni",
+   "label": "Chinni",
+   "kind": "named",
+   "reason": "Named role with no model. Needs a sheet before staging."
+  },
+  {
+   "id": "character:narrator",
+   "label": "Narrator",
+   "kind": "audio",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:villager",
+   "label": "Villager",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:messenger",
+   "label": "Messenger",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:child",
+   "label": "Child",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:echo",
+   "label": "Echo",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:guard",
+   "label": "Guard",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:delegate",
+   "label": "Delegate",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:announcer",
+   "label": "Announcer",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:scribe",
+   "label": "Scribe",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:sister",
+   "label": "Sister",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:king",
+   "label": "King",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:wind_master",
+   "label": "Wind Master",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:attendant",
+   "label": "Attendant",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:healer",
+   "label": "Healer",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:elder",
+   "label": "Elder",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:competitor",
+   "label": "Competitor",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:traveller",
+   "label": "Traveller",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:boatman",
+   "label": "Boatman",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:secret_voice",
+   "label": "Secret Voice",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:voice",
+   "label": "Voice",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:illusion_voice",
+   "label": "Illusion Voice",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:karthik_follower",
+   "label": "Karthik Follower",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:mother",
+   "label": "Mother",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:gatekeeper",
+   "label": "Gatekeeper",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:spy",
+   "label": "Spy",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:guard_voice",
+   "label": "Guard Voice",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  },
+  {
+   "id": "character:families",
+   "label": "Families",
+   "kind": "role",
+   "reason": "Role identity only. No model, no sheet."
+  }
+ ]
+}

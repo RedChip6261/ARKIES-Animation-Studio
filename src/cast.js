@@ -55,6 +55,9 @@ export function sealThread(m,a){
     });
   });
 }
+// Face/height warp factors per variant: [wide, jaw, chin, nose, cheek, tall].
+// Exported so metric sheets can report the authoring scale without guessing.
+export function morphFactors(id){return morphs[id]?Object.freeze({wide:morphs[id][0],jaw:morphs[id][1],chin:morphs[id][2],nose:morphs[id][3],cheek:morphs[id][4],tall:morphs[id][5]}):null}
 // A common continuous warp keeps brows, eyes and mouth on the skin.
 export function morph(p,id){
   if(id==="krishna")return p;

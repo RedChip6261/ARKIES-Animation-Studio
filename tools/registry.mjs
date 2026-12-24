@@ -19,6 +19,7 @@ import {FX} from '../src/effects.js';
 import {MOTIONS, EXPRESSIONS, HANDS} from '../src/performance.js';
 import {QUALITY_LEVELS} from '../src/quality.js';
 import {characterIds, characterSpec} from '../src/cast.js';
+import {buildCharacterSheets} from '../production/characters.mjs';
 import {METERS_PER_UNIT, SCALE_REFERENCES, UNIT_SYSTEM, u2m, round} from '../production/units.mjs';
 import {checkId, emptyAsset, validateAsset, APPROVAL, KINDS} from '../production/registry/schema.mjs';
 
@@ -86,11 +87,26 @@ export function buildBundle() {
 
   // --- characters ----------------------------------------------------------
   const renderable = bible.renderableModels || {};
+  // Measured sheet heights (tools/measure_model.mjs + src/cast.js scale). When
+  // the measurement file is absent the bible design target is used and marked
+  // as an estimate; nothing is invented either way.
+  const sheetByRig = new Map();
+  try {
+    for (const s of buildCharacterSheets().characters) sheetByRig.set(s.rigId, s);
+  } catch { /* measurement not generated in this checkout */ }
   for (const c of bible.characters) {
     const model = renderable[c.id];
     const spec = model ? characterSpec(c.id) : null;
     const p = c.design?.proposed ?? {};
-    const meters = p.statureCm ? {
+    const sheet = model ? sheetByRig.get(c.id) : null;
+    const meters = sheet ? {
+      height: sheet.heightM,
+      width: sheet.widthM,
+      depth: sheet.depthM,
+      heads: sheet.heads,
+      estimate: !sheet.heightMeasured,
+      basis: `measured master model — height ${sheet.heightBasis}; extents ${sheet.extentBasis}`,
+    } : p.statureCm ? {
       height: round(p.statureCm / 100, 3),
       width: p.shoulderSpanCm ? round(p.shoulderSpanCm / 100, 3) : null,
       depth: null,
@@ -164,16 +180,36 @@ export function buildBundle() {
   });
 
   // --- locations -----------------------------------------------------------
+  // Extents are the set builder's own landmark bounds, read by
+  // tools/measure_places.mjs. A set with no bounds keeps a pending reason.
+  const measuredSets = new Map();
+  if (exists('production/world/measured-bounds.json')) {
+    for (const s of read('production/world/measured-bounds.json').sets) measuredSets.set(s.id, s);
+  }
   for (const place of PLACES) {
     const a = add(assets, emptyAsset(`location:${place.id}`, 'location', place.label));
+    const set = measuredSets.get(place.id);
     Object.assign(a, {
       status: 'implemented', approval: APPROVAL.draft, revision: 1,
-      meters: null,
-      metersPending: 'Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).',
+      meters: set ? {
+        width: set.extent.width,
+        height: set.extent.height,
+        depth: set.extent.depth,
+        min: set.extent.min,
+        max: set.extent.max,
+        landmarks: set.landmarkCount,
+        estimate: false,
+        basis: 'Geometry bounds from src/places.js build(), read by tools/measure_places.mjs',
+      } : null,
+      ...(set ? {} : {metersPending: exists('production/world/measured-bounds.json')
+        ? 'Set reports no landmark bounds table, so its extent is not measured.'
+        : 'Run node tools/measure_places.mjs --write to measure this set.'}),
       dependencies: [],
       sources: ['src/places.js', 'src/landscapes.js'],
-      evidence: ['src/places.js', `tools/pipeline.mjs:environment`],
-      notes: 'Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.',
+      evidence: ['src/places.js', `tools/pipeline.mjs:environment`, ...(set ? ['production/world/measured-bounds.json'] : [])],
+      notes: set
+        ? `Authored 3D set measured in metres: ${set.extent.width} × ${set.extent.depth} m footprint, ${set.extent.height} m high, ${set.landmarkCount} landmarks. Y up.`
+        : 'Authored 3D set. Metric extent pending measurement. Y up, metres via production/units.mjs.',
       owner: CREW.environment,
     });
   }

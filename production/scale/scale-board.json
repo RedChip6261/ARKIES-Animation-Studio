@@ -1,0 +1,117 @@
+{
+ "generatedBy": "production/scale.mjs",
+ "unitSystem": {
+  "id": "sunforge-pattern-unit",
+  "axisUp": "Y",
+  "actorForward": "+Z",
+  "actorNear": "+X",
+  "anchorDescription": "planted bare foot at rig y=21.99 u equals CHARACTER_BIBLE anklePivotCm=8.0 cm",
+  "anchorUnits": 21.99,
+  "anchorMeters": 0.08
+ },
+ "pxPerMeter": 62,
+ "gridStepM": 1,
+ "actors": [
+  {
+   "id": "krishna",
+   "label": "Krishna",
+   "heightM": 1.757,
+   "basis": "measured from the approved GLB, sole to top of hair",
+   "approval": "approved",
+   "x": 70
+  },
+  {
+   "id": "shiva",
+   "label": "Shiva",
+   "heightM": 1.85,
+   "basis": "derived: master 1.757 m × actor y-scale 1.0529411764705883 (face tall morph 1 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 148
+  },
+  {
+   "id": "guru",
+   "label": "Village teacher",
+   "heightM": 1.792,
+   "basis": "derived: master 1.757 m × actor y-scale 1.02 (face tall morph 1.052 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 226
+  },
+  {
+   "id": "boy",
+   "label": "Teasing boy",
+   "heightM": 1.634,
+   "basis": "derived: master 1.757 m × actor y-scale 0.93 (face tall morph 0.973 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 304
+  },
+  {
+   "id": "student",
+   "label": "Testing student",
+   "heightM": 1.581,
+   "basis": "derived: master 1.757 m × actor y-scale 0.9 (face tall morph 1.036 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 382
+  },
+  {
+   "id": "ila",
+   "label": "Ila",
+   "heightM": 1.694,
+   "basis": "derived: master 1.757 m × actor y-scale 0.964 (face tall morph 1.008 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 460
+  },
+  {
+   "id": "tata",
+   "label": "Tata Rudrayya",
+   "heightM": 1.713,
+   "basis": "derived: master 1.757 m × actor y-scale 0.975 (face tall morph 1.034 is a head proportion, not stature)",
+   "approval": "draft",
+   "x": 538
+  }
+ ],
+ "setReferences": [
+  {
+   "id": "door",
+   "label": "Door opening",
+   "heightM": 1.21,
+   "kind": "height",
+   "source": "production/units.mjs SCALE_REFERENCES"
+  },
+  {
+   "id": "plinth",
+   "label": "Stone plinth",
+   "heightM": 0.41,
+   "kind": "height",
+   "source": "production/units.mjs SCALE_REFERENCES"
+  },
+  {
+   "id": "lintel",
+   "label": "Mandapa lintel",
+   "heightM": 2.95,
+   "kind": "height",
+   "source": "production/units.mjs SCALE_REFERENCES"
+  },
+  {
+   "id": "tamarind",
+   "label": "Courtyard tamarind",
+   "heightM": 5.79,
+   "kind": "height",
+   "source": "production/units.mjs SCALE_REFERENCES"
+  },
+  {
+   "id": "banyan",
+   "label": "Temple banyan",
+   "heightM": 10.4,
+   "kind": "height",
+   "source": "production/units.mjs SCALE_REFERENCES"
+  }
+ ],
+ "pending": [
+  "Sunforge terrace: no landmark bounds table in src/places.js build()."
+ ],
+ "limits": [
+  "Actor heights derive from the approved master mesh and the authoring scale, not from a printed model.",
+  "Set reference sizes are the published SCALE_REFERENCES values, not fresh field measurements.",
+  "No approval is claimed for any non-Krishna design."
+ ]
+}

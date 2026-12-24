@@ -13,8 +13,11 @@
     "validate": "node tools/validate_glb.mjs",
     "studio": "node tools/studio.mjs",
     "registry": "node tools/registry.mjs --write",
+    "measure": "node tools/measure_model.mjs --write && node tools/measure_places.mjs --write",
+    "sheets": "node tools/sheets.mjs --write",
     "test": "node tools/test.mjs",
-    "test:registry": "node --test tests/registry.test.mjs"
+    "test:registry": "node --test tests/registry.test.mjs",
+    "test:phase2": "node --test tests/phase2.test.mjs"
   },
   "dependencies": {
     "gltf-validator": "^2.0.0-dev.3.10"

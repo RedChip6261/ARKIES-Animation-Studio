@@ -1,0 +1,72 @@
+{
+ "generatedBy": "tools/measure_model.mjs",
+ "file": "samples/Krishna_F001.glb",
+ "method": "Union of POSITION accessor min/max boxes in the approved GLB. The export is already in metres; nothing is rescaled.",
+ "unitSystem": {
+  "id": "sunforge-pattern-unit",
+  "axisUp": "Y",
+  "actorForward": "+Z",
+  "actorNear": "+X",
+  "anchorDescription": "planted bare foot at rig y=21.99 u equals CHARACTER_BIBLE anklePivotCm=8.0 cm",
+  "anchorUnits": 21.99,
+  "anchorMeters": 0.08
+ },
+ "meshes": 4,
+ "nodes": 4,
+ "parts": [
+  {
+   "name": "Hair and face",
+   "height": 0.342,
+   "topY": 1.757,
+   "bottomY": 1.415,
+   "width": 0.287,
+   "depth": 0.253
+  },
+  {
+   "name": "Expression",
+   "height": 0.097,
+   "topY": 1.558,
+   "bottomY": 1.462,
+   "width": 0.152,
+   "depth": 0.051
+  },
+  {
+   "name": "Arms",
+   "height": 0.728,
+   "topY": 1.389,
+   "bottomY": 0.662,
+   "width": 0.557,
+   "depth": 0.675
+  },
+  {
+   "name": "Wardrobe",
+   "height": 1.486,
+   "topY": 1.486,
+   "bottomY": 0,
+   "width": 0.454,
+   "depth": 0.491
+  }
+ ],
+ "meters": {
+  "height": 1.757,
+  "width": 0.557,
+  "depth": 0.675,
+  "min": [
+   -0.252,
+   0,
+   -0.24
+  ],
+  "max": [
+   0.305,
+   1.757,
+   0.436
+  ]
+ },
+ "anchorCheck": {
+  "footAnchorMeters": 0.08,
+  "modelSoleY": 0,
+  "impliedUnitsPerMeter": 482.9,
+  "note": "The GLB is authored in metres. The sole sits at y=0, so the metric anchor foot height 0.08 m is inside the ankle, not the sole."
+ },
+ "note": "Height is to the top of the hair and face mesh. The skin profile is shorter than the topknot."
+}

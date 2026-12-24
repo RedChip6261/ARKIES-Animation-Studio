@@ -1,3 +1,23 @@
+# ARKIES Animation Studio • 2.1.0-upgrade (from 2.0.0-cinematic)
+
+**Upgrade checkpoint, 24 December 2026 — branch `upgrade/cinematic-quality-v2.1`**
+
+| 2.1 item | Where | Verified state |
+|---|---|---|
+| Typed asset registry (13th stage) | `production/registry/`, `tools/registry.mjs` | 3,167 assets, 0 schema errors, 108 episodes / 324 scenes / 972 shots |
+| Cross-agent contracts | `production/contracts.mjs` | 14 tests pass: stale refusal, bounded invalidation, bounded retries |
+| One metric system | `production/units.mjs` | 1 m = 274.875 pattern units, Y up, anchor 21.99 u = 0.08 m |
+| Media binaries | `tools/media.mjs`, `tools/install-media.sh` | Pinned FFmpeg/FFprobe 7.0.2 static, SHA-256 verified, no sudo |
+| Approved model measurement | `production/characters/measured-model.json` | Krishna 1.757 m to top of hair, sole at y=0 |
+| Metric scale board | `production/scale/scale-board.svg` | 62 px per metre, 7 actors and 5 set references |
+| Character sheets | `production/characters/characters.html` | 7 renderable actors, 1 approved, 34 roles pending |
+| Set measurements | `production/world/measured-bounds.json` | 11 sets, 180 landmarks; terrace pending |
+| Location sheets | `production/world/locations.html` | 11 measured sets with landmark sizes and scene use |
+
+The 2.0.0 benchmark, the approved baseline ZIP and every story file are unchanged. All 13 pipeline stages passed on 24 December 2026 with a real media probe. Not claimed: any approval beyond Krishna, a terrace extent, or a physical survey of any set.
+
+---
+
 # ARKIES Animation Studio • 2.0.0-cinematic (from 1.2.0 baseline)
 
 **Production checkpoint, 23 December 2026**  

@@ -33182,7 +33182,14 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "height": 1.634,
+    "width": 0.504,
+    "depth": 0.628,
+    "heads": null,
+    "estimate": true,
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 0.93 (face tall morph 0.973 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 0.905 / z-scale 0.93"
+   },
    "dependencies": [
     "rig:sunforge47",
     "costume:boy.base"
@@ -33194,7 +33201,6 @@
     "qa/cast/boy.jpg"
    ],
    "notes": "role; renderable as boy. Proposed. Design targets: ? heads, proposed stature ? cm.",
-   "metersPending": "Wardrobe and variant exist in src/cast.js and qa/cast, but no authored stature/hand/face measurements. Owner AnatomyRigAgent.",
    "owner": "AnatomyRigAgent",
    "variantOf": null,
    "renderable": true,
@@ -33455,7 +33461,14 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "height": 1.792,
+    "width": 0.568,
+    "depth": 0.689,
+    "heads": null,
+    "estimate": true,
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 1.02 (face tall morph 1.052 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 1.02 / z-scale 1.02"
+   },
    "dependencies": [
     "rig:sunforge47",
     "costume:guru.base"
@@ -33467,7 +33480,6 @@
     "qa/cast/guru.jpg"
    ],
    "notes": "role; renderable as guru. Proposed. Design targets: ? heads, proposed stature ? cm.",
-   "metersPending": "Wardrobe and variant exist in src/cast.js and qa/cast, but no authored stature/hand/face measurements. Owner AnatomyRigAgent.",
    "owner": "AnatomyRigAgent",
    "variantOf": null,
    "renderable": true,
@@ -33505,7 +33517,14 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "height": 1.694,
+    "width": 0.479,
+    "depth": 0.635,
+    "heads": null,
+    "estimate": true,
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 0.964 (face tall morph 1.008 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 0.86 / z-scale 0.94"
+   },
    "dependencies": [
     "rig:sunforge47",
     "costume:ila.base"
@@ -33518,7 +33537,6 @@
     "qa/cast/ila.jpg"
    ],
    "notes": "named; renderable as ila. Proposed. Design targets: ? heads, proposed stature ? cm.",
-   "metersPending": "Wardrobe and variant exist in src/cast.js and qa/cast, but no authored stature/hand/face measurements. Owner AnatomyRigAgent.",
    "owner": "AnatomyRigAgent",
    "variantOf": null,
    "renderable": true,
@@ -33639,12 +33657,12 @@
    "revision": 1,
    "approval": "approved",
    "meters": {
-    "height": 1.7,
-    "width": 0.42,
-    "depth": null,
+    "height": 1.757,
+    "width": 0.557,
+    "depth": 0.675,
     "heads": 7.5,
-    "estimate": true,
-    "basis": "CHARACTER_BIBLE.json design target; not a measured model dimension"
+    "estimate": false,
+    "basis": "measured master model — height measured from the approved GLB, sole to top of hair; extents master extents 0.557 m wide × 0.675 m deep × x-scale 1 / z-scale 1"
    },
    "dependencies": [
     "rig:sunforge47",
@@ -33800,12 +33818,12 @@
    "revision": 1,
    "approval": "draft",
    "meters": {
-    "height": 1.79,
-    "width": 0.48,
-    "depth": null,
+    "height": 1.85,
+    "width": 0.637,
+    "depth": 0.711,
     "heads": 7.8,
     "estimate": true,
-    "basis": "CHARACTER_BIBLE.json design target; not a measured model dimension"
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 1.0529411764705883 (face tall morph 1 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 1.1428571428571428 / z-scale 1.0529411764705883"
    },
    "dependencies": [
     "rig:sunforge47",
@@ -33878,7 +33896,14 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "height": 1.581,
+    "width": 0.482,
+    "depth": 0.608,
+    "heads": null,
+    "estimate": true,
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 0.9 (face tall morph 1.036 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 0.865 / z-scale 0.9"
+   },
    "dependencies": [
     "rig:sunforge47",
     "costume:student.base"
@@ -33890,7 +33915,6 @@
     "qa/cast/student.jpg"
    ],
    "notes": "role; renderable as student. Proposed. Design targets: ? heads, proposed stature ? cm.",
-   "metersPending": "Wardrobe and variant exist in src/cast.js and qa/cast, but no authored stature/hand/face measurements. Owner AnatomyRigAgent.",
    "owner": "AnatomyRigAgent",
    "variantOf": null,
    "renderable": true,
@@ -33908,7 +33932,14 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "height": 1.713,
+    "width": 0.524,
+    "depth": 0.648,
+    "heads": null,
+    "estimate": true,
+    "basis": "measured master model — height derived: master 1.757 m × actor y-scale 0.975 (face tall morph 1.034 is a head proportion, not stature); extents master extents 0.557 m wide × 0.675 m deep × x-scale 0.94 / z-scale 0.96"
+   },
    "dependencies": [
     "rig:sunforge47",
     "costume:tata.base"
@@ -33922,7 +33953,6 @@
     "qa/cast/tata.jpg"
    ],
    "notes": "named; renderable as tata. Proposed. Design targets: ? heads, proposed stature ? cm.",
-   "metersPending": "Wardrobe and variant exist in src/cast.js and qa/cast, but no authored stature/hand/face measurements. Owner AnatomyRigAgent.",
    "owner": "AnatomyRigAgent",
    "variantOf": null,
    "renderable": true,
@@ -38883,7 +38913,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 13.23,
+    "height": 7.19,
+    "depth": 22.42,
+    "min": [
+     -6.61,
+     0,
+     -12.36
+    ],
+    "max": [
+     6.61,
+     7.19,
+     10.06
+    ],
+    "landmarks": 7,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -38891,10 +38938,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 13.23 × 22.42 m footprint, 7.19 m high, 7 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:courtyard": {
@@ -38904,7 +38951,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 24.52,
+    "height": 5.04,
+    "depth": 26.34,
+    "min": [
+     -12.26,
+     0,
+     -13.93
+    ],
+    "max": [
+     12.26,
+     5.04,
+     12.41
+    ],
+    "landmarks": 20,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -38912,10 +38976,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 24.52 × 26.34 m footprint, 5.04 m high, 20 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:desert_of_echoes": {
@@ -38957,7 +39021,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 16.3,
+    "height": 7.72,
+    "depth": 25.96,
+    "min": [
+     -9.21,
+     0,
+     -15.47
+    ],
+    "max": [
+     7.09,
+     7.72,
+     10.48
+    ],
+    "landmarks": 11,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -38965,10 +39046,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 16.3 × 25.96 m footprint, 7.72 m high, 11 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:gurukul": {
@@ -38978,7 +39059,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 15.7,
+    "height": 5.23,
+    "depth": 22.34,
+    "min": [
+     -7.85,
+     0,
+     -10.77
+    ],
+    "max": [
+     7.85,
+     5.23,
+     11.57
+    ],
+    "landmarks": 26,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -38986,10 +39084,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 15.7 × 22.34 m footprint, 5.23 m high, 26 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:home": {
@@ -38999,7 +39097,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 17.99,
+    "height": 4.82,
+    "depth": 22.26,
+    "min": [
+     -8.99,
+     0,
+     -11.24
+    ],
+    "max": [
+     8.99,
+     4.82,
+     11.02
+    ],
+    "landmarks": 9,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39007,10 +39122,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 17.99 × 22.26 m footprint, 4.82 m high, 9 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:marri_mandapam": {
@@ -39068,7 +39183,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 16.65,
+    "height": 7.04,
+    "depth": 21.95,
+    "min": [
+     -7.34,
+     0,
+     -17.45
+    ],
+    "max": [
+     9.32,
+     7.04,
+     4.5
+    ],
+    "landmarks": 10,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39076,10 +39208,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 16.65 × 21.95 m footprint, 7.04 m high, 10 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:river": {
@@ -39089,7 +39221,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 25.25,
+    "height": 8.98,
+    "depth": 18.27,
+    "min": [
+     -12.62,
+     0,
+     -12.62
+    ],
+    "max": [
+     12.62,
+     8.98,
+     5.64
+    ],
+    "landmarks": 9,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39097,10 +39246,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 25.25 × 18.27 m footprint, 8.98 m high, 9 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:sahasrara_shikhara": {
@@ -39142,7 +39291,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 13.04,
+    "height": 7.32,
+    "depth": 19.67,
+    "min": [
+     -6.52,
+     0,
+     -12.85
+    ],
+    "max": [
+     6.52,
+     7.32,
+     6.82
+    ],
+    "landmarks": 33,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39150,10 +39316,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 13.04 × 19.67 m footprint, 7.32 m high, 33 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:tejaswi_peetham": {
@@ -39179,7 +39345,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 16.3,
+    "height": 8.12,
+    "depth": 21,
+    "min": [
+     -9.21,
+     0,
+     -10.52
+    ],
+    "max": [
+     7.09,
+     8.12,
+     10.48
+    ],
+    "landmarks": 16,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39187,10 +39370,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 16.3 × 21 m footprint, 8.12 m high, 16 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:terrace": {
@@ -39210,8 +39393,8 @@
     "src/places.js",
     "tools/pipeline.mjs:environment"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set. Metric extent pending measurement. Y up, metres via production/units.mjs.",
+   "metersPending": "Set reports no landmark bounds table, so its extent is not measured.",
    "owner": "EnvironmentPropAgent"
   },
   "location:training": {
@@ -39221,7 +39404,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 15.7,
+    "height": 5.23,
+    "depth": 22.34,
+    "min": [
+     -7.85,
+     0,
+     -10.77
+    ],
+    "max": [
+     7.85,
+     5.23,
+     11.57
+    ],
+    "landmarks": 26,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39229,10 +39429,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 15.7 × 22.34 m footprint, 5.23 m high, 26 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "location:village": {
@@ -39242,7 +39442,24 @@
    "status": "implemented",
    "revision": 1,
    "approval": "draft",
-   "meters": null,
+   "meters": {
+    "width": 22.93,
+    "height": 4.87,
+    "depth": 30.52,
+    "min": [
+     -11.47,
+     0,
+     -19.5
+    ],
+    "max": [
+     11.47,
+     4.87,
+     11.02
+    ],
+    "landmarks": 13,
+    "estimate": false,
+    "basis": "Geometry bounds from src/places.js build(), read by tools/measure_places.mjs"
+   },
    "dependencies": [],
    "sources": [
     "src/places.js",
@@ -39250,10 +39467,10 @@
    ],
    "evidence": [
     "src/places.js",
-    "tools/pipeline.mjs:environment"
+    "tools/pipeline.mjs:environment",
+    "production/world/measured-bounds.json"
    ],
-   "notes": "Authored 3D set, metric extents pending measurement. Y up, metres via production/units.mjs.",
-   "metersPending": "Headless WebGL bounds capture not yet run for this set (see docs/REGISTRY.md §limits).",
+   "notes": "Authored 3D set measured in metres: 22.93 × 30.52 m footprint, 4.87 m high, 13 landmarks. Y up.",
    "owner": "EnvironmentPropAgent"
   },
   "motion:awaken": {
@@ -69958,5 +70175,5 @@
    "lines": 4
   }
  },
- "digest": "019f2b3aa3ff799e5dffb0fd9e5452ba0656e41f709ad8dc311789073465863d"
+ "digest": "0713b100fe64338f16cdbc601bf4f9806644a0e7b477e6084e6b6f80b905c902"
 }

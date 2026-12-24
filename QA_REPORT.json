@@ -291,7 +291,7 @@
   "cloth": {
     "frames": 110,
     "locked": 39,
-    "maxAnchorDrift": 1.5371644346945966e-05,
+    "maxAnchorDrift": 0.000015371644346945966,
     "maxForearmError": 5.684341886080802e-14,
     "maxUpperArmError": 4.263256414560601e-14,
     "maxBendDegrees": 21.40115502521679,
@@ -321,7 +321,7 @@
         "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
-        "lensErrorDegrees": 2.4967859246771695e-06,
+        "lensErrorDegrees": 0.0000024967859246771695,
         "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
@@ -349,7 +349,7 @@
         "jointErrorM": 0,
         "jointSamples": 376,
         "joints": 94,
-        "lensErrorDegrees": 1.1762869966958078e-06,
+        "lensErrorDegrees": 0.0000011762869966958078,
         "positionErrorM": 0,
         "positionSamples": 96,
         "probedFrames": [
@@ -898,7 +898,7 @@
       290
     ],
     "near_freeze_ranges": [],
-    "max_pts_error_seconds": 3e-07,
+    "max_pts_error_seconds": 3e-7,
     "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
@@ -940,7 +940,7 @@
           "actor": "krishna[0] left"
         },
         "plant_drift": {
-          "value": 2.6e-05,
+          "value": 0.000026,
           "frame48": 1058,
           "actor": "krishna[0] right"
         },
@@ -1026,7 +1026,7 @@
       1415
     ],
     "near_freeze_ranges": [],
-    "max_pts_error_seconds": 3e-07,
+    "max_pts_error_seconds": 3e-7,
     "audio_minus_video_seconds": 0,
     "review": [
       "luma_change_at"
@@ -1068,7 +1068,7 @@
           "actor": "shiva[0] right"
         },
         "plant_drift": {
-          "value": 2.9e-05,
+          "value": 0.000029,
           "frame48": 2314,
           "actor": "krishna[0] right"
         },
@@ -1400,14 +1400,14 @@
   "reviewProof": "python3 tools/recover.py --proof --out renders/Nirbala_opening",
   "continuity": "All 108 recovered screenplays remain verbatim in story/original. Stage E002–108 manually. The first episode is a workprint.",
   "upgradeVersion": "2.0.0-cinematic",
-  "updatedAt": "2026-12-23T15:59:18.358344+00:00",
+  "updatedAt": "2026-12-24T09:49:06.353Z",
   "pipelineStages": [
     {
       "index": 1,
       "id": "story_screenplay",
       "owner": "CanonAgent",
       "status": "passed",
-      "durationMs": 19.3,
+      "durationMs": 10.9,
       "summary": "108 episodes, 324 scenes, 972 beats, 1496 Telugu lines validated",
       "metrics": {
         "episodes": 108,
@@ -1421,8 +1421,8 @@
       "id": "character_anatomy",
       "owner": "AnatomyAgent",
       "status": "passed",
-      "durationMs": 40.6,
-      "summary": "Approved Krishna baseline verified (9a282c8eeae5…), 7 cast variants preserved",
+      "durationMs": 9.7,
+      "summary": "Approved Krishna baseline verified (9a282c8eeae5…), 7 cast variants preserved, sheet heights 1.581–1.850 m (Krishna measured, others derived)",
       "metrics": {
         "baselineSha256": "9a282c8eeae5fa6653e463fae2fad68b868223d019e42a296d3e32056afd38e5",
         "baselineIntact": true,
@@ -1463,7 +1463,17 @@
             0.975,
             0.96
           ]
-        }
+        },
+        "heights": {
+          "krishna": 1.757,
+          "shiva": 1.85,
+          "guru": 1.792,
+          "boy": 1.634,
+          "student": 1.581,
+          "ila": 1.694,
+          "tata": 1.713
+        },
+        "masterHeightM": 1.757
       }
     },
     {
@@ -1471,7 +1481,7 @@
       "id": "rigging",
       "owner": "RigAgent",
       "status": "passed",
-      "durationMs": 33.3,
+      "durationMs": 19.3,
       "summary": "47-bone skeleton, dual IK/FK arms & legs, 9 hand presets, 12 expressions",
       "metrics": {
         "boneCount": 47,
@@ -1507,7 +1517,7 @@
       "id": "animation",
       "owner": "AnimationAgent",
       "status": "passed",
-      "durationMs": 112.4,
+      "durationMs": 67.2,
       "summary": "35 motions × 3 samples (105 poses) valid, smooth emotion blend & gaze coupling verified",
       "metrics": {
         "motions": 35,
@@ -1520,8 +1530,8 @@
       "id": "environment",
       "owner": "EnvironmentAgent",
       "status": "passed",
-      "durationMs": 0.3,
-      "summary": "12 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready",
+      "durationMs": 21.7,
+      "summary": "12 3D Pallavapadu environments & landscapes + per-actor grounded contact shadows ready; 11 sets measured in metres, 1 pending",
       "metrics": {
         "environments": [
           "terrace",
@@ -1538,7 +1548,12 @@
           "cave"
         ],
         "count": 12,
-        "contactShadows": true
+        "contactShadows": true,
+        "measuredSets": 11,
+        "measuredLandmarks": 180,
+        "unmeasured": [
+          "location:terrace"
+        ]
       }
     },
     {
@@ -1546,7 +1561,7 @@
       "id": "lighting_shaders",
       "owner": "ShaderAgent",
       "status": "passed",
-      "durationMs": 0.7,
+      "durationMs": 0.5,
       "summary": "Three.js r180 custom anime cel shader, face shadow control, variable ink, AO, ACES, DoF, dual bloom, 3D Agni FX",
       "metrics": {
         "multiBandCel": true,
@@ -1568,7 +1583,7 @@
       "id": "cinematography",
       "owner": "CinematographyAgent",
       "status": "passed",
-      "durationMs": 7.5,
+      "durationMs": 5.2,
       "summary": "BENCH15 (4 cuts, 15.0s) & E001 (54 cuts, 150.0s) camera tracks verified",
       "metrics": {
         "bench15Cuts": 4,
@@ -1581,9 +1596,11 @@
       "id": "telugu_audio_lipsync",
       "owner": "AudioAgent",
       "status": "passed",
-      "durationMs": 188.7,
+      "durationMs": 75,
       "summary": "Telugu font OK, BENCH15 AAC 48000 Hz 15.00s, 35 visemes verified",
       "metrics": {
+        "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+        "ffprobe": "ffprobe version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2024 the FFmpeg developers",
         "fontReady": true,
         "bench15Duration": 15,
         "bench15Codec": "aac",
@@ -1597,7 +1614,7 @@
       "id": "rendering",
       "owner": "RenderAgent",
       "status": "passed",
-      "durationMs": 0.3,
+      "durationMs": 0.2,
       "summary": "5 quality levels active (default L4: 1080×1920 @ 1.5× SS, L5: native 2160×3840), studio HTML 5.24 MB",
       "metrics": {
         "defaultLevel": 4,
@@ -1741,7 +1758,7 @@
       "id": "visual_qa",
       "owner": "QAAgent",
       "status": "passed",
-      "durationMs": 122.5,
+      "durationMs": 51.8,
       "summary": "BENCH15 L4 1080×1920 h264/yuv420p 360f + aac 48000Hz (technical_pass=true)",
       "metrics": {
         "benchmarkPresent": true,
@@ -1787,7 +1804,7 @@
       "id": "production_continuity",
       "owner": "ContinuityAgent",
       "status": "passed",
-      "durationMs": 0.4,
+      "durationMs": 0.7,
       "summary": "6/6 continuity records present",
       "metrics": {
         "present": [
@@ -1799,6 +1816,42 @@
           "CHANGELOG.md"
         ],
         "missing": []
+      }
+    },
+    {
+      "index": 13,
+      "id": "asset_registry",
+      "owner": "RegistryAgent",
+      "status": "passed",
+      "durationMs": 99.1,
+      "summary": "3167 assets, 108 episodes / 324 scenes / 972 shots, digest 0713b100fe64338f, 0 schema errors",
+      "metrics": {
+        "assets": 3167,
+        "digest": "0713b100fe64338f16cdbc601bf4f9806644a0e7b477e6084e6b6f80b905c902",
+        "storedDigest": "0713b100fe64338f16cdbc601bf4f9806644a0e7b477e6084e6b6f80b905c902",
+        "schemaErrors": 0,
+        "canon": {
+          "episodes": 108,
+          "scenes": 324,
+          "shots": 972,
+          "cues": 1496,
+          "cuts": 63,
+          "characters": 41,
+          "charactersWithModel": 7,
+          "modelledLocations": 12
+        },
+        "staleCacheScope": [
+          "motion:walk",
+          "shot:check"
+        ],
+        "staleReferenceRefused": true,
+        "honestlyIncomplete": {
+          "scenesWithoutSet": 138,
+          "charactersWithoutModel": 34,
+          "cuesMissingAudio": 1496,
+          "locationsMetersPending": 1
+        },
+        "issues": []
       }
     }
   ],
