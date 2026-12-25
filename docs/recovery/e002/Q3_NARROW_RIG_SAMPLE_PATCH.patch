@@ -1,0 +1,39 @@
+--- a/src/episode2.js
++++ b/src/episode2.js
+@@ -154,7 +154,7 @@
+    const draw=window(t,29.1,30.4,31.3,32.4);
+    const knot=anchor.clone().add(V(18+9*draw+11*turn,12+3*draw+9*turn,-5-4*draw-3*turn));
+    contact(L,'Near',knot.toArray(),[.55,-.45,-.7],[-.65,-.45,.55],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).addScaledVector(radial,6).toArray());
+-   if(L.contact.Near?.prop==='thread'){L.contact.Near.elbowPole=[-.75,-.25,-.25];L.contact.Near.releaseOpen=G(t,35.08,35.5);}
++   if(L.contact.Near?.prop==='thread'){L.contact.Near.elbowPole=[.5,.25,.125];L.contact.Near.releaseOpen=G(t,35.08,35.5);}
+    // Krishna begins to inspect the loose end only after her pinch clears;
+    // he withdraws when she looks at him, so no crossed hand/finger pile.
+    const curious=anchor.clone().add(V(23,10,9));
+@@ -251,20 +251,19 @@
+    // than a contact blend whose chord passes through the shoulder/torso.
+    if(t>136.65&&t<137.8&&L.contact.Far){
+      const old=perform(refDriver,frame48,{...L,character:'lakshmi'}),rest=perform(refDriver,frame48,{...L,contact:{},character:'lakshmi'}),m=matrix(L),inv=m.clone().invert();
+-     const a=rest.arms[1],S=a.S.clone().applyMatrix4(m),restW=a.W.clone().applyMatrix4(m),q=G(t,136.65,137.78),theta=Math.PI*q;
+-     let guide=S.clone().add(V(20*Math.sin(Math.PI*q)-20*(1-q),160*Math.cos(theta),125*Math.sin(theta))).lerp(restW,G(t,137.24,137.68));
+-     // Land beside the actual guarded far hip, not through the forward skirt.
+-     const land=window(t,137.24,137.48,137.62,137.8);if(land>0){const v=guide.clone().applyMatrix4(inv),out=v.clone();out.x=Math.min(out.x,-128);out.z=Math.min(out.z,-8);v.lerp(out,land);const delta=v.clone().sub(a.S);if(delta.length()>185.5)v.copy(a.S).add(delta.setLength(185.5));guide=v.applyMatrix4(m);}
+-     const oldW=old.arms[1].W.clone().applyMatrix4(m).lerp(guide,G(t,136.65,136.91));
+-     delete L.contact.Far;(L.ik??={}).Far=oldW.applyMatrix4(inv).toArray();(L.elbow??={}).Far=V(.88,-.45,-.75).lerp(V(-.5,-.3,1),G(t,136.65,136.91)).toArray();
++     const a=rest.arms[1],q=G(t,136.65,137.78),u=1-q;
++     // Monotonic gentle same-side descent in the elder's own coordinates.
++     // No sweep across forehead or opposite chest; the end is her actual guarded wrist.
++     const guide=V(-99,591,48).multiplyScalar(u*u*u).addScaledVector(V(-205,530,-65),3*u*u*q).addScaledVector(V(-185,320,-50),3*u*q*q).addScaledVector(a.W,q*q*q);
++     const oldW=old.arms[1].W.clone().lerp(guide,G(t,136.65,136.91));const reach=oldW.clone().sub(a.S);if(reach.length()>185.5)oldW.copy(a.S).add(reach.setLength(185.5));
++     delete L.contact.Far;(L.ik??={}).Far=oldW.toArray();(L.elbow??={}).Far=V(.88,-.45,-.75).lerp(V(-.8,-.5,-.6),G(t,136.65,136.91)).toArray();
+      const ease=G(t,136.65,136.93);L.guideHandQ={Far:{q:old.arms[1].handQ.toArray(),weight:1-ease}};
+      (L.fingers??={}).Far=(old.arms[1].curls??INTERACTIONS.support.curl).map((x,i)=>mix(x,INTERACTIONS.relax.curl[i],ease));
+    }
+    // The free arm comes down beside her own body while she turns to conceal the tear,
+    // instead of sweeping through Krishna's outer thigh. This is a free-space pose, not a prop attachment.
+    const returnEase=window(t,137.8,137.98,138.25,138.72);
+-   const returnPoint=V(-90,315,-8).applyMatrix4(matrix(L));
+-   contact(L,'Far',returnPoint.toArray(),[-.4,.05,-.9],[0,-1,0],returnEase,support,"support");
++   if(returnEase>0){const rest=perform(refDriver,frame48,{...L,contact:{},character:'lakshmi'}),a=rest.arms[1];const w=a.W.clone().lerp(V(-128,a.W.y,-8),returnEase);const reach=w.clone().sub(a.S);if(reach.length()>185.5)w.copy(a.S).add(reach.setLength(185.5));(L.ik??={}).Far=w.toArray();(L.elbow??={}).Far=[-.5,-.88,-.6];}
+    // One comforting glance, then avert her head while keeping the tear
+    // unseen by Krishna. His final gaze leads from portrait down to seal.
+    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);
