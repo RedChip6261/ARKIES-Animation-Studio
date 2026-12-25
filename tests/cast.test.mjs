@@ -43,8 +43,8 @@ test('speaking individuals, background extras and voice-only roles are separated
 test('every identity has its own anatomy record or an honest pending reason', () => {
   const report = buildCastReport();
   assert.equal(report.identities, 41);
-  assert.equal(report.built, 14);
-  assert.equal(report.pendingAnatomy, 27);
+  assert.equal(report.built, 15);
+  assert.equal(report.pendingAnatomy, 26);
   for (const p of report.pending) assert.ok(p.reason.length > 20, `${p.id} needs a reason`);
   for (const m of report.models) {
     assert.ok(m.meshId, `${m.id} needs a mesh id`);
@@ -128,7 +128,7 @@ test('build order follows the brief and only built identities are usable', () =>
   assert.deepEqual(BUILD_ORDER.slice(0, 4), ['krishna', 'shiva', 'tata', 'lakshmi']);
   assert.deepEqual(report.builtOrder.slice(0, 4), ['krishna', 'shiva', 'tata', 'lakshmi']);
   assert.equal(report.approved.join(','), 'krishna');
-  assert.equal(report.nextInOrder, 'villager');
+  assert.equal(report.nextInOrder, 'child');
   for (const id of PENDING_ANATOMY) {
     const c = byId(id);
     assert.equal(c.geometry.state, 'pending');
