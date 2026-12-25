@@ -1,4 +1,4 @@
-name: E002 kitchen stove contact and turn-away set clearance proof (not approval)
+name: E002 kitchen stove edge-lid and turn-away clearance proof (not approval)
 on:
   push:
     branches: ["codezero/e002-master-production-recovery"]
@@ -16,10 +16,12 @@ jobs:
   ranges:
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 3
       matrix:
         include:
-          - {id: kitchen}
+          - {id: lid}
+          - {id: approach}
+          - {id: late}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
@@ -87,16 +89,15 @@ jobs:
             local offsets=("$@");middle="${offsets[$((${#offsets[@]}/2))]}"
             blender -t 4 -b "$d/stage/staged.blend" --python-exit-code 84 -P tools/e002/master_knot_angle_probe.py -- "$d" "$cut" "$start" "$middle" >"$d/camera_proof.log" 2>&1
           }
-          stage 24 2400 2442 0 12 24 36 41
-          stage 25 2460 2508 0 12 24 36 47
-          stage 26 2570 2620 0 12 24 36 49
-          stage 31 3160 3208 0 12 24 36 47
-          stage 33 3252 3335 0 18 30 48 60 74 82
-          stage 34 3396 3468 0 18 36 54 71
+          case '${{ matrix.id }}' in
+            lid) stage 24 2400 2442 0 12 24 36 41; stage 25 2460 2508 0 12 24 36 47;;
+            approach) stage 26 2570 2620 0 12 24 36 49; stage 31 3160 3208 0 12 24 36 47;;
+            late) stage 33 3252 3335 0 18 30 48 60 74 82; stage 34 3396 3468 0 18 36 54 71;;
+          esac
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: stove-clearance-proof-${{ matrix.id }}
+          name: stove-edge-proof-${{ matrix.id }}
           path: |
             ${{ runner.temp }}/surgical/*.json
             ${{ runner.temp }}/surgical/*.patch
