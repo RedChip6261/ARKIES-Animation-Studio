@@ -192,11 +192,9 @@ export function episode2State(frame48){
    headBeat(L,t,3*window(t,70,72,74,75),5*window(t,82,83,84,85),2*window(t,88,89,91,92));
  }else{
    K=person('krishna',[-115,40],18,'idle',t<135?'worry':'resolve',frame48);
-   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[42,82]],[136.4,[42,82]],[137.3,[60,108]],[139.2,[42,40]],[145,[42,40]],[150,[95,40]]];const lp=curve(t,lpKeys);
+   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[42,82]],[136.4,[42,82]],[137.3,[60,108]],[139.2,[102,86]],[145,[102,86]],[150,[95,40]]];const lp=curve(t,lpKeys);
    const toward=window(t,128,132,137.7,140.0);
    L=person('lakshmi',lp,mix(40,-63,toward),'idle',t<134?'disappointed':t<138?'smile':'worry',frame48);L.lean=8+3*toward;
-   // Natural brief weight transfer to preserve planted-foot reach during the late retreat; no earlier pose change.
-   L.bodyDrop=7*window(t,137.35,137.55,137.8,138.15);
    walkWindow(L,t,[[128,134],[136.4,139.2],[145,150]],lpKeys,at=>mix(40,-63,window(at,128,132,137.7,140.0)));
    // Wait, then a modest side-angle sip after reassurance. Cup centre
    // stays below the lips; the angled rim touches rather than covers the face.
@@ -225,6 +223,11 @@ export function episode2State(frame48){
    // Keep her raised elbow on the outside of Krishna's shoulder while
    // preserving the exact upper-hair contact target and motion timing.
    if(L.contact.Far)L.contact.Far.elbowPole=[.88,-.45,-.75];
+   // The free arm comes down beside her own body while she turns to conceal the tear,
+   // instead of sweeping through Krishna's outer thigh. This is a free-space pose, not a prop attachment.
+   const returnEase=window(t,137.8,137.98,138.25,138.72);
+   const returnPoint=V(-90,315,-8).applyMatrix4(matrix(L));
+   contact(L,'Far',returnPoint.toArray(),[-.4,.05,-.9],[0,-1,0],returnEase,support,"support");
    // One comforting glance, then avert her head while keeping the tear
    // unseen by Krishna. His final gaze leads from portrait down to seal.
    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);
