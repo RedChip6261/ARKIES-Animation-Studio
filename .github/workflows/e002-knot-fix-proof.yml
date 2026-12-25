@@ -1,0 +1,66 @@
+name: E002 focused cut9 knot readability proof
+on:
+  push:
+    branches: ["codezero/e002-character-staging-repair"]
+    paths: [".github/workflows/e002-knot-fix-proof.yml"]
+permissions:
+  contents: write
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      E002_WIDTH: "480"
+      E002_HEIGHT: "854"
+      E002_SAMPLES: "8"
+      E002_DENOISE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil fonts-noto-core libglib2.0-0 libx11-6 libxi6 libxrender1 libgl1 libxxf86vm1 libsm6
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender-4.3.2
+          key: blender-linux-x64-4.3.2-release
+      - name: Blender 4.3.2
+        run: |
+          if [ ! -x "$HOME/blender-4.3.2/blender" ]; then
+            curl --fail --location --retry 8 --retry-all-errors --retry-delay 8 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+            mkdir -p "$HOME/blender-4.3.2"
+            tar -xf /tmp/blender.tar.xz --strip-components=1 -C "$HOME/blender-4.3.2"
+          fi
+          "$HOME/blender-4.3.2/blender" --version
+          echo "$HOME/blender-4.3.2" >> "$GITHUB_PATH"
+      - name: Render four actual clean cut9 frames across hold, turn, settle and release
+        run: |
+          mkdir -p renders/e002/repair-proof
+          for t in 34.2 34.9 35.5 36.0; do
+            E002_PROOF_TIME="$t" bash tools/e002/render_repair_proof.sh "$RUNNER_TEMP/knot-$t" still 9
+            cp "$RUNNER_TEMP/knot-$t/shot_09/still.png" "renders/e002/repair-proof/knot-$t.png"
+          done
+          python3 - <<'PY'
+          from PIL import Image,ImageDraw
+          from pathlib import Path
+          out=Path('renders/e002/repair-proof')
+          im=Image.new('RGB',(4*360,662),'#181818');d=ImageDraw.Draw(im)
+          for k,t in enumerate(('34.2','34.9','35.5','36.0')):
+              p=Image.open(out/f'knot-{t}.png').convert('RGB');assert p.size==(480,854);p.thumbnail((360,640))
+              im.paste(p,(k*360,0));d.text((k*360+8,643),f'{t}s',fill='white')
+          im.save(out/'E002_cut9_focused_proof.jpg',quality=94)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: E002-cut9-focused-proof
+          path: |
+            renders/e002/repair-proof/knot-*.png
+            renders/e002/repair-proof/E002_cut9_focused_proof.jpg
+          retention-days: 14
+      - name: Preserve focused proof only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add renders/e002/repair-proof/knot-*.png renders/e002/repair-proof/E002_cut9_focused_proof.jpg
+          git commit -m "Preserve cut9 knot readability focused proof [skip ci]"
+          git push origin HEAD:codezero/e002-character-staging-repair
