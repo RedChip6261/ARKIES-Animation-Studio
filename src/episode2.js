@@ -72,7 +72,10 @@ export function episode2State(frame48){
    contact(L,'Near',handlePoint,[-1,0,0],[0,-1,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70]);
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
-   contact(K,'Far',[-35,279+3*turn,111+3*turn],[-.35*turn,1,.28*turn],[.8,-.12*turn,.5],w,support);
+   // A small weight shift opens her near forearm away from the knot while
+   // preserving the world-anchored contact points and planted-foot constraint.
+   L.x+=12*turn;L.z+=4*turn;
+   contact(K,'Far',[-35,279+3*turn,111+3*turn],[-.17*turn,1,.12*turn],[.8,-.12*turn,.5],w,support);
    // Resolve her hands against the actual wrist seal mesh, not a floating hand.
    const k=perform(refDriver,frame48,{...K,character:'krishna',thread:true});
    const anchor=threadAnchor(k).applyMatrix4(matrix(K));
@@ -83,8 +86,8 @@ export function episode2State(frame48){
    // A shaped reach, pinch, short draw and release rather than a static
    // overlapping fist. Wrist support remains steady during the pull.
    const draw=window(t,29.1,30.4,31.3,32.4);
-   const knot=anchor.clone().add(V(18+9*draw,12+3*draw,-5-4*draw));
-   contact(L,'Near',knot.toArray(),[-.20,-.88,.35],[-.85,-.4,.1],window(t,26.5,28.9,35.2,37.6),pinch);
+   const knot=anchor.clone().add(V(18+9*draw+11*turn,12+3*draw+9*turn,-5-4*draw-3*turn));
+   contact(L,'Near',knot.toArray(),[-.20+.07*turn,-.88-.07*turn,.35-.13*turn],[-.85-.03*turn,-.4-.13*turn,.1],window(t,26.5,28.9,35.05,36.12),pinch);
    // Krishna begins to inspect the loose end only after her pinch clears;
    // he withdraws when she looks at him, so no crossed hand/finger pile.
    const curious=anchor.clone().add(V(23,10,9));
