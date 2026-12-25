@@ -1,0 +1,29 @@
+{
+  "identity": "lakshmi",
+  "height_m": 1.52,
+  "body_vertices": 13380,
+  "body_faces": 13378,
+  "bones": 49,
+  "bound_vertices": 13380,
+  "license": "CC0 1.0 MakeHuman assets a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "morph_weights": {
+    "asian-female-old": 0.52,
+    "caucasian-female-old": 0.3,
+    "african-female-old": 0.18,
+    "universal-female-old-minmuscle-maxweight": 0.18,
+    "head-round": 0.16,
+    "head-age-incr": 0.42,
+    "head-fat-incr": 0.12
+  },
+  "verified": "skin weights present; animated deformation not yet reviewed",
+  "weight_min": 0.9999999576248229,
+  "weight_max": 1.0000000447034836,
+  "actual_pose_test": {
+    "bone": "l-forearm",
+    "degrees": 18,
+    "affected_vertices_over_1mm": 1947,
+    "max_displacement_m": 0.029622005769228146,
+    "restoration_max_m": 0.0,
+    "limit": "numeric single bone deformation only, not animated shot approval"
+  }
+}

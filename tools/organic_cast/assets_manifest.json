@@ -1,0 +1,153 @@
+{
+  "source": "https://github.com/makehumancommunity/makehuman",
+  "commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "license": "CC0 1.0 assets only",
+  "identities": {
+    "shiva": {
+      "state": "separate anatomical draft, NOT production approved",
+      "package_name": "Shiva_Independent_Draft.zip",
+      "package_sha256": "230dc4d1658faaf6f58f3e7c475c3665095afcac9282d6d74801c89526cffceb",
+      "assets": [
+        {
+          "path": "data/LICENSE.ASSETS.md",
+          "upstream_path": "LICENSE.ASSETS.md",
+          "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+        },
+        {
+          "path": "data/universal-male-young-averagemuscle-averageweight.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target",
+          "sha256": "4ba5396ddabda448ece15650a566fbebfbb10239256ccb201e8f883429e12249"
+        },
+        {
+          "path": "data/caucasian-male-young.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/caucasian-male-young.target",
+          "sha256": "70e228ba7164737dae664454394536fc5935fa48d333c1a97d77e2dc6eacc5f5"
+        },
+        {
+          "path": "data/asian-male-young.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/asian-male-young.target",
+          "sha256": "ed2e8c191cb6b87b4a2d97c80486acb2604fa549316c7aa2a738a5d5a14334dc"
+        },
+        {
+          "path": "data/universal-male-young-maxmuscle-averageweight.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/universal-male-young-maxmuscle-averageweight.target",
+          "sha256": "c171ff9cc95e96273beb3e3b1969a01988c2d4982ebc6fe04bf81cf72ee3b295"
+        },
+        {
+          "path": "data/default_weights.mhw",
+          "upstream_path": "makehuman/data/rigs/default_weights.mhw",
+          "sha256": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625"
+        },
+        {
+          "path": "data/base.obj",
+          "upstream_path": "makehuman/data/3dobjs/base.obj",
+          "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+        },
+        {
+          "path": "data/LICENSE.md",
+          "upstream_path": "LICENSE.md",
+          "sha256": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1"
+        },
+        {
+          "path": "data/default.mhskel",
+          "upstream_path": "makehuman/data/rigs/default.mhskel",
+          "sha256": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24"
+        }
+      ],
+      "receipts": [
+        "rig_qa.json"
+      ]
+    },
+    "tata": {
+      "state": "separate anatomical draft, NOT production approved",
+      "package_name": "Tata_Independent_Draft.zip",
+      "package_sha256": "e6f37718c2bd4d41319075b826eeaa46c5d2c49dae6484ef37edd49b3278dfd5",
+      "assets": [
+        {
+          "path": "LICENSE.ASSETS.md",
+          "upstream_path": "LICENSE.ASSETS.md",
+          "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+        },
+        {
+          "path": "universal-male-old-minmuscle-minweight.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/universal-male-old-minmuscle-minweight.target",
+          "sha256": "2d2f1bc78b1ac1f87adcf4e632a58bfb1237ab1f4b8b5527f2e6907d38b2364d"
+        },
+        {
+          "path": "base.obj",
+          "upstream_path": "makehuman/data/3dobjs/base.obj",
+          "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+        },
+        {
+          "path": "asian-male-old.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/asian-male-old.target",
+          "sha256": "36dc5a3a135ded33885e814806b0e3668ca5bf44bddcebdee48ae75ae68bc3d3"
+        }
+      ],
+      "receipts": [
+        "receipt.json",
+        "rig-check.json"
+      ]
+    },
+    "lakshmi": {
+      "state": "separate anatomical draft, NOT production approved",
+      "package_name": "Lakshmi_Independent_Draft.zip",
+      "package_sha256": "93e92e188794e026590f0fc3daeac3e85bc82b5ab385f03c160c9c0164975777",
+      "assets": [
+        {
+          "path": "assets/caucasian-female-old.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/caucasian-female-old.target",
+          "sha256": "6560982486c4b1a7a0b1d82b0ad3f09770c16b4f87c8f949537dc9cfc941a0b0"
+        },
+        {
+          "path": "assets/universal-female-old-minmuscle-maxweight.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/universal-female-old-minmuscle-maxweight.target",
+          "sha256": "788850da7e8e75f74f37003a91473270d84a6e599b5851ed7a6fecafff8fdbd8"
+        },
+        {
+          "path": "assets/head-fat-incr.target",
+          "upstream_path": "makehuman/data/targets/head/head-fat-incr.target",
+          "sha256": "075d18cdfea9e781ae0152132bfea97ea9b901ffdece8d5e6866cb1744f10056"
+        },
+        {
+          "path": "assets/LICENSE.ASSETS.md",
+          "upstream_path": "LICENSE.ASSETS.md",
+          "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+        },
+        {
+          "path": "assets/head-age-incr.target",
+          "upstream_path": "makehuman/data/targets/head/head-age-incr.target",
+          "sha256": "ff677345bd81e3f439bdf75496bbee620ca3c3f029955a546837afd283abf73a"
+        },
+        {
+          "path": "assets/head-round.target",
+          "upstream_path": "makehuman/data/targets/head/head-round.target",
+          "sha256": "bd96b745b19432ac838f15438aa87e9002f597e59353861721e12e6da0f2c625"
+        },
+        {
+          "path": "assets/african-female-old.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/african-female-old.target",
+          "sha256": "c165e7caf01aaf45511ebc78a441c8c73ead13231af1a8c6666941345f088b61"
+        },
+        {
+          "path": "assets/universal-female-old-averagemuscle-averageweight.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/universal-female-old-averagemuscle-averageweight.target",
+          "sha256": "4ba5396ddabda448ece15650a566fbebfbb10239256ccb201e8f883429e12249"
+        },
+        {
+          "path": "assets/base.obj",
+          "upstream_path": "makehuman/data/3dobjs/base.obj",
+          "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+        },
+        {
+          "path": "assets/asian-female-old.target",
+          "upstream_path": "makehuman/data/targets/macrodetails/asian-female-old.target",
+          "sha256": "1a90cb281df640df55fbce3acd6588f27b28affeb96a7f693f6f038aefc204d8"
+        }
+      ],
+      "receipts": [
+        "qa.json"
+      ]
+    }
+  }
+}
