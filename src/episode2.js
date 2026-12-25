@@ -192,17 +192,21 @@ export function episode2State(frame48){
    headBeat(L,t,3*window(t,70,72,74,75),5*window(t,82,83,84,85),2*window(t,88,89,91,92));
  }else{
    K=person('krishna',[-115,40],18,'idle',t<135?'worry':'resolve',frame48);
-   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[12,96]],[137.2,[12,96]],[139.2,[42,40]],[145,[42,40]],[150,[95,40]]];const lp=curve(t,lpKeys);
+   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[42,82]],[136.4,[42,82]],[137.3,[60,108]],[139.2,[42,40]],[145,[42,40]],[150,[95,40]]];const lp=curve(t,lpKeys);
    const toward=window(t,128,132,137.7,140.0);
-   L=person('lakshmi',lp,mix(40,-83,toward),'idle',t<134?'disappointed':t<138?'smile':'worry',frame48);L.lean=8;
-   walkWindow(L,t,[[128,134],[137.2,139.2],[145,150]],lpKeys,at=>mix(40,-83,window(at,128,132,137.7,140.0)));
+   L=person('lakshmi',lp,mix(40,-63,toward),'idle',t<134?'disappointed':t<138?'smile':'worry',frame48);L.lean=8+3*toward;
+   // Natural brief weight transfer to preserve planted-foot reach during the late retreat; no earlier pose change.
+   L.bodyDrop=7*window(t,137.35,137.55,137.8,138.15);
+   walkWindow(L,t,[[128,134],[136.4,139.2],[145,150]],lpKeys,at=>mix(40,-63,window(at,128,132,137.7,140.0)));
    // Wait, then a modest side-angle sip after reassurance. Cup centre
    // stays below the lips; the angled rim touches rather than covers the face.
    const sip=window(t,140.4,142,142.9,144.5);
    K.headPitch=8*sip;
    const mouthPose=perform(refDriver,frame48,{...K,character:'krishna'});
    const lip=V(0,3.5,27).applyQuaternion(mouthPose.headQ).add(mouthPose.head).applyMatrix4(matrix(K));
-   cup=interp([-43,319,151],lip.add(V(10,-26,16)).toArray(),sip);
+   const reassuranceHold=window(t,132.3,133.65,137.6,139.0);
+   const heldCup=interp([-43,319,151],[-75,305,130],reassuranceHold);
+   cup=interp(heldCup,lip.add(V(10,-26,16)).toArray(),sip);
    cupTilt=-15*sip;
    owner='krishna';handCup(K,'Near',cup,-1,1,cupTilt);
    // Remain on the raised wrist across the final cut; allow only a small
@@ -214,8 +218,10 @@ export function episode2State(frame48){
    contact(L,'Near',[160,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support,"lid","lid");
    pot=.9*window(t,100,112,130,134);
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
-   const h=ref.head.clone().add(V(36,54,8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
-   contact(L,'Far',h.toArray(),[-.64,-.76,-.1],[-.84,.42,-.10],window(t,133.0,134.65,136.5,137.65),support,"touch","hair");
+   const h=ref.head.clone().add(V(52,42,-8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
+   const riseArc=window(t,133.0,133.65,134.18,134.65);h.add(V(104*riseArc,28*riseArc,68*riseArc));
+   const withdrawal=G(t,136.5,137.18);h.add(V(62*withdrawal,-34*withdrawal,25*withdrawal));
+   contact(L,'Far',h.toArray(),[-.8,-.45,.3],[-.47,.84,0],window(t,133.0,134.65,137.05,137.8),support,"touch","hair");
    // Keep her raised elbow on the outside of Krishna's shoulder while
    // preserving the exact upper-hair contact target and motion timing.
    if(L.contact.Far)L.contact.Far.elbowPole=[.88,-.45,-.75];

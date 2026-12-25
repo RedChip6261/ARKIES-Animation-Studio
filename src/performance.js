@@ -386,6 +386,7 @@ function editPose(k,o){
       const aim=V(...hit.point).sub(V(-7*s,-17,0).applyQuaternion(q));
       const wanted=a.W.clone().lerp(aim,amount);
       const pole=V(s*.43,-.82,1);if(hit.elbowPole)pole.lerp(V(...hit.elbowPole),sm(0,1,amount));
+      if(o.e2Hands&&hit.prop==='hair'){const wristQ=a.handQ.clone().slerp(q,amount),dir=V(0,-1,0).applyQuaternion(wristQ);const optimal=wanted.clone().addScaledVector(dir,-88).sub(a.S).normalize();pole.lerp(optimal,sm(.04,.22,amount)*(1-sm(.80,.98,amount)));}
       const arm=armPose(k,j,a.S,wanted,pole,a.grip,a.drive);
       const oldQ=a.handQ.clone();
       Object.assign(a,arm);a.handQ=oldQ.slerp(q,amount);
