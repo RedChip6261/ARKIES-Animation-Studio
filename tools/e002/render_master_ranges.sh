@@ -5,6 +5,12 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)";cd "$ROOT"
 OUT="${1:?output root}"; IDS="${2:-BCD}"; GROUP="${3:-0}"; GROUPS_N="${4:-12}"
 export E002_WIDTH="${E002_WIDTH:-360}" E002_HEIGHT="${E002_HEIGHT:-640}" E002_SAMPLES="${E002_SAMPLES:-8}" E002_DENOISE="${E002_DENOISE:-1}" ARKIES_LAKSHMI_BLEND="$ROOT/tools/e002/assets/lakshmi/Lakshmi_draft.blend" E002_QA_CLOTH=1
 mkdir -p "$OUT"
+# Distinguish exact comparison camera from authored production camera in the render key and receipt.
+if test -n "${MASTER_BASELINE_ROOT:-}";then
+ export E002_CAMERA_REFERENCE=baseline
+else
+ export E002_CAMERA_REFERENCE=authored
+fi
 node tools/e002/build_direction.mjs
 node tools/e002/test_staging.mjs
 node tools/e002/test_churn_layout.mjs
@@ -58,7 +64,7 @@ PYQA
 import hashlib,json,os,pathlib,sys
 d=pathlib.Path(sys.argv[1]);a,b,n=map(int,sys.argv[2:]);p=d/'shot.mp4';v=json.loads((d/'probe.json').read_text())['streams'][0]
 assert (v['width'],v['height'],v['avg_frame_rate'],int(v['nb_frames']))==(int(os.environ['E002_WIDTH']),int(os.environ['E002_HEIGHT']),'24/1',n)
-r={'render_key':os.environ['KEY'],'start':a,'end':b,'frames':n,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'camera_sha256':hashlib.sha256((d/'cache/camera.json').read_bytes()).hexdigest(),'source_commit':os.environ.get('GITHUB_SHA','local-proof')}
+r={'render_key':os.environ['KEY'],'start':a,'end':b,'frames':n,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'camera_sha256':hashlib.sha256((d/'cache/camera.json').read_bytes()).hexdigest(),'camera_reference':os.environ['E002_CAMERA_REFERENCE'],'source_commit':os.environ.get('GITHUB_SHA','local-proof')}
 (d/'receipt.json').write_text(json.dumps(r,indent=2)+'\n')
 PY
  cp "$D/render/frame_0001.png" "$D/first.png";cp "$(find "$D/render" -name 'frame_*.png'|sort|sed -n "$(( (count+1)/2 ))p")" "$D/mid.png";cp "$(find "$D/render" -name 'frame_*.png'|sort|tail -1)" "$D/last.png"

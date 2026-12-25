@@ -62,7 +62,7 @@ for folder in ('src','studio','tools/blender','tools/e002','vendor'):
 for f in (r/'projects/E002_staging_review.json',v/'verified_timing.json',v/'E002_measured.te.srt',v/'master_telugu.te.ass',pathlib.Path(os.environ['ARKIES_LAKSHMI_BLEND'])):
     h.update(f.name.encode()+b'\0');h.update(bytes.fromhex(sha(f)))
 for k,v in sorted(os.environ.items()):
-    if k in ('E002_WIDTH','E002_HEIGHT','E002_SAMPLES','E002_DENOISE','E002_ENGINE','E002_RENDER_ENGINE') or k.startswith('E002_CYCLES_'):
+    if k in ('E002_WIDTH','E002_HEIGHT','E002_SAMPLES','E002_DENOISE','E002_ENGINE','E002_RENDER_ENGINE','E002_CAMERA_REFERENCE') or k.startswith('E002_CYCLES_'):
         h.update(f'{k}={v}\n'.encode())
 key=h.hexdigest()
 (o/'render-key.txt').write_text(key+'\n')
