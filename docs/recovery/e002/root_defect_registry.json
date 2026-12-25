@@ -1,0 +1,356 @@
+{
+  "source_sha": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+  "scope": "Independent root review, 35 cuts; first/mid/last 105 sampled frames; additional full-motion metrics pending. No defects marked resolved.",
+  "defects": [
+    {
+      "cut": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 2.25,
+      "severity": "MED",
+      "observed_defect": "Entry leg appears stiff; courtyard shallow and sparse, weak settling into step",
+      "responsible_modules_hypothesis": "src/episode2.js; lived_in_sets.py",
+      "proposed_correction": "Foot plant and pelvis settle; grounded lived-in establishing",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 2,
+      "start_seconds": 2.25,
+      "end_seconds": 6.958,
+      "severity": "HIGH",
+      "observed_defect": "Grandmother reads stylized doll; cap-like hair, neck/shoulder and smile shape; limited expression",
+      "responsible_modules_hypothesis": "independent_lakshmi.py; master_telugu_performance",
+      "proposed_correction": "Elder anatomy and layered hair, expressive eyelids/lips",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 3,
+      "start_seconds": 6.958,
+      "end_seconds": 11.625,
+      "severity": "MED",
+      "observed_defect": "Krishna stare/limited jaw and cheek movement while disappointed",
+      "responsible_modules_hypothesis": "src/performance.js; facial performance",
+      "proposed_correction": "Preserve face ID; synchronized gaze and coarticulated visemes",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 4,
+      "start_seconds": 11.625,
+      "end_seconds": 17.208,
+      "severity": "MED",
+      "observed_defect": "Static seated posture, feet do not convincingly bear load; rigid table pose",
+      "responsible_modules_hypothesis": "src/episode2.js",
+      "proposed_correction": "Balanced hip/foot constraints; breathing and listening",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 5,
+      "start_seconds": 17.208,
+      "end_seconds": 19.583,
+      "severity": "HIGH",
+      "observed_defect": "Pitcher hand bends sharply; fingers seem fused/penetrating handle; stream narrow and grip unclear",
+      "responsible_modules_hypothesis": "rig/hand profile; render_set.py",
+      "proposed_correction": "Grip anim against actual handle surface; pour aperture-to-cup trajectory",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 6,
+      "start_seconds": 19.583,
+      "end_seconds": 24.417,
+      "severity": "MED",
+      "observed_defect": "Ammamma leans close with stiff spine/head; eye contact weak",
+      "responsible_modules_hypothesis": "src/episode2.js; independent_lakshmi.py",
+      "proposed_correction": "Anticipation, staggered gaze, spine and shoulder balance",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 7,
+      "start_seconds": 24.417,
+      "end_seconds": 28.333,
+      "severity": "HIGH",
+      "observed_defect": "Approach of both hands crowds left wrist; narrow gesture clearance; saree rigid",
+      "responsible_modules_hypothesis": "rig/hand profile; master_clothing",
+      "proposed_correction": "Independent thumb/pinch contact, corrective cloth deform",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 8,
+      "start_seconds": 28.333,
+      "end_seconds": 34.0,
+      "severity": "HIGH",
+      "observed_defect": "Tight wrist frame shows hand overlap; fingers not clearly jointed; hand under forearm partly hidden",
+      "responsible_modules_hypothesis": "hand rig; src/episode2.js",
+      "proposed_correction": "Two-hand contact/pinch and support, multiple-angle geometry QA",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 9,
+      "start_seconds": 34.0,
+      "end_seconds": 36.25,
+      "severity": "HIGH",
+      "observed_defect": "Tightening readable relative to earlier build but finger placement/jewelry clearance stylized; knot action not physically tied",
+      "responsible_modules_hypothesis": "hand rig; render_set.py",
+      "proposed_correction": "Articulated knot tension and release, avoid interpenetration",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 10,
+      "start_seconds": 36.25,
+      "end_seconds": 42.375,
+      "severity": "HIGH",
+      "observed_defect": "Warning face expression static; repeated gaze and mouth; hair cap look",
+      "responsible_modules_hypothesis": "independent_lakshmi.py; Telugu",
+      "proposed_correction": "Concern/affection line-specific visemes, expressions",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 11,
+      "start_seconds": 42.375,
+      "end_seconds": 45.625,
+      "severity": "MED",
+      "observed_defect": "Krishna looks away from speaker; gesture closes abruptly",
+      "responsible_modules_hypothesis": "src/performance.js; rig",
+      "proposed_correction": "Listening reaction, hand easing, coordinated eye-line",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 12,
+      "start_seconds": 45.625,
+      "end_seconds": 50.0,
+      "severity": "MED",
+      "observed_defect": "Stand/turn from step still mechanically posed; furniture/feet proximity",
+      "responsible_modules_hypothesis": "src/episode2.js",
+      "proposed_correction": "Foot planting and pelvis shift with full body follow-through",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 13,
+      "start_seconds": 50.0,
+      "end_seconds": 52.083,
+      "severity": "MED",
+      "observed_defect": "Portrait pan but stylized illustration; static lamp, very clean wood niche",
+      "responsible_modules_hypothesis": "lived_in_sets.py; build_direction.mjs",
+      "proposed_correction": "Motivated push/pan, lamp response and lived-in niche",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 14,
+      "start_seconds": 52.083,
+      "end_seconds": 59.5,
+      "severity": "MED",
+      "observed_defect": "Portrait behind Krishna repeatedly aligns with head and distracts; head-turn gaze not sustained",
+      "responsible_modules_hypothesis": "build_direction.mjs; performance",
+      "proposed_correction": "Eyeline and camera parallax away from background overlap",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 15,
+      "start_seconds": 59.5,
+      "end_seconds": 64.625,
+      "severity": "MED",
+      "observed_defect": "Torso-only crop held while dialogue; thread comparison not communicated strongly",
+      "responsible_modules_hypothesis": "build_direction.mjs",
+      "proposed_correction": "Show eye-to-wrist comparison and cut with intent",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 16,
+      "start_seconds": 64.625,
+      "end_seconds": 66.875,
+      "severity": "HIGH",
+      "observed_defect": "Sari edge and arm near his hand; contact overlap and open palm distorted",
+      "responsible_modules_hypothesis": "hand rig; master_clothing",
+      "proposed_correction": "Constrained hand contact, garment collision proof",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 17,
+      "start_seconds": 66.875,
+      "end_seconds": 70.917,
+      "severity": "MED",
+      "observed_defect": "Krishna lip shape and gaze repetitive; portrait overlap",
+      "responsible_modules_hypothesis": "performance; cinematic direction",
+      "proposed_correction": "Dialogue-specific reaction with less repetitive shot",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 18,
+      "start_seconds": 70.917,
+      "end_seconds": 77.0,
+      "severity": "HIGH",
+      "observed_defect": "Grandmother pallu flares/clips near moving arm (~82.4s); mouth/gaze rigid",
+      "responsible_modules_hypothesis": "master_clothing; facial performance",
+      "proposed_correction": "Continuous pallu weighted/collision aware; viseme/gaze",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 19,
+      "start_seconds": 77.0,
+      "end_seconds": 82.583,
+      "severity": "HIGH",
+      "observed_defect": "Portrait straightening visible but raised fingers/cloth appear near frame and rigid",
+      "responsible_modules_hypothesis": "rig/hand profile; master_clothing",
+      "proposed_correction": "Articulated palm frame contact, connected shoulder/cloth",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 20,
+      "start_seconds": 82.583,
+      "end_seconds": 84.708,
+      "severity": "HIGH",
+      "observed_defect": "Cup transfer fingers crowd/overlap vessel at middle; attachment handover needs surface proof",
+      "responsible_modules_hypothesis": "render_set.py; hand rig",
+      "proposed_correction": "Grip and handoff constraints with actual cup geometry",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 21,
+      "start_seconds": 84.708,
+      "end_seconds": 90.708,
+      "severity": "MED",
+      "observed_defect": "Grandmother eyes and mouth lack emotional nuance; pallu border discontinuity risk",
+      "responsible_modules_hypothesis": "anatomy; cloth; Telugu",
+      "proposed_correction": "Warm reassurance expression and continuous border",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 22,
+      "start_seconds": 90.708,
+      "end_seconds": 94.792,
+      "severity": "MED",
+      "observed_defect": "Krishna repeated framing with father's portrait close behind head; stiff jaw",
+      "responsible_modules_hypothesis": "camera; facial performance",
+      "proposed_correction": "Motivated reaction with coherent background and lip articulation",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 23,
+      "start_seconds": 94.792,
+      "end_seconds": 100.0,
+      "severity": "MED",
+      "observed_defect": "Wide two-shot static; feet and posture rigid; transition to kitchen not clear",
+      "responsible_modules_hypothesis": "src/episode2.js; lived_in_sets.py",
+      "proposed_correction": "Organic shift and doorway geography",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 24,
+      "start_seconds": 100.0,
+      "end_seconds": 101.75,
+      "severity": "HIGH",
+      "observed_defect": "Lid touch hand appears to float; weak pot lid tremble; table/arm near fabric",
+      "responsible_modules_hypothesis": "render_set.py; hand rig",
+      "proposed_correction": "Lid constrained contact, animated lid and steam; collision",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 25,
+      "start_seconds": 101.75,
+      "end_seconds": 107.083,
+      "severity": "MED",
+      "observed_defect": "Krishna close-up repeated with portrait still behind face and open mouth stylized",
+      "responsible_modules_hypothesis": "camera; facial performance",
+      "proposed_correction": "Use expressive listen/gaze, reframe portrait away",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 26,
+      "start_seconds": 107.083,
+      "end_seconds": 111.333,
+      "severity": "MED",
+      "observed_defect": "Kitchen wide depth improved but cooking move is stiff/static; foot stance",
+      "responsible_modules_hypothesis": "src/episode2.js; sets",
+      "proposed_correction": "Natural cooking task and weight transfer",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 27,
+      "start_seconds": 111.333,
+      "end_seconds": 113.167,
+      "severity": "HIGH",
+      "observed_defect": "Wrist inspecting near cup; fingers/thumb near vessel overlap; torso-only closeup",
+      "responsible_modules_hypothesis": "hand rig; direction",
+      "proposed_correction": "Anatomical grip + eye-to-hand motivated shot",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 28,
+      "start_seconds": 113.167,
+      "end_seconds": 117.583,
+      "severity": "MED",
+      "observed_defect": "Repeated close-up with portrait overlap; mouth shape limited",
+      "responsible_modules_hypothesis": "facial performance; direction",
+      "proposed_correction": "Line-specific expression/eyeline",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 29,
+      "start_seconds": 117.583,
+      "end_seconds": 121.958,
+      "severity": "HIGH",
+      "observed_defect": "Ammamma expression and eye direction look mannequin-like; pot dominates foreground",
+      "responsible_modules_hypothesis": "anatomy; Telugu; camera",
+      "proposed_correction": "Guarded expression, gaze to pot then response; depth",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 30,
+      "start_seconds": 121.958,
+      "end_seconds": 129.167,
+      "severity": "MED",
+      "observed_defect": "Krishna hands hold and look down mechanically; insufficient reaction to narration",
+      "responsible_modules_hypothesis": "src/performance.js; hand rig",
+      "proposed_correction": "Breath, gaze anticipation, grip relaxation",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 31,
+      "start_seconds": 129.167,
+      "end_seconds": 133.667,
+      "severity": "HIGH",
+      "observed_defect": "Grip hand partially intersects cup; black wrist wrap/fingertips close",
+      "responsible_modules_hypothesis": "hand rig; render_set.py",
+      "proposed_correction": "Actual cup surface constraints + multi-angle validation",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 32,
+      "start_seconds": 133.667,
+      "end_seconds": 135.5,
+      "severity": "HIGH",
+      "observed_defect": "Comfort hair touch appears near hair but fingers cannot be clearly resolved; wrist/shoulder pose rigid",
+      "responsible_modules_hypothesis": "hand rig; body IK; direction",
+      "proposed_correction": "Contact on scalp/hair without penetration and neck/arm compensation",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 33,
+      "start_seconds": 135.5,
+      "end_seconds": 140.208,
+      "severity": "HIGH",
+      "observed_defect": "Elder facial emotion and tear not strongly legible; sari shoulder/pallu deforms",
+      "responsible_modules_hypothesis": "anatomy; master_clothing",
+      "proposed_correction": "Subtle warm smile/worry/tear with natural eyelids, continuous drape",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 34,
+      "start_seconds": 140.208,
+      "end_seconds": 145.083,
+      "severity": "HIGH",
+      "observed_defect": "Sip cup obscures mouth and fingers; motion stiff; garment folds remain static",
+      "responsible_modules_hypothesis": "hand rig; render_set.py; cloth",
+      "proposed_correction": "Biomechanical cup tilt, surface grip, side visible facial reaction",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    },
+    {
+      "cut": 35,
+      "start_seconds": 145.083,
+      "end_seconds": 150.0,
+      "severity": "MED",
+      "observed_defect": "Warm thread glow improved but fingers are sausage-like and wrist wrap geometry simplified",
+      "responsible_modules_hypothesis": "hand rig; cinematic_look.py",
+      "proposed_correction": "Organic digit/knuckle mesh, localized thread effect and believable hand pose",
+      "validation_status": "OPEN — observed baseline sampled frames; source attribution to be confirmed; require actual before/after image and motion"
+    }
+  ]
+}
