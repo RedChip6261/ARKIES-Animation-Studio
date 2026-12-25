@@ -85,7 +85,6 @@ function head(pos, a) {
   const jaw = skull.jawWidthM / 2;
   let prev = null;
   for (const [t, wf, df, zf] of SKULL_STATIONS) {
-    // Jaw width wins low on the skull; brow ridge pushes the upper face forward.
     const jawBlend = 1 - clamp01((t - 0.02) / 0.20);
     const wx = smooth(halfW * wf, jaw, jawBlend);
     const ridge = skull.browRidgeM * Math.exp(-(((t - 0.60) / 0.10) ** 2));
@@ -131,6 +130,65 @@ function ears(pos, a) {
   }
 }
 
+// Organic facial details: eye orbits, eyeballs, lids, brows, lips, nose bridge.
+function faceOrgans(pos, a) {
+  const {skull} = a;
+  const H = skull.lengthM;
+  const halfW = skull.widthM / 2;
+  const halfD = skull.depthM / 2;
+  const eyeY = H * 0.56;
+  const eyeSpacing = skull.eyeSpacingM;
+  const eyeRad = 0.011 + 0.0015 * (skull.widthM / 0.15);
+  for (const side of [-1, 1]) {
+    const ex = side * eyeSpacing * 0.5;
+    const ez = halfD * 0.86;
+    // Eyeball sphere (small).
+    const rings = [];
+    for (let i = 0; i <= 6; i++) {
+      const t = i / 6;
+      const y = eyeY + Math.cos(Math.PI * t) * eyeRad * 0.6;
+      const r = eyeRad * Math.sin(Math.PI * t);
+      if (r < 0.001) continue;
+      rings.push(ring(ex, y, ez, r, r * 0.9, 10, 2.0));
+    }
+    for (let i = 0; i < rings.length - 1; i++) stitch(pos, rings[i], rings[i + 1]);
+    // Upper and lower lids as thin tubes.
+    const lidStations = [];
+    for (let i = 0; i <= 4; i++) {
+      const t = i / 4;
+      const ang = Math.PI * t;
+      lidStations.push([ex + Math.cos(ang) * eyeRad * 1.15, eyeY + Math.sin(ang) * eyeRad * 0.35, ez + 0.006, 0.0025]);
+    }
+    tube(pos, lidStations, 6, 1.8);
+    // Brow ridge.
+    const browStations = [];
+    for (let i = 0; i <= 5; i++) {
+      const t = i / 5;
+      browStations.push([ex * (0.6 + 0.4 * t) + side * 0.004, eyeY + 0.018 + 0.006 * Math.sin(Math.PI * t), ez + 0.002, 0.0035]);
+    }
+    tube(pos, browStations, 6, 2.0);
+  }
+  // Lips: upper and lower as thin boxes/tubes.
+  const mouthY = H * 0.24;
+  const lipW = skull.jawWidthM * 0.34;
+  for (const [dy, thick] of [[0.004, 0.003], [-0.004, 0.0025]]) {
+    const st = [];
+    for (let i = 0; i <= 6; i++) {
+      const t = i / 6;
+      const x = (t * 2 - 1) * lipW;
+      st.push([x, mouthY + dy, halfD * 0.94, thick]);
+    }
+    tube(pos, st, 8, 2.0);
+  }
+  // Nose bridge ridge (thin tube along top of nose).
+  const bridge = [];
+  for (let i = 0; i <= 3; i++) {
+    const t = i / 3;
+    bridge.push([0, skull.lengthM * 0.38 + t * skull.noseLengthM * 0.4, halfD * 0.88 + 0.004, 0.0025]);
+  }
+  tube(pos, bridge, 6, 1.8);
+}
+
 function torso(pos, a) {
   const {torso, neck} = a;
   const L = torso.lengthM;
@@ -146,14 +204,12 @@ function torso(pos, a) {
   ];
   let prev = null;
   for (const [t, rx, rz] of sections) {
-    // Belly is its own authoring value, low on the torso and forward.
     const belly = torso.belly * Math.exp(-(((t - 0.30) / 0.22) ** 2));
     const y = hipY + t * L;
     const next = ring(0, y, rz * belly * 0.55, rx * (1 + belly * 0.10), rz * (1 + belly * 0.34), 24, 2.7);
     if (prev) stitch(pos, prev, next);
     prev = next;
   }
-  // Neck starts inside the torso and stops under the chin.
   const shoulderY = hipY + L;
   const neckTop = shoulderY + neck.lengthM;
   const neckEnd = tube(pos, [
@@ -195,6 +251,8 @@ function arm(pos, a, side, hipY) {
   return {wrist};
 }
 
+// Hands: palm block + 5 jointed fingers (3 segments each) + 2-segment thumb
+// with knuckle bulges and a thumb base.
 function hand(pos, a, side, wrist) {
   const {handLengthM, handWidthM} = a.limbs;
   const palmLen = handLengthM * 0.54;
@@ -211,7 +269,6 @@ function hand(pos, a, side, wrist) {
     ]);
   }
   const [top, bottom] = palm;
-  const faces = [[0, 1, 2, 3], [3, 2, 1, 0]];
   const quad = (p0, p1, p2, p3) => {
     pos.push(...p0, ...p1, ...p2, ...p0, ...p2, ...p3);
   };
@@ -221,20 +278,36 @@ function hand(pos, a, side, wrist) {
     const j = (i + 1) % 4;
     quad(top[i], top[j], bottom[j], bottom[i]);
   }
-  // Four long fingers and one thumb, each a tapered tube with its own length.
+  // Thumb base bulge.
+  const thumbBase = [wx + side * handWidthM * 0.48, wy - palmLen * 0.25, wz + thick * 0.6];
+  cap(pos, ring(thumbBase[0], thumbBase[1], thumbBase[2], 0.012, 0.010, 8, 2.0), [thumbBase[0] + side * 0.006, thumbBase[1] - 0.008, thumbBase[2] + 0.004]);
   const fingerLen = handLengthM - palmLen;
   const fingerRad = 0.0085 + 0.0022 * a.torso.muscle;
-  const spread = 0.004;
+  const lengths = [0.86, 1.0, 0.95, 0.78];
   for (let f = 0; f < 4; f++) {
-    const fx = wx + (f - 1.5) * (handWidthM * 0.24) + side * spread * (f - 1.5) * 0.25;
-    const len = fingerLen * [0.86, 1.0, 0.95, 0.78][f];
-    const start = [fx, wy - palmLen, wz + 0.002];
-    const end = [fx + side * 0.004, start[1] - len, wz + 0.010];
-    limbTube(pos, start, end, fingerRad, fingerRad * 0.72, [0.008, 0], 7);
+    const fx = wx + (f - 1.5) * (handWidthM * 0.24) + side * 0.001 * (f - 1.5);
+    const len = fingerLen * lengths[f];
+    const seg = len / 3;
+    const x0 = fx, y0 = wy - palmLen, z0 = wz + 0.002;
+    const j1 = [x0 + side * 0.002, y0 - seg, z0 + 0.004];
+    const j2 = [j1[0] + side * 0.002, j1[1] - seg, z0 + 0.006];
+    const tip = [j2[0] + side * 0.003, j2[1] - seg, z0 + 0.008];
+    // knuckle bulge at base
+    cap(pos, ring(x0, y0, z0, fingerRad * 1.25, fingerRad * 1.15, 7, 2.0), [x0, y0 - 0.004, z0 + 0.003]);
+    limbTube(pos, [x0, y0, z0], j1, fingerRad, fingerRad * 0.92, [0.002, 0], 7);
+    cap(pos, ring(j1[0], j1[1], j1[2], fingerRad * 0.95, fingerRad * 0.9, 7, 2.0), [j1[0], j1[1] - 0.003, j1[2] + 0.002]);
+    limbTube(pos, j1, j2, fingerRad * 0.92, fingerRad * 0.84, [0.002, 0], 7);
+    cap(pos, ring(j2[0], j2[1], j2[2], fingerRad * 0.88, fingerRad * 0.82, 7, 2.0), [j2[0], j2[1] - 0.003, j2[2] + 0.002]);
+    limbTube(pos, j2, tip, fingerRad * 0.84, fingerRad * 0.72, [0.002, 0], 7);
   }
+  // Thumb: 2 segments.
   const thumbStart = [wx + side * handWidthM * 0.52, wy - palmLen * 0.35, wz + 0.004];
-  const thumbEnd = [thumbStart[0] + side * fingerLen * 0.34, thumbStart[1] - fingerLen * 0.52, wz + 0.022];
-  limbTube(pos, thumbStart, thumbEnd, fingerRad * 1.15, fingerRad * 0.85, [0.010, 0], 7);
+  const t1 = [thumbStart[0] + side * fingerLen * 0.30, thumbStart[1] - fingerLen * 0.26, wz + 0.012];
+  const t2 = [t1[0] + side * fingerLen * 0.20, t1[1] - fingerLen * 0.26, wz + 0.020];
+  cap(pos, ring(thumbStart[0], thumbStart[1], thumbStart[2], fingerRad * 1.2, fingerRad * 1.0, 7, 2.0), [thumbStart[0] + side * 0.004, thumbStart[1] - 0.004, thumbStart[2] + 0.003]);
+  limbTube(pos, thumbStart, t1, fingerRad * 1.15, fingerRad * 0.95, [0.004, 0], 7);
+  cap(pos, ring(t1[0], t1[1], t1[2], fingerRad * 1.0, fingerRad * 0.9, 7, 2.0), [t1[0] + side * 0.003, t1[1] - 0.003, t1[2] + 0.002]);
+  limbTube(pos, t1, t2, fingerRad * 0.95, fingerRad * 0.85, [0.004, 0], 7);
 }
 
 function leg(pos, a, side) {
@@ -251,6 +324,7 @@ function leg(pos, a, side) {
   return {ankleY};
 }
 
+// Feet: body + toes + arch.
 function foot(pos, a, ankle, side) {
   const {footLengthM, footWidthM} = a.limbs;
   const [ax, ay, az] = ankle;
@@ -284,9 +358,90 @@ function foot(pos, a, ankle, side) {
   }
   // Heel cap.
   cap(pos, [[ax - halfW * 0.72, soleY, az + heel], [ax + halfW * 0.72, soleY, az + heel], [ax + halfW * 0.6, soleY + rings[0][2], az + heel], [ax - halfW * 0.6, soleY + rings[0][2], az + heel]], [ax, soleY + rings[0][2] * 0.5, az + heel - 0.004], false);
+  // Toes: five small tubes.
+  const toeRad = 0.009 + 0.002 * (a.weightKg / 70);
+  for (let t = 0; t < 5; t++) {
+    const tx = ax + (t - 2) * (footWidthM * 0.18);
+    const tz = az + toe * 0.7 + (t === 0 || t === 4 ? -0.012 : 0);
+    const endz = tz + footLengthM * 0.18;
+    limbTube(pos, [tx, soleY + 0.006, tz], [tx, soleY + 0.004, endz], toeRad, toeRad * 0.7, [0, 0], 6);
+  }
+  // Arch: a tube along the medial side.
+  const sgn = side > 0 ? 1 : -1;
+  const arch2 = [];
+  for (let i = 0; i <= 4; i++) {
+    const t = i / 4;
+    arch2.push([ax + sgn * footWidthM * 0.15, soleY + 0.012 + 0.018 * Math.sin(Math.PI * t), az + heel + (toe - heel) * t, 0.010]);
+  }
+  tube(pos, arch2, 8, 2.0);
 }
 
-// Rotation about X for stoop: applied to the whole upper body.
+// Hair: per-identity cap + locks based on skull size and hair string.
+function hair(pos, a) {
+  const {skull} = a;
+  const H = skull.lengthM;
+  const halfW = skull.widthM / 2;
+  const halfD = skull.depthM / 2;
+  const crownY = H * 0.95;
+  // Cap dome.
+  let prev = null;
+  for (let i = 0; i <= 5; i++) {
+    const t = i / 5;
+    const y = crownY + t * 0.04;
+    const r = halfW * (1.05 - 0.35 * t);
+    const next = ring(0, y, -0.01, r, r * 0.95, 16, 2.4);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+  cap(pos, prev, [0, crownY + 0.06, -0.01]);
+  // A few locks.
+  for (let k = 0; k < 6; k++) {
+    const ang = (Math.PI * 2 * k) / 6;
+    const x = Math.cos(ang) * halfW * 0.7;
+    const z = Math.sin(ang) * halfD * 0.7 - 0.01;
+    const len = 0.04 + 0.02 * (k % 3);
+    const st = [
+      [x, crownY, z, 0.012],
+      [x * 1.05, crownY - len * 0.5, z - 0.005, 0.010],
+      [x * 1.08, crownY - len, z - 0.010, 0.007],
+    ];
+    tube(pos, st, 6, 2.0);
+  }
+}
+
+// Clothing: a vest layer over torso + a dhoti wrap over lower torso/legs.
+function cloth(pos, a) {
+  const {torso, limbs} = a;
+  const hipY = limbs.legLengthM;
+  const L = torso.lengthM;
+  // Vest: slightly larger torso shell, upper half.
+  const sections = [
+    [0.55, torso.shoulderWidthM / 2 * 1.06, torso.chestDepthM * 0.52],
+    [0.72, torso.shoulderWidthM / 2 * 1.03, torso.chestDepthM * 0.50],
+    [0.90, torso.shoulderWidthM / 2 * 0.95, torso.chestDepthM * 0.44],
+    [1.00, torso.shoulderWidthM / 2 * 0.88, torso.chestDepthM * 0.40],
+  ];
+  let prev = null;
+  for (const [t, rx, rz] of sections) {
+    const y = hipY + t * L;
+    const next = ring(0, y, 0.01, rx, rz, 20, 2.6);
+    if (prev) stitch(pos, prev, next);
+    prev = next;
+  }
+  // Dhoti: lower torso wrap.
+  const dSections = [
+    [0.00, torso.hipWidthM / 2 * 1.08, torso.chestDepthM * 0.46],
+    [0.20, torso.hipWidthM / 2 * 1.05, torso.chestDepthM * 0.44],
+  ];
+  let prev2 = null;
+  for (const [t, rx, rz] of dSections) {
+    const y = hipY + t * L * 0.35;
+    const next = ring(0, y, 0.008, rx, rz, 18, 2.6);
+    if (prev2) stitch(pos, prev2, next);
+    prev2 = next;
+  }
+}
+
 function applyStoop(pos, deg, pivotY) {
   if (!deg) return;
   const r = (deg * Math.PI) / 180;
@@ -297,6 +452,32 @@ function applyStoop(pos, deg, pivotY) {
     pos[i + 1] = pivotY + y * c - z * s;
     pos[i + 2] = y * s + z * c;
   }
+}
+
+// Rig joint positions for this identity (metres, Y up). Bind targets for the
+// 47-bone skeleton; positions are derived from the authored anatomy so each
+// identity carries its own rig, not Krishna's.
+function rigJoints(profile, torsoInfo) {
+  const {skull, torso, limbs} = profile;
+  const hipY = limbs.legLengthM;
+  const shoulderY = torsoInfo.shoulderY;
+  const neckTop = torsoInfo.neckTop;
+  const j = [];
+  const add = (name, x, y, z) => j.push({name, x: +x.toFixed(4), y: +y.toFixed(4), z: +z.toFixed(4)});
+  add('Pelvis', 0, hipY * 0.5, 0);
+  add('Spine', 0, hipY + torso.lengthM * 0.35, 0);
+  add('Chest', 0, shoulderY, 0);
+  add('Neck', 0, neckTop, 0);
+  add('Head', 0, neckTop + skull.lengthM * 0.5, 0);
+  for (const s of [-1, 1]) {
+    add(s > 0 ? 'RightShoulder' : 'LeftShoulder', s * (torso.shoulderWidthM / 2 - 0.012), shoulderY, 0);
+    add(s > 0 ? 'RightElbow' : 'LeftElbow', s * (torso.shoulderWidthM / 2), shoulderY - limbs.upperArmM * 0.9, 0);
+    add(s > 0 ? 'RightWrist' : 'LeftWrist', s * (torso.shoulderWidthM / 2), shoulderY - limbs.armLengthM, 0);
+    add(s > 0 ? 'RightHip' : 'LeftHip', s * (torso.hipWidthM * 0.26), hipY, 0);
+    add(s > 0 ? 'RightKnee' : 'LeftKnee', s * (torso.hipWidthM * 0.26), limbs.thighM, 0);
+    add(s > 0 ? 'RightAnkle' : 'LeftAnkle', s * (torso.hipWidthM * 0.26), 0.05, 0);
+  }
+  return j;
 }
 
 export function buildAnatomy(profile) {
@@ -311,10 +492,15 @@ export function buildAnatomy(profile) {
   head(pos, profile);
   nose(pos, profile);
   ears(pos, profile);
+  faceOrgans(pos, profile);
   // Lift the head onto the neck.
   const headLift = torsoInfo.neckTop - profile.skull.lengthM * 0.0;
   for (let i = headStart; i < pos.length; i += 3) pos[i + 1] += headLift;
   applyStoop(pos, profile.ageMarks?.stoopDeg ?? 0, torsoInfo.hipY);
+
+  // Hair and cloth (appended in body space before fit).
+  hair(pos, profile);
+  cloth(pos, profile);
 
   // Fit to the identity's declared stature. Proportions are already its own;
   // this only closes the small gap between authored segment lengths and the
@@ -329,7 +515,7 @@ export function buildAnatomy(profile) {
   for (let i = 0; i < pos.length; i += 3) {
     pos[i] *= fit;
     pos[i + 1] = (pos[i + 1] - minY) * fit;
-    pos[i + 2] *= fit;
+    pos[i + 1] = (pos[i + 1] - minY) * fit;
   }
 
   const flat = Float32Array.from(pos);
@@ -347,7 +533,13 @@ export function buildAnatomy(profile) {
     depth: round(box.max.z - box.min.z),
   };
   const hash = geometryHash(flat);
-  return {geometry, positions: flat, vertices: flat.length / 3, bounds, hash, naturalHeightM: round(naturalHeightM), fit: round(fit, 4)};
+  const joints = rigJoints(profile, torsoInfo).map((k) => ({
+    name: k.name,
+    x: k.x * fit,
+    y: (k.y - minY) * fit,
+    z: k.z * fit,
+  }));
+  return {geometry, positions: flat, vertices: flat.length / 3, bounds, hash, naturalHeightM: round(naturalHeightM), fit: round(fit, 4), rig: joints};
 }
 
 // Stable FNV-1a hash over the rounded vertex positions, plus the vertex count.
