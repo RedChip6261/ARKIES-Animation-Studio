@@ -55,7 +55,7 @@ def frame_portrait(x,y,z):
  # The artwork is an original hand-authored static prop, not a character cutout.
  painting=bpy.data.materials.new('Heirloom father portrait artwork');painting.use_nodes=True
  n=painting.node_tree;n.nodes.clear()
- tex=n.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(pathlib.Path(__file__).parent/'assets/father_portrait.png'))
+ tex=n.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(pathlib.Path(__file__).parent/'assets/father_portrait_cinematic.jpg'))
  em=n.nodes.new('ShaderNodeEmission');n.links.new(tex.outputs['Color'],em.inputs[0]);out=n.nodes.new('ShaderNodeOutputMaterial');n.links.new(em.outputs[0],out.inputs[0])
  bpy.ops.mesh.primitive_plane_add(size=2,location=(x,y-.032,z),rotation=(math.pi/2,0,0))
  panel=bpy.context.object;panel.name='Original illustrated father portrait';panel.scale=(.193,.244,1);assign(panel,painting)
@@ -120,11 +120,22 @@ def interior(sceneid):
   cap.location=(.449,-.429,.958)
   for f,prop in enumerate(props,1):
    cap.rotation_euler.x=.025*prop['pot']*sin(f*.7);cap.keyframe_insert('rotation_euler',frame=f)
-  smat=mat('Steam',(.72,.70,.63));smat.diffuse_color=(.72,.70,.63,.5)
-  # Thin steam geometry, animated separately from the pot.
-  for j in range(2):
-   b=pipe('Steam wisp',[(.45+j*.06+.025*sin(i*.55+j),-.429+.018*cos(i*.4),1.04+i*.025)for i in range(16)],.0035,smat)
-   for f in [1,len(props)//2+1,len(props)]:b.location.x=.02*sin(f*.11+j);b.keyframe_insert('location',frame=f)
+  # Localized animated volume, not opaque white strings. Low density
+  # is modulated by procedural noise and a soft radial fade; image remains native 3D.
+  if meta['cut']==24:
+   smat=bpy.data.materials.new('Kitchen steam volume');smat.use_nodes=True
+   n=smat.node_tree;n.nodes.clear();out=n.nodes.new('ShaderNodeOutputMaterial');v=n.nodes.new('ShaderNodeVolumePrincipled')
+   v.inputs['Color'].default_value=(.83,.86,.89,1);v.inputs['Anisotropy'].default_value=.22
+   tex=n.nodes.new('ShaderNodeTexCoord');noise=n.nodes.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=4.6;noise.inputs['Detail'].default_value=2.0;n.links.new(tex.outputs['Generated'],noise.inputs['Vector'])
+   ctr=n.nodes.new('ShaderNodeVectorMath');ctr.operation='SUBTRACT';ctr.inputs[1].default_value=(.5,.5,.5);n.links.new(tex.outputs['Generated'],ctr.inputs[0])
+   length=n.nodes.new('ShaderNodeVectorMath');length.operation='LENGTH';n.links.new(ctr.outputs[0],length.inputs[0])
+   fade=n.nodes.new('ShaderNodeMapRange');fade.inputs['From Min'].default_value=.15;fade.inputs['From Max'].default_value=.50;fade.inputs['To Min'].default_value=2.8;fade.inputs['To Max'].default_value=0;fade.clamp=True;n.links.new(length.outputs['Value'],fade.inputs['Value'])
+   mul=n.nodes.new('ShaderNodeMath');mul.operation='MULTIPLY';n.links.new(fade.outputs[0],mul.inputs[0]);n.links.new(noise.outputs['Fac'],mul.inputs[1]);n.links.new(mul.outputs[0],v.inputs['Density']);n.links.new(v.outputs[0],out.inputs['Volume'])
+   for j in range(3):
+    b=sphere('Steam cloud '+str(j),(.449,-.429,1.085+j*.095),(.055+j*.020,.055+j*.015,.10+j*.035),smat)
+    for f in range(1,len(props)+1):
+     b.location.x=.449+.035*sin(f*.08+j*1.3);b.location.y=-.429+.025*cos(f*.06+j);b.location.z=1.10+j*.095+.018*sin(f*.065+j)
+     b.keyframe_insert('location',frame=f)
 sceneid=props[0]['scene'];home() if sceneid==1 else interior(sceneid)
 def soft_shadow(name,x,y,z,rx,ry):
     m=bpy.data.materials.new(name);m.use_nodes=True;n=m.node_tree;n.nodes.clear()
@@ -139,7 +150,7 @@ for j,n in enumerate(meta['bones']):
  if not n.endswith('Foot'):continue
  ob=soft_shadow('Foot contact '+n,0,0,.002,.10,.16)
  for f in range(1,len(props)+1):
-  x,y,z=jointdata[f-1,j];ob.location=(x,y-.025,.003);ob.hide_render=z>.14;ob.keyframe_insert('location',frame=f);ob.keyframe_insert('hide_render',frame=f)
+  x,y,z=jointdata[f-1,j];ob.location=(x,y-.025,.003);ob.hide_render=bool(z>.14);ob.keyframe_insert('location',frame=f);ob.keyframe_insert('hide_render',frame=f)
 if sceneid==1:soft_shadow('Seat contact',-.23,.016,.443,.24,.16)
 
 cup=lathe('Buttermilk cup',[(0,.028),(.009,.031),(.018,.037),(.069,.049),(.092,.052),(.096,.051),(.096,.046),(.088,.045),(.018,.027),(.009,0)],clay)
@@ -190,36 +201,12 @@ if meta['cut']==35:
     scene.use_nodes=True;cn=scene.node_tree;cn.nodes.clear()
     layers=cn.nodes.new('CompositorNodeRLayers');glare=cn.nodes.new('CompositorNodeGlare');glare.glare_type='FOG_GLOW';glare.quality='MEDIUM';glare.threshold=1.5
     out=cn.nodes.new('CompositorNodeComposite');cn.links.new(layers.outputs['Image'],glare.inputs['Image']);cn.links.new(glare.outputs['Image'],out.inputs['Image'])
-m=hero.data.materials[0];nt=m.node_tree;bs=nt.nodes.get('Principled BSDF')
-paint=next(n for n in nt.nodes if n.bl_idname=='ShaderNodeVertexColor')
-geo=nt.nodes.new('ShaderNodeNewGeometry');dot=nt.nodes.new('ShaderNodeVectorMath');dot.operation='DOT_PRODUCT';dot.inputs[1].default_value=(-.43,-.68,.58)
-nt.links.new(geo.outputs['Normal'],dot.inputs[0])
-ramp=nt.nodes.new('ShaderNodeMapRange');ramp.inputs['From Min'].default_value=-.8;ramp.inputs['From Max'].default_value=.8;ramp.inputs['To Min'].default_value=.51;ramp.inputs['To Max'].default_value=1.12;ramp.clamp=True;nt.links.new(dot.outputs['Value'],ramp.inputs[0])
-mix=nt.nodes.new('ShaderNodeMixRGB');mix.blend_type='MULTIPLY';mix.inputs[0].default_value=1;nt.links.new(paint.outputs['Color'],mix.inputs[1]);nt.links.new(ramp.outputs[0],mix.inputs[2])
-em=nt.nodes.new('ShaderNodeEmission');nt.links.new(mix.outputs[0],em.inputs[0]);nt.links.new(em.outputs[0],nt.nodes.get('Material Output').inputs[0])
-# Use flat illustrative shading for static architecture too, preserving
-# continuous textured albedo, and actual geometry from all camera angles.
-for ma in bpy.data.materials:
- if ma==m or not ma.use_nodes:continue
- n=ma.node_tree;bs=n.nodes.get('Principled BSDF')
- if not bs:continue
- g=n.nodes.new('ShaderNodeNewGeometry');d=n.nodes.new('ShaderNodeVectorMath');d.operation='DOT_PRODUCT';d.inputs[1].default_value=(-.38,-.68,.62);n.links.new(g.outputs['Normal'],d.inputs[0])
- rr=n.nodes.new('ShaderNodeMapRange');rr.inputs['From Min'].default_value=-1;rr.inputs['From Max'].default_value=1;rr.inputs['To Min'].default_value=.43;rr.inputs['To Max'].default_value=.88;n.links.new(d.outputs['Value'],rr.inputs[0])
- mult=n.nodes.new('ShaderNodeMixRGB');mult.blend_type='MULTIPLY';mult.inputs[0].default_value=1
- src=bs.inputs['Base Color']
- if src.is_linked:n.links.new(src.links[0].from_socket,mult.inputs[1])
- else:mult.inputs[1].default_value=src.default_value
- n.links.new(rr.outputs[0],mult.inputs[2]);ee=n.nodes.new('ShaderNodeEmission');n.links.new(mult.outputs[0],ee.inputs[0]);n.links.new(ee.outputs[0],n.nodes.get('Material Output').inputs[0])
-# Warm directional light and stable ambient fill. No fake cutout shadows.
-for o in list(scene.objects):
- if o.type=='LIGHT':bpy.data.objects.remove(o,do_unlink=True)
-for loc,watts,color,size in [((-3,-4,5),1150,(1,.86,.65),3.0),((2,-2,3.2),450,(.75,.86,1),2.8),((-.7,1,3.8),350,(1,.62,.3),1.8)]:
- d=bpy.data.lights.new('Scene soft light','AREA');d.energy=watts;d.color=color;d.size=size
- o=bpy.data.objects.new('Scene soft light',d);scene.collection.objects.link(o);o.location=loc;o.rotation_euler=(Vector((0,0,1))-o.location).to_track_quat('-Z','Y').to_euler()
-scene.world.use_nodes=True;scene.world.node_tree.nodes.get('Background').inputs[0].default_value=(.45,.43,.37,1);scene.world.node_tree.nodes.get('Background').inputs[1].default_value=.55
-scene.render.engine='CYCLES';scene.cycles.samples=2;scene.cycles.use_denoising=False;scene.cycles.max_bounces=1
-scene.render.resolution_x=480;scene.render.resolution_y=854;scene.render.resolution_percentage=100
-scene.render.fps=meta['fps'];scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB';scene.view_settings.view_transform='Standard'
+# Preserve the original vertex palette but restore real incident light,
+# contact shadows, physically based materials and stable native resolution.
+sys.path.insert(0,str(pathlib.Path(__file__).parent))
+from cinematic_look import apply_look
+apply_look(scene,hero,sceneid,meta,props,(mat,box,cyl,sphere,lathe,pipe,assign))
+scene.render.fps=meta['fps'];scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB';
 scene.render.filepath=str(O/'frame_');scene.frame_start=1;scene.frame_end=meta['count']
 # Save a fully editable review scene separately.
 scene.frame_set(1)

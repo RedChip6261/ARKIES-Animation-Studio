@@ -1,6 +1,6 @@
 {
   "format": "arkies/1",
-  "name": "E002 staging correction — work in progress",
+  "name": "E002 cinematic polish — candidate",
   "revision": 1,
   "active": "E002",
   "edits": {
@@ -1087,13 +1087,13 @@
           ],
           "camera": {
             "mode": "fixed",
-            "x": -105,
-            "y": 470,
+            "x": -106,
+            "y": 462,
             "z": -120,
-            "dist": 155,
-            "az": 0,
-            "el": 0,
-            "fov": 62
+            "dist": 240,
+            "az": 2,
+            "el": 1,
+            "fov": 56
           },
           "keys": {},
           "e2Staging": true
@@ -1778,12 +1778,12 @@
           "camera": {
             "mode": "fixed",
             "x": 150,
-            "y": 316,
+            "y": 315,
             "z": 142,
-            "dist": 410,
+            "dist": 565,
             "az": 15,
-            "el": 14,
-            "fov": 34
+            "el": 12,
+            "fov": 38
           },
           "keys": {},
           "e2Staging": true
