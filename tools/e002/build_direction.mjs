@@ -28,7 +28,7 @@ const C=[
  portrait(0,510,50,2,35),portrait(1,530,43,7,35),
  camera(-93,391,96,710,-16,7,37),camera(-83,337,144,400,24,19,31),
  camera(-63,461,65,740,21,11,36),portrait(1,510,-34,3,34),
- camera(-48,410,67,770,-15,5,36),{...camera(0,0,0,210,18,14,30),mode:'wrist'}
+ camera(-8,385,85,980,-15,5,38),{...camera(0,0,0,210,18,14,30),mode:'wrist'}
 ];
 // Modest, deliberately varied moves keep long dialogue alive without
 // artificial image animation; at each cut the camera follows its own subject.
@@ -40,7 +40,7 @@ const M={
  21:{dist:-28,az:7},22:{dist:-24,az:2},23:{dist:-28,x:18},24:{dist:-35,az:-9},
  25:{dist:-22,az:2},26:{x:18,az:5},27:{dist:-18,az:8},28:{dist:-20,az:1},29:{dist:-30,az:-12},
  30:{dist:-23,x:-10},31:{dist:-12,az:-6},32:{dist:-25,x:-9,az:-4},33:{az:8,dist:-23},
- 34:{dist:-22,y:4,az:-12},35:{dist:-24,az:-7,el:5}
+ 34:{dist:-10,y:4,az:-4},35:{dist:-24,az:-7,el:5}
 };
 for(const [i,c] of e.cuts.entries()){
  c.e2Staging=true;c.camera=C[i];c.keys={};c.fx='none';c.power=0;c.night=i>22?.15:0;
