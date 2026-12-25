@@ -1169,36 +1169,48 @@
           ],
           "camera": {
             "mode": "fixed",
-            "x": -46,
-            "y": 276,
-            "z": 111,
-            "dist": 430,
-            "az": 36,
-            "el": 35,
-            "fov": 31
+            "x": -47,
+            "y": 277,
+            "z": 112,
+            "dist": 365,
+            "az": -30,
+            "el": 53,
+            "fov": 30
           },
           "keys": {
             "camera.az": [
               {
                 "f": 0,
-                "v": 36,
+                "v": -30,
                 "ease": "smooth"
               },
               {
                 "f": 106,
-                "v": 28,
+                "v": -37,
                 "ease": "smooth"
               }
             ],
             "camera.el": [
               {
                 "f": 0,
-                "v": 35,
+                "v": 53,
                 "ease": "smooth"
               },
               {
                 "f": 106,
-                "v": 32,
+                "v": 55,
+                "ease": "smooth"
+              }
+            ],
+            "camera.dist": [
+              {
+                "f": 0,
+                "v": 365,
+                "ease": "smooth"
+              },
+              {
+                "f": 106,
+                "v": 357,
                 "ease": "smooth"
               }
             ]
