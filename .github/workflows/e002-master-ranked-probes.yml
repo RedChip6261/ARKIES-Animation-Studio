@@ -1,0 +1,133 @@
+name: E002 ranked balanced contact and staged cup clearance probes (not approved)
+on:
+  push:
+    branches: ["codezero/e002-master-production-recovery"]
+    paths: [".github/workflows/e002-master-ranked-probes.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  E002_WIDTH: "360"
+  E002_HEIGHT: "640"
+  E002_SAMPLES: "8"
+  E002_DENOISE: "1"
+  E002_BLENDER_THREADS: "4"
+jobs:
+  ranges:
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - {id: hair-ranked, mode: hair, x: 42, z: 82, yaw: -63, lean: 11, variant: balanced}
+          - {id: hair-cup-in, mode: hair, x: 42, z: 82, yaw: -63, lean: 11, variant: cup-in}
+          - {id: hair-cup-in-soft, mode: hair, x: 42, z: 82, yaw: -63, lean: 11, variant: cup-in-soft}
+          - {id: pour-balanced, mode: pour, x: 42, z: 82, yaw: -63, lean: 11, variant: balanced}
+          - {id: pour-lower, mode: pour, x: 42, z: 82, yaw: -63, lean: 11, variant: lower}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 74af6f6fb078d2facfc1c4dfb10b20ce86cdb454
+          path: baseline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install offline renderer and encoder dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil fonts-noto-core libglib2.0-0 libx11-6 libxi6 libxrender1 libgl1 libxxf86vm1 libsm6
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender-4.3.2
+          key: blender-linux-x64-4.3.2-release
+      - name: Blender 4.3.2
+        shell: bash
+        run: |
+          if [ ! -x "$HOME/blender-4.3.2/blender" ]; then
+            curl --fail --location --retry 8 --retry-all-errors --retry-delay 8 --connect-timeout 45 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+            mkdir -p "$HOME/blender-4.3.2"
+            tar -xf /tmp/blender.tar.xz --strip-components=1 -C "$HOME/blender-4.3.2"
+          fi
+          "$HOME/blender-4.3.2/blender" --version
+          echo "$HOME/blender-4.3.2" >> "$GITHUB_PATH"
+      - name: Stage bounded actual surgical proof (not an approval)
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"; out="$RUNNER_TEMP/surgical";mkdir -p "$out"
+          mode="${{ matrix.mode }}"
+          if [ "$mode" != cloth ];then
+            python3 tools/e002/master_ranked_candidate.py --variant ${{ matrix.variant }} --mode "$mode" --x ${{ matrix.x }} --z ${{ matrix.z }} --yaw ${{ matrix.yaw }} --lean ${{ matrix.lean }} --out "$out"
+          fi
+          node tools/e002/build_direction.mjs
+          set +e
+          node tools/e002/test_staging.mjs >"$out/source-staging.log" 2>&1
+          status=$?
+          set -e
+          echo "$status" >"$out/source-staging-exit.txt"
+          export ARKIES_LAKSHMI_BLEND="$root/tools/e002/assets/lakshmi/Lakshmi_draft.blend" E002_QA_CLOTH=1
+          stage() {
+            cut="$1"; start="$2"; end="$3"; shift 3
+            d="$out/cut$cut";mkdir -p "$d"
+            read -r off span < <(python3 - "$cut" "$start" "$end" <<'PY'
+          import json,sys
+          i,a,b=map(int,sys.argv[1:])
+          c=json.load(open('projects/E002_staging_review.json'))['edits']['E002']['cuts'][i-1]
+          print(2*a-c['start'], min(2*(b-a),c['end']-2*a))
+          PY
+            )
+            node tools/blender/shot.mjs E002 "$cut" --project projects/E002_staging_review.json --offset "$off" --frames "$span" --step 2 --out "$d/cache" >"$d/bake.log" 2>&1
+            cp "$d/cache/camera.json" "$d/authored_camera.json"
+            node tools/e002/master_camera_reference.mjs "$root/baseline" "$cut" "$start" "$end" "$d/cache/camera.json"
+            cp "$d/cache/camera.json" "$d/baseline_camera.json"
+            blender -t 4 -b --factory-startup --python-exit-code 80 -P tools/blender/open_cache.py -- "$d/cache" >"$d/import.log" 2>&1
+            blender -t 4 -b "$d/cache/Shot.blend" --python-exit-code 82 -P tools/e002/render_set.py -- "$d/cache" "$d/stage" --stage-only >"$d/stage.log" 2>&1
+            blender -t 4 -b "$d/stage/staged.blend" --python-exit-code 83 -P tools/e002/master_surgical_cross_audit.py -- "$d" "$start" "$@" >"$d/audit.log" 2>&1
+          }
+          if [ "$mode" = hair ]; then
+            stage 32 3216 3252 0 6 12 18 24 30 35
+            stage 33 3252 3306 0 6 12 18 24 30 36 42 48 53
+          elif [ "$mode" = pour ];then
+            stage 5 413 470 1 13 27 36 43 55
+          elif [ "$mode" = cloth ];then
+            stage 10 870 950 0 18 39 58 79
+          elif [ "$mode" = A ];then
+            for phase in before after;do
+              source="$root";if [ "$phase" = before ];then source="$root/baseline";fi
+              cd "$source"; d="$out/A/$phase";mkdir -p "$d"
+              export ARKIES_LAKSHMI_BLEND="$source/tools/e002/assets/lakshmi/Lakshmi_draft.blend"
+              node tools/e002/build_direction.mjs
+              node tools/blender/shot.mjs E002 2 --project projects/E002_staging_review.json --offset 95 --frames 2 --step 2 --out "$d/cache"
+              blender -t 4 -b --factory-startup --python-exit-code 80 -P tools/blender/open_cache.py -- "$d/cache" >"$d/import.log" 2>&1
+              option="--stage-only";if [ "$phase" = before ];then option="--still";fi
+              blender -t 4 -b "$d/cache/Shot.blend" --python-exit-code 82 -P tools/e002/render_set.py -- "$d/cache" "$d/stage" "$option" >"$d/stage.log" 2>&1
+              option="--samples-only";if [ "$phase" = before ];then option="--before";fi
+              blender -t 4 -b "$d/stage/staged.blend" --python-exit-code 83 -P "$root/tools/e002/master_diagnostic_a.py" -- "$d/views" "$out/A/camera.json" $option >"$d/diagnostic.log" 2>&1
+              if [ "$phase" = after ];then
+                blender -t 4 -b "$d/stage/staged.blend" --python-exit-code 83 -P "$root/tools/e002/master_surgical_cross_audit.py" -- "$d" 101 0 >"$d/audit.log" 2>&1
+              fi
+            done
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ranked-proof-${{ matrix.id }}
+          path: |
+            ${{ runner.temp }}/surgical/*.json
+            ${{ runner.temp }}/surgical/*.patch
+            ${{ runner.temp }}/surgical/*.log
+            ${{ runner.temp }}/surgical/*.txt
+            ${{ runner.temp }}/surgical/cut*/*.json
+            ${{ runner.temp }}/surgical/cut*/*.png
+            ${{ runner.temp }}/surgical/cut*/*.log
+            ${{ runner.temp }}/surgical/cut*/stage/*_qa.json
+            ${{ runner.temp }}/surgical/A/camera.json
+            ${{ runner.temp }}/surgical/A/*/*.log
+            ${{ runner.temp }}/surgical/A/*/*.json
+            ${{ runner.temp }}/surgical/A/*/views/*.png
+            ${{ runner.temp }}/surgical/A/*/views/*.json
+          if-no-files-found: warn
+          retention-days: 14
