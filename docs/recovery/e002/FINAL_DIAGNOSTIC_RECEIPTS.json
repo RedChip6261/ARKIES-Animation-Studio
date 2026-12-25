@@ -1,0 +1,245 @@
+{
+  "source_commit": "28d644d100dfeb9f3139fe131dee75da2b164fa7",
+  "baseline_commit": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+  "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+  "user_approval": false,
+  "full_render_authorized": false,
+  "remaining_decision": "D03 original left-hand cue conflicts with later explicit right-wrist continuity lock; user must approve corrected same-voice cue before full.",
+  "runs": {
+    "Q4": 51814696605,
+    "BCD": 51815607705,
+    "E": 51818896446
+  },
+  "artifact_ids": {
+    "A": 17859942016,
+    "BCD": 17861267886,
+    "BCD_exact_range_archive": 17861162261,
+    "E": 17860729894,
+    "original_camera_stills": 17860241746
+  },
+  "A": {
+    "frames": 192,
+    "sha256": "27fdcf15152968fa77bddbf06251741681ba9cfcc3805b256eaf93892cd770aa",
+    "scope": "independently reviewed 8-second native orbit/expression"
+  },
+  "alternate": {
+    "source_start_frame24": 816,
+    "source_end_frame24_exclusive": 862,
+    "frames": 46,
+    "fps": 24,
+    "camera_reference": "actual fixed alternate (separate proof, not reusable authored camera key)",
+    "source_commit": "28d644d100dfeb9f3139fe131dee75da2b164fa7",
+    "sha256": "7d285d7396ad7e6cf435b6f7c3160955e5f4eafa6dc3e85595f6001e6fa40001",
+    "probe": {
+      "width": 270,
+      "height": 480,
+      "r_frame_rate": "24/1",
+      "nb_frames": "46"
+    }
+  },
+  "BCD": {
+    "B": {
+      "segments": [
+        {
+          "label": "warning and question, actual dialogue",
+          "source_start_s": 36.25,
+          "source_end_s": 45.625,
+          "output_start_s": 0.0
+        }
+      ],
+      "frames": 225,
+      "source_fps": 24,
+      "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+      "camera_reference": "authored production camera; comparison BEFORE uses original baseline camera, not identical-angle",
+      "before_sha256": "22e59d422d72752b79bfa5961a16d3ed4977d5f2992b0164f3af6afa010a2215",
+      "after_sha256": "15a2432b90afdb5fcfa5ae10f55043faaf390ff64b1e06a6a57ad2d7103989fe",
+      "comparison_sha256": "51c5117675e28cfe5f1e1f77cb40380e6760d75ad5a59786f1bfde176418e93d",
+      "camera_mode": "authored",
+      "artistic_approval": false
+    },
+    "C": {
+      "segments": [
+        {
+          "label": "whole actual pitcher grip/tip/pour/setdown",
+          "source_start_s": 16.75,
+          "source_end_s": 19.75,
+          "output_start_s": 0.0
+        },
+        {
+          "label": "actual cup exchange and owner transition",
+          "source_start_s": 82.58333333333333,
+          "source_end_s": 85.0,
+          "output_start_s": 3.0
+        },
+        {
+          "label": "actual side sip/rim contact and lower",
+          "source_start_s": 141.5,
+          "source_end_s": 144.5,
+          "output_start_s": 5.416666666666667
+        }
+      ],
+      "frames": 202,
+      "source_fps": 24,
+      "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+      "camera_reference": "authored production camera; comparison BEFORE uses original baseline camera, not identical-angle",
+      "before_sha256": "ff1236e6ab6bdad032795d3344e3cb9d6f6eb22c433bcb8f6d74cd25ac43ae15",
+      "after_sha256": "6855fbecd6662157ff96cffe128bf82e816df9ab9b49fdb6669b7774fa3b5397",
+      "comparison_sha256": "76cc14f8a97f953a7df9c981e96e2aa96d3ba1a00b5cf4502686e3645ba2a089",
+      "camera_mode": "authored",
+      "artistic_approval": false
+    },
+    "D": {
+      "segments": [
+        {
+          "label": "churn release, grounded arrival and visible supported idle hands",
+          "source_start_s": 0.0,
+          "source_end_s": 2.875,
+          "output_start_s": 0.0
+        },
+        {
+          "label": "wrist reach/pinch onset and sari clearance",
+          "source_start_s": 28.333333333333332,
+          "source_end_s": 30.0,
+          "output_start_s": 2.875
+        },
+        {
+          "label": "wrist pull/release, articulated hand and fitted waist",
+          "source_start_s": 34.0,
+          "source_end_s": 36.25,
+          "output_start_s": 4.541666666666667
+        },
+        {
+          "label": "portrait hand contact, connected rear drape and stance",
+          "source_start_s": 80.0,
+          "source_end_s": 82.5,
+          "output_start_s": 6.791666666666667
+        },
+        {
+          "label": "stove lid contact and grounded garment clearance",
+          "source_start_s": 100.0,
+          "source_end_s": 101.75,
+          "output_start_s": 9.291666666666666
+        },
+        {
+          "label": "pre-touch guide, full hair approach/contact/release and tear-turn clearance",
+          "source_start_s": 131.66666666666666,
+          "source_end_s": 138.95833333333334,
+          "output_start_s": 11.041666666666666
+        },
+        {
+          "label": "final wrist pulse and tapered visible hand",
+          "source_start_s": 148.0,
+          "source_end_s": 150.0,
+          "output_start_s": 18.333333333333332
+        }
+      ],
+      "frames": 488,
+      "source_fps": 24,
+      "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+      "camera_reference": "authored production camera; comparison BEFORE uses original baseline camera, not identical-angle",
+      "before_sha256": "1a37e1a7af478d701462cae59b4f73f350c840969e893200a21e1586aeaf761e",
+      "after_sha256": "a2e48306b3477fc976e6b020fc690626323f1f715ab8b8f9fd05d0bbee4d8fb2",
+      "comparison_sha256": "d96b36beac3a204f9201d846a9592b1686d38e2030ddbeb97f591113a80ef4eb",
+      "camera_mode": "authored",
+      "artistic_approval": false
+    }
+  },
+  "E": {
+    "segments": [
+      {
+        "label": "integrated twenty second benchmark, authored current camera (comparison separately labeled)",
+        "source_start_s": 16.0,
+        "source_end_s": 36.0,
+        "output_start_s": 0.0
+      }
+    ],
+    "frames": 480,
+    "source_fps": 24,
+    "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+    "camera_reference": "authored production camera; comparison BEFORE uses original baseline camera, not identical-angle",
+    "before_sha256": "d7354b68587d03a5a78cd361d731db4f87ded5929a58f2ee62190eda5647a1f1",
+    "after_sha256": "e7ac79b4245e7a410f564acbff46fccefae4d6dba7f395fc3323e7df3afdd63f",
+    "comparison_sha256": "e2fd93d357884c8afe8e7d376d79c7322054668c2b1524bb962fdefd68b33968",
+    "camera_mode": "authored",
+    "artistic_approval": false
+  },
+  "E_audio": {
+    "source_clock": {
+      "segments": [
+        {
+          "label": "integrated twenty second benchmark, authored current camera (comparison separately labeled)",
+          "source_start_s": 16.0,
+          "source_end_s": 36.0,
+          "output_start_s": 0.0
+        }
+      ],
+      "frames": 480,
+      "source_fps": 24,
+      "render_key": "e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb",
+      "camera_reference": "authored production camera; comparison BEFORE uses original baseline camera, not identical-angle",
+      "before_sha256": "d7354b68587d03a5a78cd361d731db4f87ded5929a58f2ee62190eda5647a1f1",
+      "after_sha256": "e7ac79b4245e7a410f564acbff46fccefae4d6dba7f395fc3323e7df3afdd63f",
+      "comparison_sha256": "e2fd93d357884c8afe8e7d376d79c7322054668c2b1524bb962fdefd68b33968",
+      "camera_mode": "authored",
+      "artistic_approval": false
+    },
+    "after_sha_matches_clock": true,
+    "reference_sha256": "284efec7de3f23cf87b5bbc2acc7cb49d54d7338fb7b94d6fe387ae048f17a2d",
+    "decoded_audio_samples": 960512,
+    "global": {
+      "lag_samples": 0,
+      "lag_ms": 0.0,
+      "corr_zero_lag": 0.9995722792670846
+    },
+    "segments": [
+      {
+        "source": [
+          768000,
+          1728000
+        ],
+        "output": [
+          0,
+          960000
+        ],
+        "metrics": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "corr_zero_lag": 0.9995722792662575
+        }
+      }
+    ]
+  },
+  "original_camera_stills": {
+    "scope": "three actual matched original-baseline camera frames; not full-motion or authored camera footage",
+    "baseline_commit": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+    "source_commit": "28d644d100dfeb9f3139fe131dee75da2b164fa7",
+    "before": "decoded original 720x1280 baseline frame downsampled to comparison dimensions",
+    "after": "native current Blender 360x640 rendered using exact frozen baseline camera",
+    "entries": [
+      {
+        "cut": 5,
+        "source_frame24": 440,
+        "source_time_s": 18.333333333333332,
+        "camera_sha256": "e840b6cbe2e20fb4a65885018745f3ade1bc4e23a3fbe6641c7dbbb8c221c4b9",
+        "before_sha256": "982213703663168b543562e7927f2802dd2186bf4a869851cd82c926516bd714",
+        "after_sha256": "397c9b921569e5d45be04777a616552fb288c68d3f4945ad3bb5a2ec2f4b5070"
+      },
+      {
+        "cut": 9,
+        "source_frame24": 828,
+        "source_time_s": 34.5,
+        "camera_sha256": "fefe67e4b17ff86ae68466b3f69071dffb7e3e021ab2a4edff743f1bfbfec094",
+        "before_sha256": "56824fd7bcbf416f40a300a72fab2c33e7efd7322bcb07250d55ddbebc16c0a5",
+        "after_sha256": "97cff31e0e818b6bef5e636cb7cd4f678fcf56b89cbbacd24667a0a852951132"
+      },
+      {
+        "cut": 33,
+        "source_frame24": 3294,
+        "source_time_s": 137.25,
+        "camera_sha256": "4427b46d6bed3e1f519b7235551d5a2ba3a6c34996d42028151bbfa8f2e42366",
+        "before_sha256": "81b3d3a1ace66358f5d46fe38c9c44a1978b18536ca6a782cdfe7cf25a2029d5",
+        "after_sha256": "484ea2f2e00432b0848be59c5bdb1caa416f7fc5e9ead807ab18b54dac79213f"
+      }
+    ]
+  }
+}

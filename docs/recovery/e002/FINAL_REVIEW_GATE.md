@@ -1,0 +1,54 @@
+# ARKIES • Adrishya Agni • Episode 2: The Black Thread
+## Production-quality recovery — diagnostic acceptance report
+
+**Status:** actual A–D and E diagnostic scopes passed independent technical/visual review. E is a user-review benchmark, not final approval. A narrative left/right cue conflict remains unresolved and requires the owner's decision before production. The 150-second 1080×1920 episode has NOT been rendered from this corrected source. Approval of E is required first.
+
+### Source and continuity
+- Rejected original: [immutable baseline 74af6f6](https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/74af6f6fb078d2facfc1c4dfb10b20ce86cdb454); backup branch `backup/e002-before-production-recovery-2026-12-25` preserved.
+- Final diagnostic source: [28d644d](https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/28d644d100dfeb9f3139fe131dee75da2b164fa7), isolated recovery branch; main untouched.
+- Exact authored native render key: `e7a4d81474fa157cf11748a3d5babded801dee1de4305ab0a4d9b7fc8bbb80cb`.
+- All 3,600 source poses / 35 cuts / 17 dialogue cues: numerical staging passes with zero warnings. This checks source pose paths, not every physical collision.
+- Krishna's approved design, canonical story, original 17 Telugu voice takes and 150-second master are preserved. No music or new speech added; no paid generation. Master FLAC SHA256 `284efec7de3f23cf87b5bbc2acc7cb49d54d7338fb7b94d6fe387ae048f17a2d`.
+
+### Defects resolved and actual evidence
+| Area | Original/earlier issue | Corrected scoped evidence |
+|---|---|---|
+| Ammamma anatomy, neck, hair | Doll-like cap, excessive eye shape, angular neck notch, dotted center-part seam | Independent CC0 human-based geometry and weighted head refinement. Actual neck edge stretch max 5.77×→1.50×, severe edges >2× 39→0; hair underlock removes visible dot chain, 360 sampled rays hit scalp/locks before skin. Final comparison and 8-second A turnaround/expression reviewed. |
+| Sari, blouse, pallu | Detached/ballooning folds, sleeve tears, dark collar gap, skirt slit, exposed edges | Connected fitted garment, continuous gold-edged drape, anatomical cuffs, localized waist and crease corrections. Actual A front/oblique knee rays all hit skirt first, closed topology, no sampled body overlap; selected knee fold normal min .298→.777. Rear pallu attached, collar/hair gap visibly reduced. |
+| Arrival and seated posture, 0–2.875s | Churn/actor interference, hands buried in dhoti, sliding risk | Staged stable props, grounded seat, exact dhoti surface contact targets. Actual native cut1/6 samples show supported visible hands and clear churn. |
+| Pour, 16.75–19.75s | Hand/pitcher penetration, floating bangles, hooked elbow | Forearm-bound jewelry, corrected actual handle anchor, lower elbow and eased hand release. Actual f440 and f468 sample actor/stool/pitcher/lip intersections zero; full diagnostic C pour shows actual liquid stream, cup fill, set-down and open release. |
+| Thread, 28.33–36.25s | Fused-looking palms, U-fold arm, actual left-arm torso crossing with ripped-looking sleeve; old camera hides knot | Exact wrist/support/pinch anchors, natural elbow pole, eased fingers. Actual f828 left arm↔torso 121→0 triangle pairs; f852 release actor/self/prop zero. Final 94 authored native frames use medium two-shot then high close detail; alternate 46 contiguous native frames independently shows continuous sleeve, clear hand release and black thread retained. |
+| Warning/question, 36.25–45.625s | Sharp neck, stiff hanging wrist and torn sleeve; static eyes/mouth | Lower relaxed guide, rounded cuff, weighted neck correction, line-informed Telugu mouth/gaze/blink. Actual B shows speaker/listener response and readable captions. |
+| Portrait, 80–82.5s | Missing or awkward hand/portrait action, repeated tangent | Actual hand touch/straighten and attached drape; portrait composition no longer between faces during hair touch. |
+| Cup transfer, 82.58–85s | Grip/hand overlap, floating cup | Stable object constraint and actual giver/receiver handoff; C native motion shows receiver grip then release. |
+| Stove, 100–101.75s | Actual skirt/hearth penetration, lid hand sink, wall blocking camera | Narrow relocated hearth, corrected lid edge hand target and retract, fixed authored camera; actual later stove/actor samples clear, natural lid wrist ~26–32°. Local selected thigh dent normal min .251→.847; 9,350 sampled skirt rays showed no skin ahead. |
+| Hair touch and withdrawal, 131.67–138.96s | Cross-character sleeve wedge, flailing arm across forehead/chest, hand buried in skirt and re-lift | Same-side descending wrist path, guarded landing and relaxed return. Six actual samples 137.0–138.25s: both arm↔own torso, both hand↔skirt, cross-character and skirt overlaps zero; right wrist ~5.3°, elbow gradually relaxes. Full Q3 and exact final D motion reviewed. |
+| Sip and final wrist, 141.5–144.5s / 148–150s | Cup obscures face, sari/stove collision, rounded fingers | Side-angle sip and stable cup retreat, final wrist pulse and tapered articulated fingers. Native C/D scope reviewed. |
+
+### Actual diagnostic acceptance
+| Diagnostic | Native frames / duration | Scope |
+|---|---:|---|
+| A — elderly turnaround and expressions | 192 / 8.000 s | Independent scoped visual and technical pass; exact original-camera comparison. |
+| B — conversation | 225 / 9.375 s | Independent scoped visual, source-clock, original-audio and subtitle pass. |
+| C — pouring, cup transfer, sipping | 202 / 8.417 s | Independent scoped pass; deliberately disjoint source excerpts. |
+| D — hand/cloth/body/action | 488 / 20.333 s | Independent scoped pass; deliberately disjoint source excerpts. |
+| Extra alternate knot | 46 / 1.917 s | Actual separate 270×480 fixed camera, independent scoped pass. |
+| E — contiguous benchmark (16–36s) | 480 / 20.000 s | Independent scoped visual, source-clock/audio and native-caption pass; user approval and D03 side decision pending. 320 new native frames +160 exact same-key BCD frames, no gap or overlap. |
+
+All primary diagnostic pictures are actual native 360×640 Blender renders at 24fps, not upscaled 1080p or generated interpolated video. A/B/C/D exact source receipts and full decode checked, B/C/D total 915 frames (821 newly rendered + 94 exact same-key reused), all 20 hashes equal receipts; maximum frame PTS rounding error 0.333µs, no adjacent identical reduced images in assembled AFTER B/C/D. Original locked B/C/D waveform global zero-sample lag; correlations B .99935070, C .99972931, D .99959621. E all three MP4s decode exactly 480 frames/20.000s at 24fps, PTS max .333µs, AFTER no adjacent identical reduced frames, audio source16–36s zero-sample lag, correlation .999572279267; 960,000 expected samples +512 AAC padding. E actual quarter-second timeline and native caption samples independently reviewed. E after SHA256 `e7ac79b4245e7a410f564acbff46fccefae4d6dba7f395fc3323e7df3afdd63f`, different-camera comparison SHA256 `e2fd93d357884c8afe8e7d376d79c7322054668c2b1524bb962fdefd68b33968`. All measurable per-segment lag zero; quiet segments were not falsely measured. Telugu subtitles actually rendered with shaping and readable native lower-center framing, no sampled crop or broken glyph. Source-level intra-cue phoneme timing is an estimate informed by Unicode Telugu clusters and waveform energy/coarticulation, not measured forced alignment.
+
+### Comparative evidence and reproducibility
+- A is exact matched original-camera comparison. Three additional actual matched original-baseline cameras at f440 (pour), f828 (thread), f3294 (hair return) compare decoded original 720×1280 frame downsampled for side-by-side to current native review frame, with exact camera receipts.
+- Intermediate rejected Q2→corrected Q3 motion comparison uses identical authored camera hashes per range, explicitly labeled intermediate. B/C/D/E original-vs-authored comparisons intentionally have different camera framing, explicitly labeled as such; not a claim of identical-camera full motion.
+- [Q4 final camera and A run](https://github.com/RedChip6261/ARKIES-Animation-Studio/actions/runs/51814696605)
+- [Final B/C/D assembly and matched original camera stills](https://github.com/RedChip6261/ARKIES-Animation-Studio/actions/runs/51815607705)
+- [E benchmark run](https://github.com/RedChip6261/ARKIES-Animation-Studio/actions/runs/51818896446)
+- Source-defect registries, patches, exact clocks, and durable render workflows are in the isolated recovery branch, `docs/recovery/e002` and `tools/e002`.
+
+### Remaining narrative conflict — D03 wrist side
+- Latest visual continuity is **right wrist**: `story/conflicts.json` Seal entry expressly supersedes legacy left-side notes; `story/continuity.json` and `story/E001_staging.json` establish the intact right-wrist knot and pulse in Episode 1. The approved/recovered Krishna geometry keeps this right wrist.
+- Original D03 screenplay and verified cue metadata both say **“ఎడమ చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు.”** (give the left hand), source time 19.567–22.82779s / E output 3.567–6.82779s. This is a source-side legacy continuity mismatch, not a newly altered line. Original user-supplied WAV SHA256 `717a07a4c8181cca13ed27e0ea25e66c96debd4ccff05cbf6b1eb96dc28379bd` matches the manifest and its 156,518 decoded samples equal the locked master segment (correlation 1.000000). Actual E retains that original audio/caption. No fresh independent speech transcription was possible in this environment; the exact cue bytes, manifest and screenplay are verified.
+- Recommendation: keep the established right-wrist canon and ask the owner to approve/provide a corrected original-voice take **“కుడి చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు.”** before final production, preserving voice/timing. Do not silently synthesize/replace the locked cue or mirror the wrist. Any revised cue must be re-timed and revalidated.
+
+### Remaining limits and approval
+The current design is stylized 3D/2.5D, not a claim of photorealistic or studio-anime equivalence. Minor cloth folding/waist edge irregularity (notably stove and portrait excerpts), some stiff resting fingers/wrist, and small face/groom stylization remain. The E hold 12.5–18.0s is deliberately restrained and can feel subdued; actual small gaze/blink/grip movement persists and no duplicate-frame hold was detected. No new verified **major visible** disconnected anatomy, severe clipping, floating cup, or missing native frames was found within independently reviewed diagnostic scopes. Isolated triangle intersections in intended fingertip/surface contact and hidden seams are not a whole-episode collision proof. Full 35-shot native 1080×1920 scene review, exact-scale Telugu readability, frame-by-frame final motion and audio checks remain pending after user approval. Do not publish or start full render without explicit E approval and resolution of the D03 left/right continuity decision.
