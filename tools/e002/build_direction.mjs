@@ -32,7 +32,7 @@ camera(-90,425,90,610,13,3),camera(-83,339,141,345,18,16,29)
 for(const [i,c] of e.cuts.entries()){
  c.e2Staging=true;c.camera=C[i];c.keys={};c.fx='none';c.power=0;c.night=i>22?.15:0;
  // The established screenplay boundaries and dialogue retain their original order.
- if(i===34){c.fx='glimmer';c.power=.22}
+ if(i===34){c.fx='glimmer';c.power=.22;c.camera={...camera(0,0,0,210,18,14,30),mode:'wrist'}}
 }
 const p=fresh('E002 staging correction — work in progress');p.active='E002';p.edits.E002=e;validate(p);
 fs.writeFileSync('projects/E002_staging_review.json',JSON.stringify(p,null,2)+'\n');

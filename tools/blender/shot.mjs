@@ -104,7 +104,7 @@ function topology() {
 
 function capture(t) {
   const stats=stage.draw(episode,start+t*step,{width:1080,height:1920});
-  if(cut.e2Staging)propFrames.push(episode2State(start+t*step).props);
+  if(cut.e2Staging){const p=episode2State(start+t*step).props;p.knot=stage.active[0]?.knot?.toArray();propFrames.push(p);}
   if(stats?.warnings?.length) report.push({frame48:start+t*step,warnings:stats.warnings});
 }
 capture(0);

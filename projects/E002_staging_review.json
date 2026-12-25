@@ -2466,14 +2466,14 @@
             }
           ],
           "camera": {
-            "mode": "fixed",
-            "x": -83,
-            "y": 339,
-            "z": 141,
-            "dist": 345,
+            "mode": "wrist",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "dist": 210,
             "az": 18,
-            "el": 16,
-            "fov": 29
+            "el": 14,
+            "fov": 30
           },
           "keys": {},
           "e2Staging": true

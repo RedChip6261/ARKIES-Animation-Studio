@@ -164,6 +164,27 @@ if os.environ.get('ARKIES_LAKSHMI_BLEND'):
     sys.path.insert(0,str(pathlib.Path(__file__).parent))
     from independent_lakshmi import replace_lakshmi
     replace_lakshmi(hero,meta,props,P,os.environ['ARKIES_LAKSHMI_BLEND'])
+# The father's portrait is a prop insert: foreground actors must not
+# stand inside the eye-to-prop line. Keep the physical set and artwork.
+if meta['cut']==13:
+    hero.hide_render=True
+    for co in bpy.data.collections:
+        if co.name.startswith('Independent Lakshmi'):co.hide_render=True
+if meta['cut']==35:
+    glowmat=bpy.data.materials.new('Warm seal pulse');glowmat.use_nodes=True
+    n=glowmat.node_tree;n.nodes.clear()
+    e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(1,.46,.075,1);e.inputs[1].default_value=2.5
+    output=n.nodes.new('ShaderNodeOutputMaterial');n.links.new(e.outputs[0],output.inputs[0])
+    orb=sphere('Tiny hidden golden pulse',(0,0,0),(.012,.012,.012),glowmat)
+    for f,p in enumerate(props,1):
+        loc=Vector(world(p['knot']));orb.location=loc
+        sec=(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48
+        amp=.12+.85*math.exp(-((sec-148.65)/.7)**2)
+        orb.scale=(.009*amp,.009*amp,.009*amp)
+        orb.keyframe_insert('location',frame=f);orb.keyframe_insert('scale',frame=f)
+    scene.use_nodes=True;cn=scene.node_tree;cn.nodes.clear()
+    layers=cn.nodes.new('CompositorNodeRLayers');glare=cn.nodes.new('CompositorNodeGlare');glare.glare_type='FOG_GLOW';glare.quality='MEDIUM';glare.threshold=1.5
+    out=cn.nodes.new('CompositorNodeComposite');cn.links.new(layers.outputs['Image'],glare.inputs['Image']);cn.links.new(glare.outputs['Image'],out.inputs['Image'])
 m=hero.data.materials[0];nt=m.node_tree;bs=nt.nodes.get('Principled BSDF')
 paint=next(n for n in nt.nodes if n.bl_idname=='ShaderNodeVertexColor')
 geo=nt.nodes.new('ShaderNodeNewGeometry');dot=nt.nodes.new('ShaderNodeVectorMath');dot.operation='DOT_PRODUCT';dot.inputs[1].default_value=(-.43,-.68,.58)
