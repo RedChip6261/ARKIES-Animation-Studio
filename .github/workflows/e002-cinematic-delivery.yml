@@ -1,0 +1,44 @@
+name: Save verified E002 cinematic artifact
+on:
+  push:
+    branches: ["codezero/e002-cinematic-polish"]
+    paths: [".github/workflows/e002-cinematic-delivery.yml"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exact existing artifact without rendering
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17832299585/zip" > "$RUNNER_TEMP/exact.zip"
+          printf '%s  %s\n' 99026a960819f95ea85986f6230b262b815d6782482cb4b41c12166f0c4c1da9 "$RUNNER_TEMP/exact.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/exact.zip" -d "$RUNNER_TEMP/exact"
+      - name: Validate artifact report, copy only delivery files
+        run: |
+          python3 - "$RUNNER_TEMP/exact" <<'PY'
+          import hashlib,json,pathlib,shutil,sys
+          src=pathlib.Path(sys.argv[1])
+          q=json.loads((src/'QA.json').read_text())
+          p=src/'ARKIES_E002_staging_review.mp4'
+          assert q['technical_pass'] and q['source_commit']=='b61fa9addd7e9fe10c25c00dede99697cdb55167'
+          assert (q['native_width'],q['native_height'],q['fps'],q['frames'],q['duration_seconds'])==(720,1280,24,3600,150)
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==q['sha256']
+          assert p.stat().st_size<95*1024*1024
+          dst=pathlib.Path('renders/e002/cinematic-review')
+          dst.mkdir(parents=True,exist_ok=True)
+          for n in ['ARKIES_E002_staging_review.mp4','QA.json','probe.json','requests.tsv','groups.tsv',*[f'contact_{i}.jpg' for i in range(1,6)]]:
+              shutil.copy2(src/n,dst/n)
+          PY
+      - name: Preserve exact native candidate on the isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add renders/e002/cinematic-review
+          git commit -m "Preserve verified existing E002 cinematic review artifact [skip ci]"
+          git push origin HEAD:codezero/e002-cinematic-polish
