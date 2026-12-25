@@ -1,28 +1,20 @@
 {
-  "name": "arkies-sunforge",
-  "version": "1.2.0",
-  "type": "module",
+  "name": "arkies-studio",
+  "version": "2.1.1-upgrade",
   "private": true,
-  "devDependencies": {
-    "esbuild": "0.25.10"
-  },
   "scripts": {
-    "build": "node tools/build.mjs",
-    "audit": "node tools/audit.mjs",
-    "blender": "node tools/blender/cache.mjs",
-    "validate": "node tools/validate_glb.mjs",
-    "studio": "node tools/studio.mjs",
-    "registry": "node tools/registry.mjs --write",
-    "measure": "node tools/measure_model.mjs --write && node tools/measure_places.mjs --write",
-    "sheets": "node tools/sheets.mjs --write",
-    "cast": "node tools/cast_models.mjs --write",
-    "cast:proof": "node tools/cast_anatomy_json.mjs && node tools/build_cast_proof.mjs",
-    "test": "node tools/test.mjs",
-    "test:registry": "node --test tests/registry.test.mjs",
-    "test:phase2": "node --test tests/phase2.test.mjs",
-    "test:cast": "node --test tests/cast.test.mjs"
+    "cast": "node tools/cast_anatomy_json.mjs",
+    "cast:proof": "node tools/build_cast_proof.mjs",
+    "registry": "node tools/registry.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
-    "gltf-validator": "^2.0.0-dev.3.10"
+    "three": "file:vendor/three.tgz"
+  },
+  "overrides": {
+    "esbuild": "0.21.5"
+  },
+  "allowScripts": {
+    "esbuild": true
   }
 }
