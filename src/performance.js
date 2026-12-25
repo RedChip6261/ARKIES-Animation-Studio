@@ -375,7 +375,7 @@ function editPose(k,o){
       // turning away. Small outward and forward rest target, preserving
       // shoulder/forearm lengths and all authored full-contact poses.
       const old=a.W.clone(),target=old.clone();
-      target.x=k.root.x+s*Math.max(101,Math.abs(old.x-k.root.x));
+      target.x=k.root.x+s*Math.max(111,Math.abs(old.x-k.root.x));
       target.z=Math.max(20,old.z);target.y+=4;
       const d=target.clone().sub(a.S);if(d.length()>184.8)target.copy(a.S).add(d.setLength(184.8));
       const clear=armPose(k,j,a.S,target,V(s*.50,-.88,-.6),a.grip,a.drive);

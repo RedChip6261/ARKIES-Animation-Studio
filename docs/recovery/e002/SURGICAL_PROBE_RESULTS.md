@@ -1,0 +1,7 @@
+# Actual surgical experiment run 51795079111 (unapproved)
+
+All six jobs completed and produced durable artifacts. Reconstructed V11 actual native CI cut10 sleeve and waist are smoother; stylized pointed cuff and dark shadow remain. Combined V11 + idle guard 111 source staging passed all 3600; actual A sampled neutral hand-to-garment triangle intersections zero both hands, native side views clearly show fingers outside skirt versus rejected ring-like deformation. This source repair is selected, pending updated A-D motion QA.
+
+Pour candidate [0,1,.5] pole: actual wrist bend reduced from 92.54° to range 13.7–36.8°, all 3600 source staging passed; visually unacceptable raised/hyperfolded elbow and handle intersections remain. Reject this candidate; keep current production pole until improved. Hair variants 42,48,53: all source staging fail wrist clamp, actual body/sleeve intersection thousands at 134.5–136.5; no skirt/pallu intersections. Bbox concentrated around upper arm z1.12–1.36 plus intended head region; late 137.25+ clearer but not whole action. Reject all three. Need balanced reach target, upper arm clearance and wrist/forearm orientation. No Q, E or full render.
+
+Artifact IDs: hair42 17852710472, hair53 17852547349, hair48 17851404062, pour17852675691, cloth17852142519, A17851019802. Exact variant diffs and actual geometry audit JSON in artifacts, native cameras baseline exact. No claim global physical pass; user wishes quality first.
