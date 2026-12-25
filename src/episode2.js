@@ -25,7 +25,7 @@ function contact(a,side,point,normal,fingers,weight,curls,profile,prop,shape,fin
    const h=a.contact[side], sign=side==='Near'?1:-1;
    const x=V(...h.normal).normalize().multiplyScalar(-sign), y=V(...h.fingers).normalize().negate(), z=V().crossVectors(x,y).normalize();
    const q=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(x,V().crossVectors(z,x),z));
-   const p=INTERACTIONS.pinch, i=V(...fingerCurve(0,sign,p.curl[0],p.spread).at(-1)),th=V(...thumbCurve(sign,p.oppose,p.spread).at(-1));
+   const p=a.id==='lakshmi'?INTERACTIONS.elderPinch:INTERACTIONS.pinch, i=V(...fingerCurve(0,sign,p.curl[0],p.spread).at(-1)),th=V(...thumbCurve(sign,p.oppose,p.spread).at(-1));
    const target=vec(fingerPoint).applyMatrix4(inv), offset=i.add(th).multiplyScalar(.5).sub(V(-7*sign,-17,0)).applyQuaternion(q);
    h.point=target.sub(offset).toArray();h.fingerPoint=fingerPoint.slice();h.ideal=V(...h.point).applyMatrix4(matrix(a)).toArray();
  }
@@ -108,7 +108,7 @@ export function episode2State(frame48){
      }
    }
    const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.48,[153,65]],[21.5,[55,65]],[42,[55,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
-   L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7;
+   L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7+7*window(t,23.4,26.4,35.9,37.15);
    walkWindow(L,t,[[15.2,17.15],[19.48,21.5],[42,46],[46,50]],lpKeys);
    // Finish the churn stroke, lift the hand clear of the ceramic rim, then
    // withdraw toward the body before fading to idle. The disengaged hand
@@ -123,31 +123,51 @@ export function episode2State(frame48){
    // Show a grasp, tip, restore and release before attending to the knot.
    const rotPitch=pitch*Math.PI/180, hx=36*Math.cos(rotPitch)+36*Math.sin(rotPitch), hy=-36*Math.sin(rotPitch)+36*Math.cos(rotPitch);
    const gripClearance=16;const handlePoint=[pitcher[0]+hx+4+gripClearance*Math.cos(rotPitch),pitcher[1]-137/3+hy-gripClearance*Math.sin(rotPitch),pitcher[2]+3];
-   contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.15,19.48),[.72,.72,.75,.78,.70],"pitcher","pitcher");
+   contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.25,19.48),[.72,.72,.75,.78,.70],"pitcher","pitcher");
    if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
+   // Set a supported pitcher down, then lift the disengaged hand above and back from the churn before walking.
+   if(t>=19.25&&t<20.05){
+     const mf=matrix(L),home=V(90,340,-8).applyMatrix4(mf),clear=V(handlePoint[0]-9,handlePoint[1]+42,handlePoint[2]-40);
+     const p=t<19.47?interp(handlePoint,clear.toArray(),G(t,19.25,19.47)):interp(clear.toArray(),home.toArray(),G(t,19.47,19.75));
+     const turnHome=G(t,19.47,19.75),normal=V(-.82,.35,-.45).lerp(V(-1,0,0).transformDirection(mf),turnHome).normalize(),fingers=V(-.35,-.94,.05).lerp(V(0,-1,0).transformDirection(mf),turnHome).normalize();
+     contact(L,'Near',p,normal.toArray(),fingers.toArray(),1-G(t,19.75,20.05),hold,"pitcher");
+     if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
+   }
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
    // A small weight shift opens her near forearm away from the knot while
    // preserving the world-anchored contact points and planted-foot constraint.
    L.x+=12*turn;L.z+=4*turn;
-   contact(K,'Far',[-35,279+3*turn,111+3*turn],[-.17*turn,1,.12*turn],[.8,-.12*turn,.5],w,support,"support","thread");
+   const inspect=G(t,37.15,37.8);
+   contact(K,'Far',[-35-60*inspect,279+3*turn-12*inspect,111+3*turn-20*inspect],[-.17*turn,1,.12*turn],[.8,-.12*turn,.5],w,support,"support","thread");
    // Resolve her hands against the actual wrist seal mesh, not a floating hand.
    const k=perform(refDriver,frame48,{...K,character:'krishna',thread:true});
    const anchor=threadAnchor(k).applyMatrix4(matrix(K));
    const weight=window(t,23.9,26.6,35.9,37.15);
    const wrist=k.arms[1].W.clone().applyMatrix4(matrix(K)), elbow=k.arms[1].E.clone().applyMatrix4(matrix(K));
    const towardElbow=elbow.sub(wrist).normalize();
-   contact(L,'Far',anchor.clone().addScaledVector(towardElbow,17).add(V(1,-15,-12)).toArray(),[0,1,0],[-.8,0,.6],weight,support,"support","thread");
+   const radial=anchor.clone().sub(wrist);radial.addScaledVector(towardElbow,-radial.dot(towardElbow)).normalize();
+   contact(L,'Far',wrist.clone().addScaledVector(towardElbow,8).add(V(1,-24,-4)).toArray(),[0,1,0],[-.8,0,.6],weight,support,"support","thread");
+   if(L.contact.Far?.prop==="thread")L.contact.Far.elbowPole=[-.1,-.6,-.65];
    // A shaped reach, pinch, short draw and release rather than a static
    // overlapping fist. Wrist support remains steady during the pull.
    const draw=window(t,29.1,30.4,31.3,32.4);
    const knot=anchor.clone().add(V(18+9*draw+11*turn,12+3*draw+9*turn,-5-4*draw-3*turn));
-   contact(L,'Near',knot.toArray(),[.98,.16,-.1],[-.20,-.65,.73],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).toArray());
+   contact(L,'Near',knot.toArray(),[.7,-.5,-.5],[-.65,-.55,.5],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).addScaledVector(radial,6).toArray());
+   if(L.contact.Near?.prop==='thread')L.contact.Near.elbowPole=[0,-.2,1];
    // Krishna begins to inspect the loose end only after her pinch clears;
    // he withdraws when she looks at him, so no crossed hand/finger pile.
    const curious=anchor.clone().add(V(23,10,9));
-   contact(K,'Near',curious.toArray(),[-.7,-.25,-.35],[-.65,-.4,.6],window(t,37.7,38.6,39.25,40.5),pinch,"pinch","thread",null,anchor.clone().add(V(3,4,2)).toArray());
+   contact(K,'Near',curious.toArray(),[-.7,-.25,-.35],[-.65,-.4,.6],window(t,37.7,38.6,39.25,40.5),pinch,"pinch","thread",null,anchor.clone().add(V(3,4,2)).addScaledVector(radial,3).toArray());
+   if(K.contact.Near?.prop==='thread')K.contact.Near.elbowPole=[-.15,-.8,.8];
+   // Guide free arms beside the elder during the warning and step-away, not through the stool or Krishna's lap.
+   const restFrame=matrix(L);
+   for(const [side,sign,restEase] of [['Near',1,window(t,36.12,36.55,43.65,44.2)],['Far',-1,window(t,37.15,37.65,45.1,45.7)]]){
+     const point=V(sign*91,347,-6).applyMatrix4(restFrame),normal=V(-sign,0,0).transformDirection(restFrame),fingers=V(0,-1,0).transformDirection(restFrame);
+     contact(L,side,point.toArray(),normal.toArray(),fingers.toArray(),restEase,support,"support");
+   }
    handCup(L,'Near',cup,1,G(t,44.2,46.1));
+   if(L.contact.Near?.prop==='cup'){L.contact.Near.fingers=V(0,-1,.05).transformDirection(matrix(L).invert()).toArray();L.contact.Near.elbowPole=[.2,.05,.7];}
    gaze(K,t>19&&t<42?anchor.toArray():t<6.9||t>11.3&&t<17.2?[-55,155,175]:[L.x,455,L.z]);
    gaze(L,t>19&&t<38?anchor.toArray():[K.x,t<2?475:410,K.z]);
    // Her hidden sari hem must not conceal feet walking through the same
