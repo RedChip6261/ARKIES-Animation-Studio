@@ -178,7 +178,7 @@ def refine_clothing(body,objects):
         return .825<z<collar and ax<.252
     selected=[p for p in body.data.polygons if all(garment_vertex(verts[k]) for k in p.vertices)]
     inds=sorted({k for f in selected for k in f.vertices});imap={k:i for i,k in enumerate(inds)}
-    topv=[verts[k]+body.data.vertices[k].normal.normalized()*.0045 for k in inds]
+    topv=[verts[k].copy() for k in inds]
     topf=[[imap[k] for k in f.vertices] for f in selected]
     topw=[_weights(body,[k],verts[k]) for k in inds]
     top=_mesh(body,objects,'Lakshmi connected fitted blouse',topv,topf,[blouse],topw,rig)
@@ -186,20 +186,22 @@ def refine_clothing(body,objects):
     # linear-skinned body can diverge at the same weighted shoulder vertex.
     skinmod=next(m for m in body.modifiers if m.type=='ARMATURE')
     next(m for m in top.modifiers if m.type=='ARMATURE').use_deform_preserve_volume=skinmod.use_deform_preserve_volume
-    # Smooth only the sleeve opening boundary, not the elderly body or
-    # blouse silhouette. Its connected real topology remains editable.
+    # Fitted blouse tracks the existing body EXACTLY. Projecting a skinned
+    # shell to unrelated nearest arm/chest faces caused clustered foldovers.
+    # Offset the paired body topology along its post-skin normal instead.
     edges={}
     for face in topf:
         for a,b in zip(face,face[1:]+face[:1]):
             k=tuple(sorted((a,b)));edges[k]=edges.get(k,0)+1
-    boundary={k for e,count in edges.items() if count==1 for k in e if abs(topv[k].x)>.167}
-    cuff=top.vertex_groups.new(name='Tailored soft sleeve hem')
-    if boundary:
-        cuff.add(list(boundary),1.,'REPLACE')
-        inner={k for e in edges for k in e if any(x in boundary for x in e)}-boundary
-        if inner:cuff.add(list(inner),.35,'REPLACE')
-        sm=top.modifiers.new('Smooth tailored sleeve opening','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.42;sm.iterations=4
-    _collision_mod(top,proxy,.006,1,.0016)
+    cuffids={k for e,count in edges.items() if count==1 for k in e if abs(topv[k].x)>.167}
+    if cuffids:
+        cuff=top.vertex_groups.new(name='Tailored sleeve boundary')
+        cuff.add(list(cuffids),1.,'REPLACE')
+        sm=top.modifiers.new('Soften connected cuff edge','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.25;sm.iterations=2
+    sub=top.modifiers.new('Soft sleeve opening subdivision','SUBSURF');sub.levels=1;sub.render_levels=1
+    dis=top.modifiers.new('Paired skin normal fabric clearance','DISPLACE')
+    dis.direction='NORMAL';dis.strength=.007;dis.mid_level=0.
+    sol=top.modifiers.new('Fitted blouse physical thickness','SOLIDIFY');sol.thickness=.0018;sol.offset=1.
     # Torso-only surface rays: don't attach the pallu to a swinging forearm.
     torsop=[]
     for f in faces:
@@ -215,46 +217,138 @@ def refine_clothing(body,objects):
             x*=.98;z=min(z,1.295)
         p,n,idx,d=bvh.find_nearest(Vector((x,.06 if back else -.08,z)))
         return p,n,torsop[idx]
-    pv=[];pw=[];pf=[];mids=[];cols=19;rows=75
-    # Three contiguous sections, no disconnected front/back overlay.
-    for j in range(rows):
-        t=j/(rows-1)
-        for k in range(cols):
-            u=k/(cols-1)-.5;wave=.0022*(.5+.5*math.cos(8*math.pi*u))
-            if t<.50:
-                s=t/.50;x=-.115+.217*s+u*(.125-.032*s);z=.875+.407*s-u*.038
-                p,n,ids=probe(x,z,False);q=p+n.normalized()*(.009+wave)
-            elif t<.64:
-                s=(t-.50)/.14;x=.102+u*.093
-                front,_,fi=probe(x,1.282-u*.042,False)
-                back,_,bi=probe(x,1.282-u*.042,True)
-                y=front.y*(1-s)+back.y*s
-                q=Vector((x,y,max(front.z,back.z)+.017*math.sin(math.pi*s)+.009+wave))
-                ids=fi+bi
-            else:
-                s=(t-.64)/.36;x=.102+u*(.093+.041*s);z=1.282-.415*s-u*.038
-                p,n,ids=probe(x,z,True);q=p+n.normalized()*(.010+wave+.015*s*s)
-            pv.append(q);pw.append(_weights(body,ids,q,True))
-    for j in range(rows-1):
-        for k in range(cols-1):
-            i=j*cols+k;pf.append((i,i+1,i+cols+1,i+cols));mids.append(1 if k in (0,1,cols-3,cols-2) or j in (0,rows-2) else 0)
-    drape=_mesh(body,objects,'Lakshmi continuous waist shoulder pallu',pv,pf,[cloth,border],pw,rig,mids)
-    _collision_mod(drape,proxy,.005,1,.0026)
-    # Reuse CC0 helper skirt topology; maintain hem/waist with smooth pelvis/leg weights.
+    lowerfaces=[f for f in faces if max(verts[k].z for k in f)<1.03 and max(abs(verts[k].x) for k in f)<.263]
+    lowerbvh=BVHTree.FromPolygons(verts,lowerfaces,all_triangles=False)
     sv=[];sw=[]
     upper=max(v.co.z for v in old_skirt.data.vertices)
     for v in old_skirt.data.vertices:
         x,y,z=v.co;t=smooth(upper-.19,upper-.025,z)
         angle=math.atan2(y+.035,x)
         front=max(0.,-math.sin(angle));fold=.0035*math.cos(9*angle+.9*z)*(1-t)
-        pleat=.019*front**5*math.cos(x*125)*(1-.75*t)
-        scale=1.055-.045*t
-        sv.append((x*scale+fold*math.cos(angle),-.035+(y+.035)*(scale+.035)+fold*math.sin(angle)-pleat,z))
+        pleat=.011*front**5*(1+math.cos(x*125))*(1-.75*t)
+        scale=1.025-.035*t
+        back=max(0.,math.sin(angle));yscale=scale+.025-.105*back**3
+        q=Vector((x*scale+fold*math.cos(angle),-.035+(y+.035)*yscale+fold*math.sin(angle)-pleat,z))
         pelvis=.92-.30*(1-smooth(.19,.82,z));leg=1-pelvis;left=.50+.22*(2*smooth(-.10,.10,x)-1);shin=.50*(1-smooth(.22,.61,z))
-        sw.append({'pelvis':pelvis,'l-thigh':leg*left*(1-shin),'r-thigh':leg*(1-left)*(1-shin),'l-shin':leg*left*shin,'r-shin':leg*(1-left)*shin})
+        w={'pelvis':pelvis,'l-thigh':leg*left*(1-shin),'r-thigh':leg*(1-left)*(1-shin),'l-shin':leg*left*shin,'r-shin':leg*(1-left)*shin}
+        anchor=smooth(.64,.82,z)
+        if anchor>0:
+            radial=Vector((math.cos(angle),math.sin(angle),0))
+            mid=Vector((0,-.035,z))
+            hit,n,idx,d=lowerbvh.ray_cast(mid+radial*.65,-radial,1.3)
+            if hit is not None:
+                ease=.010+.024*(1-smooth(.76,.93,z))
+                q=q.lerp(hit+n.normalized()*ease,anchor)
+                tied=_weights(body,lowerfaces[idx],hit,False)
+                w={key:val*(1-anchor) for key,val in w.items()}
+                for key,val in tied.items():w[key]=w.get(key,0)+val*anchor
+        sv.append(tuple(q));sw.append(w)
+    skirt_faces=[list(p.vertices) for p in old_skirt.data.polygons]
+    skirt_bvh=BVHTree.FromPolygons([Vector(v) for v in sv],skirt_faces,all_triangles=False)
+    def skirt_layer(x,z,back):
+        side=1 if back else -1
+        pt,n,idx,d=skirt_bvh.ray_cast(Vector((x,side,z)),Vector((0,-side,0)),2)
+        return (pt+n.normalized()*.010) if pt is not None else None
+    # Continuous, surface-paired fabric strip. Clip the actual body's
+    # connected triangles at an analytic crossover line. This uses the
+    # actor's own skin weights rather than a grid snapping to arbitrary
+    # posed arm/chest faces, preventing cauliflower foldovers and trim tears.
+    def strip(v):
+        x,y,z=v
+        t=smooth(.855,1.284,z)
+        # Linear rising diagonal on chest; smoothly joins fixed rear strip
+        # at shoulder. The side transition is at the torso mid-plane.
+        diag=-.115+.217*max(0.,min(1.,(z-.855)/.429))
+        rear=.101
+        back=smooth(-.015,.065,y)
+        cx=diag*(1-back)+rear*back
+        half=.066-.019*t
+        cross=(x-cx)/half
+        bottom=(.851*(1-back)+.825*back)
+        # Avoid neck/arm faces outside the shoulder bridge.
+        field=min(half*(1-abs(cross)),z-bottom,1.322-z)
+        return field,cross
+    pv=[];pw=[];pf=[];param=[];index={}
+    bf=[]
+    body.data.calc_loop_triangles()
+    for tr in body.data.loop_triangles:
+        ids=list(tr.vertices)
+        if min(verts[k].z for k in ids)<.78 or max(verts[k].z for k in ids)>1.36 or max(abs(verts[k].x) for k in ids)>.225:continue
+        bf.append(ids)
+    def vertex(p,w,u):
+        key=tuple(round(q,7) for q in p)
+        if key not in index:
+            index[key]=len(pv);pv.append(p.copy());pw.append(w);param.append(max(0.,min(1.,.5+.5*u)))
+        return index[key]
+    for ids in bf:
+        ring=[]
+        for k in ids:
+            p=verts[k];d,u=strip(p);ring.append((p,_weights(body,[k],p),d,u))
+        out=[]
+        for start,finish in zip(ring,ring[1:]+ring[:1]):
+            p,w,d,u=start;q,x,e,v=finish
+            if d>=0:out.append(start)
+            if (d>=0)!=(e>=0):
+                t=d/(d-e)
+                r=p.lerp(q,t);rw={k:w.get(k,0)*(1-t)+x.get(k,0)*t for k in set(w)|set(x)}
+                out.append((r,rw,0.,u*(1-t)+v*t))
+        if len(out)>=3:
+            f=[vertex(p,w,u) for p,w,d,u in out]
+            if len(set(f))>=3:pf.append(f)
+    # A short free-hanging rear tail is sewn to the same surface boundary,
+    # not a detached rigid plate. It settles over the upper skirt, preserves
+    # the width/border coordinate, and follows pelvis rather than arm.
+    edges={};dirs={}
+    for f in pf:
+        for a,b in zip(f,f[1:]+f[:1]):
+            e=tuple(sorted((a,b)));edges[e]=edges.get(e,0)+1;dirs[e]=(a,b)
+    tail_edges=[dirs[e] for e,count in edges.items() if count==1 and all(pv[k].y>.015 and pv[k].z<.86 for k in e)]
+    nextrows={}
+    for j in range(1,5):
+        for k in {q for e in tail_edges for q in e}:
+            t=j/4;v=pv[k].copy();v.z-=.102*t
+            sk=skirt_layer(v.x,v.z,True)
+            if sk is not None:
+                # start at real panel boundary, ease over actual skirt curve.
+                v.y=v.y*(1-t)+sk.y*t+.007*math.sin(math.pi*t)
+            else:v.y+=.010*t
+            key=(j,k);nextrows[key]=len(pv);pv.append(v);param.append(param[k])
+            w={name:val*(1-.85*t) for name,val in pw[k].items()};w['pelvis']=w.get('pelvis',0.)+.85*t;pw.append(w)
+        for a,b in tail_edges:
+            p0=a if j==1 else nextrows[(j-1,a)];p1=b if j==1 else nextrows[(j-1,b)]
+            pf.append((p1,p0,nextrows[(j,a)],nextrows[(j,b)]))
+    if not pv:raise RuntimeError('Pallu topology clip yielded no surface')
+    ma=cloth.copy();ma.name='Continuous pallu cloth and woven gold edging'
+    nt=ma.node_tree
+    bs=nt.nodes.get('Principled BSDF')
+    attr=nt.nodes.new('ShaderNodeAttribute');attr.attribute_name='Master pallu width'
+    ramp=nt.nodes.new('ShaderNodeValToRGB');rr=ramp.color_ramp
+    green=tuple(cloth.diffuse_color);gold=tuple(border.diffuse_color)
+    rr.elements[0].position=0.;rr.elements[0].color=gold
+    rr.elements[1].position=1.;rr.elements[1].color=gold
+    for t,c in ((.09,gold),(.105,green),(.895,green),(.91,gold)):
+        el=rr.elements.new(t);el.color=c
+    nt.links.new(attr.outputs['Fac'],ramp.inputs[0]);nt.links.new(ramp.outputs[0],bs.inputs['Base Color'])
+    drape=_mesh(body,objects,'Lakshmi continuous waist shoulder pallu',pv,pf,[ma],pw,rig)
+    skinmod=next(m for m in body.modifiers if m.type=='ARMATURE')
+    next(m for m in drape.modifiers if m.type=='ARMATURE').use_deform_preserve_volume=skinmod.use_deform_preserve_volume
+    at=drape.data.attributes.new(name='Master pallu width',type='FLOAT',domain='POINT')
+    for v,u in zip(at.data,param):v.value=u
+    # Smooth only paired fabric surface, then offset outward as one mid-sheet.
+    sub=drape.modifiers.new('Continuous cloth smooth surface','SUBSURF');sub.levels=1;sub.render_levels=1
+    dis=drape.modifiers.new('Pallu above fitted blouse','DISPLACE');dis.direction='NORMAL';dis.strength=.012;dis.mid_level=0.
+    relief=drape.vertex_groups.new(name='Subtle gravity fold relief')
+    for i,(p,u) in enumerate(zip(pv,param)):
+        if .10<u<.90:
+            amp=.35+.55*(.5+.5*math.cos(5*math.pi*u))
+            if p.y>.02:amp=min(1.,amp+.10)
+            relief.add([i],amp,'REPLACE')
+    fold=drape.modifiers.new('Soft physical cloth ridges','DISPLACE');fold.direction='NORMAL';fold.strength=.0035;fold.mid_level=0.;fold.vertex_group=relief.name
+    sol=drape.modifiers.new('Pallu physical thickness','SOLIDIFY');sol.thickness=.0024;sol.offset=1.
+    # Reuse CC0 helper skirt topology; maintain hem/waist with smooth pelvis/leg weights.
     skirt=_mesh(body,objects,'Lakshmi waist wrap and gravity pleats',sv,[list(p.vertices) for p in old_skirt.data.polygons],[cloth,border],sw,rig,[p.material_index for p in old_skirt.data.polygons])
     _seat_shape(skirt,rig)
-    _collision_mod(skirt,proxy,.004,1,.0028)
+    _collision_mod(skirt,proxy,.008,1,.0028)
     # Never remove skin beneath an animated garment: a raised hem must
     # reveal real calves and knees. The unmasked proxy is still the
     # collision target; visible clipping remains a defect, not a mask trick.

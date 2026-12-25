@@ -118,16 +118,22 @@ function hand(m, k, A) {
           q.clone().multiply(axes(an, dir)),
         );
       }
+      const refined=k.character==='krishna'&&!!interaction;
+      // Keep animated centerlines and all mesh index counts; taper the
+      // distal pad and flatten oversize knuckles only for E002 Krishna.
+      const rr=refined?[1.08,.90,.76,.55,.01]:[1.23,.99,.88,.73,.01];
+      const rz=refined?[1.06,.91,.74,.54,.01]:[1.13,.97,.86,.73,.01];
+      const ww=refined&&j===4?width*.88:width;
       const pts = arr.map(([x, y, z], i) => [
         x,
         y,
         z,
-        width * [1.23, 0.99, 0.88, 0.73, 0.01][i],
-        width * [1.13, 0.97, 0.86, 0.73, 0.01][i],
+        ww*rr[i],
+        ww*rz[i],
       ]);
       m.lock(pts, skin, 0.385, 0.025, dir, 10, 3, false, (p, a, f, r) => [
         p,
-        0.91 + 0.115 * sin(PI * f) + 0.03 * cos(a),
+        refined?0.95+0.045*sin(PI*f)+0.022*cos(a):0.91 + 0.115 * sin(PI * f) + 0.03 * cos(a),
       ]);
     };
     for (let j = 0; j < 4; j++) {

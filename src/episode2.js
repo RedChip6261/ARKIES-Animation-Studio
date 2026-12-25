@@ -42,12 +42,12 @@ const handCup=(a,side,pos,sign,weight,tilt=0)=>{
  const v=tilt*Math.PI/180, axis=[0,Math.cos(v),Math.sin(v)];
  // Blender cup is pivoted at its base, 16 source units below its authored
  // position. Apply the exact transformed vessel center for tilt and rim.
- const center=[pos[0],pos[1]-16+16*axis[1],pos[2]+16*axis[2]], y=2*axis[1],z=2*axis[2];
+ const center=[pos[0],pos[1]-16+16*axis[1],pos[2]+16*axis[2]], y=-2*axis[1],z=-2*axis[2];
  contact(a,side,[center[0]+sign*17.4,center[1]+y,center[2]+z],[-sign,0,0],[0,-.1*Math.cos(v)-Math.sin(v),Math.cos(v)-.1*Math.sin(v)],weight,hold,"cup","cup",{center,axis,minH:-13,maxH:16,radius0:10.6,radius1:17.2});
 };
 // Absolute-world stance anchors: alternating swing arcs follow the actual
 // blocked path instead of a fast source walk looping under a slow root.
-function walkWindow(a,t,ranges,pathKeys,yawAt=()=>a.yaw){
+function walkWindow(a,t,ranges,pathKeys,yawAt=()=>a.yaw,endFoot=null){
  let blend=0;
  for(const [start,end] of ranges){
    blend=Math.max(blend,window(t,start,start+.24,end-.24,end));
@@ -63,7 +63,7 @@ function walkWindow(a,t,ranges,pathKeys,yawAt=()=>a.yaw){
      let last=footAt(start,side), foot=last.clone();
      for(let i=j;i<count;i+=2){
        const a0=start+i*dt, b0=start+(i+1)*dt;
-       const next=footAt(i>=count-2?end:Math.min(end,b0+dt*.35),side);
+       const next=i>=count-2&&endFoot?endFoot(side):footAt(i>=count-2?end:Math.min(end,b0+dt*.35),side);
        if(t<a0){foot=last.clone();break;}
        if(t<=b0){const u=sat((t-a0)/dt);foot=last.clone().lerp(next,G(u,0,1));foot.y+=Math.sin(Math.PI*u)**2*9.3*sc[1];break;}
        last=next;foot=last.clone();
@@ -83,10 +83,15 @@ export function episode2State(frame48){
    const arriving=t<1.45, leaving=t>46.5;
    // Approach along the open courtyard in front of the step. Back into
    // the seat only once both feet can stay planted in front of its riser.
-   const kp=curve(t,[[0,[-165,145]],[1.45,[-75,105]],[2.65,[-75,0]],
-     [46.5,[-75,0]],[48.05,[-75,105]],[50,[-115,135]]]);
+   const kpKeys=[[0,[-165,145]],[1.45,[-75,105]],[2.65,[-75,0]],
+     [46.5,[-75,0]],[48.05,[-75,105]],[50,[-115,135]]];const kp=curve(t,kpKeys);
    const kyaw=arriving?mix(103,20,G(t,.82,1.45)):mix(20,132,G(t,48.1,49.6));
    K=person('krishna',kp,kyaw,arriving?'walk':leaving&&t>48.05?'walk':'stepSit',t>24?'worry':'disappointed',frame48);
+   if(arriving){
+     const seatM=new T.Matrix4().compose(V(-75,0,0),rot(0,20,0),V(1,1,1));
+     walkWindow(K,t,[[0,1.45]],kpKeys,at=>mix(103,20,G(at,.82,1.45)),side=>V(side*39,21.99,124).applyMatrix4(seatM));
+     K.bodyDrop=7*window(t,.87,1.04,1.3,1.45);
+   }
    if(t>=1.45&&t<2.1){K.fromMotion='walk';K.fromFrame=1.45*48;K.blend=G(t,1.45,2.1)}
    if(t>48.05&&t<48.8){K.fromMotion='stepSit';K.fromFrame=48.05*48;K.blend=G(t,48.05,48.8)}
    K.seatBlend=G(t,1.45,2.65)*(1-G(t,46.5,48.05));K.lean=mix(3,9,K.seatBlend);K.headPitch=t<6.9?10:4;
@@ -201,8 +206,8 @@ export function episode2State(frame48){
    contact(L,'Near',[160,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support,"lid","lid");
    pot=.9*window(t,100,112,130,134);
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
-   const h=ref.head.clone().add(V(29,34,24).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
-   contact(L,'Far',h.toArray(),[0,-1,-.15],[-1,0,.06],window(t,133.0,134.65,136.5,137.65),support,"touch","hair");
+   const h=ref.head.clone().add(V(36,54,8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
+   contact(L,'Far',h.toArray(),[-.64,-.76,-.1],[-.84,.42,-.10],window(t,133.0,134.65,136.5,137.65),support,"touch","hair");
    // One comforting glance, then avert her head while keeping the tear
    // unseen by Krishna. His final gaze leads from portrait down to seal.
    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);

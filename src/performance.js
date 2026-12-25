@@ -308,6 +308,11 @@ function expression(k,o) {
  k.face={lift,brow,lid,smile,open,width,eyeX,eyeY};
 }
 function editPose(k,o){
+  if(o.e2Hands&&o.bodyDrop){
+    const drop=Math.max(0,Math.min(10,o.bodyDrop));k.root.y-=drop;
+    for(const a of k.arms)for(const p of [a.S,a.E,a.W])p.y-=drop;
+    for(const l of k.legs)l.p.y-=drop;
+  }
   if(o.lean){
     const old=k.upper.clone().invert();k.upper.multiply(rot(limit(o.lean,-35,35)));
     const q=k.upper.clone().multiply(old);
@@ -346,6 +351,17 @@ function editPose(k,o){
     }
     if(o.fingers?.[n])a.curls=o.fingers[n].map(x=>sat(x));
     const hit=o.contact?.[n];
+    if(o.e2Hands&&k.character==='lakshmi'&&!ik&&!fk){
+      // Avoid idle forearm/hand entering the fitted sari at her hip while
+      // turning away. Small outward and forward rest target, preserving
+      // shoulder/forearm lengths and all authored full-contact poses.
+      const old=a.W.clone(),target=old.clone();
+      target.x=k.root.x+s*Math.max(99,Math.abs(old.x-k.root.x));
+      target.z=Math.max(20,old.z);target.y+=4;
+      const d=target.clone().sub(a.S);if(d.length()>184.8)target.copy(a.S).add(d.setLength(184.8));
+      const clear=armPose(k,j,a.S,target,V(s*.50,-.88,-.6),a.grip,a.drive);
+      Object.assign(a,clear);a.handQ=orient(s,V(-s,0,.12),V(.03*s,-1,.16));
+    }
     if(hit){
       const amount=sat(hit.weight??1), before=a.curls?.slice()??INTERACTIONS.relax.curl.slice(), q=orient(s,V(...hit.normal),V(...hit.fingers));
       const aim=V(...hit.point).sub(V(-7*s,-17,0).applyQuaternion(q));
@@ -355,7 +371,7 @@ function editPose(k,o){
       Object.assign(a,arm);a.handQ=oldQ.slerp(q,amount);
       a.curls=hit.curls?.map((x,i)=>mix(o.e2Hands?before[i]:a.grip,x,amount))??a.curls;
       if(o.e2Hands){
-        const profile=INTERACTIONS[hit.profile]??INTERACTIONS.support;
+        const profile=(o.character==="lakshmi"&&hit.profile==="pinch"?INTERACTIONS.elderPinch:INTERACTIONS[hit.profile])??INTERACTIONS.support;
         // Reach, wrap, release in joint space; preserve independent thumb flex.
         const phase=amount*amount*(3-2*amount);
         a.curls=before.map((x,i)=>mix(x,profile.curl[i],phase));

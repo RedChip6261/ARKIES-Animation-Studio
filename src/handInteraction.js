@@ -8,6 +8,7 @@ export const INTERACTIONS = Object.freeze({
   pitcher: {curl:[.68,.73,.77,.80,.54],spread:.05,oppose:.68},
   churn:{curl:[.58,.63,.67,.71,.61],spread:.07,oppose:.68},
   pinch: {curl:[.50,.32,.53,.61,.65],spread:.16,oppose:.71},
+  elderPinch: {curl:[.50,.74,.78,.81,.65],spread:.16,oppose:.71},
   support:{curl:[.14,.21,.27,.32,.25],spread:.5,oppose:.22},
   receive:{curl:[.27,.33,.37,.42,.32],spread:.23,oppose:.34},
   touch:{curl:[.11,.16,.20,.28,.17],spread:.38,oppose:.16},

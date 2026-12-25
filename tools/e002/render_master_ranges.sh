@@ -8,14 +8,18 @@ mkdir -p "$OUT"
 node tools/e002/build_direction.mjs
 node tools/e002/test_staging.mjs
 E002_PLAN_ONLY=1 bash tools/e002/render_episode.sh "$OUT/lock" >"$OUT/source-lock.log"
-python tools/e002/master_diagnostic_plan.py --ids "$IDS" --groups "$GROUPS_N" --out "$OUT/plan.json"
 KEY="$(cat "$OUT/lock/render-key.txt")";export KEY
+reuse=()
+if test -n "${MASTER_KEEP_RECEIPTS:-}";then
+ reuse=(--existing "$MASTER_KEEP_RECEIPTS" --render-key "$KEY")
+fi
+python tools/e002/master_diagnostic_plan.py --ids "$IDS" --groups "$GROUPS_N" --out "$OUT/plan.json" "${reuse[@]}"
 python - "$OUT/plan.json" "$GROUP" <<'PY' >"$OUT/group.tsv"
 import json,sys
 p=json.load(open(sys.argv[1]));g=int(sys.argv[2])
 for r in p['groups'][g]:print(r['range_id'],r['cut'],r['start'],r['end'],r['offset'],r['span'],r['frames'],sep='\t')
 PY
-while IFS=$'\t' read -r id cut start end off span count; do
+while IFS=$'\t' read -r id cut start end off span count <&3; do
  D="$OUT/$id";mkdir -p "$D"
  # Respect durable same-key receipts. Never reuse prior rejected geometry.
  if test -s "$D/receipt.json" && test -s "$D/shot.mp4";then
@@ -47,7 +51,7 @@ PYQA
  blender -t "${E002_BLENDER_THREADS:-4}" -b "$D/cache/Shot.blend" --python-exit-code 82 -P tools/e002/render_set.py -- "$D/cache" "$D/render" >"$D/render.log" 2>&1
  test "$(find "$D/render" -name 'frame_*.png' | wc -l)" = "$count"
  ffmpeg -nostdin -v error -framerate 24 -start_number 1 -i "$D/render/frame_%04d.png" -an -c:v libx264 -crf 17 -preset fast -pix_fmt yuv420p -threads 2 "$D/shot.mp4"
- ffmpeg -v error -xerror -i "$D/shot.mp4" -f null -
+ ffmpeg -nostdin -v error -xerror -i "$D/shot.mp4" -f null -
  ffprobe -v error -select_streams v:0 -show_entries stream=width,height,nb_frames,avg_frame_rate -of json "$D/shot.mp4" > "$D/probe.json"
  python - "$D" "$start" "$end" "$count" <<'PY'
 import hashlib,json,os,pathlib,sys
@@ -66,4 +70,14 @@ PY
  test ! -s "$D/render/master_cloth_qa.json" || cp "$D/render/master_cloth_qa.json" "$D/cloth_qa.json"
  rm "$D/render"/frame_*.png "$D/cache/Shot.pc2"
  echo "Native diagnostic range $id complete, $count frames"
-done < "$OUT/group.tsv"
+done 3< "$OUT/group.tsv"
+# Every assigned range must exist and match its real output, not merely an exit 0.
+python - "$OUT" <<'PYGATE'
+import json,pathlib,hashlib,os,sys
+d=pathlib.Path(sys.argv[1]);expected=[line.split('\t') for line in (d/'group.tsv').read_text().splitlines() if line]
+for ident,cut,start,end,off,span,count in expected:
+ p=d/ident;r=json.loads((p/'receipt.json').read_text())
+ assert r['render_key']==os.environ['KEY'] and r['start']==int(start) and r['end']==int(end) and r['frames']==int(count),ident
+ assert hashlib.sha256((p/'shot.mp4').read_bytes()).hexdigest()==r['sha256'],ident
+print('All assigned native ranges covered:',len(expected),sum(int(r[-1]) for r in expected),'frames')
+PYGATE
