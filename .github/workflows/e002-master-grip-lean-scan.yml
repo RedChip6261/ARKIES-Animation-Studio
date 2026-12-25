@@ -1,0 +1,27 @@
+name: E002 source lean-assisted elder wrist support scan (not approval)
+on:
+  push:
+    branches: ["codezero/e002-master-production-recovery"]
+    paths: [".github/workflows/e002-master-grip-lean-scan.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rank source-only physical pose candidates
+        run: |
+          mkdir -p "$RUNNER_TEMP/scan"
+          node tools/e002/courtyard_grip_lean_search.mjs knot > "$RUNNER_TEMP/scan/lean-ranked.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e002-grip-lean-ranked
+          path: ${{ runner.temp }}/scan
+          retention-days: 14
