@@ -253,7 +253,7 @@ export function arms(m, k) {
       0.048,
     );
     // Layered linen bracers, narrow gilt stops and russet binding.
-    if(tied && s===-1)sealThread(m,A);
+    if(tied && s===-1)sealThread(m,A,k.threadTightness);
     if(d.id==="shiva"||d.id==="ila"||d.id==="guru"){
       m.move(local(W,L),()=>{
         const metal=d.id==="ila",h=metal?8:d.id==="guru"?5:27;

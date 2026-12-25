@@ -35,5 +35,13 @@
 <path d="M45 356Q74 342 101 331M48 379Q79 368 102 351M64 421Q96 400 110 376M211 335Q240 348 254 369M213 350Q239 374 253 400" fill="none" stroke="#dfb574" stroke-width="2" stroke-linecap="round" opacity=".38"/>
 <path d="M42 351L61 440M75 338L86 440M225 335L239 440" fill="none" stroke="#392d2a" stroke-width="2" opacity=".32"/>
 <rect width="320" height="440" filter="url(#grain)" opacity=".45" fill="#ab9068"/>
+<!-- The heirloom painting explicitly shows the father's own hand and knot:
+      a single anatomically drawn hand against the lower chest, not a second portrait. -->
+<path d="M250 440 Q229 413 203 392 L185 378 Q179 375 169 379 L161 395 Q189 414 209 440Z" fill="#614c3e" stroke="#503b32" stroke-width="2.2"/>
+<path d="M191 389 Q182 384 173 377 L157 369 Q146 369 134 365 L119 361 Q112 359 114 355 Q116 352 122 354 L137 357 L122 349 Q117 346 120 343 Q123 341 129 344 L145 351 L134 342 Q130 338 134 336 Q138 335 143 339 L156 349 L153 341 Q151 336 155 334 Q159 334 163 341 L171 355 Q176 360 180 362 L195 371Z" fill="url(#skin)" stroke="#6a4334" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M137 357 Q151 360 160 355 M145 351 Q155 355 163 354 M156 349 Q165 353 168 358 M152 366 Q164 369 173 365 M171 377 Q179 374 183 366" fill="none" stroke="#86583e" stroke-width="1.2" opacity=".76" stroke-linecap="round"/>
+<path d="M183 364 L176 377 M187 367 L180 381" stroke="#2c2626" stroke-width="3" stroke-linecap="round"/>
+<path d="M181 373 Q186 371 186 376 Q184 381 179 377 M182 376 L179 382" stroke="#292323" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M189 380 Q211 397 224 413" fill="none" stroke="#ad8157" stroke-width="2" opacity=".55"/>
 <rect x="9" y="9" width="302" height="422" rx="4" fill="none" stroke="#d0a76a" stroke-width="3" opacity=".65"/>
 </svg>

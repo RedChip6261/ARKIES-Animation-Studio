@@ -104,7 +104,7 @@ export function company(canvas){
    const [sx,sy,sz]=characterScale(id);
    const o={...a,thread,character:id,stoneX:50/sx,stoneY:410/sy,stoneZ:180/sz,...dialogue};
    if(a.ikSide&&a.ikSide!=='off')o.ik={[a.ikSide]:[a.ikX??90,a.ikY??395,a.ikZ??82]};
-   const k=perform(driver,Math.max(0,(t+(a.offset||0))),o);k.character=id;k.thread=!!thread;k.palette=palette;
+   const k=perform(driver,Math.max(0,(t+(a.offset||0))),o);k.character=id;k.thread=!!thread;k.palette=palette;k.threadTightness=a.threadTightness||0;
    writePose(k,a,c);if(c.grasp)graspPose(k,a,c,t);
    portrait(face,expression,k);skull.position.copy(k.head);skull.quaternion.copy(k.headQ);
    wardrobe(fabric,k);arms(hands,k);

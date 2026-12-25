@@ -1,0 +1,138 @@
+name: E002 repair proof only
+on:
+  push:
+    branches: ["codezero/e002-character-staging-repair"]
+    paths: [".github/workflows/e002-repair-proof.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  E002_WIDTH: "360"
+  E002_HEIGHT: "640"
+  E002_SAMPLES: "8"
+  E002_DENOISE: "1"
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - {mode: motion, cut: 8}
+          - {mode: motion, cut: 9}
+          - {mode: motion, cut: 10}
+          - {mode: still, cut: 1}
+          - {mode: still, cut: 2}
+          - {mode: still, cut: 5}
+          - {mode: still, cut: 13}
+          - {mode: still, cut: 19}
+          - {mode: still, cut: 20}
+          - {mode: still, cut: 24}
+          - {mode: still, cut: 32}
+          - {mode: still, cut: 33}
+          - {mode: still, cut: 34}
+          - {mode: still, cut: 35}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install offline renderer tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core libglib2.0-0 libx11-6 libxi6 libxrender1 libgl1 libxxf86vm1 libsm6
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender-4.3.2
+          key: blender-linux-x64-4.3.2-release
+      - name: Blender 4.3.2
+        run: |
+          if [ ! -x "$HOME/blender-4.3.2/blender" ]; then
+            curl --fail --location --retry 8 --retry-all-errors --retry-delay 8 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+            mkdir -p "$HOME/blender-4.3.2"
+            tar -xf /tmp/blender.tar.xz --strip-components=1 -C "$HOME/blender-4.3.2"
+          fi
+          "$HOME/blender-4.3.2/blender" --version
+          echo "$HOME/blender-4.3.2" >> "$GITHUB_PATH"
+      - name: Render exact repair proof
+        run: bash tools/e002/render_repair_proof.sh "$RUNNER_TEMP/proof" "${{ matrix.mode }}" "${{ matrix.cut }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repair-proof-${{ matrix.mode }}-${{ matrix.cut }}
+          path: |
+            ${{ runner.temp }}/proof/shot_*/shot.mp4
+            ${{ runner.temp }}/proof/shot_*/still.png
+            ${{ runner.temp }}/proof/shot_*/first.png
+            ${{ runner.temp }}/proof/shot_*/last.png
+            ${{ runner.temp }}/proof/shot_*/proof_receipt.json
+            ${{ runner.temp }}/proof/shot_*/*.log
+            ${{ runner.temp }}/proof/source-lock.log
+          if-no-files-found: warn
+          retention-days: 14
+  assemble:
+    needs: proof
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install QA assembly
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core python3-pil
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: repair-proof-*
+          path: ${{ runner.temp }}/proof
+          merge-multiple: true
+      - name: Assemble exact 4.625-second contiguous sequence and original audio
+        run: |
+          mkdir -p renders/e002/repair-proof
+          python3 - "$RUNNER_TEMP/proof" <<'PY'
+          import json,pathlib,sys,hashlib
+          d=pathlib.Path(sys.argv[1]);pts=787;files=[]
+          for i in (8,9,10):
+              p=d/f'shot_{i:02d}'/'shot.mp4';r=json.loads((p.parent/'proof_receipt.json').read_text())
+              assert r['start_frame24']==pts and hashlib.sha256(p.read_bytes()).hexdigest()==r['sha256']
+              pts+=r['frames'];files.append(p)
+          assert pts==898
+          (d/'concat.txt').write_text(''.join("file '"+str(p)+"'\n" for p in files))
+          # Use exact original measured dialogue clipped to actual proof window.
+          timing=json.loads(pathlib.Path('audio/voices/E002/verified_timing.json').read_text())
+          a,b=787*2000,898*2000
+          cues=[c for c in timing['cues'] if c['end_sample']>a and c['start_sample']<b]
+          def stamp(s):
+              ms=round(s/48);h,ms=divmod(ms,3600000);m,ms=divmod(ms,60000);sec,ms=divmod(ms,1000)
+              return f'{h:02}:{m:02}:{sec:02},{ms:03}'
+          (d/'proof.te.srt').write_text(''.join(f"{i}\n{stamp(max(0,c['start_sample']-a))} --> {stamp(min(b-a,c['end_sample']-a))}\n{c['text_te']}\n\n" for i,c in enumerate(cues,1)))
+          PY
+          ffmpeg -v error -f concat -safe 0 -i "$RUNNER_TEMP/proof/concat.txt" -i audio/voices/E002/E002_dialogue_150s_48kHz_mono.flac -vf "setpts=N/(24*TB),subtitles=$RUNNER_TEMP/proof/proof.te.srt:fontsdir=audio/fonts:force_style='Fontname=Noto Sans Telugu,FontSize=17,Outline=1.6,MarginV=36'" -af "atrim=start_sample=1574000:end_sample=1796000,asetpts=PTS-STARTPTS" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart renders/e002/repair-proof/E002_knot_8-10_motion_review.mp4
+          ffmpeg -v error -xerror -i renders/e002/repair-proof/E002_knot_8-10_motion_review.mp4 -f null -
+          ffprobe -v error -show_streams -show_format -of json renders/e002/repair-proof/E002_knot_8-10_motion_review.mp4 > renders/e002/repair-proof/probe.json
+          python3 - "$RUNNER_TEMP/proof" <<'PY'
+          import json,sys,pathlib
+          from PIL import Image,ImageDraw
+          out=pathlib.Path('renders/e002/repair-proof');j=json.loads((out/'probe.json').read_text())
+          v,a=j['streams'];assert (v['width'],v['height'],int(v['nb_frames']),v['avg_frame_rate'])==(360,640,111,'24/1')
+          assert abs(float(v['duration'])-4.625)<.02 and abs(float(a['duration'])-4.625)<.022
+          root=pathlib.Path(sys.argv[1]);cuts=[1,2,5,13,19,20,24,32,33,34,35]
+          sheet=Image.new('RGB',(4*240,3*448),'#181818');draw=ImageDraw.Draw(sheet)
+          for k,i in enumerate(cuts):
+              q=Image.open(root/f'shot_{i:02d}'/'still.png').convert('RGB');q.thumbnail((240,427))
+              x,y=(k%4)*240,(k//4)*448;sheet.paste(q,(x,y));draw.text((x+6,y+428),f'Cut {i:02d}',fill='white')
+          sheet.save(out/'E002_repair_representative.jpg',quality=93)
+          (out/'README.md').write_text('Native 360×640 proof only, exact original audio trim; artistic review pending. No full episode render.\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: E002-repair-motion-and-stills
+          path: renders/e002/repair-proof
+          retention-days: 14
+      - name: Preserve proof only on isolated branch
+        if: github.ref == 'refs/heads/codezero/e002-character-staging-repair'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add renders/e002/repair-proof
+          git commit -m "Preserve exact E002 repair motion proof [skip ci]"
+          git push origin HEAD:codezero/e002-character-staging-repair

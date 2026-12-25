@@ -61,7 +61,8 @@ def frame_portrait(x,y,z):
  panel=bpy.context.object;panel.name='Original illustrated father portrait';panel.scale=(.193,.244,1);assign(panel,painting)
 def lamp(loc):
  p=lathe('Diya',[(0,0),(.01,.045),(.024,.053),(.043,.035),(.044,.026),(.019,.019)],brass);p.location=loc
- sphere('Lamp flame',(loc[0],loc[1],loc[2]+.063),(.008,.008,.03),warm)
+ flame=sphere('Lamp flame',(loc[0],loc[1],loc[2]+.063),(.008,.008,.024),warm)
+ p=warm.node_tree.nodes.get('Principled BSDF');p.inputs['Emission Color'].default_value=(1,.33,.025,1);p.inputs['Emission Strength'].default_value=3.0
 def plant(loc):
  claypot('Tulsi pot',loc,.13,.19)
  for j in range(10):
@@ -114,12 +115,14 @@ def interior(sceneid):
  if sceneid==3:
   box('Old clay stove hearth',(.449,-.425,.36),(.68,.58,.67),stone,.045)
   box('Hearth mouth',(.449,-.727,.22),(.28,.055,.23),dark)
-  p=lathe('Cooking vessel',[(0,.15),(.02,.194),(.14,.23),(.23,.205),(.25,.174),(.27,.178),(.27,.154),(.25,.147),(.12,.04)],clay)
+  p=lathe('Cooking vessel',[(0,.112),(.02,.151),(.14,.176),(.23,.157),(.25,.135),(.27,.139),(.27,.118),(.25,.112),(.12,.04)],clay)
   p.location=(.449,-.429,.69)
-  cap=lathe('Lid',[(0,.18),(.02,.18),(.045,.15),(.063,.034),(.09,.035),(.095,.02)],rim)
+  cap=lathe('Lid',[(0,.141),(.02,.141),(.045,.117),(.063,.034),(.09,.035),(.095,.02)],rim)
   cap.location=(.449,-.429,.958)
   for f,prop in enumerate(props,1):
-   cap.rotation_euler.x=.025*prop['pot']*sin(f*.7);cap.keyframe_insert('rotation_euler',frame=f)
+   cap.rotation_euler.x=.055*prop['pot']*sin(f*.85)
+   cap.rotation_euler.y=.028*prop['pot']*cos(f*.72);cap.location.z=.958+.0035*prop['pot']*abs(sin(f*.68))
+   cap.keyframe_insert('rotation_euler',frame=f);cap.keyframe_insert('location',frame=f)
   # Localized animated volume, not opaque white strings. Low density
   # is modulated by procedural noise and a soft radial fade; image remains native 3D.
   if meta['cut']==24:
@@ -137,6 +140,20 @@ def interior(sceneid):
      b.location.x=.449+.035*sin(f*.08+j*1.3);b.location.y=-.429+.025*cos(f*.06+j);b.location.z=1.10+j*.095+.018*sin(f*.065+j)
      b.keyframe_insert('location',frame=f)
 sceneid=props[0]['scene'];home() if sceneid==1 else interior(sceneid)
+if sceneid==2:
+    portrait=bpy.data.objects.new('Heirloom portrait hinge at frame center',None)
+    scene.collection.objects.link(portrait);portrait.location=(-.315,.335,1.41);bpy.context.view_layer.update()
+    for name in ('Father portrait dark teak frame','Ochre painted portrait field','Original illustrated father portrait'):
+        ob=bpy.data.objects.get(name)
+        if ob:
+            w=ob.matrix_world.copy();ob.parent=portrait;ob.matrix_parent_inverse=portrait.matrix_world.inverted();bpy.context.view_layer.update();ob.matrix_world=w
+    for f,p in enumerate(props,1):
+        portrait.rotation_euler.y=math.radians(p.get('portraitTilt',-5))
+        portrait.keyframe_insert('rotation_euler',frame=f)
+
+sys.path.insert(0,str(pathlib.Path(__file__).parent))
+from lived_in_sets import dress
+dress(scene,sceneid,meta,(mat,box,cyl,sphere,lathe,pipe,assign),(clay,rim,earth,stone,wood,ochre,wallbase,tile,dark,brass,leaf))
 def soft_shadow(name,x,y,z,rx,ry):
     m=bpy.data.materials.new(name);m.use_nodes=True;n=m.node_tree;n.nodes.clear()
     tex=n.nodes.new('ShaderNodeTexCoord');scale=n.nodes.new('ShaderNodeVectorMath');scale.operation='SUBTRACT';scale.inputs[1].default_value=(.5,.5,0)
@@ -153,6 +170,21 @@ for j,n in enumerate(meta['bones']):
   x,y,z=jointdata[f-1,j];ob.location=(x,y-.025,.003);ob.hide_render=bool(z>.14);ob.keyframe_insert('location',frame=f);ob.keyframe_insert('hide_render',frame=f)
 if sceneid==1:soft_shadow('Seat contact',-.23,.016,.443,.24,.16)
 
+if sceneid==1:
+    # Existing work is visible before the boy arrives. The churn rod is a
+    # real moving prop, then stays in the vessel after Lakshmi releases it.
+    churnbase=Vector(world(props[0].get('churn',[155,205,130])))
+    sb=churnbase-Vector((0,0,.125))
+    box('Churning low stone support',(sb.x,sb.y,sb.z-.245),(.26,.25,.49),wood,.015)
+    ch=lathe('Traditional buttermilk churn',[(0,.06),(.015,.080),(.075,.114),(.16,.112),(.19,.099),(.21,.11),(.21,.091),(.18,.088),(.035,.055)],clay,44)
+    ch.location=sb
+    surface=cyl('Churn milk surface',(sb.x,sb.y,sb.z+.163),.083,.004,milk,44)
+    rod=cyl('Churn wooden spindle',(0,0,0),.013,.29,wood,16)
+    grip=cyl('Churn grip crossbar',(0,0,0),.016,.09,wood,16);grip.rotation_euler.y=pi/2
+    for f,p in enumerate(props,1):
+        h=Vector(world(p.get('churnHandle',[155,245,130])))
+        rod.location=h-Vector((0,0,.145));grip.location=h
+        rod.keyframe_insert('location',frame=f);grip.keyframe_insert('location',frame=f)
 cup=lathe('Buttermilk cup',[(0,.028),(.009,.031),(.018,.037),(.069,.049),(.092,.052),(.096,.051),(.096,.046),(.088,.045),(.018,.027),(.009,0)],clay)
 liquid=cyl('Buttermilk inside cup',(0,0,.073),.045,.003,milk,48);liquid.parent=cup
 pitcher=lathe('Pouring pitcher',[(0,.053),(.015,.061),(.069,.082),(.122,.077),(.153,.044),(.19,.051),(.192,.045),(.15,.039),(.08,.028)],clay)
@@ -162,7 +194,11 @@ stream=cyl('Pouring buttermilk stream',(0,0,0),.007,1,milk,16)
 for f,p in enumerate(props,1):
  cup.location=Vector(world(p['cup']))-Vector((0,0,.048));cup.keyframe_insert('location',frame=f);cup.rotation_euler.x=math.radians(p.get('cupTilt',0));cup.keyframe_insert('rotation_euler',frame=f)
  pitcher.location=Vector(world(p['pitcher']))-Vector((0,0,.137));pitcher.rotation_euler.y=math.radians(p['pitch']);pitcher.keyframe_insert('location',frame=f);pitcher.keyframe_insert('rotation_euler',frame=f)
- pitcher.hide_render=sceneid!=1;pitcher.keyframe_insert('hide_render',frame=f)
+ # Visibility is not inherited by Blender children: explicitly hide lip
+ # and handle when the pitcher leaves the courtyard. Camera raycasts traced
+ # the apparent sari skin patches to these two detached clay objects.
+ for ob in (pitcher,handle,spout):
+  ob.hide_render=sceneid!=1;ob.keyframe_insert('hide_render',frame=f)
  # Keep a continuous pour tethered to the upper lip and cup interior.
  start=Vector((-.092,0,.181));start.rotate(pitcher.rotation_euler);start+=pitcher.location
  end=Vector(world(p['cup']))+Vector((0,0,.024));delta=end-start
@@ -184,28 +220,46 @@ if meta['cut']==13:
     hero.hide_render=True
     for co in bpy.data.collections:
         if co.name.startswith('Independent Lakshmi'):co.hide_render=True
-if meta['cut']==35:
-    glowmat=bpy.data.materials.new('Warm seal pulse');glowmat.use_nodes=True
-    n=glowmat.node_tree;n.nodes.clear()
-    e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(1,.46,.075,1);e.inputs[1].default_value=2.5
-    output=n.nodes.new('ShaderNodeOutputMaterial');n.links.new(e.outputs[0],output.inputs[0])
-    orb=sphere('Tiny hidden golden pulse',(0,0,0),(.012,.012,.012),glowmat)
-    camera_frames=json.loads((P/'camera.json').read_text())
-    for f,p in enumerate(props,1):
-        loc=Vector(world(p['knot']));cam=Vector(camera_frames[f-1][1:4]);q=camera_frames[f-1][4:8];Q=Quaternion((q[3],q[0],q[1],q[2]))
-        orb.location=loc+(cam-loc).normalized()*.023+Q@Vector((.018,.021,0))
-        sec=(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48
-        amp=.02+.95*math.exp(-((sec-148.65)/.48)**2)
-        orb.scale=(.0045*amp,)*3
-        orb.keyframe_insert('location',frame=f);orb.keyframe_insert('scale',frame=f)
-    scene.use_nodes=True;cn=scene.node_tree;cn.nodes.clear()
-    layers=cn.nodes.new('CompositorNodeRLayers');glare=cn.nodes.new('CompositorNodeGlare');glare.glare_type='FOG_GLOW';glare.quality='MEDIUM';glare.threshold=1.5
-    out=cn.nodes.new('CompositorNodeComposite');cn.links.new(layers.outputs['Image'],glare.inputs['Image']);cn.links.new(glare.outputs['Image'],out.inputs['Image'])
 # Preserve the original vertex palette but restore real incident light,
 # contact shadows, physically based materials and stable native resolution.
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
 from cinematic_look import apply_look
 apply_look(scene,hero,sceneid,meta,props,(mat,box,cyl,sphere,lathe,pipe,assign))
+if meta['cut']==35:
+    # Glow belongs to actual knot surface, not a detached bead/keyed sphere.
+    n=hero.data.materials[0].node_tree;p=n.nodes.get('Principled BSDF')
+    src=p.inputs['Base Color'].links[0].from_socket
+    g=n.nodes.new('ShaderNodeNewGeometry');center=n.nodes.new('ShaderNodeCombineXYZ')
+    dist=n.nodes.new('ShaderNodeVectorMath');dist.operation='DISTANCE'
+    n.links.new(g.outputs['Position'],dist.inputs[0]);n.links.new(center.outputs[0],dist.inputs[1])
+    fall=n.nodes.new('ShaderNodeMapRange');fall.clamp=True
+    fall.inputs['From Min'].default_value=.004;fall.inputs['From Max'].default_value=.022
+    fall.inputs['To Min'].default_value=1;fall.inputs['To Max'].default_value=0
+    n.links.new(dist.outputs['Value'],fall.inputs[0])
+    amp=n.nodes.new('ShaderNodeValue');amp.outputs[0].default_value=0
+    mult=n.nodes.new('ShaderNodeMath');mult.operation='MULTIPLY'
+    n.links.new(fall.outputs[0],mult.inputs[0]);n.links.new(amp.outputs[0],mult.inputs[1])
+    tint=n.nodes.new('ShaderNodeMixRGB');tint.blend_type='MIX';n.links.new(mult.outputs[0],tint.inputs[0]);n.links.new(src,tint.inputs[1]);tint.inputs[2].default_value=(1,.31,.035,1)
+    n.links.new(tint.outputs[0],p.inputs['Emission Color'])
+    boost=n.nodes.new('ShaderNodeMath');boost.operation='MULTIPLY_ADD';n.links.new(mult.outputs[0],boost.inputs[0]);boost.inputs[1].default_value=3.2;boost.inputs[2].default_value=.12
+    n.links.new(boost.outputs[0],p.inputs['Emission Strength'])
+    # Local soft reflection onto adjacent skin physically reinforces a tiny pulse.
+    ld=bpy.data.lights.new('Thread warm reflection','POINT');ld.color=(1,.24,.025);ld.shadow_soft_size=.018
+    lo=bpy.data.objects.new('Thread warm reflection',ld);scene.collection.objects.link(lo)
+    cams=json.loads((P/'camera.json').read_text())
+    for f,prop in enumerate(props,1):
+        loc=Vector(world(prop['knot']));cam=Vector(cams[f-1][1:4])
+        sec=(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48
+        strength=math.exp(-((sec-148.65)/.48)**2)
+        for a,x in enumerate(loc):
+            center.inputs[a].default_value=x;center.inputs[a].keyframe_insert('default_value',frame=f)
+        amp.outputs[0].default_value=strength;amp.outputs[0].keyframe_insert('default_value',frame=f)
+        lo.location=loc+(cam-loc).normalized()*.025;lo.keyframe_insert('location',frame=f)
+        ld.energy=.10*strength;ld.keyframe_insert('energy',frame=f)
+    scene.use_nodes=True;cn=scene.node_tree;cn.nodes.clear()
+    layers=cn.nodes.new('CompositorNodeRLayers');glare=cn.nodes.new('CompositorNodeGlare');glare.glare_type='FOG_GLOW';glare.quality='MEDIUM';glare.threshold=1.3
+    out=cn.nodes.new('CompositorNodeComposite');cn.links.new(layers.outputs['Image'],glare.inputs['Image']);cn.links.new(glare.outputs['Image'],out.inputs['Image'])
+
 scene.render.fps=meta['fps'];scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB';
 scene.render.filepath=str(O/'frame_');scene.frame_start=1;scene.frame_end=meta['count']
 # Save a fully editable review scene separately.

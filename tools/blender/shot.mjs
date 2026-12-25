@@ -104,7 +104,14 @@ function topology() {
 
 function capture(t) {
   const stats=stage.draw(episode,start+t*step,{width:1080,height:1920});
-  if(cut.e2Staging){const p=episode2State(start+t*step).props;p.knot=stage.active[0]?.knot?.toArray();propFrames.push(p);}
+  if(cut.e2Staging){
+     const p=episode2State(start+t*step).props;
+     p.knot=stage.active[0]?.knot?.toArray();
+     const q=stage.active[1]?.wk?.headQ;
+     const direction=v=>[v.x,-v.z,v.y];
+     if(q)p.lakshmiHead={forward:direction(V(0,0,1).applyQuaternion(q)),up:direction(V(0,1,0).applyQuaternion(q))};
+     propFrames.push(p);
+   }
   if(stats?.warnings?.length) report.push({frame48:start+t*step,warnings:stats.warnings});
 }
 capture(0);

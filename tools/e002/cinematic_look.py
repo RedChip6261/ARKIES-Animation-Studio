@@ -20,17 +20,17 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
         if ma==hm:
             p.inputs['Roughness'].default_value=.78
             p.inputs['Specular IOR Level'].default_value=.19
-            strength=.20
+            strength=.17
         elif any(t in ma.name.lower() for t in ('skin','sari','blouse','scalp','hair','iris','eyeball','pupil','aged')):
             p.inputs['Roughness'].default_value=.76
             p.inputs['Specular IOR Level'].default_value=.20
-            strength=.13
+            strength=.12
         else:
             p.inputs['Specular IOR Level'].default_value=.27
             strength=.025
         # Color input may be linked to baked vertex palette or procedural noise.
         e=p.inputs.get('Emission Color')
-        if e:
+        if e and 'glow' not in ma.name.lower() and 'flame' not in ma.name.lower():
             if src.is_linked:nt.links.new(src.links[0].from_socket,e)
             else:e.default_value=src.default_value
             p.inputs['Emission Strength'].default_value=strength
@@ -44,7 +44,7 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
     # floors, contact props or the character mesh: foot/hand staging stays exact.
     tex=bpy.data.textures.new('Subtle lime plaster relief',type='CLOUDS');tex.noise_scale=.18
     for ob in list(scene.objects):
-        if ob.name.startswith(('Rear house lime wall','Plastered interior rear wall','Room side wall')):
+        if ob.name.startswith(('Courtyard lime wall','Covered courtyard back wall','Kitchen lime wall','Room side wall')):
             sub=ob.modifiers.new('Static plaster tessellation','SUBSURF');sub.subdivision_type='SIMPLE';sub.levels=3;sub.render_levels=3
             disp=ob.modifiers.new('Millimetre lime relief','DISPLACE');disp.texture=tex;disp.strength=.006;disp.mid_level=.5;disp.texture_coords='GLOBAL'
     # A fine physical ripple on the visible buttermilk surface, no new liquid
@@ -59,11 +59,6 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
     mortar=mat('Warm dark grout',(.15,.075,.038),.95,1)
     light_stone=mat('Worn terracotta step edge',(.44,.22,.118),.84,1)
     if sceneid==1:
-        for x in (-1.28,-.80,-.32,.16,.64,1.12):
-            # Slender join grooves remain outside the feet collision surface.
-            box('Veranda floor joint',(x,.71,.431),(.008,.87,.001),mortar,0)
-        for x in (-1.1,-.65,-.2,.25,.7,1.15):
-            box('Worn tile end',(x,.006,.237),(.43,.005,.008),light_stone,0)
         # Additional believable vegetation in the margins, using linked meshes.
         leaf_mat=mat('Courtyard leaf varied green',(.095,.20,.048),.80,1)
         branches=mat('Thin garden stems',(.15,.085,.031),.91)
@@ -84,13 +79,7 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
             for z in (.79,1.05,1.31,1.57,1.83,2.09):
                 box('Door jamb inset detail',(x,.789,z),(.046,.014,.14),darkwood,.006)
     else:
-        shelf_mat=mat('Shelf aged brass',(.46,.24,.065),.36,0,.28)
-        # Add small household artifacts without interrupting portrait or actors.
-        for i,(x,rad,h) in enumerate([(1.42,.11,.16),(1.61,.085,.13)]):
-            o=lathe('Kitchen stored jar '+str(i),[(0,0),(.01,rad*.62),(.23*h,rad*.88),(.56*h,rad),(.82*h,rad*.75),(h,rad*.62),(h,rad*.53),(.8*h,rad*.5)],shelf_mat,32)
-            o.location=(x,.05,.04)
-        for z in (.52,.62,.72):
-            box('Shelf wear edge',(0,.002,z+.324),(1.40,.005,.007),light_stone,0)
+        pass
     # Real directional shadows: natural sunlight in court, side-window key
     # with minimal fill inside. Windows/light and bench share world coordinates.
     for ob in list(scene.objects):
@@ -105,19 +94,29 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
     bg=scene.world.node_tree.nodes.get('Background') if scene.world.use_nodes else None
     scene.world.use_nodes=True;bg=scene.world.node_tree.nodes.get('Background')
     if sceneid==1:
-        d=bpy.data.lights.new('Sunlight through courtyard','SUN');d.energy=1.55;d.color=(1,.83,.60);d.angle=.11
+        d=bpy.data.lights.new('Sunlight through courtyard','SUN');d.energy=1.75;d.color=(1,.88,.72);d.angle=.075
         sun=bpy.data.objects.new('Sunlight through courtyard',d);scene.collection.objects.link(sun);sun.rotation_euler=(Vector((0,0,.8))-Vector((-3,-4,6))).to_track_quat('-Z','Y').to_euler()
-        bg.inputs[0].default_value=(.68,.78,1,1);bg.inputs[1].default_value=.34
-        area('Sky bounce',(2.4,-2.6,4.4),(0,0,1),140,(.73,.84,1),4.0)
-        area('Warm reflected rim',(-2.0,.6,3.4),(0,0,1.3),140,(1,.67,.35),2.2)
+        bg.inputs[0].default_value=(.53,.70,1,1);bg.inputs[1].default_value=.27
+        area('Sky bounce',(2.4,-2.6,4.4),(0,0,1),105,(.76,.87,1),3.3)
+        area('Warm reflected rim',(-2.0,.6,3.4),(0,0,1.3),110,(1,.73,.49),1.8)
+    elif sceneid==2:
+        # Covered courtyard afternoon: a warm side light and cool opposite
+        # bounce, retaining the same household material palette outdoors.
+        bg.inputs[0].default_value=(.53,.67,.90,1);bg.inputs[1].default_value=.14
+        area('Afternoon side window',(-2.1,-1.9,3.3),(-.23,0,1.25),280,(1,.78,.50),1.0)
+        area('Courtyard sky bounce',(2.0,-1.7,2.9),(0,0,1.2),92,(.68,.83,1),2.2)
+        area('Warm family niche rim',(-.62,.4,2.35),(-.3,-.1,1.1),46,(1,.65,.33),1.1)
+        d=bpy.data.lights.new('Diya steady warm flame','POINT');d.energy=1.8;d.color=(1,.33,.07);d.shadow_soft_size=.028
+        o=bpy.data.objects.new('Diya steady warm flame',d);scene.collection.objects.link(o);o.location=(-.58,0,1.060)
     else:
-        bg.inputs[0].default_value=(.62,.70,.88,1);bg.inputs[1].default_value=.18
-        area('Soft sun entering kitchen doorway',(-2.6,-3.7,3.8),(-.34,0,1.1),420,(1,.79,.49),2.1)
-        area('Window reflected bounce',(1.4,-2.1,2.9),(0,0,1.2),105,(.75,.87,1),2.8)
-        area('Soft back rim',(-.6,.2,2.6),(.1,-.3,1.0),80,(1,.58,.3),1.2)
-        if sceneid==3:
-            d=bpy.data.lights.new('Cooking fire glow','POINT');d.energy=9;d.color=(1,.28,.04);d.shadow_soft_size=.09
-            ob=bpy.data.objects.new('Cooking fire glow',d);scene.collection.objects.link(ob);ob.location=(.449,-.70,.23)
+        # Dusk kitchen doorway: cooler exterior fill and localized warm hearth
+        # light. Avoid the previous flat, blown-out beige backdrop.
+        bg.inputs[0].default_value=(.40,.57,.90,1);bg.inputs[1].default_value=.10
+        area('Late sun through doorway',(-2.1,-2.9,3.1),(-.1,-.2,1.2),225,(1,.70,.41),1.5)
+        area('Cool doorway bounce',(2.0,-1.7,2.7),(.1,-.2,1.25),75,(.57,.74,1),2.0)
+        area('Soft back rim',(-.2,.6,2.35),(.1,-.3,1.0),50,(1,.57,.27),.9)
+        d=bpy.data.lights.new('Cooking fire glow','POINT');d.energy=12;d.color=(1,.24,.025);d.shadow_soft_size=.075
+        ob=bpy.data.objects.new('Cooking fire glow',d);scene.collection.objects.link(ob);ob.location=(.449,-.77,.30)
     # Native resolution and denoised path tracing. Samples adjustable for
     # measured speed; default retains adequate shadow/material detail.
     scene.render.engine=os.environ.get('E002_RENDER_ENGINE','CYCLES')
@@ -134,5 +133,5 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
     scene.render.resolution_y=int(os.environ.get('E002_HEIGHT','1280'))
     scene.view_settings.view_transform='AgX'
     scene.view_settings.look='AgX - Medium High Contrast'
-    scene.view_settings.exposure=.30
+    scene.view_settings.exposure=.27 if sceneid==1 else .12
     scene.view_settings.gamma=1.0
