@@ -171,16 +171,29 @@ def refine_clothing(body,objects):
     faces=[list(p.vertices) for p in body.data.polygons]
     proxy=_surface_proxy(body,objects,rig)
     # Real fitted blouse, constructed from connected skin topology (not painted clothing).
-    def garment_vertex(v):
+    def garment_field(v):
         x,y,z=v;ax=abs(x)
-        collar=1.249+.054*smooth(.035,.13,ax)+.025*smooth(-.045,.022,y)
-        if ax>.17:collar=1.38-.28*(ax-.17)
-        return .825<z<collar and ax<.252
-    selected=[p for p in body.data.polygons if all(garment_vertex(verts[k]) for k in p.vertices)]
-    inds=sorted({k for f in selected for k in f.vertices});imap={k:i for i,k in enumerate(inds)}
-    topv=[verts[k].copy() for k in inds]
-    topf=[[imap[k] for k in f.vertices] for f in selected]
-    topw=[_weights(body,[k],verts[k]) for k in inds]
+        neck=1.249+.054*smooth(.035,.13,ax)+.025*smooth(-.045,.022,y)
+        shoulder=1.38-.28*(ax-.17)
+        blend=smooth(.155,.185,ax)
+        collar=neck*(1-blend)+shoulder*blend
+        return min(z-.825,collar-z,.252-ax)
+    topv=[];topf=[];topw=[];top_index={}
+    def blouse_point(p,w):
+        key=tuple(round(q,7) for q in p)
+        if key not in top_index:
+            top_index[key]=len(topv);topv.append(p.copy());topw.append(w)
+        return top_index[key]
+    for poly in faces:
+        ring=[(verts[k],_weights(body,[k],verts[k]),garment_field(verts[k])) for k in poly]
+        if not any(d>=0 for p,w,d in ring):continue
+        out=[]
+        for (p,w,d),(q,x,e) in zip(ring,ring[1:]+ring[:1]):
+            if d>=0:out.append((p,w))
+            if (d>=0)!=(e>=0):
+                t=d/(d-e);out.append((p.lerp(q,t),{k:w.get(k,0.)*(1-t)+x.get(k,0.)*t for k in set(w)|set(x)}))
+        face=[blouse_point(p,w) for p,w in out]
+        if len(set(face))>=3:topf.append(face)
     top=_mesh(body,objects,'Lakshmi connected fitted blouse',topv,topf,[blouse],topw,rig)
     # Match the actor's skinning method exactly: dual-quaternion cloth on a
     # linear-skinned body can diverge at the same weighted shoulder vertex.
@@ -197,7 +210,7 @@ def refine_clothing(body,objects):
     if cuffids:
         cuff=top.vertex_groups.new(name='Tailored sleeve boundary')
         cuff.add(list(cuffids),1.,'REPLACE')
-        sm=top.modifiers.new('Soften connected cuff edge','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.25;sm.iterations=2
+        sm=top.modifiers.new('Soften connected cuff edge','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.18;sm.iterations=1
     sub=top.modifiers.new('Soft sleeve opening subdivision','SUBSURF');sub.levels=1;sub.render_levels=1
     dis=top.modifiers.new('Paired skin normal fabric clearance','DISPLACE')
     dis.direction='NORMAL';dis.strength=.007;dis.mid_level=0.
@@ -395,6 +408,12 @@ def refine_clothing(body,objects):
     wfix=skirt.modifiers.new('Only waist rim follows connected torso','SHRINKWRAP')
     wfix.target=guide;wfix.vertex_group=rim_group.name;wfix.wrap_method='NEAREST_SURFACEPOINT';wfix.wrap_mode='ABOVE_SURFACE';wfix.offset=.010
     # Fit before physical thickness; retain lower-body and seated corrections.
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    hem=skirt.modifiers.new('Tailored waist lip edge smoothing','SMOOTH')
+    hem.factor=.38;hem.iterations=2;hem.vertex_group=rim_group.name
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    margin=skirt.modifiers.new('Tailored waist lip physical seam clearance','DISPLACE')
+    margin.direction='NORMAL';margin.strength=.0015;margin.mid_level=0.;margin.vertex_group=rim_group.name
     skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
     # Rear continuation is still one sewn panel. Its hanging lower edge follows
     # the evaluated wrap itself, rather than the uncorrected rest skirt or an
