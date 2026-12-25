@@ -1,0 +1,42 @@
+{
+  "segments": [
+    {
+      "label": "turn, sit and foot contact",
+      "source_start_s": 0.0,
+      "source_end_s": 3.0,
+      "output_start_s": 0.0
+    },
+    {
+      "label": "wrist pinch, turn and release",
+      "source_start_s": 28.333333333333332,
+      "source_end_s": 36.25,
+      "output_start_s": 3.0
+    },
+    {
+      "label": "portrait straighten and pallu arm clearance",
+      "source_start_s": 79.0,
+      "source_end_s": 83.0,
+      "output_start_s": 10.916666666666666
+    },
+    {
+      "label": "raised arm hair contact, garment and release",
+      "source_start_s": 133.0,
+      "source_end_s": 138.0,
+      "output_start_s": 14.916666666666666
+    },
+    {
+      "label": "held wrist tightening and final pulse",
+      "source_start_s": 145.0,
+      "source_end_s": 150.0,
+      "output_start_s": 19.916666666666668
+    }
+  ],
+  "frames": 598,
+  "source_fps": 24,
+  "render_key": "0cfe5a8102ef6e65675a78c532c16869bc3f2d7c43b4acacd31aa9745eb1b691",
+  "camera_reference": "actual frozen baseline camera transforms",
+  "before_sha256": "9f5daf511defe5a03baf2a5b057e995e3eb8914f7b8ff77e5dbe0befe6228a50",
+  "after_sha256": "5c991edc8a133705e5be516b048a3bdd966c8bfe80e0c7ee82c71804f0995e95",
+  "comparison_sha256": "1fdcc9660aa015e81a75276098a3c5bd06b76f4db2859df2561feb0ee228dcf8",
+  "artistic_approval": false
+}

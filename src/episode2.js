@@ -110,8 +110,12 @@ export function episode2State(frame48){
    const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.2,[153,65]],[21.5,[45,65]],[42,[45,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
    L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7;
    walkWindow(L,t,[[15.2,17.15],[19.2,21.5],[42,46],[46,50]],lpKeys);
-   // Finish one small churn stroke and take her hand away before attending.
-   contact(L,'Near',churnHandle,[-1,0,0],[0,-1,.05],1-G(t,.75,1.65),hold,"churn","churn");
+   // Finish the churn stroke, lift the hand clear of the ceramic rim, then
+   // withdraw toward the body before fading to idle. The disengaged hand
+   // waypoint is not a prop owner, so the spindle stays in its vessel.
+   const churnRelease=G(t,.75,1.30);
+   const churnHand=[churnHandle[0]-8*churnRelease,churnHandle[1]+40*churnRelease,churnHandle[2]-45*churnRelease];
+   contact(L,'Near',churnHand,[-1,0,0],[0,-1,.05],1-G(t,.95,1.95),hold,"churn",t<=.75?"churn":undefined);
    headBeat(L,t,6*window(t,1.6,2.3,5.2,6.3),-4*window(t,2,2.6,4,5.2),2*window(t,9,10,12,13));
    cup=curve(t,[[0,[45,233,140]],[44,[45,233,140]],[46.1,[27,295,142]],[50,[25,302,140]]]);
    owner=t<45?'table':'lakshmi';
@@ -211,6 +215,9 @@ export function episode2State(frame48){
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
    const h=ref.head.clone().add(V(36,54,8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
    contact(L,'Far',h.toArray(),[-.64,-.76,-.1],[-.84,.42,-.10],window(t,133.0,134.65,136.5,137.65),support,"touch","hair");
+   // Keep her raised elbow on the outside of Krishna's shoulder while
+   // preserving the exact upper-hair contact target and motion timing.
+   if(L.contact.Far)L.contact.Far.elbowPole=[.88,-.45,-.75];
    // One comforting glance, then avert her head while keeping the tear
    // unseen by Krishna. His final gaze leads from portrait down to seal.
    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);

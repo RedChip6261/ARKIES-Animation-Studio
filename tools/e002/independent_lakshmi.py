@@ -457,11 +457,27 @@ def replace_lakshmi(hero,meta,props,P,asset):
     for o in objects:
         if o.type!='MESH' or not any(m.type=='ARMATURE' for m in o.modifiers):continue
         if o==body:
-            head=o.vertex_groups.get('head')
+            # The former hard z=1.335 cutoff produced severe visible
+            # angular chin/neck collapse: 39 of 1,863 edges exceeded 2x
+            # rest length at the cut2 warning pose, even with all facial
+            # shape keys zero. Blend original CC0 rig weights smoothly to
+            # a rigid head instead. The anterior chin transfers earlier
+            # than the nape; the lower neck retains its original binding.
+            bone_names=set(rig.data.bones.keys())
             for v in o.data.vertices:
-                if v.co.z>1.335:
-                    for g in list(v.groups):o.vertex_groups[g.group].remove([v.index])
-                    head.add([v.index],1,'REPLACE')
+                x,y,z=v.co
+                if z<1.275:continue
+                anterior=_smoothstep(.045,.110,-y)
+                w=_smoothstep(1.284-.011*anterior,1.379-.015*anterior,z)
+                if w<=0:continue
+                orig={o.vertex_groups[g.group].name:g.weight for g in v.groups
+                      if o.vertex_groups[g.group].name in bone_names}
+                weights={name:weight*(1-w) for name,weight in orig.items()}
+                weights['head']=weights.get('head',0)+w
+                for name in orig:o.vertex_groups[name].remove([v.index])
+                mass=sum(weights.values())
+                for name,weight in weights.items():
+                    if weight>1e-6:o.vertex_groups[name].add([v.index],weight/mass,'REPLACE')
         elif 'scalp' in o.name or 'bun' in o.name:
             head=o.vertex_groups.get('head')
             for v in o.data.vertices:

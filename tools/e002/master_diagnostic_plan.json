@@ -4,7 +4,7 @@
   "native_width": 360,
   "native_height": 640,
   "baseline_commit": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
-  "approval_gate": "A-D inspect/fix before E, explicit user approval E before any full 1080p episode",
+  "approval_gate": "Concise final actual corrected-source A-D inspect/fix before E, explicit user approval E before any full 1080p episode. Previous longer native A-D remains recorded as rejected source.",
   "diagnostics": {
     "A": {
       "type": "independent_actor",
@@ -31,47 +31,52 @@
     "C": {
       "segments": [
         {
-          "label": "churn/pitcher grasp, pour, recover",
-          "start": 384,
-          "end": 480
+          "label": "whole actual pitcher grip/tip/pour/setdown",
+          "start": 402,
+          "end": 474
         },
         {
-          "label": "cup exchange",
-          "start": 1968,
-          "end": 2064
+          "label": "actual cup exchange and owner transition",
+          "start": 1982,
+          "end": 2040
         },
         {
-          "label": "side sip and lower",
-          "start": 3360,
-          "end": 3480
+          "label": "actual side sip/rim contact and lower",
+          "start": 3396,
+          "end": 3468
         }
       ]
     },
     "D": {
       "segments": [
         {
-          "label": "turn, sit and foot contact",
+          "label": "churn release, grounded arrival and visible supported idle hands",
           "start": 0,
-          "end": 72
+          "end": 69
         },
         {
-          "label": "wrist pinch, turn and release",
+          "label": "wrist reach/pinch onset and sari clearance",
           "start": 680,
+          "end": 720
+        },
+        {
+          "label": "wrist pull/release, articulated hand and fitted waist",
+          "start": 816,
           "end": 870
         },
         {
-          "label": "portrait straighten and pallu arm clearance",
-          "start": 1896,
-          "end": 1992
+          "label": "portrait hand contact, connected rear drape and stance",
+          "start": 1920,
+          "end": 1980
         },
         {
-          "label": "raised arm hair contact, garment and release",
-          "start": 3192,
-          "end": 3312
+          "label": "upper hair contact, shoulder clearance and release",
+          "start": 3216,
+          "end": 3306
         },
         {
-          "label": "held wrist tightening and final pulse",
-          "start": 3480,
+          "label": "final wrist pulse and tapered visible hand",
+          "start": 3552,
           "end": 3600
         }
       ]

@@ -576,6 +576,29 @@ function legs(m, k) {
     );
   }
 }
+// Sample the exact evaluated dhoti grid used by legs(), not a proxy or a
+// guessed pelvis-height offset. Only the requested thigh ring and its
+// neighbours are evaluated, with identical procedural folds and body axes.
+export function dhotiLapSurface(k,j){
+  const rows=[];let leg=-1;
+  const probe={move:()=>{},grid:(U,N,fn)=>{
+    leg++;if(leg!==j)return;
+    for(const row of [43,46,49]){
+      const points=[];
+      for(let i=0;i<U;i++)points.push(fn(i/U,row/N,i,row)[0]);
+      const maxY=points.reduce((a,b)=>a.y>b.y?a:b);
+      rows.push({points,top:maxY});
+    }
+  }};
+  legs(probe,k);
+  if(rows.length!==3)return null;
+  const center=rows[1].points.reduce((a,b)=>a.add(b),V()).multiplyScalar(1/rows[1].points.length);
+  const surface=rows[1].top.clone(),normal=surface.clone().sub(center).normalize();
+  const tangent=rows[0].top.clone().sub(rows[2].top).normalize(); // toward knee
+  tangent.addScaledVector(normal,-tangent.dot(normal)).normalize();
+  if(tangent.z<0)tangent.negate();
+  return {surface,normal,tangent};
+}
 // A floor-length pleated sari shell follows the elderly woman's gait.
 // Closed profile and sleeve cuffs replace the young male split dhoti silhouette.
 function elderSari(m,k,d){

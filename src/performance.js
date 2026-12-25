@@ -2,6 +2,7 @@
 // The Sunforge action stays on its own unmodified driver path.
 import {T,V,Q,X,Y,Z,rot,local,plus,dif,cross,mix,mixv,axes,sm,ga,sat,D,sin,cos,PI} from "./weave.js";
 import {INTERACTIONS} from "./handInteraction.js";
+import {dhotiLapSurface} from "./costume.js";
 export {VISEMES,teluguVisemes,speechAt} from "./speech.js";
 export const MOTIONS = ["sunforge","idle","breathe","talk","walk","run","sprint","jump","land","kneel","sit","stepSit","meditate","train","sword","strike","combo","dodge","block","fall","hurt","cultivate","awaken","reach","beckon","react","stone","stoneOne","withdraw","wipe","support","rub","wrist","laugh","point","pull"];
 export const EXPRESSIONS=["neutral","determined","disappointed","shocked","smile","pain","resolve","blink","awakening","angry","worry","laugh"];
@@ -351,12 +352,30 @@ function editPose(k,o){
     }
     if(o.fingers?.[n])a.curls=o.fingers[n].map(x=>sat(x));
     const hit=o.contact?.[n];
+    // E002-only resting hand: derive the dorsal cloth surface from the
+    // same actual dhoti mesh grid, orient palm into it and digits forward.
+    // The existing story/contact IK runs afterwards and supersedes the rest
+    // target smoothly when the thread or cup is being actively handled.
+    if(o.e2Hands&&k.character==='krishna'&&k.motion==='stepSit'&&!ik&&!fk){
+      const w=sm(.06,.42,o.seatBlend??1),lap=dhotiLapSurface(k,j);
+      if(lap&&w>0){
+        const normal=lap.normal.clone().negate(),tangent=lap.tangent.clone();
+        tangent.y+=.12;tangent.normalize();
+        const q=orient(s,normal,tangent),p=lap.surface.clone().addScaledVector(lap.normal,3.6);
+        let wrist=p.clone().sub(V(-7*s,-17,0).applyQuaternion(q));
+        wrist=a.W.clone().lerp(wrist,w);
+        const delta=wrist.clone().sub(a.S);if(delta.length()>185.5)wrist.copy(a.S).add(delta.setLength(185.5));
+        const rest=armPose(k,j,a.S,wrist,V(s*.65,-.82,-.45),a.grip,a.drive),oldQ=a.handQ.clone();
+        Object.assign(a,rest);a.handQ=oldQ.slerp(q,w);
+        a.curls=[.07,.10,.13,.15,.10];a.spread=.32;
+      }
+    }
     if(o.e2Hands&&k.character==='lakshmi'&&!ik&&!fk){
       // Avoid idle forearm/hand entering the fitted sari at her hip while
       // turning away. Small outward and forward rest target, preserving
       // shoulder/forearm lengths and all authored full-contact poses.
       const old=a.W.clone(),target=old.clone();
-      target.x=k.root.x+s*Math.max(99,Math.abs(old.x-k.root.x));
+      target.x=k.root.x+s*Math.max(101,Math.abs(old.x-k.root.x));
       target.z=Math.max(20,old.z);target.y+=4;
       const d=target.clone().sub(a.S);if(d.length()>184.8)target.copy(a.S).add(d.setLength(184.8));
       const clear=armPose(k,j,a.S,target,V(s*.50,-.88,-.6),a.grip,a.drive);
@@ -366,7 +385,8 @@ function editPose(k,o){
       const amount=sat(hit.weight??1), before=a.curls?.slice()??INTERACTIONS.relax.curl.slice(), q=orient(s,V(...hit.normal),V(...hit.fingers));
       const aim=V(...hit.point).sub(V(-7*s,-17,0).applyQuaternion(q));
       const wanted=a.W.clone().lerp(aim,amount);
-      const arm=armPose(k,j,a.S,wanted,V(s*.43,-.82,1),a.grip,a.drive);
+      const pole=V(s*.43,-.82,1);if(hit.elbowPole)pole.lerp(V(...hit.elbowPole),sm(0,1,amount));
+      const arm=armPose(k,j,a.S,wanted,pole,a.grip,a.drive);
       const oldQ=a.handQ.clone();
       Object.assign(a,arm);a.handQ=oldQ.slerp(q,amount);
       a.curls=hit.curls?.map((x,i)=>mix(o.e2Hands?before[i]:a.grip,x,amount))??a.curls;

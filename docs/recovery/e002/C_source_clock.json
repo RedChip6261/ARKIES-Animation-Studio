@@ -1,0 +1,30 @@
+{
+  "segments": [
+    {
+      "label": "churn/pitcher grasp, pour, recover",
+      "source_start_s": 16.0,
+      "source_end_s": 20.0,
+      "output_start_s": 0.0
+    },
+    {
+      "label": "cup exchange",
+      "source_start_s": 82.0,
+      "source_end_s": 86.0,
+      "output_start_s": 4.0
+    },
+    {
+      "label": "side sip and lower",
+      "source_start_s": 140.0,
+      "source_end_s": 145.0,
+      "output_start_s": 8.0
+    }
+  ],
+  "frames": 312,
+  "source_fps": 24,
+  "render_key": "0cfe5a8102ef6e65675a78c532c16869bc3f2d7c43b4acacd31aa9745eb1b691",
+  "camera_reference": "actual frozen baseline camera transforms",
+  "before_sha256": "145e2e5aa6381f7679d2d9d9e52b994d78cbc8e58958bcffe067fd1870cbdafa",
+  "after_sha256": "dc9c2883ed401fcdbb3f199199a30b525cd042618a7d27538809cbed45f64abb",
+  "comparison_sha256": "018392ae29f8738b2e7269ae572f9c41932bba526448e28fe954eca8981dd260",
+  "artistic_approval": false
+}
