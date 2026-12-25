@@ -1,6 +1,6 @@
 # Independent cast engine
 
-Status: **first geometry block-out only.** No new identity is approved. 14 of 41 identities have their own generated mesh. 27 have an identity and a reason, but no body.
+Status (CodeZero handover): **15 of 41 block-outs; 26 pending, including non-visual roles. No new identity approved.** Read `qa/codezero-cast/README.md` for the actual new render review, source reconstruction provenance, and technical corrections. The original report below is historical; the new builder has only 17 joint markers, no skin binding.
 
 ## Why this exists
 

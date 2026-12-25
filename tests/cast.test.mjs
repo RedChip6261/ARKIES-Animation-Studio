@@ -43,8 +43,8 @@ test('speaking individuals, background extras and voice-only roles are separated
 test('every identity has its own anatomy record or an honest pending reason', () => {
   const report = buildCastReport();
   assert.equal(report.identities, 41);
-  assert.equal(report.built, 14);
-  assert.equal(report.pendingAnatomy, 27);
+  assert.equal(report.built, 15);
+  assert.equal(report.pendingAnatomy, 26);
   for (const p of report.pending) assert.ok(p.reason.length > 20, `${p.id} needs a reason`);
   for (const m of report.models) {
     assert.ok(m.meshId, `${m.id} needs a mesh id`);
@@ -85,7 +85,8 @@ test('each model is built to its own design height and proportions', () => {
   // Different body types, not one body at three sizes.
   assert.ok(shiva.bounds.width > krishna.bounds.width + 0.08, 'Shiva is broader than Krishna');
   assert.ok(lakshmi.bounds.height < krishna.bounds.height - 0.15, 'Lakshmi is shorter');
-  assert.ok(tata.bounds.depth > krishna.bounds.depth + 0.10, 'Tata stoops forward');
+  const tRig=buildAnatomy(byId('tata').anatomy).rig; const kRig=buildAnatomy(byId('krishna').anatomy).rig;
+  assert.ok(tRig.find(j=>j.name==='Head').z - tRig.find(j=>j.name==='Pelvis').z > kRig.find(j=>j.name==='Head').z + 0.10, 'Tata head stoops forward of pelvis, without tilting planted legs');
   // Body type is a proportion, not a size: Lakshmi's shoulder-to-hip balance
   // and head-to-height ratio are her own, not Shiva's at another scale.
   assert.ok(shiva.proportions.shoulderHipRatio > lakshmi.proportions.shoulderHipRatio + 0.4, 'Shiva is shoulder-dominant, Lakshmi is not');
@@ -128,10 +129,22 @@ test('build order follows the brief and only built identities are usable', () =>
   assert.deepEqual(BUILD_ORDER.slice(0, 4), ['krishna', 'shiva', 'tata', 'lakshmi']);
   assert.deepEqual(report.builtOrder.slice(0, 4), ['krishna', 'shiva', 'tata', 'lakshmi']);
   assert.equal(report.approved.join(','), 'krishna');
-  assert.equal(report.nextInOrder, 'villager');
+  assert.equal(report.nextInOrder, 'child');
   for (const id of PENDING_ANATOMY) {
     const c = byId(id);
     assert.equal(c.geometry.state, 'pending');
     assert.equal(c.geometry.meshId, null);
   }
+});
+
+
+test('hair is anchored above neck, planted ankle markers stay above floor, and normals are finite', () => {
+ for(const id of ['shiva','tata','lakshmi']) {
+  const b=buildAnatomy(byId(id).anatomy), neck=b.rig.find(j=>j.name==='Neck'), [start,end]=b.regions.scalp;
+  const ys=[];for(let k=start;k<end;k++) ys.push(b.positions[k*3+1]);
+  assert.ok(Math.min(...ys)>neck.y-0.04, `${id}: displaced hair`);
+  for(const name of ['LeftAnkle','RightAnkle']) {const j=b.rig.find(j=>j.name===name); assert.ok(j.y>=0 && j.y<.12, `${id}: ungrounded ankle`);}
+  assert.ok([...b.geometry.attributes.normal.array].every(Number.isFinite));
+  assert.equal(b.rig.length,17, 'joint markers only: do not claim a 47-bone skin rig');
+ }
 });

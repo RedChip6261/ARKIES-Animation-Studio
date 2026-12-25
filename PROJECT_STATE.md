@@ -5,11 +5,11 @@
 | Cast item | State | Where |
 |---|---|---|
 | Identity inventory, 41 identities | complete | `production/cast/profiles.mjs` |
-| Own anatomy | 14 of 41 | same file |
-| Independent meshes, unique hashes | 14 built, 0 approved | `production/cast/models.json` |
+| Own anatomy | 15 of 41 | same file |
+| Independent meshes, unique hashes | 15 built, 0 approved | `production/cast/models.json` |
 | Alias / duplicate / approval checks | 9 tests pass | `tests/cast.test.mjs` |
-| Geometry proof, 14 × 5 views | rendered and reviewed | `qa/cast/cast-geometry-proof.png` |
-| Faces, hair, cloth, skin, rig binding | not built | — |
+| Geometry proof, Shiva/Tata/Lakshmi × 5 views | rendered in Blender, reviewed and rejected | `qa/codezero-cast/` |
+| Faces, hair, cloth, skin, rig binding | separate block-out features; 17 marker joints, NO skin binding or production approval | `src/anatomy.js` |
 | Turnarounds, expressions, movement tests | not built | — |
 
 Krishna keeps the approved GLB. Every other identity now has its own body or an honest pending reason; no identity is another identity scaled or morphed. The proof is a block-out and is **not** accepted as production art. Read [docs/CAST.md](docs/CAST.md).

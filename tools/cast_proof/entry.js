@@ -44,7 +44,7 @@ function addLights(scene) {
 
 function fitCamera(camera, heightM) {
   const h = heightM * 1.12;
-  const w = h * 0.42;
+  const w = h * 0.5 * 300 / 470;
   camera.left = -w;
   camera.right = w;
   camera.top = h / 2;
@@ -56,8 +56,8 @@ function fitCamera(camera, heightM) {
 
 function frameFace(camera, heightM) {
   const headH = heightM * 0.12;
-  camera.left = -headH * 1.4;
-  camera.right = headH * 1.4;
+  camera.left = -headH * 1.5 * 300 / 470;
+  camera.right = headH * 1.5 * 300 / 470;
   camera.top = headH * 1.5;
   camera.bottom = -headH * 1.5;
   camera.position.set(0, heightM * 0.94, 1.4);
@@ -77,7 +77,7 @@ function main() {
   if (!mount) throw Error('missing #proof mount');
 
   const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
-  if (!renderer.capabilities.isWebGL2) status.errors.push('WebGL2 unavailable');
+  if (!(renderer.getContext() instanceof WebGL2RenderingContext)) status.errors.push('WebGL2 unavailable');
   renderer.setPixelRatio(1);
   const tile = 300;
   const tileH = 470;
@@ -101,6 +101,7 @@ function main() {
 
   const figures = data.identities.map((identity) => {
     const figure = makeFigure(identity);
+    figure.mesh.visible = false;
     scene.add(figure.mesh);
     return figure;
   });
@@ -109,6 +110,7 @@ function main() {
   // from its own mesh at the same scale.
   for (let r = 0; r < rows; r++) {
     const figure = figures[r];
+    figures.forEach((f,i)=>{f.mesh.visible = i===r;});
     const yTop = header + r * (tileH + 34);
     const baseY = H - yTop - tileH;
 
@@ -116,7 +118,7 @@ function main() {
       const view = VIEWS[c];
       figure.mesh.rotation.y = view.yaw;
       figure.mesh.position.set(0, 0, 0);
-      fitCamera(camera, figure.identity.designHeightM);
+      fitCamera(camera, Math.max(...data.identities.map(i=>i.designHeightM)));
       renderer.setViewport(c * tile, baseY, tile, tileH);
       renderer.setScissor(c * tile, baseY, tile, tileH);
       renderer.render(scene, camera);

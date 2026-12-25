@@ -70,6 +70,9 @@ export function buildCastReport() {
       silhouette: silhouetteSamples(built.positions),
       approval: c.approval,
       status: 'built',
+      visualState: 'blockout-not-approved',
+      rigState: 'joint-markers-only',
+      rigJointMarkers: built.rig?.length ?? 0,
     });
   }
 

@@ -237,9 +237,20 @@ const AUTHORED = {
     props: ['stolen peanuts'],
     realm: null,
   },
+  villager: {
+    basis: 'bible: recurring village extra; authored average adult farmer',
+    heightM: 1.70, weightKg: 62, physique: 'average adult farmer, moderate build',
+    skull: {lengthM: 0.218, widthM: 0.150, depthM: 0.190, jawWidthM: 0.120, chinM: 0.058, browRidgeM: 0.010, noseLengthM: 0.050, noseWidthM: 0.033, eyeSpacingM: 0.063},
+    neck: {lengthM: 0.060, widthM: 0.095},
+    torso: {shoulderWidthM: 0.380, chestDepthM: 0.205, waistWidthM: 0.275, hipWidthM: 0.280, lengthM: 0.480, belly: 0.10, muscle: 0.40},
+    limbs: {armLengthM: 0.700, upperArmM: 0.305, forearmM: 0.255, handLengthM: 0.182, handWidthM: 0.084, legLengthM: 0.900, thighM: 0.435, shinM: 0.400, footLengthM: 0.250, footWidthM: 0.092},
+    ageMarks: {stoopDeg: 3, skinSag: 0.10},
+    hair: 'short dark hair, simple part',
+    costume: 'plain earth-toned dhoti and shoulder cloth',
+    props: [],
+    realm: null,
+  },
 };
-
-// Recurring roles with no physical description in the bible get an honest
 // identity but no invented body. Each keeps its own record and a reason.
 const NO_DESIGN_REASON = 'No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in.';
 
