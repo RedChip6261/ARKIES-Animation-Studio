@@ -166,6 +166,9 @@ if os.environ.get('ARKIES_LAKSHMI_BLEND'):
     replace_lakshmi(hero,meta,props,P,os.environ['ARKIES_LAKSHMI_BLEND'])
 # The father's portrait is a prop insert: foreground actors must not
 # stand inside the eye-to-prop line. Keep the physical set and artwork.
+if meta['cut']==32:
+    for ob in bpy.data.objects:
+        if ob.name.startswith('Steam wisp'):ob.hide_render=True
 if meta['cut']==13:
     hero.hide_render=True
     for co in bpy.data.collections:
