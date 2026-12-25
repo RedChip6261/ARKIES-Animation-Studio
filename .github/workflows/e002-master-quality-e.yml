@@ -2,7 +2,7 @@ name: E002 authored-camera 20-second benchmark E (not full episode)
 on:
   push:
     branches: ["codezero/e002-master-production-recovery"]
-    paths: [".github/workflows/e002-master-benchmark-e.yml"]
+    paths: [".github/workflows/e002-master-quality-e.yml"]
   workflow_dispatch:
 permissions:
   contents: read
