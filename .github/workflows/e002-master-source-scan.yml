@@ -1,0 +1,30 @@
+name: E002 source-level contact and elbow candidate scan (not approval)
+on:
+  push:
+    branches: ["codezero/e002-master-production-recovery"]
+    paths: [".github/workflows/e002-master-source-scan.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rank source-only physical pose candidates
+        run: |
+          mkdir -p "$RUNNER_TEMP/scan"
+          python3 tools/e002/master_surgical_candidate.py --mode hair --x 42 --z 82 --yaw -63 --lean 11 --out "$RUNNER_TEMP/scan/hair-base"
+          node tools/e002/rig_pose_search.mjs hair > "$RUNNER_TEMP/scan/hair-ranking.json"
+          git checkout -- src/episode2.js src/performance.js
+          node tools/e002/rig_pose_search.mjs pour > "$RUNNER_TEMP/scan/pour-ranking.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e002-source-contact-scan
+          path: ${{ runner.temp }}/scan
+          retention-days: 14
