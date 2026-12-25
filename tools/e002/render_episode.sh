@@ -59,7 +59,7 @@ for folder in ('src','studio','tools/blender','tools/e002','vendor'):
             h.update(str(f.relative_to(r)).encode()+b'\0')
             with f.open('rb') as inp:
                 for chunk in iter(lambda:inp.read(1024*1024),b''): h.update(chunk)
-for f in (r/'projects/E002_staging_review.json',v/'verified_timing.json',v/'E002_measured.te.srt',pathlib.Path(os.environ['ARKIES_LAKSHMI_BLEND'])):
+for f in (r/'projects/E002_staging_review.json',v/'verified_timing.json',v/'E002_measured.te.srt',v/'master_telugu.te.ass',pathlib.Path(os.environ['ARKIES_LAKSHMI_BLEND'])):
     h.update(f.name.encode()+b'\0');h.update(bytes.fromhex(sha(f)))
 for k,v in sorted(os.environ.items()):
     if k in ('E002_WIDTH','E002_HEIGHT','E002_SAMPLES','E002_DENOISE','E002_ENGINE','E002_RENDER_ENGINE') or k.startswith('E002_CYCLES_'):
@@ -154,7 +154,7 @@ PY
 ffmpeg -nostdin -y -v error -xerror -f concat -safe 0 -i "$OUT/concat.txt" -c copy "$OUT/picture.mp4"
 VOICE=audio/voices/E002/E002_dialogue_150s_48kHz_mono.flac
 # Only the supplied master is mapped. No edits, mix, extra music, or new voices.
-ffmpeg -nostdin -y -v error -xerror -i "$OUT/picture.mp4" -i "$VOICE" -vf "settb=1/48000,setpts=N*2000,subtitles=audio/voices/E002/E002_measured.te.srt:fontsdir=audio/fonts:force_style='Fontname=Noto Sans Telugu,FontSize=17,Outline=1.6,MarginV=36'" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 17 -preset fast -r 24 -fps_mode cfr -c:a aac -b:a 160k -movflags +faststart -threads 4 "$OUT/final.tmp.mp4"
+ffmpeg -nostdin -y -v error -xerror -i "$OUT/picture.mp4" -i "$VOICE" -vf "settb=1/48000,setpts=N*2000,ass=audio/voices/E002/master_telugu.te.ass:fontsdir=audio/fonts" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 17 -preset fast -r 24 -fps_mode cfr -c:a aac -b:a 160k -movflags +faststart -threads 4 "$OUT/final.tmp.mp4"
 ffmpeg -nostdin -v error -xerror -i "$OUT/final.tmp.mp4" -f null -
 ffprobe -v error -show_streams -show_format -of json "$OUT/final.tmp.mp4" > "$OUT/probe.json"
 python3 - "$OUT" <<'PY'

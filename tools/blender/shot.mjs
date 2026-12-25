@@ -110,6 +110,17 @@ function capture(t) {
      const q=stage.active[1]?.wk?.headQ;
      const direction=v=>[v.x,-v.z,v.y];
      if(q)p.lakshmiHead={forward:direction(V(0,0,1).applyQuaternion(q)),up:direction(V(0,1,0).applyQuaternion(q))};
+     // Actual bone/mesh evaluation, world pattern units. Retargeted elderly
+     // mesh differs from source proxy; report that distinction separately.
+     p.propContacts=[];p.handRig={};
+     for(const actor of stage.active){p.handRig[actor.id]={};for(const arm of actor.k.arms){
+       if(arm.fingerMarkers)p.handRig[actor.id][arm.n]={profile:arm.interaction?.profile??'relax',weight:arm.interaction?.weight??0,digits:arm.fingerMarkers.map(path=>path.map(x=>actor.map(V(...x)).toArray()))};
+       const hit=actor.action.contact?.[arm.n];
+       if(!hit?.prop)continue;
+       const tip=(j)=>arm.fingerMarkers?.[j]?.at(-1)?actor.map(V(...arm.fingerMarkers[j].at(-1))).toArray():null;
+       const actual=actor.map(arm.palm??arm.W).toArray();
+       p.propContacts.push({prop:hit.prop,actor:actor.id,side:arm.n,profile:hit.profile,weight:hit.weight,ideal:hit.ideal,desiredFingerPoint:hit.fingerPoint??null,actual,tipIndex:tip(0),tipThumb:tip(4),proxyClearance:arm.fingerClearance??[],owner:p.owner,anchorSemantics:'palm',geometry:'evaluated source hand proxy'});
+     }}
      propFrames.push(p);
    }
   if(stats?.warnings?.length) report.push({frame48:start+t*step,warnings:stats.warnings});

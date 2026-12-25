@@ -1,0 +1,15 @@
+{
+  "schema": "arkies-e002-master-diagnostic-v1",
+  "fps": 24,
+  "native_width": 360,
+  "native_height": 640,
+  "baseline_commit": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+  "approval_gate": "A-D inspect/fix before E, explicit user approval E before any full 1080p episode",
+  "diagnostics": {
+    "A": {"type": "independent_actor", "turnaround_frames": 96, "expression_frames": 96, "source_still_frame24": 101, "before_stills": [1,25,49,73,97]},
+    "B": {"segments": [{"label":"warning and question, actual dialogue","start":870,"end":1095}]},
+    "C": {"segments": [{"label":"churn/pitcher grasp, pour, recover","start":384,"end":480},{"label":"cup exchange","start":1968,"end":2064},{"label":"side sip and lower","start":3360,"end":3480}]},
+    "D": {"segments": [{"label":"turn, sit and foot contact","start":0,"end":72},{"label":"wrist pinch, turn and release","start":680,"end":870},{"label":"portrait straighten and pallu arm clearance","start":1896,"end":1992},{"label":"raised arm hair contact, garment and release","start":3192,"end":3312},{"label":"held wrist tightening and final pulse","start":3480,"end":3600}]},
+    "E": {"segments": [{"label":"integrated twenty second benchmark, same source camera as baseline","start":384,"end":864}]}
+  }
+}

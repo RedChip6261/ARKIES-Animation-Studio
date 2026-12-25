@@ -53,17 +53,37 @@ def _make_head(body,objects):
             # jaw, shorter soft nose, and a quiet closed-mouth smile.
             jaw=math.exp(-((z-1.346)/.038)**2)*front
             cheek=math.exp(-((z-1.387)/.024)**2)*front
-            x*=1-.145*jaw+.045*cheek
+            # Retain organically connected CC0 cheek/jaw topology; age-specific
+            # soft jowls, malar pads and a slightly tapered chin, not a tiny jaw.
+            jowl=math.exp(-(((ax-.048)/.019)**2+((z-1.350)/.023)**2))*front
+            malar=math.exp(-(((ax-.047)/.020)**2+((z-1.397)/.018)**2))*front
+            hollow=math.exp(-(((ax-.045)/.024)**2+((z-1.372)/.012)**2))*front
+            x*=1-.065*jaw+.052*cheek+.027*jowl
+            z-=.0038*jowl
+            y-=.0046*malar+.0034*jowl
+            y+=.0029*hollow
+            # Lower orbit soft tissue and upper eyelid fold, continuous skin.
+            lower_orbit=math.exp(-(((ax-.0275)/.019)**2+((z-1.408)/.0065)**2))*front
+            upper_fold=math.exp(-(((ax-.0275)/.017)**2+((z-1.434)/.0075)**2))*front
+            y-=.0018*lower_orbit+.0013*upper_fold
             tip=math.exp(-((ax/.017)**2+((z-1.391)/.021)**2))*front
-            y+=.0085*tip
+            y+=.0047*tip
+            # Preserve a definite bridge, round tip and alar volume; mildly
+            # lengthen lower nose as age-related cartilage softening.
+            alar=math.exp(-(((ax-.012)/.008)**2+((z-1.378)/.008)**2))*front
+            y-=.0017*alar;z-=.0015*tip
             side=1 if x>=0 else -1
             dx=abs(x)-.02747032;dz=z-1.42179239
             orb=math.exp(-((dx/.026)**4+(dz/.022)**4))*front*_smoothstep(.008,.019,ax)
-            x+=side*dx*.47*orb
-            z+=dz*.56*orb
+            x+=side*dx*.28*orb
+            z+=dz*.29*orb
             mouth=math.exp(-((ax/.032)**4+((z-1.360)/.013)**4))*front
-            x*=1+.10*mouth
-            z+=.0028*mouth*_smoothstep(.009,.025,ax)
+            x*=1+.06*mouth
+            z+=.0011*mouth*_smoothstep(.009,.025,ax)
+            # Upper/lower lip volume kept separate, neutral closed rest.
+            verm=math.exp(-((ax/.024)**4+((z-1.362)/.0028)**2))*front
+            lowerlip=math.exp(-((ax/.023)**4+((z-1.356)/.0032)**2))*front
+            y-=.0012*verm+.0015*lowerlip
             v.co=_head_point((x,y,z))
         elif .91<z<1.26:
             # Modest softly aged chest silhouette, no enlarged sculpted bust.
@@ -80,11 +100,11 @@ def _make_head(body,objects):
             center=_head_point((cx,cy,cz))
             for v in pts:
                 x,y,z=v.co
-                v.co=(center.x+(x-cx)*HEAD_X*1.41,cy+(y-cy)*1.04*.99+.0017,center.z+(z-cz)*HEAD_Z*1.49)
+                v.co=(center.x+(x-cx)*HEAD_X*1.25,cy+(y-cy)*1.04*.99+.0017,center.z+(z-cz)*HEAD_Z*1.22)
             m=o.data.materials[0];b=m.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(.84,.75,.56,1);b.inputs['Roughness'].default_value=.28
         elif 'warm iris' in o.name or ' pupil' in o.name:
             o.location=_head_point(o.location);o.location.y+=.0014
-            o.scale.x*=1.49*HEAD_X;o.scale.z*=1.54*HEAD_Z;o.scale.y*=1.10
+            o.scale.x*=1.28*HEAD_X;o.scale.z*=1.29*HEAD_Z;o.scale.y*=1.10
             ma=o.data.materials[0];b=ma.node_tree.nodes.get('Principled BSDF')
             b.inputs['Base Color'].default_value=(.075,.030,.012,1) if 'iris' in o.name else (.006,.003,.002,1)
             b.inputs['Roughness'].default_value=.23
@@ -99,27 +119,27 @@ def _make_head(body,objects):
     bvh=BVHTree.FromPolygons([v.co for v in body.data.vertices],[list(p.vertices)for p in body.data.polygons])
     lash=_material('Soft deep brown upper eyelid',(.047,.021,.012),.83)
     lower=_material('Warm elderly lower lid',(.123,.047,.023),.87)
-    brow=_material('Silver-charcoal arched eyebrows',(.132,.112,.093),.80)
+    brow=_material('Silver-charcoal arched eyebrows',(.057,.045,.034),.83)
     wrinkle=_material('Subtle natural crease',(.28,.117,.058),.92)
     for side in (-1,1):
         # The broad almond contour follows a slightly higher outer corner.
         coords=[];radii=[]
         for j in range(25):
             t=j/24;u=t*2-1
-            x=side*(EYE_X+u*.0206);z=EYE_Z+.0092*math.sin(math.pi*t)+.0018*u
-            coords.append((x,z));radii.append(.00015+.00140*math.sin(math.pi*t)**.62)
+            x=side*(EYE_X+u*.0184);z=EYE_Z+.0074*math.sin(math.pi*t)+.0018*u
+            coords.append((x,z));radii.append(.00015+.00103*math.sin(math.pi*t)**.62)
         _lid_curve(body,objects,bvh,'Lakshmi upper lid',coords,lash,radii)
         coords=[];radii=[]
         for j in range(25):
             t=j/24;u=t*2-1
-            coords.append((side*(EYE_X+u*.0206),EYE_Z-.0060*math.sin(math.pi*t)+.0018*u))
-            radii.append(.00011+.00059*math.sin(math.pi*t))
+            coords.append((side*(EYE_X+u*.0184),EYE_Z-.0049*math.sin(math.pi*t)+.0018*u))
+            radii.append(.00011+.00047*math.sin(math.pi*t))
         _lid_curve(body,objects,bvh,'Lakshmi lower lid',coords,lower,radii)
         coords=[];radii=[]
         for j in range(28):
             t=j/27;u=2*t-1
-            z=EYE_Z+.019+.0074*math.sin(math.pi*t)-.0035*u
-            coords.append((side*(EYE_X+u*.024),z));radii.append(.00030+.00205*math.sin(math.pi*t)**.58)
+            z=EYE_Z+.016+.0051*math.sin(math.pi*t)-.0035*u
+            coords.append((side*(EYE_X+u*.024),z));radii.append(.00030+.00177*math.sin(math.pi*t)**.58)
         _lid_curve(body,objects,bvh,'Hand-shaped silver brow',coords,brow,radii)
         # Short under-eye folds, expressive but not cartoon whiskers.
         for k in range(2):
@@ -162,96 +182,224 @@ def _make_head(body,objects):
     return original,bvh
 
 def _groom(body,objects,bvh):
-    scalp=next(o for o in objects if 'scalp' in o.name)
-    # Sculpt a real swept, centre-parted cap with broad lock relief and fine
-    # strand detail. The cap is not a helmet: the hairline dips over temples
-    # and individual overlapping lock valleys run toward the crown.
-    hm=scalp.data.materials[0];hm.diffuse_color=(.21,.205,.19,1)
-    hnt=hm.node_tree;hbs=hnt.nodes.get('Principled BSDF');hbs.inputs['Roughness'].default_value=.78;hbs.inputs['Specular IOR Level'].default_value=.22
-    uv=scalp.data.uv_layers.new(name='Groom UV')
-    for poly in scalp.data.polygons:
-        inds=[scalp.data.loops[j].vertex_index for j in poly.loop_indices]
-        seam=max(k%64 for k in inds)-min(k%64 for k in inds)>48
-        for j,k in zip(poly.loop_indices,inds):
-            u=(k%64)/64
-            if seam and u<.25:u+=1
-            uv.data[j].uv=(u,(k//64)/17)
-    attr=scalp.data.color_attributes.new(name='Silver lock tones',type='FLOAT_COLOR',domain='POINT')
+    """Connected swept lock meshes following actual CC0 skull. A thin base
+    prevents scalp holes; wedge-shaped locks and gathered coiled bun supply
+    the major silhouette, material direction and volume."""
+    scalp=next(o for o in objects if 'scalp' in o.name and o.type=='MESH')
+    # Anatomical hairline: broken temporal wisps and a restrained centre part.
     for v in scalp.data.vertices:
         t=(v.index//64)/17;ang=math.tau*(v.index%64)/64
-        frontal=max(0,-math.sin(ang));back=max(0,math.sin(ang))
-        # uneven hairline with natural central part. Do not move the crown.
-        lift=(.025*frontal**3-.008*frontal**20-.004*back+.0030*math.cos(7*ang))
-        v.co.z+=lift*max(0,1-t*3.5)
-        delta=math.atan2(math.sin(ang-4.71239),math.cos(ang-4.71239))
-        sweep=math.copysign(.78*math.sin(min(abs(delta),math.pi/2)),delta) if abs(delta)<math.pi/2 else .12*math.sin(ang)
-        theta=ang+sweep*t
-        direction=Vector((math.cos(ang),math.sin(ang),0))
+        front=max(0,-math.sin(ang));rear=max(0,math.sin(ang))
+        side=abs(math.cos(ang));direction=Vector((math.cos(ang),math.sin(ang),0))
+        part=front**45
+        elevation=(.011*front**3+.006*part-.004*rear-.006*side**5
+                   +.0017*math.sin(13*ang)+.0013*math.cos(19*ang))
+        v.co.z+=elevation*max(0,1-t*4)
         center=Vector((0,-.021,v.co.z))
-        hit,n,index,d=bvh.ray_cast(center+direction*.27,-direction,.54)
-        ridge=.5+.5*math.cos(14*theta+4.2*t+.43*math.sin(3*ang))
-        part=math.exp(-((math.atan2(math.sin(ang-4.71239),math.cos(ang-4.71239))/.115)**2))*max(0.,1-t*.9)
-        mass=(.0038+.0084*ridge**1.9)*(.22+.78*math.sin(math.pi*t))*(1-.74*part)
+        hit,n,idx,d=bvh.ray_cast(center+direction*.27,-direction,.54)
         if hit is not None:
-            v.co=hit+direction*mass
-        # Maintain scalp clearance over the enlarged sculpted crown.
-        v.co.z+=.0065*_smoothstep(.72,1.,t)
-        # A smooth cap crown under the swept locks.
-        tone=(.040+.175*ridge**.7)*(.91+.11*math.cos(ang*3+t*2))*(1-.52*part)
-        attr.data[v.index].color=(tone*1.07,tone*1.025,tone*.96,1)
+            v.co=hit+direction*(.0021+.0021*math.sin(math.pi*t))*(1-.56*part*(1-t))
+        v.co.z+=.0047*_smoothstep(.72,1.,t)
     scalp.data.update()
-    vc=hnt.nodes.new('ShaderNodeVertexColor');vc.layer_name='Silver lock tones'
-    hnt.links.new(vc.outputs['Color'],hbs.inputs['Base Color'])
-    tc=hnt.nodes.new('ShaderNodeTexCoord');mapping=hnt.nodes.new('ShaderNodeVectorMath');mapping.operation='MULTIPLY';mapping.inputs[1].default_value=(120,1.9,1)
-    hnt.links.new(tc.outputs['UV'],mapping.inputs[0])
-    tex=hnt.nodes.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=1.6;tex.inputs['Detail'].default_value=2.;hnt.links.new(mapping.outputs[0],tex.inputs['Vector'])
-    hb=hnt.nodes.new('ShaderNodeBump');hb.inputs['Strength'].default_value=.22;hb.inputs['Distance'].default_value=.001
-    hnt.links.new(tex.outputs['Fac'],hb.inputs['Height']);hnt.links.new(hb.outputs[0],hbs.inputs['Normal'])
-    sub=scalp.modifiers.new('Smooth deep swept locks','SUBSURF');sub.levels=1;sub.render_levels=1
-    # Real attached silver strands follow the sculpted scalp surface. Their
-    # varying dark/silver tones and tapered widths read as hair at 720p,
-    # never as floating curls or detached ribbons.
+    base=_material('Lakshmi charcoal silver under-groom',(.068,.065,.061),.79)
+    scalp.data.materials[0]=base
+    sub=scalp.modifiers.new('Smooth under-groom','SUBSURF');sub.levels=1;sub.render_levels=1
     scalp_bvh=BVHTree.FromPolygons([v.co for v in scalp.data.vertices],[list(p.vertices)for p in scalp.data.polygons])
-    tones=[_material('Salt-pepper strand %d'%k,c,.84) for k,c in enumerate(((.075,.070,.063),(.115,.107,.098),(.24,.226,.205),(.11,.102,.091)))]
-    cu=bpy.data.curves.new('Tapered real silver scalp strands','CURVE');cu.dimensions='3D';cu.resolution_u=1;cu.bevel_depth=1.;cu.bevel_resolution=1
-    # The path stays on the actual scalp. Use many narrow strands, grouped
-    # in swept flows around the distinct center part.
-    for k in range(52):
-        start=math.tau*k/52
-        spline=cu.splines.new('POLY');spline.points.add(20)
-        spline.material_index=k%len(tones)
-        for j,pt in enumerate(spline.points):
-            t=.025+.90*j/20
-            delta=math.atan2(math.sin(start-4.71239),math.cos(start-4.71239))
-            sweep=math.copysign(.84*math.sin(min(abs(delta),math.pi/2)),delta) if abs(delta)<math.pi/2 else .12*math.sin(start)
-            u=(start-sweep*t+.08*math.sin(2*start)*t*t)%(2*math.pi)
-            ring=t*17;ri=min(16,int(ring));rf=ring-ri
-            a=u*64/(2*math.pi);ai=int(a)%64;af=a-int(a)
-            def row(r):
-                return scalp.data.vertices[r*64+ai].co.lerp(scalp.data.vertices[r*64+(ai+1)%64].co,af)
-            loc=row(ri).lerp(row(ri+1),rf)
-            # Closest point on scalp outer surface and small outward relief.
-            q,n,idx,d=scalp_bvh.find_nearest(loc)
-            if q is not None:
-                radial=Vector((q.x,q.y+.021,.025))
-                if n.dot(radial)<0:n=-n
-                loc=q+n.normalized()*.00085
-            pt.co=(*loc,1);pt.radius=(.00017+.00009*(k%3))*max(.06,math.sin(math.pi*j/20)**.50)
-    strand=bpy.data.objects.new('Lakshmi smooth attached individual silver groom',cu)
-    body.users_collection[0].objects.link(strand)
-    for m in tones:cu.materials.append(m)
-    objects.append(strand)
+    tones=[_material('Lakshmi swept locks %02d'%k,c,.76) for k,c in enumerate((
+        (.095,.090,.083),(.108,.104,.098),(.128,.122,.115),(.088,.084,.079),(.119,.114,.108),(.104,.100,.094)
+    ))]
+    silver=[_material('Lakshmi individual silver %02d'%k,c,.82) for k,c in enumerate((
+        (.108,.102,.095),(.155,.149,.142),(.195,.188,.180),(.086,.082,.078)
+    ))]
+    # Lock strips use real rounded cross section and tapered ends, projected
+    # to the skull before their lift. Every point tied to the underlying base.
+    verts=[];faces=[];mids=[]
+    hairs=bpy.data.curves.new('Lakshmi gathered flowing individual hair','CURVE')
+    hairs.dimensions='3D';hairs.resolution_u=1;hairs.bevel_depth=1.;hairs.bevel_resolution=1
+    for mat in silver:hairs.materials.append(mat)
+    def scalp_at(angle,row):
+        row=max(0.,min(16.35,row));ri=int(row);rf=row-ri
+        a=(angle%math.tau)*64/math.tau;ai=int(a)%64;af=a-int(a)
+        def p(r):return scalp.data.vertices[r*64+ai].co.lerp(scalp.data.vertices[r*64+(ai+1)%64].co,af)
+        loc=p(ri).lerp(p(ri+1),rf);q,n,_,_=scalp_bvh.find_nearest(loc)
+        if q is None:return loc,Vector((0,0,1))
+        radial=Vector((q.x,q.y+.021,q.z-1.44))
+        if n.dot(radial)<0:n=-n
+        return q,n.normalized()
+    def strip(path,width,height,mat,bvh_surface,radial_from,texture=True):
+        nrows=len(path);start=len(verts);columns=7;paths=[[] for _ in range(4)]
+        for j,(center,normal) in enumerate(path):
+            t=j/(nrows-1)
+            tangent=(path[min(nrows-1,j+1)][0]-path[max(0,j-1)][0]).normalized()
+            across=normal.cross(tangent).normalized()
+            taper=max(.10,.60*(1-t)**4+.86*math.sin(math.pi*t)**.52)
+            for i in range(columns):
+                u=2*i/(columns-1)-1
+                loc=center+across*(width*taper*u)
+                q,n,_,_=bvh_surface.find_nearest(loc)
+                if q is not None:
+                    rad=radial_from(q)
+                    if n.dot(rad)<0:n=-n
+                    loc=q+n.normalized()*(.00018+height*taper*max(0,1-u*u)**.65)
+                else:loc+=normal*.0006
+                verts.append(tuple(loc))
+                if i in (1,2,4,5):
+                    paths[(1,2,4,5).index(i)].append((loc,normal))
+            if j:
+                for i in range(columns-1):
+                    # Across tangent, then longitudinal; recalc normals later.
+                    a=start+(j-1)*columns+i
+                    faces.append((a,a+1,a+1+columns,a+columns));mids.append(mat)
+        if texture:
+            for k,points in enumerate(paths):
+                sp=hairs.splines.new('POLY');sp.points.add(len(points)-1);sp.material_index=(mat+k)%len(silver)
+                for j,(pt,(loc,n)) in enumerate(zip(sp.points,points)):
+                    t=j/(len(points)-1)
+                    pt.co=(*(loc+n*.00020),1);pt.radius=(.00008+.000025*k)*max(.06,math.sin(math.pi*t)**.46)
+    skull_radial=lambda q:Vector((q.x,q.y+.021,q.z-1.44))
+    # Long lock paths start along the central part/forehead, sweep across the
+    # temple, wrap across the rear skull and terminate in the gathered knot.
+    # Each lock is a longitudinal 7-column mesh rather than a painted stripe.
+    for side in (-1,1):
+        for k in range(12):
+            f=k/11;path=[]
+            for j in range(45):
+                t=j/44
+                # Start at successively higher points along the natural part.
+                start_angle=.012+.045*(1-f)**2
+                angle=4.71239+side*(start_angle+(2.9-start_angle)*t+.040*math.sin(3*math.pi*t+.47*k)*math.sin(math.pi*t))
+                row=(.55+14.2*f)*(1-t)+(.10+2.8*f)*t+(4.6+1.25*f)*math.sin(math.pi*t)**.63
+                row+=.52*math.sin(2*math.pi*t+.41*k)*math.sin(math.pi*t)
+                path.append(scalp_at(angle,row))
+            strip(path,.0106+.0022*math.sin(k*1.31),.00112+.00072*math.sin(k*.91)**2,k%len(tones),scalp_bvh,skull_radial)
+    # Crown/part finishing lock panels fill the upper centre and travel
+    # longitudinally toward the nape. Individual hair starts converge at
+    # a slim part line, not an exposed smooth triangular patch.
+    for side in (-1,1):
+        for k in range(5):
+            path=[]
+            for j in range(46):
+                t=j/45
+                a=4.71239+side*(.015+(.065+.025*k)*math.sin(math.pi*t)+2.85*t)
+                row=(12.1+.83*k)*(1-t)+(1.5+.45*k)*t+(4.2+.1*k)*math.sin(math.pi*t)
+                path.append(scalp_at(a,row))
+            strip(path,.010+.0007*k,.00125+.0003*(k%2),(k+2)%len(tones),scalp_bvh,skull_radial)
+    # Rear crown-to-nape bundles cover the central gathering fan. Their
+    # parallel taper feeds into the low bun; without these, the rear view
+    # revealed a broad untextured under-groom patch in the actual V5 proof.
+    for side in (-1,1):
+        for k in range(7):
+            path=[]
+            f=k/6
+            for j in range(46):
+                t=j/45
+                angle=math.pi/2+side*(.015+.73*f)*(.50+.50*math.sin(math.pi*t))
+                angle+=side*.04*math.sin(2*math.pi*t+.3*k)*math.sin(math.pi*t)
+                row=16.15*(1-t)+.15*t+.28*math.sin(math.pi*t+.4*k)
+                path.append(scalp_at(angle,row))
+            strip(path,.0100+.0017*math.sin(k*.89)**2,.00105+.0004*math.sin(k+.4)**2,(k+1)%len(tones),scalp_bvh,skull_radial)
+    # Blend the rear gathering fan into side locks across their seam.
+    # Actual V6 rear still exposed two narrow under-groom triangles here.
+    for side in (-1,1):
+        for k in range(4):
+            path=[]
+            for j in range(42):
+                t=j/41
+                angle=math.pi/2+side*(.68+.13*k)*(.72+.28*math.sin(math.pi*t))
+                row=16.0*(1-t)+.22*t
+                path.append(scalp_at(angle,row))
+            strip(path,.0094,.00105,(k+2)%len(tones),scalp_bvh,skull_radial)
+    # A few short irregular tapered wisps bridge the skin/hair boundary at
+    # temples and part; their roots are attached under a lock, tips settle
+    # on actual skin. No detached geometric decorations.
+    for side in (-1,1):
+        for k in range(11):
+            ang=4.71239+side*(.22+.09*k)
+            start,n=scalp_at(ang,1.10+.11*math.sin(k))
+            end,n2=scalp_at(ang+side*.10,.05)
+            sp=hairs.splines.new('POLY');sp.points.add(13);sp.material_index=k%len(silver)
+            for j,pt in enumerate(sp.points):
+                t=j/13
+                loc=start.lerp(end,t)
+                q,n0,_,_=bvh.find_nearest(loc)
+                if q is not None:
+                    if n0.dot(skull_radial(q))<0:n0=-n0
+                    loc=q+n0.normalized()*(.0010+.0024*(1-t)+.00075*math.sin(math.pi*t))
+                loc.z-=.004*(t**2)*(.55+.45*math.sin(k*2.3)**2)
+                pt.co=(*loc,1);pt.radius=(.00016+.000025*(k%3))*max(.025,1-t)
+    # Gathered low bun: reshape existing skin-weighted core, not a detached
+    # round sphere. The forward half is seated at nape; flattened edge reads
+    # as folded hair. Distinct surface-following coils create a knotted bun.
+    bun=next((o for o in objects if 'bun' in o.name and o.type=='MESH'),None)
+    if bun is not None:
+        bun.location.y-=.012;bun.location.z+=.0045
+        bun.scale.x*=.94;bun.scale.y*=.77;bun.scale.z*=.77
+        for v in bun.data.vertices:
+            x,y,z=v.co;phi=math.atan2(z,x)
+            # Interleaving oval lobes, softly folded not a perfect sphere.
+            ripple=1+.10*math.cos(3*phi+.9*y)+.035*math.sin(7*phi+.7*y)
+            v.co.x*=ripple;v.co.z*=ripple*(1+.04*math.sin(3*x));v.co.y*=1+.035*math.cos(4*phi)
+        bun.data.update();bun.data.materials[0]=tones[0]
+        bpy.context.view_layer.update()
+        bw=[bun.matrix_world@v.co for v in bun.data.vertices]
+        bbvh=BVHTree.FromPolygons(bw,[list(p.vertices) for p in bun.data.polygons])
+        bc=bun.location.copy()
+        bnormal=lambda q:q-bc
+        # Spiral sweep from outside around the flattened central fold.
+        for k in range(7):
+            path=[]
+            for j in range(54):
+                t=j/53
+                a=math.tau*(k/7+1.20*t)
+                r=.96*(1-t)+.17*t;local=Vector((r*math.cos(a),math.sqrt(max(.0,1-r*r)),r*math.sin(a)))
+                if k%2:local.z*=.94
+                loc=bun.matrix_world@local
+                q,n,_,_=bbvh.find_nearest(loc)
+                if q is None:continue
+                if n.dot(q-bc)<0:n=-n
+                path.append((q,n.normalized()))
+            if len(path)>2:strip(path,.0065,.0011,(k+1)%len(tones),bbvh,bnormal)
+        # Rear gathering locks physically span scalp to bun. Use continuous
+        # surface switching with an interpolated short bridge at attachment.
+        for side in (-1,1):
+            for k in range(5):
+                path=[]
+                for j in range(27):
+                    t=j/26
+                    a=math.pi/2+side*(.58+.12*k)*(1-t)
+                    p,n=scalp_at(a,5.0*(1-t)+.15)
+                    target=bc+Vector((side*(.012+.004*k),-.023,.015-.001*k))
+                    blend=_smoothstep(.65,1.,t)
+                    loc=p.lerp(target,blend)
+                    q0,n0,_,d0=scalp_bvh.find_nearest(loc)
+                    q1,n1,_,d1=bbvh.find_nearest(loc)
+                    q,n=(q1,n1) if q1 is not None and d1<d0 else (q0,n0)
+                    if q is None:continue
+                    rad=(q-bc) if blend>.8 else skull_radial(q)
+                    if n.dot(rad)<0:n=-n
+                    path.append((q,n.normalized()))
+                # Attached narrow strands cross that join, rather than
+                # letting a separate sphere appear from the rear.
+                if len(path)>2:
+                    sp=hairs.splines.new('POLY');sp.points.add(len(path)-1);sp.material_index=k%len(silver)
+                    for j,(pt,(q,n)) in enumerate(zip(sp.points,path)):
+                        t=j/(len(path)-1)
+                        pt.co=(*(q+n*.0012),1);pt.radius=.00042*max(.15,math.sin(math.pi*t)**.34)
+    mesh=bpy.data.meshes.new('Lakshmi constructed swept lock and coiled bun geometry')
+    mesh.from_pydata(verts,[],faces);mesh.update()
+    lockobj=bpy.data.objects.new('Lakshmi organic swept lock panels',mesh)
+    body.users_collection[0].objects.link(lockobj)
+    for material in tones:mesh.materials.append(material)
+    for p,mid in zip(mesh.polygons,mids):p.material_index=mid;p.use_smooth=True
+    # Correct face orientation by geometric outside direction. Recalculate
+    # via bmesh so thin strips are consistently one-sided before solidify.
+    import bmesh
+    bm=bmesh.new();bm.from_mesh(mesh);bmesh.ops.recalc_face_normals(bm,faces=bm.faces);bm.to_mesh(mesh);bm.free()
+    solid=lockobj.modifiers.new('Hair lock real thickness','SOLIDIFY');solid.thickness=.00065;solid.offset=-.7
+    objects.append(lockobj)
+    strands=bpy.data.objects.new('Lakshmi attached silver strands and wisps',hairs)
+    body.users_collection[0].objects.link(strands);objects.append(strands)
 
-    for o in objects:
-        if 'bun' in o.name:
-            bm=_material('Coiled silver-grey low bun',(.13,.125,.115),.64);o.data.materials[0]=bm
-            for v in o.data.vertices:
-                x,y,z=v.co;phi=math.atan2(z,x);q=1+.035*math.sin(13*phi+3*y)
-                v.co*=q
-            nt=bm.node_tree;b=nt.nodes.get('Principled BSDF')
-            noise=nt.nodes.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=28;noise.inputs['Detail'].default_value=2
-            r=nt.nodes.new('ShaderNodeValToRGB');r.color_ramp.elements[0].color=(.048,.043,.036,1);r.color_ramp.elements[1].color=(.29,.27,.24,1)
-            nt.links.new(noise.outputs['Fac'],r.inputs[0]);nt.links.new(r.outputs[0],b.inputs['Base Color'])
 
 def refine_lakshmi_rest(body,objects):
     original,bvh=_make_head(body,objects)
@@ -291,82 +439,8 @@ def refine_lakshmi_rest(body,objects):
     skinNoise=nt.nodes.new('ShaderNodeTexNoise');skinNoise.inputs['Scale'].default_value=185;skinNoise.inputs['Detail'].default_value=2
     bump=nt.nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.065;bump.inputs['Distance'].default_value=.00065
     nt.links.new(skinNoise.outputs['Fac'],bump.inputs['Height']);nt.links.new(bump.outputs['Normal'],bs.inputs['Normal'])
-    for o in objects:
-        if o.name=='blouse':
-            # Actual body paint represents the close-fitting blouse; retain
-            # the original helper in the editable scene, not in the render.
-            o.hide_render=True
-        if o.name in ('sari pleated diagonal pallu','pallu trailing behind left shoulder','sari lower wrap - conformed cloth'):
-            # True body-surface drape: raycast the actual torso mesh, then
-            # transfer the nearest original body polygon's skin weights.
-            # This retains cloth attachment through animation, without
-            # unphysical nearest-point jumps after the armature deforms.
-            if 'pallu' in o.name:
-                rear='trailing' in o.name
-                sign=1 if rear else -1
-                cols=9 if rear else 11
-                for v in o.data.vertices:
-                    x,y,z=v.co
-                    if rear:z-=.018*_smoothstep(1.23,1.29,z)
-                    for trial in range(16):
-                        hit,pt,n,idx=body.ray_cast(Vector((x,sign*1.,z)),Vector((0,-sign,0)))
-                        if hit:break
-                        x*=.965
-                    if not hit:continue
-                    # A thin conforming fabric shell with restrained pleats.
-                    u=(v.index%cols)/(cols-1)
-                    wave=.0013*(.5+.5*math.cos(5*math.pi*u))
-                    v.co=pt+n.normalized()*(.0075+wave)
-                    poly=body.data.polygons[idx]
-                    weighted={}
-                    total=0.
-                    for k in poly.vertices:
-                        bv=body.data.vertices[k]
-                        w=1/max(.002,(pt-bv.co).length)**2
-                        total+=w
-                        for g in bv.groups:
-                            name=body.vertex_groups[g.group].name
-                            if o.vertex_groups.get(name):weighted[name]=weighted.get(name,0.)+w*g.weight
-                    for g in list(v.groups):o.vertex_groups[g.group].remove([v.index])
-                    mass=sum(weighted.values())
-                    if mass:
-                        for name,weight in weighted.items():
-                            o.vertex_groups[name].add([v.index],weight/mass,'REPLACE')
-            else:
-                upper=max(v.co.z for v in o.data.vertices)
-                for v in o.data.vertices:
-                    x,y,z=v.co;t=_smoothstep(upper-.15,upper-.015,z)
-                    # A narrower sari column with asymmetric real hanging
-                    # folds rather than an inflated balloon around the legs.
-                    scale=.83-.105*t
-                    a=math.atan2(y+.035,x);fold=(.004+.004*(1-t))*math.sin(13*a+.7*z)
-                    v.co.x=x*scale+fold*math.cos(a);v.co.y=-.035+(y+.035)*(scale+.035)+fold*math.sin(a)
-                    # Stable skirt skin weights: waist stays on pelvis,
-                    # hanging cloth gently follows both legs toward the hem.
-                    pelvis=.83-.24*(1-_smoothstep(.18,.80,z))
-                    leg=1-pelvis;left=_smoothstep(-.075,.075,x)
-                    shin=.58*(1-_smoothstep(.22,.61,z))
-                    ws={'pelvis':pelvis,'l-thigh':leg*left*(1-shin),'r-thigh':leg*(1-left)*(1-shin),'l-shin':leg*left*shin,'r-shin':leg*(1-left)*shin}
-                    for g in list(v.groups):o.vertex_groups[g.group].remove([v.index])
-                    for key,w in ws.items():
-                        if w>.0001:o.vertex_groups[key].add([v.index],w,'REPLACE')
-            for ma in o.data.materials:
-                if not ma.use_nodes or ma.get('woven_refinement'):continue
-                ma['woven_refinement']=True
-                n=ma.node_tree;b=n.nodes.get('Principled BSDF')
-                b.inputs['Roughness'].default_value=.84
-                tex=n.nodes.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=155;tex.inputs['Detail'].default_value=2
-                bq=n.nodes.new('ShaderNodeBump');bq.inputs['Strength'].default_value=.18;bq.inputs['Distance'].default_value=.0015
-                n.links.new(tex.outputs['Fac'],bq.inputs['Height']);n.links.new(bq.outputs[0],b.inputs['Normal'])
-            sub=o.modifiers.new('Smooth woven drape','SUBSURF');sub.levels=1;sub.render_levels=1
-            solid=o.modifiers.new('Woven cloth thickness','SOLIDIFY');solid.thickness=.003;solid.offset=0
-
-    g=body.vertex_groups.new(name='Hidden skin entirely inside opaque sari')
-    for v,co in zip(body.data.vertices,original):
-        x,y,z=co
-        if .102<z<.892 and abs(x)<.223:g.add([v.index],1.0,'REPLACE')
-    mask=body.modifiers.new('Sari inner body occlusion only','MASK')
-    mask.vertex_group=g.name;mask.invert_vertex_group=True;mask.threshold=.5
+    from master_clothing import refine_clothing
+    refine_clothing(body,objects)
 
 
 def replace_lakshmi(hero,meta,props,P,asset):
@@ -405,13 +479,17 @@ def replace_lakshmi(hero,meta,props,P,asset):
     for o in objects:
         if o==rig or any(m.type=='ARMATURE' for m in o.modifiers):continue
         matrix=o.matrix_world.copy()
-        o.parent=rig;o.parent_type='BONE';o.parent_bone=('l-hand' if o.name.startswith('l aged brass') else 'r-hand' if o.name.startswith('r aged brass') else 'head')
+        o.parent=rig;o.parent_type='BONE';o.parent_bone=('l-forearm' if o.name.startswith('l aged brass') else 'r-forearm' if o.name.startswith('r aged brass') else 'head')
         bpy.context.view_layer.update();o.matrix_world=matrix
     # Finger and limb retarget from actual world paths. Rest head offsets
     # are maintained for torso; arms and legs follow contact markers.
     joints=np.fromfile(P/'joints.f32',dtype='<f4').reshape(meta['count'],len(meta['bones']),3)
     ids={n.split(' / ')[1]:i for i,n in enumerate(meta['bones']) if n.startswith('02 lakshmi')}
     B=rig.data.bones
+    # Absolute limb target matrices must not inherit nonuniform parent
+    # stretch, which produces sheared TRS keys and displaced wrists.
+    for bone in B:
+        if any(token in bone.name for token in ('-upper_arm','-forearm','-hand','-finger-','-thigh','-shin','-foot')):bone.inherit_scale='NONE'
     def aim(b,start,end,R):
         rest=R@b.matrix_local.to_3x3()
         direction=(end-start);length=direction.length
@@ -441,6 +519,9 @@ def replace_lakshmi(hero,meta,props,P,asset):
             sourceBasis=basis(p(prefix+'Hand'),p(prefix+'Digit1_0'),p(prefix+'Digit0_0'),p(prefix+'Digit3_0'))
             handR=sourceBasis@restBasis.inverted()
             HM=(handR@B[hand].matrix_local.to_3x3()).to_4x4();HM.translation=p(prefix+'Hand');matrices[hand]=HM
+            from master_hand_retarget import solve_hand
+            master_data=props[frame].get('handRig',{}).get('lakshmi',{}).get(prefix)
+            if solve_hand(B,matrices,handR,side,prefix,p,aim,master_data):continue
             for finger,native in [(1,4),(2,0),(3,1),(4,2),(5,3)]:
                 for seg in range(1,4):
                     key=f'{side}-finger-{finger}-{seg}'
@@ -472,10 +553,13 @@ def replace_lakshmi(hero,meta,props,P,asset):
             bone.matrix_basis=b.convert_local_to_pose(M,b.matrix_local,invert=True,**kwargs)
             bone.keyframe_insert('location',frame=frame+1);bone.keyframe_insert('rotation_quaternion',frame=frame+1);bone.keyframe_insert('scale',frame=frame+1)
     for f in range(meta['count']):target_pose(f)
-    # Measured envelope for grandmother's mouth only; no generated audio.
+    # Original Telugu-script phoneme/viseme schedule with measured cue/sample
+    # timing and waveform-informed coarticulation. No new speech or ASR forced-alignment claim.
+    from master_telugu_performance import Performance,apply_actor_keys
     source=pathlib.Path(__file__).resolve().parents[2]/'audio/voices/E002'
-    timing=json.loads((source/'verified_timing.json').read_text())
-    PCM=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(source/timing['master_flac']),'-f','s16le','-']),'<i2')
+    perf=Performance(source/'verified_timing.json')
+    gaze_objects={o.name:(o,o.location.copy()) for o in objects if 'warm iris' in o.name or ' pupil' in o.name}
+    head_inverse=B['head'].matrix_local.to_3x3().inverted()
 
     body.shape_key_add(name='Basis')
     talk=body.shape_key_add(name='Measured jaw opening')
@@ -485,6 +569,8 @@ def replace_lakshmi(hero,meta,props,P,asset):
     concern=body.shape_key_add(name='Worried quiet expression')
     warning=body.shape_key_add(name='Protective warning expression')
     warmth=body.shape_key_add(name='Warm reassurance expression')
+    closemouth=body.shape_key_add(name='Bilabial lip closure')
+    dental=body.shape_key_add(name='Tongue/dental mouth')
     for v in body.data.vertices:
         x,y,z=v.co;ax=abs(x);front=_smoothstep(.045,.110,-y)
         # Open the original jaw/lip loops with a natural closed resting pose.
@@ -496,6 +582,13 @@ def replace_lakshmi(hero,meta,props,P,asset):
         roundmouth.data[v.index].co.y-=.0028*lips
         widemouth.data[v.index].co.x+=x*.17*lips
         widemouth.data[v.index].co.z+=.0017*lips*_smoothstep(.012,.025,ax)
+        # Actual lower and upper lip-loop morph surfaces: closed labials
+        # compress gently around the existing resting lip line. Dental
+        # profile narrows aperture; no separate tongue mesh is claimed.
+        closemouth.data[v.index].co.z-=.18*(z-MOUTH_Z)*lips
+        closemouth.data[v.index].co.y-=.0007*lips
+        dental.data[v.index].co.z-=.0028*math.exp(-((z-(MOUTH_Z-.004))/.006)**2-(x/.024)**2)*front
+        dental.data[v.index].co.x-=x*.045*lips
         eyeZ=EYE_Z;dx=ax-EYE_X;dz=z-eyeZ
         orbital=math.exp(-((dx/.025)**4+(dz/.015)**4))*_smoothstep(.088,.112,-y)
         blink.data[v.index].co.z-=dz*.94*orbital
@@ -526,37 +619,16 @@ def replace_lakshmi(hero,meta,props,P,asset):
                 else:
                     dz=-.0018 if 'upper' in o.name and name in ('Protective brow','Warm brow') else .0012 if 'lower' in o.name and name=='Warm brow' else 0
                 pt.co.z+=dz
-    def emotion_window(sec,lo,hi):
-        return _smoothstep(lo-.60,lo+.60,sec)*(1-_smoothstep(hi-.45,hi+.55,sec))
     for f in range(meta['count']):
-        start=(meta['frame48'][0]+round(f*48/meta['fps']))*1000
-        end=min(len(PCM),start+1000);sec=start/48000
-        active=any(c['speaker_te']=='అమ్మమ్మ' and c['start_sample']<=start<c['end_sample'] for c in timing['cues'])
-        # Existing exact audio only. Spectral bands estimate broad vowel
-        # rounding/spread; this is audio-conditioned articulation, no claim
-        # of phoneme-accurate Telugu tracking or newly generated speech.
-        a=PCM[max(0,start-500):min(len(PCM),start+1500)].astype(float)
-        rms=np.sqrt(np.mean(a*a)) if active and len(a)>0 else 0
-        gate=_smoothstep(300.,1800.,rms)
-        talk.value=min(1.,rms/3500)*gate
-        if active and len(a)>512 and gate>0:
-            power=np.abs(np.fft.rfft(a*np.hanning(len(a))))**2
-            hz=np.fft.rfftfreq(len(a),1/48000)
-            low=power[(hz>=220)&(hz<980)].sum()
-            middle=power[(hz>=980)&(hz<2100)].sum()
-            hi=power[(hz>=2100)&(hz<4200)].sum()
-            ratio=(middle+hi+1)/(low+1)
-            roundmouth.value=gate*(1-_smoothstep(.32,1.45,ratio))*.86
-            widemouth.value=gate*_smoothstep(.40,2.0,ratio)*.70
-        else:roundmouth.value=0.;widemouth.value=0.
-        for k in (talk,roundmouth,widemouth):k.keyframe_insert('value',frame=f+1)
-        phase=(sec+1.13)%4.87
-        blink.value=max(0.,1.-abs(phase-.11)/.105)**1.6
-        blink.keyframe_insert('value',frame=f+1)
-        concern.value=max(emotion_window(sec,70,76),emotion_window(sec,84,90))
-        warning.value=emotion_window(sec,36,42)
-        warmth.value=emotion_window(sec,134.4,140.0)
-        for k in (concern,warning,warmth):k.keyframe_insert('value',frame=f+1)
+        sec=(meta['frame48'][0]+round(f*48/meta['fps']))/48
+        weights=perf.at(sec,'అమ్మమ్మ')
+        apply_actor_keys(body,weights,f+1)
+        # Subtle physical iris/pupil movement in the head bone's rest
+        # coordinate frame, while head direction follows the authored rig.
+        gx=float(weights.get('gaze_x',0));gy=float(weights.get('gaze_y',0))
+        shift=head_inverse@Vector((.0016*gx,.00018*(gx*gx+gy*gy),.0012*gy))
+        for eye,rest in gaze_objects.values():
+            eye.location=rest+shift;eye.keyframe_insert('location',frame=f+1)
         for o in objects:
             if o.type=='CURVE' and o.name.startswith(('Hand-shaped silver brow','Lakshmi upper lid','Lakshmi lower lid')):
                 for name,k in [('Concern brow',concern),('Protective brow',warning),('Warm brow',warmth)]:

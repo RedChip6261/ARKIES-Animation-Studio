@@ -1,6 +1,7 @@
 // Stateless actor evaluation. Frames use the original 48 Hz pattern clock.
 // The Sunforge action stays on its own unmodified driver path.
 import {T,V,Q,X,Y,Z,rot,local,plus,dif,cross,mix,mixv,axes,sm,ga,sat,D,sin,cos,PI} from "./weave.js";
+import {INTERACTIONS} from "./handInteraction.js";
 export {VISEMES,teluguVisemes,speechAt} from "./speech.js";
 export const MOTIONS = ["sunforge","idle","breathe","talk","walk","run","sprint","jump","land","kneel","sit","stepSit","meditate","train","sword","strike","combo","dodge","block","fall","hurt","cultivate","awaken","reach","beckon","react","stone","stoneOne","withdraw","wipe","support","rub","wrist","laugh","point","pull"];
 export const EXPRESSIONS=["neutral","determined","disappointed","shocked","smile","pain","resolve","blink","awakening","angry","worry","laugh"];
@@ -256,7 +257,7 @@ function expression(k,o) {
  const cur=acting[k.expression]||acting.neutral;
  const prev=o.fromExpression&&acting[o.fromExpression]?acting[o.fromExpression]:cur;
  const eb=o.fromExpression?sm(0,1,sat(o.expressionBlend??1)):1;
- const [lift,brow,lid,smile,gap]=cur.map((v,i)=>mix(prev[i],v,eb));
+ let [lift,brow,lid,smile,gap]=cur.map((v,i)=>mix(prev[i],v,eb));
  const c=o.coarticulation, v=o.viseme||"rest",g=o.mouth??(v==="rest"?0:1);
  function shape(id,w){
    const [open,width]=shapes[id]||shapes.rest;
@@ -266,6 +267,12 @@ function expression(k,o) {
  if(c){
    const [p,q]=shape(c.viseme,c.mouth);
    open=mix(open,p,sat(c.blend));width=mix(width,q,sat(c.blend));
+ }
+ if(o.facialWeights){
+   const q=o.facialWeights;
+   open=sat(q.jaw*(1-q.close));width=1+.19*q.wide-.38*q.round-.1*q.close;
+   lift+=.055*q.warmth-.06*q.concern;brow+=.10*q.warning-.08*q.concern;
+   smile+=.1*q.warmth;lid+=.03*q.concern;
  }
  const seed=(o.seed||0)+({"shiva":.63,"guru":1.4,"boy":2.17}[o.character]||0);
  const blink=()=>{let value=0;
@@ -277,7 +284,7 @@ function expression(k,o) {
    return value;
  };
  const auto= k.motion==="sunforge"?k.blink:blink();
- k.blink=sat(o.blink??(k.expression==="blink"?1:k.motion==="meditate"?.995:auto));
+ k.blink=sat(o.facialWeights?.blink??o.blink??(k.expression==="blink"?1:k.motion==="meditate"?.995:auto));
  let focusX=0,focusY=0;
  if(o.lookAt){
    const headWorld=local(k.root,k.upper)(V(0,201,7));
@@ -290,8 +297,11 @@ function expression(k,o) {
      const pitchFollow=limit(-rawY*12.0,-12,12);
      k.headQ.multiply(rot(pitchFollow,yawFollow,0));
    }
-   focusX=rawX/.56;
-   focusY=rawY/.38;
+   if(o.facialWeights){
+     const corrected=V(...o.lookAt).sub(headWorld).applyQuaternion(k.headQ.clone().invert());
+     focusX=Math.atan2(corrected.x,max(1,corrected.z))/.56;
+     focusY=Math.atan2(corrected.y-22,max(1,corrected.z))/.38;
+   }else{focusX=rawX/.56;focusY=rawY/.38;}
  }
  const eyeX=limit(o.gazeX??focusX,-1,1)*3.1+.24*Math.tanh(sin(t*2.57+seed)*5);
  const eyeY=limit(o.gazeY??focusY,-1,1)*1.52+.12*cos(t*3.1+seed);
@@ -337,14 +347,25 @@ function editPose(k,o){
     if(o.fingers?.[n])a.curls=o.fingers[n].map(x=>sat(x));
     const hit=o.contact?.[n];
     if(hit){
-      const amount=sat(hit.weight??1), q=orient(s,V(...hit.normal),V(...hit.fingers));
+      const amount=sat(hit.weight??1), before=a.curls?.slice()??INTERACTIONS.relax.curl.slice(), q=orient(s,V(...hit.normal),V(...hit.fingers));
       const aim=V(...hit.point).sub(V(-7*s,-17,0).applyQuaternion(q));
       const wanted=a.W.clone().lerp(aim,amount);
       const arm=armPose(k,j,a.S,wanted,V(s*.43,-.82,1),a.grip,a.drive);
       const oldQ=a.handQ.clone();
       Object.assign(a,arm);a.handQ=oldQ.slerp(q,amount);
-      a.curls=hit.curls?.map((x,i)=>mix(a.grip,x,amount))??a.curls;
+      a.curls=hit.curls?.map((x,i)=>mix(o.e2Hands?before[i]:a.grip,x,amount))??a.curls;
+      if(o.e2Hands){
+        const profile=INTERACTIONS[hit.profile]??INTERACTIONS.support;
+        // Reach, wrap, release in joint space; preserve independent thumb flex.
+        const phase=amount*amount*(3-2*amount);
+        a.curls=before.map((x,i)=>mix(x,profile.curl[i],phase));
+        a.interaction={profile:hit.profile??"support",weight:amount,oppose:mix(before[4],profile.oppose,phase),spread:mix(.45,profile.spread,phase),obstacle:amount>.8?hit.obstacle:undefined,prop:hit.prop,ideal:hit.ideal};
+      }
       a.flat=0; a.spread=0;
+    }
+    if(o.e2Hands&&!a.interaction){
+      const c=a.curls??INTERACTIONS.relax.curl;
+      a.interaction={profile:"relax",weight:0,oppose:c[4],spread:.45};
     }
     contacts(a);
     if(hit&&hit.weight>=.999999){

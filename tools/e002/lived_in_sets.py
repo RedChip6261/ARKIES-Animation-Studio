@@ -138,10 +138,18 @@ def dress(scene,sceneid,meta,helpers,mats):
         else:
             # Kitchen doorway truly opens to a dim pantry. Painting is elsewhere,
             # preserving its presence in scene2 only.
-            for n in ('Window recess','Side shelf','Diya','Lamp flame'):remove(n)
+            for n in ('Window recess','Side shelf','Diya','Lamp flame','Wall base'):remove(n)
             for ob in list(scene.objects):
                 if ob.name.startswith('Window lattice'):bpy.data.objects.remove(ob,do_unlink=True)
             open_wall('Kitchen lime wall',-2.35,2.35,0,2.86,.58,.20,(-1.42,-.58,.08,2.22),ochre)
+            # Old base ran straight across the doorway; split it around the opening.
+            for x0,x1 in ((-2.35,-1.42),(-.58,2.35)):
+                box('Kitchen repaired wall base',((x0+x1)/2,.46,.16),(x1-x0,.06,.32),stone,.005)
+            # Keep the heirloom visible for the final glance; provide a real
+            # shallow mounting shelf and a limewashed niche rather than a
+            # floating picture on the kitchen wall.
+            box('Kitchen portrait backing',(-.315,.468,1.41),(.57,.025,.64),wallbase,.007)
+            box('Kitchen portrait ledge',(-.315,.40,1.112),(.55,.16,.043),wood,.004)
             box('Pantry dark rear wall',(-1.0,1.85,1.45),(1.32,.16,2.75),dark)
             for x in (-1.54,-.48):box('Kitchen doorway jamb',(x,.41,1.16),(.11,.18,2.21),wood)
             box('Kitchen lintel',(-1.0,.40,2.23),(1.16,.19,.15),wood)
@@ -163,3 +171,38 @@ def dress(scene,sceneid,meta,helpers,mats):
             ember=mat('Low coal glow',(.60,.12,.02),.8);p=ember.node_tree.nodes.get('Principled BSDF');p.inputs['Emission Color'].default_value=(1,.17,.01,1);p.inputs['Emission Strength'].default_value=.6
             for j in range(5):
                 sphere('Low hearth ember',(.36+j*.04,-.746,.125),(.026,.012,.016),ember)
+
+    # Authored, restrained domestic detail. Locations are against rear walls
+    # (y>.28) or courtyard margins and never intersect floor/seat/table contact.
+    # Small repairs have rounded mortar edges and nonrepeating dimensions.
+    if sceneid==1:
+        for x in (-2.48,1.95):
+            for j in range(3):
+                z=.65+.32*j
+                box('Courtyard wall repaired limewash patch',(x+.025*j,.944,z),(.10+.03*j,.006,.09),lime,.006)
+        # Exterior lintel underside and eave ends break the flat silhouette.
+        for x in (-1.37,1.45):
+            box('Door post foot repair band',(x,.27,.60),(.13,.125,.035),wood,.004)
+        # A real woven floor mat placed well outside performers' walk.
+        for i in range(13):
+            x=1.80+i*.025
+            box('Reed mat individual warp',(x,.47,.446),(.017,.26,.006),reed,.001)
+        for j in range(6):
+            box('Reed mat transverse weft',(1.95,.35+j*.048,.452),(.32,.008,.004),handloom,.001)
+    elif sceneid==2:
+        # Family room ledge details stay at the outer margins away from hands.
+        jar('Small lidded clay storage jar',(1.40,.28,.985),.071,.15,clay)
+        # A soft vertical cloth strip over a wooden rail, away from portrait.
+        pipe('Folded handloom wall rail',[(1.60,.38,1.68),(1.93,.38,1.68)],.012,wood)
+        for j in range(5):
+            box('Stored towel textile fold',(1.63+j*.055,.36-.012*sin(j),1.49),(.051,.015,.34),handloom,.007)
+        box('Family room narrow shelf carved edge',(1.20,.34,.901),(.81,.07,.035),wood,.004)
+    else:
+        # Dark marks and wood pieces near the back of the hearth only. No
+        # extra objects around the lid/handle or milk contact trajectory.
+        for j in range(4):
+            x=.88+.075*j
+            ob=box('Stacked firewood storage',(x,.34,.075),(.06,.18,.12),wood,.008)
+            ob.rotation_euler.z=(-1)**j*.11
+        for x in (1.48,1.67):
+            pipe('Utensil hanging peg',[(x,.47,1.28),(x,.40,1.28),(x,.38,1.31)],.008,brass)

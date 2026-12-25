@@ -43,10 +43,13 @@ import {
   maroon,
   steel,
 } from "./weave.js";
+import {solveDigit} from "./handInteraction.js";
 function hand(m, k, A) {
   const {skin}=design(k);
   const { W, side: s, handQ: q, n, grip: g } = A;
   const marker = local(W, q);
+  const interaction=A.interaction;
+  if(interaction){ A.fingerMarkers=[]; A.fingerClearance=[]; }
   // Hand +Z runs from little finger to index. -X*side is the palm.
   const flat=A.flat||0;
   // The wall-facing plane is seven local units from the wrist. Compress only
@@ -95,6 +98,13 @@ function hand(m, k, A) {
       2,
     );
     const finger = (j, arr, width, dir) => {
+      if(interaction){
+        const curl=j===4?interaction.oppose:(A.curls?.[j]??g);
+        const solved=solveDigit(j,s,curl,interaction.spread,q,W,interaction.obstacle);
+        arr=solved.curve;
+        A.fingerMarkers[j]=arr.map(p=>marker(V(...p)).toArray());
+        A.fingerClearance[j]=Number.isFinite(solved.clearance)?solved.clearance:null;
+      }
       for (let i = 0; i < 3; i++) {
         const a = arr[i],
           b = arr[i + 1],

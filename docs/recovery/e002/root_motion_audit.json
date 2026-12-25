@@ -1,0 +1,323 @@
+{
+  "sha256": "ecad20219a38e47fcf99937a411d87956e9757e3b9e7dfb0c69289f6f9b20967",
+  "decoded_frames": 3600,
+  "samples": 150,
+  "mode": "full temporal decode, 180x320 area-downsampled luma difference; exact equal pairs not proof of organic motion, low diff in quiet scene not necessarily defect",
+  "cut_metrics": [
+    {
+      "cut": 1,
+      "start": 0.0,
+      "end": 2.25,
+      "frames": 54,
+      "mean_adjacent_luma_diff": 4.355599777253668,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 2,
+      "start": 2.25,
+      "end": 6.958,
+      "frames": 113,
+      "mean_adjacent_luma_diff": 0.8715091765873016,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 3,
+      "start": 6.958,
+      "end": 11.625,
+      "frames": 112,
+      "mean_adjacent_luma_diff": 0.7130658783783786,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 4,
+      "start": 11.625,
+      "end": 17.208,
+      "frames": 134,
+      "mean_adjacent_luma_diff": 0.7266273757309941,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 5,
+      "start": 17.208,
+      "end": 19.583,
+      "frames": 57,
+      "mean_adjacent_luma_diff": 2.467454737103175,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 6,
+      "start": 19.583,
+      "end": 24.417,
+      "frames": 116,
+      "mean_adjacent_luma_diff": 1.6502966485507244,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 7,
+      "start": 24.417,
+      "end": 28.333,
+      "frames": 94,
+      "mean_adjacent_luma_diff": 1.293927158004779,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 8,
+      "start": 28.333,
+      "end": 34.0,
+      "frames": 136,
+      "mean_adjacent_luma_diff": 0.9177731481481481,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 9,
+      "start": 34.0,
+      "end": 36.25,
+      "frames": 54,
+      "mean_adjacent_luma_diff": 1.6639753668763102,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 10,
+      "start": 36.25,
+      "end": 42.375,
+      "frames": 147,
+      "mean_adjacent_luma_diff": 1.6045813118340944,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 11,
+      "start": 42.375,
+      "end": 45.625,
+      "frames": 78,
+      "mean_adjacent_luma_diff": 2.7075550144300147,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 12,
+      "start": 45.625,
+      "end": 50.0,
+      "frames": 105,
+      "mean_adjacent_luma_diff": 2.8689381343482903,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 13,
+      "start": 50.0,
+      "end": 52.083,
+      "frames": 50,
+      "mean_adjacent_luma_diff": 3.4101505810657593,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 14,
+      "start": 52.083,
+      "end": 59.5,
+      "frames": 178,
+      "mean_adjacent_luma_diff": 2.5742622018204644,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 15,
+      "start": 59.5,
+      "end": 64.625,
+      "frames": 123,
+      "mean_adjacent_luma_diff": 2.571434426229508,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 16,
+      "start": 64.625,
+      "end": 66.875,
+      "frames": 54,
+      "mean_adjacent_luma_diff": 2.1316499606918233,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 17,
+      "start": 66.875,
+      "end": 70.917,
+      "frames": 97,
+      "mean_adjacent_luma_diff": 1.4959742115162038,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 18,
+      "start": 70.917,
+      "end": 77.0,
+      "frames": 146,
+      "mean_adjacent_luma_diff": 2.515758141762452,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 19,
+      "start": 77.0,
+      "end": 82.583,
+      "frames": 134,
+      "mean_adjacent_luma_diff": 2.281587823725982,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 20,
+      "start": 82.583,
+      "end": 84.708,
+      "frames": 51,
+      "mean_adjacent_luma_diff": 2.7646083333333333,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 21,
+      "start": 84.708,
+      "end": 90.708,
+      "frames": 144,
+      "mean_adjacent_luma_diff": 0.8521360236985237,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 22,
+      "start": 90.708,
+      "end": 94.792,
+      "frames": 98,
+      "mean_adjacent_luma_diff": 1.4694138387743412,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 23,
+      "start": 94.792,
+      "end": 100.0,
+      "frames": 125,
+      "mean_adjacent_luma_diff": 0.6897523241487457,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 24,
+      "start": 100.0,
+      "end": 101.75,
+      "frames": 42,
+      "mean_adjacent_luma_diff": 2.5780195630081297,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 25,
+      "start": 101.75,
+      "end": 107.083,
+      "frames": 128,
+      "mean_adjacent_luma_diff": 1.311996117672791,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 26,
+      "start": 107.083,
+      "end": 111.333,
+      "frames": 102,
+      "mean_adjacent_luma_diff": 0.7847701801430144,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 27,
+      "start": 111.333,
+      "end": 113.167,
+      "frames": 44,
+      "mean_adjacent_luma_diff": 2.043896560077519,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 28,
+      "start": 113.167,
+      "end": 117.583,
+      "frames": 106,
+      "mean_adjacent_luma_diff": 1.6830866402116402,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 29,
+      "start": 117.583,
+      "end": 121.958,
+      "frames": 105,
+      "mean_adjacent_luma_diff": 1.6831431957799148,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 30,
+      "start": 121.958,
+      "end": 129.167,
+      "frames": 173,
+      "mean_adjacent_luma_diff": 0.8728096737726097,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 31,
+      "start": 129.167,
+      "end": 133.667,
+      "frames": 108,
+      "mean_adjacent_luma_diff": 2.5805467938733124,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 32,
+      "start": 133.667,
+      "end": 135.5,
+      "frames": 44,
+      "mean_adjacent_luma_diff": 1.8132961886304906,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 33,
+      "start": 135.5,
+      "end": 140.208,
+      "frames": 113,
+      "mean_adjacent_luma_diff": 4.194134424603175,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 34,
+      "start": 140.208,
+      "end": 145.083,
+      "frames": 117,
+      "mean_adjacent_luma_diff": 1.849144516283525,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    },
+    {
+      "cut": 35,
+      "start": 145.083,
+      "end": 150.0,
+      "frames": 118,
+      "mean_adjacent_luma_diff": 0.9214574430199433,
+      "exact_equal_luma_pairs": 0,
+      "very_low_diff_pairs_lt_0_08": 0
+    }
+  ]
+}

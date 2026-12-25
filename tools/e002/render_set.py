@@ -7,6 +7,7 @@ from math import sin, cos, pi
 P=pathlib.Path(sys.argv[sys.argv.index('--')+1]).resolve()
 O=pathlib.Path(sys.argv[sys.argv.index('--')+2]).resolve()
 still='--still' in sys.argv[sys.argv.index('--')+3:]
+stage_only='--stage-only' in sys.argv[sys.argv.index('--')+3:]
 props=json.loads((P/'props.json').read_text());meta=json.loads((P/'description.json').read_text())
 scene=bpy.context.scene; random.seed(21)
 O.mkdir(parents=True,exist_ok=True)
@@ -170,41 +171,11 @@ for j,n in enumerate(meta['bones']):
   x,y,z=jointdata[f-1,j];ob.location=(x,y-.025,.003);ob.hide_render=bool(z>.14);ob.keyframe_insert('location',frame=f);ob.keyframe_insert('hide_render',frame=f)
 if sceneid==1:soft_shadow('Seat contact',-.23,.016,.443,.24,.16)
 
-if sceneid==1:
-    # Existing work is visible before the boy arrives. The churn rod is a
-    # real moving prop, then stays in the vessel after Lakshmi releases it.
-    churnbase=Vector(world(props[0].get('churn',[155,205,130])))
-    sb=churnbase-Vector((0,0,.125))
-    box('Churning low stone support',(sb.x,sb.y,sb.z-.245),(.26,.25,.49),wood,.015)
-    ch=lathe('Traditional buttermilk churn',[(0,.06),(.015,.080),(.075,.114),(.16,.112),(.19,.099),(.21,.11),(.21,.091),(.18,.088),(.035,.055)],clay,44)
-    ch.location=sb
-    surface=cyl('Churn milk surface',(sb.x,sb.y,sb.z+.163),.083,.004,milk,44)
-    rod=cyl('Churn wooden spindle',(0,0,0),.013,.29,wood,16)
-    grip=cyl('Churn grip crossbar',(0,0,0),.016,.09,wood,16);grip.rotation_euler.y=pi/2
-    for f,p in enumerate(props,1):
-        h=Vector(world(p.get('churnHandle',[155,245,130])))
-        rod.location=h-Vector((0,0,.145));grip.location=h
-        rod.keyframe_insert('location',frame=f);grip.keyframe_insert('location',frame=f)
-cup=lathe('Buttermilk cup',[(0,.028),(.009,.031),(.018,.037),(.069,.049),(.092,.052),(.096,.051),(.096,.046),(.088,.045),(.018,.027),(.009,0)],clay)
-liquid=cyl('Buttermilk inside cup',(0,0,.073),.045,.003,milk,48);liquid.parent=cup
-pitcher=lathe('Pouring pitcher',[(0,.053),(.015,.061),(.069,.082),(.122,.077),(.153,.044),(.19,.051),(.192,.045),(.15,.039),(.08,.028)],clay)
-handle=pipe('Pitcher handle',[(.06,0,.055),(.105,0,.066),(.12,0,.108),(.105,0,.148),(.052,0,.158)],.014,clay);handle.parent=pitcher
-spout=pipe('Pitcher lip',[(-.036,0,.154),(-.066,0,.169),(-.092,0,.181)],.018,clay);spout.parent=pitcher
-stream=cyl('Pouring buttermilk stream',(0,0,0),.007,1,milk,16)
-for f,p in enumerate(props,1):
- cup.location=Vector(world(p['cup']))-Vector((0,0,.048));cup.keyframe_insert('location',frame=f);cup.rotation_euler.x=math.radians(p.get('cupTilt',0));cup.keyframe_insert('rotation_euler',frame=f)
- pitcher.location=Vector(world(p['pitcher']))-Vector((0,0,.137));pitcher.rotation_euler.y=math.radians(p['pitch']);pitcher.keyframe_insert('location',frame=f);pitcher.keyframe_insert('rotation_euler',frame=f)
- # Visibility is not inherited by Blender children: explicitly hide lip
- # and handle when the pitcher leaves the courtyard. Camera raycasts traced
- # the apparent sari skin patches to these two detached clay objects.
- for ob in (pitcher,handle,spout):
-  ob.hide_render=sceneid!=1;ob.keyframe_insert('hide_render',frame=f)
- # Keep a continuous pour tethered to the upper lip and cup interior.
- start=Vector((-.092,0,.181));start.rotate(pitcher.rotation_euler);start+=pitcher.location
- end=Vector(world(p['cup']))+Vector((0,0,.024));delta=end-start
- stream.location=(start+end)/2;stream.rotation_euler=delta.to_track_quat('Z','Y').to_euler();stream.scale=(1,1,delta.length)
- stream.hide_render=p['pour']<.09 or sceneid!=1
- for attr in ('location','rotation_euler','scale','hide_render'):stream.keyframe_insert(attr,frame=f)
+# Production-recovery prop module: stable owner correction, physical hollow
+# vessels, animated horizontal liquid surface and gravity-arcing pour tethered
+# to corrected cup and spout. Existing set coordinates remain authoritative.
+from master_prop_constraints import build_props
+prop_qa=build_props(scene,meta,props,(mat,box,cyl,sphere,lathe,pipe,assign),(clay,rim,milk,wood),O)
 # Relight actual actor palette. Preserve fine eyes, mouth and full geometry.
 hero=next(o for o in scene.objects if o.name.endswith('animated geometry'))
 if os.environ.get('ARKIES_LAKSHMI_BLEND'):
@@ -262,8 +233,21 @@ if meta['cut']==35:
 
 scene.render.fps=meta['fps'];scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB';
 scene.render.filepath=str(O/'frame_');scene.frame_start=1;scene.frame_end=meta['count']
+# Actual evaluated garment/body BVH checks across diagnostic motion.
+# These counts are explicit evidence, never a claim of no visible clipping.
+if os.environ.get('E002_QA_CLOTH')=='1' and os.environ.get('ARKIES_LAKSHMI_BLEND'):
+    try:
+        from master_clothing import LAST_CLOTHING_RESULT,diagnostics
+        rows=[]
+        for f in sorted({1,max(1,meta['count']//4),max(1,meta['count']//2),max(1,3*meta['count']//4),meta['count']}):
+            scene.frame_set(f);bpy.context.view_layer.update()
+            rows.append({'frame':f,'time_s':(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48,'body_triangle_overlap_pairs':diagnostics(LAST_CLOTHING_RESULT,bpy.context.evaluated_depsgraph_get())})
+        (O/'master_cloth_qa.json').write_text(json.dumps({'scope':'actual evaluated garment/skin BVH triangle pairs at sampled poses, not proof of visual pass','rows':rows},indent=2)+'\n')
+    except ImportError:
+        (O/'master_cloth_qa.json').write_text(json.dumps({'status':'unverified_module_not_integrated'}))
 # Save a fully editable review scene separately.
 scene.frame_set(1)
 bpy.ops.wm.save_as_mainfile(filepath=str(O/'staged.blend'),compress=True)
-if still:scene.render.filepath=str(O/'proof.png');bpy.ops.render.render(write_still=True)
+if stage_only:pass
+elif still:scene.render.filepath=str(O/'proof.png');bpy.ops.render.render(write_still=True)
 else:bpy.ops.render.render(animation=True)

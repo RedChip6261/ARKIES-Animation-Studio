@@ -4,31 +4,73 @@ import {V,T,rot,sm,mix,sat} from './weave.js';
 import {characterScale,threadAnchor} from './cast.js';
 import {createDriver} from './driver.js';
 import {perform} from './performance.js';
+import {INTERACTIONS,fingerCurve,thumbCurve} from './handInteraction.js';
+import {teluguPerformance} from './master_telugu_timeline.mjs';
 const refDriver=createDriver(),G=(t,a,b)=>sm(a,b,t), vec=a=>V(...a);
 const interp=(a,b,v)=>a.map((x,i)=>mix(x,b[i],v));
 const curve=(t,keys)=>{for(let i=1;i<keys.length;i++)if(t<=keys[i][0])return interp(keys[i-1][1],keys[i][1],G(t,keys[i-1][0],keys[i][0]));return keys.at(-1)[1]};
 const window=(t,a,b,c,d)=>G(t,a,b)*(1-G(t,c,d));
 function person(id,p,yaw,motion,expression,f){
- return {id,x:p[0],y:0,z:p[1],yaw,motion,expression,root:false,hand:'relaxed',thread:id==='krishna',offset:f,seed:id==='krishna'?.15:1.13,contact:{}};
+ return {id,x:p[0],y:0,z:p[1],yaw,motion,expression,root:false,hand:'relaxed',thread:id==='krishna',offset:f,seed:id==='krishna'?.15:1.13,contact:{},e2Hands:true};
 }
 function matrix(a){return new T.Matrix4().compose(V(a.x,0,a.z),rot(0,a.yaw,0),V(...characterScale(a.id)))}
-function contact(a,side,point,normal,fingers,weight,curls){
+function contact(a,side,point,normal,fingers,weight,curls,profile,prop,shape,fingerPoint){
  if(weight<.001)return;
  const inv=matrix(a).invert();
  a.contact[side]={point:vec(point).applyMatrix4(inv).toArray(),normal:vec(normal).transformDirection(inv).toArray(),
-  fingers:vec(fingers).transformDirection(inv).toArray(),weight,curls};
+  fingers:vec(fingers).transformDirection(inv).toArray(),weight,curls,profile:profile??"support",prop,ideal:point.slice()};
+ if(fingerPoint&&profile==="pinch"){
+   // Solve the opposing index/thumb pads against the actual knot. The old
+   // authored target was only a palm waypoint, ~25 units off the seal.
+   const h=a.contact[side], sign=side==='Near'?1:-1;
+   const x=V(...h.normal).normalize().multiplyScalar(-sign), y=V(...h.fingers).normalize().negate(), z=V().crossVectors(x,y).normalize();
+   const q=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(x,V().crossVectors(z,x),z));
+   const p=INTERACTIONS.pinch, i=V(...fingerCurve(0,sign,p.curl[0],p.spread).at(-1)),th=V(...thumbCurve(sign,p.oppose,p.spread).at(-1));
+   const target=vec(fingerPoint).applyMatrix4(inv), offset=i.add(th).multiplyScalar(.5).sub(V(-7*sign,-17,0)).applyQuaternion(q);
+   h.point=target.sub(offset).toArray();h.fingerPoint=fingerPoint.slice();h.ideal=V(...h.point).applyMatrix4(matrix(a)).toArray();
+ }
+ if(shape){
+  const scale=characterScale(a.id), k=Math.max(...scale);
+  a.contact[side].obstacle={center:vec(shape.center).applyMatrix4(inv).toArray(),axis:vec(shape.axis).transformDirection(inv).toArray(),minH:shape.minH/k,maxH:shape.maxH/k,radius0:shape.radius0/k,radius1:shape.radius1/k};
+ }
 }
 function gaze(a,p){a.lookAt=vec(p).applyMatrix4(matrix(a).invert()).toArray()}
 const hold=[.50,.56,.58,.57,.62], pinch=[.62,.26,.60,.67,.72], support=[.12,.20,.26,.31,.30];
 const handCup=(a,side,pos,sign,weight,tilt=0)=>{
  // Cup's body rotates with its rim. Hold the side of the vessel, and
  // let the hand orientation follow its shallow sipping tilt.
- const v=tilt*Math.PI/180, y=2*Math.cos(v), z=-2*Math.sin(v);
- contact(a,side,[pos[0]+sign*16,pos[1]+y,pos[2]+z],[-sign,0,0],[0,-.1*Math.cos(v)-Math.sin(v),Math.cos(v)-.1*Math.sin(v)],weight,hold);
+ const v=tilt*Math.PI/180, axis=[0,Math.cos(v),Math.sin(v)];
+ // Blender cup is pivoted at its base, 16 source units below its authored
+ // position. Apply the exact transformed vessel center for tilt and rim.
+ const center=[pos[0],pos[1]-16+16*axis[1],pos[2]+16*axis[2]], y=2*axis[1],z=2*axis[2];
+ contact(a,side,[center[0]+sign*17.4,center[1]+y,center[2]+z],[-sign,0,0],[0,-.1*Math.cos(v)-Math.sin(v),Math.cos(v)-.1*Math.sin(v)],weight,hold,"cup","cup",{center,axis,minH:-13,maxH:16,radius0:10.6,radius1:17.2});
 };
-function walkWindow(a,t,ranges){
+// Absolute-world stance anchors: alternating swing arcs follow the actual
+// blocked path instead of a fast source walk looping under a slow root.
+function walkWindow(a,t,ranges,pathKeys,yawAt=()=>a.yaw){
  let blend=0;
- for(const [start,end] of ranges)blend=Math.max(blend,window(t,start,start+.24,end-.24,end));
+ for(const [start,end] of ranges){
+   blend=Math.max(blend,window(t,start,start+.24,end-.24,end));
+   if(t<start||t>end||!pathKeys)continue;
+   const p0=curve(start,pathKeys),p1=curve(end,pathKeys),dist=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);
+   const count=Math.max(2,Math.ceil(dist/28/2)*2),dt=(end-start)/count;
+   const inv=matrix(a).invert(),sc=characterScale(a.id),floor=21.99*sc[1];
+   const footAt=(at,side)=>{
+     const [x,z]=curve(at,pathKeys),yaw=yawAt(at)*Math.PI/180;
+     return V(x+side*(34*sc[0]*Math.cos(yaw)+12*sc[2]*Math.sin(yaw)),floor,z+side*(12*sc[2]*Math.cos(yaw)-34*sc[0]*Math.sin(yaw)));
+   };
+   for (const [name,side,j] of [['Near',1,0],['Far',-1,1]]){
+     let last=footAt(start,side), foot=last.clone();
+     for(let i=j;i<count;i+=2){
+       const a0=start+i*dt, b0=start+(i+1)*dt;
+       const next=footAt(i>=count-2?end:Math.min(end,b0+dt*.35),side);
+       if(t<a0){foot=last.clone();break;}
+       if(t<=b0){const u=sat((t-a0)/dt);foot=last.clone().lerp(next,G(u,0,1));foot.y+=Math.sin(Math.PI*u)**2*9.3*sc[1];break;}
+       last=next;foot=last.clone();
+     }
+     (a.ik??={})[name+'Foot']=foot.applyMatrix4(inv).toArray();
+   }
+ }
  if(blend>.0001){a.motion='walk';a.fromMotion='idle';a.blend=blend;a.fromFrame=Math.round(t*48)}
 }
 function headBeat(a,t,yaw=0,pitch=0,roll=0){a.headYaw=yaw;a.headPitch=pitch;a.headRoll=roll}
@@ -57,11 +99,11 @@ export function episode2State(frame48){
        K.ik[side+'Foot']=f.toArray();
      }
    }
-   const lp=curve(t,[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.2,[153,65]],[21.5,[45,65]],[42,[45,65]],[46,[104,65]],[50,[95,65]]]);
+   const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.2,[153,65]],[21.5,[45,65]],[42,[45,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
    L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7;
-   walkWindow(L,t,[[15.2,17.15],[19.2,21.5],[42,46],[46,50]]);
+   walkWindow(L,t,[[15.2,17.15],[19.2,21.5],[42,46],[46,50]],lpKeys);
    // Finish one small churn stroke and take her hand away before attending.
-   contact(L,'Near',churnHandle,[-1,0,0],[0,-1,.05],1-G(t,.75,1.65),hold);
+   contact(L,'Near',churnHandle,[-1,0,0],[0,-1,.05],1-G(t,.75,1.65),hold,"churn","churn");
    headBeat(L,t,6*window(t,1.6,2.3,5.2,6.3),-4*window(t,2,2.6,4,5.2),2*window(t,9,10,12,13));
    cup=curve(t,[[0,[45,233,140]],[44,[45,233,140]],[46.1,[27,295,142]],[50,[25,302,140]]]);
    owner=t<45?'table':'lakshmi';
@@ -69,29 +111,29 @@ export function episode2State(frame48){
    // Show a grasp, tip, restore and release before attending to the knot.
    const rotPitch=pitch*Math.PI/180, hx=36*Math.cos(rotPitch)+36*Math.sin(rotPitch), hy=-36*Math.sin(rotPitch)+36*Math.cos(rotPitch);
    const handlePoint=[pitcher[0]+hx+4,pitcher[1]-137/3+hy,pitcher[2]+3];
-   contact(L,'Near',handlePoint,[-1,0,0],[0,-1,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70]);
+   contact(L,'Near',handlePoint,[-1,0,0],[0,-1,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70],"pitcher","pitcher");
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
    // A small weight shift opens her near forearm away from the knot while
    // preserving the world-anchored contact points and planted-foot constraint.
    L.x+=12*turn;L.z+=4*turn;
-   contact(K,'Far',[-35,279+3*turn,111+3*turn],[-.17*turn,1,.12*turn],[.8,-.12*turn,.5],w,support);
+   contact(K,'Far',[-35,279+3*turn,111+3*turn],[-.17*turn,1,.12*turn],[.8,-.12*turn,.5],w,support,"support","thread");
    // Resolve her hands against the actual wrist seal mesh, not a floating hand.
    const k=perform(refDriver,frame48,{...K,character:'krishna',thread:true});
    const anchor=threadAnchor(k).applyMatrix4(matrix(K));
    const weight=window(t,23.9,26.6,39.1,42.3);
    const wrist=k.arms[1].W.clone().applyMatrix4(matrix(K)), elbow=k.arms[1].E.clone().applyMatrix4(matrix(K));
    const towardElbow=elbow.sub(wrist).normalize();
-   contact(L,'Far',anchor.clone().addScaledVector(towardElbow,17).add(V(1,-15,-12)).toArray(),[0,1,0],[-.8,0,.6],weight,support);
+   contact(L,'Far',anchor.clone().addScaledVector(towardElbow,17).add(V(1,-15,-12)).toArray(),[0,1,0],[-.8,0,.6],weight,support,"support","thread");
    // A shaped reach, pinch, short draw and release rather than a static
    // overlapping fist. Wrist support remains steady during the pull.
    const draw=window(t,29.1,30.4,31.3,32.4);
    const knot=anchor.clone().add(V(18+9*draw+11*turn,12+3*draw+9*turn,-5-4*draw-3*turn));
-   contact(L,'Near',knot.toArray(),[-.20+.07*turn,-.88-.07*turn,.35-.13*turn],[-.85-.03*turn,-.4-.13*turn,.1],window(t,26.5,28.9,35.05,36.12),pinch);
+   contact(L,'Near',knot.toArray(),[.98,.16,-.1],[-.20,-.65,.73],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).toArray());
    // Krishna begins to inspect the loose end only after her pinch clears;
    // he withdraws when she looks at him, so no crossed hand/finger pile.
    const curious=anchor.clone().add(V(23,10,9));
-   contact(K,'Near',curious.toArray(),[-.7,-.25,-.35],[-.65,-.4,.6],window(t,37.7,38.6,39.25,40.5),pinch);
+   contact(K,'Near',curious.toArray(),[-.7,-.25,-.35],[-.65,-.4,.6],window(t,37.7,38.6,39.25,40.5),pinch,"pinch","thread",null,anchor.clone().add(V(3,4,2)).toArray());
    handCup(L,'Near',cup,1,G(t,44.2,46.1));
    gaze(K,t>19&&t<42?anchor.toArray():t<6.9||t>11.3&&t<17.2?[-55,155,175]:[L.x,455,L.z]);
    gaze(L,t>19&&t<38?anchor.toArray():[K.x,t<2?475:410,K.z]);
@@ -109,10 +151,10 @@ export function episode2State(frame48){
    // portrait and courtyard remain separate physical locations.
    const kyaw=mix(132,18,G(t,52.1,58.7));
    K=person('krishna',[-115,40],kyaw,'idle',t<64?'disappointed':'worry',frame48);
-   const lp=curve(t,[[50,[95,40]],[58.3,[95,40]],[62,[67,67]],[70,[67,67]],[73.2,[95,40]],[75.8,[95,40]],[78,[44,1]],[80.8,[44,1]],[82.5,[95,40]],[100,[95,40]]]);
+   const lpKeys=[[50,[95,40]],[58.3,[95,40]],[62,[67,67]],[70,[67,67]],[73.2,[95,40]],[75.8,[95,40]],[78,[44,1]],[80.8,[44,1]],[82.5,[95,40]],[100,[95,40]]];const lp=curve(t,lpKeys);
    const lookPortrait=window(t,75.8,78,80.8,82.5);
    L=person('lakshmi',lp,mix(-62,-112,lookPortrait),'idle',t<82?'worry':'resolve',frame48);L.lean=7;
-   walkWindow(L,t,[[58.3,62],[70,73.2],[75.8,78],[80.8,82.5]]);
+   walkWindow(L,t,[[58.3,62],[70,73.2],[75.8,78],[80.8,82.5]],lpKeys,at=>mix(-62,-112,window(at,75.8,78,80.8,82.5)));
    // Cup follows its owner during the step to the portrait and returns
    // to the exchange plane; never remains hanging in the old world point.
    cup=curve(t,[[50,[25,302,140]],[58.3,[25,302,140]],[62,[9,301,153]],[70,[9,301,153]],[73.2,[25,302,140]],[75.8,[25,302,140]],[78,[-8,305,82]],[80.8,[-8,305,82]],[82.5,[25,302,140]],[83.8,[-31,320,145]],[85,[-43,319,151]],[100,[-43,319,151]]]);
@@ -124,23 +166,23 @@ export function episode2State(frame48){
    // She briefly checks the thread again while the cup stays in her
    // other hand; the point is computed from the actual sealed wrist.
    const check=anchor.clone().add(V(12,-9,7));
-   contact(L,'Far',check.toArray(),[0,1,0],[-.8,0,.6],window(t,63,64.2,68.5,70.1),support);
+   contact(L,'Far',check.toArray(),[0,1,0],[-.8,0,.6],window(t,63,64.2,68.5,70.1),support,"support","thread");
    portraitTilt=-5*(1-G(t,79.1,81.05));
    // Right edge of frame in actual set coordinates, rotated with frame
    // (world portrait center -105,470,-119; front glass plane z=-107).
    const ang=portraitTilt*Math.PI/180;
    const edge=[-105+75*Math.cos(ang),470-75*Math.sin(ang),-107];
-   contact(L,'Far',edge,[0,0,-1],[0,1,0],window(t,77.8,79.1,81.05,82.15),support);
+   contact(L,'Far',edge,[0,0,-1],[0,1,0],window(t,77.8,79.1,81.05,82.15),support,"portrait","portrait");
    gaze(K,t<59.1?[-105,470,-120]:t<72?[anchor.x,anchor.y,anchor.z]:[L.x,456,L.z]);
    gaze(L,t>76&&t<82?edge:t>63&&t<70?anchor.toArray():[K.x,490,K.z]);
    headBeat(K,t,-4*window(t,56,58,62,63),5*window(t,62,64,69,70),2*window(t,72,74,78,80));
    headBeat(L,t,3*window(t,70,72,74,75),5*window(t,82,83,84,85),2*window(t,88,89,91,92));
  }else{
    K=person('krishna',[-115,40],18,'idle',t<135?'worry':'resolve',frame48);
-   const lp=curve(t,[[100,[95,40]],[128,[95,40]],[134,[12,96]],[137.2,[12,96]],[139.2,[42,40]],[145,[42,40]],[150,[95,40]]]);
+   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[12,96]],[137.2,[12,96]],[139.2,[42,40]],[145,[42,40]],[150,[95,40]]];const lp=curve(t,lpKeys);
    const toward=window(t,128,132,137.7,140.0);
    L=person('lakshmi',lp,mix(40,-83,toward),'idle',t<134?'disappointed':t<138?'smile':'worry',frame48);L.lean=8;
-   walkWindow(L,t,[[128,134],[137.2,139.2],[145,150]]);
+   walkWindow(L,t,[[128,134],[137.2,139.2],[145,150]],lpKeys,at=>mix(40,-83,window(at,128,132,137.7,140.0)));
    // Wait, then a modest side-angle sip after reassurance. Cup centre
    // stays below the lips; the angled rim touches rather than covers the face.
    const sip=window(t,140.4,142,142.9,144.5);
@@ -156,11 +198,11 @@ export function episode2State(frame48){
    const pulse=G(t,147.7,148.45);
    contact(K,'Far',[-83,339+3*pulse,141+4*pulse],[-.12*pulse,1,.13*pulse],[.55,-.04*pulse,.85],sat(w),support);
    // At the stove, hand comes to the lid's top edge, not through the jar.
-   contact(L,'Near',[160,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support);
+   contact(L,'Near',[160,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support,"lid","lid");
    pot=.9*window(t,100,112,130,134);
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
    const h=ref.head.clone().add(V(29,34,24).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
-   contact(L,'Far',h.toArray(),[0,-1,-.15],[-1,0,.06],window(t,133.0,134.65,136.5,137.65),support);
+   contact(L,'Far',h.toArray(),[0,-1,-.15],[-1,0,.06],window(t,133.0,134.65,136.5,137.65),support,"touch","hair");
    // One comforting glance, then avert her head while keeping the tear
    // unseen by Krishna. His final gaze leads from portrait down to seal.
    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);
@@ -171,6 +213,8 @@ export function episode2State(frame48){
  // The same black yarn stays on Krishna's wrist. Tightening accumulates
  // after the retie, then responds subtly to the final concealed pulse.
  K.threadTightness=.35*G(t,28,34)+.40*G(t,125,133)+.15*G(t,147.95,148.65)-.035*G(t,149.25,150);
+ K.facialWeights=teluguPerformance(frame48,'krishna');
+ L.facialWeights=teluguPerformance(frame48,'lakshmi');
  return {actors:[K,L],props:{cup,pitcher: pitcher??[85,263,145],pitch,pour,pot,cupTilt,owner,portraitTilt,churn,churnHandle,scene:t<50?1:t<100?2:3}};
 }
 export function stageEpisode2(c,f){

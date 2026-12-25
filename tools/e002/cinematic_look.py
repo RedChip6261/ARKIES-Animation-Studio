@@ -21,7 +21,7 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
             p.inputs['Roughness'].default_value=.78
             p.inputs['Specular IOR Level'].default_value=.19
             strength=.17
-        elif any(t in ma.name.lower() for t in ('skin','sari','blouse','scalp','hair','iris','eyeball','pupil','aged')):
+        elif any(t in ma.name.lower() for t in ('skin','sari','blouse','scalp','hair','iris','eyeball','pupil','aged skin')):
             p.inputs['Roughness'].default_value=.76
             p.inputs['Specular IOR Level'].default_value=.20
             strength=.12
@@ -135,3 +135,5 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
     scene.view_settings.look='AgX - Medium High Contrast'
     scene.view_settings.exposure=.27 if sceneid==1 else .12
     scene.view_settings.gamma=1.0
+    from master_cinema_materials import refine_surfaces
+    refine_surfaces(scene,hero,sceneid)
