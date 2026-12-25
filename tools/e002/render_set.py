@@ -99,9 +99,9 @@ def home():
   for i in range(5):box('Wooden window lattice',(x+(i-2)*.103,.88,1.65),(.024,.075,.58),wood,.003)
  plant((-1.35,-.52,0));claypot('Water storage pot',(1.24,-.03,.43),.20,.39)
  # Low buttermilk table positioned by the cup contact trajectory.
- box('Buttermilk work stool',(.173,-.43,.61),(.43,.35,.085),wood)
+ box('Buttermilk work stool',(.173,-.61,.61),(.43,.28,.085),wood)
  for x in [.018,.328]:
-  for y in [-.55,-.31]:box('Stool leg',(x,y,.29),(.045,.045,.57),wood,.006)
+  for y in [-.71,-.53]:box('Stool leg',(x,y,.29),(.045,.045,.57),wood,.006)
 def interior(sceneid):
  box('Packed interior floor',(0,0,-.08),(8,7,.16),earth)
  box('Plastered interior rear wall',(0,.58,1.43),(4.7,.20,2.86),ochre)

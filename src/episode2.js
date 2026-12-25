@@ -86,30 +86,30 @@ export function episode2State(frame48){
    const arriving=t<1.45, leaving=t>46.5;
    // Approach along the open courtyard in front of the step. Back into
    // the seat only once both feet can stay planted in front of its riser.
-   const kpKeys=[[0,[-165,145]],[1.45,[-75,105]],[2.65,[-75,0]],
-     [46.5,[-75,0]],[48.05,[-75,105]],[50,[-115,135]]];const kp=curve(t,kpKeys);
+   const kpKeys=[[0,[-165,145]],[1.45,[-125,105]],[2.65,[-125,0]],
+     [46.5,[-125,0]],[48.05,[-125,105]],[50,[-115,135]]];const kp=curve(t,kpKeys);
    const kyaw=arriving?mix(103,20,G(t,.82,1.45)):mix(20,132,G(t,48.1,49.6));
    K=person('krishna',kp,kyaw,arriving?'walk':leaving&&t>48.05?'walk':'stepSit',t>24?'worry':'disappointed',frame48);
    if(arriving){
-     const seatM=new T.Matrix4().compose(V(-75,0,0),rot(0,20,0),V(1,1,1));
-     walkWindow(K,t,[[0,1.45]],kpKeys,at=>mix(103,20,G(at,.82,1.45)),side=>V(side*39,21.99,124).applyMatrix4(seatM));
+     const seatM=new T.Matrix4().compose(V(-125,0,0),rot(0,20,0),V(1,1,1));
+     walkWindow(K,t,[[0,1.45]],kpKeys,at=>mix(103,20,G(at,.82,1.45)),side=>V(side>0?10:-50,21.99,124).applyMatrix4(seatM));
      K.bodyDrop=7*window(t,.87,1.04,1.3,1.45);
    }
    if(t>=1.45&&t<2.1){K.fromMotion='walk';K.fromFrame=1.45*48;K.blend=G(t,1.45,2.1)}
    if(t>48.05&&t<48.8){K.fromMotion='stepSit';K.fromFrame=48.05*48;K.blend=G(t,48.05,48.8)}
    K.seatBlend=G(t,1.45,2.65)*(1-G(t,46.5,48.05));K.lean=mix(3,9,K.seatBlend);K.headPitch=t<6.9?10:4;
    if(t>=1.45&&t<=48.05){
-     const seatM=new T.Matrix4().compose(V(-75,0,0),rot(0,20,0),V(1,1,1));
+     const seatM=new T.Matrix4().compose(V(-125,0,0),rot(0,20,0),V(1,1,1));
      const inv=matrix(K).invert();
      K.ik={};
-     for(const [side,x] of [['Near',39],['Far',-39]]){
+     for(const [side,x] of [['Near',10],['Far',-50]]){
        const f=V(x,21.99,124).applyMatrix4(seatM).applyMatrix4(inv);
        K.ik[side+'Foot']=f.toArray();
      }
    }
-   const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.2,[153,65]],[21.5,[45,65]],[42,[45,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
+   const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.48,[153,65]],[21.5,[55,65]],[42,[55,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
    L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7;
-   walkWindow(L,t,[[15.2,17.15],[19.2,21.5],[42,46],[46,50]],lpKeys);
+   walkWindow(L,t,[[15.2,17.15],[19.48,21.5],[42,46],[46,50]],lpKeys);
    // Finish the churn stroke, lift the hand clear of the ceramic rim, then
    // withdraw toward the body before fading to idle. The disengaged hand
    // waypoint is not a prop owner, so the spindle stays in its vessel.
@@ -117,13 +117,13 @@ export function episode2State(frame48){
    const churnHand=[churnHandle[0]-8*churnRelease,churnHandle[1]+40*churnRelease,churnHandle[2]-45*churnRelease];
    contact(L,'Near',churnHand,[-1,0,0],[0,-1,.05],1-G(t,.95,1.95),hold,"churn",t<=.75?"churn":undefined);
    headBeat(L,t,6*window(t,1.6,2.3,5.2,6.3),-4*window(t,2,2.6,4,5.2),2*window(t,9,10,12,13));
-   cup=curve(t,[[0,[45,233,140]],[44,[45,233,140]],[46.1,[27,295,142]],[50,[25,302,140]]]);
+   cup=curve(t,[[0,[45,233,200]],[44,[45,233,200]],[46.1,[27,295,142]],[50,[25,302,140]]]);
    owner=t<45?'table':'lakshmi';
-   pitcher=curve(t,[[0,[79,263,145]],[16.6,[79,263,145]],[17.65,[79,320,145]],[18.65,[79,320,145]],[19.25,[79,263,145]],[50,[79,263,145]]]);pitch= -62*window(t,17.1,17.75,18.65,19.25);pour=window(t,17.6,17.9,18.55,18.8);
+   pitcher=curve(t,[[0,[79,263,205]],[16.6,[79,263,205]],[17.65,[79,320,205]],[18.65,[79,320,205]],[19.25,[79,263,205]],[50,[79,263,205]]]);pitch= -62*window(t,17.1,17.75,18.65,19.25);pour=window(t,17.6,17.9,18.55,18.8);
    // Show a grasp, tip, restore and release before attending to the knot.
    const rotPitch=pitch*Math.PI/180, hx=36*Math.cos(rotPitch)+36*Math.sin(rotPitch), hy=-36*Math.sin(rotPitch)+36*Math.cos(rotPitch);
    const gripClearance=16;const handlePoint=[pitcher[0]+hx+4+gripClearance*Math.cos(rotPitch),pitcher[1]-137/3+hy-gripClearance*Math.sin(rotPitch),pitcher[2]+3];
-   contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70],"pitcher","pitcher");
+   contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.15,19.48),[.72,.72,.75,.78,.70],"pitcher","pitcher");
    if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
@@ -134,7 +134,7 @@ export function episode2State(frame48){
    // Resolve her hands against the actual wrist seal mesh, not a floating hand.
    const k=perform(refDriver,frame48,{...K,character:'krishna',thread:true});
    const anchor=threadAnchor(k).applyMatrix4(matrix(K));
-   const weight=window(t,23.9,26.6,39.1,42.3);
+   const weight=window(t,23.9,26.6,35.9,37.15);
    const wrist=k.arms[1].W.clone().applyMatrix4(matrix(K)), elbow=k.arms[1].E.clone().applyMatrix4(matrix(K));
    const towardElbow=elbow.sub(wrist).normalize();
    contact(L,'Far',anchor.clone().addScaledVector(towardElbow,17).add(V(1,-15,-12)).toArray(),[0,1,0],[-.8,0,.6],weight,support,"support","thread");
