@@ -212,7 +212,7 @@ export function episode2State(frame48){
    headBeat(L,t,3*window(t,70,72,74,75),5*window(t,82,83,84,85),2*window(t,88,89,91,92));
  }else{
    K=person('krishna',[-115,40],18,'idle',t<135?'worry':'resolve',frame48);
-   const lpKeys=[[100,[95,40]],[128,[95,40]],[134,[42,82]],[136.4,[42,82]],[137.3,[60,108]],[139.2,[102,86]],[145,[102,86]],[150,[95,40]]];const lp=curve(t,lpKeys);
+   const lpKeys=[[100,[95,115]],[128,[95,115]],[134,[42,82]],[136.4,[42,82]],[137.3,[60,108]],[139.2,[102,86]],[145,[102,86]],[150,[95,40]]];const lp=curve(t,lpKeys);
    const toward=window(t,128,132,137.7,140.0);
    L=person('lakshmi',lp,mix(40,-63,toward),'idle',t<134?'disappointed':t<138?'smile':'worry',frame48);L.lean=8+3*toward;
    walkWindow(L,t,[[128,134],[136.4,139.2],[145,150]],lpKeys,at=>mix(40,-63,window(at,128,132,137.7,140.0)));
@@ -233,7 +233,7 @@ export function episode2State(frame48){
    const pulse=G(t,147.7,148.45);
    contact(K,'Far',[-83,339+3*pulse,141+4*pulse],[-.12*pulse,1,.13*pulse],[.55,-.04*pulse,.85],sat(w),support);
    // At the stove, hand comes to the lid's top edge, not through the jar.
-   contact(L,'Near',[160,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support,"lid","lid");
+   contact(L,'Near',[277,346,143],[0,-1,0],[0,0,1],window(t,100,101.2,108.8,110),support,"lid","lid");
    pot=.9*window(t,100,112,130,134);
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
    const h=ref.head.clone().add(V(52,42,-8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
@@ -251,7 +251,7 @@ export function episode2State(frame48){
    // One comforting glance, then avert her head while keeping the tear
    // unseen by Krishna. His final gaze leads from portrait down to seal.
    gaze(K,t>145?[-83,339,141]:t>138?[-105,470,-120]:[L.x,456,L.z]);
-   gaze(L,t<128?[150,340,143]:t<137.8?[K.x,500,K.z]:[190,365,75]);
+   gaze(L,t<128?[267,340,143]:t<137.8?[K.x,500,K.z]:[267,365,143]);
    headBeat(L,t,8*window(t,133,134,136,137)-12*G(t,137.8,139.1),-5*window(t,131,132,134,135)+10*G(t,137.7,139.9),3*window(t,134,135,136,137));
    K.headRoll=2*window(t,134.8,135.9,137.3,138.5);
  }

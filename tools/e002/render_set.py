@@ -114,12 +114,12 @@ def interior(sceneid):
  lamp((-.58,.00,.97))
  claypot('Stored earthen vessel',(1.18,.05,0),.19,.4)
  if sceneid==3:
-  box('Old clay stove hearth',(.449,-.425,.36),(.68,.58,.67),stone,.045)
-  box('Hearth mouth',(.449,-.727,.22),(.28,.055,.23),dark)
+  box('Old clay stove hearth',(.80,-.425,.36),(.44,.46,.67),stone,.045)
+  box('Hearth mouth',(.80,-.667,.22),(.25,.055,.23),dark)
   p=lathe('Cooking vessel',[(0,.112),(.02,.151),(.14,.176),(.23,.157),(.25,.135),(.27,.139),(.27,.118),(.25,.112),(.12,.04)],clay)
-  p.location=(.449,-.429,.69)
+  p.location=(.80,-.429,.69)
   cap=lathe('Lid',[(0,.141),(.02,.141),(.045,.117),(.063,.034),(.09,.035),(.095,.02)],rim)
-  cap.location=(.449,-.429,.958)
+  cap.location=(.80,-.429,.958)
   for f,prop in enumerate(props,1):
    cap.rotation_euler.x=.055*prop['pot']*sin(f*.85)
    cap.rotation_euler.y=.028*prop['pot']*cos(f*.72);cap.location.z=.958+.0035*prop['pot']*abs(sin(f*.68))
@@ -136,9 +136,9 @@ def interior(sceneid):
    fade=n.nodes.new('ShaderNodeMapRange');fade.inputs['From Min'].default_value=.15;fade.inputs['From Max'].default_value=.50;fade.inputs['To Min'].default_value=2.8;fade.inputs['To Max'].default_value=0;fade.clamp=True;n.links.new(length.outputs['Value'],fade.inputs['Value'])
    mul=n.nodes.new('ShaderNodeMath');mul.operation='MULTIPLY';n.links.new(fade.outputs[0],mul.inputs[0]);n.links.new(noise.outputs['Fac'],mul.inputs[1]);n.links.new(mul.outputs[0],v.inputs['Density']);n.links.new(v.outputs[0],out.inputs['Volume'])
    for j in range(3):
-    b=sphere('Steam cloud '+str(j),(.449,-.429,1.085+j*.095),(.055+j*.020,.055+j*.015,.10+j*.035),smat)
+    b=sphere('Steam cloud '+str(j),(.80,-.429,1.085+j*.095),(.055+j*.020,.055+j*.015,.10+j*.035),smat)
     for f in range(1,len(props)+1):
-     b.location.x=.449+.035*sin(f*.08+j*1.3);b.location.y=-.429+.025*cos(f*.06+j);b.location.z=1.10+j*.095+.018*sin(f*.065+j)
+     b.location.x=.80+.035*sin(f*.08+j*1.3);b.location.y=-.429+.025*cos(f*.06+j);b.location.z=1.10+j*.095+.018*sin(f*.065+j)
      b.keyframe_insert('location',frame=f)
 sceneid=props[0]['scene'];home() if sceneid==1 else interior(sceneid)
 if sceneid==2:

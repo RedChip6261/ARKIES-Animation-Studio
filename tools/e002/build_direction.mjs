@@ -23,12 +23,12 @@ const C=[
  portrait(1,530,-42,3,36),camera(-28,395,-40,680,65,8,42),
  camera(-8,322,145,510,-16,18,35),portrait(1,525,-32,3,35),
  portrait(0,460,43,2,33),camera(-4,275,46,1180,9,6,38),
- camera(151,365,142,600,52,36,39),portrait(0,540,47,5,37),
+ camera(268,365,142,600,52,36,39),portrait(0,540,47,5,37),
  camera(-18,291,45,1060,-15,4,39),camera(-84,339,143,425,-26,25,32),
  portrait(0,510,50,2,35),portrait(1,530,43,7,35),
  camera(-93,391,96,710,-16,7,37),camera(-83,337,144,400,24,19,31),
  camera(-63,461,65,740,21,11,36),portrait(1,510,-34,3,34),
- camera(-8,385,85,980,-15,5,38),{...camera(0,0,0,210,18,14,30),mode:'wrist'}
+ camera(10,385,85,1030,-15,5,38),{...camera(0,0,0,210,18,14,30),mode:'wrist'}
 ];
 // Modest, deliberately varied moves keep long dialogue alive without
 // artificial image animation; at each cut the camera follows its own subject.
