@@ -122,8 +122,9 @@ export function episode2State(frame48){
    pitcher=curve(t,[[0,[79,263,145]],[16.6,[79,263,145]],[17.65,[79,320,145]],[18.65,[79,320,145]],[19.25,[79,263,145]],[50,[79,263,145]]]);pitch= -62*window(t,17.1,17.75,18.65,19.25);pour=window(t,17.6,17.9,18.55,18.8);
    // Show a grasp, tip, restore and release before attending to the knot.
    const rotPitch=pitch*Math.PI/180, hx=36*Math.cos(rotPitch)+36*Math.sin(rotPitch), hy=-36*Math.sin(rotPitch)+36*Math.cos(rotPitch);
-   const handlePoint=[pitcher[0]+hx+4,pitcher[1]-137/3+hy,pitcher[2]+3];
-   contact(L,'Near',handlePoint,[-1,0,0],[0,-1,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70],"pitcher","pitcher");
+   const gripClearance=16;const handlePoint=[pitcher[0]+hx+4+gripClearance*Math.cos(rotPitch),pitcher[1]-137/3+hy-gripClearance*Math.sin(rotPitch),pitcher[2]+3];
+   contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.15,20),[.72,.72,.75,.78,.70],"pitcher","pitcher");
+   if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
    // A small weight shift opens her near forearm away from the knot while
