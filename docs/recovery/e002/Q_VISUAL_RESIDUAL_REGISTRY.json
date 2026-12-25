@@ -22,7 +22,7 @@
       "verified": "160 exact pixel rays all first hit skirt; no body ahead; closed topology. Normal camera .298 vs median .963, genuine sharp crease",
       "owner": "cloth",
       "fix": "localized fold smoothing only",
-      "state": "V12 actual same-angle + alternate crease repaired; skin first-hit absent, min normal .298→.777; integrated pending"
+      "state": "Final exact cloth SHA9bb0f33 selected, actual front and alternate rays min normal .298→.77664, median .96998; no body ahead/overlap, no boundary/nonmanifold"
     },
     {
       "id": "Q-A2",
@@ -41,7 +41,7 @@
       "verified": "closed blouse topology, 67 empty/106 blouse/37 skin rays, alternate disappears; raised edge underside",
       "owner": "cloth",
       "fix": "local neckline fit",
-      "state": "V12 actual reduced visible raised wedge, closed topology; integrated pending"
+      "state": "Final exact cloth9bb0f33 actual raised wedge reduced, collar seam remains; no overlap, 57 blouse/37 skin/116 background silhouette"
     },
     {
       "id": "Q-C5",
@@ -61,7 +61,7 @@
       "verified": "actual authored wrist camera clear thread and support pinch/release; source hand contact local, no body/garment penetration; overly folded elbow",
       "owner": "rig",
       "fix": "exact anchor preserved, torso counterbalance and roll/pole scan; release easing",
-      "state": "source top candidate only"
+      "state": "Selected actual lower-pole same authored frame34.375, Near elbow87.50°, wrist38.46°, shoulder→elbow148mm down, actual local wrist pairs200 and no environment/garment; full motion incl release and alternate pending"
     },
     {
       "id": "Q-B10",
@@ -71,7 +71,7 @@
       "verified": "same actor face active and neck improved; exact cut10 body garment overlap blouse99/pallu0/skirt0",
       "owner": "cloth+rig",
       "fix": "localized rim/edge/bust fabric fit, no body redesign",
-      "state": "work in progress"
+      "state": "Final cloth selected, actual cuff rounded/bust smoother, blouse pairs99→64, pallu/skirt0; hand pose still pending rig"
     },
     {
       "id": "Q-D24",
@@ -79,7 +79,7 @@
       "severity": "visible skirt thigh dents/crease under stove light; prior stove collision/camera corrected",
       "evidence": "cut24 temporal",
       "verified": "new authored camera unobstructed, wrist ~26–32°, lid-only fingertip touch; all sampled vessel/hearth zero",
-      "state": "work in progress",
+      "state": "Final exact cloth9bb0f33 local dent region normals .251→.847, 9350 skirt rays no body ahead, body pair0; integrated motion pending",
       "owner": "cloth",
       "fix": "localized fold/clearance correction, preserve lid/actor staging"
     },
