@@ -151,22 +151,17 @@
       ]
     },
     "Q": {
-      "type": "internal_final_targeted_knot_and_hair_motion_gate",
+      "type": "internal_final_camera_only_native_readability_gate",
       "segments": [
         {
-          "label": "knot onset with natural elbow and no torso self-penetration",
+          "label": "context of knot reach with both faces and hand",
           "start": 680,
           "end": 720
         },
         {
-          "label": "thread pinch draw/release and armhole clearance",
+          "label": "downward close hand evidence and black thread release",
           "start": 816,
           "end": 870
-        },
-        {
-          "label": "final hair touch, gentle same-side withdrawal and landing/turn",
-          "start": 3232,
-          "end": 3335
         }
       ]
     }

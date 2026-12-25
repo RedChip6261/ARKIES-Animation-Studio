@@ -15,7 +15,7 @@ const C=[
  camera(-145,285,35,1950,22,8,42),portrait(1,540,-35,3,34),portrait(0,460,15,2,33),
  camera(-38,260,45,1150,-8,4,37),camera(65,278,196,540,38,27,34),
  camera(-25,330,100,820,5,5,37),camera(-50,323,100,660,-20,9,36),
- {...camera(0,0,0,393,35,40,30),mode:'wrist',focus:0},{...camera(0,0,0,393,35,40,30),mode:'wrist',focus:0},
+ camera(-55,385,95,690,-25,15,36),{...camera(0,0,0,407,-25,55,32),mode:'wrist',focus:0},
  portrait(1,495,-37,3,34),camera(-90,350,79,590,14,4,35),
  camera(-18,270,45,1130,-6,6,36),camera(-147,404,-120,405,1,1,58),
  camera(-115,460,40,540,58,3,36),camera(-84,332,140,420,-30,24,32),
@@ -34,7 +34,7 @@ const C=[
 // artificial image animation; at each cut the camera follows its own subject.
 const M={
  1:{dist:-58,x:10},2:{dist:-28,az:7},3:{dist:-35,az:-4},4:{dist:-35,x:-13},5:{az:-10,el:3},
- 6:{dist:-22,x:-12},7:{x:-10,az:8},8:{dist:-8,az:-3},9:{az:4,el:1,dist:-6},10:{dist:-26,az:4},
+ 6:{dist:-22,x:-12},7:{x:-10,az:8},8:{dist:-10},9:{dist:-6},10:{dist:-26,az:4},
  11:{dist:-25,y:8},12:{x:7,dist:24},13:{x:30,dist:-25,y:22},14:{az:-22,dist:-24},15:{az:9,dist:-15},
  16:{y:16,dist:-21},17:{dist:-20,az:2},18:{dist:-34,az:6},19:{x:-12,az:-7},20:{x:-12,el:2},
  21:{dist:-28,az:7},22:{dist:-24,az:2},23:{dist:-28,x:18},24:{dist:-35,az:-9},
