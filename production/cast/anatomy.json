@@ -779,6 +779,63 @@
    }
   },
   {
+   "id": "villager",
+   "name": "Villager",
+   "category": "recurring",
+   "designHeightM": 1.7,
+   "color": "#8a8598",
+   "anatomy": {
+    "basis": "bible: recurring village extra; authored average adult farmer",
+    "heightM": 1.7,
+    "weightKg": 62,
+    "physique": "average adult farmer, moderate build",
+    "skull": {
+     "lengthM": 0.218,
+     "widthM": 0.15,
+     "depthM": 0.19,
+     "jawWidthM": 0.12,
+     "chinM": 0.058,
+     "browRidgeM": 0.01,
+     "noseLengthM": 0.05,
+     "noseWidthM": 0.033,
+     "eyeSpacingM": 0.063
+    },
+    "neck": {
+     "lengthM": 0.06,
+     "widthM": 0.095
+    },
+    "torso": {
+     "shoulderWidthM": 0.38,
+     "chestDepthM": 0.205,
+     "waistWidthM": 0.275,
+     "hipWidthM": 0.28,
+     "lengthM": 0.48,
+     "belly": 0.1,
+     "muscle": 0.4
+    },
+    "limbs": {
+     "armLengthM": 0.7,
+     "upperArmM": 0.305,
+     "forearmM": 0.255,
+     "handLengthM": 0.182,
+     "handWidthM": 0.084,
+     "legLengthM": 0.9,
+     "thighM": 0.435,
+     "shinM": 0.4,
+     "footLengthM": 0.25,
+     "footWidthM": 0.092
+    },
+    "ageMarks": {
+     "stoopDeg": 3,
+     "skinSag": 0.1
+    },
+    "hair": "short dark hair, simple part",
+    "costume": "plain earth-toned dhoti and shoulder cloth",
+    "props": [],
+    "realm": null
+   }
+  },
+  {
    "id": "student",
    "name": "Student",
    "category": "recurring",
