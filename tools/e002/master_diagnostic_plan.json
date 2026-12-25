@@ -70,9 +70,14 @@
           "end": 1980
         },
         {
-          "label": "upper hair contact, shoulder clearance and release",
-          "start": 3216,
-          "end": 3306
+          "label": "stove lid contact and grounded garment clearance",
+          "start": 2400,
+          "end": 2442
+        },
+        {
+          "label": "pre-touch guide, full hair approach/contact/release and tear-turn clearance",
+          "start": 3160,
+          "end": 3335
         },
         {
           "label": "final wrist pulse and tapered visible hand",
@@ -84,7 +89,7 @@
     "E": {
       "segments": [
         {
-          "label": "integrated twenty second benchmark, same source camera as baseline",
+          "label": "integrated twenty second benchmark, authored current camera (comparison separately labeled)",
           "start": 384,
           "end": 864
         }
@@ -142,6 +147,46 @@
           "label": "final wrist pulse and tapered hand",
           "start": 3540,
           "end": 3600
+        }
+      ]
+    },
+    "Q": {
+      "type": "internal_final_surgical_repair_acceptance",
+      "segments": [
+        {
+          "label": "pour wrist contour and ceramic clearance",
+          "start": 413,
+          "end": 470
+        },
+        {
+          "label": "fitted sleeve and waist at wrist pinch",
+          "start": 680,
+          "end": 720
+        },
+        {
+          "label": "thread pull and sleeve waist edge",
+          "start": 816,
+          "end": 870
+        },
+        {
+          "label": "warning neckline sleeves and fitted waist",
+          "start": 870,
+          "end": 950
+        },
+        {
+          "label": "stove lid contact and grounded garment clearance",
+          "start": 2400,
+          "end": 2442
+        },
+        {
+          "label": "pre-touch guide, full hair approach/contact/release and tear-turn clearance",
+          "start": 3160,
+          "end": 3335
+        },
+        {
+          "label": "hand idle and skirt side clearance, cup sip",
+          "start": 3396,
+          "end": 3468
         }
       ]
     }
