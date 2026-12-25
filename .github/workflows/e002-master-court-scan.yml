@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Rank source-only physical pose candidates
+      - name: Rank source-only physical pose candidates (toe orientation corrected)
         run: |
           mkdir -p "$RUNNER_TEMP/scan"
           node tools/e002/court_pose_search.mjs > "$RUNNER_TEMP/scan/warning-ranking.json"
