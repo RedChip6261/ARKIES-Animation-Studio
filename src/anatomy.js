@@ -515,7 +515,7 @@ export function buildAnatomy(profile) {
   for (let i = 0; i < pos.length; i += 3) {
     pos[i] *= fit;
     pos[i + 1] = (pos[i + 1] - minY) * fit;
-    pos[i + 1] = (pos[i + 1] - minY) * fit;
+    pos[i + 2] *= fit;
   }
 
   const flat = Float32Array.from(pos);
