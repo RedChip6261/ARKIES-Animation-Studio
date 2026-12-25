@@ -7,7 +7,7 @@ import bpy,sys,math,json,pathlib
 from mathutils import Vector,Matrix
 args=sys.argv[sys.argv.index('--')+1:]
 out=pathlib.Path(args[0]).resolve();out.mkdir(parents=True,exist_ok=True)
-ref=pathlib.Path(args[1]).resolve();before='--before' in args
+ref=pathlib.Path(args[1]).resolve();before='--before' in args;samples_only='--samples-only' in args
 scene=bpy.context.scene
 col=next(c for c in bpy.data.collections if c.name.startswith('Independent Lakshmi'))
 rig=next(o for o in col.objects if o.type=='ARMATURE')
@@ -91,8 +91,8 @@ if keys:
 report={'rig_bones':len(rig.pose.bones),'body_vertices':len(body.data.vertices),'body_polygons':len(body.data.polygons),'camera_reference':str(ref),'visible_objects':len(keep),'stage':'before' if before else 'candidate','artistic_pass':False}
 (out/'evidence.json').write_text(json.dumps(report,indent=2)+'\n')
 scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB'
-if before:
- for f in (1,25,49,73,97):
+if before or samples_only:
+ for f in ((1,25,49,73,97) if before else (1,25,49,73,97,120,132,145,158,171,178,184)):
   scene.frame_set(f);scene.render.filepath=str(out/f'view_{f:03}.png');bpy.ops.render.render(write_still=True)
 else:
  scene.frame_set(1);scene.render.filepath=str(out/'frame_');bpy.ops.wm.save_as_mainfile(filepath=str(out/'diagnostic_A.blend'),compress=True);bpy.ops.render.render(animation=True)

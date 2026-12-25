@@ -182,7 +182,24 @@ def refine_clothing(body,objects):
     topf=[[imap[k] for k in f.vertices] for f in selected]
     topw=[_weights(body,[k],verts[k]) for k in inds]
     top=_mesh(body,objects,'Lakshmi connected fitted blouse',topv,topf,[blouse],topw,rig)
-    _collision_mod(top,proxy,.004,0,.0016)
+    # Match the actor's skinning method exactly: dual-quaternion cloth on a
+    # linear-skinned body can diverge at the same weighted shoulder vertex.
+    skinmod=next(m for m in body.modifiers if m.type=='ARMATURE')
+    next(m for m in top.modifiers if m.type=='ARMATURE').use_deform_preserve_volume=skinmod.use_deform_preserve_volume
+    # Smooth only the sleeve opening boundary, not the elderly body or
+    # blouse silhouette. Its connected real topology remains editable.
+    edges={}
+    for face in topf:
+        for a,b in zip(face,face[1:]+face[:1]):
+            k=tuple(sorted((a,b)));edges[k]=edges.get(k,0)+1
+    boundary={k for e,count in edges.items() if count==1 for k in e if abs(topv[k].x)>.167}
+    cuff=top.vertex_groups.new(name='Tailored soft sleeve hem')
+    if boundary:
+        cuff.add(list(boundary),1.,'REPLACE')
+        inner={k for e in edges for k in e if any(x in boundary for x in e)}-boundary
+        if inner:cuff.add(list(inner),.35,'REPLACE')
+        sm=top.modifiers.new('Smooth tailored sleeve opening','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.42;sm.iterations=4
+    _collision_mod(top,proxy,.006,1,.0016)
     # Torso-only surface rays: don't attach the pallu to a swinging forearm.
     torsop=[]
     for f in faces:

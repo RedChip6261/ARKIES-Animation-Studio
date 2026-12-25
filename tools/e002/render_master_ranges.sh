@@ -57,6 +57,10 @@ r={'render_key':os.environ['KEY'],'start':a,'end':b,'frames':n,'sha256':hashlib.
 (d/'receipt.json').write_text(json.dumps(r,indent=2)+'\n')
 PY
  cp "$D/render/frame_0001.png" "$D/first.png";cp "$(find "$D/render" -name 'frame_*.png'|sort|sed -n "$(( (count+1)/2 ))p")" "$D/mid.png";cp "$(find "$D/render" -name 'frame_*.png'|sort|tail -1)" "$D/last.png"
+ # Alternate diagnostic camera exposes seated garment and wrist attachment.
+ if [[ "$cut" = 1 || "$cut" = 5 || "$cut" = 19 ]];then
+  blender -t "${E002_BLENDER_THREADS:-4}" -b "$D/render/staged.blend" --python-exit-code 84 -P tools/e002/master_alternate_view.py -- "$D" "$cut" >"$D/alternate.log" 2>&1
+ fi
  cp "$D/render/master_prop_contact_qa.json" "$D/prop_qa.json"
  test ! -s "$D/cache/camera_compare.json" || cp "$D/cache/camera_compare.json" "$D/camera_compare.json"
  test ! -s "$D/render/master_cloth_qa.json" || cp "$D/render/master_cloth_qa.json" "$D/cloth_qa.json"
