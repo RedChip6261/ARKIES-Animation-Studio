@@ -2,7 +2,7 @@
 Each set shares the same coordinates used by the contact choreography.
 All pictures are rendered, no cutout motion or frame duplication."""
 import bpy, math, sys, json, pathlib, random, os
-from mathutils import Vector
+from mathutils import Vector,Quaternion
 from math import sin, cos, pi
 P=pathlib.Path(sys.argv[sys.argv.index('--')+1]).resolve()
 O=pathlib.Path(sys.argv[sys.argv.index('--')+2]).resolve()
@@ -179,11 +179,13 @@ if meta['cut']==35:
     e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(1,.46,.075,1);e.inputs[1].default_value=2.5
     output=n.nodes.new('ShaderNodeOutputMaterial');n.links.new(e.outputs[0],output.inputs[0])
     orb=sphere('Tiny hidden golden pulse',(0,0,0),(.012,.012,.012),glowmat)
+    camera_frames=json.loads((P/'camera.json').read_text())
     for f,p in enumerate(props,1):
-        loc=Vector(world(p['knot']));orb.location=loc
+        loc=Vector(world(p['knot']));cam=Vector(camera_frames[f-1][1:4]);q=camera_frames[f-1][4:8];Q=Quaternion((q[3],q[0],q[1],q[2]))
+        orb.location=loc+(cam-loc).normalized()*.023+Q@Vector((.018,.021,0))
         sec=(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48
-        amp=.12+.85*math.exp(-((sec-148.65)/.7)**2)
-        orb.scale=(.009*amp,.009*amp,.009*amp)
+        amp=.02+.95*math.exp(-((sec-148.65)/.48)**2)
+        orb.scale=(.0045*amp,)*3
         orb.keyframe_insert('location',frame=f);orb.keyframe_insert('scale',frame=f)
     scene.use_nodes=True;cn=scene.node_tree;cn.nodes.clear()
     layers=cn.nodes.new('CompositorNodeRLayers');glare=cn.nodes.new('CompositorNodeGlare');glare.glare_type='FOG_GLOW';glare.quality='MEDIUM';glare.threshold=1.5
