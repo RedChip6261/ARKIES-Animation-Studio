@@ -576,11 +576,32 @@ function legs(m, k) {
     );
   }
 }
+// A floor-length pleated sari shell follows the elderly woman's gait.
+// Closed profile and sleeve cuffs replace the young male split dhoti silhouette.
+function elderSari(m,k,d){
+  const hips=k.root;
+  const bottom=k.legs[0].foot.clone().add(k.legs[1].foot).multiplyScalar(.5);
+  const knee=k.legs[0].knee.clone().add(k.legs[1].knee).multiplyScalar(.5);
+  m.grid(72,42,(u,t)=>{
+    const a=TAU*u, x=sin(a), z=cos(a);
+    const h=mix(30,hips.y+30,t);
+    const c=t<.5?bottom.clone().lerp(knee,t*2):knee.clone().lerp(hips,(t-.5)*2);
+    const rx=mix(87,52,sm(.04,1,t)),rz=mix(64,45,sm(.1,1,t));
+    const pleat=(1-t)*2.6*cos(16*a+2.5*t)+1.8*sin(9*a+4*t);
+    const p=V(c.x+x*(rx+pleat),h+.5*sin(3*a)*(1-t),c.z+z*(rz+pleat));
+    return [p,.95+.055*cos(16*a+2*t),t<.055||t>.965?d.trim:d.dhoti];
+  },d.dhoti,.7,.01);
+  for(const a of k.arms){
+    m.move(local(a.S,a.U),()=>m.loft([[-48,19,19],[-45,22,23],[-3,27,28],[12,26,27],[16,17,18]],d.vest,.82,.015,24,2));
+    m.move(local(a.S,a.U),()=>m.loft([[-48,20,20],[-44,23,24]],d.trim,.6,.015,24,1));
+  }
+}
 export function wardrobe(m, k) {
   const d=design(k);prepare(m,d.id);
   m.begin();
   legs(m, k);
   vest(m, k);
+  if(d.id==="lakshmi")elderSari(m,k,d);
   if(d.wrap!==undefined)angavastram(m,k,d);
   if(d.id==="ila")braid(m,k,d);
   sash(m, k);

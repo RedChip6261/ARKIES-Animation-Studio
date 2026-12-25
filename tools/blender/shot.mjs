@@ -5,6 +5,7 @@ import path from 'node:path';
 import {endianness} from 'node:os';
 import {parseArgs} from 'node:util';
 import {company} from '../../src/company.js';
+import {episode2State} from '../../src/episode2.js';
 import {base, fresh, getEpisode, validate, list} from '../../studio/project.js';
 import {V, rot} from '../../src/weave.js';
 
@@ -12,7 +13,7 @@ const usage = 'node tools/blender/shot.mjs EPISODE CUT [--project FILE] [--offse
 const {values: args, positionals} = parseArgs({
   allowPositionals:true, options:{
     project:{type:'string'}, out:{type:'string'}, frames:{type:'string'},
-    offset:{type:'string',default:'0'}, help:{type:'boolean',short:'h'}
+    offset:{type:'string',default:'0'}, step:{type:'string',default:'1'}, help:{type:'boolean',short:'h'}
   }
 });
 if (args.help) { console.log(usage+'\nCut is 1-based. Offset counts ticks into this cut at 48 fps. Use a fresh directory.'); process.exit(0); }
@@ -46,12 +47,14 @@ const episode=fromProject(),cut=episode.cuts[index-1];
 check(episode.fps===48,'Expected 48 Hz project data');
 check(cut&&!cut.unassigned,'Select an assigned shot by its one-based cut number');
 check(cut.actors.length,'The selected shot has no cast to bake');
-const start=cut.start+integer(args.offset), count=args.frames===undefined?cut.end-start:integer(args.frames,1);
-check(count>0&&start+count<=cut.end,'The selected range must fit inside one cut');
+const start=cut.start+integer(args.offset), span=args.frames===undefined?cut.end-start:integer(args.frames,1);
+const step=integer(args.step,1);check([1,2].includes(step),'Step must be 1 or 2');
+const count=Math.ceil(span/step);
+check(count>0&&start+span<=cut.end,'The selected range must fit inside one cut');
 check(!fs.existsSync(folder),'Output exists. Use --out with a fresh directory.');
 const stage=company(null), unit=.003, up=rot(90);
 const toBlender=p=>[p.x*unit,-p.z*unit,p.y*unit];
-const cameras=[], checks=[], report=[], slots=[], slices=[], bones=[], views=[];
+const cameras=[], checks=[], report=[], slots=[], slices=[], bones=[], views=[], propFrames=[];
 const probeFrames=new Set([0,1,Math.floor(count/2),count-1]);
 let vertexCount=0,triangleCount=0;
 
@@ -100,8 +103,9 @@ function topology() {
 }
 
 function capture(t) {
-  const stats=stage.draw(episode,start+t,{width:1080,height:1920});
-  if(stats?.warnings?.length) report.push({frame48:start+t,warnings:stats.warnings});
+  const stats=stage.draw(episode,start+t*step,{width:1080,height:1920});
+  if(cut.e2Staging)propFrames.push(episode2State(start+t*step).props);
+  if(stats?.warnings?.length) report.push({frame48:start+t*step,warnings:stats.warnings});
 }
 capture(0);
 initialize();
@@ -169,10 +173,11 @@ try {
 } finally {fs.closeSync(geometry);fs.closeSync(markers)}
 const save=(name,data)=>fs.writeFileSync(file(name),JSON.stringify(data,null,2)+'\n',{flag:'wx'});
 save('camera.json',cameras);
+if(cut.e2Staging)save('props.json',propFrames);
 save('checks.json',checks);
 save('description.json',{format:'arkies-shot/1',episode:id,cut:index,label:cut.label,
-  frame48:[start,start+count],count,fps:48,vertexCount,triangleCount,slots,slices,bones,
+  frame48:[start,start+span],count,fps:48/step,vertexCount,triangleCount,slots,slices,bones,
   cameraNear:stage.view.near*unit,cameraFar:stage.view.far*unit,metersPerUnit:unit,report});
-console.log(JSON.stringify({episode:id,cut:index,frame48:[start,start+count],count,
+console.log(JSON.stringify({episode:id,cut:index,frame48:[start,start+span],count,
   actors:slots.map(s=>s.character),vertexCount,triangleCount,joints:bones.length,
   probes:checks.length,framesWithWarnings:report.length,output:folder}));

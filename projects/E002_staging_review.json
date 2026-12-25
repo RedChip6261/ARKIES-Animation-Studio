@@ -1,0 +1,2486 @@
+{
+  "format": "arkies/1",
+  "name": "E002 staging correction — work in progress",
+  "revision": 1,
+  "active": "E002",
+  "edits": {
+    "E002": {
+      "id": "E002",
+      "number": 2,
+      "title": "The Black Thread",
+      "title_te": "నల్ల దారం",
+      "arc": 1,
+      "arc_title": "The Sealed Boy",
+      "continuity": "Krishna and Shiva retain their established character models, clothing palette and voice identity. Chinni is a small orange spirit cub, not a human child. Krishna’s black wrist thread intact; power concealed from public through episode 062, except witnesses who know the secret.",
+      "fps": 48,
+      "duration": 150,
+      "frames": 7200,
+      "source": "story/original/episode_002.json",
+      "scenes": [
+        {
+          "id": "E002_S1",
+          "scene": 1,
+          "location": "Lakshmi's courtyard · midday",
+          "start": 0,
+          "end": 2400,
+          "audio_palette": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+          "shots": [
+            {
+              "id": "E002_S1_B1",
+              "beat": "Opening / setup",
+              "action": "WS kitchen courtyard; Lakshmi sets her work aside when Krishna returns dejected. Krishna sits on the step rather than taking his food.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+              "start": 0,
+              "end": 826,
+              "onscreen_title": {
+                "text": "002 · నల్ల దారం",
+                "overlay": true,
+                "start": 24,
+                "end": 192
+              },
+              "dialogue": [
+                {
+                  "id": "E002_S1_B1_D1",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "ఈరోజు నీ ముఖంలో సూర్యుడు లేడే బిడ్డా.",
+                  "start": 108,
+                  "end": 276
+                },
+                {
+                  "id": "E002_S1_B1_D2",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "నీకు చెప్పడానికి గెలుపు ఏమీ లేదు అమ్మమ్మా.",
+                  "start": 333,
+                  "end": 452
+                }
+              ]
+            },
+            {
+              "id": "E002_S1_B2",
+              "beat": "Principal action / exchanges",
+              "action": "Ammamma pours buttermilk into a clay cup. She notices a loose knot on Krishna's black wrist thread and gently reties it.",
+              "camera": "OTS from clay bowl to her hands and his wrist.",
+              "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+              "start": 826,
+              "end": 1632,
+              "dialogue": [
+                {
+                  "id": "E002_S1_B2_D1",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "ఎడమ చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు.",
+                  "start": 940,
+                  "end": 1096
+                },
+                {
+                  "id": "E002_S1_B2_D2",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "ఇది తీసేస్తే ఏమవుతుంది అమ్మమ్మా?",
+                  "start": 1172,
+                  "end": 1274
+                }
+              ]
+            },
+            {
+              "id": "E002_S1_B3",
+              "beat": "Response / transition",
+              "action": "CU knot: Lakshmi turns his wrist gently to check the seal; Krishna reaches for a loose end, then obeys her concerned look.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+              "start": 1632,
+              "end": 2400,
+              "dialogue": [
+                {
+                  "id": "E002_S1_B3_D1",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "గెలుపు లేకపోయినా నువ్వు నా బిడ్డవే. దీన్ని మాత్రం తీయకు.",
+                  "start": 1740,
+                  "end": 1958
+                },
+                {
+                  "id": "E002_S1_B3_D2",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "ఎందుకో చెప్పవా?",
+                  "start": 2034,
+                  "end": 2111
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "E002_S2",
+          "scene": 2,
+          "location": "Courtyard",
+          "start": 2400,
+          "end": 4800,
+          "audio_palette": "Kitchen room tone, soft flute, two-beat pause.",
+          "shots": [
+            {
+              "id": "E002_S2_B1",
+              "beat": "Opening / setup",
+              "action": "Slow pan from an old painted portrait beside a lamp to Krishna; he compares the man's hand with his own.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Kitchen room tone, soft flute, two-beat pause.",
+              "start": 2400,
+              "end": 3102,
+              "dialogue": [
+                {
+                  "id": "E002_S2_B1_D1",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "అందరికీ వాళ్ల నాన్నల గురించి తెలుసు. నాకు ఈ బొమ్మ మాత్రమే ఉంది.",
+                  "start": 2500,
+                  "end": 2863
+                }
+              ]
+            },
+            {
+              "id": "E002_S2_B2",
+              "beat": "Principal action / exchanges",
+              "action": "Krishna studies a small old painted portrait and touches the thread again. Lakshmi pauses, holding the ends of the knot.",
+              "camera": "MCU Lakshmi's arrested expression, wrist in foreground.",
+              "audio": "Kitchen room tone, soft flute, two-beat pause.",
+              "start": 3102,
+              "end": 3963,
+              "dialogue": [
+                {
+                  "id": "E002_S2_B2_D1",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "నాన్న కూడా ఇలాగే ముడి వేసేవాడా?",
+                  "start": 3210,
+                  "end": 3350
+                },
+                {
+                  "id": "E002_S2_B2_D2",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "నీ నాన్నకి మాటలకన్నా చేతలే ఎక్కువ. ముందు మజ్జిగ తాగు.",
+                  "start": 3404,
+                  "end": 3678
+                }
+              ]
+            },
+            {
+              "id": "E002_S2_B3",
+              "beat": "Response / transition",
+              "action": "Lakshmi straightens the portrait and looks at the familiar painted eyes; she places the cup into Krishna's hands to change the subject.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Kitchen room tone, soft flute, two-beat pause.",
+              "start": 3963,
+              "end": 4800,
+              "dialogue": [
+                {
+                  "id": "E002_S2_B3_D1",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "నీ నాన్న నీ కోసం చేసినది ఒక రోజు అర్థమవుతుంది.",
+                  "start": 4066,
+                  "end": 4322
+                },
+                {
+                  "id": "E002_S2_B3_D2",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "నా వల్ల ఆయన దూరంగా వెళ్లిపోయాడా?",
+                  "start": 4354,
+                  "end": 4532
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "E002_S3",
+          "scene": 3,
+          "location": "Kitchen doorway",
+          "start": 4800,
+          "end": 7200,
+          "audio_palette": "Boiling milk, cloth, soft strings stop on pulse.",
+          "shots": [
+            {
+              "id": "E002_S3_B1",
+              "beat": "Opening / setup",
+              "action": "CU pot lid trembling; Lakshmi busies herself at the stove while Krishna waits behind her without taking a sip.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+              "start": 4800,
+              "end": 5344,
+              "dialogue": [
+                {
+                  "id": "E002_S3_B1_D1",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "నన్ను చూస్తే ఆయనకి కూడా సంతోషం ఉండేదా అమ్మమ్మా?",
+                  "start": 4884,
+                  "end": 5041
+                }
+              ]
+            },
+            {
+              "id": "E002_S3_B2",
+              "beat": "Principal action / exchanges",
+              "action": "The pot begins bubbling. Lakshmi turns away, swallowing her answer. Krishna watches the black thread tighten around his pulse.",
+              "camera": "Profile two-shot, then insert the wrist thread tightening.",
+              "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+              "start": 5344,
+              "end": 6416,
+              "dialogue": [
+                {
+                  "id": "E002_S3_B2_D1",
+                  "characterId": "krishna",
+                  "speaker_te": "కృష్ణ",
+                  "text_te": "నాన్న ఎక్కడున్నాడో ఒక్కరోజైనా చెబుతావా?",
+                  "start": 5433,
+                  "end": 5598
+                },
+                {
+                  "id": "E002_S3_B2_D2",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "సమయం వచ్చినప్పుడు నీకే తెలుస్తుంది నాయనా.",
+                  "start": 5644,
+                  "end": 5831
+                },
+                {
+                  "id": "E002_S3_B2_D3",
+                  "characterId": "narrator",
+                  "speaker_te": "కథకుడు",
+                  "text_te": "ఆమె దాచింది గతాన్ని మాత్రమే కాదు; అతని ప్రాణానికి సంబంధించిన నిజాన్ని కూడా.",
+                  "start": 5855,
+                  "end": 6175
+                }
+              ]
+            },
+            {
+              "id": "E002_S3_B3",
+              "beat": "Response / transition",
+              "action": "Lakshmi touches Krishna's hair but turns before he sees her tear. Krishna looks between the portrait and the knot; cut on a little warm pulse under it.",
+              "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+              "audio": "Boiling milk, cloth, soft strings stop on pulse.",
+              "start": 6416,
+              "end": 7200,
+              "dialogue": [
+                {
+                  "id": "E002_S3_B3_D1",
+                  "characterId": "lakshmi",
+                  "speaker_te": "అమ్మమ్మ",
+                  "text_te": "నీ మీద ఆయనకి ఎప్పుడూ గర్వమే నాయనా.",
+                  "start": 6504,
+                  "end": 6637
+                },
+                {
+                  "id": "E002_S3_B3_D2",
+                  "characterId": "narrator",
+                  "speaker_te": "కథకుడు",
+                  "text_te": "ఆ నల్ల ముడి ఒక తండ్రి ప్రేమను కాపాడుతోంది.",
+                  "start": 6730,
+                  "end": 6884
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cuts": [
+        {
+          "start": 0,
+          "end": 107,
+          "label": "S1·B1 Establishing courtyard",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.08,
+          "night": 0,
+          "sun": -22,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.14,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "walk",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -30,
+            "y": 275,
+            "z": 30,
+            "dist": 1250,
+            "az": 14,
+            "el": 7,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 107,
+          "end": 333,
+          "label": "S1·B1 Ammamma notices Krishna",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.08,
+          "night": 0,
+          "sun": -24,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 95,
+            "y": 395,
+            "z": 60,
+            "dist": 555,
+            "az": -14,
+            "el": 3,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 333,
+          "end": 558,
+          "label": "S1·B1 Krishna dejected reply",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.07,
+          "night": 0,
+          "sun": -24,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -77,
+            "y": 357,
+            "z": 20,
+            "dist": 445,
+            "az": 18,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 558,
+          "end": 826,
+          "label": "S1·B1 Seated quiet beat",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.07,
+          "night": 0,
+          "sun": -25,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.12,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "sit",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                0,
+                260,
+                300
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "smile",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 5,
+            "y": 260,
+            "z": 35,
+            "dist": 1350,
+            "az": 4,
+            "el": 6,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 826,
+          "end": 939,
+          "label": "S1·B2 Ammamma steps close",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.07,
+          "night": 0,
+          "sun": -25,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "reach",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 54,
+            "y": 259,
+            "z": 136,
+            "dist": 467,
+            "az": 18,
+            "el": 18,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 939,
+          "end": 1171,
+          "label": "S1·B2 Ask for wrist",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.07,
+          "night": 0,
+          "sun": -26,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "support",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 35,
+            "y": 345,
+            "z": 80,
+            "dist": 825,
+            "az": 8,
+            "el": 5,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 1171,
+          "end": 1360,
+          "label": "S1·B2 Krishna asks about thread",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.06,
+          "night": 0,
+          "sun": -26,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                -40,
+                390,
+                260
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -34,
+            "y": 310,
+            "z": 100,
+            "dist": 585,
+            "az": 20,
+            "el": 7,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 1360,
+          "end": 1632,
+          "label": "S1·B2 Checking knot CU",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.06,
+          "night": 0,
+          "sun": -28,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.18,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "neutral",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                -50,
+                390,
+                260
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -31,
+            "y": 275,
+            "z": 109,
+            "dist": 385,
+            "az": 25,
+            "el": 22,
+            "fov": 30
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 1632,
+          "end": 1739,
+          "label": "S1·B3 Seal knot close-up",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.05,
+          "night": 0,
+          "sun": -29,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.22,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -31,
+            "y": 275,
+            "z": 109,
+            "dist": 360,
+            "az": -15,
+            "el": 18,
+            "fov": 30
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 1739,
+          "end": 2034,
+          "label": "S1·B3 Ammamma warns gently",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.05,
+          "night": 0,
+          "sun": -30,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "resolve",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ],
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 65,
+            "y": 448,
+            "z": 43,
+            "dist": 500,
+            "az": -15,
+            "el": 2,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 2034,
+          "end": 2190,
+          "label": "S1·B3 Krishna asks why",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.05,
+          "night": 0,
+          "sun": -30,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -75,
+            "y": 376,
+            "z": 21,
+            "dist": 465,
+            "az": 22,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 2190,
+          "end": 2400,
+          "label": "S1·B3 Shared two-shot transition",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.04,
+          "night": 0,
+          "sun": -31,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.14,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -15,
+            "y": 260,
+            "z": 45,
+            "dist": 1100,
+            "az": 7,
+            "el": 5,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 2400,
+          "end": 2499,
+          "label": "S2·B1 Courtyard afternoon pan",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.03,
+          "night": 0,
+          "sun": -33,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.16,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                0,
+                410,
+                320
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -105,
+            "y": 470,
+            "z": -120,
+            "dist": 155,
+            "az": 0,
+            "el": 0,
+            "fov": 62
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 2499,
+          "end": 2855,
+          "label": "S2·B1 Krishna about father",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.02,
+          "night": 0,
+          "sun": -34,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                20,
+                420,
+                380
+              ],
+              "thread": true,
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -115,
+            "y": 461,
+            "z": 40,
+            "dist": 520,
+            "az": 15,
+            "el": 2,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 2855,
+          "end": 3102,
+          "label": "S2·B1 Comparing hand silent",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.02,
+          "night": 0,
+          "sun": -35,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.18,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                -40,
+                390,
+                260
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -83,
+            "y": 331,
+            "z": 142,
+            "dist": 380,
+            "az": 22,
+            "el": 18,
+            "fov": 30
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 3102,
+          "end": 3210,
+          "label": "S2·B2 Touching thread",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.02,
+          "night": 0,
+          "sun": -35,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "rub",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -88,
+            "y": 340,
+            "z": 100,
+            "dist": 530,
+            "az": -9,
+            "el": 8,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 3210,
+          "end": 3403,
+          "label": "S2·B2 Father knot question",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.01,
+          "night": 0,
+          "sun": -36,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -115,
+            "y": 476,
+            "z": 40,
+            "dist": 460,
+            "az": 23,
+            "el": 0,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 3403,
+          "end": 3695,
+          "label": "S2·B2 Ammamma gentle answer",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0.01,
+          "night": 0,
+          "sun": -36,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "smile",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "support",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ],
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 95,
+            "y": 448,
+            "z": 40,
+            "dist": 490,
+            "az": -20,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 3695,
+          "end": 3963,
+          "label": "S2·B2 Quiet pause two-shot",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0,
+          "night": 0,
+          "sun": -37,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.14,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "neutral",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -10,
+            "y": 275,
+            "z": 60,
+            "dist": 1150,
+            "az": 2,
+            "el": 4,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 3963,
+          "end": 4066,
+          "label": "S2·B3 Ammamma steadies gaze",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": 0,
+          "night": 0,
+          "sun": -38,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "reach",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -7,
+            "y": 327,
+            "z": 145,
+            "dist": 545,
+            "az": 8,
+            "el": 14,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 4066,
+          "end": 4354,
+          "label": "S2·B3 Father made a sacrifice",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.01,
+          "night": 0,
+          "sun": -38,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "resolve",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ],
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 95,
+            "y": 448,
+            "z": 40,
+            "dist": 480,
+            "az": -21,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 4354,
+          "end": 4550,
+          "label": "S2·B3 Krishna asks if fault",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.01,
+          "night": 0,
+          "sun": -39,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "pain",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true,
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -115,
+            "y": 480,
+            "z": 40,
+            "dist": 450,
+            "az": 20,
+            "el": 0,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 4550,
+          "end": 4800,
+          "label": "S2·B3 Pullback to dusk",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.02,
+          "night": 0,
+          "sun": -40,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.14,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -10,
+            "y": 280,
+            "z": 45,
+            "dist": 1200,
+            "az": 0,
+            "el": 4,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 4800,
+          "end": 4883,
+          "label": "S3·B1 Dusk doorway setup",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.04,
+          "night": 0.15,
+          "sun": -42,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.16,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 20,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 150,
+            "y": 316,
+            "z": 142,
+            "dist": 410,
+            "az": 15,
+            "el": 14,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 4883,
+          "end": 5140,
+          "label": "S3·B1 Would father be happy",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.04,
+          "night": 0.15,
+          "sun": -42,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 15,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -115,
+            "y": 471,
+            "z": 40,
+            "dist": 515,
+            "az": 18,
+            "el": 0,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 5140,
+          "end": 5344,
+          "label": "S3·B1 Waiting without a sip",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.04,
+          "night": 0.15,
+          "sun": -43,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 25,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -10,
+            "y": 280,
+            "z": 65,
+            "dist": 1160,
+            "az": -4,
+            "el": 5,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 5344,
+          "end": 5432,
+          "label": "S3·B2 Thread pulse begins",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.05,
+          "night": 0.15,
+          "sun": -44,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.24,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 35,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -83,
+            "y": 339,
+            "z": 141,
+            "dist": 440,
+            "az": 28,
+            "el": 18,
+            "fov": 30
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 5432,
+          "end": 5643,
+          "label": "S3·B2 Where is father",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.05,
+          "night": 0.15,
+          "sun": -44,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "talk",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 35,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -115,
+            "y": 479,
+            "z": 40,
+            "dist": 450,
+            "az": 18,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 5643,
+          "end": 5854,
+          "label": "S3·B2 When time comes",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.05,
+          "night": 0.15,
+          "sun": -44,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "disappointed",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 12,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 95,
+            "y": 445,
+            "z": 45,
+            "dist": 490,
+            "az": -17,
+            "el": 2,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 5854,
+          "end": 6200,
+          "label": "S3·B2 Narrator hidden truth",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.06,
+          "night": 0.15,
+          "sun": -45,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.26,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "determined",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true,
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "disappointed",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 40,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -65,
+            "y": 390,
+            "z": 102,
+            "dist": 690,
+            "az": 10,
+            "el": 7,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 6200,
+          "end": 6416,
+          "label": "S3·B2 Knot tightens pulse",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.06,
+          "night": 0.15,
+          "sun": -46,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.28,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -83,
+            "y": 339,
+            "z": 141,
+            "dist": 365,
+            "az": 19,
+            "el": 19,
+            "fov": 30
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 6416,
+          "end": 6504,
+          "label": "S3·B3 Ammamma comforts",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.06,
+          "night": 0.15,
+          "sun": -46,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "worry",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "support",
+              "expression": "smile",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ],
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -45,
+            "y": 420,
+            "z": 50,
+            "dist": 780,
+            "az": 9,
+            "el": 1,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 6504,
+          "end": 6730,
+          "label": "S3·B3 Always proud of you",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.06,
+          "night": 0.15,
+          "sun": -46,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "resolve",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true
+            },
+            {
+              "id": "lakshmi",
+              "motion": "talk",
+              "expression": "smile",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": 57,
+            "y": 448,
+            "z": 40,
+            "dist": 500,
+            "az": -12,
+            "el": 2,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 6730,
+          "end": 6963,
+          "label": "S3·B3 Narrator father love",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.06,
+          "night": 0.15,
+          "sun": -46,
+          "fx": "none",
+          "power": 0,
+          "bloom": 0.18,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "idle",
+              "expression": "resolve",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true,
+              "fromExpression": "worry",
+              "expressionBlend": 0
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": 18,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -90,
+            "y": 425,
+            "z": 90,
+            "dist": 610,
+            "az": 13,
+            "el": 3,
+            "fov": 34
+          },
+          "keys": {},
+          "e2Staging": true
+        },
+        {
+          "start": 6963,
+          "end": 7200,
+          "label": "S3·B3 Final warm pulse CU",
+          "environment": "home",
+          "board": false,
+          "register": false,
+          "stoneGlow": 0,
+          "wind": 1,
+          "light": -0.07,
+          "night": 0.15,
+          "sun": -48,
+          "fx": "glimmer",
+          "power": 0.22,
+          "bloom": 0.34,
+          "side": "Far",
+          "actors": [
+            {
+              "id": "krishna",
+              "motion": "wrist",
+              "expression": "awakening",
+              "x": -115,
+              "y": 0,
+              "z": 120,
+              "yaw": 28,
+              "hand": "relaxed",
+              "lookAt": [
+                120,
+                450,
+                110
+              ],
+              "thread": true,
+              "fromExpression": "resolve",
+              "expressionBlend": 0
+            },
+            {
+              "id": "lakshmi",
+              "motion": "idle",
+              "expression": "worry",
+              "x": 115,
+              "y": 0,
+              "z": 105,
+              "yaw": -32,
+              "hand": "relaxed",
+              "lookAt": [
+                -120,
+                460,
+                120
+              ]
+            }
+          ],
+          "camera": {
+            "mode": "fixed",
+            "x": -83,
+            "y": 339,
+            "z": 141,
+            "dist": 345,
+            "az": 18,
+            "el": 16,
+            "fov": 29
+          },
+          "keys": {},
+          "e2Staging": true
+        }
+      ],
+      "audioCues": []
+    }
+  },
+  "queue": []
+}

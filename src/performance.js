@@ -2,7 +2,7 @@
 // The Sunforge action stays on its own unmodified driver path.
 import {T,V,Q,X,Y,Z,rot,local,plus,dif,cross,mix,mixv,axes,sm,ga,sat,D,sin,cos,PI} from "./weave.js";
 export {VISEMES,teluguVisemes,speechAt} from "./speech.js";
-export const MOTIONS = ["sunforge","idle","breathe","talk","walk","run","sprint","jump","land","kneel","sit","meditate","train","sword","strike","combo","dodge","block","fall","hurt","cultivate","awaken","reach","beckon","react","stone","stoneOne","withdraw","wipe","support","rub","wrist","laugh","point","pull"];
+export const MOTIONS = ["sunforge","idle","breathe","talk","walk","run","sprint","jump","land","kneel","sit","stepSit","meditate","train","sword","strike","combo","dodge","block","fall","hurt","cultivate","awaken","reach","beckon","react","stone","stoneOne","withdraw","wipe","support","rub","wrist","laugh","point","pull"];
 export const EXPRESSIONS=["neutral","determined","disappointed","shocked","smile","pain","resolve","blink","awakening","angry","worry","laugh"];
 export const HANDS=["auto","relaxed","open","spread","fist","point","support","sword","pinch"];
 // Clip windows in the approved motion source. Non-looping clips stop on follow-through.
@@ -123,7 +123,7 @@ function standing(driver,fr,motion,o){
   const reach=motion==="withdraw"?1-sm(.1,1.38,t):motion==="wipe"?1-sm(1.69,2.62,t):sm(.13,1.18,t);
   const support=has("support","pull")?sm(.08,1,t):0;
   const kneel=has("kneel")?sm(.05,1.57,t):has("fall")?sm(.1,.63,t):0;
-  const seated=has("sit","meditate"), meditate=has("meditate");
+  const stepSeat=has("stepSit"), seat=sat(o.seatBlend??1), seated=has("sit","stepSit","meditate"), meditate=has("meditate");
   const combat=has("train","dodge","block","sword");
   let strike=0, recoil=0;
   if(has("train","sword")){strike=ga(t,.93,.205)+.83*ga(t,2.19,.23);recoil=ga(t,.51,.21)+.76*ga(t,1.81,.25)}
@@ -133,7 +133,7 @@ function standing(driver,fr,motion,o){
   const energy=has("awaken","cultivate")?sm(.22,1.57,t):0;
   const rub=has("rub","wrist")?sm(.05,.94,t):0;
   const laugh=has("laugh")?sin(19*t)*(.50+.49*wave):0;
-  const h0=seated?(meditate?89:90):combat?269:293;
+  const h0=seated?(stepSeat?mix(275,200,seat):meditate?89:90):combat?269:293;
   const height=h0+breath*(seated?.7:has("breathe")?2.47:1.45)-kneel*130-13*hurt-40*dodge-6*strike+4*laugh;
   const lateral=(2.45*wave+1.4*sin(t*1.44+phase))*(seated?.12:1)+12*support+29*dodge-9*hurt;
   const lean=1.5-4.5*has("react")*ga(t,.41,.22)+(act?7.2*reach:0)+.58*breath+4*combat+5*strike+12*hurt-13*dodge+12*kneel+(has("fall")?28*kneel:0)+5*rub+3*laugh+.65*talk*sin(4*t);
@@ -161,8 +161,8 @@ function standing(driver,fr,motion,o){
       }
     }
     if(seated){
-      foot=meditate?V(s*30,21.99,127):V(s*55,21.99,242);
-      pole=meditate?V(s*1,.57,.24):V(s*.15,1,.55);
+      foot=stepSeat?V(s*39,21.99,mix(80,124,seat)):meditate?V(s*30,21.99,127):V(s*55,21.99,242);
+      pole=stepSeat?V(s*.13,.05,1):meditate?V(s*1,.57,.24):V(s*.15,1,.55);
       toe=rot(0,s*(meditate?-45:8));
     }
     k.legs.push(legPose(k,j,p,foot,toe,pole));
@@ -210,10 +210,10 @@ function standing(driver,fr,motion,o){
     }else if(seated||has("cultivate","awaken","kneel","fall")){
       const u=seated?1:has("fall","kneel")?kneel:energy;
       let w=V(s*46,height+89+breath*3,116);
-      if(seated)w=V(s*(meditate?86:106),height+(meditate?99:48),105);
+      if(seated)w=stepSeat?V(s*39,height-5,63):V(s*(meditate?86:106),height+(meditate?99:48),105);
       if(has("fall","kneel"))w=V(s*106,height+24,115);
       if(has("awaken"))w=V(s*108,height+102+22*wave,132);
-      target(w,u);turnTo(orient(s,Y,V(-s*.36,0,1)),u);
+      target(w,u);turnTo(stepSeat?orient(s,palmDown,V(0,0,1)):orient(s,Y,V(-s*.36,0,1)),u);
       grip=.11+u*(has("awaken")?-.08:.08);
     }else if(combat){
       W=V(s*62,height+130+6*wave,117+12*cos(phaseArm));grip=.91;
@@ -335,7 +335,22 @@ function editPose(k,o){
       a.grip=sat(o.grip);a.curls=null;a.flat=0;
     }
     if(o.fingers?.[n])a.curls=o.fingers[n].map(x=>sat(x));
+    const hit=o.contact?.[n];
+    if(hit){
+      const amount=sat(hit.weight??1), q=orient(s,V(...hit.normal),V(...hit.fingers));
+      const aim=V(...hit.point).sub(V(-7*s,-17,0).applyQuaternion(q));
+      const wanted=a.W.clone().lerp(aim,amount);
+      const arm=armPose(k,j,a.S,wanted,V(s*.43,-.82,1),a.grip,a.drive);
+      const oldQ=a.handQ.clone();
+      Object.assign(a,arm);a.handQ=oldQ.slerp(q,amount);
+      a.curls=hit.curls?.map((x,i)=>mix(a.grip,x,amount))??a.curls;
+      a.flat=0; a.spread=0;
+    }
     contacts(a);
+    if(hit&&hit.weight>=.999999){
+      const err=a.palm.distanceTo(V(...hit.point));
+      if(err>.05)k.report.push(n+" palm contact residual "+err.toFixed(2));
+    }
   }
 }
 // Returns one complete driver pose. Caller places the figure in scene space,

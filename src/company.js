@@ -1,3 +1,4 @@
+import {stageEpisode2} from './episode2.js';
 import {writePose,createPen} from './writing.js';
 import {graspPose} from './grasp.js';
 import {optics} from './optics.js';
@@ -132,7 +133,7 @@ export function company(canvas){
   const qPreset=getQualityPreset(o.quality??DEFAULT_QUALITY_LEVEL);
   const w=o.width||360,h=o.height||Math.round(w*16/9);
   const shot=at(e.cuts,f),b=at(beats(e),f),line=at(lines(e),f);
-  const c=evaluate(shot,f);if(o.camera)Object.assign(c.camera,o.camera);
+  const c=stageEpisode2(evaluate(shot,f),f);if(o.camera)Object.assign(c.camera,o.camera);
   const age=f-shot.start+(c.offset||0);
   const warnings=[];
   const tag={shotId:(b?.id||e.id)+'-'+shot.start,frame48:f,warnings,cut:c.label,qualityLevel:qPreset.level};

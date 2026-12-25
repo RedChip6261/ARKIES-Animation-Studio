@@ -9,7 +9,7 @@ const people = {
   student: {label:"Testing student",scale:[.865,.90,.90], vest:0x994939, dhoti:0xd8b277, sash:0x714828, trim:0x73342f, skin:0xc97843, hem:0x945129, build:.82, hair:0x362222, knot:-1, plain:true, source:"E001 pupil · proposed wardrobe"},
   ila: {label:"Ila",scale:[.86,.964,.94], vest:0x527aa3, dhoti:0x99c7e1, sash:0x395e7f, trim:0xddf3fc, skin:0xb77550, hem:0x4a7298, build:.79, hair:0x232039, knot:-1, wrap:0xa9d7ec, stripe:0x437ca4, source:"Cast sheets · proposed model"},
   tata: {label:"Tata Rudrayya",scale:[.94,.975,.96], vest:0xa46847, dhoti:0xe8dcc2, sash:0x517085, trim:0xa46847, skin:0xa46847, hem:0xa89777, build:.84, hair:0xddd5bc, knot:-1, wrap:0x7793a1, stripe:0xd0c6ac, source:"Cast sheets · proposed model"},
-  lakshmi: {label:"Lakshmi (Ammamma)",scale:[.88,.935,.92], vest:0x7f2634, dhoti:0xe6b879, sash:0xa83e2b, trim:0xe8b54c, skin:0xb6714d, hem:0x6d1e2b, build:.82, hair:0xd5cdc0, knot:-1, wrap:0x9b3038, stripe:0xe8b54c, source:"E002 grandmother · proposed model"}
+  lakshmi: {label:"Lakshmi (Ammamma)",scale:[.87,.88,.93], vest:0x455d4d, dhoti:0x41624f, sash:0x3d5c49, trim:0xcfa464, skin:0xb97852, hem:0x41624f, build:.78, hair:0xdad4c9, knot:-1, wrap:0x41624f, stripe:0xcfa464, source:"E002 grandmother · proposed model"}
 };
 export const characterIds=Object.freeze(Object.keys(people));
 export function characterSpec(id="krishna"){
@@ -65,6 +65,11 @@ export function morph(p,id){
   p.x*=wide*(1+jaw*ga(y,1,11)+cheek*ga(y,15,7));
   p.z+=mask*(nose*ga(y,14,7)*ga(r,0,5)+chin*ga(y,-4,7)*ga(r,0,11)+1.2*cheek*ga(y,14,7));
   p.y=y*tall+mask*(id==="shiva"?.62*ga(y,3,3)*sm(2,9,r):0);
+  if(id==="lakshmi"){
+    p.x*=1+.075*ga(y,5,10)-.035*ga(y,28,8);
+    p.y-=mask*(1.40*ga(y,8,9)*ga(r,19,9)+.65*ga(y,21,5));
+    p.z+=mask*(1.60*ga(y,6,7)*ga(r,19,8)-1.1*ga(y,18,5)*ga(r,19,9)+.7*ga(y,-2,5));
+  }
   return p;
 }
 const morphs={
@@ -74,5 +79,5 @@ const morphs={
   student:[1.012,-.075,-.21,-.67,-.01,1.036],
   ila:[1.052,-.125,-1.18,-1.34,.02,1.008],
   tata:[1.028,.038,.95,3.07,-.07,1.034],
-  lakshmi:[1.035,-.06,-.72,1.15,.08,.99]
+  lakshmi:[1.00,-.15,-1.15,.87,.17,.96]
 };

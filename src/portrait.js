@@ -177,10 +177,10 @@ function paint(m, data, c, depth = 0.25, steps = 3) {
 function eyes(m, k, s) {
   const face=k.face;
   const who=k.character;
-  const opening=who==="boy"?.16:who==="guru"?-.14:who==="tata"?-.28:0;
+  const opening=who==="boy"?.16:who==="guru"?-.14:who==="tata"?-.28:who==="lakshmi"?-.48:0;
   const tilt=who==="student"?.75:who==="guru"?-.41:0;
   const liner=who==="ila"?1.39:1;
-  const browWidth=who==="shiva"?1.17:who==="guru"?.78:who==="tata"?1.14:1;
+  const browWidth=who==="shiva"?1.17:who==="guru"?.78:who==="tata"?1.14:who==="lakshmi"?.70:1;
   const shut = k.blink,
     intent = k.fight * 0.95 + k.run * 0.58;
   const open = 1 - 0.989 * shut;
@@ -219,7 +219,7 @@ function eyes(m, k, s) {
       dx = x - cx;
     let rad = sqrt((dx * dx) / 1.02 + dy * dy * 0.855);
     const rim = fade(0xffedde, 0xc59e93, sm(0.5, 1, v) * 0.82);
-    const iris = fade(0xd9872b, 0x381b24, sm(-2, 0.8, dy));
+    const iris = who==="lakshmi"?fade(0x835329,0x281b19,sm(-2,.8,dy)):fade(0xd9872b, 0x381b24, sm(-2, 0.8, dy));
     let c = fade(
       fade(0x160e1b, iris, sm(1.64, 2.05, rad)),
       0x190f1b,
@@ -256,7 +256,7 @@ function eyes(m, k, s) {
       [s * 21.3, 31.05, 0.9],
       [s * 25.5, 28.94, 0.04],
     ].map(([x,y,w])=>[x,y+(face?.lift||0)+(face?.brow||0)*sm(21,5,abs(x)),w*browWidth]),
-    who==="tata"?0x817576:0x291a25,
+    who==="tata"||who==="lakshmi"?0x817576:0x291a25,
     0.42,
   );
   paint(
@@ -681,6 +681,16 @@ function hairline(m) {
 }
 
 function markers(m,d){
+  if(d.id==="lakshmi"){
+    paint(m,[[-1.8,34,.01],[0,34,1.9],[1.8,34,.01]],0x922c24,.38);
+    for(const s of [-1,1]){
+      for(const y of [15.9,18.2]) paint(m,[[11*s,y+.7,.01],[16*s,y,.31],[21*s,y+.65,.40],[25*s,y+2.0,.01]],0x8c543e,.32);
+      for(const y of [36.5,39,41.5]) paint(m,[[3*s,y,.01],[10*s,y-.50,.35],[20*s,y+.43,.01]],0x9f5e45,.30);
+      paint(m,[[8*s,11,.01],[11*s,8.6,.34],[14*s,4.3,.38],[14*s,0,.01]],0x92563e,.33);
+      for(const off of [0,1.2])paint(m,[[21*s,23+off,.02],[25*s,21.5+off,.29],[28*s,20+off,.015]],0x935b46,.28);
+      m.move(local(V(28*s,10,3.8),rot(0,s*20)),()=>m.loft([[-2,.18],[-1,1.7],[0,2.1],[1.4,1.4],[2,.12]],gold,.34,.3,14));
+    }
+  }
   if(d.id==="shiva"||d.id==="ila") {
     for (const s of [-1,1]) {
       m.move(local(V(28.3*s,10.6,4.2),rot(0,s*20)),()=>{

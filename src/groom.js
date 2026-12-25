@@ -88,10 +88,25 @@ export function groom(m,d){
       p.z-=2.8*strength;
       return p;
     },()=>hairCap(m,d));
+  }else if(d.id==="lakshmi"){
+    m.grid(64,30,(u,v)=>{
+      const a=TAU*u,f=cos(a),low=mix(5,39,sm(-.55,.65,f))+2.1*ga(sin(a),0,.15)*sm(.2,.95,f);
+      const y=mix(low,65.2,v),r=Math.pow(Math.max(1e-7,1-((y-33)/(65.2-33))**2),.44);
+      const strand=.86+.12*cos(37*a+.6*sin(v*8))+.065*cos(71*a);
+      return [V(31.7*r*sin(a),y,-3.4+34.1*r*cos(a)),strand];
+    },d.hair,.55,.025);
+    // Thin combed-back locks follow the scalp toward the nape.
+    for(const side of [-1,1])for(let i=0;i<10;i++){
+      let a=(i+.7)/10*PI;
+      tuft(m,[[side*2,64,0,1.5],[side*(12+5*sin(a)),60,17*cos(a),2.1,1.3],
+        [side*(25+3*sin(a)),47,30*cos(a),2.2,1.2],
+        [side*30*sin(a),31,-22-6*sin(a),2.5,1.4],[side*8,19,-36,.1,.1]],
+        rgb(d.hair,.86+.08*cos(i*3)),V(side,0,.25),.2);
+    }
   }else hairCap(m,d);
-  if(d.id==="shiva")curls(m,d);else crop(m,d);
+  if(d.id==="shiva")curls(m,d);else if(d.id!=="lakshmi")crop(m,d);
   if(d.id==="guru"||d.id==="ila"||d.id==="lakshmi"){
-    const y=d.id==="ila"?45:d.id==="lakshmi"?34:31;
+    const y=d.id==="ila"?45:d.id==="lakshmi"?22:31;
     m.move(local(V(0,y,-36),rot(-18)),()=>{
       m.loft([[-15,1,2],[-11,11,9],[-4,15.3,13.5],[6,16.4,13.8],[12,11,10],[15,.02]],d.hair,.55,.043,24);
       for(let i=0;i<10;i++){
