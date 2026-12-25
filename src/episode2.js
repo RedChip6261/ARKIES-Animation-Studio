@@ -233,13 +233,17 @@ export function episode2State(frame48){
    const pulse=G(t,147.7,148.45);
    contact(K,'Far',[-83,339+3*pulse,141+4*pulse],[-.12*pulse,1,.13*pulse],[.55,-.04*pulse,.85],sat(w),support);
    // At the stove, hand comes to the lid's top edge, not through the jar.
-   contact(L,'Near',[271,346,143],[0,-1,0],[1,0,0],window(t,100,101.2,108.8,110),support,"lid","lid");
+   const lidLift=G(t,108.8,109.5);
+   contact(L,'Near',[271-12*lidLift,351+22*lidLift,143],[0,-1,0],[1,0,0],window(t,100,101.2,108.8,110),support,"lid","lid");
    pot=.9*window(t,100,112,130,134);
    const ref=perform(refDriver,frame48,{...K,character:'krishna'});
    const h=ref.head.clone().add(V(52,42,-8).applyQuaternion(ref.headQ)).applyMatrix4(matrix(K));
    const riseArc=window(t,133.0,133.65,134.18,134.65);h.add(V(104*riseArc,28*riseArc,68*riseArc));
    const withdrawal=G(t,136.5,137.18);h.add(V(62*withdrawal,-34*withdrawal,25*withdrawal));
-   contact(L,'Far',h.toArray(),[-.8,-.45,.3],[-.47,.84,0],window(t,133.0,134.65,137.05,137.8),support,"touch","hair");
+   const hairExtend=G(t,133,134.65);
+   const hairGuide=V(-90,315,-8).applyMatrix4(matrix(L));
+   const hairPalm=hairGuide.lerp(h,hairExtend);
+   contact(L,'Far',hairPalm.toArray(),interp([-.4,.05,-.9],[-.8,-.45,.3],hairExtend),interp([0,-1,0],[-.47,.84,0],hairExtend),window(t,130.8,131.45,137.05,137.8),support,"touch",hairExtend>.99?"hair":undefined);
    // Keep her raised elbow on the outside of Krishna's shoulder while
    // preserving the exact upper-hair contact target and motion timing.
    if(L.contact.Far)L.contact.Far.elbowPole=[.88,-.45,-.75];
