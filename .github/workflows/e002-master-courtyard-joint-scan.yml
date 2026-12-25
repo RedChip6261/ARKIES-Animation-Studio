@@ -1,0 +1,28 @@
+name: E002 combined courtyard seat, elder and table physical ranking (not approval)
+on:
+  push:
+    branches: ["codezero/e002-master-production-recovery"]
+    paths: [".github/workflows/e002-master-courtyard-joint-scan.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rank source-only physical pose candidates
+        run: |
+          mkdir -p "$RUNNER_TEMP/scan"
+          node tools/e002/courtyard_joint_search.mjs standing > "$RUNNER_TEMP/scan/standing-ranking.json"
+          node tools/e002/courtyard_joint_search.mjs seated > "$RUNNER_TEMP/scan/seated-ranking.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e002-courtyard-joint-ranking
+          path: ${{ runner.temp }}/scan
+          retention-days: 14
