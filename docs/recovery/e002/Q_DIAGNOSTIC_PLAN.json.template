@@ -1,0 +1,184 @@
+{
+  "schema": "arkies-e002-master-diagnostic-v1",
+  "fps": 24,
+  "native_width": 360,
+  "native_height": 640,
+  "baseline_commit": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+  "approval_gate": "Concise final actual corrected-source A-D inspect/fix before E, explicit user approval E before any full 1080p episode. Previous longer native A-D remains recorded as rejected source.",
+  "diagnostics": {
+    "A": {
+      "type": "independent_actor",
+      "turnaround_frames": 96,
+      "expression_frames": 96,
+      "source_still_frame24": 101,
+      "before_stills": [
+        1,
+        25,
+        49,
+        73,
+        97
+      ]
+    },
+    "B": {
+      "segments": [
+        {
+          "label": "warning and question, actual dialogue",
+          "start": 870,
+          "end": 1095
+        }
+      ]
+    },
+    "C": {
+      "segments": [
+        {
+          "label": "whole actual pitcher grip/tip/pour/setdown",
+          "start": 402,
+          "end": 474
+        },
+        {
+          "label": "actual cup exchange and owner transition",
+          "start": 1982,
+          "end": 2040
+        },
+        {
+          "label": "actual side sip/rim contact and lower",
+          "start": 3396,
+          "end": 3468
+        }
+      ]
+    },
+    "D": {
+      "segments": [
+        {
+          "label": "churn release, grounded arrival and visible supported idle hands",
+          "start": 0,
+          "end": 69
+        },
+        {
+          "label": "wrist reach/pinch onset and sari clearance",
+          "start": 680,
+          "end": 720
+        },
+        {
+          "label": "wrist pull/release, articulated hand and fitted waist",
+          "start": 816,
+          "end": 870
+        },
+        {
+          "label": "portrait hand contact, connected rear drape and stance",
+          "start": 1920,
+          "end": 1980
+        },
+        {
+          "label": "full hair approach, contact, release and late tear-turn physical clearance",
+          "start": 3208,
+          "end": 3335
+        },
+        {
+          "label": "final wrist pulse and tapered visible hand",
+          "start": 3552,
+          "end": 3600
+        }
+      ]
+    },
+    "E": {
+      "segments": [
+        {
+          "label": "integrated twenty second benchmark, same source camera as baseline",
+          "start": 384,
+          "end": 864
+        }
+      ]
+    },
+    "P": {
+      "type": "internal_targeted_repair_gate_before_rebuilding_A_D",
+      "segments": [
+        {
+          "label": "entrance and sit stance weights",
+          "start": 0,
+          "end": 54
+        },
+        {
+          "label": "actual pour grip and cup surface",
+          "start": 413,
+          "end": 470
+        },
+        {
+          "label": "wrist pinch/release",
+          "start": 780,
+          "end": 864
+        },
+        {
+          "label": "warning expression and raised cloth",
+          "start": 870,
+          "end": 966
+        },
+        {
+          "label": "portrait turn and rear pallu",
+          "start": 1944,
+          "end": 1982
+        },
+        {
+          "label": "cup rim contact",
+          "start": 1996,
+          "end": 2020
+        },
+        {
+          "label": "hair hand contact above eyes",
+          "start": 3222,
+          "end": 3246
+        },
+        {
+          "label": "raised arm and cloth settle",
+          "start": 3270,
+          "end": 3294
+        },
+        {
+          "label": "sip and restored waist/idle hand",
+          "start": 3408,
+          "end": 3444
+        },
+        {
+          "label": "final wrist pulse and tapered hand",
+          "start": 3540,
+          "end": 3600
+        }
+      ]
+    },
+    "Q": {
+      "type": "internal_final_surgical_repair_acceptance",
+      "segments": [
+        {
+          "label": "pour wrist contour and ceramic clearance",
+          "start": 413,
+          "end": 470
+        },
+        {
+          "label": "fitted sleeve and waist at wrist pinch",
+          "start": 680,
+          "end": 720
+        },
+        {
+          "label": "thread pull and sleeve waist edge",
+          "start": 816,
+          "end": 870
+        },
+        {
+          "label": "warning neckline sleeves and fitted waist",
+          "start": 870,
+          "end": 950
+        },
+        {
+          "label": "full hair approach, contact, release and late tear-turn physical clearance",
+          "start": 3208,
+          "end": 3335
+        },
+        {
+          "label": "hand idle and skirt side clearance, cup sip",
+          "start": 3396,
+          "end": 3468
+        }
+      ]
+    }
+  }
+}

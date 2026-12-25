@@ -1,0 +1,103 @@
+name: E002 authored-camera 20-second benchmark E (not full episode)
+on:
+  push:
+    branches: ["codezero/e002-master-production-recovery"]
+    paths: [".github/workflows/e002-master-benchmark-e.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  E002_WIDTH: "360"
+  E002_HEIGHT: "640"
+  E002_SAMPLES: "8"
+  E002_DENOISE: "1"
+  E002_BLENDER_THREADS: "4"
+jobs:
+  ranges:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [0,1,2,3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: SOURCE_SHA_PLACEHOLDER
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install offline renderer and encoder dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil fonts-noto-core libglib2.0-0 libx11-6 libxi6 libxrender1 libgl1 libxxf86vm1 libsm6
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender-4.3.2
+          key: blender-linux-x64-4.3.2-release
+      - name: Blender 4.3.2
+        shell: bash
+        run: |
+          if [ ! -x "$HOME/blender-4.3.2/blender" ]; then
+            curl --fail --location --retry 8 --retry-all-errors --retry-delay 8 --connect-timeout 45 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+            mkdir -p "$HOME/blender-4.3.2"
+            tar -xf /tmp/blender.tar.xz --strip-components=1 -C "$HOME/blender-4.3.2"
+          fi
+          "$HOME/blender-4.3.2/blender" --version
+          echo "$HOME/blender-4.3.2" >> "$GITHUB_PATH"
+      - name: Download exact authored BCD receipts
+        uses: actions/download-artifact@v4
+        with:
+          name: master-accepted-BCD-ranges
+          path: ${{ runner.temp }}/accepted-BCD
+          run-id: BCD_RUN_PLACEHOLDER
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render only missing 20-second E native frames
+        env:
+          MASTER_KEEP_RECEIPTS: ${{ runner.temp }}/accepted-BCD
+        run: bash tools/e002/render_master_ranges.sh "$RUNNER_TEMP/ranges" E ${{ matrix.group }} 4
+      - name: Preserve range evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: master-E-range-${{ matrix.group }}
+          path: |
+            ${{ runner.temp }}/ranges/cut_*/shot.mp4
+            ${{ runner.temp }}/ranges/cut*/shot.mp4
+            ${{ runner.temp }}/ranges/cut*/receipt.json
+            ${{ runner.temp }}/ranges/cut*/*.png
+            ${{ runner.temp }}/ranges/cut*/*.json
+            ${{ runner.temp }}/ranges/cut*/*.log
+            ${{ runner.temp }}/ranges/lock/render-key.txt
+          if-no-files-found: warn
+          retention-days: 14
+  assemble:
+    needs: ranges
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: SOURCE_SHA_PLACEHOLDER
+      - name: Install encoder and subtitle renderer
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core python3-pil
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: master-E-range-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/ranges
+      - uses: actions/download-artifact@v4
+        with:
+          name: master-accepted-BCD-ranges
+          path: ${{ runner.temp }}/ranges
+          run-id: BCD_RUN_PLACEHOLDER
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Assemble 480-frame authored E comparison (different cameras labeled)
+        run: python3 tools/e002/assemble_master_diagnostics.py "$RUNNER_TEMP/ranges" "$RUNNER_TEMP/diagnostics" --ids E
+      - uses: actions/upload-artifact@v4
+        with:
+          name: master-benchmark-E
+          path: ${{ runner.temp }}/diagnostics
+          retention-days: 14
