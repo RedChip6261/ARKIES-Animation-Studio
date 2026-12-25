@@ -98,6 +98,9 @@ def apply_look(scene,hero,sceneid,meta,props,helpers):
         sun=bpy.data.objects.new('Sunlight through courtyard',d);scene.collection.objects.link(sun);sun.rotation_euler=(Vector((0,0,.8))-Vector((-3,-4,6))).to_track_quat('-Z','Y').to_euler()
         bg.inputs[0].default_value=(.53,.70,1,1);bg.inputs[1].default_value=.27
         area('Sky bounce',(2.4,-2.6,4.4),(0,0,1),105,(.76,.87,1),3.3)
+        # Broad courtyard plaster bounce, consistent across all outdoor cuts.
+        # Lifts readable eye/neck planes without removing real contact shadows.
+        area('Courtyard plaster low bounce',(.8,-1.8,1.8),(.08,-.05,1.25),50,(.92,.86,.74),2.1)
         area('Warm reflected rim',(-2.0,.6,3.4),(0,0,1.3),110,(1,.73,.49),1.8)
     elif sceneid==2:
         # Covered courtyard afternoon: a warm side light and cool opposite

@@ -1,0 +1,171 @@
+{
+  "file": "../master-P-qa/comparison/P_after.mp4",
+  "sha256": "42377c57b9ef120a6f2f7399e277fb660b600fc9087afdd8b2ccdf7da9cb2563",
+  "video_stream": {
+    "width": 360,
+    "height": 640,
+    "codec_name": "h264",
+    "avg_frame_rate": "24/1",
+    "duration": "20.708333"
+  },
+  "format_duration": "20.708333",
+  "expected_duration": 20.708333333333332,
+  "decoded_frames": 497,
+  "pts_frames": 497,
+  "missing_or_extra_frames": 0,
+  "max_abs_pts_deviation_s": 3.3333333333333335e-07,
+  "decode_ok": true,
+  "reduced_equal_adjacent_frames": 0,
+  "reduced_very_low_motion_pairs_lt_0_08": 0,
+  "samples": 42,
+  "audio": {
+    "decoded_output_samples": 994304,
+    "reference_samples": 994304,
+    "alignment": {
+      "lag_samples": 0,
+      "lag_ms": 0.0,
+      "waveform_correlation": 0.9996473019816181,
+      "exact_zero_lag": true
+    },
+    "segments": [
+      {
+        "source": [
+          0,
+          108000
+        ],
+        "output": [
+          0,
+          108000
+        ],
+        "measurement": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "waveform_correlation": 0.999984469097697,
+          "exact_zero_lag": true
+        }
+      },
+      {
+        "source": [
+          826000,
+          940000
+        ],
+        "output": [
+          108000,
+          222000
+        ],
+        "measurement": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "waveform_correlation": 0.9999545972752854,
+          "exact_zero_lag": true
+        }
+      },
+      {
+        "source": [
+          1560000,
+          1728000
+        ],
+        "output": [
+          222000,
+          390000
+        ],
+        "measurement": null
+      },
+      {
+        "source": [
+          1740000,
+          1932000
+        ],
+        "output": [
+          390000,
+          582000
+        ],
+        "measurement": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "waveform_correlation": 0.9996020422705227,
+          "exact_zero_lag": true
+        }
+      },
+      {
+        "source": [
+          3888000,
+          3964000
+        ],
+        "output": [
+          582000,
+          658000
+        ],
+        "measurement": null
+      },
+      {
+        "source": [
+          3992000,
+          4040000
+        ],
+        "output": [
+          658000,
+          706000
+        ],
+        "measurement": null
+      },
+      {
+        "source": [
+          6444000,
+          6492000
+        ],
+        "output": [
+          706000,
+          754000
+        ],
+        "measurement": null
+      },
+      {
+        "source": [
+          6540000,
+          6588000
+        ],
+        "output": [
+          754000,
+          802000
+        ],
+        "measurement": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "waveform_correlation": 0.9997884948300867,
+          "exact_zero_lag": true
+        }
+      },
+      {
+        "source": [
+          6816000,
+          6888000
+        ],
+        "output": [
+          802000,
+          874000
+        ],
+        "measurement": {
+          "lag_samples": 0,
+          "lag_ms": 0.0,
+          "waveform_correlation": 0.9995858778705599,
+          "exact_zero_lag": true
+        }
+      },
+      {
+        "source": [
+          7080000,
+          7200000
+        ],
+        "output": [
+          874000,
+          994000
+        ],
+        "measurement": null
+      }
+    ],
+    "note": "Correlation compares decoded waveform; estimated phoneme alignment is a separate gate."
+  },
+  "frame_gate": "PASS",
+  "visual_gate": "OPEN \u2014 inspect native critical frames and playback, hand-object contact, cloth, geometry, foot support, acting, eye-line and subtitles from multiple angles. Frame cadence is not animation quality."
+}

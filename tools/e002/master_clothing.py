@@ -303,16 +303,16 @@ def refine_clothing(body,objects):
         for a,b in zip(f,f[1:]+f[:1]):
             e=tuple(sorted((a,b)));edges[e]=edges.get(e,0)+1;dirs[e]=(a,b)
     tail_edges=[dirs[e] for e,count in edges.items() if count==1 and all(pv[k].y>.015 and pv[k].z<.86 for k in e)]
-    nextrows={}
+    nextrows={};tail_fix={}
     for j in range(1,5):
         for k in {q for e in tail_edges for q in e}:
-            t=j/4;v=pv[k].copy();v.z-=.102*t
+            t=j/4;v=pv[k].copy();v.z-=.135*t
             sk=skirt_layer(v.x,v.z,True)
             if sk is not None:
                 # start at real panel boundary, ease over actual skirt curve.
-                v.y=v.y*(1-t)+sk.y*t+.007*math.sin(math.pi*t)
+                v.y=v.y*(1-t)+sk.y*t
             else:v.y+=.010*t
-            key=(j,k);nextrows[key]=len(pv);pv.append(v);param.append(param[k])
+            key=(j,k);nextrows[key]=len(pv);tail_fix[len(pv)]=min(1.,t*2);pv.append(v);param.append(param[k])
             w={name:val*(1-.85*t) for name,val in pw[k].items()};w['pelvis']=w.get('pelvis',0.)+.85*t;pw.append(w)
         for a,b in tail_edges:
             p0=a if j==1 else nextrows[(j-1,a)];p1=b if j==1 else nextrows[(j-1,b)]
@@ -344,11 +344,83 @@ def refine_clothing(body,objects):
             if p.y>.02:amp=min(1.,amp+.10)
             relief.add([i],amp,'REPLACE')
     fold=drape.modifiers.new('Soft physical cloth ridges','DISPLACE');fold.direction='NORMAL';fold.strength=.0035;fold.mid_level=0.;fold.vertex_group=relief.name
-    sol=drape.modifiers.new('Pallu physical thickness','SOLIDIFY');sol.thickness=.0024;sol.offset=1.
     # Reuse CC0 helper skirt topology; maintain hem/waist with smooth pelvis/leg weights.
     skirt=_mesh(body,objects,'Lakshmi waist wrap and gravity pleats',sv,[list(p.vertices) for p in old_skirt.data.polygons],[cloth,border],sw,rig,[p.material_index for p in old_skirt.data.polygons])
     _seat_shape(skirt,rig)
     _collision_mod(skirt,proxy,.008,1,.0028)
+    # The wrap's upper rim must follow the actual bending waist, not the
+    # nearby hands or forearms that contact the waist during the thread scene.
+    # Only connected torso/hip faces from the real body, with exact skin
+    # weights, can serve as this narrow post-skin fitting target.
+    waist_names={'pelvis','spine-1','spine-2','spine-3','spine-4'}
+    def is_waist_vertex(i):
+        p=verts[i]
+        return (.77<p.z<1.105 and abs(p.x)<.22 and
+                sum(w for n,w in _weights(body,[i],p).items() if n in waist_names)>.72)
+    waist_faces=[f for f in faces if all(is_waist_vertex(i) for i in f)]
+    if not waist_faces:raise RuntimeError('No independent waist guide faces')
+    waist_ids=sorted({i for f in waist_faces for i in f});waist_map={i:j for j,i in enumerate(waist_ids)}
+    guide=_mesh(body,objects,'Lakshmi waist-only connected skin guide',
+                [verts[i] for i in waist_ids],[[waist_map[i] for i in f] for f in waist_faces],
+                [],[_weights(body,[i],verts[i]) for i in waist_ids],rig)
+    guide.hide_render=True;guide.hide_select=True;guide.display_type='WIRE'
+    next(m for m in guide.modifiers if m.type=='ARMATURE').use_deform_preserve_volume=skinmod.use_deform_preserve_volume
+    # Detect actual upper boundary edge loops, never infer from frame pose.
+    rim_edges={};adj={i:set() for i in range(len(sv))}
+    for f in skirt_faces:
+        for a,b in zip(f,f[1:]+f[:1]):
+            k=tuple(sorted((a,b)));rim_edges[k]=rim_edges.get(k,0)+1
+            adj[a].add(b);adj[b].add(a)
+    rim={i for e,num in rim_edges.items() if num==1 for i in e if sv[i][2]>upper-.10}
+    if not rim:raise RuntimeError('No top wrap boundary ring')
+    rim_group=skirt.vertex_groups.new(name='Tailored anatomical waist rim')
+    rim_group.add(list(rim),1.,'REPLACE')
+    nxt={j for i in rim for j in adj[i]}-rim
+    if nxt:rim_group.add(list(nxt),.48,'REPLACE')
+    next2={j for i in nxt for j in adj[i]}-rim-nxt
+    if next2:rim_group.add(list(next2),.10,'REPLACE')
+    # Fade this upright tailoring correction out whenever the actual seated
+    # lap shape becomes active. Otherwise nearest torso targets can pull the
+    # corrected upper ring through the deeply flexed thigh/pelvis geometry.
+    zero=skirt.vertex_groups.new(name='No seated rim deformation')
+    fade=skirt.modifiers.new('Fade standing waist fit during seated corrective','VERTEX_WEIGHT_MIX')
+    fade.vertex_group_a=rim_group.name;fade.vertex_group_b=zero.name;fade.default_weight_b=0.
+    fade.mix_mode='MUL';fade.mix_set='A';fade.mask_constant=0.
+    fc=fade.driver_add('mask_constant');dv=fc.driver;dv.type='SCRIPTED'
+    for name,bone in [('lf','l-thigh'),('rt','r-thigh')]:
+        var=dv.variables.new();var.name=name;var.type='TRANSFORMS';target=var.targets[0]
+        target.id=rig;target.bone_target=bone;target.transform_type='ROT_X';target.transform_space='LOCAL_SPACE'
+    dv.expression='min(1,max(0,(-lf-rt-.22)/.8))'
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    wfix=skirt.modifiers.new('Only waist rim follows connected torso','SHRINKWRAP')
+    wfix.target=guide;wfix.vertex_group=rim_group.name;wfix.wrap_method='NEAREST_SURFACEPOINT';wfix.wrap_mode='ABOVE_SURFACE';wfix.offset=.010
+    # Fit before physical thickness; retain lower-body and seated corrections.
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    # Rear continuation is still one sewn panel. Its hanging lower edge follows
+    # the evaluated wrap itself, rather than the uncorrected rest skirt or an
+    # inflated independent pelvis shell. Keep a small blend across the sewn
+    # waist seam and physically separate both fabric layers by 4 mm.
+    if tail_fix:
+        tail_group=drape.vertex_groups.new(name='Rear pallu wrap following')
+        for i,p in enumerate(pv):
+            # Upper wrap overlaps the rear drape before its sewn extension;
+            # carry the actual continuous strip outward at the overlap too,
+            # not just the final rows. No buried segment or detached flap.
+            if p.y>.015 and p.z<.985:
+                value=max(0.,min(1.,(.985-p.z)/.055))
+                if value>0:tail_group.add([i],value,'REPLACE')
+
+        swrap=drape.modifiers.new('Rear pallu follows evaluated saree wrap','SHRINKWRAP')
+        # Use the single outward-normal wrap midsurface, not its two-sided
+        # finished thickness (whose inner face can trap the drape).
+        carrier=skirt.copy();carrier.name='Rear drape wrap midsurface carrier'
+        skirt.users_collection[0].objects.link(carrier);objects.append(carrier);carrier.hide_render=True
+        carrier.hide_select=True;carrier.display_type='WIRE'
+        for mod in list(carrier.modifiers):
+            if mod.type=='SOLIDIFY':carrier.modifiers.remove(mod)
+        swrap.target=carrier;swrap.vertex_group=tail_group.name
+        swrap.wrap_method='NEAREST_SURFACEPOINT';swrap.wrap_mode='OUTSIDE';swrap.offset=.012
+    sol=drape.modifiers.new('Pallu physical thickness','SOLIDIFY');sol.thickness=.0024;sol.offset=1.
     # Never remove skin beneath an animated garment: a raised hem must
     # reveal real calves and knees. The unmasked proxy is still the
     # collision target; visible clipping remains a defect, not a mask trick.

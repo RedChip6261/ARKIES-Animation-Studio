@@ -165,8 +165,11 @@ def build_props(scene,meta,props,helpers,materials,output_dir):
     spout=_hollow_spout(scene,clay,pitcher)
     any_pour=sceneid==1 and any(p.get('pour',0)>.03 for p in props)
     if sceneid==1:
-        sb=world(props[0].get('churn',[155,205,130]))-Vector((0,0,.125))
-        box('Churning low stone support',(sb.x,sb.y,sb.z-.245),(.26,.25,.49),wood,.015)
+        sb=world(props[0].get('churn',[184,205,193]))-Vector((0,0,.125))
+        # Turned hardwood pedestal: broad stable foot and pot-sized top,
+        # narrow column keeps lower sari clear during work and pour.
+        stand=lathe('Churning low stone support',[(0,0),(0,.092),(.025,.092),(.045,.065),(.065,.035),(.42,.035),(.45,.065),(.47,.09),(.49,.09),(.49,0)],wood,40)
+        stand.location=(sb.x,sb.y,sb.z-.49)
         ch=lathe('Traditional buttermilk churn',[(0,0),(.006,.06),(.015,.080),(.075,.114),(.16,.112),(.19,.099),(.21,.11),(.21,.091),(.18,.088),(.035,.055),(.012,0)],clay,44);ch.location=sb
         cyl('Churn milk surface',(sb.x,sb.y,sb.z+.163),.083,.004,milk,44)
         rod=cyl('Churn wooden spindle',(0,0,0),.010,.30,wood,16)
@@ -196,7 +199,7 @@ def build_props(scene,meta,props,helpers,materials,output_dir):
         if any_pour:
             sv,sf=_tube_surface(start,end,pour,t);stream_frames.append(sv)
         if sceneid==1:
-            h=world(p.get('churnHandle',[155,245,130]));chcorr,chqr=_owner_correction('churn',p,t,1-smooth(.75,1.65,t));h+=chcorr
+            h=world(p.get('churnHandle',[184,270,193]));chcorr,chqr=_owner_correction('churn',p,t,1-smooth(.75,1.65,t));h+=chcorr
             # The lower spindle remains inside the churn even while hand
             # adjusts handle; no floating rod or translation through pot.
             bottom=Vector((sb.x,sb.y,min(sb.z+.13,h.z-.265)));direction=h-bottom

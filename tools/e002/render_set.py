@@ -238,11 +238,15 @@ scene.render.filepath=str(O/'frame_');scene.frame_start=1;scene.frame_end=meta['
 if os.environ.get('E002_QA_CLOTH')=='1' and os.environ.get('ARKIES_LAKSHMI_BLEND'):
     try:
         from master_clothing import LAST_CLOTHING_RESULT,diagnostics
-        rows=[]
+        rows=[];churn_rows=[]
+        from master_churn_clearance import audit_churn
         for f in sorted({1,max(1,meta['count']//4),max(1,meta['count']//2),max(1,3*meta['count']//4),meta['count']}):
-            scene.frame_set(f);bpy.context.view_layer.update()
-            rows.append({'frame':f,'time_s':(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48,'body_triangle_overlap_pairs':diagnostics(LAST_CLOTHING_RESULT,bpy.context.evaluated_depsgraph_get())})
+            scene.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
+            t=(meta['frame48'][0]+round((f-1)*48/meta['fps']))/48
+            rows.append({'frame':f,'time_s':t,'body_triangle_overlap_pairs':diagnostics(LAST_CLOTHING_RESULT,dg)})
+            if sceneid==1:churn_rows.append({'frame':f,'time_s':t,**audit_churn(scene,dg)})
         (O/'master_cloth_qa.json').write_text(json.dumps({'scope':'actual evaluated garment/skin BVH triangle pairs at sampled poses, not proof of visual pass','rows':rows},indent=2)+'\n')
+        if churn_rows:(O/'master_churn_qa.json').write_text(json.dumps({'scope':'actual visible garment/body versus static pottery and turned pedestal surfaces at sampled poses','rows':churn_rows,'sampled_all_zero':all(r.get('all_zero_overlap') for r in churn_rows)},indent=2)+'\n')
     except ImportError:
         (O/'master_cloth_qa.json').write_text(json.dumps({'status':'unverified_module_not_integrated'}))
 # Save a fully editable review scene separately.

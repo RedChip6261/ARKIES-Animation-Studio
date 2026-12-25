@@ -77,7 +77,10 @@ function headBeat(a,t,yaw=0,pitch=0,roll=0){a.headYaw=yaw;a.headPitch=pitch;a.he
 
 export function episode2State(frame48){
  const t=frame48/48;let K,L,cup,pitcher,owner='table',pour=0,pitch=0,pot=0,cupTilt=0,portraitTilt=0;
- const churn=[155,205,130],churnHandle=[155,245+8*Math.sin(Math.min(t,.9)*5.4),130];
+ // The churn and support remain one static world-space object from first
+ // work stroke through the entire courtyard scene. Keep its radius clear of
+ // skirt/body and table; the same coordinates drive the real handle contact.
+ const churn=[184,205,193],churnHandle=[184,270+8*Math.sin(Math.min(t,.9)*5.4),193];
  if(t<50){
    // Krishna approaches and settles on the raised threshold. No ground meditation.
    const arriving=t<1.45, leaving=t>46.5;

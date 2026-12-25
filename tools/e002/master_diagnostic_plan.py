@@ -35,11 +35,16 @@ def source_plan(ids,root=ROOT,existing=None,key=None):
     for i,c in enumerate(cuts,1):
         a,b=(c['start']+1)//2,(c['end']+1)//2
         for lo,hi in union:
-            start,end=max(lo,a),min(hi,b)
-            if end<=start:continue
-            offset=2*start-c['start'];span=min(2*(end-start),c['end']-2*start);n=end-start
-            assert (span+1)//2==n and offset>=0
-            rows.append({'range_id':f'cut{i:02d}_{start:04d}_{end:04d}','cut':i,'start':start,'end':end,'offset':offset,'span':span,'frames':n})
+            start,limit=max(lo,a),min(hi,b)
+            if limit<=start:continue
+            # Bound critical path for native closeups: split long cut-local
+            # intervals without changing absolute source clock or camera.
+            while start<limit:
+                end=min(limit,start+80)
+                offset=2*start-c['start'];span=min(2*(end-start),c['end']-2*start);n=end-start
+                assert (span+1)//2==n and offset>=0
+                rows.append({'range_id':f'cut{i:02d}_{start:04d}_{end:04d}','cut':i,'start':start,'end':end,'offset':offset,'span':span,'frames':n})
+                start=end
     assert sum(r['frames'] for r in rows)==sum(b-a for a,b in union)
     return plan,rows
 def groups(rows,count):

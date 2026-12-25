@@ -7,6 +7,7 @@ export E002_WIDTH="${E002_WIDTH:-360}" E002_HEIGHT="${E002_HEIGHT:-640}" E002_SA
 mkdir -p "$OUT"
 node tools/e002/build_direction.mjs
 node tools/e002/test_staging.mjs
+node tools/e002/test_churn_layout.mjs
 E002_PLAN_ONLY=1 bash tools/e002/render_episode.sh "$OUT/lock" >"$OUT/source-lock.log"
 KEY="$(cat "$OUT/lock/render-key.txt")";export KEY
 reuse=()
@@ -65,9 +66,15 @@ PY
  if [[ "$cut" = 1 || "$cut" = 5 || "$cut" = 19 ]];then
   blender -t "${E002_BLENDER_THREADS:-4}" -b "$D/render/staged.blend" --python-exit-code 84 -P tools/e002/master_alternate_view.py -- "$D" "$cut" >"$D/alternate.log" 2>&1
  fi
+ if [[ "$cut" = 5 ]];then
+  mkdir -p "$D/churn_wide"
+  blender -t "${E002_BLENDER_THREADS:-4}" -b "$D/render/staged.blend" --python-exit-code 84 -P tools/e002/master_alternate_view.py -- "$D/churn_wide" "$cut" --wide-churn >"$D/churn_wide.log" 2>&1
+  cp "$D/churn_wide/alternate.png" "$D/churn_wide.png";cp "$D/churn_wide/alternate.json" "$D/churn_wide.json"
+ fi
  cp "$D/render/master_prop_contact_qa.json" "$D/prop_qa.json"
  test ! -s "$D/cache/camera_compare.json" || cp "$D/cache/camera_compare.json" "$D/camera_compare.json"
  test ! -s "$D/render/master_cloth_qa.json" || cp "$D/render/master_cloth_qa.json" "$D/cloth_qa.json"
+ test ! -s "$D/render/master_churn_qa.json" || cp "$D/render/master_churn_qa.json" "$D/churn_qa.json"
  rm "$D/render"/frame_*.png "$D/cache/Shot.pc2"
  echo "Native diagnostic range $id complete, $count frames"
 done 3< "$OUT/group.tsv"

@@ -1,0 +1,72 @@
+{
+  "segments": [
+    {
+      "label": "entrance and sit stance weights",
+      "source_start_s": 0.0,
+      "source_end_s": 2.25,
+      "output_start_s": 0.0
+    },
+    {
+      "label": "actual pour grip and cup surface",
+      "source_start_s": 17.208333333333332,
+      "source_end_s": 19.583333333333332,
+      "output_start_s": 2.25
+    },
+    {
+      "label": "wrist pinch/release",
+      "source_start_s": 32.5,
+      "source_end_s": 36.0,
+      "output_start_s": 4.625
+    },
+    {
+      "label": "warning expression and raised cloth",
+      "source_start_s": 36.25,
+      "source_end_s": 40.25,
+      "output_start_s": 8.125
+    },
+    {
+      "label": "portrait turn and rear pallu",
+      "source_start_s": 81.0,
+      "source_end_s": 82.58333333333333,
+      "output_start_s": 12.125
+    },
+    {
+      "label": "cup rim contact",
+      "source_start_s": 83.16666666666667,
+      "source_end_s": 84.16666666666667,
+      "output_start_s": 13.708333333333334
+    },
+    {
+      "label": "hair hand contact above eyes",
+      "source_start_s": 134.25,
+      "source_end_s": 135.25,
+      "output_start_s": 14.708333333333334
+    },
+    {
+      "label": "raised arm and cloth settle",
+      "source_start_s": 136.25,
+      "source_end_s": 137.25,
+      "output_start_s": 15.708333333333334
+    },
+    {
+      "label": "sip and restored waist/idle hand",
+      "source_start_s": 142.0,
+      "source_end_s": 143.5,
+      "output_start_s": 16.708333333333332
+    },
+    {
+      "label": "final wrist pulse and tapered hand",
+      "source_start_s": 147.5,
+      "source_end_s": 150.0,
+      "output_start_s": 18.208333333333332
+    }
+  ],
+  "frames": 497,
+  "source_fps": 24,
+  "render_key": "0b42743d9ee25ba163af4d791857a23799e72ccf253bf5f0490a1a1f701ee945",
+  "camera_reference": "actual frozen baseline camera transforms",
+  "before_sha256": "1b7fcf03965e2c41806bfe94ce16f894ef426a9bce94d46385a7fb3b2c27fd3c",
+  "after_sha256": "42377c57b9ef120a6f2f7399e277fb660b600fc9087afdd8b2ccdf7da9cb2563",
+  "comparison_sha256": "a1fbac7040fa27077362a829ca173e077c120bb31428c13f305eaab8497d6cf9",
+  "artistic_approval": false
+}
