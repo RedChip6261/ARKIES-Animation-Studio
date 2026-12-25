@@ -1,0 +1,140 @@
+{
+  "source": "8b4b4f92dda7bdfb17d08697df3bf102889b4c50",
+  "run": 51806666192,
+  "key": "327c34f05ec48197af21d599bc121d6ebe1d3a7341457b744170bbab905fb681",
+  "technical": {
+    "rangeReceipts": 10,
+    "frames": 520,
+    "decode": "all pass",
+    "sameSHA": true,
+    "authored": true,
+    "A": "192 native frames, 8.000s, 8 equal reduced-adjacent expression holds; exact decode",
+    "pts_max_us": 0.333,
+    "independent": "All 520 receipt hashes/PTS pass; no identical reduced adjacent images"
+  },
+  "gate": "FAIL; no benchmark or full render",
+  "defects": [
+    {
+      "id": "Q-A1",
+      "where": "A front orbit, knee",
+      "severity": "visible surface crease",
+      "evidence": "A_same_angle.jpg",
+      "verified": "160 exact pixel rays all first hit skirt; no body ahead; closed topology. Normal camera .298 vs median .963, genuine sharp crease",
+      "owner": "cloth",
+      "fix": "localized fold smoothing only",
+      "state": "Final exact cloth SHA9bb0f33 selected, actual front and alternate rays min normal .298→.77664, median .96998; no body ahead/overlap, no boundary/nonmanifold"
+    },
+    {
+      "id": "Q-A2",
+      "where": "A expression close-up",
+      "severity": "visible hair seam dotted dark",
+      "evidence": "A_same_angle.jpg, A_after.mp4 f97/f145",
+      "verified": "360 evaluated rays all scalp/lock ahead of skin; alternating depth-shadow",
+      "owner": "anatomy",
+      "fix": "5.2mm real recessed underlock; actual source front/oblique proof improved, exact A stage pending",
+      "state": "localized exact Q A frames97/145 repaired and verified; integrated motion pending"
+    },
+    {
+      "id": "Q-A3",
+      "where": "A raised collar left",
+      "severity": "visible raised dark wedge",
+      "verified": "closed blouse topology, 67 empty/106 blouse/37 skin rays, alternate disappears; raised edge underside",
+      "owner": "cloth",
+      "fix": "local neckline fit",
+      "state": "Final exact cloth9bb0f33 actual raised wedge reduced, collar seam remains; no overlap, 57 blouse/37 skin/116 background silhouette"
+    },
+    {
+      "id": "Q-C5",
+      "where": "17.458–19.458",
+      "severity": "major unnatural elbow and clenched release",
+      "evidence": "cut05 temporal",
+      "verified": "previous actual body/lip/hearth zero and exact stream; elevated sharply folded elbow during pour",
+      "owner": "rig",
+      "fix": "localized pose/shoulder/pole, preserve handle and cup physical contact/stream",
+      "state": "selected actual sample t18.333 lower pole and t19.5 lower release/open fingers, actor and vessel/stool pairs0; Q2 motion pending"
+    },
+    {
+      "id": "Q-D8-9",
+      "where": "28.33–29.83,34–35.125,35.5",
+      "severity": "major visible U elbow; clenched release",
+      "evidence": "cut08 temporal / knot_motion_sheet",
+      "verified": "actual authored wrist camera clear thread and support pinch/release; source hand contact local, no body/garment penetration; overly folded elbow",
+      "owner": "rig",
+      "fix": "exact anchor preserved, torso counterbalance and roll/pole scan; release easing",
+      "state": "Selected actual lower-pole same authored frame34.375, Near elbow87.50°, wrist38.46°, shoulder→elbow148mm down, actual local wrist pairs200 and no environment/garment; full motion incl release and alternate pending"
+    },
+    {
+      "id": "Q-B10",
+      "where": "36.25–39.58",
+      "severity": "material visible jagged waist, discontinuous pallu gold border, blouse follows underlying bust contours too tightly; t37.5 hanging hand posture",
+      "evidence": "cut10 temporal",
+      "verified": "same actor face active and neck improved; exact cut10 body garment overlap blouse99/pallu0/skirt0",
+      "owner": "cloth+rig",
+      "fix": "localized rim/edge/bust fabric fit, no body redesign",
+      "state": "Final cloth selected, actual cuff rounded/bust smoother, blouse pairs99→64, pallu/skirt0; hand pose still pending rig; selected lowered guide actual t37.5 elbow76.51/wrist58.39, actor/stool/pitcher/lip0"
+    },
+    {
+      "id": "Q-D24",
+      "where": "100–101.75",
+      "severity": "visible skirt thigh dents/crease under stove light; prior stove collision/camera corrected",
+      "evidence": "cut24 temporal",
+      "verified": "new authored camera unobstructed, wrist ~26–32°, lid-only fingertip touch; all sampled vessel/hearth zero",
+      "state": "Final exact cloth9bb0f33 local dent region normals .251→.847, 9350 skirt rays no body ahead, body pair0; integrated motion pending",
+      "owner": "cloth",
+      "fix": "localized fold/clearance correction, preserve lid/actor staging"
+    },
+    {
+      "id": "Q-D31-32",
+      "where": "131.67–135.458",
+      "severity": "residual transient wrist angle and physical 188 pair sample at 132.167; visible hair touch readable",
+      "evidence": "cut31/32 temporal",
+      "verified": "133.167 prior 962→0; cut32 4 zero/14,8 intended brush. 133.625–133.667 transient wrist >143°, behind own body in authored motion; alternate verification pending",
+      "owner": "rig",
+      "state": "review with sleeve/return correction"
+    },
+    {
+      "id": "Q-D33",
+      "where": "136.9–137.2, f3292",
+      "severity": "major triangular bulky sleeve deformation; hand return occlusion",
+      "evidence": "cut33 temporal",
+      "verified": "all sampled cross-character pairs zero, but actual sleeve posture distortion visible; exact baseline sampled blouse/body664; exact actual skin self arm↔torso 73 pairs, own-body trajectory cause in addition cuff",
+      "owner": "cloth+rig",
+      "fix": "natural humerus sleeve edge and release path; preserve exact scalp touch and no cross-actor collision",
+      "state": "selected actual f3292 free wrist guide: arm/torso73→0, combined cloth664→23, pallu/skirt0; adjacent f3300 initial landing failed hand/skirt151, final guarded landing0, own arm/torso0, cross actor0, actual alternate all9 probes and clear hand; Q2 exact motion pending"
+    },
+    {
+      "id": "Q-C34",
+      "where": "141.5–144.96",
+      "severity": "prior major stove/sari clip corrected",
+      "evidence": "cut34 temporal",
+      "verified": "prior current actual 5 samples zero actor/stove; sip readable and no clear green island",
+      "state": "current visual scope pass, independent pending"
+    },
+    {
+      "id": "Q-D32-CAM",
+      "where": "134.417–135.458",
+      "severity": "composition portrait face tangent between actors",
+      "evidence": "Q group5 authored actual + fixed source frame3232 camera_sheet",
+      "owner": "integration",
+      "fix": "authored az−24 instead of +21; portrait shifts to outer left, both eye-lines and hair touch/cup clear; no scenery removal",
+      "state": "actual alternative still selected; full authored motion pending"
+    },
+    {
+      "id": "Q2-D33-LAND",
+      "where": "f3300 t137.5",
+      "severity": "intermediate candidate new major hand into skirt",
+      "verified": "initial free arc actual right hand/skirt151, full skirt250, blouse118; final earlier guarded outward landing actual hand/skirt0, skirt0, blouse28, own arm/torso0, cross actor0; same-camera + alternate hand visible",
+      "owner": "rig+cloth",
+      "state": "selected corrected sample, full motion pending"
+    }
+  ],
+  "Q2_source_checks": {
+    "frames": 3600,
+    "cuts": 35,
+    "dialogue": 17,
+    "poseWarnings": 0,
+    "garmentSha": "9bb0f33c8202d1ed7f0fd6e4556676c69dc2d9775c955c3d4ff5b04205f8b603",
+    "rigPatchSha": "d79ecca8085d556ef81a7ce2176f408ff11bb7a667b624b8eafb0f44888d3030",
+    "scope": "selected actual single-frame and alternate evidence, not motion approval"
+  }
+}

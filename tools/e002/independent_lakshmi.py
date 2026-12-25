@@ -284,6 +284,18 @@ def _groom(body,objects,bvh):
                 row=(12.1+.83*k)*(1-t)+(1.5+.45*k)*t+(4.2+.1*k)*math.sin(math.pi*t)
                 path.append(scalp_at(a,row))
             strip(path,.010+.0007*k,.00125+.0003*(k%2),(k+2)%len(tones),scalp_bvh,skull_radial)
+    # The narrow centre-part underlayer remains a real groom surface.
+    # Q native close-up revealed discontinuous black self-shadows where
+    # adjacent tapering lock edges alternated with the lower scalp base.
+    # Evaluated rays confirmed no open skin hole in the upper hair region.
+    # A soft, recessed 5.2-mm-wide longitudinal underlock bridges only
+    # that small seam, follows the actual scalp and preserves the part.
+    part_path=[]
+    for j in range(45):
+        t=j/44
+        row=.18+15.82*t
+        part_path.append(scalp_at(4.71239,row))
+    strip(part_path,.0026,.00145,0,scalp_bvh,skull_radial,texture=False)
     # Rear crown-to-nape bundles cover the central gathering fan. Their
     # parallel taper feeds into the low bun; without these, the rear view
     # revealed a broad untextured under-groom patch in the actual V5 proof.

@@ -171,13 +171,21 @@ def refine_clothing(body,objects):
     faces=[list(p.vertices) for p in body.data.polygons]
     proxy=_surface_proxy(body,objects,rig)
     # Real fitted blouse, constructed from connected skin topology (not painted clothing).
-    def garment_field(v):
+    def garment_field(v,w):
         x,y,z=v;ax=abs(x)
         neck=1.249+.054*smooth(.035,.13,ax)+.025*smooth(-.045,.022,y)
         shoulder=1.38-.28*(ax-.17)
         blend=smooth(.155,.185,ax)
         collar=neck*(1-blend)+shoulder*blend
-        return min(z-.825,collar-z,.252-ax)
+        side='l' if x>=0 else 'r'
+        arm=rig.data.bones[side+'-upper_arm'];axis=(arm.tail_local-arm.head_local).normalized()
+        along=(v-arm.head_local).dot(axis)
+        arm_influence=sum(w.get(side+'-'+part,0.) for part in ('upper_arm','forearm','hand'))
+        arm_blend=smooth(.15,.72,arm_influence)
+        # Short sleeve opening lies perpendicular to its own humerus,
+        # preserving the V11 torso contour and exact interpolated weights.
+        sleeve=(.252-ax)*(1-arm_blend)+(.115-along)*arm_blend
+        return min(z-.825,collar-z,sleeve)
     topv=[];topf=[];topw=[];top_index={}
     def blouse_point(p,w):
         key=tuple(round(q,7) for q in p)
@@ -185,7 +193,9 @@ def refine_clothing(body,objects):
             top_index[key]=len(topv);topv.append(p.copy());topw.append(w)
         return top_index[key]
     for poly in faces:
-        ring=[(verts[k],_weights(body,[k],verts[k]),garment_field(verts[k])) for k in poly]
+        ring=[]
+        for k in poly:
+            p=verts[k];w=_weights(body,[k],p);ring.append((p,w,garment_field(p,w)))
         if not any(d>=0 for p,w,d in ring):continue
         out=[]
         for (p,w,d),(q,x,e) in zip(ring,ring[1:]+ring[:1]):
@@ -211,9 +221,29 @@ def refine_clothing(body,objects):
         cuff=top.vertex_groups.new(name='Tailored sleeve boundary')
         cuff.add(list(cuffids),1.,'REPLACE')
         sm=top.modifiers.new('Soften connected cuff edge','SMOOTH');sm.vertex_group=cuff.name;sm.factor=.18;sm.iterations=1
+    # Pull only the cut collar lip closer to its anatomically paired skin.
+    # Physical clearance fades from ~2.8 mm at the neckline to 7 mm on
+    # the panel; no nearest-surface projection or extra body inflation.
+    neckids={k for e,count in edges.items() if count==1 for k in e if abs(topv[k].x)<.157 and topv[k].z>1.20}
+    adjtop={i:set() for i in range(len(topv))}
+    for f in topf:
+        for a,b in zip(f,f[1:]+f[:1]):adjtop[a].add(b);adjtop[b].add(a)
+    nearneck={j for k in neckids for j in adjtop[k]}-neckids
+    fit=top.vertex_groups.new(name='Close fitted collar seam')
+    fit.add(list(range(len(topv))),1.,'REPLACE')
+    if neckids:fit.add(list(neckids),.40,'REPLACE')
+    if nearneck:fit.add(list(nearneck),.72,'REPLACE')
     sub=top.modifiers.new('Soft sleeve opening subdivision','SUBSURF');sub.levels=1;sub.render_levels=1
+    # Modest fabric relaxation over central bust, rather than imprinting
+    # every tiny body-topology detail. Keep the underlying identity intact.
+    bust=top.vertex_groups.new(name='Central blouse fabric smooth')
+    for i,(x,y,z) in enumerate(topv):
+        w=smooth(.025,.045,abs(x))*(1-smooth(.115,.15,abs(x)))*(1-smooth(-.025,.015,y))*smooth(.99,1.05,z)*(1-smooth(1.145,1.205,z))
+        if w>0:bust.add([i],w,'REPLACE')
+    relax=top.modifiers.new('Modest bust fabric relaxation','SMOOTH')
+    relax.factor=.28;relax.iterations=3;relax.vertex_group=bust.name
     dis=top.modifiers.new('Paired skin normal fabric clearance','DISPLACE')
-    dis.direction='NORMAL';dis.strength=.007;dis.mid_level=0.
+    dis.direction='NORMAL';dis.strength=.007;dis.mid_level=0.;dis.vertex_group=fit.name
     sol=top.modifiers.new('Fitted blouse physical thickness','SOLIDIFY');sol.thickness=.0018;sol.offset=1.
     # Torso-only surface rays: don't attach the pallu to a swinging forearm.
     torsop=[]
@@ -357,6 +387,13 @@ def refine_clothing(body,objects):
             if p.y>.02:amp=min(1.,amp+.10)
             relief.add([i],amp,'REPLACE')
     fold=drape.modifiers.new('Soft physical cloth ridges','DISPLACE');fold.direction='NORMAL';fold.strength=.0035;fold.mid_level=0.;fold.vertex_group=relief.name
+    # Small front gold trim margin at the central bust/upper waist only.
+    trim=drape.vertex_groups.new(name='Front woven edge clearance')
+    for i,(p,u) in enumerate(zip(pv,param)):
+        w=(1-smooth(.06,.16,min(u,1-u)))*(1-smooth(-.02,.03,p.y))*smooth(.94,1.01,p.z)*(1-smooth(1.18,1.24,p.z))
+        if w>0:trim.add([i],w,'REPLACE')
+    tm=drape.modifiers.new('Localized front border layer margin','DISPLACE')
+    tm.direction='NORMAL';tm.strength=.0015;tm.mid_level=0.;tm.vertex_group=trim.name
     # Reuse CC0 helper skirt topology; maintain hem/waist with smooth pelvis/leg weights.
     skirt=_mesh(body,objects,'Lakshmi waist wrap and gravity pleats',sv,[list(p.vertices) for p in old_skirt.data.polygons],[cloth,border],sw,rig,[p.material_index for p in old_skirt.data.polygons])
     _seat_shape(skirt,rig)
@@ -414,6 +451,28 @@ def refine_clothing(body,objects):
     skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
     margin=skirt.modifiers.new('Tailored waist lip physical seam clearance','DISPLACE')
     margin.direction='NORMAL';margin.strength=.0015;margin.mid_level=0.;margin.vertex_group=rim_group.name
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    # Actual A knee slit is a sharply turned surface normal, not skin or a
+    # topology hole. Relax only the rest-mapped front-left patch (x-.073,
+    # z.518), on the final single midsurface, without extra outward volume.
+    foldfix=skirt.vertex_groups.new(name='Localized knee crease relaxation')
+    for i,(x,y,z) in enumerate(sv):
+        knee_w=(1-smooth(.035,.070,abs(x+.073)))*(1-smooth(.06,.11,abs(z-.518)))
+        # Cut24 stove-lit thigh dent ray maps to rest x+.064,z.669.
+        thigh_w=(1-smooth(.035,.072,abs(x-.064)))*(1-smooth(.055,.105,abs(z-.669)))
+        w=max(knee_w,thigh_w)*(1-smooth(-.065,-.035,y))
+        if w>0:foldfix.add([i],w,'REPLACE')
+    fadeK=skirt.modifiers.new('Fade knee relaxation in seated pose','VERTEX_WEIGHT_MIX')
+    fadeK.vertex_group_a=foldfix.name;fadeK.vertex_group_b=zero.name;fadeK.default_weight_b=0.
+    fadeK.mix_mode='MUL';fadeK.mix_set='A';fadeK.mask_constant=0.
+    fc=fadeK.driver_add('mask_constant');dv=fc.driver;dv.type='SCRIPTED'
+    for name,bone in [('lf','l-thigh'),('rt','r-thigh')]:
+        var=dv.variables.new();var.name=name;var.type='TRANSFORMS';target=var.targets[0]
+        target.id=rig;target.bone_target=bone;target.transform_type='ROT_X';target.transform_space='LOCAL_SPACE'
+    dv.expression='min(1,max(0,(-lf-rt-.22)/.8))'
+    skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
+    knee=skirt.modifiers.new('Localized knee fold relaxation','SMOOTH')
+    knee.factor=.60;knee.iterations=6;knee.vertex_group=foldfix.name
     skirt.modifiers.move(len(skirt.modifiers)-1,len(skirt.modifiers)-2)
     # Rear continuation is still one sewn panel. Its hanging lower edge follows
     # the evaluated wrap itself, rather than the uncorrected rest skirt or an

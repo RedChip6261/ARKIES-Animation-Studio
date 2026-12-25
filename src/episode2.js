@@ -108,7 +108,7 @@ export function episode2State(frame48){
      }
    }
    const lpKeys=[[0,[133,55]],[15.2,[133,55]],[17.15,[153,65]],[19.48,[153,65]],[21.5,[55,65]],[42,[55,65]],[46,[104,65]],[50,[95,65]]];const lp=curve(t,lpKeys);
-   L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7+7*window(t,23.4,26.4,35.9,37.15);
+   L=person('lakshmi',lp,-62,'idle',t<36?'worry':'resolve',frame48);L.lean=7+7*window(t,23.4,26.4,35.9,37.15)-2*window(t,26.2,28.8,35.05,36.4);
    walkWindow(L,t,[[15.2,17.15],[19.48,21.5],[42,46],[46,50]],lpKeys);
    // Finish the churn stroke, lift the hand clear of the ceramic rim, then
    // withdraw toward the body before fading to idle. The disengaged hand
@@ -124,14 +124,14 @@ export function episode2State(frame48){
    const rotPitch=pitch*Math.PI/180, hx=36*Math.cos(rotPitch)+36*Math.sin(rotPitch), hy=-36*Math.sin(rotPitch)+36*Math.cos(rotPitch);
    const gripClearance=16;const handlePoint=[pitcher[0]+hx+4+gripClearance*Math.cos(rotPitch),pitcher[1]-137/3+hy-gripClearance*Math.sin(rotPitch),pitcher[2]+3];
    contact(L,'Near',handlePoint,[-.82,.35,-.45],[-.35,-.94,.05],window(t,15.8,17.1,19.25,19.48),[.72,.72,.75,.78,.70],"pitcher","pitcher");
-   if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
+   if(L.contact.Near)L.contact.Near.elbowPole=interp([1,-.25,.25],[.25,-.75,-1],G(t,19,19.45));
    // Set a supported pitcher down, then lift the disengaged hand above and back from the churn before walking.
    if(t>=19.25&&t<20.05){
      const mf=matrix(L),home=V(90,340,-8).applyMatrix4(mf),clear=V(handlePoint[0]-9,handlePoint[1]+42,handlePoint[2]-40);
      const p=t<19.47?interp(handlePoint,clear.toArray(),G(t,19.25,19.47)):interp(clear.toArray(),home.toArray(),G(t,19.47,19.75));
      const turnHome=G(t,19.47,19.75),normal=V(-.82,.35,-.45).lerp(V(-1,0,0).transformDirection(mf),turnHome).normalize(),fingers=V(-.35,-.94,.05).lerp(V(0,-1,0).transformDirection(mf),turnHome).normalize();
      contact(L,'Near',p,normal.toArray(),fingers.toArray(),1-G(t,19.75,20.05),hold,"pitcher");
-     if(L.contact.Near)L.contact.Near.elbowPole=[.43,-.4,1];
+     if(L.contact.Near){L.contact.Near.elbowPole=interp([1,-.25,.25],[.25,-.75,-1],G(t,19,19.45));L.contact.Near.releaseOpen=G(t,19.27,19.62);}
    }
    const w=window(t,19.4,23.4,42.1,45.4);
    const turn=window(t,33.9,35.1,36.8,38.1);
@@ -153,8 +153,8 @@ export function episode2State(frame48){
    // overlapping fist. Wrist support remains steady during the pull.
    const draw=window(t,29.1,30.4,31.3,32.4);
    const knot=anchor.clone().add(V(18+9*draw+11*turn,12+3*draw+9*turn,-5-4*draw-3*turn));
-   contact(L,'Near',knot.toArray(),[.7,-.5,-.5],[-.65,-.55,.5],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).addScaledVector(radial,6).toArray());
-   if(L.contact.Near?.prop==='thread')L.contact.Near.elbowPole=[0,-.2,1];
+   contact(L,'Near',knot.toArray(),[.55,-.45,-.7],[-.65,-.45,.55],window(t,26.5,28.9,35.05,36.12),pinch,"pinch","thread",null,anchor.clone().add(V(2+4*draw+3*turn,2+2*draw+2*turn,-1)).addScaledVector(radial,6).toArray());
+   if(L.contact.Near?.prop==='thread'){L.contact.Near.elbowPole=[-.75,-.25,-.25];L.contact.Near.releaseOpen=G(t,35.08,35.5);}
    // Krishna begins to inspect the loose end only after her pinch clears;
    // he withdraws when she looks at him, so no crossed hand/finger pile.
    const curious=anchor.clone().add(V(23,10,9));
@@ -163,7 +163,7 @@ export function episode2State(frame48){
    // Guide free arms beside the elder during the warning and step-away, not through the stool or Krishna's lap.
    const restFrame=matrix(L);
    for(const [side,sign,restEase] of [['Near',1,window(t,36.12,36.55,43.65,44.2)],['Far',-1,window(t,37.15,37.65,45.1,45.7)]]){
-     const point=V(sign*91,347,-6).applyMatrix4(restFrame),normal=V(-sign,0,0).transformDirection(restFrame),fingers=V(0,-1,0).transformDirection(restFrame);
+     const point=V(sign*91,285,-6).applyMatrix4(restFrame),normal=V(-sign,0,0).transformDirection(restFrame),fingers=V(0,-1,0).transformDirection(restFrame);
      contact(L,side,point.toArray(),normal.toArray(),fingers.toArray(),restEase,support,"support");
    }
    handCup(L,'Near',cup,1,G(t,44.2,46.1));
@@ -247,6 +247,19 @@ export function episode2State(frame48){
    // Keep her raised elbow on the outside of Krishna's shoulder while
    // preserving the exact upper-hair contact target and motion timing.
    if(L.contact.Far)L.contact.Far.elbowPole=[.88,-.45,-.75];
+   // After the completed hair touch, use an actual free wrist arc rather
+   // than a contact blend whose chord passes through the shoulder/torso.
+   if(t>136.65&&t<137.8&&L.contact.Far){
+     const old=perform(refDriver,frame48,{...L,character:'lakshmi'}),rest=perform(refDriver,frame48,{...L,contact:{},character:'lakshmi'}),m=matrix(L),inv=m.clone().invert();
+     const a=rest.arms[1],S=a.S.clone().applyMatrix4(m),restW=a.W.clone().applyMatrix4(m),q=G(t,136.65,137.78),theta=Math.PI*q;
+     let guide=S.clone().add(V(20*Math.sin(Math.PI*q)-20*(1-q),160*Math.cos(theta),125*Math.sin(theta))).lerp(restW,G(t,137.24,137.68));
+     // Land beside the actual guarded far hip, not through the forward skirt.
+     const land=window(t,137.24,137.48,137.62,137.8);if(land>0){const v=guide.clone().applyMatrix4(inv),out=v.clone();out.x=Math.min(out.x,-128);out.z=Math.min(out.z,-8);v.lerp(out,land);const delta=v.clone().sub(a.S);if(delta.length()>185.5)v.copy(a.S).add(delta.setLength(185.5));guide=v.applyMatrix4(m);}
+     const oldW=old.arms[1].W.clone().applyMatrix4(m).lerp(guide,G(t,136.65,136.91));
+     delete L.contact.Far;(L.ik??={}).Far=oldW.applyMatrix4(inv).toArray();(L.elbow??={}).Far=V(.88,-.45,-.75).lerp(V(-.5,-.3,1),G(t,136.65,136.91)).toArray();
+     const ease=G(t,136.65,136.93);L.guideHandQ={Far:{q:old.arms[1].handQ.toArray(),weight:1-ease}};
+     (L.fingers??={}).Far=(old.arms[1].curls??INTERACTIONS.support.curl).map((x,i)=>mix(x,INTERACTIONS.relax.curl[i],ease));
+   }
    // The free arm comes down beside her own body while she turns to conceal the tear,
    // instead of sweeping through Krishna's outer thigh. This is a free-space pose, not a prop attachment.
    const returnEase=window(t,137.8,137.98,138.25,138.72);

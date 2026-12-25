@@ -343,6 +343,7 @@ function editPose(k,o){
       k.legs[j]=legPose(k,j,k.legs[j].p,F,rot(0,s*7),V(s*.15,0,1));
     }
     if(o.wrist?.[n])a.handQ.multiply(rot(...o.wrist[n]));
+    if(o.e2Hands&&o.guideHandQ?.[n])a.handQ.slerp(new T.Quaternion().fromArray(o.guideHandQ[n].q),sat(o.guideHandQ[n].weight));
     const hand=typeof o.hand==="string"?o.hand:o.hand?.[n];
     if(handPresets[hand]){
       a.curls=handPresets[hand];a.grip=a.curls[1];a.spread=hand==="spread"?1:0;a.flat=hand==="spread"?1:0;
@@ -397,6 +398,7 @@ function editPose(k,o){
         const phase=amount*amount*(3-2*amount);
         a.curls=before.map((x,i)=>mix(x,profile.curl[i],phase));
         a.interaction={profile:hit.profile??"support",weight:amount,oppose:mix(before[4],profile.oppose,phase),spread:mix(.45,profile.spread,phase),obstacle:amount>.8?hit.obstacle:undefined,prop:hit.prop,ideal:hit.ideal};
+        if(o.character==='lakshmi'&&hit.releaseOpen&&((hit.prop==='thread'&&hit.profile==='pinch')||(!hit.prop&&hit.profile==='pitcher'))){const u=sat(hit.releaseOpen);a.curls=a.curls.map((x,i)=>mix(x,INTERACTIONS.relax.curl[i],u));a.interaction.oppose=mix(a.interaction.oppose,INTERACTIONS.relax.oppose,u);a.interaction.spread=mix(a.interaction.spread,INTERACTIONS.relax.spread,u);}
       }
       a.flat=0; a.spread=0;
     }
