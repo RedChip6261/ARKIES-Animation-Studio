@@ -3,8 +3,8 @@
  "builder": "arkies-anatomy-v1",
  "units": "metres, Y up, +Z forward, sole at y=0",
  "identities": 41,
- "built": 14,
- "pendingAnatomy": 27,
+ "built": 15,
+ "pendingAnatomy": 26,
  "approved": [
   "krishna"
  ],
@@ -65,9 +65,10 @@
   "vishakha",
   "devadatta",
   "dronavarma",
-  "chinni"
+  "chinni",
+  "villager"
  ],
- "nextInOrder": "villager",
+ "nextInOrder": "child",
  "checks": {
   "problems": [],
   "passed": true
@@ -81,22 +82,22 @@
    "meshId": "mesh:krishna.glb",
    "source": "samples/Krishna_F001.glb (approved, untouched) + src/anatomy.js reference block-out",
    "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:ea93962c:8370",
-   "vertices": 8370,
+   "hash": "fnv1a:aaab8ef1:18210",
+   "vertices": 18210,
    "bounds": {
     "min": [
-     -0.2762,
+     -0.29,
      0,
-     -0.0972
+     -0.0985
     ],
     "max": [
-     0.277,
+     0.2907,
      1.7,
-     0.164
+     0.1743
     ],
     "height": 1.7,
-    "width": 0.5532,
-    "depth": 0.2611
+    "width": 0.5807,
+    "depth": 0.2729
    },
    "designHeightM": 1.7,
    "heightDeltaM": 0,
@@ -107,18 +108,18 @@
     "waistShoulderRatio": 0.7
    },
    "silhouette": [
-    0.195,
+    0.198,
     0.11,
     0.116,
-    0,
+    0.091,
     0.125,
     0.132,
     0.136,
     0.137,
     0.141,
-    0.239,
-    0.279,
-    0.261,
+    0.242,
+    0.292,
+    0.267,
     0.224,
     0.226,
     0.232,
@@ -127,8 +128,8 @@
     0.143,
     0.233,
     0.233,
-    0.16,
-    0.119,
+    0.165,
+    0.123,
     0.135,
     0.117
    ],
@@ -143,22 +144,22 @@
    "meshId": "mesh:shiva.anatomy",
    "source": "src/anatomy.js buildAnatomy()",
    "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:0386598f:8370",
-   "vertices": 8370,
+   "hash": "fnv1a:3d6ef5fb:18210",
+   "vertices": 18210,
    "bounds": {
     "min": [
-     -0.3408,
+     -0.3561,
      0,
      -0.131
     ],
     "max": [
-     0.3417,
+     0.3569,
      1.79,
-     0.1949
+     0.2054
     ],
     "height": 1.79,
-    "width": 0.6825,
-    "depth": 0.326
+    "width": 0.713,
+    "depth": 0.3364
    },
    "designHeightM": 1.79,
    "heightDeltaM": 0,
@@ -169,17 +170,17 @@
     "waistShoulderRatio": 0.677
    },
    "silhouette": [
-    0.227,
+    0.228,
     0.114,
     0.123,
-    0,
+    0.099,
     0.134,
     0.144,
     0.148,
     0.15,
-    0.273,
-    0.298,
-    0.343,
+    0.276,
+    0.301,
+    0.358,
     0.316,
     0.281,
     0.286,
@@ -189,8 +190,8 @@
     0,
     0.292,
     0.293,
-    0.201,
-    0.115,
+    0.21,
+    0.122,
     0.133,
     0.108
    ],
@@ -205,22 +206,22 @@
    "meshId": "mesh:tata.anatomy",
    "source": "src/anatomy.js buildAnatomy()",
    "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:694ccec1:8370",
-   "vertices": 8370,
+   "hash": "fnv1a:30daae35:18210",
+   "vertices": 18210,
    "bounds": {
     "min": [
-     -0.2551,
+     -0.269,
      0,
-     -0.2667
+     -0.2711
     ],
     "max": [
-     0.2559,
+     0.2697,
      1.63,
      0.2723
     ],
     "height": 1.63,
-    "width": 0.511,
-    "depth": 0.539
+    "width": 0.5387,
+    "depth": 0.5435
    },
    "designHeightM": 1.63,
    "heightDeltaM": 0,
@@ -232,17 +233,17 @@
    },
    "silhouette": [
     0.285,
-    0.28,
+    0.285,
     0.223,
     0.208,
     0.193,
     0.119,
     0.182,
     0.17,
-    0.195,
-    0.221,
-    0.256,
-    0.232,
+    0.198,
+    0.224,
+    0.27,
+    0.242,
     0.205,
     0.209,
     0.212,
@@ -251,7 +252,7 @@
     0.23,
     0.237,
     0.239,
-    0.221,
+    0.237,
     0.27,
     0.273,
     0.258
@@ -267,22 +268,22 @@
    "meshId": "mesh:lakshmi.anatomy",
    "source": "src/anatomy.js buildAnatomy()",
    "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:4ff7da9a:8370",
-   "vertices": 8370,
+   "hash": "fnv1a:ca005c39:18210",
+   "vertices": 18210,
    "bounds": {
     "min": [
-     -0.2358,
+     -0.2483,
      0,
-     -0.1788
+     -0.1839
     ],
     "max": [
-     0.2365,
+     0.2491,
      1.52,
      0.1983
     ],
     "height": 1.52,
-    "width": 0.4723,
-    "depth": 0.3771
+    "width": 0.4974,
+    "depth": 0.3823
    },
    "designHeightM": 1.52,
    "heightDeltaM": 0,
@@ -295,16 +296,16 @@
    "silhouette": [
     0.21,
     0.175,
-    0,
+    0.087,
     0.159,
     0.157,
     0.156,
     0.157,
     0.154,
     0.15,
-    0.202,
-    0.237,
-    0.221,
+    0.205,
+    0.249,
+    0.232,
     0.189,
     0.191,
     0.196,
@@ -322,621 +323,63 @@
    "status": "built"
   },
   {
-   "identityId": "character:ila",
-   "id": "ila",
-   "name": "Ila",
-   "category": "lead",
-   "meshId": "mesh:ila.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:94d934e8:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.2498,
-     0,
-     -0.0987
-    ],
-    "max": [
-     0.2505,
-     1.66,
-     0.1847
-    ],
-    "height": 1.66,
-    "width": 0.5003,
-    "depth": 0.2835
-   },
-   "designHeightM": 1.66,
-   "heightDeltaM": 0,
-   "fitScale": 1.0159,
-   "proportions": {
-    "shoulderHipRatio": 1.197,
-    "heightToHeadRatio": 7.98,
-    "waistShoulderRatio": 0.683
-   },
-   "silhouette": [
-    0.211,
-    0.106,
-    0.113,
-    0,
-    0.122,
-    0.129,
-    0.131,
-    0.133,
-    0.197,
-    0.216,
-    0.253,
-    0.214,
-    0.205,
-    0.207,
-    0.209,
-    0.21,
-    0.209,
-    0.209,
-    0.151,
-    0.208,
-    0.053,
-    0.091,
-    0.106,
-    0.088
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:guru",
-   "id": "guru",
-   "name": "Guru",
+   "identityId": "character:villager",
+   "id": "villager",
+   "name": "Villager",
    "category": "recurring",
-   "meshId": "mesh:guru.anatomy",
+   "meshId": "mesh:villager.anatomy",
    "source": "src/anatomy.js buildAnatomy()",
    "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:384ad7e5:8370",
-   "vertices": 8370,
+   "hash": "fnv1a:6750cf00:18210",
+   "vertices": 18210,
    "bounds": {
     "min": [
-     -0.2701,
+     -0.2968,
      0,
-     -0.1516
+     -0.1146
     ],
     "max": [
-     0.2709,
-     1.66,
-     0.1814
+     0.2976,
+     1.7,
+     0.1603
     ],
-    "height": 1.66,
-    "width": 0.541,
-    "depth": 0.333
+    "height": 1.7,
+    "width": 0.5944,
+    "depth": 0.2749
    },
-   "designHeightM": 1.66,
+   "designHeightM": 1.7,
    "heightDeltaM": 0,
-   "fitScale": 1.0248,
+   "fitScale": 1.0197,
    "proportions": {
-    "shoulderHipRatio": 1.239,
-    "heightToHeadRatio": 7.48,
-    "waistShoulderRatio": 0.852
+    "shoulderHipRatio": 1.357,
+    "heightToHeadRatio": 7.8,
+    "waistShoulderRatio": 0.724
    },
    "silhouette": [
-    0.188,
-    0.141,
-    0.14,
-    0.138,
-    0.141,
-    0.144,
-    0.146,
-    0.145,
-    0.143,
-    0.232,
-    0.271,
-    0.254,
-    0.216,
-    0.218,
-    0.223,
-    0.224,
-    0.224,
-    0.226,
-    0.227,
-    0.227,
-    0.145,
-    0.175,
-    0.181,
-    0.16
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:boy",
-   "id": "boy",
-   "name": "Boy",
-   "category": "recurring",
-   "meshId": "mesh:boy.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:3979e745:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.2208,
-     0,
-     -0.0921
-    ],
-    "max": [
-     0.2216,
-     1.44,
-     0.1673
-    ],
-    "height": 1.44,
-    "width": 0.4423,
-    "depth": 0.2593
-   },
-   "designHeightM": 1.44,
-   "heightDeltaM": 0,
-   "fitScale": 1.042,
-   "proportions": {
-    "shoulderHipRatio": 1.265,
-    "heightToHeadRatio": 7.2,
-    "waistShoulderRatio": 0.748
-   },
-   "silhouette": [
-    0.19,
-    0.095,
-    0.101,
-    0,
-    0.109,
-    0.115,
-    0.119,
-    0,
-    0.122,
-    0.193,
-    0.224,
-    0.218,
-    0.181,
-    0.183,
     0.186,
-    0.187,
-    0.187,
-    0.187,
-    0.188,
-    0.188,
-    0.082,
-    0.093,
-    0.108,
-    0.086
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:student",
-   "id": "student",
-   "name": "Student",
-   "category": "recurring",
-   "meshId": "mesh:student.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:b5180e02:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.2456,
-     0,
-     -0.0887
-    ],
-    "max": [
-     0.2463,
-     1.58,
-     0.1718
-    ],
-    "height": 1.58,
-    "width": 0.4919,
-    "depth": 0.2606
-   },
-   "designHeightM": 1.58,
-   "heightDeltaM": 0,
-   "fitScale": 1.0171,
-   "proportions": {
-    "shoulderHipRatio": 1.309,
-    "heightToHeadRatio": 7.38,
-    "waistShoulderRatio": 0.702
-   },
-   "silhouette": [
-    0.196,
-    0.098,
-    0.105,
-    0,
-    0.113,
-    0.12,
-    0.124,
-    0,
-    0.208,
-    0.212,
-    0.248,
-    0.211,
-    0.2,
-    0.202,
-    0.204,
-    0.205,
-    0.205,
-    0.205,
-    0.204,
-    0.204,
-    0.08,
-    0.104,
-    0.12,
-    0.093
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:karthik",
-   "id": "karthik",
-   "name": "Karthik",
-   "category": "supporting",
-   "meshId": "mesh:karthik.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:9dfe47c2:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.3267,
-     0,
-     -0.1264
-    ],
-    "max": [
-     0.3276,
-     1.82,
-     0.2133
-    ],
-    "height": 1.82,
-    "width": 0.6543,
-    "depth": 0.3398
-   },
-   "designHeightM": 1.82,
-   "heightDeltaM": 0,
-   "fitScale": 1.0271,
-   "proportions": {
-    "shoulderHipRatio": 1.59,
-    "heightToHeadRatio": 7.71,
-    "waistShoulderRatio": 0.643
-   },
-   "silhouette": [
-    0.24,
-    0.11,
-    0.12,
-    0,
-    0.131,
-    0.141,
-    0.145,
-    0.147,
-    0.286,
-    0.288,
-    0.329,
-    0.286,
-    0.27,
-    0.275,
-    0.279,
-    0.281,
-    0.281,
-    0.281,
-    0.204,
-    0.282,
-    0.077,
-    0.102,
-    0.118,
-    0.101
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:kalanemi",
-   "id": "kalanemi",
-   "name": "Kalanemi",
-   "category": "supporting",
-   "meshId": "mesh:kalanemi.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:4eabc3db:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.3403,
-     0,
-     -0.1151
-    ],
-    "max": [
-     0.3411,
-     1.97,
-     0.2212
-    ],
-    "height": 1.97,
-    "width": 0.6815,
-    "depth": 0.3363
-   },
-   "designHeightM": 1.97,
-   "heightDeltaM": 0,
-   "fitScale": 1.0347,
-   "proportions": {
-    "shoulderHipRatio": 1.75,
-    "heightToHeadRatio": 7.94,
-    "waistShoulderRatio": 0.563
-   },
-   "silhouette": [
-    0.244,
-    0.104,
-    0.113,
-    0,
-    0.124,
-    0.133,
-    0.139,
-    0,
-    0.295,
-    0.343,
-    0.332,
-    0.297,
-    0.277,
-    0.28,
-    0.284,
-    0.284,
-    0.283,
-    0.283,
-    0.282,
-    0.282,
-    0.063,
-    0.109,
-    0.13,
-    0.112
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:vishakha",
-   "id": "vishakha",
-   "name": "Vishakha",
-   "category": "supporting",
-   "meshId": "mesh:vishakha.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:2ae7c8eb:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.2963,
-     0,
-     -0.1181
-    ],
-    "max": [
-     0.2971,
-     1.74,
-     0.2002
-    ],
-    "height": 1.74,
-    "width": 0.5935,
-    "depth": 0.3183
-   },
-   "designHeightM": 1.74,
-   "heightDeltaM": 0,
-   "fitScale": 1.032,
-   "proportions": {
-    "shoulderHipRatio": 1.375,
-    "heightToHeadRatio": 8.06,
-    "waistShoulderRatio": 0.662
-   },
-   "silhouette": [
-    0.229,
-    0.113,
+    0.117,
     0.122,
-    0,
-    0.132,
-    0.141,
-    0.145,
-    0.147,
-    0.151,
-    0.259,
+    0.09,
+    0.128,
+    0.134,
+    0.138,
+    0.139,
+    0.142,
+    0.249,
     0.299,
     0.274,
-    0.246,
-    0.162,
-    0.253,
-    0.254,
-    0.254,
-    0,
-    0.255,
-    0.255,
-    0.172,
-    0.096,
-    0.111,
-    0.094
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:devadatta",
-   "id": "devadatta",
-   "name": "Devadatta",
-   "category": "supporting",
-   "meshId": "mesh:devadatta.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:e0348ea8:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.2705,
-     0,
-     -0.1113
-    ],
-    "max": [
-     0.2713,
-     1.76,
-     0.1507
-    ],
-    "height": 1.76,
-    "width": 0.5419,
-    "depth": 0.262
-   },
-   "designHeightM": 1.76,
-   "heightDeltaM": 0,
-   "fitScale": 1.0237,
-   "proportions": {
-    "shoulderHipRatio": 1.408,
-    "heightToHeadRatio": 7.93,
-    "waistShoulderRatio": 0.688
-   },
-   "silhouette": [
-    0.179,
-    0.11,
-    0.115,
-    0,
-    0.122,
-    0.128,
-    0.131,
-    0.131,
-    0.135,
-    0.232,
-    0.272,
-    0.248,
-    0.22,
-    0.204,
-    0.225,
-    0.227,
-    0.227,
-    0.12,
-    0.227,
-    0.227,
-    0.138,
-    0.131,
-    0.148,
-    0.124
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:dronavarma",
-   "id": "dronavarma",
-   "name": "Acharya Dronavarma",
-   "category": "supporting",
-   "meshId": "mesh:dronavarma.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:d2f81b46:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.3177,
-     0,
-     -0.1415
-    ],
-    "max": [
-     0.3185,
-     1.71,
-     0.1764
-    ],
-    "height": 1.71,
-    "width": 0.6362,
-    "depth": 0.3179
-   },
-   "designHeightM": 1.71,
-   "heightDeltaM": 0,
-   "fitScale": 1.0382,
-   "proportions": {
-    "shoulderHipRatio": 1.442,
-    "heightToHeadRatio": 7.5,
-    "waistShoulderRatio": 0.736
-   },
-   "silhouette": [
-    0.183,
-    0.137,
-    0.14,
-    0,
-    0.145,
-    0.151,
-    0.154,
-    0.154,
-    0.252,
-    0.276,
-    0.319,
-    0.294,
-    0.26,
-    0.251,
-    0.268,
-    0.269,
-    0.27,
-    0.27,
-    0.271,
-    0.272,
-    0.167,
-    0.17,
-    0.177,
-    0.152
-   ],
-   "approval": "unapproved",
-   "status": "built"
-  },
-  {
-   "identityId": "character:chinni",
-   "id": "chinni",
-   "name": "Chinni",
-   "category": "creature",
-   "meshId": "mesh:chinni.anatomy",
-   "source": "src/anatomy.js buildAnatomy()",
-   "builder": "arkies-anatomy-v1",
-   "hash": "fnv1a:eeee8a53:8370",
-   "vertices": 8370,
-   "bounds": {
-    "min": [
-     -0.0898,
-     0,
-     -0.0645
-    ],
-    "max": [
-     0.0898,
-     0.42,
-     0.0657
-    ],
-    "height": 0.42,
-    "width": 0.1796,
-    "depth": 0.1303
-   },
-   "designHeightM": 0.42,
-   "heightDeltaM": 0,
-   "fitScale": 0.9417,
-   "proportions": {
-    "shoulderHipRatio": 1.102,
-    "heightToHeadRatio": 4.88,
-    "waistShoulderRatio": 0.852
-   },
-   "silhouette": [
-    0.056,
-    0.043,
-    0.05,
-    0.067,
-    0.077,
-    0.08,
-    0,
-    0.084,
-    0.089,
-    0.08,
-    0.072,
-    0.075,
-    0.077,
-    0.081,
-    0.084,
-    0.048,
-    0.086,
-    0.09,
-    0.023,
-    0.034,
-    0.039,
-    0.051,
-    0.05,
-    0.036
+    0.23,
+    0.233,
+    0.238,
+    0.239,
+    0.239,
+    0.136,
+    0.239,
+    0.239,
+    0.159,
+    0.133,
+    0.147,
+    0.122
    ],
    "approval": "unapproved",
    "status": "built"
@@ -947,136 +390,6 @@
    "id": "narrator",
    "name": "Narrator",
    "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "villager",
-   "name": "Villager",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "messenger",
-   "name": "Messenger",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "child",
-   "name": "Child",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "echo",
-   "name": "Echo",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "guard",
-   "name": "Guard",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "delegate",
-   "name": "Delegate",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "announcer",
-   "name": "Announcer",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "scribe",
-   "name": "Scribe",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "sister",
-   "name": "Sister",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "king",
-   "name": "King",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "wind_master",
-   "name": "Wind Master",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "attendant",
-   "name": "Attendant",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "healer",
-   "name": "Healer",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "elder",
-   "name": "Elder",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "competitor",
-   "name": "Competitor",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "traveller",
-   "name": "Traveller",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "boatman",
-   "name": "Boatman",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "secret_voice",
-   "name": "Secret Voice",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "voice",
-   "name": "Voice",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "illusion_voice",
-   "name": "Illusion Voice",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "karthik_follower",
-   "name": "Karthik Follower",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "mother",
-   "name": "Mother",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "gatekeeper",
-   "name": "Gatekeeper",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "spy",
-   "name": "Spy",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "guard_voice",
-   "name": "Guard Voice",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
-  },
-  {
-   "id": "families",
-   "name": "Families",
-   "reason": "No physical description in CHARACTER_BIBLE.json or the scripts. Needs a named design pass before geometry is built; no other character may stand in."
   }
  ],
  "cast": {
@@ -1084,8 +397,8 @@
   "speakingIndividuals": 40,
   "background": 1,
   "voiceOnly": 5,
-  "withAnatomy": 14,
-  "withoutAnatomy": 27,
+  "withAnatomy": 15,
+  "withoutAnatomy": 26,
   "approved": 1,
   "order": [
    "krishna",
