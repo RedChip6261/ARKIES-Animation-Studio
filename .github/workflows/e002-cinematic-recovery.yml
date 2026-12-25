@@ -1,0 +1,198 @@
+name: Episode 2 cinematic recovery groups 5 and 6
+
+on:
+  push:
+    branches: ["codezero/e002-cinematic-polish"]
+    paths: [".github/workflows/e002-cinematic-recovery.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: e002-cinematic-recovery-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  E002_WIDTH: "720"
+  E002_HEIGHT: "1280"
+  E002_SAMPLES: "8"
+  E002_DENOISE: "1"
+  E002_GROUP_COUNT: "10"
+
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        group: [5, 6]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install offline renderer and encoder dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil fonts-noto-core libglib2.0-0 libx11-6 libxi6 libxrender1 libgl1 libxxf86vm1 libsm6
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender-4.3.2
+          key: blender-linux-x64-4.3.2-release
+      - name: Blender 4.3.2
+        shell: bash
+        run: |
+          if [ ! -x "$HOME/blender-4.3.2/blender" ]; then
+            curl --fail --location --retry 8 --retry-all-errors --retry-delay 8 --connect-timeout 45 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+            mkdir -p "$HOME/blender-4.3.2"
+            tar -xf /tmp/blender.tar.xz --strip-components=1 -C "$HOME/blender-4.3.2"
+          fi
+          "$HOME/blender-4.3.2/blender" --version
+          echo "$HOME/blender-4.3.2" >> "$GITHUB_PATH"
+      - name: Direction and narration lock
+        run: |
+          node tools/e002/build_direction.mjs
+          node tools/e002/test_staging.mjs
+          E002_PLAN_ONLY=1 bash tools/e002/render_episode.sh "$RUNNER_TEMP/runs"
+      - name: Render balanced native frame group
+        env:
+          E002_GROUP: ${{ matrix.group }}
+          E002_WORKERS: "1"
+          E002_BLENDER_THREADS: "4"
+        run: bash tools/e002/render_episode.sh "$RUNNER_TEMP/runs"
+      - name: Preserve completed shots, receipts, diagnostic stills and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e002-cinematic-group-${{ matrix.group }}
+          path: |
+            ${{ runner.temp }}/runs/shot_*/shot.mp4
+            ${{ runner.temp }}/runs/shot_*/receipt.json
+            ${{ runner.temp }}/runs/shot_*/first.png
+            ${{ runner.temp }}/runs/shot_*/mid.png
+            ${{ runner.temp }}/runs/shot_*/last.png
+            ${{ runner.temp }}/runs/shot_*/*.log
+            ${{ runner.temp }}/runs/groups.tsv
+            ${{ runner.temp }}/runs/render-key.txt
+          if-no-files-found: warn
+          retention-days: 14
+
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install encoder and image QA
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil fonts-noto-core
+      - name: Wait for the eight already-running original groups
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORIGINAL_RUN: "51727209234"
+        shell: bash
+        run: |
+          # The original run is expected to finish with failure solely because
+          # groups 5 and 6 had transient download errors. Never assert success
+          # based on run conclusion alone; require all eight original groups.
+          for attempt in $(seq 1 210); do
+            status="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ORIGINAL_RUN" --jq '.status')"
+            if [ "$status" = completed ]; then break; fi
+            sleep 60
+          done
+          test "$status" = completed
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ORIGINAL_RUN/jobs?per_page=100" > "$RUNNER_TEMP/original_jobs.json"
+          python3 - "$RUNNER_TEMP/original_jobs.json" <<'PY2'
+          import json,sys
+          jobs=json.load(open(sys.argv[1]))['jobs']
+          ok={j['name'] for j in jobs if j['conclusion']=='success'}
+          expected={f'render ({i})' for i in range(10) if i not in (5,6)}
+          assert expected<=ok, f'Original groups missing: {expected-ok}'
+          PY2
+      - name: Download original eight groups
+        uses: actions/download-artifact@v4
+        with:
+          pattern: e002-cinematic-group-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/runs
+          run-id: 51727209234
+          github-token: ${{ github.token }}
+      - name: Download recovery groups
+        uses: actions/download-artifact@v4
+        with:
+          pattern: e002-cinematic-group-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/runs
+      - name: Assemble and verify measured Telugu narration and native picture
+        env:
+          E002_ASSEMBLE_ONLY: "1"
+        run: bash tools/e002/render_episode.sh "$RUNNER_TEMP/runs"
+      - name: Generate all-cut contact sheets from the actual captioned final MP4
+        shell: bash
+        run: |
+          python3 - "$RUNNER_TEMP/runs" <<'PY'
+          import hashlib,json,os,pathlib,subprocess,sys
+          from PIL import Image,ImageDraw
+          d=pathlib.Path(sys.argv[1]);p=d/'ARKIES_E002_staging_review.mp4'
+          j=json.loads((d/'probe.json').read_text())
+          v=next(s for s in j['streams'] if s['codec_type']=='video')
+          a=next(s for s in j['streams'] if s['codec_type']=='audio')
+          assert (v['width'],v['height'],v['avg_frame_rate'],int(v['nb_frames']))==(720,1280,'24/1',3600)
+          assert abs(float(j['format']['duration'])-150)<.05 and a['sample_rate']=='48000' and a['channels']==1
+          plan=[tuple(map(int,x.split())) for x in (d/'requests.tsv').read_text().splitlines()]
+          samples=[]; cursor=0
+          for i,offset,span,count in plan:
+              assert count>2
+              samples.extend((cursor,cursor+(count-1)//2,cursor+count-1))
+              cursor+=count
+          assert cursor==3600 and len(samples)==105
+          # Stream one native decode through a QA-only thumbnail scaler.
+          # Avoid FFmpeg select-expression depth limits and preserve exact
+          # zero-based frame indices rather than relying on seek timestamps.
+          tmp=d/'qa_frames';tmp.mkdir(exist_ok=True)
+          selected={index:i+1 for i,index in enumerate(samples)}
+          proc=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-xerror','-i',str(p),'-map','0:v:0','-vf','scale=180:320','-pix_fmt','rgb24','-f','rawvideo','-'],stdout=subprocess.PIPE)
+          framebytes=180*320*3;index=0
+          while True:
+              raw=proc.stdout.read(framebytes)
+              if not raw:break
+              assert len(raw)==framebytes,'Incomplete decoded frame'
+              if index in selected:
+                  Image.frombytes('RGB',(180,320),raw).save(tmp/f'sample_{selected[index]:03d}.png')
+              index+=1
+          assert proc.wait()==0 and index==3600
+          imgs=sorted(tmp.glob('sample_*.png'));assert len(imgs)==105
+          for page in range(5):
+              img=Image.new('RGB',(7*192,3*347),'#202020');draw=ImageDraw.Draw(img)
+              for k,i in enumerate(range(page*7+1,page*7+8)):
+                  for row,kind in enumerate(('first','middle','last')):
+                      im=Image.open(imgs[(i-1)*3+row]).convert('RGB')
+                      x=k*192+6;y=row*347
+                      img.paste(im,(x,y));draw.text((x,y+322),f'{i:02d} {kind}',fill='white')
+              img.save(d/f'contact_{page+1}.jpg',quality=90)
+          sha=hashlib.sha256()
+          with p.open('rb') as f:
+              for chunk in iter(lambda:f.read(1024*1024),b''):sha.update(chunk)
+          report={'technical_pass':True,'artistic_approval':False,'native_width':720,'native_height':1280,'fps':24,'frames':3600,'duration_seconds':150,'audio_track':'user-supplied E002 locked FLAC, encoded AAC','contact_samples':105,'source_commit':'b61fa9addd7e9fe10c25c00dede99697cdb55167','recovery_workflow_commit':os.environ['GITHUB_SHA'],'render_key':(d/'render-key.txt').read_text().strip(),'sha256':sha.hexdigest()}
+          (d/'QA.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('Native 720x1280, all shots and decoded frame cadence verified; inspect the 105-sample sheets and motion before approval.')
+          PY
+      - name: Save clearly labeled cinematic candidate as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ARKIES-E002-native720-cinematic-review
+          path: |
+            ${{ runner.temp }}/runs/ARKIES_E002_staging_review.mp4
+            ${{ runner.temp }}/runs/contact_*.jpg
+            ${{ runner.temp }}/runs/probe.json
+            ${{ runner.temp }}/runs/QA.json
+            ${{ runner.temp }}/runs/requests.tsv
+            ${{ runner.temp }}/runs/groups.tsv
+          if-no-files-found: error
+          retention-days: 14
