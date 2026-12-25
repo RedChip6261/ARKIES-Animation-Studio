@@ -12,13 +12,14 @@ E002_PLAN_ONLY=1 bash tools/e002/render_episode.sh "$OUT/lock" >"$OUT/source-loc
 # Global frame clock: actual 24 fps frames 787..897 (32.7917..37.4167s).
 # These cross the full cut9 and actual cut8→9→10 boundary.
 read -r offset span count start < <(python - "$cut" "$mode" <<'PY'
-import json,sys
+import json,sys,os
 i=int(sys.argv[1]);mode=sys.argv[2];c=json.load(open('projects/E002_staging_review.json'))['edits']['E002']['cuts'][i-1]
 a,b=(c['start']+1)//2,(c['end']+1)//2
 if mode=='motion': start,end=max(a,787),min(b,898)
 else:
  samples={1:0.7,2:4.2,5:18.4,13:51.0,19:79.5,20:83.8,24:100.9,32:135.1,33:138.5,34:142.25,35:148.65}
- start=max(a,min(b-1,round(samples[i]*24)));end=start+1
+ t=float(os.environ['E002_PROOF_TIME']) if 'E002_PROOF_TIME' in os.environ else samples[i]
+ start=max(a,min(b-1,round(t*24)));end=start+1
 assert end>start
 off=2*start-c['start'];span=min(2*(end-start),c['end']-2*start);assert (span+1)//2==end-start;print(off,span,end-start,start)
 PY
