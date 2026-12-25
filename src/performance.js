@@ -314,8 +314,8 @@ function editPose(k,o){
     for(const a of k.arms)for(const p of [a.S,a.E,a.W])p.y-=drop;
     for(const l of k.legs)l.p.y-=drop;
   }
-  if(o.lean){
-    const old=k.upper.clone().invert();k.upper.multiply(rot(limit(o.lean,-35,35)));
+  if(o.lean||(o.e2Hands&&(o.torsoTwist||o.torsoRoll))){
+    const old=k.upper.clone().invert();k.upper.multiply(rot(limit(o.lean||0,-35,35),o.e2Hands?limit(o.torsoTwist||0,-18,18):0,o.e2Hands?limit(o.torsoRoll||0,-14,14):0));
     const q=k.upper.clone().multiply(old);
     for(const a of k.arms){
       for(const p of [a.S,a.E,a.W])p.sub(k.root).applyQuaternion(q).add(k.root);

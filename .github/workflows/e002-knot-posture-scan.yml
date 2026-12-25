@@ -1,0 +1,26 @@
+name: E002 bounded knot posture source ranking (no rendering)
+on:
+  push:
+    branches: ["codezero/e002-knot-posture-scan"]
+    paths: [".github/workflows/e002-knot-posture-scan.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rank:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          mkdir -p "$RUNNER_TEMP/knot-ranking"
+          node tools/e002/knot_posture_search.mjs >"$RUNNER_TEMP/knot-ranking/knot-posture-ranking.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: knot-posture-source-rank
+          path: ${{ runner.temp }}/knot-ranking/
+          retention-days: 14
