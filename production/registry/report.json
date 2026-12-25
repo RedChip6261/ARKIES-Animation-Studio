@@ -1,1 +1,155 @@
-PLACEHOLDER
+{
+  "format": "arkies-registry-report/1",
+  "digest": "9d64b5ac5b98d52b51700470998bdc933e4507e74de6d5bbb504f6b17170613a",
+  "canon": {
+    "episodes": 108,
+    "scenes": 324,
+    "shots": 972,
+    "cues": 1496,
+    "cuts": 63,
+    "characters": 41,
+    "charactersWithModel": 7,
+    "modelledLocations": 12
+  },
+  "counts": {
+    "character": {
+      "total": 41,
+      "byStatus": {
+        "approved": 1,
+        "implemented": 6,
+        "planned": 7,
+        "missing": 27
+      }
+    },
+    "rig": {
+      "total": 1,
+      "byStatus": {
+        "implemented": 1
+      }
+    },
+    "costume": {
+      "total": 7,
+      "byStatus": {
+        "implemented": 7
+      }
+    },
+    "expression": {
+      "total": 12,
+      "byStatus": {
+        "implemented": 12
+      }
+    },
+    "handPose": {
+      "total": 9,
+      "byStatus": {
+        "implemented": 9
+      }
+    },
+    "motion": {
+      "total": 35,
+      "byStatus": {
+        "implemented": 35
+      }
+    },
+    "location": {
+      "total": 20,
+      "byStatus": {
+        "implemented": 12,
+        "planned": 8
+      }
+    },
+    "subzone": {
+      "total": 0,
+      "byStatus": {}
+    },
+    "prop": {
+      "total": 13,
+      "byStatus": {
+        "implemented": 6,
+        "planned": 7
+      }
+    },
+    "creature": {
+      "total": 0,
+      "byStatus": {}
+    },
+    "effect": {
+      "total": 19,
+      "byStatus": {
+        "implemented": 19
+      }
+    },
+    "voice": {
+      "total": 40,
+      "byStatus": {
+        "missing": 40
+      }
+    },
+    "audio": {
+      "total": 1498,
+      "byStatus": {
+        "implemented": 2,
+        "missing": 1496
+      }
+    },
+    "scene": {
+      "total": 324,
+      "byStatus": {
+        "implemented": 3,
+        "planned": 321
+      }
+    },
+    "shot": {
+      "total": 972,
+      "byStatus": {
+        "implemented": 9,
+        "planned": 963
+      }
+    },
+    "cut": {
+      "total": 63,
+      "byStatus": {
+        "implemented": 63
+      }
+    },
+    "episode": {
+      "total": 108,
+      "byStatus": {
+        "implemented": 1,
+        "planned": 107
+      }
+    },
+    "renderProfile": {
+      "total": 5,
+      "byStatus": {
+        "implemented": 5
+      }
+    }
+  },
+  "errors": [],
+  "honestlyIncomplete": {
+    "scenesWithoutSet": 138,
+    "charactersWithoutModel": 34,
+    "cuesMissingAudio": 1496,
+    "locationsMetersPending": [
+      "location:terrace"
+    ]
+  },
+  "owners": {
+    "canon": "CanonAgent",
+    "art": "ArtDirectorAgent",
+    "character": "CharacterDesignAgent",
+    "anatomy": "AnatomyRigAgent",
+    "world": "WorldbuildingScaleAgent",
+    "environment": "EnvironmentPropAgent",
+    "continuity": "SceneContinuityAgent",
+    "performance": "PerformanceAgent",
+    "direction": "CinematicDirectorAgent",
+    "vfx": "VFXAgent",
+    "light": "LightingCompositingAgent",
+    "audio": "TeluguVoiceAudioAgent",
+    "render": "RenderPerformanceAgent",
+    "qa": "QARegressionAgent",
+    "integration": "BuildIntegrationAgent"
+  }
+}
