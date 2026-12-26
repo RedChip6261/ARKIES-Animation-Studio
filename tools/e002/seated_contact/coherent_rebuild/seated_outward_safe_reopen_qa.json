@@ -1,0 +1,35 @@
+{
+  "final": {
+    "skin": 0,
+    "self": 60,
+    "layer": 0,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0
+  },
+  "prethick": {
+    "skin": 0,
+    "self": 0,
+    "layer": 0,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0
+  },
+  "physical_thickness_mm": [
+    0.35,
+    0.7
+  ],
+  "blouse_skin": 0,
+  "blouse_self": 0,
+  "seat_skin": 0,
+  "skin_floor": 0,
+  "head_gap_mm": 0.0,
+  "lap_palm_gap_mm": {
+    "l": 1.9386468920856714,
+    "r": 2.923771273344755
+  },
+  "hero_present": false,
+  "body_basis_sha256": "c4b42408e1ef6cd0a510c5db9f57377362cedbf7c1214eaacf447afbe2bc6a34",
+  "skin_basis_sha256": "b1ae6d97dd1113bdef9f98d0ada311d10a475184f144c55e8c17b7e26a527387",
+  "actual_skin_self": 12
+}
