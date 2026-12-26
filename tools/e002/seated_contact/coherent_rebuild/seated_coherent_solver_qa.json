@@ -1,0 +1,119 @@
+{
+  "blouse_before": {
+    "skin": 128,
+    "self": 1230,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0
+  },
+  "blouse_trials": [
+    {
+      "pre": {
+        "skin": 0,
+        "self": 0,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "final": {
+        "skin": 0,
+        "self": 21,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "params": [
+        0.0045,
+        0.52,
+        0.02
+      ]
+    },
+    {
+      "pre": {
+        "skin": 22,
+        "self": 2,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "final": {
+        "skin": 66,
+        "self": 93,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "params": [
+        0.006,
+        0.48,
+        0.02
+      ]
+    },
+    {
+      "pre": {
+        "skin": 24,
+        "self": 15,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "final": {
+        "skin": 68,
+        "self": 169,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "params": [
+        0.007,
+        0.38,
+        0.05
+      ]
+    },
+    {
+      "pre": {
+        "skin": 0,
+        "self": 0,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "final": {
+        "skin": 0,
+        "self": 60,
+        "seat": 0,
+        "legs": 0,
+        "floor": 0
+      },
+      "params": [
+        0.0055,
+        0.3,
+        0.1
+      ]
+    }
+  ],
+  "blouse_final": {
+    "skin": 0,
+    "self": 1,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "factor": 0.38
+  },
+  "saree_prethick": {
+    "skin": 56,
+    "self": 60,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "layer": 0
+  },
+  "saree_final": {
+    "skin": 114,
+    "self": 1222,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "layer": 0
+  }
+}
