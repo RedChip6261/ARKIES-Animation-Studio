@@ -1,0 +1,7 @@
+# Final bounded seated support experiment — failed gate
+
+This isolated diagnostic starts from the existing Seat_Support_Probe.blend with unchanged native pose, actual timber footprint and support height. The geometry-node modifier activates only during the seated transition (frames 132–138) and moves cloth trapped in the slab towards the actual top or nearest free edge. It does not hide the support or alter the approved neutral design. Blender 4.3.2 CPU, actual 270×480 side and three-quarter rendered stills at frame 156.
+
+Neutral frame 1 metrics remained identical. At six selected frames skin/cloth and skin/support pairs remained zero; cloth/support pairs for f144 increased 217 to 249, f150 decreased 309 to 136, f156 decreased 523 to 290. Skin and cloth remained above floor. Actual side view shows bulky lap and pallu resting over the seat; 3/4 still has voluminous skirt and obvious waist overlap. No all-frame check, seated action preview or approval is claimed. Pair counts are geometric triangle pairs, not unique visual holes.
+
+The blocker is resolving contact with a finite support while maintaining believable drape, body clearance and cloth continuity. A local closest-edge projection is insufficient and can trap triangles spanning an edge. Future work should use a real cloth collision solver with body and support as simultaneous constraints, with topology and weight preservation. This branch is not merged into the approved standing branch or main. No further repair iterations or full episode render were performed.
