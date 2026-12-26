@@ -21,3 +21,13 @@ All 96 actual frames. Scoped BVH overlap pairs zero across full actor skin vs an
 - Contact action is a grasp/tug/settle and release of a free black-thread tail while supported on Krishna's wrist, not a new full knot-tying simulation. Four seconds are in scope. Outer research frames 1–24,121–144 are preserved outside scene range, not accepted or fully audited.
 
 Evidence: `final_contact_summary.json`, `organic_contact_final_96_frames.json.gz`, `organic_contact_release_qa.json`, `contact_preservation.json`, `index_release_timeline.json`. The still and motion output are approval candidates, not a claim of production-perfect animation. No audio replacement, no paid tools, no full episode render. The final rendered diagnostic is to be reviewed separately before progressing.
+
+## Final encoded visual evidence
+
+`E002_Organic_Arm_Contact_Review_Only.mp4`: native 180×320, 24/1 fps, 4.000 seconds, H.264 silent, 96/96 decoded frames, exactly 96 distinct frame hashes. SHA256 `cb35a5c3407226f6447b893add96e22441426958be948dfdeafcce0fa8143be5`.
+
+`E002_Organic_Arm_Contact_Decoded_Sheet.png` SHA256 `79ff8bf47c8e364f3331934cbfcee249ca8b4502f763fe3543fb49771d738318`; `E002_Organic_Arm_Contact_Macro_Decoded.png` SHA256 `aba7be72ecf7820731be0473b3f9dc1b24b931176ac9f3348cca8c7015b9c6ea`. Both generated from the decoded MP4, not from a concept image. Inspected actual chronological frames showing approach, preparation, support, reach, thumb/index pinch, hold, tension, index release and withdrawal. At this low resolution the close-up shading is noisy and the layered hands overlap in screen projection; small surface details are not production-quality evidence. The corrected action is a review candidate, not a full-episode approval or claim of perfect human acting; playback timing is verified by decoded frame positions, not a claim of human real-time playback.
+
+Native source pose timeline: max wrist transit speed 0.115 m/s left and 0.066 m/s right; max elbow transit speed 0.117 m/s left and 0.072 m/s right. Maximum wrist bend-rate 62.23 deg/s left and 17.28 deg/s right. These are scoped motion continuity measurements, not physiological validation.
+
+Reproduce the actual render from the final .blend in this directory with `blender -b E002_Organic_Arm_Contact_Final_Review.blend -t 2 -P render_organic_contact.py -- --motion` (create `final_frames/` first). Encode using `ffmpeg -framerate 24 -start_number 25 -i final_frames/%04d.png -frames:v 96 -c:v libx264 -pix_fmt yuv420p -crf 18 -movflags +faststart E002_Organic_Arm_Contact_Review_Only.mp4`. Decode and run `make_decoded_review.py` with the generated `final_ffprobe.json`, `final_decode_framemd5.txt`, and decoded PNG directory. Stop at user visual approval; do not start E002 full render.
