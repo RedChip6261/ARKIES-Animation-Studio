@@ -514,7 +514,8 @@ def refine_clothing(body,objects):
             bump=nt.nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.17;bump.inputs['Distance'].default_value=.0010
             nt.links.new(noise.outputs['Fac'],bump.inputs['Height']);nt.links.new(bump.outputs['Normal'],b.inputs['Normal'])
     global LAST_CLOTHING_RESULT
-    LAST_CLOTHING_RESULT={'body_proxy':proxy,'blouse':top,'pallu':drape,'skirt':skirt}
+    from true_saree import rebuild
+    LAST_CLOTHING_RESULT=rebuild(body,objects,rig,{'body_proxy':proxy,'blouse':top,'pallu':drape,'skirt':skirt})
     return LAST_CLOTHING_RESULT
 
 def diagnostics(result,depsgraph):
