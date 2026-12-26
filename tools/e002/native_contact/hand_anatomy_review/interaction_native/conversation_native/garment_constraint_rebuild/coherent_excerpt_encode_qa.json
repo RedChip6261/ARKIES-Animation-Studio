@@ -1,0 +1,29 @@
+{
+  "purpose": "native24 local garment and body review only; whole scene/episode not approved",
+  "original_pcm_sha256": "f505697cfc6afa2cd9f5c8fd004f8038391a8a409bb4881da9b3b28ec644f708",
+  "exact_excerpt_pcm_sha256": "4bc3aa79850f5109ce013b29b61ca4de8c101534b080f62444653902d76a5f3c",
+  "native_source_frames": [
+    88,
+    216
+  ],
+  "encoded_sha256": "7bcb3d8e24889a163dc0c46cc78c347857517d799f3e4c4298ddb579e20285af",
+  "duration_s": 5.375,
+  "video_frames": 129,
+  "video_fps": "24/1",
+  "dimensions": [
+    180,
+    320
+  ],
+  "audio_rate": "48000",
+  "audio_channels": 1,
+  "audio_source_samples": 258000,
+  "encoded_decoded_audio_samples": 258048,
+  "audio_xcorr_offset_samples": 0,
+  "audio_aligned_correlation": 0.9966477680752754,
+  "max_head_joint_gap_mm": 0.0,
+  "geometry_frames_passed": 129,
+  "global_layer_range": [
+    598,
+    661
+  ]
+}
