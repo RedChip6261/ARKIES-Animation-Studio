@@ -1,0 +1,159 @@
+{
+  "pre_before": {
+    "skin": 72,
+    "self": 1,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "layer": 0
+  },
+  "pre_final": {
+    "skin": 72,
+    "self": 1,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "layer": 0
+  },
+  "mid_trials": [
+    {
+      "skin": 72,
+      "self": 11,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "steps": 3
+    },
+    {
+      "skin": 72,
+      "self": 15,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "steps": 6
+    },
+    {
+      "skin": 72,
+      "self": 20,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "steps": 12
+    }
+  ],
+  "shell_trials": [
+    {
+      "skin": 148,
+      "self": 971,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 4,
+      "thickness_mm": 0.7
+    },
+    {
+      "skin": 148,
+      "self": 962,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 10,
+      "thickness_mm": 0.7
+    },
+    {
+      "skin": 148,
+      "self": 987,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 18,
+      "thickness_mm": 0.7
+    },
+    {
+      "skin": 150,
+      "self": 1457,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 12,
+      "thickness_mm": 0.5
+    },
+    {
+      "skin": 150,
+      "self": 1463,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 24,
+      "thickness_mm": 0.5
+    },
+    {
+      "skin": 148,
+      "self": 2854,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "normal_iterations": 18,
+      "thickness_mm": 0.35
+    }
+  ],
+  "adaptive_trials": [
+    {
+      "skin": 148,
+      "self": 1201,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "factor": 0.72
+    },
+    {
+      "skin": 148,
+      "self": 1473,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "factor": 0.5
+    },
+    {
+      "skin": 148,
+      "self": 1646,
+      "seat": 0,
+      "legs": 0,
+      "floor": 0,
+      "layer": 0,
+      "factor": 0.35
+    }
+  ],
+  "final": {
+    "skin": 148,
+    "self": 962,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0,
+    "layer": 0
+  },
+  "blouse": {
+    "skin": 0,
+    "self": 0,
+    "seat": 0,
+    "legs": 0,
+    "floor": 0
+  },
+  "thickness_mm_range": [
+    0.7,
+    0.85
+  ],
+  "head_gap_mm": 0.0,
+  "hero_present": false
+}
