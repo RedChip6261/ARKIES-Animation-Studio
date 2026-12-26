@@ -1,0 +1,164 @@
+{
+  "preservation": {
+    "topology_same": true,
+    "non_arm_geometry_unchanged_mm": 0.0,
+    "non_hand_material_color_delta": 0.0,
+    "same_facial_key_relative_shape_max_mm": 0.0,
+    "body_proxy_basis_delta_mm": 0.0,
+    "unrelated_mesh_changes": [],
+    "rig_rest_same": true,
+    "all_animation_actions_same": true,
+    "actual_geometry_changed_vertices": 3058,
+    "actual_color_changed_vertices": 1456
+  },
+  "static_pose_checks": {
+    "neutral": {
+      "l": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": null,
+        "wrist_flexion_deg": 6.000021511306367,
+        "hand_edge_ratio_lowhigh": [
+          1.0,
+          1.0
+        ],
+        "compressed_edges_lt_0p55": 0
+      },
+      "r": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": null,
+        "wrist_flexion_deg": 6.000021511306367,
+        "hand_edge_ratio_lowhigh": [
+          1.0,
+          1.0
+        ],
+        "compressed_edges_lt_0p55": 0
+      },
+      "bangles": {
+        "r aged brass bangle.001": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 1.6297813272103667,
+          "other_actor_cross": null
+        },
+        "r aged brass bangle": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 1.7589229391887784,
+          "other_actor_cross": null
+        },
+        "l aged brass bangle.001": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 1.6186943976208568,
+          "other_actor_cross": null
+        },
+        "l aged brass bangle": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 2.327662892639637,
+          "other_actor_cross": null
+        }
+      },
+      "ring_ring_pairs": 0,
+      "skin_saree_pairs": 0,
+      "skin_blouse_pairs": 0
+    },
+    "flexed": {
+      "l": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": null,
+        "wrist_flexion_deg": 29.999980344258546,
+        "hand_edge_ratio_lowhigh": [
+          0.8588550833751496,
+          1.0689808671947794
+        ],
+        "compressed_edges_lt_0p55": 6
+      },
+      "r": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": null,
+        "wrist_flexion_deg": 29.999980344258546,
+        "hand_edge_ratio_lowhigh": [
+          0.8588515052459369,
+          1.0689761501084178
+        ],
+        "compressed_edges_lt_0p55": 6
+      },
+      "bangles": {
+        "r aged brass bangle.001": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 2.207092009484768,
+          "other_actor_cross": null
+        },
+        "r aged brass bangle": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 1.862716511823237,
+          "other_actor_cross": null
+        },
+        "l aged brass bangle.001": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 2.194603905081749,
+          "other_actor_cross": null
+        },
+        "l aged brass bangle": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 1.5188013203442097,
+          "other_actor_cross": null
+        }
+      },
+      "ring_ring_pairs": 0,
+      "skin_saree_pairs": 0,
+      "skin_blouse_pairs": 0
+    },
+    "old_action_frame82": {
+      "l": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": 24,
+        "wrist_flexion_deg": 54.23847414246331,
+        "hand_edge_ratio_lowhigh": [
+          0.870187056965124,
+          1.110678988621852
+        ],
+        "compressed_edges_lt_0p55": 5
+      },
+      "r": {
+        "arm_self_pairs": 0,
+        "hand_self_pairs": 0,
+        "arm_actor_pairs": 0,
+        "wrist_flexion_deg": 40.80552061123172,
+        "hand_edge_ratio_lowhigh": [
+          0.8700069972129351,
+          1.1113552125849624
+        ],
+        "compressed_edges_lt_0p55": 1
+      },
+      "bangles": {
+        "r aged brass bangle.001": {
+          "skin_cross": 18,
+          "nearest_skin_mm": 0.09684205724624917,
+          "other_actor_cross": 0
+        },
+        "r aged brass bangle": {
+          "skin_cross": 34,
+          "nearest_skin_mm": 0.0467276549898088,
+          "other_actor_cross": 0
+        },
+        "l aged brass bangle.001": {
+          "skin_cross": 0,
+          "nearest_skin_mm": 0.6647887639701366,
+          "other_actor_cross": 0
+        },
+        "l aged brass bangle": {
+          "skin_cross": 28,
+          "nearest_skin_mm": 0.016839261661516502,
+          "other_actor_cross": 0
+        }
+      },
+      "ring_ring_pairs": 0,
+      "skin_saree_pairs": 0,
+      "skin_blouse_pairs": 0
+    }
+  },
+  "note": "Changed arm source is a static review candidate. Old action frame is inspected but not approved. Character-to-character contact and garment motion must be reauthored and verified after visual approval."
+}
