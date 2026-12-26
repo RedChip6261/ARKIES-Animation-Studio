@@ -1,8 +1,8 @@
-"""Independent 3D wrapped/pleated cotton saree for Lakshmi. Metres, Y-front.
-No copied skin topology for the visible saree, no shrinkwrap onto body.
-The cloth is a freestanding wrapped lower panel and one chest/shoulder/back
-sheet with physical borders, gathers and thickness; only collision clearance
-may displace the authored garment. Preserve the actual performer/rig.
+"""Continuous woven cotton saree for Lakshmi. Rest metres, Y-front.
+One connected open cloth ribbon wraps the waist, rises into a diagonal
+drape over the shoulder and hangs freely behind; no separate lower/upper
+garment meshes. Body-aware post-skin clearance only corrects narrow contact.
+The frozen preview is artist review, not dynamic cloth certification.
 """
 import math,bpy
 from mathutils import Vector
@@ -43,62 +43,89 @@ def finish(o,proxy,thickness,margin):
  # folds elsewhere stay as authored. Real thickness follows collision pass.
  _clearance_nodes(o,proxy,margin)
  s=o.modifiers.new('Real fabric thickness and open hem','SOLIDIFY');s.thickness=thickness;s.offset=0.;s.use_even_offset=True
-def lower(body,objects,rig,proxy,materials):
- from master_clothing import _mesh,_seat_shape
- # Tucked waist gives way to broad comfortable hip and free gathered drape.
- rows=[(.096,.260,-.110,.180),(.20,.253,-.105,.177),(.38,.237,-.108,.177),(.52,.222,-.108,.181),(.65,.206,-.104,.188),(.76,.190,-.103,.190),(.84,.195,-.115,.209),(.91,.173,-.115,.182),(.962,.159,-.105,.165)]
- nr=35;nc=145;vs=[];ws=[];fs=[];mi=[];base=-2.26;span=math.tau+.48
- for j in range(nr):
-  v=j/(nr-1);z=mix(.096,.962,v);rx,yf,yb=profile(rows,z);cy=(yf+yb)/2;ry=(yb-yf)/2
-  for i in range(nc):
-   t=i/(nc-1);theta=base+span*t
-   a=math.atan2(math.sin(theta+math.pi/2),math.cos(theta+math.pi/2));front=1-smooth(.44,.92,abs(a))
-   amp=(.011+.016*(1-v)**.57)*front;phase=4.5*math.tau*(a+.07*(1-v)**1.6+.02*math.sin(5*v))/(1.28+.32*(1-v))+.45*math.sin(math.pi*v)
-   ridge=amp*(.50*math.cos(phase)+.19*math.cos(2*phase+.45))
-   ridge+=(.006+.011*(1-v))*(1-front)*(.64*math.cos(5*theta+.32*v)+.28*math.cos(8*theta-.46*v))
-   overlap=.010*smooth(.89,1,t)-.004*(1-smooth(0,.07,t))
-   hem=.008*(1-smooth(0,.14,v))*(.65*math.cos(4*theta+.4)+.35*math.cos(7*theta-.2));tuck=.004*smooth(.90,1,v)*math.sin(theta+.8)
-   x=(rx+ridge+overlap)*math.cos(theta);y=cy+(ry+ridge+overlap)*math.sin(theta)
-   vs.append((x,y,z+hem+tuck));ws.append(lower_weights(x,z))
- for j in range(nr-1):
-  v=(j+.5)/(nr-1)
-  for i in range(nc-1):
-   k=j*nc+i;fs.append((k,k+1,k+1+nc,k+nc));edge=(i+.5)/(nc-1)
-   mi.append(2 if v<.025 else 1 if v<.075 else 2 if v<.09 else 1 if edge>.993 else 2 if edge>.985 else 0)
- o=_mesh(body,objects,'Lakshmi true wrapped lower saree with front tuck',vs,fs,materials,ws,rig,mi)
- o['garment_construction']='Independent open wrap with .48 rad overlap, grouped front gathered pleats, finished hem and edge.'
- _seat_shape(o,rig);finish(o,proxy,.0024,.011);return o
 def cat(values,t):
  n=len(values);k=min(n-2,int(t*(n-1)));f=t*(n-1)-k
  a=values[max(0,k-1)];b=values[k];c=values[k+1];d=values[min(n-1,k+2)]
  return .5*(2*b+(-a+c)*f+(2*a-5*b+4*c-d)*f*f+(-a+3*b-3*c+d)*f*f*f)
-def pallu(body,objects,rig,proxy,materials,top):
- from master_clothing import _mesh
- # Single broad fabric passes from right waist across bust, gathers over left
- # shoulder, hangs independently to mid-thigh behind. No body-ray copying.
- a=[(-.150,-.046,.899),(-.166,-.102,1.017),(-.129,-.111,1.132),(-.065,-.108,1.222),(.026,-.066,1.279),(.066,-.031,1.305),(.065,.029,1.305),(.061,.091,1.275),(.012,.152,1.177),(-.017,.172,.994),(-.043,.184,.775),(-.04,.188,.607)]
- b=[(-.090,-.095,.884),(-.051,-.111,.931),(.061,-.119,1.012),(.139,-.123,1.111),(.154,-.074,1.208),(.151,-.028,1.257),(.151,.035,1.262),(.161,.095,1.214),(.189,.151,1.111),(.186,.181,.947),(.174,.205,.731),(.167,.191,.577)]
- a=list(map(Vector,a));b=list(map(Vector,b));nu=25;nt=65;vs=[];ws=[];fs=[];mi=[]
- for j in range(nt):
-  t=j/(nt-1);aa=cat(a,t);bb=cat(b,t)
+def continuous_saree(body,objects,rig,proxy,materials):
+ """One continuous open cloth ribbon. U is across the fabric, V is
+ along its length from waist tuck, around hips, up to the shoulder, down
+ the back. No separate pallu, skirt, or invisible connector triangles."""
+ from master_clothing import _mesh,_seat_shape
+ rows=[(.096,.260,-.110,.180),(.20,.253,-.105,.177),(.38,.237,-.108,.177),(.52,.222,-.108,.181),(.65,.206,-.104,.188),(.76,.190,-.103,.190),(.84,.195,-.115,.209),(.91,.173,-.115,.182),(.962,.159,-.105,.165)]
+ nu=41;verts=[];weights=[];region=[];face=[];mi=[]
+ start=-2.87
+ # The main drape wraps a complete turn with the hem still at ground
+ # level. Subsequent length of the SAME cloth rises over the hip and
+ # crosses the torso. This is an open wrap rather than a closed skirt tube.
+ def lower_point(theta,u,extra=0):
+  z=mix(.096,.962,u);rx,yf,yb=profile(rows,z);cy=(yf+yb)/2;ry=(yb-yf)/2
+  a=math.atan2(math.sin(theta+math.pi/2),math.cos(theta+math.pi/2));front=1-smooth(.45,.98,abs(a))
+  amp=(.010+.018*(1-u)**.65)*front;phase=4.5*math.tau*(a+.075*(1-u)**1.6+.02*math.sin(5*u))/(1.28+.32*(1-u))+.45*math.sin(math.pi*u)
+  ridge=amp*(.52*math.cos(phase)+.19*math.cos(2*phase+.45))
+  ridge+=(.006+.010*(1-u))*(1-front)*(.64*math.cos(5*theta+.32*u)+.28*math.cos(8*theta-.46*u))
+  hem=.008*(1-smooth(0,.14,u))*(.65*math.cos(4*theta+.4)+.35*math.cos(7*theta-.2))
+  return Vector(((rx+ridge+extra)*math.cos(theta),cy+(ry+ridge+extra)*math.sin(theta),z+hem))
+ def addrow(points,mode,frac=0):
+  for u,p in zip([i/(nu-1) for i in range(nu)],points):
+   verts.append(tuple(p))
+   a=lower_weights(p.x,p.z);b=spine(p.z)
+   k=0 if mode=='lower' else smooth(0,1,frac) if mode=='transition' else 1
+   weights.append({n:(1-k)*a.get(n,0)+k*b.get(n,0) for n in set(a)|set(b)})
+   region.append(1-k)
+ for j in range(157):
+  t=j/156;theta=start+math.tau*t
+  addrow([lower_point(theta,i/(nu-1),.012*smooth(.90,1,t)) for i in range(nu)],'lower')
+ # Gather and twist the outer layer. Its lower edge rises as a soft
+ # diagonal over the already wrapped cloth. Upper edge continues directly
+ # out of the tucked waist. Endpoints carry through the long border.
+ aa=[(-.173,-.060,.962),(-.174,-.102,1.035),(-.137,-.116,1.145),(-.070,-.108,1.225),(.026,-.066,1.283),(.066,-.031,1.305),(.065,.029,1.305),(.061,.091,1.275),(.012,.152,1.177),(-.017,.172,.994),(-.043,.184,.775),(-.04,.188,.607)]
+ bb=[(-.044,-.143,.745),(.020,-.132,.935),(.069,-.120,1.026),(.139,-.122,1.111),(.154,-.074,1.208),(.151,-.028,1.257),(.151,.035,1.262),(.161,.095,1.214),(.189,.151,1.111),(.186,.181,.947),(.174,.205,.731),(.167,.191,.577)]
+ a=list(map(Vector,aa));b=list(map(Vector,bb))
+ # Retain the overlap through 0.60 radians so the waist and lower cloth
+ # do not expose skin. Piecewise shape is smoothly interpolated.
+ for j in range(1,35):
+  t=j/34;points=[]
   for i in range(nu):
-   u=i/(nu-1);q=aa.lerp(bb,u);shoulder=math.exp(-((t-.49)/.14)**2);front=1-smooth(.4,.58,t);rear=smooth(.57,.73,t)
-   ridge=(.010+.009*shoulder+.007*rear)*(.65*math.cos(math.tau*3.5*u+.2*t)+.25*math.cos(math.tau*7*u+.6))
+   u=i/(nu-1)
+   # Lower hem climbs over an existing wrap rather than terminating
+   # abruptly. The rise starts slow and accelerates toward the gather.
+   p0=lower_point(start+math.tau+.67*t,u,.012+.022*math.sin(math.pi*t*.7))
+   p1=b[0].lerp(a[0],u)
+   e=smooth(0,1,t)
+   q=p0.lerp(p1,e)
+   q.y-=.014*math.sin(math.pi*t)*math.sin(math.pi*u)
+   q.y-=.010*math.sin(math.pi*t)*math.sin(7*math.pi*u+.7*t)
+   points.append(q)
+  addrow(points,'transition',t)
+ for j in range(1,85):
+  t=j/84;ap=cat(a,t);bp=cat(b,t);points=[]
+  for i in range(nu):
+   u=i/(nu-1);q=bp.lerp(ap,u);shoulder=math.exp(-((t-.49)/.14)**2);front=1-smooth(.4,.58,t);rear=smooth(.57,.73,t)
+   ridge=(.009+.004*shoulder+.008*rear)*(.65*math.cos(math.tau*3.5*u+.2*t)+.25*math.cos(math.tau*7*u+.6))
    bow=.006*math.sin(math.pi*u)*(front+rear)
-   tuck=smooth(.0,.10,t);q.y+=(rear-front)*(ridge+bow)*tuck;q.z+=shoulder*ridge*.66;q.z-=.013*rear**3*math.sin(math.pi*u);q.y+=.009*rear**2*math.sin(math.pi*u)*math.sin(7*t)
+   ease=smooth(0,.12,t)
+   q.y+=(rear-front)*(ridge+bow)*ease;q.z+=shoulder*ridge*.23
+   q.z-=.013*rear**3*math.sin(math.pi*u);q.y+=.009*rear**2*math.sin(math.pi*u)*math.sin(7*t)
    lift=math.exp(-((t-.49)/.17)**4)
-   q.z+=lift*(.019+.045*u)
-   q.y+=lift*.014*(rear-front)
-   vs.append(tuple(q));ws.append(spine(q.z))
- for j in range(nt-1):
+   q.z+=lift*(.019+.045*(1-u));q.y+=lift*.014*(rear-front)
+   points.append(q)
+  addrow(points,'pallu')
+ n=len(verts)//nu
+ # Continuous woven stripe along the long outer fabric selvedge; only
+ # terminal pallu has the end border. No transverse waist/pallu seam.
+ for j in range(n-1):
   for i in range(nu-1):
-   k=j*nu+i;fs.append((k,k+1,k+1+nu,k+nu));u=(i+.5)/(nu-1);t=(j+.5)/(nt-1);d=min(u,1-u)
-   mi.append(2 if d<.027 or t>.978 else 1 if d<.086 or t>.95 else 2 if d<.107 or t>.928 else 0)
- o=_mesh(body,objects,'Lakshmi one continuous folded shoulder saree pallu',vs,fs,materials,ws,rig,mi)
- o['garment_construction']='Freestanding broad shoulder sheet with gathered bridge and freely hanging back tail, continuous woven borders.'
- # Keep the whole smooth fabric arc; local nearest-surface correction
- # against the open sleeve produced an actual shoulder spike and was rejected.
- finish(o,proxy,.0023,.011)
+   k=j*nu+i;face.append((k,k+nu,k+nu+1,k+1))
+   u=(i+.5)/(nu-1);d=min(u,1-u)
+   tail=(j+.5)/(n-1)
+   # Gold lower/long edge stripe and plain upper selvedge. This avoids
+   # the visual appearance of a separate gilded skirt waistband.
+   mi.append(2 if u<.025 or tail>.995 else 1 if u<.077 or tail>.983 else 2 if u<.10 or tail>.978 else 0)
+ o=_mesh(body,objects,'Lakshmi continuous woven saree ribbon',verts,face,materials,weights,rig,mi)
+ o['garment_construction']='Single connected open cotton ribbon: waist wrap -> gradually gathered hip fold -> diagonal shoulder drape -> hanging pallu; no separate visible lower/upper garment objects.'
+ o['cloth_cross_width_samples']=nu;o['cloth_length_samples']=n
+ _seat_shape(o,rig,region=region,limits=(.096,.962));finish(o,proxy,.0023,.010)
  return o
 def rebuild(body,objects,rig,original):
  for ob in (original['skirt'],original['pallu']):ob.hide_render=True;ob.hide_viewport=True
@@ -126,6 +153,5 @@ def rebuild(body,objects,rig,original):
  if ease:ease.strength=.011
  relax=top.modifiers.get('Modest bust fabric relaxation')
  if relax:relax.factor=.40;relax.iterations=4
- skirt=lower(body,objects,rig,proxy,[green,ochre,dark])
- drape=pallu(body,objects,rig,proxy,[green,ochre,dark],top)
- return {'body_proxy':proxy,'blouse':top,'pallu':drape,'skirt':skirt}
+ cloth=continuous_saree(body,objects,rig,proxy,[green,ochre,dark])
+ return {'body_proxy':proxy,'blouse':top,'saree':cloth}

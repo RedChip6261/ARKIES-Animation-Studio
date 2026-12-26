@@ -108,7 +108,7 @@ def fit_bangles(body,objects):
             o.location=c+u*uc+v*vc;o.rotation_mode='QUATERNION';o.rotation_quaternion=orient
             o.scale=(min(1.28,ru/.027),min(1.28,rv/.027),.70)
             o['master_forearm_parent']=side+'-forearm'
-def _seat_shape(skirt,rig):
+def _seat_shape(skirt,rig,region=None,limits=None):
     """Pose-space seated drape target, inverse-skinned to a reusable
     corrective shape. Seat pose uses anatomically forward thighs.
     Driver blends corrective as thighs flex; post-skin collision remains."""
@@ -129,9 +129,10 @@ def _seat_shape(skirt,rig):
         def tangent(t):
             return 2*(1-t)*(knee+Vector((0,-.09,.035))-hip)+2*t*(ankle-knee-Vector((0,-.09,.035)))
         mats={p.name:p.matrix@rig.data.bones[p.name].matrix_local.inverted() for p in rig.pose.bones}
-        low=min(v.co.z for v in skirt.data.vertices);high=max(v.co.z for v in skirt.data.vertices)
+        low,high=limits or (min(v.co.z for v in skirt.data.vertices),max(v.co.z for v in skirt.data.vertices))
         skirt.shape_key_add(name='Basis');seat=skirt.shape_key_add(name='Sitting • posed lap and hem')
-        for v,k in zip(skirt.data.vertices,seat.data):
+        for vi,(v,k) in enumerate(zip(skirt.data.vertices,seat.data)):
+            if region is not None and region[vi]<=0:continue
             x,y,z=v.co;t=max(0,min(1,(high-z)/max(.001,high-low)))
             c=center(t);tan=tangent(t);front=Vector((0,tan.z,-tan.y)).normalized()
             # The fabric extends all the way over both knees and opens before the feet.
@@ -146,7 +147,7 @@ def _seat_shape(skirt,rig):
                 if n in mats and g.weight>0:
                     deform+=mats[n]*g.weight;mass+=g.weight
             if mass>.001:
-                deform*=1/mass;k.co=deform.inverted_safe()@desired
+                deform*=1/mass;target=deform.inverted_safe()@desired;k.co=v.co.lerp(target,region[vi]) if region is not None else target
         for mod in skirt.modifiers:
             if mod.type=='ARMATURE':mod.use_deform_preserve_volume=False
         fc=seat.driver_add('value');dv=fc.driver;dv.type='SCRIPTED'

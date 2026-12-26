@@ -64,13 +64,20 @@ def tree(ob):
  finally:e.to_mesh_clear()
 proxy=next(o for o in col.objects if o.name.startswith('Lakshmi master collision reference'))
 shirt=next(o for o in col.objects if o.name.startswith('Lakshmi connected fitted blouse'))
-skirt=next(o for o in col.objects if o.name.startswith('Lakshmi true wrapped') and not o.hide_render)
-pallu=next(o for o in col.objects if o.name.startswith('Lakshmi one continuous folded') and not o.hide_render)
+saree=next(o for o in col.objects if o.name.startswith('Lakshmi continuous woven') and not o.hide_render)
 skin=tree(proxy)
+adj=[[] for _ in saree.data.vertices]
+for edge in saree.data.edges:
+ a,b=edge.vertices;adj[a].append(b);adj[b].append(a)
+remaining=set(range(len(adj)));components=0
+while remaining:
+ components+=1;q=[remaining.pop()]
+ while q:
+  for n in adj[q.pop()]:
+   if n in remaining:remaining.remove(n);q.append(n)
 report={'scope':'Actual frozen retargeted cut2 neutral rig, native 270x480; artist review mandatory, not motion QA',
- 'pose_frame':1,'skin_collision_pairs':{ob.name:len(tree(ob).overlap(skin)) for ob in (shirt,skirt,pallu)},
- 'blouse_wrap_overlap_pairs':len(tree(shirt).overlap(tree(skirt))),
- 'blouse_pallu_overlap_pairs':len(tree(shirt).overlap(tree(pallu))),
- 'skirt_pallu_overlap_pairs':len(tree(skirt).overlap(tree(pallu))),
- 'note':'Garment-to-garment overlaps include intended hidden waist tuck and sewn layering; count cannot prove visible clearance.'}
+ 'pose_frame':1,'connected_mid_surface_components':components,'vertex_count':len(adj),'quad_faces':len(saree.data.polygons),
+ 'skin_collision_pairs':{ob.name:len(tree(ob).overlap(skin)) for ob in (shirt,saree)},
+ 'blouse_saree_overlap_pairs':len(tree(shirt).overlap(tree(saree))),
+ 'note':'Garment-to-garment overlaps include intentional hidden tuck/underlap; count cannot prove visible clearance.'}
 (out/'saree_sheet_qa.json').write_text(json.dumps(report,indent=2)+'\n')
