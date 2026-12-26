@@ -1,0 +1,36 @@
+{
+  "scope": "Matched corrected prop source vs prior native close footage, actual rendered sampled frames. No visible configuration changes; original actor/camera all-frame hashes verified separately. Reuse unchanged close frames only, no claim exact per-frame byte equivalence.",
+  "samples": [
+    {
+      "frame": 88,
+      "mean_RGB_abs_delta": 0.0383564829826355,
+      "percentile_99_delta": 1.0,
+      "fraction_pixels_gt15": 0.00012152777777777777
+    },
+    {
+      "frame": 128,
+      "mean_RGB_abs_delta": 0.03490740805864334,
+      "percentile_99_delta": 1.0,
+      "fraction_pixels_gt15": 0.00012152777777777777
+    },
+    {
+      "frame": 146,
+      "mean_RGB_abs_delta": 0.050480324774980545,
+      "percentile_99_delta": 1.0,
+      "fraction_pixels_gt15": 0.00010416666666666667
+    },
+    {
+      "frame": 198,
+      "mean_RGB_abs_delta": 0.04227430373430252,
+      "percentile_99_delta": 1.0,
+      "fraction_pixels_gt15": 6.944444444444444e-05
+    },
+    {
+      "frame": 216,
+      "mean_RGB_abs_delta": 0.0426446758210659,
+      "percentile_99_delta": 1.0,
+      "fraction_pixels_gt15": 8.680555555555556e-05
+    }
+  ],
+  "pass": true
+}
