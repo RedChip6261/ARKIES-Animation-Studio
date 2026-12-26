@@ -1,0 +1,56 @@
+{
+  "hold_frame": 64,
+  "distal_vertices": {
+    "l-finger-1-3": {
+      "max_distal_vertex_shift_mm": 0.00032098083538618704,
+      "nearest_yarn_m": 0.0016153164906427264
+    },
+    "l-finger-2-3": {
+      "max_distal_vertex_shift_mm": 0.00041295309247228555,
+      "nearest_yarn_m": 0.0005046272417530417
+    },
+    "l-finger-3-3": {
+      "max_distal_vertex_shift_mm": 0.00035762786865234375,
+      "nearest_yarn_m": 0.015816792845726013
+    },
+    "l-finger-4-3": {
+      "max_distal_vertex_shift_mm": 0.000347551816394645,
+      "nearest_yarn_m": 0.031031450256705284
+    },
+    "l-finger-5-3": {
+      "max_distal_vertex_shift_mm": 0.00036863436927953307,
+      "nearest_yarn_m": 0.04845457151532173
+    },
+    "r-finger-1-3": {
+      "max_distal_vertex_shift_mm": 0.00020047462056687042,
+      "nearest_yarn_m": 0.05048663541674614
+    },
+    "r-finger-2-3": {
+      "max_distal_vertex_shift_mm": 0.000311145380404906,
+      "nearest_yarn_m": 0.06339041143655777
+    },
+    "r-finger-3-3": {
+      "max_distal_vertex_shift_mm": 0.00020485709734063625,
+      "nearest_yarn_m": 0.051732417196035385
+    },
+    "r-finger-4-3": {
+      "max_distal_vertex_shift_mm": 0.00016049041769309352,
+      "nearest_yarn_m": 0.03131978213787079
+    },
+    "r-finger-5-3": {
+      "max_distal_vertex_shift_mm": 0.00023276357876976294,
+      "nearest_yarn_m": 0.011918333359062672
+    }
+  },
+  "native_frames": 120,
+  "fps": 24,
+  "duration_s": 5.0,
+  "dimensions": [
+    270,
+    480
+  ],
+  "frame_timestamp_max_error_s": 3.33333333379926e-07,
+  "ffmpeg_decode": "pass",
+  "audio": "none",
+  "raw_and_guided_png_count": 120
+}

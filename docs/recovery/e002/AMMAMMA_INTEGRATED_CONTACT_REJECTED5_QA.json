@@ -1,0 +1,4214 @@
+{
+  "scope": "Exact evaluated native body surface, actual target actor, full skin proxy/garment, exposed hands and forearms, nonadjacent distal digits excluding shared vertex adjacency. Blouse/saree layer intersections are measured separately, not assumed pass.",
+  "fps": 24,
+  "frames": 120,
+  "rows": [
+    {
+      "frame": 1,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1599,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06922071427106857,
+          -0.20357762277126312,
+          0.7443303465843201
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 2,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1599,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06922071427106857,
+          -0.20357762277126312,
+          0.7443303465843201
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 3,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1608,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0018777976028743694
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06922183930873871,
+          -0.20357878506183624,
+          0.7443313002586365
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 4,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1572,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.3286826189859298
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06939657032489777,
+          -0.20377543568611145,
+          0.7445283532142639
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 5,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1639,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.1867312866694215
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.069857157766819,
+          -0.20584915578365326,
+          0.7440093755722046
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 6,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1674,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.9337913611914734
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07058120518922806,
+          -0.20955248177051544,
+          0.7428976893424988
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 7,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1717,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.812502279896141
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07154624909162521,
+          -0.2121937870979309,
+          0.7429463267326355
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 8,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1616,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.2249057779798975
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07273019105195999,
+          -0.21352563798427582,
+          0.7442784905433655
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 9,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1611,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.594341818390738
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07411088049411774,
+          -0.21507880091667175,
+          0.7458315491676331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 10,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1612,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.922133116095479
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07566581666469574,
+          -0.2168283313512802,
+          0.747580885887146
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 11,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1616,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.2080498003293956
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07737300544977188,
+          -0.21874886751174927,
+          0.7495014667510986
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 12,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1583,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.4521601777297777
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07921002805233002,
+          -0.22081542015075684,
+          0.7515683770179749
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 13,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1570,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.65459209521024
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.08115475624799728,
+          -0.22300343215465546,
+          0.7537562251091003
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 14,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1508,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.3293895584585944,
+        "r": 3.7943639054088436
+      },
+      "wrist_world": {
+        "l": [
+          -0.09759238362312317,
+          -0.512019693851471,
+          0.9634613394737244
+        ],
+        "r": [
+          -0.08318513631820679,
+          -0.2243499606847763,
+          0.7566651105880737
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 15,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1467,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.9635298953388111,
+        "r": 4.287362541191813
+      },
+      "wrist_world": {
+        "l": [
+          -0.09782658517360687,
+          -0.5112031698226929,
+          0.9630065560340881
+        ],
+        "r": [
+          -0.08527839928865433,
+          -0.22464236617088318,
+          0.7603952884674072
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 16,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1402,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 1.5581071006390614,
+        "r": 4.350507309852379
+      },
+      "wrist_world": {
+        "l": [
+          -0.0982055738568306,
+          -0.5098824501037598,
+          0.9622718691825867
+        ],
+        "r": [
+          -0.08741264045238495,
+          -0.22498081624507904,
+          0.7641711831092834
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 17,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1409,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.114322905063346,
+        "r": 4.0155002385083485
+      },
+      "wrist_world": {
+        "l": [
+          -0.09871989488601685,
+          -0.5080904960632324,
+          0.9612745046615601
+        ],
+        "r": [
+          -0.08956556767225266,
+          -0.2264653742313385,
+          0.7672183513641357
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 18,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1446,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.632359471023112,
+        "r": 4.039033097740271
+      },
+      "wrist_world": {
+        "l": [
+          -0.09936013072729111,
+          -0.5058594346046448,
+          0.9600328207015991
+        ],
+        "r": [
+          -0.09171482175588608,
+          -0.2288835495710373,
+          0.7696363925933838
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 19,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1395,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.1112329777636107,
+        "r": 3.99074529830056
+      },
+      "wrist_world": {
+        "l": [
+          -0.1001167893409729,
+          -0.5032224655151367,
+          0.9585652947425842
+        ],
+        "r": [
+          -0.0938386470079422,
+          -0.23127257823944092,
+          0.7720255255699158
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 20,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1362,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.5517942964399287,
+        "r": 3.900010918763268
+      },
+      "wrist_world": {
+        "l": [
+          -0.1009807139635086,
+          -0.5002120137214661,
+          0.9568901658058167
+        ],
+        "r": [
+          -0.09591399133205414,
+          -0.233607679605484,
+          0.7743601202964783
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 21,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1373,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.9536300238115367,
+        "r": 3.7682423217228895
+      },
+      "wrist_world": {
+        "l": [
+          -0.10194218903779984,
+          -0.49686112999916077,
+          0.9550251364707947
+        ],
+        "r": [
+          -0.09791930019855499,
+          -0.2358635514974594,
+          0.776616096496582
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 22,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1407,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.316865245267867,
+        "r": 3.5944999942128644
+      },
+      "wrist_world": {
+        "l": [
+          -0.10299228131771088,
+          -0.49320247769355774,
+          0.9529887437820435
+        ],
+        "r": [
+          -0.0998321920633316,
+          -0.23801518976688385,
+          0.7787682414054871
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 23,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1449,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.641127502528825,
+        "r": 3.3785083026306277
+      },
+      "wrist_world": {
+        "l": [
+          -0.10412087291479111,
+          -0.4892687201499939,
+          0.9507997035980225
+        ],
+        "r": [
+          -0.1016300693154335,
+          -0.2400379776954651,
+          0.7807906866073608
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 24,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1494,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.927065414737932,
+        "r": 3.121164236333318
+      },
+      "wrist_world": {
+        "l": [
+          -0.10531919449567795,
+          -0.4850926399230957,
+          0.9484758377075195
+        ],
+        "r": [
+          -0.10329093039035797,
+          -0.24190647900104523,
+          0.7826593518257141
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 25,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1422,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.174686229173439,
+        "r": 2.8219565057180356
+      },
+      "wrist_world": {
+        "l": [
+          -0.10657770931720734,
+          -0.48070698976516724,
+          0.9460346102714539
+        ],
+        "r": [
+          -0.10479268431663513,
+          -0.24359597265720367,
+          0.7843486666679382
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 26,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1397,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.382858824993268,
+        "r": 2.480530064990516
+      },
+      "wrist_world": {
+        "l": [
+          -0.1078868880867958,
+          -0.4761444330215454,
+          0.94349604845047
+        ],
+        "r": [
+          -0.10611260682344437,
+          -0.24508105218410492,
+          0.7858337163925171
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 27,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1385,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.553053942340474,
+        "r": 2.097919820773496
+      },
+      "wrist_world": {
+        "l": [
+          -0.10923753678798676,
+          -0.47143805027008057,
+          0.9408764839172363
+        ],
+        "r": [
+          -0.10722911357879639,
+          -0.24633684754371643,
+          0.7870897650718689
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 28,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1331,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.684346863038222,
+        "r": 1.6728055099100698
+      },
+      "wrist_world": {
+        "l": [
+          -0.11062009632587433,
+          -0.4666201174259186,
+          0.9381954669952393
+        ],
+        "r": [
+          -0.10811921209096909,
+          -0.24733848869800568,
+          0.7880911231040955
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 29,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1188,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.7771084237750845,
+        "r": 1.2066441546820093
+      },
+      "wrist_world": {
+        "l": [
+          -0.11202505975961685,
+          -0.4617237150669098,
+          0.9354703426361084
+        ],
+        "r": [
+          -0.1087612733244896,
+          -0.24806077778339386,
+          0.7888136506080627
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 30,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1164,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.830900180861526,
+        "r": 0.6983335940189539
+      },
+      "wrist_world": {
+        "l": [
+          -0.1134432926774025,
+          -0.45678168535232544,
+          0.9327200055122375
+        ],
+        "r": [
+          -0.10913307219743729,
+          -0.2484787553548813,
+          0.7892316579818726
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 31,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1305,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.846738304889808,
+        "r": 0.16486815789491163
+      },
+      "wrist_world": {
+        "l": [
+          -0.11486505717039108,
+          -0.4518260955810547,
+          0.9299622774124146
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 32,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1064,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.823447662361369,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.116281658411026,
+          -0.44689053297042847,
+          0.9272152781486511
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 33,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1265,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.76148107552313,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11768300086259842,
+          -0.4420071840286255,
+          0.9244979619979858
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 34,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1061,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.661573042313272,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11905970424413681,
+          -0.43720880150794983,
+          0.9218270778656006
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 35,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 924,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.522265447422283,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12040282040834427,
+          -0.4325282573699951,
+          0.9192224740982056
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 36,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 665,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.344218997809029,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12170269340276718,
+          -0.4279989004135132,
+          0.9167013764381409
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 37,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 890,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.127964064682893,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12294978648424149,
+          -0.4236525595188141,
+          0.9142826795578003
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 38,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 662,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.872928731137226,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1241350844502449,
+          -0.4195222854614258,
+          0.9119845628738403
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 39,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 623,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.579624871800602,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1252487748861313,
+          -0.41564086079597473,
+          0.9098241925239563
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 40,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 672,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.2472951016331555,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12628182768821716,
+          -0.41204115748405457,
+          0.9078205823898315
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 41,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 878,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.8756257656395494,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12722443044185638,
+          -0.40875622630119324,
+          0.9059926867485046
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 42,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 615,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.4671726085371124,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12806761264801025,
+          -0.40581753849983215,
+          0.9043573141098022
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 43,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 627,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.0185456478640678,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1288018822669983,
+          -0.40325918793678284,
+          0.9029334783554077
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 44,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 678,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.531953405218213,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12941762804985046,
+          -0.4011130928993225,
+          0.9017393589019775
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 45,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 888,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.0062658626363743,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12990550696849823,
+          -0.39941278100013733,
+          0.9007927775382996
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 46,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 684,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 1.4424739981399806,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1302565038204193,
+          -0.39819014072418213,
+          0.9001125693321228
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 47,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 692,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.8394605976918926,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13046066462993622,
+          -0.3974786400794983,
+          0.8997166156768799
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 48,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.21183763282506185,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 49,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 50,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 51,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 52,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 53,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 54,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 55,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 56,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 57,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 58,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 59,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 60,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 61,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 62,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 63,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 64,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 65,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 66,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 67,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 68,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 69,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 70,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 71,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 72,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 73,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 74,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 75,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 76,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 77,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 78,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 79,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 80,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 898,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13051210343837738,
+          -0.39729899168014526,
+          0.8996168375015259
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 81,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 692,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.33503616010630216,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13043062388896942,
+          -0.3975830674171448,
+          0.8997746706008911
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 82,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 901,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 1.3211839472528626,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.13010942935943604,
+          -0.39870280027389526,
+          0.9003980159759521
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 83,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 788,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.249673002157755,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12956222891807556,
+          -0.40060955286026,
+          0.9014590978622437
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 84,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 629,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.1020361145785444,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12880772352218628,
+          -0.4032387435436249,
+          0.9029222130775452
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 85,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 613,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.876016208206948,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1278650164604187,
+          -0.4065239727497101,
+          0.9047503471374512
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 86,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 882,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.573323706468175,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12675268948078156,
+          -0.4104002118110657,
+          0.9069073796272278
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 87,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 625,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.19281518437279,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12548969686031342,
+          -0.41480138897895813,
+          0.9093568325042725
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 88,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 664,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.734804036807081,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.1240948811173439,
+          -0.4196619689464569,
+          0.912061870098114
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 89,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 888,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.1995056463248615,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12258722633123398,
+          -0.42491644620895386,
+          0.9149861335754395
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 90,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 920,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.587151525841753,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.12098511308431625,
+          -0.4304993152618408,
+          0.9180934429168701
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 91,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1065,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.896127540499902,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11930792033672333,
+          -0.4363444149494171,
+          0.9213458895683289
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 92,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1255,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.1290633266658805,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11757393181324005,
+          -0.4423864483833313,
+          0.9247090220451355
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 93,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1252,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.283756143400314,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11580246686935425,
+          -0.4485599398612976,
+          0.9281445741653442
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 94,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1261,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.361148282057639,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11401192098855972,
+          -0.45479896664619446,
+          0.9316166043281555
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 95,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1190,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.361235355782497,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.112221859395504,
+          -0.461038202047348,
+          0.9350886940956116
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 96,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1337,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.28391161572564,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.11045029759407043,
+          -0.4672117829322815,
+          0.9385243654251099
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 97,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1406,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 7.128783531885138,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.10871656984090805,
+          -0.4732537269592285,
+          0.9418871998786926
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 98,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1340,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.896553432965361,
+        "r": 0.0
+      },
+      "wrist_world": {
+        "l": [
+          -0.10703924298286438,
+          -0.4790991246700287,
+          0.9451399445533752
+        ],
+        "r": [
+          -0.10922076553106308,
+          -0.24857760965824127,
+          0.789330244064331
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 99,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1464,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.586562160604268,
+        "r": 0.30176919848579564
+      },
+      "wrist_world": {
+        "l": [
+          -0.10543736070394516,
+          -0.4846813976764679,
+          0.9482471942901611
+        ],
+        "r": [
+          -0.10906039923429489,
+          -0.24839681386947632,
+          0.7891495227813721
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 100,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1441,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 6.199393874909225,
+        "r": 1.1772280277017375
+      },
+      "wrist_world": {
+        "l": [
+          -0.10392933338880539,
+          -0.4899359345436096,
+          0.9511709213256836
+        ],
+        "r": [
+          -0.10843376815319061,
+          -0.24769212305545807,
+          0.7884448170661926
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 101,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1353,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.735139072687555,
+        "r": 1.9827035253847112
+      },
+      "wrist_world": {
+        "l": [
+          -0.10253448039293289,
+          -0.49479663372039795,
+          0.9538764357566833
+        ],
+        "r": [
+          -0.10737857222557068,
+          -0.2465050220489502,
+          0.7872580289840698
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 102,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1500,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 5.19281320304659,
+        "r": 2.698945282638632
+      },
+      "wrist_world": {
+        "l": [
+          -0.10127147287130356,
+          -0.4991978704929352,
+          0.9563257694244385
+        ],
+        "r": [
+          -0.10594238340854645,
+          -0.2448892891407013,
+          0.785642147064209
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 103,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1486,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 4.573372006648397,
+        "r": 3.3252703770180885
+      },
+      "wrist_world": {
+        "l": [
+          -0.10015908628702164,
+          -0.503074049949646,
+          0.9584829807281494
+        ],
+        "r": [
+          -0.10417283326387405,
+          -0.24289847910404205,
+          0.7836514711380005
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 104,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1469,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.8765577791240085,
+        "r": 3.862327057261858
+      },
+      "wrist_world": {
+        "l": [
+          -0.09921646118164062,
+          -0.506359875202179,
+          0.960311233997345
+        ],
+        "r": [
+          -0.1021173745393753,
+          -0.2405862957239151,
+          0.7813392281532288
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 105,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1532,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 3.101532515039777,
+        "r": 4.310231276743314
+      },
+      "wrist_world": {
+        "l": [
+          -0.0984620749950409,
+          -0.5089887380599976,
+          0.9617739319801331
+        ],
+        "r": [
+          -0.09982366114854813,
+          -0.238006129860878,
+          0.7787585854530334
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 106,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1445,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 2.2499901679636545,
+        "r": 4.66804835222842
+      },
+      "wrist_world": {
+        "l": [
+          -0.0979149341583252,
+          -0.5108955502510071,
+          0.9628356099128723
+        ],
+        "r": [
+          -0.09733971208333969,
+          -0.2352113574743271,
+          0.7759639620780945
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 107,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1425,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 1.3206292920566753,
+        "r": 4.936340233240697
+      },
+      "wrist_world": {
+        "l": [
+          -0.09759389609098434,
+          -0.5120148062705994,
+          0.9634587168693542
+        ],
+        "r": [
+          -0.09471267461776733,
+          -0.23225614428520203,
+          0.7730088233947754
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 108,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1435,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.33513704766391644,
+        "r": 5.115249895335232
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.09199070185422897,
+          -0.22919370234012604,
+          0.7699464559555054
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 109,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1434,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 5.205130743026705
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.08922069519758224,
+          -0.22607746720314026,
+          0.7668304443359375
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 110,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1435,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 5.20501279865423
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.08645092695951462,
+          -0.2229614555835724,
+          0.7637141942977905
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 111,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1433,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 5.1153123029789445
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.0837286189198494,
+          -0.21989908814430237,
+          0.7606519460678101
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 112,
+      "actor_l": 0,
+      "actor_r": 10,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1444,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 4.936552386494952
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.08110175281763077,
+          -0.21694378554821014,
+          0.7576963901519775
+        ]
+      },
+      "pass": false
+    },
+    {
+      "frame": 113,
+      "actor_l": 0,
+      "actor_r": 18,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1504,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 4.667927504853188
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07861766219139099,
+          -0.21414916217327118,
+          0.7549019455909729
+        ]
+      },
+      "pass": false
+    },
+    {
+      "frame": 114,
+      "actor_l": 0,
+      "actor_r": 24,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1521,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 4.309976582164482
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07632414251565933,
+          -0.2115689516067505,
+          0.7523216009140015
+        ]
+      },
+      "pass": false
+    },
+    {
+      "frame": 115,
+      "actor_l": 0,
+      "actor_r": 24,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1566,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.8623180502015053
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07426875084638596,
+          -0.20925666391849518,
+          0.7500094175338745
+        ]
+      },
+      "pass": false
+    },
+    {
+      "frame": 116,
+      "actor_l": 0,
+      "actor_r": 10,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1560,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 3.3255706774385527
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07249922305345535,
+          -0.20726580917835236,
+          0.7480182647705078
+        ]
+      },
+      "pass": false
+    },
+    {
+      "frame": 117,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1574,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 2.6988263255381724
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07106292247772217,
+          -0.20565013587474823,
+          0.7464026212692261
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 118,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1583,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 1.9827560474903785
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.07000771164894104,
+          -0.20446301996707916,
+          0.7452157735824585
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 119,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1583,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 1.1772736086319664
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06938129663467407,
+          -0.20375823974609375,
+          0.7445108890533447
+        ]
+      },
+      "pass": true
+    },
+    {
+      "frame": 120,
+      "actor_l": 0,
+      "actor_r": 0,
+      "interhand": 0,
+      "saree_skin": 0,
+      "blouse_skin": 0,
+      "cloth_blouse": 1599,
+      "l-forearm_saree": 0,
+      "l-forearm_blouse": 0,
+      "l-whole_arm_saree": 0,
+      "l-whole_arm_blouse": 0,
+      "r-forearm_saree": 0,
+      "r-forearm_blouse": 0,
+      "r-whole_arm_saree": 0,
+      "r-whole_arm_blouse": 0,
+      "interdigits": {},
+      "delta_mm": {
+        "l": 0.0,
+        "r": 0.3016699685783459
+      },
+      "wrist_world": {
+        "l": [
+          -0.0975121408700943,
+          -0.5122988224029541,
+          0.9636167287826538
+        ],
+        "r": [
+          -0.06922071427106857,
+          -0.20357762277126312,
+          0.7443303465843201
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "failed_frames": [
+    112,
+    113,
+    114,
+    115,
+    116
+  ]
+}

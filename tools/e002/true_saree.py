@@ -36,12 +36,35 @@ def lower_weights(x,z):
  w={'l-thigh':leg*left*(1-shin),'r-thigh':leg*(1-left)*(1-shin),'l-shin':leg*left*shin,'r-shin':leg*(1-left)*shin}
  for n,v in spine(z).items():w[n]=w.get(n,0)+(1-leg)*v
  return w
+def bound_clearance(o,max_move=.020):
+ """Prevent nearest-skin correction snapping one cloth point to a distant
+ hand/limb surface. The actual signed clearance remains active; excessive
+ raw correction is capped and any residual collision remains a QA failure.
+ Neutral approved pose requires less than 9 mm, so its geometry is unchanged."""
+ m=next((m for m in o.modifiers if m.type=='NODES' and m.name.startswith('Minimum signed body clearance')),None)
+ if m is None:raise RuntimeError('Saree clearance modifier missing')
+ g=m.node_group
+ if g.get('saree_max_clearance_m'):return
+ n=g.nodes;l=g.links
+ st=next(x for x in n if x.bl_idname=='GeometryNodeSetPosition')
+ pos=next(x for x in n if x.bl_idname=='GeometryNodeInputPosition')
+ desired=st.inputs['Position'].links[0].from_socket
+ d=n.new('ShaderNodeVectorMath');d.operation='SUBTRACT';l.new(desired,d.inputs[0]);l.new(pos.outputs[0],d.inputs[1])
+ length=n.new('ShaderNodeVectorMath');length.operation='LENGTH';l.new(d.outputs[0],length.inputs[0])
+ safe=n.new('ShaderNodeMath');safe.operation='MAXIMUM';safe.inputs[1].default_value=1e-8;l.new(length.outputs['Value'],safe.inputs[0])
+ ratio=n.new('ShaderNodeMath');ratio.operation='DIVIDE';ratio.inputs[0].default_value=max_move;l.new(safe.outputs[0],ratio.inputs[1])
+ cut=n.new('ShaderNodeMath');cut.operation='MINIMUM';cut.inputs[1].default_value=1.;l.new(ratio.outputs[0],cut.inputs[0])
+ scale=n.new('ShaderNodeVectorMath');scale.operation='SCALE';l.new(d.outputs[0],scale.inputs[0]);l.new(cut.outputs[0],scale.inputs['Scale'])
+ add=n.new('ShaderNodeVectorMath');add.operation='ADD';l.new(pos.outputs[0],add.inputs[0]);l.new(scale.outputs[0],add.inputs[1]);l.new(add.outputs[0],st.inputs['Position'])
+ g['saree_max_clearance_m']=max_move
+
 def finish(o,proxy,thickness,margin):
  from master_clothing import _clearance_nodes
  s=o.modifiers.new('Folded cotton surface interpolation','SUBSURF');s.levels=1;s.render_levels=1
  # Only vertices crossing a narrow signed clearance are corrected; all loose
  # folds elsewhere stay as authored. Real thickness follows collision pass.
  _clearance_nodes(o,proxy,margin)
+ bound_clearance(o,.020)
  s=o.modifiers.new('Real fabric thickness and open hem','SOLIDIFY');s.thickness=thickness;s.offset=0.;s.use_even_offset=False
  # Constant textile thickness avoids miter extrusion spikes at acute
  # fold junctions; mitered even offset can create extremely long slivers.

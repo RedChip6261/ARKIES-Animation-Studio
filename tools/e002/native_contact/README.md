@@ -61,3 +61,7 @@ in the final rehearsal.
   complete knot tying, or the entire 150-second episode from this scoped
   test. D03 narrative voice mismatch remains unresolved. Only use this
   as one diagnostic input to subsequent visually approved native motion.
+
+## Collision-routed wrist + traditional saree integration
+
+The second isolated diagnostic preserves these original contact proofs and adds `run_integrated.sh ORIGINAL_NATIVE_BLEND NEW_OUTPUT_DIR [qa-only|render]`. It uses the exact standing 20 mm bounded clearance and reroutes both arms on anatomically fixed lengths while retaining hold fingers. See `docs/recovery/e002/AMMAMMA_INTEGRATED_CONTACT_REVIEW.md`; scope is silent 5-second fixture, not full-episode or cloth-layer approval.
