@@ -1,0 +1,141 @@
+{
+  "master_scope": "RED actual native source timeline, not full render or final continuity; gap slates are internal QC only",
+  "fps": 24,
+  "total_frames": 1200,
+  "native_source_frames": 408,
+  "unproduced_frames": 792,
+  "segments": [
+    {
+      "start_frame": 1,
+      "end_frame_exclusive": 37,
+      "status": "UNPRODUCED_RED_GAP",
+      "name": "Krishna return / step sit",
+      "reason": "Await native rebinding + exact seated contact. No hold/interpolated substitute."
+    },
+    {
+      "start_frame": 37,
+      "end_frame_exclusive": 253,
+      "status": "NATIVE_SOURCE_REVIEW_ONLY",
+      "name": "S1 • B1 Concern and reply",
+      "source_scope": "Actual seated-step native opener geometry; exact actor/camera preserved; separated empty cup and pot on stool; source +36 frames aligns D01/D02."
+    },
+    {
+      "start_frame": 253,
+      "end_frame_exclusive": 414,
+      "status": "UNPRODUCED_RED_GAP",
+      "name": "Work aside / cup pickup",
+      "reason": "Native prop reach, pickup and natural body transition not authored."
+    },
+    {
+      "start_frame": 414,
+      "end_frame_exclusive": 510,
+      "status": "NATIVE_SOURCE_REVIEW_ONLY",
+      "name": "S1 • B2 Pour buttermilk",
+      "source_scope": "Corrected cup-local true liquid; independent actor+cloth replay separately documented; user approval pending."
+    },
+    {
+      "start_frame": 510,
+      "end_frame_exclusive": 565,
+      "status": "UNPRODUCED_RED_GAP",
+      "name": "Set down vessels / offer right wrist",
+      "reason": "Actual placement & release transition unapproved; D03 corrected voice missing."
+    },
+    {
+      "start_frame": 565,
+      "end_frame_exclusive": 661,
+      "status": "NATIVE_SOURCE_REVIEW_ONLY",
+      "name": "S1 • B2 Thread tail adjust",
+      "source_scope": "Actual approved scoped right-wrist grasp/tug/settle/release; not full knot simulation. D04 facial performance absent; exact separated motion only."
+    },
+    {
+      "start_frame": 661,
+      "end_frame_exclusive": 817,
+      "status": "UNPRODUCED_RED_GAP",
+      "name": "Thread / reaction continuation",
+      "reason": "Complete canonical knot inspection, concerned look and contact continuity."
+    },
+    {
+      "start_frame": 817,
+      "end_frame_exclusive": 1201,
+      "status": "UNPRODUCED_RED_GAP",
+      "name": "B3 Reassurance and seal check",
+      "reason": "D05/D06 exact audio placed; native wrist turn, Krishna reaches loose end then obeys and Telugu facial acting not yet authored."
+    }
+  ],
+  "embedded_source_scenes": [
+    {
+      "original_file": "E002_Opening_Prop_Continuity_Candidate.blend",
+      "sha256": "8f582995363219d4e2f0e61a1bb43b2926250d530d5ea392b5fc01be8b8bb4b4",
+      "scene": "S1 • B1 Concern and reply",
+      "source_frames": [
+        1,
+        216
+      ],
+      "master_frames": [
+        37,
+        252
+      ],
+      "scope": "Actual seated-step native opener geometry; exact actor/camera preserved; separated empty cup and pot on stool; source +36 frames aligns D01/D02."
+    },
+    {
+      "original_file": "E002_Pour_Liquid_Contained_Candidate.blend",
+      "sha256": "e3be3ad621c43863a637cf8e95355ebd75cec018279e7cd593dc663f159fe2db",
+      "scene": "S1 • B2 Pour buttermilk",
+      "source_frames": [
+        1,
+        96
+      ],
+      "master_frames": [
+        414,
+        509
+      ],
+      "scope": "Corrected cup-local true liquid; independent actor+cloth replay separately documented; user approval pending."
+    },
+    {
+      "original_file": "E002_Thread_Prop_Continuity_Candidate.blend",
+      "sha256": "52da815cff74d75c60d9d60f92b49b058ad10894cfa4440755059ac66458643d",
+      "scene": "S1 • B2 Thread tail adjust",
+      "source_frames": [
+        25,
+        120
+      ],
+      "master_frames": [
+        565,
+        660
+      ],
+      "scope": "Actual approved scoped right-wrist grasp/tug/settle/release; not full knot simulation. D04 facial performance absent; exact separated motion only."
+    }
+  ],
+  "exact_audio_file": "E002_S1_50s_Dialogue_Only_D03_BLOCKED.wav",
+  "audio_sha256": "60f81a27054f19d27454cab76d2f2c8322c07b35b7377f9bc21439eee2dad480",
+  "D03": "silence; awaiting corrected right-hand Gemini Kore audio",
+  "arrival_review_not_inserted": {
+    "source": "E002_Krishna_Arrival_Step_Sit_V3_REVIEW.blend",
+    "Library": "libfile_d00cb8b5590c81919945330149caad9b",
+    "reason": "native endpoint matches under .5 micrometers, inherited dhoti self/inter-leg/step contact gate RED; do not mark as approved"
+  },
+  "prop_audit": {
+    "opening_frames": 216,
+    "pour_frames": 96,
+    "thread_frames": 96,
+    "nonprop_preservation": {
+      "opening": {
+        "source": "E002_Opening_Benchmark_Camera_Candidate.blend",
+        "candidate": "E002_Opening_Prop_Continuity_Candidate.blend",
+        "source_objects": 724,
+        "candidate_objects": 724,
+        "changed_non_vessel": [],
+        "pass": true
+      },
+      "thread": {
+        "source": "E002_Organic_Arm_Contact_Final_Review.blend",
+        "candidate": "E002_Thread_Prop_Continuity_Candidate.blend",
+        "source_objects": 720,
+        "candidate_objects": 720,
+        "changed_non_vessel": [],
+        "pass": true
+      }
+    }
+  },
+  "work_surface": "Two bounded placement/layout probes failed; retain original courtyard stool and exact explicit red gaps."
+}
