@@ -1,0 +1,28 @@
+"""Actual native vessel motion QA: no generated stand-in silhouettes."""
+import bpy,sys,math,json,numpy as np
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent));from vessel_pose import *
+s=bpy.context.scene;r=bpy.data.objects['Lakshmi armature'];kr=bpy.data.objects['Krishna actual source native rig'];body=bpy.data.objects['Lakshmi unique elderly female body'];hero=next(o for o in s.objects if o.name.endswith('animated geometry'));proxy=next(o for o in s.objects if o.name.startswith('Lakshmi master collision reference'));cloth=next(o for o in s.objects if o.name.startswith('Lakshmi continuous woven')and not o.hide_render);shirt=next(o for o in s.objects if o.name.startswith('Lakshmi connected fitted blouse'));cup=bpy.data.objects['Buttermilk cup'];pot=bpy.data.objects['Pouring pitcher'];lip=bpy.data.objects['Pitcher lip'];milk=bpy.data.objects['Buttermilk inside cup'];bang=[x for x in s.objects if 'aged brass bangle' in x.name]; anchor=json.load(open('stream_anchor_candidate.json')) if Path('stream_anchor_candidate.json').exists() else {'spout':[-.09324955,.17829264]}
+mode='pour' if '--pour' in sys.argv else 'handoff';frames=range(s.frame_start,s.frame_end+1)if '--all' in sys.argv else sorted(set([1,10,18,24,25,30,35,40,46,52,60,70,82,83,90,100,110,120,s.frame_end])&set(range(s.frame_start,s.frame_end+1)));rows=[]
+def handids(o,sd):
+ e=sd in 'lr';n=sd+'-hand'if e else sd+'Hand';names={g.index:g.name for g in o.vertex_groups};pref=[f'{sd}-finger-{i}-'for i in range(1,6)]if e else [f'{sd}Digit{i}_'for i in range(5)];pref+=[n];return [[v.index for v in o.data.vertices if sum(w.weight for w in v.groups if names[w.group].startswith(q))>.45] for q in pref]
+EL=handids(body,'l');ER=handids(body,'r');KH=handids(hero,'Far')
+def gaps(B,V,ids):return [1000*min(B.find_nearest(V[k].tolist())[3]for k in g)for g in ids]
+for f0 in frames:
+ s.frame_set(f0);bpy.context.view_layer.update();v,f=mesh(body);kv,kf=mesh(hero);B=bvh(v,f);K=bvh(kv,kf);Q=bvh(*mesh(proxy));SC=bvh(*mesh(cloth));SH=bvh(*mesh(shirt));CB=bvh(*mesh(cup));PB=bvh(*mesh(pot));LB=bvh(*mesh(lip));MB=bvh(*mesh(milk));rings=[];ringtrees=[]
+ for o in bang:
+  rv,rf=mesh(o);R=bvh(rv,rf);ringtrees.append(R);rings.append({'skin':len(R.overlap(B)),'hero':len(R.overlap(K)),'saree':len(R.overlap(SC)),'blouse':len(R.overlap(SH)),'cup':len(R.overlap(CB)),'pot':len(R.overlap(PB))+len(R.overlap(LB)),'gap_mm':1000*min(B.find_nearest(x.tolist())[3]for x in rv[::3])})
+ # actual lip geometry from approved Krishna face expression component
+ lf=kf[np.all((kf>=21716)&(kf<=21860),axis=1)];L=bvh(kv,lf);cv,cf=mesh(cup);M=np.array(cup.matrix_world.inverted());cl=cv@M[:3,:3].T+M[:3,3];rim=np.where(cl[:,2]>.090)[0];rg=min(L.find_nearest(cv[i].tolist())[3]for i in rim)*1000
+ ov={'actor':len(B.overlap(K)),'skin_saree':len(Q.overlap(SC)),'skin_blouse':len(Q.overlap(SH)),'saree_hero':len(SC.overlap(K)),'blouse_hero':len(SH.overlap(K)),'cup_elder':len(CB.overlap(B)),'cup_hero':len(CB.overlap(K)),'pot_elder':len(PB.overlap(B))+len(LB.overlap(B)),'pot_hero':len(PB.overlap(K))+len(LB.overlap(K)),'cup_pot':len(CB.overlap(PB))+len(CB.overlap(LB)),'cup_cloth':len(CB.overlap(SC))+len(CB.overlap(SH)),'pot_cloth':len(PB.overlap(SC))+len(PB.overlap(SH))+len(LB.overlap(SC))+len(LB.overlap(SH)),'milk_eld':len(MB.overlap(B)),'milk_hero':len(MB.overlap(K))}
+ streamq=None
+ if mode=='pour':
+  st=bpy.data.objects['Actual buttermilk from pitcher spout'];sv,sf=mesh(st);centers=sv.reshape(21,10,3).mean(1);sp=pot.matrix_world@Vector((anchor['spout'][0],0,anchor['spout'][1]));cp=cup.matrix_world.translation;on=not st.hide_render;SB=bvh(sv,sf)if on else None;rimidx=np.argmin(abs(centers[:,2]-(cp.z+.096)));streamq={'active':on,'start_gap_mm':1000*np.linalg.norm(centers[0]-np.array(sp)),'rim_radial_mm':1000*np.linalg.norm(centers[rimidx,:2]-np.array(cp)[:2]),'end_radial_mm':1000*np.linalg.norm(centers[-1,:2]-np.array(cp)[:2]),'end_z':float(centers[-1,2]),'actor_cross':len(SB.overlap(B))+len(SB.overlap(K))if on else 0,'cup_surface_cross':len(SB.overlap(CB))if on else 0,'milk_plane_cross':len(SB.overlap(MB))if on else 0,'pot_surface_cross':len(SB.overlap(PB))+len(SB.overlap(LB))if on else 0};print('STREAM',f0,streamq,flush=True)
+ eh=[];selfcross={}
+ for label,g in [('l',EL),('r',ER)]:
+  ii=np.unique(np.concatenate(g));ff=f[np.all(np.isin(f,ii),axis=1)];T=bvh(v,ff);eh.append(T);selfcross[label]=sum(i<j and not set(ff[i])&set(ff[j])for i,j in T.overlap(T))
+ ov['elder_hand_self']=sum(selfcross.values());ov['elder_interhands']=len(eh[0].overlap(eh[1]));ov['ring_ring']=sum(len(ringtrees[i].overlap(ringtrees[j]))for i in range(len(ringtrees))for j in range(i+1,len(ringtrees)));kin={}
+ for rig,sd,names in [(r,'l',('l-upper_arm','l-forearm','l-hand')),(r,'r',('r-upper_arm','r-forearm','r-hand')),(kr,'Far',('FarUpperArm','FarForearm','FarHand'))]:
+  a,b,h=[rig.pose.bones[n] for n in names];kin[sd]={'wrist_deg':math.degrees((h.head-b.head).angle(h.tail-h.head)),'max_link_error_mm':max(abs(a.length-rig.data.bones[names[0]].length),abs(b.length-rig.data.bones[names[1]].length))*1000}
+ row={'frame':f0,'stream':streamq,'kinematics':kin,'elder_hand_self':selfcross,'feet':{n:list(r.pose.bones[n].head)for n in ['l-foot','r-foot']},'over':ov,'rings':rings,'elder_cup_gaps_mm':gaps(CB,v,EL),'elder_pot_gaps_mm':gaps(PB,v,ER),'hero_cup_gaps_mm':gaps(CB,kv,KH),'mouth_rim_gap_mm':rg,'cup_xyz':list(cup.matrix_world.translation),'pot_xyz':list(pot.matrix_world.translation)};rows.append(row);print('AUDIT',f0,'sum',sum(ov.values()),ov,'rings',sum(sum(v for k,v in q.items()if k!='gap_mm')for q in rings),'lip',round(rg,2),flush=True)
+ json.dump(rows,open(f'{mode}_'+('all'if '--all'in sys.argv else 'sample')+'_qa.json','w'),indent=2)
