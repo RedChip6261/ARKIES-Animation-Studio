@@ -1,0 +1,104 @@
+[
+  {
+    "frame": 50,
+    "mode": "elder",
+    "elder_head_gaze_error_deg_before": 13.112517767641378,
+    "hero_head_gaze_error_deg_before": 9.847860660425471,
+    "elder_eye_gaze_errors_before_after_and_rotation_deg": {
+      "l": [
+        9.963973022542042,
+        0.0,
+        9.963856909326152
+      ],
+      "r": [
+        2.411920582501096,
+        0.0,
+        2.4118680754218516
+      ]
+    },
+    "hero_head_gaze_error_deg_after": 0.0,
+    "head_gap_mm": 0.0002403894931808364,
+    "changed_nonhead_pose_bones": [],
+    "camera": {
+      "target": [
+        -0.006346244364976883,
+        -0.2843080759048462,
+        1.2617096900939941
+      ],
+      "camera": [
+        -0.9163462519645691,
+        -0.8643080592155457,
+        1.361709713935852
+      ],
+      "lens": 47.0
+    }
+  },
+  {
+    "frame": 146,
+    "mode": "hero",
+    "elder_head_gaze_error_deg_before": 11.808374254123837,
+    "hero_head_gaze_error_deg_before": 18.146634417092052,
+    "elder_eye_gaze_errors_before_after_and_rotation_deg": {
+      "l": [
+        9.749331766553453,
+        0.0,
+        9.749191747675468
+      ],
+      "r": [
+        4.047769031409133,
+        0.0,
+        4.0478147082992075
+      ]
+    },
+    "hero_head_gaze_error_deg_after": 8.814208859739715,
+    "head_gap_mm": 0.0002403894931808364,
+    "changed_nonhead_pose_bones": [],
+    "camera": {
+      "target": [
+        -0.24733948707580566,
+        -0.1602046638727188,
+        1.1732821464538574
+      ],
+      "camera": [
+        0.3726605176925659,
+        -1.4302046298980713,
+        1.293282151222229
+      ],
+      "lens": 51.0
+    }
+  },
+  {
+    "frame": 198,
+    "mode": "reaction",
+    "elder_head_gaze_error_deg_before": 16.901024770987874,
+    "hero_head_gaze_error_deg_before": 8.12015918722887,
+    "elder_eye_gaze_errors_before_after_and_rotation_deg": {
+      "l": [
+        13.013004472755231,
+        3.01324382028326,
+        9.999892133613493
+      ],
+      "r": [
+        3.897069018222441,
+        0.0,
+        3.8970579191650394
+      ]
+    },
+    "hero_head_gaze_error_deg_after": 2.3925288216737837,
+    "head_gap_mm": 0.0002403894931808364,
+    "changed_nonhead_pose_bones": [],
+    "camera": {
+      "target": [
+        -0.00968765839934349,
+        -0.28777116537094116,
+        1.2616350650787354
+      ],
+      "camera": [
+        -0.9196876883506775,
+        -0.8677711486816406,
+        1.3616350889205933
+      ],
+      "lens": 47.0
+    }
+  }
+]
