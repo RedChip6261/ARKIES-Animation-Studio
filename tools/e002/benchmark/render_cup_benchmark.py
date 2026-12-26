@@ -9,7 +9,7 @@ for o in (cam,cam.data):
  if o.animation_data and o.animation_data.action:o.animation_data.action.use_fake_user=True
  if o.animation_data:o.animation_data_clear()
 cam.data.sensor_fit='VERTICAL';cam.rotation_mode='QUATERNION'
-for f in range(18,90):
+for f in [18,52,53,89]:
  s.frame_set(f);bpy.context.view_layer.update()
  if f<=52:target=c.matrix_world.translation+Vector((0,0,.068));dr=Vector((-.5,-.75,.9));lens=44
  else:target=Vector((-.08,-.29,1.015));dr=Vector((-.9,-1.95,.46));lens=36
