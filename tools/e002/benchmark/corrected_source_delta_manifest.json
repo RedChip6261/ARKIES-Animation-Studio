@@ -1,0 +1,108 @@
+{
+  "archive": "E002_Corrected_Exact_Native_Source_Delta.zip",
+  "bytes": 40489723,
+  "sha256": "bd530ae1e808186558120e1fb3e21e7311bc5a136459e72a2ed808950b3268c3",
+  "entry_count": 25,
+  "entries": {
+    "sources/E002_Opening_Prop_Continuity_Candidate.blend": {
+      "bytes": 11781763,
+      "sha256": "8f582995363219d4e2f0e61a1bb43b2926250d530d5ea392b5fc01be8b8bb4b4"
+    },
+    "sources/E002_Pour_Liquid_Contained_Candidate.blend": {
+      "bytes": 9255329,
+      "sha256": "e3be3ad621c43863a637cf8e95355ebd75cec018279e7cd593dc663f159fe2db"
+    },
+    "sources/E002_Thread_Prop_Continuity_Candidate.blend": {
+      "bytes": 8834775,
+      "sha256": "52da815cff74d75c60d9d60f92b49b058ad10894cfa4440755059ac66458643d"
+    },
+    "sources/E002_Cup_Handoff_NoSip_Directed_V2_Candidate.blend": {
+      "bytes": 10681465,
+      "sha256": "0e3e4695438ff899fd51afa49a494d93702c704f5b71ee5812d4f59c04ce3667"
+    },
+    "canonical/episode_002.json": {
+      "bytes": 16758,
+      "sha256": "1e6db91611cd763081b9984103fda9483fc564d1600d07b226544458fd3c989f"
+    },
+    "audio/Conversation_D01_D02_Original_PCM.wav": {
+      "bytes": 864044,
+      "sha256": "f505697cfc6afa2cd9f5c8fd004f8038391a8a409bb4881da9b3b28ec644f708"
+    },
+    "audio/E002_D01.wav": {
+      "bytes": 336482,
+      "sha256": "103d3bd9f4cffece356059dcc5832b483df20887decd689acf25aae0d98c653a"
+    },
+    "audio/E002_D02.wav": {
+      "bytes": 237054,
+      "sha256": "79517efe0d567ecc5e9b647724710321b8343a1929a52a2dafa501e509b676d6"
+    },
+    "qa/opening_prop_actor_audit.json": {
+      "bytes": 100550,
+      "sha256": "220e404b4cbfc1c9052609de2fe9074ee795472e0c84135e299ad834562c5405"
+    },
+    "qa/opening_repaired_static_props.json": {
+      "bytes": 1806,
+      "sha256": "276760226a59bb2433f45ce683e14187ccf0cae25e815fd25965010bba16e459"
+    },
+    "qa/thread_prop_actor_audit.json": {
+      "bytes": 44663,
+      "sha256": "602588ee186bea697a3bf31221cbc0e715aea3727e5a91875e6045301499679c"
+    },
+    "qa/thread_repaired_static_props.json": {
+      "bytes": 1806,
+      "sha256": "276760226a59bb2433f45ce683e14187ccf0cae25e815fd25965010bba16e459"
+    },
+    "qa/pour_liquid_repair_qa.json": {
+      "bytes": 33482,
+      "sha256": "a79aad164ca93c6b594c5440df6533cd3fdd4de033ad15f9681342c4d641a2ed"
+    },
+    "qa/pour_milk_actor_audit.json": {
+      "bytes": 39612,
+      "sha256": "0a6fcc17f89cc88b03d3bcadea6e0f22369ba555fe34dff5f31cf29e3016d5eb"
+    },
+    "qa/opening_thread_nonprop_preservation.json": {
+      "bytes": 502,
+      "sha256": "a31998d0da8b6d467ce295467e097ccaa2b1a6f70a9d0191b718690163a0db10"
+    },
+    "qa/handoff_all_no_sip_v2_qa.json": {
+      "bytes": 96951,
+      "sha256": "11d8cb1beb54ad40c3a219eef8363ce65633cda9b64afea599ddf3cff66e9b9b"
+    },
+    "qa/handoff_liquid_plane_all_qa.json": {
+      "bytes": 19298,
+      "sha256": "b9795239082c7b60208360b04c85d5a486048b37b4f7d7e1ce493e9f0ed9e194"
+    },
+    "qa/opening_prefix_geometry.json": {
+      "bytes": 36011,
+      "sha256": "d8b9fd6463e7c78ca4b47c470b6527895f658b7fef4eda3ddbc64094335912f1"
+    },
+    "qa/full_excerpt_geometry.json": {
+      "bytes": 53525,
+      "sha256": "5685790274ff83922b81db155d0391527cf5988975083c4eb86c774a7c45e9cc"
+    },
+    "scripts/render_corrected_opening_benchmark.py": {
+      "bytes": 889,
+      "sha256": "499aa00f4e124ef92ad15f5f55649efe0ff1126ce00c4f523c0e85070e8abec0"
+    },
+    "scripts/render_corrected_pour_benchmark.py": {
+      "bytes": 2354,
+      "sha256": "ed668911d90ace6201900a6768883d5cb03e676ed24e6569a8ff01e9bcb843c3"
+    },
+    "scripts/render_corrected_thread_benchmark.py": {
+      "bytes": 2282,
+      "sha256": "c66f9dcea83514e0bcee1e2ad8c95efeac04cac2a0913f86af43ff76a7fa4844"
+    },
+    "README.md": {
+      "bytes": 3083,
+      "sha256": "33196bfa7c548abfa0039bc658928dc512c8eeb5bacd52b0dda013f692853aff"
+    },
+    "verify_source_zip.py": {
+      "bytes": 378,
+      "sha256": "4739d94138b0533d9ed4758e2df62619165043cd44487b17926bf118ef122e6e"
+    },
+    "source_scope.json": {
+      "bytes": 3183,
+      "sha256": "dd46d91c94dbb04943f9aed2d7dde31a255a1c8be3c23a7dcf75bd0abba60649"
+    }
+  }
+}
