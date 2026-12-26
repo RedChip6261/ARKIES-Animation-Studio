@@ -1,0 +1,235 @@
+{
+  "original_source": {
+    "Thread": "52da815cff74d75c60d9d60f92b49b058ad10894cfa4440755059ac66458643d",
+    "Pour": "e3be3ad621c43863a637cf8e95355ebd75cec018279e7cd593dc663f159fe2db",
+    "Cup": "0e3e4695438ff899fd51afa49a494d93702c704f5b71ee5812d4f59c04ce3667",
+    "Opening": "8f582995363219d4e2f0e61a1bb43b2926250d530d5ea392b5fc01be8b8bb4b4"
+  },
+  "whole_range_archived": {
+    "opening_prop_actor_audit": {
+      "start": 1,
+      "end": 216,
+      "n": 216,
+      "max_overlaps": 0
+    },
+    "pour_milk_actor_audit": {
+      "start": 1,
+      "end": 96,
+      "n": 96,
+      "max_overlaps": 0
+    },
+    "thread_prop_actor_audit": {
+      "start": 25,
+      "end": 120,
+      "n": 96,
+      "max_overlaps": 0
+    },
+    "pour_1_96": {
+      "passed": 96,
+      "milk_wall_cross": 0,
+      "steady_stream_27_62_tip_gap_mm": [
+        0.99999,
+        1.00005
+      ],
+      "steady_stream_27_62_offset_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "cup_before_18_89": {
+      "n": 72,
+      "cup_wall_crossings": [
+        155,
+        169
+      ],
+      "outside_wall_margin_mm": [
+        6.74442,
+        6.74442
+      ]
+    },
+    "original_no_sip_53_89": {
+      "mouth_rim_gap_mm": [
+        247.74283,
+        264.82311
+      ],
+      "nearest_grip_surface_mm": [
+        0.64635,
+        0.64715
+      ]
+    }
+  },
+  "sampled_native": {
+    "Thread": {
+      "frames": [
+        25,
+        48,
+        65,
+        75,
+        82,
+        94,
+        120
+      ],
+      "pitcher_m": [
+        0.2675,
+        -0.61,
+        0.6527
+      ],
+      "cup_m": [
+        0.0675,
+        -0.61,
+        0.6527
+      ],
+      "portrait_or_lamp_name_matches": [],
+      "far_right_offset_mm": [
+        364.849,
+        365.10182
+      ],
+      "far_dark_count": [
+        554,
+        554
+      ],
+      "near_dark_count": [
+        0,
+        0
+      ],
+      "dark_axis_distance_mm": [
+        21.2879,
+        21.34571
+      ],
+      "nearest_to_elder_mm": [
+        8.533,
+        1.339,
+        0.347,
+        0.346,
+        0.344,
+        0.982,
+        11.53
+      ]
+    },
+    "Pour": {
+      "frames": [
+        1,
+        23,
+        24,
+        25,
+        26,
+        27,
+        32,
+        48,
+        59,
+        62,
+        63,
+        96
+      ],
+      "pitcher_m": [
+        -0.24,
+        -0.35,
+        0.85
+      ],
+      "cup_m": [
+        -0.06,
+        -0.34,
+        0.87
+      ],
+      "portrait_or_lamp_name_matches": [],
+      "steady_frames": [
+        27,
+        32,
+        48,
+        59,
+        62
+      ],
+      "steady_tip_to_liquid_mm": [
+        0.82332,
+        0.97966
+      ],
+      "steady_stream_lowest_radius_mm": [
+        0.38065,
+        3.66022
+      ],
+      "steady_spout_to_stream_mm": [
+        0.0231,
+        0.19515
+      ],
+      "steady_stream_cup_crossings": 0
+    },
+    "Cup": {
+      "frames": [
+        18,
+        31,
+        52,
+        71,
+        89
+      ],
+      "pitcher_m": [
+        0.237,
+        -0.615,
+        0.652
+      ],
+      "cup_m": [
+        -0.145,
+        -0.315,
+        0.84
+      ],
+      "portrait_or_lamp_name_matches": [],
+      "old_liquid_crossings": [
+        61,
+        67
+      ],
+      "old_pitcher_gap_mm": [
+        -0.50008,
+        -0.50008
+      ],
+      "head_base_minus_rim_z_mm": [
+        211.53027,
+        251.53029
+      ]
+    },
+    "Opening": {
+      "frames": [
+        1,
+        216
+      ],
+      "pitcher_m": [
+        0.2675,
+        -0.61,
+        0.6527
+      ],
+      "cup_m": [
+        0.0675,
+        -0.61,
+        0.6527
+      ],
+      "portrait_or_lamp_name_matches": []
+    }
+  },
+  "handoff_after": {
+    "sha256": "79cff10450b46497d93ec0f9a9da1d22fac2485d55261809920c6d92d40ec139",
+    "n": 72,
+    "pass": true,
+    "actor_inputs_actions_and_cup_preserved": true,
+    "liquid_height_mm": [
+      59.00002,
+      59.00002
+    ],
+    "liquid_radius_mm": [
+      37.06248,
+      37.06248
+    ],
+    "actor_sample_frames": [
+      18,
+      52,
+      89
+    ],
+    "max_actor_pitcher_overlaps_sampled": 0,
+    "vertical_gap_mm": [
+      0.19997,
+      0.19997
+    ],
+    "wall_crossings": 0,
+    "headbase_minus_rim_z_mm_sampled": [
+      211.53027,
+      251.53029
+    ]
+  }
+}

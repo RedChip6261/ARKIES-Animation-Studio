@@ -1,0 +1,43 @@
+{
+  "input_sha256": "8f582995363219d4e2f0e61a1bb43b2926250d530d5ea392b5fc01be8b8bb4b4",
+  "output_sha256": "221cc8a0fd054d1f7a16f84d1dd4ef147afc869bd9208170474fdc5661bc432b",
+  "authoring_script_sha256": "79c791b6e0ce85be8d288b932737ae608ffd300f0a11f58887dfeb026745fd9b",
+  "samples": {
+    "Lakshmi": {
+      "key_samples": 216,
+      "jaw_above_0_03_first_last": [
+        20,
+        101
+      ],
+      "peak_neck_step_deg": 0.375344,
+      "peak_head_step_deg": 0.978779,
+      "peak_jaw": 0.831894
+    },
+    "Krishna": {
+      "key_samples": 216,
+      "jaw_above_0_03_first_last": [
+        132,
+        190
+      ],
+      "peak_neck_step_deg": 0.274112,
+      "peak_head_step_deg": 0.75381,
+      "peak_jaw": 0.997155
+    }
+  },
+  "onset_note": "Mouth action is measured by existing jaw shape keys only. D01 and D02 timing is unchanged. No perceptual sync score.",
+  "neck_local": {
+    "frames": [
+      "94",
+      "1",
+      "128",
+      "199",
+      "50"
+    ],
+    "mean_log_strain_before": 0.1398304,
+    "mean_log_strain_after": 0.1321024,
+    "max_bone_gap_mm": 0.00024,
+    "blouse_pairs": 0,
+    "saree_pairs": 0,
+    "nonadjacent_self_pairs": 0
+  }
+}
