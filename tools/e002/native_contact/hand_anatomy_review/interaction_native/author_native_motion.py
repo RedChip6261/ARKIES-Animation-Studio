@@ -17,6 +17,7 @@ for f in range(1,145):
    for prop in ('location','rotation_quaternion','scale'):pb.keyframe_insert(prop,frame=f,group=pb.name)
  for keyname in ('Actual free black yarn pull','Actual free black yarn settle'):P.keys[keyname].keyframe_insert('value',frame=f)
  for ob in (P.body,P.proxy):
+  if not ob.data.shape_keys:continue
   for k in ob.data.shape_keys.key_blocks:
    if k.name in ('Natural eyelid blink','Worried quiet expression','Warm reassurance expression'):k.keyframe_insert('value',frame=f)
  if f%12==0:print('AUTHORED',f,flush=True)

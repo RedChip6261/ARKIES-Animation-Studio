@@ -86,7 +86,7 @@ class NativeInteraction:
    for o in self.s.objects:o.hide_viewport=hidden[o.name]
    bpy.context.view_layer.update()
  def _solve(self,f):
-  t=(f-1)/24;F,pull,settle=self.hero_pose(t);r=self.r;restore(r,self.base);reach=pulse(.05,2.0,4.5,5.8,t);uR=pulse(.15,1.45,4.55,5.65,t);uL=pulse(.8,2.64,4.22,5.55,t);close=pulse(.90,1.90,4.58,5.15,t)
+  t=(f-1)/24;F,pull,settle=self.hero_pose(t);r=self.r;restore(r,self.base);reach=pulse(.05,2.0,4.5,5.8,t);uR=pulse(.15,1.45,4.55,5.65,t);uL=pulse(.8,2.64,3.67,5.55,t);close=pulse(.90,1.90,4.58,5.15,t)
   pel=r.pose.bones['pelvis'];m=pel.matrix.copy();m.translation+=self.stage_shift;pel.matrix=m;bpy.context.view_layer.update()
   if self.sink:pelvis_sink(r,self.sink,self.stage_orig,shift=.003*reach)
   tilt=self.tilt;lean(r,tilt)
@@ -96,7 +96,7 @@ class NativeInteraction:
   # Actual selected tail point follows native forearm and existing yarn key.
   disp=F.to_3x3()@(self.taildir*(.005*pull-.0025*settle)*self.tailweight);Hl=F@self.Hl;Hl.translation+=disp;Hr=F@self.Hr
   Lrest=self.Hl.copy();Lrest.translation+=self.taildir*.065+Vector((.024,-.014,.012));Lrest=shifted(Lrest,Vector((0,0,0)),10,Vector((0,0,1)));Rrest=self.Hr.copy();Rrest.translation+=Vector((.018,.012,-.010));Rrest=shifted(Rrest,Vector((0,0,0)),0,Vector((0,0,1)))
-  Hleft=mlerp(Lrest,Hl,smooth(0.,.72,uL));Hleft.translation=Hl.translation+F.to_3x3()@self.taildir*(.065*(1-uL))+Vector((.024,-.014,.012))*(1-smooth(.25,.75,uL));Hleft.translation+=F.to_3x3()@self.taildir*(.002*pulse(4.17,4.28,4.40,4.60,t));Hright=mlerp(Rrest,Hr,uR);Hright.translation+=Vector((.008,.005,-.003))*math.sin(math.pi*uR)
+  Hleft=mlerp(Lrest,Hl,smooth(0.,.72,uL));Hleft.translation=Hl.translation+F.to_3x3()@self.taildir*(.065*(1-uL))+Vector((.024,-.014,.012))*(1-smooth(.25,.75,uL));Hleft.translation+=F.to_3x3()@self.taildir*(.003*pulse(3.60,3.84,4.28,4.60,t));Hright=mlerp(Rrest,Hr,uR);Hright.translation+=Vector((.008,.005,-.003))*math.sin(math.pi*uR)+Vector((0,-.0005,-.002))*(pulse(4.63,4.79,4.91,5.04,t)+pulse(1.02,1.12,1.19,1.32,t))
   # Only a non-contact ready/withdrawal pose may step toward shoulder if
   # target exceeds native reach. Never scale forearm/hand or clamp held wrist.
   for sd,H,u in [('l',Hleft,uL),('r',Hright,uR)]:

@@ -23,7 +23,11 @@ def audit():
  out={}
  for sd,starts in [('Near',[24855,24985,25115,25245,25375]),('Far',[29053,29183,29313,29443,29573])]:
   fs=[kf[np.all((kf>=j)&(kf<j+130),axis=1)]for j in starts];bs=[bvh(kv,q)for q in fs];out[sd]=sum(len(bs[i].overlap(bs[j]))for i in range(5)for j in range(i+1,5))
- result['krishna_interdigits']=out;return result
+ result['krishna_interdigits']=out
+ distal={}
+ for sd,starts in [('Near',[24855,24985,25115,25245,25375]),('Far',[29053,29183,29313,29443,29573])]:
+  fs=[kf[np.all((kf>=j+30)&(kf<j+130),axis=1)]for j in starts];bs=[bvh(kv,q)for q in fs];distal[sd]=sum(len(bs[i].overlap(bs[j]))for i in range(5)for j in range(i+1,5))
+ result['krishna_distal_interdigits']=distal;return result
 
 rows=[]
 for f in range(1,145):

@@ -1,0 +1,61 @@
+{
+  "full_actor": 0,
+  "actor_l": 0,
+  "actor_r": 0,
+  "elder_interhands": 0,
+  "skin_saree": 0,
+  "skin_blouse": 0,
+  "saree_vs_krishna": 0,
+  "blouse_vs_krishna": 0,
+  "elder_self_max": {
+    "l": 0,
+    "r": 0
+  },
+  "Krishna_distal_max": {
+    "Near": 0,
+    "Far": 0
+  },
+  "source_Krishna_ring_root_pairs": {
+    "Near": 20,
+    "Far": 22
+  },
+  "saree_blouse_layer_pair_range": [
+    626,
+    1652
+  ],
+  "native_frames": 144,
+  "elder_foot_drift_mm": 0.00023324006561187697,
+  "hero_head_travel_mm": 11.429819255225528,
+  "hero_wrist_travel_mm": 10.392538118124957,
+  "wrist_angles_range_deg": {
+    "l": [
+      49.9999763473498,
+      59.080596735665864
+    ],
+    "r": [
+      40.805541101799236,
+      50.87687359903647
+    ]
+  },
+  "contact_frames_64_87": {
+    "1": [
+      0.28207272407598794,
+      0.28555496828630567
+    ],
+    "2": [
+      0.37313601933419704,
+      0.3893391985911876
+    ]
+  },
+  "preview": {
+    "width": 180,
+    "height": 320,
+    "fps": 24,
+    "duration": 6,
+    "frames": 144,
+    "silent": true,
+    "sha256": "d213f46ed640714036be91a761f3309822c33de94129ff0fa796e4b27dc5f64a"
+  },
+  "native_blend_sha256": "a8f32965cc7824817154fa558e09fc88e98f3af555fad4a3a56a0c4a5cf1abe7",
+  "status": "PHYSICAL CONTACT GATE PASSED, VISUAL PRODUCTION GATE NOT PASSED"
+}
