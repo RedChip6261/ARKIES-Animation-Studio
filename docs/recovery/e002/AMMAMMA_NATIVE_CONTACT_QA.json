@@ -1,0 +1,5661 @@
+{
+  "status": "scoped hand-contact gate passed; NOT garment or production approval",
+  "source_commit": "2d2ea993b5072e292e26515e408b61615aa6073a",
+  "source_frame48": 1504,
+  "native_fps": 24,
+  "native_frame_count": 120,
+  "source_baseline_near_hand_forearm_cross_character_triangle_pairs": 271,
+  "rejected_support_transition_frames": [
+    {
+      "frame": 18,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 6,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        109.68126,
+        98.50996
+      ],
+      "support_digit_clearance_mm": [
+        10.25553,
+        6.12384,
+        5.47492,
+        9.09943,
+        0.01367
+      ],
+      "wrist_angles_deg": [
+        26.7975,
+        20.5234
+      ]
+    },
+    {
+      "frame": 19,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 12,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        108.26121,
+        95.71368
+      ],
+      "support_digit_clearance_mm": [
+        6.91407,
+        7.63953,
+        4.04366,
+        9.62966,
+        0.16044
+      ],
+      "wrist_angles_deg": [
+        27.1663,
+        19.7457
+      ]
+    },
+    {
+      "frame": 20,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 14,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        106.65052,
+        93.05701
+      ],
+      "support_digit_clearance_mm": [
+        4.06505,
+        7.03351,
+        4.3956,
+        10.1749,
+        0.20924
+      ],
+      "wrist_angles_deg": [
+        27.5771,
+        19.0939
+      ]
+    },
+    {
+      "frame": 26,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 8,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        88.4369,
+        75.93179
+      ],
+      "support_digit_clearance_mm": [
+        1.6638,
+        2.50634,
+        0.13974,
+        2.8433,
+        6.57974
+      ],
+      "wrist_angles_deg": [
+        30.4416,
+        16.7861
+      ]
+    },
+    {
+      "frame": 102,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 8,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        104.30623,
+        91.50534
+      ],
+      "support_digit_clearance_mm": [
+        1.73184,
+        2.57235,
+        0.22085,
+        2.62745,
+        6.36122
+      ],
+      "wrist_angles_deg": [
+        27.713,
+        16.8168
+      ]
+    },
+    {
+      "frame": 107,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 12,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        113.84071,
+        107.08456
+      ],
+      "support_digit_clearance_mm": [
+        5.94523,
+        7.52662,
+        3.71241,
+        9.78476,
+        0.33055
+      ],
+      "wrist_angles_deg": [
+        25.9047,
+        19.4598
+      ]
+    },
+    {
+      "frame": 108,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 6,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        9.71911,
+        6.12399,
+        5.07892,
+        8.98967,
+        0.12514
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        20.415
+      ]
+    }
+  ],
+  "author_checks": [
+    {
+      "frame": 1,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.63911,
+        51.43965,
+        61.88454,
+        63.85921,
+        62.95384
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.9429
+      ]
+    },
+    {
+      "frame": 2,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.63911,
+        51.43965,
+        61.88454,
+        63.85921,
+        62.95384
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.9429
+      ]
+    },
+    {
+      "frame": 3,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.64047,
+        51.44149,
+        61.88335,
+        63.85802,
+        62.95253
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.9421
+      ]
+    },
+    {
+      "frame": 4,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.89726,
+        51.8073,
+        61.47105,
+        63.40332,
+        62.53264
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.7899
+      ]
+    },
+    {
+      "frame": 5,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        53.45428,
+        52.87264,
+        60.0028,
+        61.62539,
+        60.97958
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.3957
+      ]
+    },
+    {
+      "frame": 6,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        53.20287,
+        54.56034,
+        57.66129,
+        58.77126,
+        58.54727
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        37.7947
+      ]
+    },
+    {
+      "frame": 7,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        51.44613,
+        56.7755,
+        54.69819,
+        54.845,
+        55.57832
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        37.0268
+      ]
+    },
+    {
+      "frame": 8,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        49.46139,
+        57.60423,
+        51.34928,
+        50.56222,
+        52.36661
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        36.131
+      ]
+    },
+    {
+      "frame": 9,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        47.28215,
+        54.95539,
+        47.64742,
+        46.28325,
+        49.11814
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        35.1409
+      ]
+    },
+    {
+      "frame": 10,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        44.90294,
+        52.21019,
+        43.96428,
+        42.31555,
+        45.93147
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        34.0822
+      ]
+    },
+    {
+      "frame": 11,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        42.34084,
+        49.51036,
+        40.67286,
+        38.94848,
+        42.8456
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        32.9744
+      ]
+    },
+    {
+      "frame": 12,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        39.37074,
+        47.01218,
+        38.03558,
+        36.52113,
+        39.94074
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        31.832
+      ]
+    },
+    {
+      "frame": 13,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        35.91682,
+        44.65141,
+        35.30448,
+        33.76016,
+        37.11077
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        30.6671
+      ]
+    },
+    {
+      "frame": 14,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        113.84658,
+        107.08928
+      ],
+      "support_digit_clearance_mm": [
+        32.37626,
+        42.41744,
+        32.66478,
+        30.58549,
+        34.31097
+      ],
+      "wrist_angles_deg": [
+        25.904,
+        29.4903
+      ]
+    },
+    {
+      "frame": 15,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        113.10928,
+        105.96643
+      ],
+      "support_digit_clearance_mm": [
+        28.82071,
+        38.87225,
+        30.18052,
+        27.39712,
+        31.46809
+      ],
+      "wrist_angles_deg": [
+        26.025,
+        28.3112
+      ]
+    },
+    {
+      "frame": 16,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        112.13659,
+        103.94726
+      ],
+      "support_digit_clearance_mm": [
+        25.3366,
+        35.06838,
+        27.96105,
+        24.25129,
+        28.60169
+      ],
+      "wrist_angles_deg": [
+        26.219,
+        27.1392
+      ]
+    },
+    {
+      "frame": 17,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        110.97827,
+        101.34611
+      ],
+      "support_digit_clearance_mm": [
+        21.93114,
+        31.3369,
+        26.12428,
+        21.23211,
+        25.68653
+      ],
+      "wrist_angles_deg": [
+        26.4791,
+        25.9834
+      ]
+    },
+    {
+      "frame": 18,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        109.68126,
+        98.50996
+      ],
+      "support_digit_clearance_mm": [
+        18.58309,
+        27.75946,
+        23.35402,
+        18.33232,
+        22.9528
+      ],
+      "wrist_angles_deg": [
+        26.7975,
+        24.8526
+      ]
+    },
+    {
+      "frame": 19,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        108.26121,
+        95.71368
+      ],
+      "support_digit_clearance_mm": [
+        15.5055,
+        24.43238,
+        19.61232,
+        15.50511,
+        20.64648
+      ],
+      "wrist_angles_deg": [
+        27.1663,
+        23.7553
+      ]
+    },
+    {
+      "frame": 20,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        106.65052,
+        93.05701
+      ],
+      "support_digit_clearance_mm": [
+        13.07683,
+        21.1473,
+        16.13255,
+        12.86086,
+        18.48958
+      ],
+      "wrist_angles_deg": [
+        27.5771,
+        22.7002
+      ]
+    },
+    {
+      "frame": 21,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        104.73746,
+        90.55886
+      ],
+      "support_digit_clearance_mm": [
+        11.3255,
+        18.03195,
+        13.11155,
+        11.09121,
+        16.40993
+      ],
+      "wrist_angles_deg": [
+        28.0212,
+        21.6956
+      ]
+    },
+    {
+      "frame": 22,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        102.51772,
+        88.28839
+      ],
+      "support_digit_clearance_mm": [
+        9.61243,
+        15.41834,
+        10.78338,
+        9.60189,
+        14.61288
+      ],
+      "wrist_angles_deg": [
+        28.49,
+        20.7498
+      ]
+    },
+    {
+      "frame": 23,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        99.88505,
+        85.97237
+      ],
+      "support_digit_clearance_mm": [
+        8.63593,
+        13.46117,
+        8.6808,
+        8.02049,
+        13.43597
+      ],
+      "wrist_angles_deg": [
+        28.9749,
+        19.8712
+      ]
+    },
+    {
+      "frame": 24,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        96.73069,
+        83.29502
+      ],
+      "support_digit_clearance_mm": [
+        7.17849,
+        10.84624,
+        6.48588,
+        6.97585,
+        12.40052
+      ],
+      "wrist_angles_deg": [
+        29.4672,
+        19.0678
+      ]
+    },
+    {
+      "frame": 25,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        92.94076,
+        80.03461
+      ],
+      "support_digit_clearance_mm": [
+        5.26601,
+        8.42827,
+        4.80793,
+        6.7046,
+        11.46446
+      ],
+      "wrist_angles_deg": [
+        29.9588,
+        18.3481
+      ]
+    },
+    {
+      "frame": 26,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        88.4369,
+        75.93179
+      ],
+      "support_digit_clearance_mm": [
+        3.61409,
+        6.31614,
+        3.96529,
+        6.68061,
+        10.88861
+      ],
+      "wrist_angles_deg": [
+        30.4416,
+        17.7204
+      ]
+    },
+    {
+      "frame": 27,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        83.2032,
+        70.83654
+      ],
+      "support_digit_clearance_mm": [
+        2.3766,
+        4.53527,
+        3.50709,
+        6.47261,
+        10.72663
+      ],
+      "wrist_angles_deg": [
+        30.9082,
+        17.1931
+      ]
+    },
+    {
+      "frame": 28,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        77.68329,
+        65.40752
+      ],
+      "support_digit_clearance_mm": [
+        1.53214,
+        3.11488,
+        2.42047,
+        6.29606,
+        10.36531
+      ],
+      "wrist_angles_deg": [
+        31.3517,
+        16.7747
+      ]
+    },
+    {
+      "frame": 29,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        72.09776,
+        59.89185
+      ],
+      "support_digit_clearance_mm": [
+        0.92306,
+        2.09082,
+        1.64274,
+        5.34721,
+        10.21088
+      ],
+      "wrist_angles_deg": [
+        31.7657,
+        16.4743
+      ]
+    },
+    {
+      "frame": 30,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        66.49344,
+        54.3631
+      ],
+      "support_digit_clearance_mm": [
+        0.57065,
+        1.49776,
+        1.19262,
+        4.79981,
+        10.16504
+      ],
+      "wrist_angles_deg": [
+        32.1448,
+        16.3009
+      ]
+    },
+    {
+      "frame": 31,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        60.9125,
+        48.89033
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        32.4842,
+        16.2599
+      ]
+    },
+    {
+      "frame": 32,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        55.3651,
+        43.49158
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        32.7802,
+        16.2599
+      ]
+    },
+    {
+      "frame": 33,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        49.89655,
+        38.1692
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0302,
+        16.2599
+      ]
+    },
+    {
+      "frame": 34,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        44.59252,
+        33.02834
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.2328,
+        16.2599
+      ]
+    },
+    {
+      "frame": 35,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        39.48795,
+        28.16609
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.3877,
+        16.2599
+      ]
+    },
+    {
+      "frame": 36,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        34.5618,
+        23.64555
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.496,
+        16.2599
+      ]
+    },
+    {
+      "frame": 37,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        29.93047,
+        19.42419
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5602,
+        16.2599
+      ]
+    },
+    {
+      "frame": 38,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        25.58163,
+        14.93711
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.584,
+        16.2599
+      ]
+    },
+    {
+      "frame": 39,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        21.44557,
+        10.75646
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5724,
+        16.2599
+      ]
+    },
+    {
+      "frame": 40,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        17.4975,
+        7.18428
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5314,
+        16.2599
+      ]
+    },
+    {
+      "frame": 41,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        14.04816,
+        4.41526
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.4683,
+        16.2599
+      ]
+    },
+    {
+      "frame": 42,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        10.96686,
+        2.3129
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.3905,
+        16.2599
+      ]
+    },
+    {
+      "frame": 43,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        8.0502,
+        1.60048
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.3063,
+        16.2599
+      ]
+    },
+    {
+      "frame": 44,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        5.66272,
+        1.57604
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.2236,
+        16.2599
+      ]
+    },
+    {
+      "frame": 45,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        3.81714,
+        1.8354
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.1502,
+        16.2599
+      ]
+    },
+    {
+      "frame": 46,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        2.51427,
+        1.12361
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0932,
+        16.2599
+      ]
+    },
+    {
+      "frame": 47,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.7873,
+        0.6485
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0584,
+        16.2599
+      ]
+    },
+    {
+      "frame": 48,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 49,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 50,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 51,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 52,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 53,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 54,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 55,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 56,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 57,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 58,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 59,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 60,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 61,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 62,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 63,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 64,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 65,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 66,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 67,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 68,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 69,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 70,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 71,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 72,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 73,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 74,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 75,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 76,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 77,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 78,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 79,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 80,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.61547,
+        0.50484
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0494,
+        16.2599
+      ]
+    },
+    {
+      "frame": 81,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        1.89003,
+        0.73224
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0636,
+        16.2599
+      ]
+    },
+    {
+      "frame": 82,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        3.05623,
+        1.45553
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.1176,
+        16.2599
+      ]
+    },
+    {
+      "frame": 83,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        5.11455,
+        1.61861
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.2026,
+        16.2599
+      ]
+    },
+    {
+      "frame": 84,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        8.02712,
+        1.60162
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.3055,
+        16.2599
+      ]
+    },
+    {
+      "frame": 85,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        11.77352,
+        2.69699
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.411,
+        16.2599
+      ]
+    },
+    {
+      "frame": 86,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        15.74987,
+        5.7061
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.503,
+        16.2599
+      ]
+    },
+    {
+      "frame": 87,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        20.51418,
+        9.87787
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5654,
+        16.2599
+      ]
+    },
+    {
+      "frame": 88,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        25.72842,
+        15.0885
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5838,
+        16.2599
+      ]
+    },
+    {
+      "frame": 89,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        31.26299,
+        20.63799
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.5456,
+        16.2599
+      ]
+    },
+    {
+      "frame": 90,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        37.27873,
+        26.12855
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.4414,
+        16.2599
+      ]
+    },
+    {
+      "frame": 91,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        43.64655,
+        32.11418
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.2646,
+        16.2599
+      ]
+    },
+    {
+      "frame": 92,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        50.31899,
+        38.57906
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        33.0124,
+        16.2599
+      ]
+    },
+    {
+      "frame": 93,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        57.24126,
+        45.31736
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        32.6848,
+        16.2599
+      ]
+    },
+    {
+      "frame": 94,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        64.25658,
+        52.16404
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        32.2856,
+        16.2599
+      ]
+    },
+    {
+      "frame": 95,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        71.31824,
+        59.12135
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        31.8207,
+        16.2599
+      ]
+    },
+    {
+      "frame": 96,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        78.35989,
+        66.07399
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        31.2992,
+        16.2599
+      ]
+    },
+    {
+      "frame": 97,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        85.27941,
+        72.88712
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        30.7321,
+        16.2599
+      ]
+    },
+    {
+      "frame": 98,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        91.9065,
+        79.40358
+      ],
+      "support_digit_clearance_mm": [
+        0.48762,
+        1.35781,
+        1.08663,
+        4.67251,
+        10.15445
+      ],
+      "wrist_angles_deg": [
+        30.1323,
+        16.2599
+      ]
+    },
+    {
+      "frame": 99,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        96.94074,
+        83.73258
+      ],
+      "support_digit_clearance_mm": [
+        0.63986,
+        1.61414,
+        1.28093,
+        4.90611,
+        10.17406
+      ],
+      "wrist_angles_deg": [
+        29.5144,
+        16.3348
+      ]
+    },
+    {
+      "frame": 100,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        100.25512,
+        86.25575
+      ],
+      "support_digit_clearance_mm": [
+        1.23422,
+        2.61356,
+        2.03977,
+        5.83145,
+        10.27244
+      ],
+      "wrist_angles_deg": [
+        28.894,
+        16.6275
+      ]
+    },
+    {
+      "frame": 101,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        102.50922,
+        88.37748
+      ],
+      "support_digit_clearance_mm": [
+        2.23491,
+        4.29648,
+        3.32373,
+        6.45649,
+        10.70822
+      ],
+      "wrist_angles_deg": [
+        28.2878,
+        17.1227
+      ]
+    },
+    {
+      "frame": 102,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        104.30623,
+        91.50534
+      ],
+      "support_digit_clearance_mm": [
+        3.8278,
+        6.58773,
+        4.0619,
+        6.65427,
+        10.93538
+      ],
+      "wrist_angles_deg": [
+        27.713,
+        17.8011
+      ]
+    },
+    {
+      "frame": 103,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        106.04638,
+        95.66073
+      ],
+      "support_digit_clearance_mm": [
+        6.04897,
+        9.42624,
+        5.45368,
+        6.76976,
+        11.85049
+      ],
+      "wrist_angles_deg": [
+        27.1868,
+        18.6444
+      ]
+    },
+    {
+      "frame": 104,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        108.12206,
+        100.33224
+      ],
+      "support_digit_clearance_mm": [
+        8.22252,
+        12.73569,
+        7.98096,
+        7.63721,
+        13.13195
+      ],
+      "wrist_angles_deg": [
+        26.7266,
+        19.6346
+      ]
+    },
+    {
+      "frame": 105,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        110.44679,
+        103.94988
+      ],
+      "support_digit_clearance_mm": [
+        9.61802,
+        15.42876,
+        10.79232,
+        9.60703,
+        14.61938
+      ],
+      "wrist_angles_deg": [
+        26.3492,
+        20.7539
+      ]
+    },
+    {
+      "frame": 106,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        112.57947,
+        105.92993
+      ],
+      "support_digit_clearance_mm": [
+        11.92465,
+        18.9002,
+        13.93702,
+        11.5141,
+        17.01107
+      ],
+      "wrist_angles_deg": [
+        26.0703,
+        21.9846
+      ]
+    },
+    {
+      "frame": 107,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        113.84071,
+        107.08456
+      ],
+      "support_digit_clearance_mm": [
+        14.39088,
+        23.13692,
+        18.11559,
+        14.32905,
+        19.7381
+      ],
+      "wrist_angles_deg": [
+        25.9047,
+        23.3089
+      ]
+    },
+    {
+      "frame": 108,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        18.16837,
+        27.31458,
+        22.8643,
+        17.97021,
+        22.63107
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        24.7091
+      ]
+    },
+    {
+      "frame": 109,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        22.50071,
+        31.95086,
+        26.46267,
+        21.8019,
+        26.20429
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        26.1669
+      ]
+    },
+    {
+      "frame": 110,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        26.94977,
+        36.97561,
+        29.54607,
+        26.46081,
+        30.32525
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        27.6638
+      ]
+    },
+    {
+      "frame": 111,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        31.54241,
+        42.18269,
+        33.5423,
+        31.7582,
+        34.72441
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        29.1809
+      ]
+    },
+    {
+      "frame": 112,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        36.13291,
+        45.96942,
+        38.05208,
+        37.4173,
+        39.35396
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        30.6984
+      ]
+    },
+    {
+      "frame": 113,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        40.60408,
+        49.58566,
+        42.76419,
+        43.25039,
+        44.06066
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        32.1955
+      ]
+    },
+    {
+      "frame": 114,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        44.85057,
+        53.20573,
+        47.43548,
+        48.81337,
+        48.68937
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        33.649
+      ]
+    },
+    {
+      "frame": 115,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        48.14763,
+        56.62063,
+        51.80482,
+        53.49974,
+        53.02729
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        35.0309
+      ]
+    },
+    {
+      "frame": 116,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        50.87603,
+        57.94529,
+        55.6228,
+        57.56802,
+        56.84122
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        36.3022
+      ]
+    },
+    {
+      "frame": 117,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        53.11548,
+        55.01208,
+        58.64625,
+        60.75311,
+        59.85754
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        37.4068
+      ]
+    },
+    {
+      "frame": 118,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        53.97272,
+        52.92545,
+        60.64054,
+        62.74427,
+        61.79999
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.2688
+      ]
+    },
+    {
+      "frame": 119,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.91115,
+        51.74199,
+        61.6314,
+        63.63194,
+        62.71861
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.8032
+      ]
+    },
+    {
+      "frame": 120,
+      "near_actor_pairs": 0,
+      "far_actor_pairs": 0,
+      "elder_hand_pairs": 0,
+      "nonadjacent_digit_pairs": {},
+      "near_thumb_index_clearance_mm": [
+        114.16107,
+        107.3786
+      ],
+      "support_digit_clearance_mm": [
+        52.63911,
+        51.43965,
+        61.88454,
+        63.85921,
+        62.95384
+      ],
+      "wrist_angles_deg": [
+        25.8624,
+        38.9429
+      ]
+    }
+  ],
+  "independent_native_replay": {
+    "native_action": "Lakshmi armatureAction.001",
+    "frames": 120,
+    "fps": 24,
+    "bad_contact_frames": [],
+    "scope": "Reloaded saved .blend with all original modifier states, actual skin mesh, exact frozen target and no excluded crossings. Adjacent topologically shared digit triangles only excluded. Garment contact is sampled warning, not a garment pass.",
+    "rows": [
+      {
+        "frame": 1,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06922078132629395,
+            -0.22857746481895447,
+            0.724330484867096
+          ]
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 76
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 318
+          }
+        }
+      },
+      {
+        "frame": 2,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06922078132629395,
+            -0.22857746481895447,
+            0.724330484867096
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 3,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06922189891338348,
+            -0.22857806086540222,
+            0.7243318557739258
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0018664559482261607
+        }
+      },
+      {
+        "frame": 4,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06939676403999329,
+            -0.22866535186767578,
+            0.7246164083480835
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.3452067479350917
+        }
+      },
+      {
+        "frame": 5,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06985723227262497,
+            -0.22889567911624908,
+            0.7253646850585938
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.908294918899546
+        }
+      },
+      {
+        "frame": 6,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07058126479387283,
+            -0.22925768792629242,
+            0.7265411019325256
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 1.4280161700937855
+        }
+      },
+      {
+        "frame": 7,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.0715462937951088,
+            -0.2297402024269104,
+            0.7281092405319214
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 1.9034599508889383
+        }
+      },
+      {
+        "frame": 8,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07273022085428238,
+            -0.2303321808576584,
+            0.730033278465271
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 2.335389423382261
+        }
+      },
+      {
+        "frame": 9,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07411091029644012,
+            -0.23102249205112457,
+            0.7322767376899719
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 2.723222714210927
+        }
+      },
+      {
+        "frame": 10,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07566595077514648,
+            -0.23179994523525238,
+            0.7348036170005798
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 3.0671979492636425
+        }
+      },
+      {
+        "frame": 11,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07737309485673904,
+            -0.2326536327600479,
+            0.7375777959823608
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 3.3673716731853562
+        }
+      },
+      {
+        "frame": 12,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07921018451452255,
+            -0.23357205092906952,
+            0.7405630946159363
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 3.6235890933428925
+        }
+      },
+      {
+        "frame": 13,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.08115485310554504,
+            -0.23454447090625763,
+            0.7437233924865723
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 3.8359899675070057
+        }
+      },
+      {
+        "frame": 14,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09759245067834854,
+            -0.5120197534561157,
+            0.9634612798690796
+          ],
+          "r": [
+            -0.08318512886762619,
+            -0.23555970191955566,
+            0.747022271156311
+          ]
+        },
+        "delta_mm": {
+          "l": 0.32955589340721986,
+          "r": 4.004411851275
+        }
+      },
+      {
+        "frame": 15,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09782669693231583,
+            -0.5112031698226929,
+            0.9630067348480225
+          ],
+          "r": [
+            -0.08527839928865433,
+            -0.23660624027252197,
+            0.7504240870475769
+          ]
+        },
+        "delta_mm": {
+          "l": 0.963478756402858,
+          "r": 4.129088862306387
+        }
+      },
+      {
+        "frame": 16,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09820561110973358,
+            -0.5098824501037598,
+            0.962272047996521
+          ],
+          "r": [
+            -0.08741268515586853,
+            -0.2376733422279358,
+            0.7538922429084778
+          ]
+        },
+        "delta_mm": {
+          "l": 1.558088982483375,
+          "r": 4.209749080339466
+        }
+      },
+      {
+        "frame": 17,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09871993213891983,
+            -0.5080905556678772,
+            0.9612745642662048
+          ],
+          "r": [
+            -0.08956561982631683,
+            -0.23874980211257935,
+            0.7573907971382141
+          ]
+        },
+        "delta_mm": {
+          "l": 2.1143286584300887,
+          "r": 4.246619264447083
+        }
+      },
+      {
+        "frame": 18,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09936022758483887,
+            -0.5058594346046448,
+            0.9600328803062439
+          ],
+          "r": [
+            -0.09171494841575623,
+            -0.23982453346252441,
+            0.7608835697174072
+          ]
+        },
+        "delta_mm": {
+          "l": 2.632424414460846,
+          "r": 4.2395896763573635
+        }
+      },
+      {
+        "frame": 19,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10011690109968185,
+            -0.5032223463058472,
+            0.958565354347229
+          ],
+          "r": [
+            -0.0938386395573616,
+            -0.2408863753080368,
+            0.7643344402313232
+          ]
+        },
+        "delta_mm": {
+          "l": 3.111337674433199,
+          "r": 4.188804045828811
+        }
+      },
+      {
+        "frame": 20,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10098068416118622,
+            -0.5002121329307556,
+            0.9568901658058167
+          ],
+          "r": [
+            -0.09591410309076309,
+            -0.2419242262840271,
+            0.7677070498466492
+          ]
+        },
+        "delta_mm": {
+          "l": 3.5515859324086345,
+          "r": 4.093797619292242
+        }
+      },
+      {
+        "frame": 21,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10194229334592819,
+            -0.49686121940612793,
+            0.9550251364707947
+          ],
+          "r": [
+            -0.09791944921016693,
+            -0.24292679131031036,
+            0.7709656357765198
+          ]
+        },
+        "delta_mm": {
+          "l": 3.953687943251184,
+          "r": 3.955367518303475
+        }
+      },
+      {
+        "frame": 22,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10299226641654968,
+            -0.4932025372982025,
+            0.952988862991333
+          ],
+          "r": [
+            -0.0998322069644928,
+            -0.24388307332992554,
+            0.7740739583969116
+          ]
+        },
+        "delta_mm": {
+          "l": 4.31680527890043,
+          "r": 3.7729016895202103
+        }
+      },
+      {
+        "frame": 23,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10412092506885529,
+            -0.4892687499523163,
+            0.950799822807312
+          ],
+          "r": [
+            -0.10163014382123947,
+            -0.24478209018707275,
+            0.7769953012466431
+          ]
+        },
+        "delta_mm": {
+          "l": 4.641169083490012,
+          "r": 3.5461320870251676
+        }
+      },
+      {
+        "frame": 24,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10531935095787048,
+            -0.48509272933006287,
+            0.9484758973121643
+          ],
+          "r": [
+            -0.10329099744558334,
+            -0.24561245739459991,
+            0.7796944379806519
+          ]
+        },
+        "delta_mm": {
+          "l": 4.927068310517212,
+          "r": 3.2761690175902958
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 107
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 208
+          }
+        }
+      },
+      {
+        "frame": 25,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10657785832881927,
+            -0.4807070791721344,
+            0.946034848690033
+          ],
+          "r": [
+            -0.10479269921779633,
+            -0.2463633418083191,
+            0.7821346521377563
+          ]
+        },
+        "delta_mm": {
+          "l": 5.174600051903074,
+          "r": 2.962023085608896
+        }
+      },
+      {
+        "frame": 26,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.1078869178891182,
+            -0.47614437341690063,
+            0.9434961080551147
+          ],
+          "r": [
+            -0.10611268877983093,
+            -0.24702346324920654,
+            0.7842797040939331
+          ]
+        },
+        "delta_mm": {
+          "l": 5.383040571458841,
+          "r": 2.603724367904763
+        }
+      },
+      {
+        "frame": 27,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10923758149147034,
+            -0.47143813967704773,
+            0.9408765435218811
+          ],
+          "r": [
+            -0.10722916573286057,
+            -0.2475816309452057,
+            0.7860938310623169
+          ]
+        },
+        "delta_mm": {
+          "l": 5.5529312881444435,
+          "r": 2.202073704688641
+        }
+      },
+      {
+        "frame": 28,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11062003672122955,
+            -0.46662023663520813,
+            0.9381954669952393
+          ],
+          "r": [
+            -0.10811936855316162,
+            -0.2480267733335495,
+            0.7875404953956604
+          ]
+        },
+        "delta_mm": {
+          "l": 5.684324323013268,
+          "r": 1.7559756813583083
+        }
+      },
+      {
+        "frame": 29,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11202508956193924,
+            -0.46172377467155457,
+            0.9354705214500427
+          ],
+          "r": [
+            -0.1087614968419075,
+            -0.24834778904914856,
+            0.7885839343070984
+          ]
+        },
+        "delta_mm": {
+          "l": 5.777096203197641,
+          "r": 1.266548295981537
+        }
+      },
+      {
+        "frame": 30,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11344331502914429,
+            -0.45678165555000305,
+            0.9327201247215271
+          ],
+          "r": [
+            -0.10913312435150146,
+            -0.24853351712226868,
+            0.7891878485679626
+          ]
+        },
+        "delta_mm": {
+          "l": 5.8310022873524305,
+          "r": 0.733017301070639
+        }
+      },
+      {
+        "frame": 31,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11486514657735825,
+            -0.4518260955810547,
+            0.9299623966217041
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.846729263195505,
+          "r": 0.17298490014901127
+        }
+      },
+      {
+        "frame": 32,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11628174036741257,
+            -0.44689062237739563,
+            0.9272153377532959
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.823398212276247,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 33,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11768299341201782,
+            -0.44200724363327026,
+            0.9244979023933411
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.761540824388941,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 34,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11905982345342636,
+            -0.43720898032188416,
+            0.9218271970748901
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.661418420868347,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 35,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12040291726589203,
+            -0.43252846598625183,
+            0.9192225933074951
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.522234813892377,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 36,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12170273810625076,
+            -0.4279988706111908,
+            0.9167016744613647
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.344324159171812,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 37,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12294992059469223,
+            -0.4236525297164917,
+            0.9142828583717346
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.128042024809156,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 38,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12413514405488968,
+            -0.41952237486839294,
+            0.9119846224784851
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 4.872865867266837,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 39,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.1252487748861313,
+            -0.4156409800052643,
+            0.9098242521286011
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 4.57958506556283,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 40,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12628190219402313,
+            -0.4120412766933441,
+            0.9078205823898315
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 4.247341327783122,
+          "r": 0.0
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 105
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 280
+          }
+        }
+      },
+      {
+        "frame": 41,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12722447514533997,
+            -0.4087560474872589,
+            0.9059928059577942
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 3.875814905377758,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 42,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12806759774684906,
+            -0.4058176279067993,
+            0.9043575525283813
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 3.4668745720106373,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 43,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12880192697048187,
+            -0.40325927734375,
+            0.902933657169342
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 3.0185882818363465,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 44,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12941771745681763,
+            -0.4011131525039673,
+            0.9017394185066223
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 2.5320457252771966,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 45,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12990562617778778,
+            -0.39941272139549255,
+            0.9007928371429443
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 2.00637414468563,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 46,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.1302565485239029,
+            -0.3981901705265045,
+            0.9001126885414124
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 1.4423519793859767,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 47,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13046060502529144,
+            -0.3974786698818207,
+            0.8997166156768799
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.8394914705759692,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 48,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.2116307966196994,
+          "r": 0.0
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 105
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 280
+          }
+        }
+      },
+      {
+        "frame": 49,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 50,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 51,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 52,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 53,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 54,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 55,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 56,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 57,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 58,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 59,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 60,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 61,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 62,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 63,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 64,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 105
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 280
+          }
+        }
+      },
+      {
+        "frame": 65,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 66,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 67,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 68,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 69,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 70,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 71,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 72,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 73,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 74,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 75,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 76,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 77,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 78,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 79,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 80,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13051216304302216,
+            -0.397299200296402,
+            0.8996170163154602
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 81,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.1304306983947754,
+            -0.3975832462310791,
+            0.8997746706008911
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 0.3349230576193246,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 82,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.13010939955711365,
+            -0.39870283007621765,
+            0.9003978967666626
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 1.321026790532227,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 83,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12956222891807556,
+            -0.40060973167419434,
+            0.9014588594436646
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 2.249735816071759,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 84,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12880773842334747,
+            -0.40323880314826965,
+            0.9029222726821899
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 3.102072076301352,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 85,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12786509096622467,
+            -0.406524121761322,
+            0.9047505259513855
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 3.876133727795914,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 86,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12675268948078156,
+            -0.41040030121803284,
+            0.9069075584411621
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 4.573291315479991,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 87,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12548981606960297,
+            -0.4148014485836029,
+            0.909356951713562
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.192732854706287,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 88,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12409495562314987,
+            -0.4196619987487793,
+            0.9120620489120483
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 5.734817636064825,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 89,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12258719652891159,
+            -0.42491650581359863,
+            0.914986252784729
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 6.1995282937738905,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 90,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.12098516523838043,
+            -0.43049925565719604,
+            0.9180934429168701
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 6.586974326568576,
+          "r": 0.0
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 105
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 280
+          }
+        }
+      },
+      {
+        "frame": 91,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11930800974369049,
+            -0.4363444149494171,
+            0.9213460087776184
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 6.89622538187413,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 92,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11757402122020721,
+            -0.44238656759262085,
+            0.9247090816497803
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.129136235762122,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 93,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11580263823270798,
+            -0.44856005907058716,
+            0.9281446933746338
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.2837643065213244,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 94,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11401209235191345,
+            -0.4547991454601288,
+            0.9316168427467346
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.361254969622373,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 95,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.11222194135189056,
+            -0.4610382616519928,
+            0.9350888133049011
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.361099740866049,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 96,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.110450379550457,
+            -0.46721169352531433,
+            0.9385243654251099
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.283729250300222,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 97,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10871664434671402,
+            -0.47325384616851807,
+            0.9418871998786926
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 7.128962158478286,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 98,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10703932493925095,
+            -0.4790991544723511,
+            0.94514000415802
+          ],
+          "r": [
+            -0.10922074317932129,
+            -0.2485775202512741,
+            0.7893303632736206
+          ]
+        },
+        "delta_mm": {
+          "l": 6.8965037482400104,
+          "r": 0.0
+        }
+      },
+      {
+        "frame": 99,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10543739050626755,
+            -0.4846815764904022,
+            0.9482470750808716
+          ],
+          "r": [
+            -0.1090603917837143,
+            -0.24849708378314972,
+            0.7890693545341492
+          ]
+        },
+        "delta_mm": {
+          "l": 6.586616686049424,
+          "r": 0.3167146251488022
+        }
+      },
+      {
+        "frame": 100,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10392942279577255,
+            -0.48993611335754395,
+            0.9511710405349731
+          ],
+          "r": [
+            -0.10843385010957718,
+            -0.2481839507818222,
+            0.7880513072013855
+          ]
+        },
+        "delta_mm": {
+          "l": 6.19949181942057,
+          "r": 1.2357293921086523
+        }
+      },
+      {
+        "frame": 101,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10253452509641647,
+            -0.4947967827320099,
+            0.9538765549659729
+          ],
+          "r": [
+            -0.10737865418195724,
+            -0.24765625596046448,
+            0.7863369584083557
+          ]
+        },
+        "delta_mm": {
+          "l": 5.735124720921633,
+          "r": 2.0810795575677354
+        }
+      },
+      {
+        "frame": 102,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.1012716144323349,
+            -0.4991980791091919,
+            0.956325888633728
+          ],
+          "r": [
+            -0.1059425100684166,
+            -0.24693819880485535,
+            0.7840030789375305
+          ]
+        },
+        "delta_mm": {
+          "l": 5.1928400877177445,
+          "r": 2.832862408098093
+        }
+      },
+      {
+        "frame": 103,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.10015922784805298,
+            -0.5030741095542908,
+            0.9584829807281494
+          ],
+          "r": [
+            -0.10417284071445465,
+            -0.24605339765548706,
+            0.7811276316642761
+          ]
+        },
+        "delta_mm": {
+          "l": 4.573189492429774,
+          "r": 3.4903868050370432
+        }
+      },
+      {
+        "frame": 104,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09921655803918839,
+            -0.5063596963882446,
+            0.9603112936019897
+          ],
+          "r": [
+            -0.10211747139692307,
+            -0.24502576887607574,
+            0.777787446975708
+          ]
+        },
+        "delta_mm": {
+          "l": 3.876394616321142,
+          "r": 4.0543059957825465
+        }
+      },
+      {
+        "frame": 105,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09846214950084686,
+            -0.5089886784553528,
+            0.9617742300033569
+          ],
+          "r": [
+            -0.09982379525899887,
+            -0.24387899041175842,
+            0.7740603685379028
+          ]
+        },
+        "delta_mm": {
+          "l": 3.1017514204529877,
+          "r": 4.524065068634785
+        }
+      },
+      {
+        "frame": 106,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09791496396064758,
+            -0.5108954906463623,
+            0.9628356099128723
+          ],
+          "r": [
+            -0.09733979403972626,
+            -0.24263697862625122,
+            0.7700235843658447
+          ]
+        },
+        "delta_mm": {
+          "l": 2.2498604406591807,
+          "r": 4.899845018454515
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 104
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 196
+          }
+        }
+      },
+      {
+        "frame": 107,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09759386628866196,
+            -0.5120147466659546,
+            0.9634586572647095
+          ],
+          "r": [
+            -0.09471285343170166,
+            -0.24132351577281952,
+            0.7657549381256104
+          ]
+        },
+        "delta_mm": {
+          "l": 1.3206156662892308,
+          "r": 5.18144211421949
+        }
+      },
+      {
+        "frame": 108,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.09199069440364838,
+            -0.2399623841047287,
+            0.7613314390182495
+          ]
+        },
+        "delta_mm": {
+          "l": 0.3353807862167419,
+          "r": 5.369373618092207
+        }
+      },
+      {
+        "frame": 109,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.0892207995057106,
+            -0.23857736587524414,
+            0.7568305134773254
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 5.463416899166046
+        }
+      },
+      {
+        "frame": 110,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.08645105361938477,
+            -0.23719251155853271,
+            0.752329409122467
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 5.463447092568591
+        }
+      },
+      {
+        "frame": 111,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.08372878283262253,
+            -0.23583152890205383,
+            0.7479059100151062
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 5.369392515142652
+        }
+      },
+      {
+        "frame": 112,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.08110189437866211,
+            -0.23451799154281616,
+            0.743636965751648
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 5.181680093519672
+        }
+      },
+      {
+        "frame": 113,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07861781120300293,
+            -0.23327597975730896,
+            0.7396004796028137
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 4.899641160305629
+        }
+      },
+      {
+        "frame": 114,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07632429897785187,
+            -0.23212920129299164,
+            0.7358733415603638
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 4.524031093619081
+        }
+      },
+      {
+        "frame": 115,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07426879554986954,
+            -0.23110154271125793,
+            0.7325335144996643
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 4.054087031637777
+        }
+      },
+      {
+        "frame": 116,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07249931246042252,
+            -0.23021672666072845,
+            0.7296577095985413
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 3.4905906961408366
+        }
+      },
+      {
+        "frame": 117,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.0710631012916565,
+            -0.22949862480163574,
+            0.7273239493370056
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 2.832809574569319
+        }
+      },
+      {
+        "frame": 118,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.07000776380300522,
+            -0.22897103428840637,
+            0.7256093621253967
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 2.0813212758822597
+        }
+      },
+      {
+        "frame": 119,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06938135623931885,
+            -0.22865769267082214,
+            0.7245911359786987
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 1.2358616031012404
+        }
+      },
+      {
+        "frame": 120,
+        "l": 0,
+        "r": 0,
+        "elder_interhand": 0,
+        "interdigits": {},
+        "wrist_world": {
+          "l": [
+            -0.09751217067241669,
+            -0.5122990012168884,
+            0.9636167883872986
+          ],
+          "r": [
+            -0.06922078132629395,
+            -0.22857746481895447,
+            0.724330484867096
+          ]
+        },
+        "delta_mm": {
+          "l": 0.0,
+          "r": 0.3164803458910356
+        },
+        "elder_hand_to_garment": {
+          "Lakshmi connected fitted blouse": {
+            "l": 0,
+            "r": 76
+          },
+          "Lakshmi continuous woven saree ribbon": {
+            "l": 0,
+            "r": 318
+          }
+        }
+      }
+    ]
+  },
+  "hold_note": "Frame range near 48\u201380 intentionally holds stable pinch to validate clearance, not natural final whole-body performance.",
+  "kinematic_scope": "Fixed-length arm retarget, native phalanges, static exact Krishna target; no actual thread tightening or motion of Krishna.",
+  "garment_warning": "Far/right support forearm garment contact remains; cloth agent must fix before integrated benchmark. No full episode approval.",
+  "clean_source_reproduction": {
+    "mode": "verify-motion",
+    "actual_frames": 120,
+    "identical_author_evidence": true,
+    "separate_native_blend_saved": true,
+    "duplicate_render": false
+  }
+}
