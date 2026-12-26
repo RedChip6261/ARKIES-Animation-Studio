@@ -1,0 +1,41 @@
+{
+  "frame": 20,
+  "pose": {
+    "shoulder_mm": 0.0,
+    "elbow_mm": 15.488857190969199,
+    "wrist_mm": 8.999983282973858,
+    "wrist_target_error_mm": 3.332000937312528e-05,
+    "arm_length_delta_mm": 6.12275158351494e-06,
+    "fore_length_delta_mm": 4.4422630574025845e-05
+  },
+  "collision_region": {
+    "min": [
+      -0.03790261223912239,
+      -0.18753547966480255,
+      0.8915860056877136
+    ],
+    "max": [
+      -0.017994526773691177,
+      -0.1372414082288742,
+      0.9208896160125732
+    ]
+  },
+  "before": {
+    "pallu_skin": 138,
+    "pallu_self_local": 0,
+    "layer_local": 0,
+    "layer_global": 659
+  },
+  "trials": [
+    {
+      "pallu_skin": 0,
+      "pallu_self_local": 0,
+      "layer_local": 0,
+      "layer_global": 659,
+      "radius": 0.035,
+      "margin": 0.003,
+      "max_displacement_mm": 6.376306248066773,
+      "active_vertices": 424
+    }
+  ]
+}
