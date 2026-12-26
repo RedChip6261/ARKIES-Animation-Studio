@@ -1,8 +1,8 @@
-"""Lakshmi continuous visible saree surface, rest metres/Z-up.
-One connected cloth shell with a broad curved tuck region shared between
-the lower wrap and shoulder drape. The occluded inner length is not
-modeled as a dangling flap. This is a visible-surface garment construction,
-not a physically unwrapped rectangular textile or certified motion sim.
+"""Lakshmi continuous visible traditional saree, rest metres/Z-up.
+The lower open wrap and gold-bordered shoulder drape share a broad side-waist
+tuck. The visible upper fabric wraps around the hip and overlaps naturally.
+The occluded inner textile length is not a full rectangular cloth pattern;
+this is static artist-review geometry, not a certified dynamic simulation.
 """
 import math,bpy
 from mathutils import Vector
@@ -42,7 +42,9 @@ def finish(o,proxy,thickness,margin):
  # Only vertices crossing a narrow signed clearance are corrected; all loose
  # folds elsewhere stay as authored. Real thickness follows collision pass.
  _clearance_nodes(o,proxy,margin)
- s=o.modifiers.new('Real fabric thickness and open hem','SOLIDIFY');s.thickness=thickness;s.offset=0.;s.use_even_offset=True
+ s=o.modifiers.new('Real fabric thickness and open hem','SOLIDIFY');s.thickness=thickness;s.offset=0.;s.use_even_offset=False
+ # Constant textile thickness avoids miter extrusion spikes at acute
+ # fold junctions; mitered even offset can create extremely long slivers.
 def cat(values,t):
  n=len(values);k=min(n-2,int(t*(n-1)));f=t*(n-1)-k
  a=values[max(0,k-1)];b=values[k];c=values[k+1];d=values[min(n-1,k+2)]
@@ -70,10 +72,10 @@ def continuous_saree(body,objects,rig,proxy,materials):
    k=0 if mode=='lower' else smooth(0,1,frac) if mode=='transition' else 1
    weights.append({n:(1-k)*a.get(n,0)+k*b.get(n,0) for n in set(a)|set(b)})
    region.append(1-k)
- # Model the physically visible tuck surface, not a dangling outer
- # flap. The lower open wrap and pallu share forty existing edges on
- # the front/right high waist. The real inner tucked fabric is occluded;
- # the continuous visible shell needs no fake overlap connector.
+ # The lower open wrap and pallu share forty actual edges at the rear/right
+ # side-waist. The visible upper layer turns around that side before
+ # crossing the chest; no front-facing pasted connector or gold stripe
+ # all the way down to the hem.
  start=.95
  wrap_rows=157
  for j in range(wrap_rows):
@@ -81,11 +83,9 @@ def continuous_saree(body,objects,rig,proxy,materials):
   points=[]
   for i in range(nu):
    u=i/(nu-1)
-   # Lower the central shared tuck into the actual gathered hip rather
-   # than ending the pallu abruptly at a horizontal waistline. Its
-   # visible surface spans the abdomen with uninterrupted fabric.
-   seamfrac=clamp((j-59)/40)
-   dip=.155*math.sin(math.pi*seamfrac)**1.35
+   # A shallow curved side-waist tuck anchors the upper wrapped layer.
+   seamfrac=clamp((j-12)/40)
+   dip=.015*math.sin(math.pi*seamfrac)**1.35
    top=.962-dip
    v=(mix(.096,top,u)-.096)/(.962-.096)
    q=lower_point(theta,v,.008*smooth(.90,1,t))
@@ -103,47 +103,59 @@ def continuous_saree(body,objects,rig,proxy,materials):
   for i in range(nu-1):
    k=j*nu+i;face.append((k,k+nu,k+nu+1,k+1))
    u=(i+.5)/(nu-1);mi.append(2 if u<.015 else 1 if u<.082 else 2 if u<.095 else 0)
- js0=59
+ js0=12
  seam=[(js0+nu-1-i)*nu+nu-1 for i in range(nu)]
  end=[Vector(verts[k]) for k in seam]
- aa=[tuple(end[-1]),(-.168,-.096,1.035),(-.137,-.116,1.145),(-.070,-.108,1.225),(.026,-.066,1.283),(.066,-.031,1.305),(.065,.029,1.305),(.061,.091,1.275),(.012,.152,1.177),(-.017,.172,.994),(-.043,.184,.775),(-.04,.188,.607)]
- bb=[tuple(end[0]),(.077,-.128,.998),(.105,-.128,1.065),(.139,-.122,1.111),(.154,-.074,1.208),(.151,-.028,1.257),(.151,.035,1.262),(.161,.095,1.214),(.189,.151,1.111),(.186,.181,.947),(.174,.205,.731),(.167,.191,.577)]
+ aa=[tuple(end[-1]),(-.117,.106,.992),(-.168,.024,1.020),(-.169,-.085,1.067),(-.137,-.116,1.145),(-.070,-.108,1.225),(.026,-.066,1.283),(.066,-.031,1.305),(.065,.029,1.305),(.061,.091,1.275),(.012,.152,1.177),(-.017,.172,.994),(-.043,.184,.775),(-.04,.188,.607)]
+ bb=[tuple(end[0]),(-.189,.020,.923),(-.190,-.087,.855),(-.099,-.145,.860),(.018,-.142,.947),(.139,-.122,1.111),(.154,-.074,1.208),(.151,-.028,1.257),(.151,.035,1.262),(.161,.095,1.214),(.189,.151,1.111),(.186,.181,.947),(.174,.205,.731),(.167,.191,.577)]
  a=list(map(Vector,aa));b=list(map(Vector,bb))
  prev=seam
+ def arc_cross(ap,bp,u):
+  # The hip end wraps a real rounded cross-section rather than cutting
+  # a straight chord through the body. Maintain the natural fold.
+  ax,ay=ap.x/.19,(ap.y-.025)/.16
+  bx,by=bp.x/.19,(bp.y-.025)/.16
+  a0,b0=math.atan2(ay,ax),math.atan2(by,bx)
+  delta=math.atan2(math.sin(a0-b0),math.cos(a0-b0));theta=b0+delta*u
+  radius=mix(math.hypot(bx,by),math.hypot(ax,ay),u)
+  return Vector((.19*radius*math.cos(theta),.025+.16*radius*math.sin(theta),mix(bp.z,ap.z,u)))
  def pallu_target(t,i):
   u=i/(nu-1);ap=cat(a,t);bp=cat(b,t)
-  q=bp.lerp(ap,u)+(end[i]-b[0].lerp(a[0],u))*(1-smooth(0,.30,t))
-  shoulder=math.exp(-((t-.49)/.14)**2);front=1-smooth(.4,.58,t);rear=smooth(.57,.73,t)
+  curve=arc_cross(ap,bp,u)
+  curve+= (end[i]-arc_cross(a[0],b[0],u))*(1-smooth(0,.17,t))
+  q=curve.lerp(bp.lerp(ap,u),smooth(.22,.37,t))
+  shoulder=math.exp(-((t-.57)/.14)**2);front=1-smooth(.49,.65,t);rear=smooth(.65,.79,t)
   ridge=(.009+.004*shoulder+.008*rear)*(.65*math.cos(math.tau*3.5*u+.2*t)+.25*math.cos(math.tau*7*u+.6))
   bow=.006*math.sin(math.pi*u)*(front+rear)
   ease=smooth(0,.22,t)
-  q.y+=(rear-front)*(ridge+bow)*ease;q.y+=.028*math.exp(-((t-.26)/.16)**2)*front*(.45+.55*(1-u)**2);q.z+=shoulder*ridge*.23
+  q.y+=(rear-front)*(ridge+bow)*ease;q.y+=.021*math.exp(-((t-.38)/.13)**2)*front*(.45+.55*(1-u)**2);q.z+=shoulder*ridge*.23
   q.z-=.013*rear**3*math.sin(math.pi*u);q.y+=.009*rear**2*math.sin(math.pi*u)*math.sin(7*t)
-  lift=math.exp(-((t-.49)/.17)**4)
+  lift=math.exp(-((t-.57)/.17)**4)
   q.z+=lift*(.019+.045*(1-u));q.y+=lift*.014*(rear-front)
   return q
  for j in range(1,85):
   t=j/84;points=[]
   for i in range(nu):
    q=pallu_target(t,i)
-   if t<.17:
+   if t<.055:
     # Match the actual lower surface tangent at the shared edge, then
     # blend into the pallu curve. Avoid a sudden fabric normal break.
-    w=t/.17;startpt=end[i];target=pallu_target(.17,i)
-    tangent0=(startpt-Vector(verts[seam[i]-1]))*5.5
-    tangent1=(pallu_target(.18,i)-pallu_target(.16,i))*(.17/.02)
+    w=t/.055;startpt=end[i];target=pallu_target(.055,i)
+    tangent0=(startpt-Vector(verts[seam[i]-1]))*1.35
+    tangent1=(pallu_target(.065,i)-pallu_target(.045,i))*(.055/.02)
     q=(2*w**3-3*w*w+1)*startpt+(w**3-2*w*w+w)*tangent0+(-2*w**3+3*w*w)*target+(w**3-w*w)*tangent1
    points.append(q)
   cur=list(range(len(verts),len(verts)+nu));addrow(points,'pallu')
   for i in range(nu-1):
    face.append((prev[i],cur[i],cur[i+1],prev[i+1]))
-   # Gold lower hem and end panel; plain green shoulder edge avoids
-   # an artificial glued-looking stripe across the chest.
-   mi.append(2 if t>.986 else 1 if t>.936 else 2 if t>.924 else 0)
+   # Retain the user's preferred woven gold selvedge along the pallu
+   # edge, beginning at the curved side tuck and ending at the tail.
+   u=(i+.5)/(nu-1)
+   mi.append(2 if u<.015 or t>.986 else 1 if u<.077 or t>.936 else 2 if u<.095 or t>.924 else 0)
   prev=cur
  n=len(verts)//nu
  o=_mesh(body,objects,'Lakshmi continuous woven saree ribbon',verts,face,materials,weights,rig,mi)
- o['garment_construction']='Single connected visible cloth shell; high waist tuck shares 40 actual edges with shoulder drape; tucked fabric below the visible wrap is deliberately not modeled as a protruding panel.'
+ o['garment_construction']='Connected visible Nivi-style wrap with 40 shared side-waist tuck edges, independent folded upper drape overlapping the lower wrap and traditional gold selvedge. Inner occluded cloth is not fully patterned.'
  o['cloth_cross_width_samples']=nu;o['cloth_length_samples']=n
  o['visible_tuck_shared_edges']=nu-1;o['visible_tuck_vertex_indices']=seam
  o['cloth_topology']='continuous_visible_tuck_shell'
