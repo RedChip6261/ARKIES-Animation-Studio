@@ -1,0 +1,112 @@
+[
+  {
+    "frame": 20,
+    "amplitude": 1.0,
+    "arm": {
+      "r": {
+        "shoulder_mm": 3.7416749288187727,
+        "elbow_mm": 15.454602848971065,
+        "wrist_mm": 8.999958574954649,
+        "wrist_target_error_mm": 3.725290298461914e-05,
+        "arm_length_delta_mm": 1.391534074079992e-05,
+        "fore_length_delta_mm": 6.122050616452768e-05
+      }
+    },
+    "overlaps": {
+      "shirt_skin": 0,
+      "pallu_skin": 96,
+      "shirt_hero": 0,
+      "pallu_hero": 0,
+      "actor": 0,
+      "global_layer": 398
+    }
+  },
+  {
+    "frame": 40,
+    "amplitude": 1.0,
+    "arm": {
+      "r": {
+        "shoulder_mm": 3.7416749288187727,
+        "elbow_mm": 15.385053746064278,
+        "wrist_mm": 9.000003241344755,
+        "wrist_target_error_mm": 2.9802322387695312e-05,
+        "arm_length_delta_mm": 1.1967199009532692e-05,
+        "fore_length_delta_mm": 8.344981455854494e-06
+      }
+    },
+    "overlaps": {
+      "shirt_skin": 0,
+      "pallu_skin": 104,
+      "shirt_hero": 0,
+      "pallu_hero": 0,
+      "actor": 0,
+      "global_layer": 354
+    }
+  },
+  {
+    "frame": 72,
+    "amplitude": 1.0,
+    "arm": {
+      "r": {
+        "shoulder_mm": 3.7416749288187727,
+        "elbow_mm": 15.266297013201507,
+        "wrist_mm": 8.99996362772483,
+        "wrist_target_error_mm": 6.664001874625056e-05,
+        "arm_length_delta_mm": 2.0038102288566506e-05,
+        "fore_length_delta_mm": 3.021456904117592e-05
+      }
+    },
+    "overlaps": {
+      "shirt_skin": 0,
+      "pallu_skin": 108,
+      "shirt_hero": 0,
+      "pallu_hero": 0,
+      "actor": 0,
+      "global_layer": 340
+    }
+  },
+  {
+    "frame": 96,
+    "amplitude": 1.0,
+    "arm": {
+      "r": {
+        "shoulder_mm": 3.7416749288187727,
+        "elbow_mm": 15.313930625729137,
+        "wrist_mm": 8.999968478381536,
+        "wrist_target_error_mm": 3.0719530773294425e-05,
+        "arm_length_delta_mm": 0.00010074714398844442,
+        "fore_length_delta_mm": 6.229959531589557e-05
+      }
+    },
+    "overlaps": {
+      "shirt_skin": 0,
+      "pallu_skin": 108,
+      "shirt_hero": 0,
+      "pallu_hero": 0,
+      "actor": 0,
+      "global_layer": 369
+    }
+  },
+  {
+    "frame": 105,
+    "amplitude": 1.0,
+    "arm": {
+      "r": {
+        "shoulder_mm": 3.7416749288187727,
+        "elbow_mm": 15.340854913141296,
+        "wrist_mm": 8.999968478381536,
+        "wrist_target_error_mm": 2.2351741790771484e-05,
+        "arm_length_delta_mm": 3.7849756218122366e-05,
+        "fore_length_delta_mm": 6.690374337869898e-06
+      }
+    },
+    "overlaps": {
+      "shirt_skin": 0,
+      "pallu_skin": 110,
+      "shirt_hero": 0,
+      "pallu_hero": 0,
+      "actor": 0,
+      "global_layer": 384
+    }
+  }
+]
