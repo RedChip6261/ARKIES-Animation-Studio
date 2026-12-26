@@ -1,0 +1,79 @@
+{
+  "wrist_self_nonadjacent": 0,
+  "actor_skin": 0,
+  "elder_interhands": 0,
+  "skin_saree": 0,
+  "skin_blouse": 0,
+  "cloth_hero": 0,
+  "blouse_hero": 0,
+  "ring_ring": 0,
+  "elder_hand_self_max": {
+    "l": 0,
+    "r": 0
+  },
+  "bangles": {
+    "r aged brass bangle.001": {
+      "skin": 0,
+      "Krishna": 0,
+      "saree": 0,
+      "blouse": 0,
+      "nearest_skin_range_mm": [
+        1.3466492528095841,
+        1.849490450695157
+      ]
+    },
+    "r aged brass bangle": {
+      "skin": 0,
+      "Krishna": 0,
+      "saree": 0,
+      "blouse": 0,
+      "nearest_skin_range_mm": [
+        1.5222450019791722,
+        2.0011463202536106
+      ]
+    },
+    "l aged brass bangle.001": {
+      "skin": 0,
+      "Krishna": 0,
+      "saree": 0,
+      "blouse": 0,
+      "nearest_skin_range_mm": [
+        1.6595935449004173,
+        1.9284432055428624
+      ]
+    },
+    "l aged brass bangle": {
+      "skin": 0,
+      "Krishna": 0,
+      "saree": 0,
+      "blouse": 0,
+      "nearest_skin_range_mm": [
+        1.4995099045336246,
+        2.066089306026697
+      ]
+    }
+  },
+  "native_frames": 144,
+  "yarn_pinching_gap_max_delta_mm": {
+    "1": 0.0,
+    "2": 0.0
+  },
+  "motion_video": {
+    "codec_type": "video",
+    "width": 180,
+    "height": 320,
+    "r_frame_rate": "24/1",
+    "duration": "2.000000",
+    "nb_frames": "48",
+    "decoded_frames": 48,
+    "unique_decoded_checksums": 48,
+    "source_frames": [
+      64,
+      111
+    ],
+    "silent": true
+  },
+  "source_sha256": "0177730c052c3e6d3716800579c5a49e1b9dca7040e796830f0d607e099773fa",
+  "video_sha256": "81bad720b90ca9da68f0f4cce1c9744fb856f9b5f51d58b3da21d4f98ae99bf3",
+  "sheet_sha256": "35ab59ef6fe8f811fcfd949dbace82fbc9ea8327e557766a6b4bd5478e5d6e63"
+}
