@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-26",
+  "runtime": {
+    "blender": "4.3.2",
+    "numpy": "2.2.4",
+    "threads": 2,
+    "mode": "background factory startup disable autoexec; in-memory fixtures in read-only workspace"
+  },
+  "upstream": {
+    "remiehneppo/blender-skills": "d25db98be04bc46d77854e7da1bd8187dc982e43",
+    "EL4CTEO/blender-skills": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+    "oh-ashen-one/blender-agent-skills": "e45ebb2b4ef29eace83572f083daff94c10215a1",
+    "kajisho5/blender-skill": "bb28b6ee291efa483e1ac2cf14645d3c54422098"
+  },
+  "code_blobs": {
+    "el4cteo_shapekeys": "559a6f49c3c140d5c2b976a0a0ca85e01e034a8f",
+    "el4cteo_garment": "16b79d1a87856491f125757cb98b5c1c7039e0c9",
+    "el4cteo_bpyx": "f1c784d1505d07ad2671e8103c0662eedf8b9c13",
+    "kajisho5_info": "a8d082fd0da66e02738938bfbcd1d4c877bafe97",
+    "oh_rig_math": "52bba7ff28cd98a9447c4327d7c4b74e1e2d4428"
+  },
+  "tests": [
+    {
+      "id": "shape_keys",
+      "status": "pass",
+      "fixture": "one cube, 15 visemes created, one 20mm test vertex delta",
+      "counts": {
+        "empty_created": 15,
+        "empty_detected": 15,
+        "remaining_empty_after_test_sculpt": 14,
+        "valid_delta_m": 0.02
+      }
+    },
+    {
+      "id": "mesh_qa",
+      "status": "pass",
+      "fixture": "clean BMesh cube, inverted cube, two crossing cubes",
+      "clean_overlap_pairs": 0,
+      "clean_inverted_faces": 0,
+      "inverted_cube_faces_flagged": 6,
+      "crossing_cube_overlap_pairs": 15
+    },
+    {
+      "id": "cloth_rays",
+      "status": "pass",
+      "fixture": "body radius 0.2m, clear shell radius 0.216m, deliberately inside shell radius .190m, 16 segments × 8 rings",
+      "clean": {
+        "covered_verts": 114,
+        "poke_verts": 0,
+        "poke_max_m": 0
+      },
+      "deliberately_bad": {
+        "covered_verts": 114,
+        "poke_verts": 114,
+        "poke_max_m": 0.01005
+      }
+    },
+    {
+      "id": "mechanical_demo",
+      "status": "partial_failure",
+      "fixture": "11 equally spaced samples 0 through pi",
+      "max_link_error_mm": 5.228765846965189e-7,
+      "max_cable_error_mm": 0.1813975533754011,
+      "cable_target_error_mm": 0.05
+    },
+    {
+      "id": "remiehneppo_mcp",
+      "status": "not_run",
+      "reason": "requires Blender 4.5+ and separately AGPL server; no install authorized or needed"
+    }
+  ],
+  "scope": "Only reviewed function definitions; no source package installation, model download, paid APIs, production assets, full Blender animation, rendering or user approval. Source-level guidance plus numerical smoke tests; no visual output. First run failed cable numerical assertion; second rerun reported all results and explicitly retained failure."
+}
