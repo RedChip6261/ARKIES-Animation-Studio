@@ -1,0 +1,496 @@
+{
+  "fps": 24,
+  "frames": 1200,
+  "episode_offset_s": 100,
+  "source_sha256": "53ba0c9a6faeb9d0dca61b6e092e364b73519f753b4490dd903a248bc6e87302",
+  "retimed_objects": [
+    "Key.009",
+    "Krishna actual source native rig",
+    "01 krishna / Pelvis",
+    "01 krishna / Chest",
+    "01 krishna / Head",
+    "01 krishna / Sash",
+    "01 krishna / NearThigh",
+    "01 krishna / NearShin",
+    "01 krishna / NearFoot",
+    "01 krishna / NearUpperArm",
+    "01 krishna / NearForearm",
+    "01 krishna / NearHand",
+    "01 krishna / FarThigh",
+    "01 krishna / FarShin",
+    "01 krishna / FarFoot",
+    "01 krishna / FarUpperArm",
+    "01 krishna / FarForearm",
+    "01 krishna / FarHand",
+    "01 krishna / Neck",
+    "01 krishna / NearDigit0_0",
+    "01 krishna / NearDigit0_1",
+    "01 krishna / NearDigit0_2",
+    "01 krishna / NearDigit1_0",
+    "01 krishna / NearDigit1_1",
+    "01 krishna / NearDigit1_2",
+    "01 krishna / NearDigit2_0",
+    "01 krishna / NearDigit2_1",
+    "01 krishna / NearDigit2_2",
+    "01 krishna / NearDigit3_0",
+    "01 krishna / NearDigit3_1",
+    "01 krishna / NearDigit3_2",
+    "01 krishna / NearDigit4_0",
+    "01 krishna / NearDigit4_1",
+    "01 krishna / NearDigit4_2",
+    "01 krishna / FarDigit0_0",
+    "01 krishna / FarDigit0_1",
+    "01 krishna / FarDigit0_2",
+    "01 krishna / FarDigit1_0",
+    "01 krishna / FarDigit1_1",
+    "01 krishna / FarDigit1_2",
+    "01 krishna / FarDigit2_0",
+    "01 krishna / FarDigit2_1",
+    "01 krishna / FarDigit2_2",
+    "01 krishna / FarDigit3_0",
+    "01 krishna / FarDigit3_1",
+    "01 krishna / FarDigit3_2",
+    "01 krishna / FarDigit4_0",
+    "01 krishna / FarDigit4_1",
+    "01 krishna / FarDigit4_2",
+    "02 lakshmi / Pelvis",
+    "02 lakshmi / Chest",
+    "02 lakshmi / Head",
+    "02 lakshmi / Sash",
+    "02 lakshmi / NearThigh",
+    "02 lakshmi / NearShin",
+    "02 lakshmi / NearFoot",
+    "02 lakshmi / NearUpperArm",
+    "02 lakshmi / NearForearm",
+    "02 lakshmi / NearHand",
+    "02 lakshmi / FarThigh",
+    "02 lakshmi / FarShin",
+    "02 lakshmi / FarFoot",
+    "02 lakshmi / FarUpperArm",
+    "02 lakshmi / FarForearm",
+    "02 lakshmi / FarHand",
+    "02 lakshmi / Neck",
+    "02 lakshmi / NearDigit0_0",
+    "02 lakshmi / NearDigit0_1",
+    "02 lakshmi / NearDigit0_2",
+    "02 lakshmi / NearDigit1_0",
+    "02 lakshmi / NearDigit1_1",
+    "02 lakshmi / NearDigit1_2",
+    "02 lakshmi / NearDigit2_0",
+    "02 lakshmi / NearDigit2_1",
+    "02 lakshmi / NearDigit2_2",
+    "02 lakshmi / NearDigit3_0",
+    "02 lakshmi / NearDigit3_1",
+    "02 lakshmi / NearDigit3_2",
+    "02 lakshmi / NearDigit4_0",
+    "02 lakshmi / NearDigit4_1",
+    "02 lakshmi / NearDigit4_2",
+    "02 lakshmi / FarDigit0_0",
+    "02 lakshmi / FarDigit0_1",
+    "02 lakshmi / FarDigit0_2",
+    "02 lakshmi / FarDigit1_0",
+    "02 lakshmi / FarDigit1_1",
+    "02 lakshmi / FarDigit1_2",
+    "02 lakshmi / FarDigit2_0",
+    "02 lakshmi / FarDigit2_1",
+    "02 lakshmi / FarDigit2_2",
+    "02 lakshmi / FarDigit3_0",
+    "02 lakshmi / FarDigit3_1",
+    "02 lakshmi / FarDigit3_2",
+    "02 lakshmi / FarDigit4_0",
+    "02 lakshmi / FarDigit4_1",
+    "02 lakshmi / FarDigit4_2",
+    "r warm iris",
+    "r pupil",
+    "Key.002",
+    "Lakshmi armature",
+    "l warm iris",
+    "l pupil",
+    "Lakshmi upper lid",
+    "Lakshmi lower lid",
+    "Lakshmi upper lid.001",
+    "Lakshmi lower lid.001",
+    "Lakshmi final cheek tearline",
+    "Key.010",
+    "Key.011"
+  ],
+  "pose_anchors": [
+    [
+      0,
+      198
+    ],
+    [
+      1.0,
+      176
+    ],
+    [
+      2.75,
+      128
+    ],
+    [
+      4.8,
+      155
+    ],
+    [
+      6.3,
+      198
+    ],
+    [
+      8.6,
+      216
+    ],
+    [
+      11.333,
+      198
+    ],
+    [
+      12.0,
+      176
+    ],
+    [
+      14.8,
+      129
+    ],
+    [
+      16.7,
+      155
+    ],
+    [
+      17.567,
+      72
+    ],
+    [
+      19.0,
+      100
+    ],
+    [
+      21.475,
+      128
+    ],
+    [
+      23.8,
+      198
+    ],
+    [
+      26.5,
+      216
+    ],
+    [
+      28.5,
+      191
+    ],
+    [
+      30.5,
+      198
+    ],
+    [
+      32.7,
+      216
+    ],
+    [
+      33.667,
+      198
+    ],
+    [
+      35.5,
+      146
+    ],
+    [
+      37.4,
+      191
+    ],
+    [
+      38.7,
+      198
+    ],
+    [
+      40.5,
+      216
+    ],
+    [
+      43.4,
+      198
+    ],
+    [
+      46.5,
+      216
+    ],
+    [
+      49.958,
+      216
+    ]
+  ],
+  "shots": [
+    {
+      "start": 1,
+      "end": 42,
+      "name": "S3_01 lid tremble insert",
+      "camera": [
+        0.67,
+        -1.23,
+        1.13
+      ],
+      "target": [
+        0.405,
+        -0.695,
+        0.875
+      ],
+      "lens": 62
+    },
+    {
+      "start": 43,
+      "end": 130,
+      "name": "S3_02 doorway two shot",
+      "camera": [
+        -0.75,
+        -2.08,
+        1.3
+      ],
+      "target": [
+        -0.02,
+        -0.1,
+        1.0
+      ],
+      "lens": 31
+    },
+    {
+      "start": 131,
+      "end": 272,
+      "name": "S3_03 Krishna waits without sip",
+      "camera": [
+        -0.91,
+        -1.54,
+        1.24
+      ],
+      "target": [
+        -0.33,
+        -0.12,
+        1.13
+      ],
+      "lens": 58
+    },
+    {
+      "start": 273,
+      "end": 316,
+      "name": "S3_04 bubbling lid",
+      "camera": [
+        0.66,
+        -1.2,
+        1.12
+      ],
+      "target": [
+        0.405,
+        -0.695,
+        0.86
+      ],
+      "lens": 65
+    },
+    {
+      "start": 317,
+      "end": 423,
+      "name": "S3_05 question profile",
+      "camera": [
+        -0.83,
+        -1.48,
+        1.3
+      ],
+      "target": [
+        -0.3,
+        -0.1,
+        1.2
+      ],
+      "lens": 54
+    },
+    {
+      "start": 424,
+      "end": 516,
+      "name": "S3_06 Ammamma reply",
+      "camera": [
+        0.79,
+        -1.52,
+        1.37
+      ],
+      "target": [
+        0.05,
+        -0.25,
+        1.3
+      ],
+      "lens": 62
+    },
+    {
+      "start": 517,
+      "end": 620,
+      "name": "S3_07 turning away two shot",
+      "camera": [
+        -0.86,
+        -1.73,
+        1.25
+      ],
+      "target": [
+        -0.01,
+        -0.24,
+        1.03
+      ],
+      "lens": 35
+    },
+    {
+      "start": 621,
+      "end": 688,
+      "name": "S3_08 right wrist thread",
+      "camera": [
+        -0.9,
+        -0.97,
+        1.12
+      ],
+      "target": [
+        -0.22,
+        -0.38,
+        0.9
+      ],
+      "lens": 68
+    },
+    {
+      "start": 689,
+      "end": 808,
+      "name": "S3_09 hesitation profile",
+      "camera": [
+        0.74,
+        -1.58,
+        1.44
+      ],
+      "target": [
+        0.07,
+        -0.3,
+        1.28
+      ],
+      "lens": 55
+    },
+    {
+      "start": 809,
+      "end": 886,
+      "name": "S3_10 hair touch candidate",
+      "camera": [
+        -0.68,
+        -1.62,
+        1.44
+      ],
+      "target": [
+        -0.13,
+        -0.19,
+        1.3
+      ],
+      "lens": 48
+    },
+    {
+      "start": 887,
+      "end": 964,
+      "name": "S3_11 hidden tear response",
+      "camera": [
+        0.7,
+        -1.55,
+        1.4
+      ],
+      "target": [
+        0.06,
+        -0.29,
+        1.3
+      ],
+      "lens": 62
+    },
+    {
+      "start": 965,
+      "end": 1060,
+      "name": "S3_12 portrait glance",
+      "camera": [
+        -0.85,
+        -1.38,
+        1.4
+      ],
+      "target": [
+        -0.46,
+        0.36,
+        1.42
+      ],
+      "lens": 40
+    },
+    {
+      "start": 1061,
+      "end": 1200,
+      "name": "S3_13 warm wrist pulse",
+      "camera": [
+        -0.85,
+        -0.98,
+        1.12
+      ],
+      "target": [
+        -0.22,
+        -0.38,
+        0.9
+      ],
+      "lens": 67
+    }
+  ],
+  "cues": [
+    {
+      "id": "D12",
+      "actor": "hero",
+      "start_seconds": 101.733,
+      "end_seconds": 105.0149583333,
+      "text_te": "నన్ను చూస్తే ఆయనకి కూడా సంతోషం ఉండేదా అమ్మమ్మా?",
+      "file": "audio/voices/E002/clips/E002_D12.wav",
+      "sha256": "0ea502d503a3c69ae27f748daad1d9001ac3bc54a04fca35ccaf439cc7abeb1b",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    },
+    {
+      "id": "D13",
+      "actor": "hero",
+      "start_seconds": 113.167,
+      "end_seconds": 116.6192916667,
+      "text_te": "నాన్న ఎక్కడున్నాడో ఒక్కరోజైనా చెబుతావా?",
+      "file": "audio/voices/E002/clips/E002_D13.wav",
+      "sha256": "67b489b163391b88e3683e406b03635e7b0e19ca8d793dcfe381297ffaaff71b",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    },
+    {
+      "id": "D14",
+      "actor": "elder",
+      "start_seconds": 117.567,
+      "end_seconds": 121.474125,
+      "text_te": "సమయం వచ్చినప్పుడు నీకే తెలుస్తుంది నాయనా.",
+      "file": "audio/voices/E002/clips/E002_D14.wav",
+      "sha256": "7abd2eb17a11c89e8880ae8c20de510330c98e9cb94aecaf02f6c04617384b7f",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    },
+    {
+      "id": "D15",
+      "actor": "narrator",
+      "start_seconds": 121.967,
+      "end_seconds": 128.6317083333,
+      "text_te": "ఆమె దాచింది గతాన్ని మాత్రమే కాదు; అతని ప్రాణానికి సంబంధించిన నిజాన్ని కూడా.",
+      "file": "audio/voices/E002/clips/E002_D15.wav",
+      "sha256": "d6a72db36eaeceb9a2ddc40352ffe5742012be2ec2ae5b23f532a805805e0706",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    },
+    {
+      "id": "D16",
+      "actor": "elder",
+      "start_seconds": 135.5,
+      "end_seconds": 138.2516666667,
+      "text_te": "నీ మీద ఆయనకి ఎప్పుడూ గర్వమే నాయనా.",
+      "file": "audio/voices/E002/clips/E002_D16.wav",
+      "sha256": "dd8f1540017144308cd8b92a2aac54fee1644b0c8f797f05127d40788cc0dedb",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    },
+    {
+      "id": "D17",
+      "actor": "narrator",
+      "start_seconds": 140.2,
+      "end_seconds": 143.39808333335,
+      "text_te": "ఆ నల్ల ముడి ఒక తండ్రి ప్రేమను కాపాడుతోంది.",
+      "file": "audio/voices/E002/clips/E002_D17.wav",
+      "sha256": "eea51cdd1c70ab7c5d72c4334c1baf24245a8070ed41571fb4f1e1028be3821",
+      "qualification": "original measured timing; provisional vowel placements, not forced aligned"
+    }
+  ],
+  "scope": "Source staging candidate; hair touch not yet authored, thread ring tightening not certified; physical and visual audit pending; no full render."
+}
