@@ -1,0 +1,148 @@
+[
+  {
+    "frame": 10,
+    "before_skin": 0,
+    "result_skin": 0,
+    "displacement_mm": 0
+  },
+  {
+    "frame": 20,
+    "before_skin": 0,
+    "result_skin": 0,
+    "displacement_mm": 0
+  },
+  {
+    "frame": 30,
+    "before": {
+      "pallu_skin": 98,
+      "old_local_self": 0,
+      "new_roi_self": 24,
+      "old_layer_local": 0,
+      "layer_global": 636
+    },
+    "trials": [
+      {
+        "pallu_skin": 0,
+        "old_local_self": 0,
+        "new_roi_self": 24,
+        "old_layer_local": 0,
+        "layer_global": 636,
+        "margin": 0.003,
+        "radius": 0.035,
+        "max_disp_mm": 4.765893056461849,
+        "active": 381
+      }
+    ],
+    "pass": true,
+    "collision_center": [
+      -0.02995198879923139,
+      -0.16675329080649784,
+      0.9059778417859758
+    ]
+  },
+  {
+    "frame": 40,
+    "before": {
+      "pallu_skin": 194,
+      "old_local_self": 0,
+      "new_roi_self": 6,
+      "old_layer_local": 0,
+      "layer_global": 598
+    },
+    "trials": [
+      {
+        "pallu_skin": 0,
+        "old_local_self": 0,
+        "new_roi_self": 6,
+        "old_layer_local": 0,
+        "layer_global": 598,
+        "margin": 0.003,
+        "radius": 0.035,
+        "max_disp_mm": 7.161823330595574,
+        "active": 640
+      }
+    ],
+    "pass": true,
+    "collision_center": [
+      -0.023920233800030038,
+      -0.15770197953556625,
+      0.9241386773720593
+    ]
+  },
+  {
+    "frame": 52,
+    "before": {
+      "pallu_skin": 114,
+      "old_local_self": 0,
+      "new_roi_self": 24,
+      "old_layer_local": 0,
+      "layer_global": 572
+    },
+    "trials": [
+      {
+        "pallu_skin": 0,
+        "old_local_self": 0,
+        "new_roi_self": 24,
+        "old_layer_local": 0,
+        "layer_global": 572,
+        "margin": 0.003,
+        "radius": 0.035,
+        "max_disp_mm": 5.587991185479509,
+        "active": 393
+      }
+    ],
+    "pass": true,
+    "collision_center": [
+      -0.029334448921827624,
+      -0.16658136230192067,
+      0.9062170584996542
+    ]
+  },
+  {
+    "frame": 64,
+    "before": {
+      "pallu_skin": 26,
+      "old_local_self": 0,
+      "new_roi_self": 8,
+      "old_layer_local": 0,
+      "layer_global": 570
+    },
+    "trials": [
+      {
+        "pallu_skin": 0,
+        "old_local_self": 0,
+        "new_roi_self": 8,
+        "old_layer_local": 0,
+        "layer_global": 570,
+        "margin": 0.003,
+        "radius": 0.035,
+        "max_disp_mm": 2.076539320253119,
+        "active": 285
+      }
+    ],
+    "pass": true,
+    "collision_center": [
+      -0.03215784393250942,
+      -0.16820253745505684,
+      0.905131857646139
+    ]
+  },
+  {
+    "frame": 72,
+    "before_skin": 0,
+    "result_skin": 0,
+    "displacement_mm": 0
+  },
+  {
+    "frame": 82,
+    "before_skin": 0,
+    "result_skin": 0,
+    "displacement_mm": 0
+  },
+  {
+    "frame": 105,
+    "before_skin": 0,
+    "result_skin": 0,
+    "displacement_mm": 0
+  }
+]
