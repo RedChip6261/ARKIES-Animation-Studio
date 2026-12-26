@@ -1,0 +1,216 @@
+{
+  "generated_at_utc": "2026-12-26T16:28:45+00:00",
+  "repository": "RedChip6261/ARKIES-Animation-Studio",
+  "purpose": "Recover latest E002 CodeZero checkpoints, preserve existing branches, and prepare a separate render branch for the 20-second native-24 benchmark.",
+  "remote_heads_at_recovery": {
+    "backup/e002-before-production-recovery-2026-12-25": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+    "backup/pre-sync-20261223": "b4442820daeac5de4445293c29e4f7dd552e9998",
+    "codezero/ammamma-continuous-saree": "e11a795f77f0e4a7a48657a3332029bd20706584",
+    "codezero/ammamma-hand-anatomy-approved-static": "5de99d7eadb99c1c9160fb529c308ba268b98269",
+    "codezero/ammamma-native-cloth-motion": "9c32a1adad473855794c11af798ded23b8a946e2",
+    "codezero/ammamma-native-contact-research": "9057d2f2ac7a07adc17f5e220f2daf96e3108e9a",
+    "codezero/ammamma-native-contact-v11-review": "dce5754af9390e7625839512c0686665ad2a96a6",
+    "codezero/ammamma-native-hand-contact": "47ef5b6dd739af435c0078cddce112c5876c6aa9",
+    "codezero/ammamma-nivi-drape": "c66f54ffddd007682defe7198a9bee54112ccc22",
+    "codezero/ammamma-organic-arm-contact-motion-review": "f05681fceb2166b219955fc06ae3db6d2188575d",
+    "codezero/ammamma-organic-arm-static-review": "2660c60ae9661b8ed76db01d15d5146df8d7720e",
+    "codezero/ammamma-organic-wrist-volume-review": "02006604ddec4748bdaad3a089d1b7a8a91de0ff",
+    "codezero/ammamma-saree-reconstruction": "e147ec368cb83f2f5a6abfdebb028e27af58c9a2",
+    "codezero/ammamma-seated-cloth-physical-probe": "9c64e37f9b0bd37aa0509a2abc3fed2bbf61e3f3",
+    "codezero/ammamma-seated-directed-contact": "5081e55443c86565abc62e8fa0f363c6de1009dd",
+    "codezero/ammamma-seated-support-probe": "3e7e1e07cb3878513cb3478c8767b2d39ba14379",
+    "codezero/ammamma-traditional-layered-drape": "2d2ea993b5072e292e26515e408b61615aa6073a",
+    "codezero/blender-skills-evaluation-v1": "40c5273404207159efaeb209493f9cc2bfc8091e",
+    "codezero/e002-character-staging-repair": "74af6f6fb078d2facfc1c4dfb10b20ce86cdb454",
+    "codezero/e002-cinematic-polish": "5ff5f15d76670afccac7616d7b04fff99042cae1",
+    "codezero/e002-knot-posture-scan": "cc4b18480062fba538b43279a2a19a56b4228a2e",
+    "codezero/e002-krishna-arrival-rig-review": "3ddb01ac6bca8fb64c815828466e4ffb9b384c96",
+    "codezero/e002-master-production-recovery": "72d6b2ef2ed4c77c4856554222ae0cd850d1178c",
+    "codezero/e002-native-scene1-production": "9b4f7f20cce3a03043917a45b8f7382eb3eb939f",
+    "codezero/e002-native-source-handoff": "d5c9fa8b505a28cc2e1bd9d0af40bca703a7eb1d",
+    "codezero/e002-q2-candidate": "8a8f2ba006086098b91caa81b2e0cfa6704e2ecf",
+    "codezero/e002-representative-native-benchmark": "ee3d53706686e3bbdc8b033231d55c1432580298",
+    "codezero/e002-scene2-native-portrait-source": "56d3915e395b6c56e3c581dc19a76a15de6de2b7",
+    "codezero/e002-scene3-native-staging": "0a374598690ed03f6f819f7cdb000017aa48eec6",
+    "codezero/e002-staging-rebuild": "c99716ee6e46797a1bf5b17497113830a76cc4ee",
+    "codezero/independent-cast-refinement": "a37b3a1201d100567510c0a8504cfd8a90128310",
+    "codezero/krishna-wrist-continuous-repair-candidate": "b795773a72669c7044e1bf670b64e04a8732919a",
+    "codezero/krishna-wrist-kinematics-verified-review": "0f899561bc4405eb6c92bde7396a80fc2c196996",
+    "codezero/native-coherent-garment-constraints": "9b6f16589b44bd2b5c3985557329d03417f41f69",
+    "codezero/native-dialogue-body-performance": "c310ed15e4811dc3fbfe69c17ce45e89ebc201e7",
+    "codezero/native-dialogue-neck-anchor-recovery": "0bdc125b626324476c4a8eb3a22a21027e9b8b95",
+    "codezero/native-dialogue-performance-review": "66f6b2aa68eb90c7000aa180fe2570291c5b6e7f",
+    "codezero/native-hand-cloth-integration": "37bfc4432cb46d6ef78f90d055d2883e6ab89d94",
+    "codezero/native-pour-cup-exchange-review": "7a320a4fa9d4866025490b4badaa86d7d955e3d4",
+    "codezero/scene-direction-skills-v1": "e6954968e964001e2bae6c157ef4eeaf9a0f747e",
+    "codezero/seated-coherent-garment-rebuild": "8b914c800c4e237294023804b956ce4c0a02a71b",
+    "dev/v1.2.0-resume": "785c643534eed2b588dc2e145a374666613306c8",
+    "feat/e002-480p": "3e397a5e7fc2585f6cc185bd46c870352efeec6a",
+    "main": "c3e0e6d57238a6351f4134cd5c9383295af839d2",
+    "upgrade/cinematic-level4": "00f767c1bc3a62ba821542e2aeb7044740f3646c",
+    "upgrade/cinematic-quality-v2.1": "752fd910aedb13156d1425f7b2ca0a5f63ac3961"
+  },
+  "latest_codezero_checkpoint": {
+    "branch": "codezero/seated-coherent-garment-rebuild",
+    "sha": "8b914c8",
+    "full_sha": "8b914c800c4e237294023804b956ce4c0a02a71b",
+    "subject": "E002 seated gate RED final evidence: SEATED_COHERENT_REPATTERN_REPORT.md",
+    "short_sha": "8b914c8"
+  },
+  "previous_verified_codezero_checkpoint": {
+    "branch": "codezero/native-coherent-garment-constraints",
+    "sha": "9b6f16589b44bd2b5c3985557329d03417f41f69",
+    "subject": "E002 native coherent excerpt verified: COHERENT_EXCERPT_REPORT.md"
+  },
+  "default_branch": {
+    "branch": "main",
+    "sha": "c3e0e6d57238a6351f4134cd5c9383295af839d2"
+  },
+  "preserved_branches": {
+    "rule": "No pre-existing remote branch is modified or deleted. The render branch starts at 8b914c8 and keeps all CodeZero commits in its ancestry.",
+    "count_remote_heads": 46
+  },
+  "freebuff_branch": {
+    "name": "freebuff/cb1d3684ff134aa03094cafe",
+    "local_head": "f092860",
+    "exists_on_github_remote": false,
+    "action": "Untouched. Work was done on render/e002-benchmark20-native24."
+  },
+  "new_render_branch": {
+    "name": "render/e002-benchmark20-native24",
+    "base": "8b914c800c4e237294023804b956ce4c0a02a71b",
+    "base_branch": "codezero/seated-coherent-garment-rebuild",
+    "render_pipeline_commit": "efd06fc928f14ef1a2db99fba3222bf65329df02"
+  },
+  "tracked_blender_sources": [
+    {
+      "path": "tools/e002/assets/lakshmi/Lakshmi_draft.blend",
+      "bytes": 3730128,
+      "sha256": "554a3358382dd735a5074cffd47c96075d5b3bc1e69834c691b22fa8100b0c22"
+    }
+  ],
+  "source_gap": {
+    "finding": "CodeZero published a handoff manifest for four exact native .blend sources on branch codezero/e002-native-source-handoff, but the source ZIP named by its verifier is not present on any GitHub branch, tag, release or Actions artifact. The only .blend tracked in Git remains tools/e002/assets/lakshmi/Lakshmi_draft.blend.",
+    "handoff_branch": "codezero/e002-native-source-handoff",
+    "handoff_commit": "d5c9fa8b505a28cc2e1bd9d0af40bca703a7eb1d",
+    "handoff_files_on_github": [
+      "handoff/e002/README_source_handoff.md",
+      "handoff/e002/source_bundle_manifest.json",
+      "handoff/e002/source_dependencies.json",
+      "handoff/e002/inspect_source_dependencies.py",
+      "handoff/e002/verify_source_zip.py"
+    ],
+    "expected_source_zip_sha256": "a8c0d2328401c7ffaae3cdfa7c7b8a3d5167647877bf0d1c213c682099ebf37f",
+    "source_zip_present_on_github": false,
+    "native_sources_listed_in_manifest": {
+      "sources/E002_Coherent_LiveSurface_Refined_Review.blend": {
+        "bytes": 11767557,
+        "sha256": "53ba0c9a6faeb9d0dca61b6e092e364b73519f753b4490dd903a248bc6e87302",
+        "scene_frames": [
+          1,
+          216
+        ]
+      },
+      "sources/E002_Native_Pour_Final_Review.blend": {
+        "bytes": 9248939,
+        "sha256": "e86b49936d65c76a9d0432f775f4d6ca7c8c177fdd344b371ccad556353fcc70",
+        "scene_frames": [
+          1,
+          96
+        ]
+      },
+      "sources/E002_Organic_Arm_Contact_Final_Review.blend": {
+        "bytes": 8832922,
+        "sha256": "929729149fe81c7d8bda874af519f98f57d6e5502cc417fbb4657ab5b322be95",
+        "scene_frames": [
+          25,
+          120
+        ]
+      },
+      "sources/E002_Cup_Handoff_Sip_Final_Review.blend": {
+        "bytes": 9820465,
+        "sha256": "4d42a8231dd73ae1d8c20b4c1fe682bbf359dd416b04efb0353d6fb619e3381b",
+        "scene_frames": [
+          18,
+          144
+        ]
+      }
+    },
+    "release_assets": "none (GitHub releases API returns an empty list)",
+    "actions_artifacts_total": 189,
+    "actions_artifacts_latest_created_at": "2026-12-25T17:16:57Z",
+    "actions_artifacts_source_handoff_match": "none; no artifact name contains source, handoff, zip, bundle or blend (the two name matches for source are small scan data)",
+    "consequence": "The exact four-source native handoff pack cannot be opened or rendered from GitHub alone. This branch does not invent or substitute those binaries. It renders benchmark E from the tracked and reproducible Blender pipeline at efd06fc, unchanged at 8b914c8."
+  },
+  "benchmark_e": {
+    "name": "E002 Benchmark E - 20 second native-24 low-resolution review",
+    "source_clock_s": [
+      16.0,
+      36.0
+    ],
+    "source_24fps_frames": [
+      384,
+      864
+    ],
+    "frame_count": 480,
+    "shots": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "screenplay": "story/original/episode_002.json",
+    "screenplay_sha256": "66e655a1717cbaa055786a97df7fa55d37d7d1f7dc4bb37b03357d651607432c",
+    "dialogue_master": "audio/voices/E002/E002_dialogue_150s_48kHz_mono.flac",
+    "dialogue_master_sha256": "284efec7de3f23cf87b5bbc2acc7cb49d54d7338fb7b94d6fe387ae048f17a2d",
+    "dialogue_cues_in_range": [
+      "D03",
+      "D04"
+    ],
+    "render_plan": "tools/e002/master_diagnostic_plan.json diagnostics.E; tools/e002/master_diagnostic_plan.py --ids E",
+    "full_episode_render_started": false,
+    "approval_status": "NOT APPROVED - owner review required before any 150-second render"
+  },
+  "latest_e002_heads_observed": {
+    "codezero/seated-coherent-garment-rebuild": {
+      "sha": "8b914c800c4e237294023804b956ce4c0a02a71b",
+      "subject": "E002 seated gate RED final evidence: SEATED_COHERENT_REPATTERN_REPORT.md"
+    },
+    "codezero/e002-native-source-handoff": {
+      "sha": "d5c9fa8b505a28cc2e1bd9d0af40bca703a7eb1d",
+      "subject": "Verify native handoff ZIP and exact per-entry checksums"
+    },
+    "codezero/e002-representative-native-benchmark": {
+      "sha": "ee3d53706686e3bbdc8b033231d55c1432580298",
+      "subject": "Document verified corrected source archive and release gate"
+    },
+    "codezero/e002-native-scene1-production": {
+      "sha": "9b4f7f20cce3a03043917a45b8f7382eb3eb939f",
+      "subject": "Preserve final Scene1 SCENE1_NATIVE_PRODUCTION_REPORT.md (scoped verified source, full scene RED)"
+    },
+    "codezero/e002-scene3-native-staging": {
+      "sha": "0a374598690ed03f6f819f7cdb000017aa48eec6",
+      "subject": "Scene 3 candidate QA checkpoint: SCENE3_NATIVE_STAGING_REPORT.md"
+    },
+    "codezero/e002-krishna-arrival-rig-review": {
+      "sha": "3ddb01ac6bca8fb64c815828466e4ffb9b384c96",
+      "subject": "Preserve E002 arrival engineering evidence: KRISHNA_ARRIVAL_RIG_REVIEW_REPORT.md"
+    },
+    "codezero/e002-scene2-native-portrait-source": {
+      "sha": "56d3915e395b6c56e3c581dc19a76a15de6de2b7",
+      "subject": "Record actual visual failures and blocked native Scene2 composite"
+    }
+  },
+  "bases": {
+    "render_pipeline_and_inputs": "efd06fc928f14ef1a2db99fba3222bf65329df02",
+    "publication_base": "8b914c800c4e237294023804b956ce4c0a02a71b",
+    "note": "The branch was rebased from efd06fc to 8b914c8 before publication. The 21 intervening commits only add tools/e002/seated_contact/coherent_rebuild scripts, QA JSON and the RED report; no render pipeline, screenplay, dialogue, project or asset file changed."
+  },
+  "owner_decisions_from_handoff_readme": {
+    "d03_hand": "The handoff README states that supplied D03 audio says 'left hand' while approved wrist continuity is right; request a corrected recording before final dialogue use. No audio or text was changed in this benchmark.",
+    "source_bundle": "Obtain the exact source ZIP (SHA-256 above) for any native-source benchmark built from the four handoff .blend files.",
+    "sip": "The handoff README says the cup sip must not go into canonical episode. This 20-second window (source 16-36 s) contains no sip action."
+  }
+}
