@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "Cloth stable body skin",
+    "triangles": 524,
+    "self_crossings": 0
+  },
+  {
+    "stage": "Folded cotton surface interpolation",
+    "triangles": 2079,
+    "self_crossings": 0
+  },
+  {
+    "stage": "Minimum signed body clearance",
+    "triangles": 2080,
+    "self_crossings": 24
+  },
+  {
+    "stage": "Opening paired pallu clearance",
+    "triangles": 2080,
+    "self_crossings": 52
+  },
+  {
+    "stage": "Opening local blouse layer signed clearance",
+    "triangles": 2080,
+    "self_crossings": 66
+  },
+  {
+    "stage": "Real fabric thickness and open hem",
+    "triangles": 4222,
+    "self_crossings": 461
+  }
+]
