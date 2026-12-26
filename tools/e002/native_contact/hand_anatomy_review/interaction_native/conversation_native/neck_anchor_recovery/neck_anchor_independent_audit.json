@@ -1,0 +1,103 @@
+{
+  "source": {
+    "body_base_sha": "b1ae6d97dd1113bdef9f98d0ada311d10a475184f144c55e8c17b7e26a527387",
+    "elder_keys": {
+      "Basis": "b1ae6d97dd1113bdef9f98d0ada311d10a475184f144c55e8c17b7e26a527387",
+      "Measured jaw opening": "a996334d436241b866900710fd408670c37136d3d054df4965086226076e7fb0",
+      "Rounded vowel mouth": "a4c5fc51150179663c70de5a9b05328bf5cd2b4d00906bf1ad4b3c5d9e65ee8f",
+      "Wide vowel mouth": "d251e6b34072859da1a0d079234ebbff7400efc47d505b843a6eafa1ff6274aa",
+      "Natural eyelid blink": "561464e5214af671b11c951d0c27e793bdce3b85369f6d69572378ebde092ca9",
+      "Worried quiet expression": "e44b82529b165256cfcd548099a282d7d67b6559833b2624a96e98b1fe100194",
+      "Protective warning expression": "c517708903fa92553c098e9e320ba0fcc6936780d7fcd2f6b4f92361a7df6552",
+      "Warm reassurance expression": "4b1ecccb5ef73e896d406feb76ce64facafcfe8e29ac470ab3861078548751e2",
+      "Bilabial lip closure": "1e389a78f8dfbf9837ec518d04ace8f58fc70729dcaea15e6fbfbd61962a015b",
+      "Tongue/dental mouth": "60d64fcfddac74e6057c49cda58b9e4cfd3be862431ae3da2ee0900f483001ff"
+    },
+    "hero_keys": {
+      "Basis": "3e3d605a4d0c6115ba652dbcde11600a837acf348781dec466b4a8fcec533b75",
+      "Actual free black yarn pull": "ecc918d48e6dcf55b1416575a55317e38d6653fc481f64585115b05401d2008b",
+      "Actual free black yarn settle": "6036dc44df0361374ce9da66e87ee448c6c23dc7f2fac717d6e560214729261f",
+      "D01_D02 \u2022 jaw": "ed6d719610ae542fbf285156135476b13265d4124e19ac94d7d7c82f9240eeb7",
+      "D01_D02 \u2022 round": "6abfbfdab4b830eeb716156b158f6ba99c1ccf2261046cfbd6890d181f46fa4c",
+      "D01_D02 \u2022 wide": "802ec5c7f22ddc22b36b2e6438eced5721d472799f69a0fa7ba902a47c2764b8",
+      "D01_D02 \u2022 close": "b7218f31d8149509bf2558223b7ae80a7a07ba57fc275b197682097425e95ce6",
+      "D01_D02 \u2022 dental": "fcff0de29d1bab360d3bfe686bef4f39da3ad94a103db0003b2acc1e60a18c6e",
+      "D01_D02 \u2022 sad": "5244704ed5c5379c474701103f22c43d449376043ae3ce817592f3e103c770fd",
+      "D01_D02 \u2022 blink": "8ea7bfd187270ef34d6e704220fc18b2ff961c8b20b33d042586ed11f64a138b",
+      "D01_D02 \u2022 gaze_right": "a8cd988c024f08795c9f548b93891645e1b75010a1b25b2deeefcabaa3ef0797",
+      "D01_D02 \u2022 gaze_left": "6ca5f1dfb1afb6d2ac40675fa87137ddcaed1e072fc6dac9440b0595dbcbf813",
+      "D01_D02 \u2022 gaze_up": "dc077ec54b60cee3d74777a83d8ac793145712571c7ae7204fe05b945c26c337",
+      "D01_D02 \u2022 gaze_down": "f52947cf0684dd31b55b0ef961a84e501fdc2b5d515ee8fbc7642d27b0e2b090"
+    },
+    "joint_gap_mm": 74.12775772261928,
+    "neck_triangles": 760,
+    "self_nonadjacent_triangle_crossings": 0,
+    "self_triangle_pairs": [],
+    "cloth_triangle_overlaps": [
+      {
+        "name": "Lakshmi connected fitted blouse",
+        "triangle_intersections": 0
+      },
+      {
+        "name": "Lakshmi continuous woven saree ribbon",
+        "triangle_intersections": 0
+      }
+    ],
+    "head_location": [
+      -0.0026454180479049683,
+      0.008902788162231445,
+      0.07354365289211273
+    ]
+  },
+  "anchored": {
+    "body_base_sha": "b1ae6d97dd1113bdef9f98d0ada311d10a475184f144c55e8c17b7e26a527387",
+    "elder_keys": {
+      "Basis": "b1ae6d97dd1113bdef9f98d0ada311d10a475184f144c55e8c17b7e26a527387",
+      "Measured jaw opening": "a996334d436241b866900710fd408670c37136d3d054df4965086226076e7fb0",
+      "Rounded vowel mouth": "a4c5fc51150179663c70de5a9b05328bf5cd2b4d00906bf1ad4b3c5d9e65ee8f",
+      "Wide vowel mouth": "d251e6b34072859da1a0d079234ebbff7400efc47d505b843a6eafa1ff6274aa",
+      "Natural eyelid blink": "561464e5214af671b11c951d0c27e793bdce3b85369f6d69572378ebde092ca9",
+      "Worried quiet expression": "e44b82529b165256cfcd548099a282d7d67b6559833b2624a96e98b1fe100194",
+      "Protective warning expression": "c517708903fa92553c098e9e320ba0fcc6936780d7fcd2f6b4f92361a7df6552",
+      "Warm reassurance expression": "4b1ecccb5ef73e896d406feb76ce64facafcfe8e29ac470ab3861078548751e2",
+      "Bilabial lip closure": "1e389a78f8dfbf9837ec518d04ace8f58fc70729dcaea15e6fbfbd61962a015b",
+      "Tongue/dental mouth": "60d64fcfddac74e6057c49cda58b9e4cfd3be862431ae3da2ee0900f483001ff",
+      "B proof only \u2022 visible elder open mouth corrective": "8eaacb9f2e8104cab0c880baef594383b8ee3ad636508d313f03045b94e7d1c1"
+    },
+    "hero_keys": {
+      "Basis": "3e3d605a4d0c6115ba652dbcde11600a837acf348781dec466b4a8fcec533b75",
+      "Actual free black yarn pull": "ecc918d48e6dcf55b1416575a55317e38d6653fc481f64585115b05401d2008b",
+      "Actual free black yarn settle": "6036dc44df0361374ce9da66e87ee448c6c23dc7f2fac717d6e560214729261f",
+      "D01_D02 \u2022 jaw": "ed6d719610ae542fbf285156135476b13265d4124e19ac94d7d7c82f9240eeb7",
+      "D01_D02 \u2022 round": "6abfbfdab4b830eeb716156b158f6ba99c1ccf2261046cfbd6890d181f46fa4c",
+      "D01_D02 \u2022 wide": "802ec5c7f22ddc22b36b2e6438eced5721d472799f69a0fa7ba902a47c2764b8",
+      "D01_D02 \u2022 close": "b7218f31d8149509bf2558223b7ae80a7a07ba57fc275b197682097425e95ce6",
+      "D01_D02 \u2022 dental": "fcff0de29d1bab360d3bfe686bef4f39da3ad94a103db0003b2acc1e60a18c6e",
+      "D01_D02 \u2022 sad": "5244704ed5c5379c474701103f22c43d449376043ae3ce817592f3e103c770fd",
+      "D01_D02 \u2022 blink": "8ea7bfd187270ef34d6e704220fc18b2ff961c8b20b33d042586ed11f64a138b",
+      "D01_D02 \u2022 gaze_right": "a8cd988c024f08795c9f548b93891645e1b75010a1b25b2deeefcabaa3ef0797",
+      "D01_D02 \u2022 gaze_left": "6ca5f1dfb1afb6d2ac40675fa87137ddcaed1e072fc6dac9440b0595dbcbf813",
+      "D01_D02 \u2022 gaze_up": "dc077ec54b60cee3d74777a83d8ac793145712571c7ae7204fe05b945c26c337",
+      "D01_D02 \u2022 gaze_down": "f52947cf0684dd31b55b0ef961a84e501fdc2b5d515ee8fbc7642d27b0e2b090"
+    },
+    "joint_gap_mm": 0.0002403894931808364,
+    "neck_triangles": 760,
+    "self_nonadjacent_triangle_crossings": 0,
+    "self_triangle_pairs": [],
+    "cloth_triangle_overlaps": [
+      {
+        "name": "Lakshmi connected fitted blouse",
+        "triangle_intersections": 0
+      },
+      {
+        "name": "Lakshmi continuous woven saree ribbon",
+        "triangle_intersections": 0
+      }
+    ],
+    "head_location": [
+      0.0,
+      2.384185791015625e-07,
+      -3.725290298461914e-08
+    ]
+  }
+}
