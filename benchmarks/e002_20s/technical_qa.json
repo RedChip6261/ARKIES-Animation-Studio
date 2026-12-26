@@ -1,0 +1,200 @@
+{
+  "benchmark": "E002 Benchmark E - 20 second native-24 low-resolution review",
+  "approval": "NOT APPROVED. Review candidate for owner inspection only. No full 150-second render started.",
+  "source_clock_s": [
+    16.0,
+    36.0
+  ],
+  "source_frames_24fps": [
+    384,
+    864
+  ],
+  "shots": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "video": {
+    "file": "ARKIES_E002_BENCH20_Native24_LowRes.mp4",
+    "sha256": "42817a6213395ff1008a8c24882c2d8944b351dfb266b932476411dea19f0194",
+    "bytes": 8426947,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 270,
+    "height": 480,
+    "fps": "24/1",
+    "decoded_frames": 480,
+    "unique_decoded_frame_hashes": 480,
+    "duration_s": 20.0,
+    "pts_uniform_24fps": true,
+    "mean_luma_range_8bit": [
+      91.051,
+      100.59
+    ],
+    "full_decode_ok": true
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 1,
+    "duration_s": 20.0,
+    "source_master": "E002_dialogue_150s_48kHz_mono.flac",
+    "source_master_sha256": "284efec7de3f23cf87b5bbc2acc7cb49d54d7338fb7b94d6fe387ae048f17a2d",
+    "crop": "source clock 16.0-36.0 s, samples 768000-1728000",
+    "source_crop_samples": 960000,
+    "decoded_samples": 960512,
+    "cross_correlation_lag_samples": 0,
+    "aligned_correlation": 0.999515
+  },
+  "source": {
+    "codezero_base_commit": "efd06fc",
+    "screenplay": "story/original/episode_002.json",
+    "screenplay_sha256": "66e655a1717cbaa055786a97df7fa55d37d7d1f7dc4bb37b03357d651607432c",
+    "project_file": "projects/E002_staging_review.json",
+    "project_file_sha256": "dda3c8a62329b94d41799721328364d3fb0175b1143405c19d1674182fd61a6d",
+    "blender": "4.3.2",
+    "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+    "camera_reference": "authored",
+    "native_resolution": [
+      270,
+      480
+    ],
+    "cycles_samples": 4,
+    "denoise": false,
+    "no_upscale": true,
+    "no_frame_duplication": true
+  },
+  "ranges": [
+    {
+      "range_id": "cut04_0384_0413",
+      "start": 384,
+      "end": 413,
+      "frames": 29,
+      "sha256": "70852ba5d11367db71cb1e23a3cbb1e8d39f53fb1173664dd49c29f9b2e514e6",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 29,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut05_0413_0470",
+      "start": 413,
+      "end": 470,
+      "frames": 57,
+      "sha256": "576968d233a06a0bb16d106492bac3251cadc771b5bbc25247d788a34aaee462",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 57,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut06_0470_0550",
+      "start": 470,
+      "end": 550,
+      "frames": 80,
+      "sha256": "949646937f2c558015f87976caf75287f3ec62c5e50006a70d9ce8c7e7be13f9",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 80,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut06_0550_0586",
+      "start": 550,
+      "end": 586,
+      "frames": 36,
+      "sha256": "a02ede1554de60a8b2a18522a08af001ea4513a36187592fd1c8f8a914afd42d",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 36,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut07_0586_0666",
+      "start": 586,
+      "end": 666,
+      "frames": 80,
+      "sha256": "be86ba69c44c2317d6d76af28a71e6adca7ffed2a66b17da2088b02531770ab2",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 80,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut07_0666_0680",
+      "start": 666,
+      "end": 680,
+      "frames": 14,
+      "sha256": "6a37e32340a0a969f78c5e90ee041f65086605f878d135c5047541864e9e5ebf",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 14,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut08_0680_0760",
+      "start": 680,
+      "end": 760,
+      "frames": 80,
+      "sha256": "c9d01f3f1087b716cf4b71f0f8852a2d74da939dc37a05840be06cf1f2cef06f",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 80,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut08_0760_0816",
+      "start": 760,
+      "end": 816,
+      "frames": 56,
+      "sha256": "a7cc9f50f063f95af293ab15cc321efd4b599356d02951c483289aca7258b3e5",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 56,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    },
+    {
+      "range_id": "cut09_0816_0864",
+      "start": 816,
+      "end": 864,
+      "frames": 48,
+      "sha256": "168c2c68e2fa4ca42a16a77a6bbb34b32dff86adffd0b1b473f0c73cbc1ced1e",
+      "render_key": "979e1d549f884ee90f3c96dfcdbce9acd63214194904129f573ce744b763f5ee",
+      "camera_reference": "authored",
+      "decoded_frames": 48,
+      "width": 270,
+      "height": 480,
+      "fps": "24/1"
+    }
+  ],
+  "per_range_decode": [
+    {"range_id": "cut04_0384_0413", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 29, "unique_frame_hashes": 29},
+    {"range_id": "cut05_0413_0470", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 57, "unique_frame_hashes": 57},
+    {"range_id": "cut06_0470_0550", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 80, "unique_frame_hashes": 80},
+    {"range_id": "cut06_0550_0586", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 36, "unique_frame_hashes": 36},
+    {"range_id": "cut07_0586_0666", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 80, "unique_frame_hashes": 80},
+    {"range_id": "cut07_0666_0680", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 14, "unique_frame_hashes": 14},
+    {"range_id": "cut08_0680_0760", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 80, "unique_frame_hashes": 80},
+    {"range_id": "cut08_0760_0816", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 56, "unique_frame_hashes": 56},
+    {"range_id": "cut09_0816_0864", "width": 270, "height": 480, "fps": "24/1", "decoded_frames": 48, "unique_frame_hashes": 48}
+  ]
+}
