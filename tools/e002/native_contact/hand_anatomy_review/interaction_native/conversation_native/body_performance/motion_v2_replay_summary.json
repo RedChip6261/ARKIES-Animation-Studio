@@ -1,0 +1,87 @@
+{
+  "frames": 60,
+  "frame_range": [
+    49,
+    108
+  ],
+  "head_gap_max_mm": 0.0,
+  "collision_max": {
+    "full_actor": 0,
+    "elder_interhands": 0,
+    "skin_saree": 0,
+    "skin_blouse": 0,
+    "saree_vs_krishna": 0,
+    "blouse_vs_krishna": 0,
+    "saree_blouse": 1246
+  },
+  "motion": {
+    "Lakshmi armature": {
+      "l-hand": {
+        "range_mm": 76.0232507779073,
+        "maxstep_mm": 2.749561214275696
+      },
+      "r-hand": {
+        "range_mm": 0.2122081313410828,
+        "maxstep_mm": 0.03748141551358468
+      },
+      "l-forearm": {
+        "range_mm": 59.84541928627746,
+        "maxstep_mm": 2.304136429671894
+      },
+      "r-forearm": {
+        "range_mm": 1.3663146291095138,
+        "maxstep_mm": 0.08125221335821332
+      },
+      "head": {
+        "range_mm": 3.2203647389304897,
+        "maxstep_mm": 0.14328181326720074
+      },
+      "spine-1": {
+        "range_mm": 0.8870935999765114,
+        "maxstep_mm": 0.044077194020960546
+      },
+      "l-foot": {
+        "range_mm": 0.0,
+        "maxstep_mm": 0.0
+      },
+      "r-foot": {
+        "range_mm": 0.0,
+        "maxstep_mm": 0.0
+      }
+    },
+    "Krishna actual source native rig": {
+      "NearHand": {
+        "range_mm": 0.0007920075813483185,
+        "maxstep_mm": 0.0002425733297482089
+      },
+      "FarHand": {
+        "range_mm": 0.0019447014452308954,
+        "maxstep_mm": 0.0003332000937312528
+      },
+      "NearForearm": {
+        "range_mm": 3.582578755117359,
+        "maxstep_mm": 0.11433911526851223
+      },
+      "FarForearm": {
+        "range_mm": 2.0255169975976766,
+        "maxstep_mm": 0.07141099136276888
+      },
+      "Head": {
+        "range_mm": 6.4461391886614035,
+        "maxstep_mm": 0.20944285239419383
+      },
+      "Chest": {
+        "range_mm": 0.0,
+        "maxstep_mm": 0.0
+      },
+      "NearFoot": {
+        "range_mm": 0.0,
+        "maxstep_mm": 0.0
+      },
+      "FarFoot": {
+        "range_mm": 0.0,
+        "maxstep_mm": 0.0
+      }
+    }
+  }
+}
