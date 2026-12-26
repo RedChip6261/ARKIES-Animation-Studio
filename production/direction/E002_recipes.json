@@ -1,0 +1,539 @@
+{
+  "schema": "arkies-direction-episode-v1",
+  "episode": "E002",
+  "source_checkpoint": "e147ec368cb83f2f5a6abfdebb028e27af58c9a2",
+  "source": "projects/E002_staging_review.json",
+  "story_source": "story/original/episode_002.json",
+  "author_fps": 48,
+  "output_fps": 24,
+  "duration_seconds": 150,
+  "scene_profiles": {
+    "E002_S1": "courtyard_day",
+    "E002_S2": "portrait_afternoon",
+    "E002_S3": "kitchen_dusk"
+  },
+  "approval": {
+    "character_sheet": "pending",
+    "motion": "blocked",
+    "benchmark": "blocked",
+    "full_render": "blocked",
+    "right_wrist_voice_conflict": "pending original replacement D03, narration/visual canon right; do not change audio automatically"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 107,
+      "label": "S1·B1 Establishing courtyard",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B1",
+      "intent": "establish",
+      "emotion": "disappointment on arrival",
+      "purpose": "Let the boy return while Ammamma’s churn release is visible; show real veranda, no random dust.",
+      "extra_skills": [
+        "instanced_foliage",
+        "hand_contact"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 2,
+      "start": 107,
+      "end": 333,
+      "label": "S1·B1 Ammamma notices Krishna",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B1",
+      "intent": "dialogue",
+      "emotion": "warm concern",
+      "purpose": "Notice the boy naturally, keep her gaze on him not camera.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 3,
+      "start": 333,
+      "end": 558,
+      "label": "S1·B1 Krishna dejected reply",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B1",
+      "intent": "dialogue",
+      "emotion": "disappointment",
+      "purpose": "Boy answers ashamed; soft listening reaction, no forced hero lighting.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 4,
+      "start": 558,
+      "end": 826,
+      "label": "S1·B1 Seated quiet beat",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B1",
+      "intent": "quiet_two",
+      "emotion": "sad reluctance",
+      "purpose": "Show weight settling onto actual step; beginning pitcher preparation after 16.6 s requires continuity.",
+      "extra_skills": [
+        "milk_interaction",
+        "hand_contact"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 5,
+      "start": 826,
+      "end": 939,
+      "label": "S1·B2 Ammamma steps close",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B2",
+      "intent": "liquid",
+      "emotion": "care through everyday work",
+      "purpose": "Source pour runs 17.6–18.8s; keep actual spout, grasp and cup visible instead of pretending to repair by camera alone.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 6,
+      "start": 939,
+      "end": 1171,
+      "label": "S1·B2 Ask for wrist",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B2",
+      "intent": "hand_action",
+      "emotion": "gentle warning",
+      "purpose": "Pitcher set down by 19.25s; D03 wrist request, story conflict remains explicit.",
+      "extra_skills": [
+        "performance_lipsync"
+      ],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 1171,
+      "end": 1360,
+      "label": "S1·B2 Krishna asks about thread",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B2",
+      "intent": "dialogue",
+      "emotion": "curiosity",
+      "purpose": "Krishna's thread question, retain wrist and gaze, natural hesitation.",
+      "extra_skills": [
+        "hand_contact"
+      ],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 1360,
+      "end": 1632,
+      "label": "S1·B2 Checking knot CU",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B2",
+      "intent": "hand_action",
+      "emotion": "protective care",
+      "purpose": "Pinch begins around 26.5–28.9 s; show both characters and intelligible finger/black-knot contact.",
+      "extra_skills": [],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 9,
+      "start": 1632,
+      "end": 1739,
+      "label": "S1·B3 Seal knot close-up",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B3",
+      "intent": "macro_evidence",
+      "emotion": "quiet secret",
+      "purpose": "Actual right wrist knot, verify knot release before 36.12s.",
+      "extra_skills": [
+        "cloth_continuity"
+      ],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 10,
+      "start": 1739,
+      "end": 2034,
+      "label": "S1·B3 Ammamma warns gently",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B3",
+      "intent": "dialogue",
+      "emotion": "affection plus warning",
+      "purpose": "Ammamma reassures without dramatic magic; release and garment settle must remain clear.",
+      "extra_skills": [
+        "hand_contact"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 11,
+      "start": 2034,
+      "end": 2190,
+      "label": "S1·B3 Krishna asks why",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B3",
+      "intent": "dialogue",
+      "emotion": "searching curiosity",
+      "purpose": "Hold reaction to why, no camera move that loses eye contact.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 12,
+      "start": 2190,
+      "end": 2400,
+      "label": "S1·B3 Shared two-shot transition",
+      "scene": "E002_S1",
+      "beat": "E002_S1_B3",
+      "intent": "quiet_two",
+      "emotion": "compassionate transition",
+      "purpose": "Cup picked up around 44.2–46.1s, then carry across 50s; show unchanged ownership.",
+      "extra_skills": [
+        "milk_interaction",
+        "hand_contact"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 13,
+      "start": 2400,
+      "end": 2499,
+      "label": "S2·B1 Courtyard afternoon pan",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B1",
+      "intent": "portrait",
+      "emotion": "memory / father revealed",
+      "purpose": "Reveal existing portrait independently; no actor occludes painted likeness.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 14,
+      "start": 2499,
+      "end": 2855,
+      "label": "S2·B1 Krishna about father",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B1",
+      "intent": "dialogue",
+      "emotion": "longing for father",
+      "purpose": "Follow Krishna's look toward portrait, preserve vulnerable face and measured D07.",
+      "extra_skills": [
+        "portrait_evidence"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 15,
+      "start": 2855,
+      "end": 3102,
+      "label": "S2·B1 Comparing hand silent",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B1",
+      "intent": "hand_action",
+      "emotion": "comparing a hand",
+      "purpose": "Compare the boy’s hand with portrait hand; both evidence and spatial context.",
+      "extra_skills": [
+        "portrait_evidence"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 16,
+      "start": 3102,
+      "end": 3210,
+      "label": "S2·B2 Touching thread",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B2",
+      "intent": "hand_action",
+      "emotion": "secret rediscovered",
+      "purpose": "Touch black thread again without light effects or arbitrary side changes.",
+      "extra_skills": [],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 17,
+      "start": 3210,
+      "end": 3403,
+      "label": "S2·B2 Father knot question",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B2",
+      "intent": "dialogue",
+      "emotion": "hopeful curiosity",
+      "purpose": "Father knot question; face and attentive eyes, no extra symbolism.",
+      "extra_skills": [
+        "portrait_evidence"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 18,
+      "start": 3403,
+      "end": 3695,
+      "label": "S2·B2 Ammamma gentle answer",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B2",
+      "intent": "dialogue",
+      "emotion": "gentle deflection",
+      "purpose": "Ammamma's answer leads to buttermilk, maintain preserved cup hand and natural mouth.",
+      "extra_skills": [
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 19,
+      "start": 3695,
+      "end": 3963,
+      "label": "S2·B2 Quiet pause two-shot",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B2",
+      "intent": "hand_action",
+      "emotion": "silent recollection",
+      "purpose": "Source portrait hinge correction around 77.8–82.15s; show hand and portrait instead of an unrelated pose.",
+      "extra_skills": [
+        "portrait_evidence",
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 20,
+      "start": 3963,
+      "end": 4066,
+      "label": "S2·B3 Ammamma steadies gaze",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B3",
+      "intent": "liquid",
+      "emotion": "redirecting the subject",
+      "purpose": "Cup transfers 82.5–84.6s; show receiving palm, release and ownership change; portrait remains located.",
+      "extra_skills": [
+        "portrait_evidence"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 21,
+      "start": 4066,
+      "end": 4354,
+      "label": "S2·B3 Father made a sacrifice",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B3",
+      "intent": "dialogue",
+      "emotion": "restrained grief",
+      "purpose": "Father sacrifice reveal; no tears unless actual expression supports it.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 22,
+      "start": 4354,
+      "end": 4550,
+      "label": "S2·B3 Krishna asks if fault",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B3",
+      "intent": "dialogue",
+      "emotion": "fear of blame",
+      "purpose": "Krishna asks if his fault; show uncertainty, not a victorious or meditative pose.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 23,
+      "start": 4550,
+      "end": 4800,
+      "label": "S2·B3 Pullback to dusk",
+      "scene": "E002_S2",
+      "beat": "E002_S2_B3",
+      "intent": "transition",
+      "emotion": "unanswered grief",
+      "purpose": "Carry cup held by Krishna and shift naturally to dusk, no instant prop reset.",
+      "extra_skills": [
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 24,
+      "start": 4800,
+      "end": 4883,
+      "label": "S3·B1 Dusk doorway setup",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B1",
+      "intent": "hearth",
+      "emotion": "waiting / avoidance",
+      "purpose": "Trembling lid, localized steam only on actual stove; frame doorway geometry.",
+      "extra_skills": [
+        "volumetric_light"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 25,
+      "start": 4883,
+      "end": 5140,
+      "label": "S3·B1 Would father be happy",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B1",
+      "intent": "dialogue",
+      "emotion": "yearning",
+      "purpose": "Would father be happy? Krishna remains behind Ammamma, cup held, no overdone emotion.",
+      "extra_skills": [
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 26,
+      "start": 5140,
+      "end": 5344,
+      "label": "S3·B1 Waiting without a sip",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B1",
+      "intent": "quiet_two",
+      "emotion": "hesitation",
+      "purpose": "Waiting without sipping; cup remains in hand; silence and posture read.",
+      "extra_skills": [
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 27,
+      "start": 5344,
+      "end": 5432,
+      "label": "S3·B2 Thread pulse begins",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B2",
+      "intent": "macro_evidence",
+      "emotion": "unease",
+      "purpose": "Story mentions tightening thread but render has no supernatural effect here; keep black thread ordinary.",
+      "extra_skills": [],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 28,
+      "start": 5432,
+      "end": 5643,
+      "label": "S3·B2 Where is father",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B2",
+      "intent": "dialogue",
+      "emotion": "searching urgency",
+      "purpose": "Where is father? Quiet urgency, eye-line to grandmother rather than camera.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 29,
+      "start": 5643,
+      "end": 5854,
+      "label": "S3·B2 When time comes",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B2",
+      "intent": "dialogue",
+      "emotion": "protective silence",
+      "purpose": "When time comes; contained concern, accurate mouth and gaze.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 30,
+      "start": 5854,
+      "end": 6200,
+      "label": "S3·B2 Narrator hidden truth",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B2",
+      "intent": "quiet_two",
+      "emotion": "hidden truth",
+      "purpose": "Narration while Ammamma turns away; hold expression and separation, no montage or broad haze.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 31,
+      "start": 6200,
+      "end": 6416,
+      "label": "S3·B2 Knot tightens pulse",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B2",
+      "intent": "macro_evidence",
+      "emotion": "pressure / withheld truth",
+      "purpose": "Knot tighter visually, no light until final beat; keep hand geometry visible.",
+      "extra_skills": [],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    },
+    {
+      "shot": 32,
+      "start": 6416,
+      "end": 6504,
+      "label": "S3·B3 Ammamma comforts",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B3",
+      "intent": "comfort",
+      "emotion": "warm reassurance",
+      "purpose": "Hair approach from 133s, contact around 134.65s. Both faces and reaching hand stay legible.",
+      "extra_skills": [],
+      "blockers": []
+    },
+    {
+      "shot": 33,
+      "start": 6504,
+      "end": 6730,
+      "label": "S3·B3 Always proud of you",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B3",
+      "intent": "dialogue",
+      "emotion": "affection and concealed tears",
+      "purpose": "She says he was always proud; release gradually, ensure cloth doesn't clip, tears hidden from Krishna.",
+      "extra_skills": [
+        "hand_contact"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 34,
+      "start": 6730,
+      "end": 6963,
+      "label": "S3·B3 Narrator father love",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B3",
+      "intent": "quiet_two",
+      "emotion": "father's love",
+      "purpose": "Narration over actual reaction and sip if visible; preserve original pose and cup state, no new symbolic shots.",
+      "extra_skills": [
+        "milk_interaction"
+      ],
+      "blockers": []
+    },
+    {
+      "shot": 35,
+      "start": 6963,
+      "end": 7200,
+      "label": "S3·B3 Final warm pulse CU",
+      "scene": "E002_S3",
+      "beat": "E002_S3_B3",
+      "intent": "pulse",
+      "emotion": "quiet determination / concealed power",
+      "purpose": "Single tiny warm pulse centered at 148.65s and attached to actual right knot; conclude without wide spectacle.",
+      "extra_skills": [
+        "localized_bloom"
+      ],
+      "blockers": [
+        "right_wrist_voice_conflict"
+      ]
+    }
+  ]
+}

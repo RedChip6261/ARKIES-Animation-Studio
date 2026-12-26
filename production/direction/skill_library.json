@@ -1,0 +1,579 @@
+{
+  "schema": "arkies-direction-library-v1",
+  "description": "Offline source-grounded direction selector; recommendations and checks, not a render or visual approval.",
+  "baseline": {
+    "skills": [
+      "pbr_cel",
+      "contact_shadows",
+      "color_grading",
+      "camera_staging",
+      "subtitle_audio"
+    ],
+    "reject": [],
+    "note": "E002 natural story; no added effects simply for spectacle."
+  },
+  "techniques": {
+    "procedural_modeling": {
+      "kind": "geometry",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/lived_in_sets.py",
+          "def open_wall"
+        ],
+        [
+          "tools/e002/render_set.py",
+          "def lathe"
+        ]
+      ],
+      "use": "Visible stepped veranda, doors, household props and clay vessels; physical support planes remain locked.",
+      "cost": 2,
+      "gate": "Compare silhouette and support plane in at least two angles; no primitive placeholders."
+    },
+    "noise_displacement": {
+      "kind": "surface",
+      "status": "native_scoped",
+      "source": [
+        [
+          "tools/e002/cinematic_look.py",
+          "Millimetre lime relief"
+        ]
+      ],
+      "use": "Static plaster only; existing relief is 6 mm. Do not displace feet, clothing, floor, cup or any contact geometry.",
+      "cost": 1,
+      "gate": "Side-lit wall tests; no moving texture, altered contact, or excessive noise."
+    },
+    "instanced_foliage": {
+      "kind": "environment",
+      "status": "native_scoped",
+      "source": [
+        [
+          "tools/e002/lived_in_sets.py",
+          "proto.copy()"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "o.data=master.data"
+        ]
+      ],
+      "use": "Linked courtyard tree and plants. Reuse meshes, not decorative particles. Existing greenery remains in continuity; close-ups need no new dense foliage.",
+      "cost": 1,
+      "gate": "Foreground/medium/background silhouette and repeat-pattern review; keep actors readable."
+    },
+    "pbr_cel": {
+      "kind": "surface",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/master_cinema_materials.py",
+          "refine_surfaces"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "Specular IOR Level"
+        ]
+      ],
+      "use": "Matte fabric, skin, earthenware, wood and localized light. Approved palette with restrained two-tone normals.",
+      "cost": 1,
+      "gate": "Compare materials in a neutral key plus scene lighting; reject plastic sheen and band flicker."
+    },
+    "contact_shadows": {
+      "kind": "lighting",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/cinematic_look.py",
+          "Sunlight through courtyard"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "scene.cycles.max_bounces"
+        ]
+      ],
+      "use": "Native physical shadows from sun/area/point lamps; preserve visual grounding. Not a literal new shadow-mapping implementation.",
+      "cost": 1,
+      "gate": "Feet, step seating, cup and hands visibly touch supports; no shadow gaps or double shadows."
+    },
+    "water_shader": {
+      "kind": "surface",
+      "status": "not_needed_e002",
+      "source": [],
+      "use": "Future river/pond/rain recipes only. A castle river shader is not a buttermilk shader; no generic water added to E002.",
+      "cost": 2,
+      "gate": "Water surface, refraction, horizon and scene-contingent ripple; separate approval."
+    },
+    "milk_interaction": {
+      "kind": "interaction",
+      "status": "native_scoped",
+      "source": [
+        [
+          "tools/e002/master_prop_constraints.py",
+          "def _liquid_surface"
+        ],
+        [
+          "tools/e002/master_prop_constraints.py",
+          "Pouring buttermilk stream"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "Buttermilk"
+        ]
+      ],
+      "use": "Opaque milk, hollow cup, poured fluid surface, gravity-arc stream and actual prop ownership. Never generic transparent water.",
+      "cost": 2,
+      "gate": "Multi-angle source-spout-to-cup and grip inspection; no floating cup, stream leakage, source teleport or skin penetration."
+    },
+    "volumetric_light": {
+      "kind": "lighting",
+      "status": "partial",
+      "source": [
+        [
+          "tools/e002/render_set.py",
+          "Kitchen steam volume"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "volume_bounces=0"
+        ]
+      ],
+      "use": "Only actual localized pot steam is implemented in cut 24; global atmospheric light rays are not implemented in this native path. Do not enable blanket haze.",
+      "cost": 3,
+      "gate": "Masked confined steam only; verify steam at pot opening and no veiled eyes. For any future ray implementation: same-cut A/B and measured frame cost."
+    },
+    "sky_lighting": {
+      "kind": "lighting",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/cinematic_look.py",
+          "Sky bounce"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "Courtyard sky bounce"
+        ]
+      ],
+      "use": "Shot-consistent outdoor sun + fill and doorway sky spill; scene lighting is currently fixed by scene, not per-cut sliders.",
+      "cost": 1,
+      "gate": "Sun/shadow direction and time of day continuous, readable face exposure."
+    },
+    "practical_light": {
+      "kind": "lighting",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/cinematic_look.py",
+          "Diya steady warm flame"
+        ],
+        [
+          "tools/e002/cinematic_look.py",
+          "Cooking fire glow"
+        ]
+      ],
+      "use": "Small lamp or hearth glow, restrained warm/cool separation.",
+      "cost": 1,
+      "gate": "Actual lamp position and shadow continuity; no bright non-diegetic rim light."
+    },
+    "particle_systems": {
+      "kind": "effects",
+      "status": "not_enabled_native_e002",
+      "source": [
+        [
+          "src/effects.js",
+          "volumetric Golden"
+        ]
+      ],
+      "use": "Future scene-specific dust/pollen/rain/action effects only; interactive WebGL functionality is not native E002 parity.",
+      "cost": 2,
+      "gate": "Never overlay unrelated particles or obscure emotional expression."
+    },
+    "color_grading": {
+      "kind": "render",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/cinematic_look.py",
+          "AgX - Medium High Contrast"
+        ]
+      ],
+      "use": "Retain canonical palette; scene warmth shifts by real light, with fixed filmic tone mapping.",
+      "cost": 1,
+      "gate": "No shot-to-shot exposure jump; skin and fabrics natural, subtitle contrast legible."
+    },
+    "localized_bloom": {
+      "kind": "effects",
+      "status": "native_scoped",
+      "source": [
+        [
+          "tools/e002/render_set.py",
+          "if meta['cut']==35"
+        ],
+        [
+          "tools/e002/render_set.py",
+          "FOG_GLOW"
+        ]
+      ],
+      "use": "Only the final tiny sealed wrist pulse gets localized compositor glow; established hidden-power continuity forbids other magic bloom.",
+      "cost": 2,
+      "gate": "Pulse stays on RIGHT black thread surface during final 148.65s beat; no detached bead or halo over skin."
+    },
+    "camera_staging": {
+      "kind": "direction",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/build_direction.mjs",
+          "const C=["
+        ],
+        [
+          "tools/e002/build_direction.mjs",
+          "const M="
+        ]
+      ],
+      "use": "Motivated master, medium, reaction and close detail; actual source camera path is authored on absolute clock.",
+      "cost": 1,
+      "gate": "Same actor/prop geometry, eye lines and screen direction across cuts. No torso-only crop unless explicitly chosen detail."
+    },
+    "performance_lipsync": {
+      "kind": "performance",
+      "status": "partial",
+      "source": [
+        [
+          "tools/e002/master_telugu_performance.py",
+          "NOT"
+        ],
+        [
+          "tools/e002/master_telugu_export.py",
+          "text phonemes with optional RMS-informed boundary refinement"
+        ]
+      ],
+      "use": "Existing Telugu phoneme estimate and original 17 cues. Not validated forced alignment or final facial quality.",
+      "cost": 1,
+      "gate": "Watch with and without sound; confirm viseme timing, natural pauses, eye target and reaction, no fabricated dialogue."
+    },
+    "hand_contact": {
+      "kind": "interaction",
+      "status": "native_unapproved",
+      "source": [
+        [
+          "src/episode2.js",
+          "Resolve her hands against the actual wrist seal mesh"
+        ],
+        [
+          "tools/e002/master_prop_constraints.py",
+          "failed_residual_frames"
+        ]
+      ],
+      "use": "Grip and wrist/cup/portrait/hair contact targets exist; old visual result failed. Geometry overlaps and poses still must pass.",
+      "cost": 2,
+      "gate": "Inspect reach-contact-hold-release at speed and frame-scrub with second angle; no penetrations or fingers hidden to conceal."
+    },
+    "cloth_continuity": {
+      "kind": "performance",
+      "status": "native_unapproved",
+      "source": [
+        [
+          "tools/e002/true_saree.py",
+          "garment_construction"
+        ],
+        [
+          "tools/e002/render_set.py",
+          "master_cloth_qa.json"
+        ]
+      ],
+      "use": "Current source garment is rejected. Replace approval state only after actual new static sheet then motion approval; planner never edits geometry.",
+      "cost": 2,
+      "gate": "One continuous drape, consistent folds/border, no visible clipping, multi-angle before/after, static approval before motion."
+    },
+    "portrait_evidence": {
+      "kind": "direction",
+      "status": "native",
+      "source": [
+        [
+          "tools/e002/render_set.py",
+          "Heirloom portrait hinge"
+        ],
+        [
+          "tools/e002/render_set.py",
+          "if meta['cut']==13"
+        ]
+      ],
+      "use": "Actual original painting prop and physical hinge, not a substituted character or transition montage.",
+      "cost": 1,
+      "gate": "Painted hand/face readable; no portrait overlaps with live character; cut maintains frame position and angle."
+    },
+    "body_balance": {
+      "kind": "performance",
+      "status": "native_unapproved",
+      "source": [
+        [
+          "src/episode2.js",
+          "weight shift"
+        ],
+        [
+          "tools/e002/master_diagnostic_plan.json",
+          "entrance and sit stance weights"
+        ]
+      ],
+      "use": "Absolute-clock body/hand motion authored; visual acting still needs approval.",
+      "cost": 2,
+      "gate": "Krishna seated on step, feet planted, natural elderly balance and breathing; inspect movement native 24fps."
+    },
+    "subtitle_audio": {
+      "kind": "audio",
+      "status": "native_unapproved",
+      "source": [
+        [
+          "tools/e002/render_episode.sh",
+          "Only the supplied master is mapped"
+        ],
+        [
+          "tools/e002/master_telugu_export.py",
+          "Noto Sans Telugu"
+        ]
+      ],
+      "use": "Original 17 cues, safe Telugu captions, no added music. D03 conflict stays blocked.",
+      "cost": 1,
+      "gate": "Original audio bytes and cue alignment; caption stays readable, actions not obscured; conflict must be resolved before final."
+    }
+  },
+  "scene_profiles": {
+    "courtyard_day": {
+      "skills": [
+        "procedural_modeling",
+        "noise_displacement",
+        "sky_lighting"
+      ],
+      "light": "Natural warm midday sun + cool sky bounce, quiet shadow detail; preserve actual source lamps and geometry.",
+      "allowedEffects": []
+    },
+    "portrait_afternoon": {
+      "skills": [
+        "procedural_modeling",
+        "noise_displacement",
+        "sky_lighting",
+        "practical_light"
+      ],
+      "light": "Soft covered courtyard side-window key, cool bounce, diya accent. Keep portrait from intersecting face.",
+      "allowedEffects": []
+    },
+    "kitchen_dusk": {
+      "skills": [
+        "procedural_modeling",
+        "noise_displacement",
+        "sky_lighting",
+        "practical_light"
+      ],
+      "light": "Cool doorway spill and small warm hearth, legible actors and subtle dusk transition.",
+      "allowedEffects": [
+        "volumetric_light",
+        "localized_bloom"
+      ]
+    },
+    "outdoor_generic": {
+      "skills": [
+        "procedural_modeling",
+        "noise_displacement",
+        "sky_lighting",
+        "instanced_foliage"
+      ],
+      "light": "Source-justified time of day, soft bounced sky and contact shadows.",
+      "allowedEffects": []
+    },
+    "water_generic": {
+      "skills": [
+        "procedural_modeling",
+        "sky_lighting",
+        "water_shader"
+      ],
+      "light": "Water-reflected, location-motivated light with consistent horizon.",
+      "allowedEffects": [
+        "volumetric_light",
+        "particle_systems"
+      ]
+    },
+    "action_generic": {
+      "skills": [
+        "procedural_modeling",
+        "sky_lighting"
+      ],
+      "light": "Keep readable action silhouettes and evidence of contact; no automatic effects.",
+      "allowedEffects": [
+        "particle_systems",
+        "volumetric_light",
+        "localized_bloom"
+      ]
+    }
+  },
+  "intent_profiles": {
+    "establish": {
+      "skills": [
+        "body_balance"
+      ],
+      "camera": "Wide geography; natural move motivated by arrival, then reframe the step.",
+      "check": "Identify entrance, work area and stone step in one space; no ground seating."
+    },
+    "reaction": {
+      "skills": [
+        "performance_lipsync",
+        "cloth_continuity"
+      ],
+      "camera": "Medium/portrait on reacting eyes; hold until change of emotion, not unnecessary zoom.",
+      "check": "Reaction readable muted; no crossed eyeline or face crop; preserve seated/standing state."
+    },
+    "dialogue": {
+      "skills": [
+        "performance_lipsync",
+        "cloth_continuity"
+      ],
+      "camera": "Stable eye-level medium/portrait; prefer reaction once speaker stops, keep safe caption area.",
+      "check": "Speaker mouth, listening expression, blink and hand state align with the original audio."
+    },
+    "quiet_two": {
+      "skills": [
+        "body_balance",
+        "cloth_continuity",
+        "performance_lipsync"
+      ],
+      "camera": "Medium two-shot preserving geography; quiet motivated hold or slow move.",
+      "check": "Both actors, object ownership, eyelines and body posture match previous and next cuts."
+    },
+    "hand_action": {
+      "skills": [
+        "hand_contact",
+        "cloth_continuity",
+        "body_balance"
+      ],
+      "camera": "Over-action or 3/4 with hands and relationship to actor; include context before insert.",
+      "check": "Show anticipation, reach, contact, result and settle; don't hide hands behind saree or torso."
+    },
+    "macro_evidence": {
+      "skills": [
+        "hand_contact"
+      ],
+      "camera": "Close insert of actual object plus enough wrist or hand to establish ownership.",
+      "check": "Readable physical knot, skin and fingers; no ornament flash or ambiguous wrist side."
+    },
+    "portrait": {
+      "skills": [
+        "portrait_evidence"
+      ],
+      "camera": "Intentional prop insert or pan to actor, preserve portrait orientation and visible eyes.",
+      "check": "The painted father should read, not be mistaken for a live actor; keep props from overlapping faces."
+    },
+    "transition": {
+      "skills": [
+        "body_balance",
+        "cloth_continuity"
+      ],
+      "camera": "Wide/medium geography transition; match established props and actor direction.",
+      "check": "No reset of prop hand, color palette, pose or time of day at cut."
+    },
+    "liquid": {
+      "skills": [
+        "milk_interaction",
+        "hand_contact",
+        "cloth_continuity"
+      ],
+      "camera": "3/4 action view with both vessel mouths and gripping hands; context then close insert.",
+      "check": "Make cup handoff, pouring direction and liquid arrival legible. Multi-angle contact and spill check."
+    },
+    "hearth": {
+      "skills": [
+        "body_balance",
+        "cloth_continuity"
+      ],
+      "camera": "Pot/doorway insert or wide introducing stove, preserve action geography.",
+      "check": "Steam originates from pot and never covers Krishna; lid movement motivated by heat."
+    },
+    "comfort": {
+      "skills": [
+        "hand_contact",
+        "cloth_continuity",
+        "body_balance",
+        "performance_lipsync"
+      ],
+      "camera": "Intimate medium two-shot spanning reaching hand and both faces; reaction after release.",
+      "check": "Hair contact and affectionate expression with clear reach/hold/release, natural drape and hidden tear."
+    },
+    "pulse": {
+      "skills": [
+        "hand_contact"
+      ],
+      "camera": "Close RIGHT-wrist insert; retain black-thread identity and minimize unrelated camera movement.",
+      "check": "Only final concealed warm pulse; no magic particles or unnatural bloom. Check normal black thread before pulse."
+    },
+    "action": {
+      "skills": [
+        "body_balance",
+        "hand_contact",
+        "cloth_continuity"
+      ],
+      "camera": "Establish axis, anticipate, make movement and impact readable, then settle.",
+      "check": "No unsupported effects, sliding, intersections or hidden broken hand."
+    }
+  },
+  "budgets": {
+    "sheet": {
+      "width": 270,
+      "height": 480,
+      "mode": "native_stills_only",
+      "max_stills_per_angle": 1
+    },
+    "diagnostic": {
+      "width": 270,
+      "height": 480,
+      "fps": 24,
+      "max_seconds": 8,
+      "approval": "character_sheet"
+    },
+    "benchmark": {
+      "width": 360,
+      "height": 640,
+      "fps": 24,
+      "max_seconds": 20,
+      "approval": "motion"
+    },
+    "final": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "approval": "benchmark_and_corrected_D03"
+    }
+  },
+  "always_forbid": [
+    "artificial_sharpening",
+    "global_bloom",
+    "decorative_fog",
+    "background_music_addition",
+    "paid_apis",
+    "image_cutout_substitution",
+    "full_render_before_approval"
+  ],
+  "effect_rules": {
+    "volumetric_light": "E002 cut 24 only, native local steam; not god rays",
+    "localized_bloom": "E002 cut 35 only, real knot pulse",
+    "particle_systems": "E002 forbidden; renderer route not proven",
+    "water_shader": "E002 forbidden; no river or pond in episode"
+  },
+  "verification": "A skill capability is source-level only. Visual gates remain pending until actual native before/after evidence. Planner never launches renderer or modifies the project.",
+  "episode_constraints": {
+    "E002": {
+      "forbid": [
+        "water_shader",
+        "particle_systems"
+      ],
+      "effects_by_cut": {
+        "24": [
+          "volumetric_light"
+        ],
+        "35": [
+          "localized_bloom"
+        ]
+      },
+      "expected_duration": 150,
+      "expected_output_frames": 3600,
+      "expected_voice_cues": 17
+    }
+  }
+}
