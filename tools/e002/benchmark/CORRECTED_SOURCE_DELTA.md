@@ -1,0 +1,3 @@
+# Exact corrected E002 source delta (not final)
+Actual verified Library ZIP: libfile_e10030fe4de081918b5d8e00bbccc23b. Size 40,489,723 bytes; SHA256 bd530ae1e808186558120e1fb3e21e7311bc5a136459e72a2ed808950b3268c3. Manifest Library libfile_d7fd18a948648191b4b65cd5ae8c73d7. Verify ZIP CRC and per-entry SHA256 with included verify_source_zip.py.
+Four actual corrected Blender sources and D01/D02 exact PCM, no paid APIs. Source-scope and manifest JSON in this folder. 216 opener, 96 pour, 96 thread corrected prop audit frames passed scoped gates, cup 37 newly authored no-sip frames geometry and 72 liquid checked. No final continuity, missing set-down action, original D03 voice wrong wrist, entire episode not approved or rendered. This does not override Freebuff or main.
