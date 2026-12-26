@@ -1,0 +1,74 @@
+{
+  "duration_samples": 2400000,
+  "sample_rate": 48000,
+  "pcm_sha256": "7a59af9b68d5bca1b3cdfd1c17737713a300c596999c3309aec57c362c8250bb",
+  "cues": [
+    {
+      "cue": "D01",
+      "start_sample": 107200,
+      "end_sample": 275402,
+      "planned_end_sample": 310400,
+      "bytes": 336482,
+      "samples": 168202,
+      "sha256": "103d3bd9f4cffece356059dcc5832b483df20887decd689acf25aae0d98c653a",
+      "git_blob_sha1": "e1fe1c6952ae840f138d90b313c631b55a94ffca",
+      "text": "ఈరోజు నీ ముఖంలో సూర్యుడు లేడే బిడ్డా.",
+      "status": "EXACT USER PCM; NO TIME STRETCH"
+    },
+    {
+      "cue": "D02",
+      "start_sample": 332800,
+      "end_sample": 451288,
+      "planned_end_sample": 536000,
+      "bytes": 237054,
+      "samples": 118488,
+      "sha256": "79517efe0d567ecc5e9b647724710321b8343a1929a52a2dafa501e509b676d6",
+      "git_blob_sha1": "39ca3cfaeb8bf3b0bdf870ecc6d9f72ed38bdc98",
+      "text": "నీకు చెప్పడానికి గెలుపు ఏమీ లేదు అమ్మమ్మా.",
+      "status": "EXACT USER PCM; NO TIME STRETCH"
+    },
+    {
+      "cue": "D03",
+      "start_sample": 939200,
+      "planned_end_sample": 1148800,
+      "status": "BLOCKED: source says left, approved wrist right; wait for user-provided corrected Gemini Kore audio",
+      "text_required": "కుడి చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు."
+    },
+    {
+      "cue": "D04",
+      "start_sample": 1171200,
+      "end_sample": 1273924,
+      "planned_end_sample": 1324800,
+      "bytes": 205526,
+      "samples": 102724,
+      "sha256": "6fc0c0b7c8f1615818b7d8373dca2976e0d9b6b42bdabf8e19c8c47d428da899",
+      "git_blob_sha1": "a3e222272d41e6860ed63169f0906f3994531df6",
+      "text": "ఇది తీసేస్తే ఏమవుతుంది అమ్మమ్మా?",
+      "status": "EXACT USER PCM; NO TIME STRETCH"
+    },
+    {
+      "cue": "D05",
+      "start_sample": 1739200,
+      "end_sample": 1957600,
+      "planned_end_sample": 2011200,
+      "bytes": 436878,
+      "samples": 218400,
+      "sha256": "dd4daed7eb39c9baff6edeebbfe3f000091309ee0e535724698a4065dc062850",
+      "git_blob_sha1": "428df1204f2ced1468dac25b24d831feea131038",
+      "text": "గెలుపు లేకపోయినా నువ్వు నా బిడ్డవే. దీన్ని మాత్రం తీయకు.",
+      "status": "EXACT USER PCM; NO TIME STRETCH"
+    },
+    {
+      "cue": "D06",
+      "start_sample": 2033600,
+      "end_sample": 2110244,
+      "planned_end_sample": 2112000,
+      "bytes": 153366,
+      "samples": 76644,
+      "sha256": "2a1e8275dfd3433917a2cfb8a9971294318bd5a5bb6ace0a4b9e4440881cce50",
+      "git_blob_sha1": "8e73621d4db32452268fb55db40d33b8daf443a1",
+      "text": "ఎందుకో చెప్పవా?",
+      "status": "EXACT USER PCM; NO TIME STRETCH"
+    }
+  ]
+}
