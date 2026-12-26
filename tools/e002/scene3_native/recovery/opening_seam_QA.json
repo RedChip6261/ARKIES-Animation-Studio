@@ -1,0 +1,593 @@
+{
+  "source": "E002_S3_Opening_Seam_Stove_V2_Candidate.blend",
+  "exact_cut": {
+    "Krishna actual source native rig": {
+      "Pelvis": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "Chest": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "Neck": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "Head": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearUpperArm": {
+        "translation_mm": 7.450580596923828e-06,
+        "rotation_deg": 0.0
+      },
+      "NearForearm": {
+        "translation_mm": 7.450580596923828e-06,
+        "rotation_deg": 0.0
+      },
+      "NearHand": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit0_0": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit0_1": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit0_2": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit1_0": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit1_1": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit1_2": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit2_0": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit2_1": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit2_2": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit3_0": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit3_1": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit3_2": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearDigit4_0": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit4_1": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "NearDigit4_2": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "FarUpperArm": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "FarForearm": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "FarHand": {
+        "translation_mm": 3.332000937312528e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit0_0": {
+        "translation_mm": 4.214684851089403e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit0_1": {
+        "translation_mm": 7.028863677424641e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit0_2": {
+        "translation_mm": 7.028863677424641e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit1_0": {
+        "translation_mm": 4.214684851089403e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit1_1": {
+        "translation_mm": 6.664001874625056e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit1_2": {
+        "translation_mm": 7.028863677424641e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit2_0": {
+        "translation_mm": 6.143906154658885e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit2_1": {
+        "translation_mm": 8.560065398421926e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit2_2": {
+        "translation_mm": 8.560065398421926e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit3_0": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit3_1": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit3_2": {
+        "translation_mm": 2.9802322387695312e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit4_0": {
+        "translation_mm": 6.143906154658885e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit4_1": {
+        "translation_mm": 6.143906154658885e-05,
+        "rotation_deg": 0.0
+      },
+      "FarDigit4_2": {
+        "translation_mm": 6.143906154658885e-05,
+        "rotation_deg": 0.0
+      },
+      "NearThigh": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearShin": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "NearFoot": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "FarThigh": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "FarShin": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "FarFoot": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      }
+    },
+    "Lakshmi armature": {
+      "pelvis": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "spine-4": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "spine-3": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "spine-2": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "spine-1": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "neck": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "head": {
+        "translation_mm": 7.450580596923828e-06,
+        "rotation_deg": 0.0
+      },
+      "l-upper_arm": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "l-forearm": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "l-hand": {
+        "translation_mm": 5.3726900748371914e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-1-1": {
+        "translation_mm": 5.528637051454123e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-1-2": {
+        "translation_mm": 5.528637051454123e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-1-3": {
+        "translation_mm": 5.686408848491962e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-2-1": {
+        "translation_mm": 4.470348358154297e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-2-2": {
+        "translation_mm": 4.470348358154297e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-2-3": {
+        "translation_mm": 4.470348358154297e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-3-1": {
+        "translation_mm": 5.3726900748371914e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-3-2": {
+        "translation_mm": 5.3726900748371914e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-3-3": {
+        "translation_mm": 5.3726900748371914e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-4-1": {
+        "translation_mm": 5.3726900748371914e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-4-2": {
+        "translation_mm": 5.334007256309707e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-4-3": {
+        "translation_mm": 5.218731509939544e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-5-1": {
+        "translation_mm": 7.129333618657529e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-5-2": {
+        "translation_mm": 7.028863677424641e-05,
+        "rotation_deg": 0.0
+      },
+      "l-finger-5-3": {
+        "translation_mm": 7.028863677424641e-05,
+        "rotation_deg": 0.0
+      },
+      "r-upper_arm": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "r-forearm": {
+        "translation_mm": 2.6863450374185957e-05,
+        "rotation_deg": 0.0
+      },
+      "r-hand": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-1-1": {
+        "translation_mm": 6.828569911354542e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-1-2": {
+        "translation_mm": 6.828569911354542e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-1-3": {
+        "translation_mm": 6.143906154658885e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-2-1": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-2-2": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-2-3": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-3-1": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-3-2": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-3-3": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-4-1": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-4-2": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-4-3": {
+        "translation_mm": 7.300048299977714e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-5-1": {
+        "translation_mm": 8.940696716308594e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-5-2": {
+        "translation_mm": 8.940696716308594e-05,
+        "rotation_deg": 0.0
+      },
+      "r-finger-5-3": {
+        "translation_mm": 8.940696716308594e-05,
+        "rotation_deg": 0.0
+      },
+      "l-thigh": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "l-shin": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "l-foot": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "r-thigh": {
+        "translation_mm": 0.0,
+        "rotation_deg": 0.0
+      },
+      "r-shin": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      },
+      "r-foot": {
+        "translation_mm": 1.4901161193847656e-05,
+        "rotation_deg": 0.0
+      }
+    },
+    "Buttermilk cup": {
+      "translation_mm": 8.024520884654676e-05,
+      "rotation_deg": 0.0
+    },
+    "Buttermilk inside cup": {
+      "translation_mm": 3.332000937312528e-05,
+      "rotation_deg": 0.0
+    }
+  },
+  "samples": [
+    {
+      "frame": 1,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 9,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 17,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 25,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 147,
+      "skin_cup": 31,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 33,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 95,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 43,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 57,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 73,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 89,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 105,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 125,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 153,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 181,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 205,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 221,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    },
+    {
+      "frame": 273,
+      "skin_blouse": 0,
+      "skin_saree": 0,
+      "skin_hero": 0,
+      "skin_cup": 0,
+      "skin_pot": 0,
+      "skin_lid": 0,
+      "skin_knob": 0,
+      "cloth_hero": 0,
+      "hero_pot_lid": 0
+    }
+  ],
+  "approved": false,
+  "gesture": "Noncontact approach only; no physical touch is claimed"
+}
