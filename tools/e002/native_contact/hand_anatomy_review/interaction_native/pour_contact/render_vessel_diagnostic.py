@@ -4,7 +4,7 @@ from mathutils import Vector
 s=bpy.context.scene;cam=s.camera;cam.animation_data_clear();cam.data.animation_data_clear();cam.data.sensor_fit='VERTICAL';cam.rotation_mode='QUATERNION';s.render.resolution_x=180;s.render.resolution_y=320;s.render.resolution_percentage=100;s.render.use_persistent_data=True;s.cycles.samples=4;s.cycles.use_denoising=False;s.render.image_settings.file_format='PNG';s.view_layers[0].use_pass_normal=True;s.view_layers[0].use_pass_diffuse_color=True;s.use_nodes=True;n=s.node_tree.nodes;n.clear();L=s.node_tree.links;rl=n.new('CompositorNodeRLayers');bl=n.new('CompositorNodeBilateralblur');bl.iterations=2;bl.sigma_color=.055;bl.sigma_space=1.25;mix=n.new('CompositorNodeMixRGB');mix.inputs[0].default_value=.5;L.new(rl.outputs['Normal'],mix.inputs[1]);L.new(rl.outputs['DiffCol'],mix.inputs[2]);L.new(mix.outputs[0],bl.inputs['Determinator']);L.new(rl.outputs['Image'],bl.inputs['Image']);o=n.new('CompositorNodeComposite');L.new(bl.outputs['Image'],o.inputs['Image'])
 mode='pour'if '--pour'in sys.argv else 'handoff';full='--motion'in sys.argv;folder=Path.cwd()/(mode+'_frames' if full else mode+'_stills');folder.mkdir(exist_ok=True)
 if full:
- frames=range(s.frame_start,s.frame_end+1)
+ frames=range(int(sys.argv[sys.argv.index('--first')+1]) if '--first'in sys.argv else s.frame_start,(int(sys.argv[sys.argv.index('--last')+1]) if '--last'in sys.argv else s.frame_end)+1)
  if mode=='handoff':s.render.resolution_x=144;s.render.resolution_y=256;s.cycles.samples=3
 else:frames=([1,25,38,63,96]if mode=='pour'else [25,40,90,144]);s.render.resolution_x=270;s.render.resolution_y=480;s.cycles.samples=8
 for f in frames:

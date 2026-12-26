@@ -1,0 +1,97 @@
+{
+  "native_frames": 96,
+  "fps": 24,
+  "duration_s": 4,
+  "failed_frames": [],
+  "wrist_angle_deg": {
+    "l": [
+      8.055469611826032,
+      8.055469611826032
+    ],
+    "r": [
+      6.343935623281673,
+      20.478131443106953
+    ],
+    "Far": [
+      40.00000566656085,
+      40.00000566656085
+    ]
+  },
+  "max_link_error_mm": 0.00014901161193847656,
+  "max_elder_foot_drift_mm": 0.0,
+  "band_skin_clearance_mm": [
+    0.9849193738773465,
+    2.7188186068087816
+  ],
+  "stream_active_native_frames": [
+    23,
+    62
+  ],
+  "max_stream_start_anchor_error_mm": 0.00012128666487410445,
+  "max_stream_aperture_radial_offset_mm": 9.837677085352762,
+  "elder_cup_contact_gap_mm": {
+    "0": [
+      0.6373262731358409,
+      0.6373262731358409
+    ],
+    "1": [
+      2.9816848691552877,
+      2.9816848691552877
+    ],
+    "2": [
+      3.5866654943674803,
+      3.5866654943674803
+    ],
+    "3": [
+      3.2771506812423468,
+      3.2771506812423468
+    ],
+    "4": [
+      3.320787800475955,
+      3.320787800475955
+    ],
+    "5": [
+      2.5612514000386,
+      2.5612514000386
+    ]
+  },
+  "elder_pot_contact_gap_mm": {
+    "0": [
+      0.4976095515303314,
+      0.498217879794538
+    ],
+    "1": [
+      12.578573077917099,
+      12.579447589814663
+    ],
+    "2": [
+      14.201453886926174,
+      14.202372170984745
+    ],
+    "3": [
+      1.2268618447706103,
+      1.2277071364223957
+    ],
+    "4": [
+      2.643365878611803,
+      2.644193358719349
+    ],
+    "5": [
+      0.5060861585661769,
+      0.5069604376330972
+    ]
+  },
+  "preservation": {
+    "approved_source_sha256": "929729149fe81c7d8bda874af519f98f57d6e5502cc417fbb4657ab5b322be95",
+    "target_sha256": "e86b49936d65c76a9d0432f775f4d6ca7c8c177fdd344b371ccad556353fcc70",
+    "all_original_mesh_asset_positions_topology_weights_colors_exact": true,
+    "asset_diffs": {},
+    "unexpected_asset_diffs": {},
+    "rest_rigs_exact": true,
+    "original_thread_actions_present": true,
+    "missing_original_actions": [],
+    "new_meshes": [
+      "Actual buttermilk from pitcher spout"
+    ]
+  }
+}
