@@ -1,0 +1,178 @@
+[
+  {
+    "frame": 35,
+    "mode": "wide",
+    "elder": {
+      "current_yaw_pitch": [
+        164.62,
+        -18.78
+      ],
+      "requested_target_yaw_pitch": [
+        158.23,
+        -30.35
+      ],
+      "desired_yaw_pitch": [
+        158.23,
+        -14.0
+      ],
+      "correction_deg": 11.2
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -50.56,
+        -10.44
+      ],
+      "requested_target_yaw_pitch": [
+        -30.53,
+        32.08
+      ],
+      "desired_yaw_pitch": [
+        -30.53,
+        12.0
+      ],
+      "correction_deg": 30.02
+    },
+    "actual_elder_forward": [
+      -0.871224582195282,
+      0.4061090350151062,
+      -0.27575916051864624
+    ],
+    "actual_hero_forward": [
+      0.8425830006599426,
+      -0.496816486120224,
+      0.20791171491146088
+    ]
+  },
+  {
+    "frame": 50,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        164.47,
+        -19.11
+      ],
+      "requested_target_yaw_pitch": [
+        157.97,
+        -31.07
+      ],
+      "desired_yaw_pitch": [
+        157.97,
+        -14.0
+      ],
+      "correction_deg": 11.47
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -49.79,
+        -12.34
+      ],
+      "requested_target_yaw_pitch": [
+        -30.68,
+        32.87
+      ],
+      "desired_yaw_pitch": [
+        -30.68,
+        12.0
+      ],
+      "correction_deg": 30.86
+    },
+    "actual_elder_forward": [
+      -0.8699300289154053,
+      0.408870667219162,
+      -0.2757653295993805
+    ],
+    "actual_hero_forward": [
+      0.8412110209465027,
+      -0.4991361200809479,
+      0.20791170001029968
+    ]
+  },
+  {
+    "frame": 151,
+    "mode": "hero",
+    "elder": {
+      "current_yaw_pitch": [
+        164.55,
+        -19.64
+      ],
+      "requested_target_yaw_pitch": [
+        158.8,
+        -26.8
+      ],
+      "desired_yaw_pitch": [
+        158.8,
+        -14.0
+      ],
+      "correction_deg": 11.38
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -53.59,
+        -2.78
+      ],
+      "requested_target_yaw_pitch": [
+        -30.21,
+        28.76
+      ],
+      "desired_yaw_pitch": [
+        -30.21,
+        12.0
+      ],
+      "correction_deg": 27.68
+    },
+    "actual_elder_forward": [
+      -0.8738479018211365,
+      0.40059489011764526,
+      -0.27552416920661926
+    ],
+    "actual_hero_forward": [
+      0.845312774181366,
+      -0.49215754866600037,
+      0.2079116851091385
+    ]
+  },
+  {
+    "frame": 198,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        164.26,
+        -19.26
+      ],
+      "requested_target_yaw_pitch": [
+        158.0,
+        -31.31
+      ],
+      "desired_yaw_pitch": [
+        158.0,
+        -14.0
+      ],
+      "correction_deg": 11.49
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -50.05,
+        -13.2
+      ],
+      "requested_target_yaw_pitch": [
+        -30.7,
+        33.14
+      ],
+      "desired_yaw_pitch": [
+        -30.7,
+        12.0
+      ],
+      "correction_deg": 31.68
+    },
+    "actual_elder_forward": [
+      -0.8699614405632019,
+      0.4088636338710785,
+      -0.2756764590740204
+    ],
+    "actual_hero_forward": [
+      0.8410902619361877,
+      -0.49933934211730957,
+      0.20791177451610565
+    ]
+  }
+]

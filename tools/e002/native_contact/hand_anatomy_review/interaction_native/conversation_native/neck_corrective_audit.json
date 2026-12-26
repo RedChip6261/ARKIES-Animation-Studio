@@ -1,0 +1,124 @@
+[
+  {
+    "frame": 50,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        164.47,
+        -19.11
+      ],
+      "requested_target_yaw_pitch": [
+        157.97,
+        -31.07
+      ],
+      "desired_yaw_pitch": [
+        157.97,
+        -14.0
+      ],
+      "correction_deg": 11.47
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -49.79,
+        -12.34
+      ],
+      "requested_target_yaw_pitch": [
+        -30.68,
+        32.87
+      ],
+      "desired_yaw_pitch": [
+        -30.68,
+        12.0
+      ],
+      "correction_deg": 30.86
+    },
+    "neck_selected_vertices": 864,
+    "neck_bone_length_mm": 94.00590576232347,
+    "neck_strain_before": {
+      "edges": 739,
+      "median": 1.06734,
+      "p95": 2.03411,
+      "max": 2.34217,
+      "p05": 0.84744
+    },
+    "neck_strain_after": {
+      "edges": 739,
+      "median": 1.0701,
+      "p95": 1.95797,
+      "max": 2.29186,
+      "p05": 0.86042
+    },
+    "outside_neck_drift_mm": 0.0,
+    "actual_elder_forward": [
+      -0.8699300289154053,
+      0.408870667219162,
+      -0.2757653295993805
+    ],
+    "actual_hero_forward": [
+      0.8412110209465027,
+      -0.4991361200809479,
+      0.20791170001029968
+    ]
+  },
+  {
+    "frame": 198,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        164.26,
+        -19.26
+      ],
+      "requested_target_yaw_pitch": [
+        158.0,
+        -31.31
+      ],
+      "desired_yaw_pitch": [
+        158.0,
+        -14.0
+      ],
+      "correction_deg": 11.49
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -50.05,
+        -13.2
+      ],
+      "requested_target_yaw_pitch": [
+        -30.7,
+        33.14
+      ],
+      "desired_yaw_pitch": [
+        -30.7,
+        12.0
+      ],
+      "correction_deg": 31.68
+    },
+    "neck_selected_vertices": 864,
+    "neck_bone_length_mm": 94.00590576232347,
+    "neck_strain_before": {
+      "edges": 739,
+      "median": 1.06782,
+      "p95": 2.03283,
+      "max": 2.34001,
+      "p05": 0.8478
+    },
+    "neck_strain_after": {
+      "edges": 739,
+      "median": 1.07053,
+      "p95": 1.9566,
+      "max": 2.28926,
+      "p05": 0.85951
+    },
+    "outside_neck_drift_mm": 0.0,
+    "actual_elder_forward": [
+      -0.8699614405632019,
+      0.4088636338710785,
+      -0.2756764590740204
+    ],
+    "actual_hero_forward": [
+      0.8410902619361877,
+      -0.49933934211730957,
+      0.20791177451610565
+    ]
+  }
+]
