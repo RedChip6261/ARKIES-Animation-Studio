@@ -1,0 +1,76 @@
+{
+  "source": "E002_Cup_Handoff_NoSip_Directed_V2_Candidate.blend",
+  "source_sha256": "0e3e4695438ff899fd51afa49a494d93702c704f5b71ee5812d4f59c04ce3667",
+  "source_int_fcurve_channels": 1466,
+  "source_all72_max_int_fcurve_delta": 0,
+  "sampled_actual_source_matrix_mesh_max_delta": {
+    "18": 0.0,
+    "35": 0.0,
+    "52": 0.0,
+    "70": 0.0,
+    "89": 0.0
+  },
+  "actual_held_actor_cup_milk_mesh_matrix_max_delta": {
+    "90": 0.0,
+    "113": 0.0,
+    "137": 0.0
+  },
+  "cup_final_world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.14499999582767487
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -0.3149999976158142
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.8399999737739563
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hero_far_hand_final_world_matrix": [
+    [
+      -0.15157271921634674,
+      0.9768612384796143,
+      -0.1508914679288864,
+      -0.2046133130788803
+    ],
+    [
+      0.32873740792274475,
+      0.19378486275672913,
+      0.9243263006210327,
+      -0.40681391954421997
+    ],
+    [
+      0.9321790337562561,
+      0.0904991626739502,
+      -0.35050326585769653,
+      0.9155051708221436
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "milk_world_z_spread_m": 0.0,
+  "frame_range": [
+    18,
+    137
+  ],
+  "render_scope": "Native low-res stills only; not approved"
+}
