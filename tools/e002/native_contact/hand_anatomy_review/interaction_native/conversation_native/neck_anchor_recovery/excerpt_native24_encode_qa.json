@@ -1,0 +1,25 @@
+{
+  "purpose": "native 24fps partial excerpt review only; gate B remains RED until approved visual QA",
+  "original_pcm_sha256": "f505697cfc6afa2cd9f5c8fd004f8038391a8a409bb4881da9b3b28ec644f708",
+  "exact_excerpt_pcm_sha256": "4bc3aa79850f5109ce013b29b61ca4de8c101534b080f62444653902d76a5f3c",
+  "native_source_frames": [
+    88,
+    216
+  ],
+  "encoded_sha256": "0f2387cb867d4bae1d9f44c94a85286b6bab1ac7f69ca3fe171073a3e07e9959",
+  "duration_s": 5.375,
+  "video_frames": 129,
+  "video_fps": "24/1",
+  "dimensions": [
+    180,
+    320
+  ],
+  "audio_rate": "48000",
+  "audio_channels": 1,
+  "audio_source_samples": 258000,
+  "encoded_decoded_audio_samples": 258048,
+  "audio_xcorr_offset_samples": 0,
+  "audio_aligned_correlation": 0.9966477680752754,
+  "max_head_joint_gap_mm": 0.0,
+  "tracked_hand_forearm_endpoint_drift_mm": 0.0
+}
