@@ -1,0 +1,142 @@
+[
+  {
+    "frame": 50,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        176.19,
+        -26.11
+      ],
+      "requested_target_yaw_pitch": [
+        165.71,
+        -22.13
+      ],
+      "desired_yaw_pitch": [
+        165.71,
+        -14.0
+      ],
+      "correction_deg": 18.48
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -49.79,
+        -12.34
+      ],
+      "requested_target_yaw_pitch": [
+        -22.44,
+        25.58
+      ],
+      "desired_yaw_pitch": [
+        -24.79,
+        12.0
+      ],
+      "correction_deg": 34.76
+    },
+    "neck_selected_vertices": 864,
+    "neck_bone_length_mm": 94.00590576232347,
+    "neck_strain_before": {
+      "edges": 739,
+      "median": 1.07178,
+      "p95": 1.94093,
+      "max": 2.15142,
+      "p05": 0.87017
+    },
+    "neck_strain_after": {
+      "edges": 739,
+      "median": 0.99528,
+      "p95": 1.27494,
+      "max": 1.401,
+      "p05": 0.79544
+    },
+    "neutral_strain": {
+      "edges": 739,
+      "median": 0.99761,
+      "p95": 1.24351,
+      "max": 1.37156,
+      "p05": 0.73793
+    },
+    "joint_gap_mm": 0.0002403894931808364,
+    "previous_translation_mm": 74.1277731651593,
+    "outside_neck_drift_mm": 0.0,
+    "actual_elder_forward": [
+      -0.9213578104972839,
+      0.2918354570865631,
+      -0.25677213072776794
+    ],
+    "actual_hero_forward": [
+      0.8880405426025391,
+      -0.41006919741630554,
+      0.20791178941726685
+    ]
+  },
+  {
+    "frame": 198,
+    "mode": "elder",
+    "elder": {
+      "current_yaw_pitch": [
+        175.85,
+        -26.26
+      ],
+      "requested_target_yaw_pitch": [
+        165.82,
+        -22.39
+      ],
+      "desired_yaw_pitch": [
+        165.82,
+        -14.0
+      ],
+      "correction_deg": 18.36
+    },
+    "hero": {
+      "current_yaw_pitch": [
+        -50.05,
+        -13.2
+      ],
+      "requested_target_yaw_pitch": [
+        -22.43,
+        25.86
+      ],
+      "desired_yaw_pitch": [
+        -25.05,
+        12.0
+      ],
+      "correction_deg": 35.36
+    },
+    "neck_selected_vertices": 864,
+    "neck_bone_length_mm": 94.00590576232347,
+    "neck_strain_before": {
+      "edges": 739,
+      "median": 1.07178,
+      "p95": 1.94093,
+      "max": 2.1515,
+      "p05": 0.87039
+    },
+    "neck_strain_after": {
+      "edges": 739,
+      "median": 0.99536,
+      "p95": 1.27178,
+      "max": 1.39527,
+      "p05": 0.79615
+    },
+    "neutral_strain": {
+      "edges": 739,
+      "median": 0.99755,
+      "p95": 1.24415,
+      "max": 1.37273,
+      "p05": 0.73686
+    },
+    "joint_gap_mm": 0.0002403894931808364,
+    "previous_translation_mm": 74.1277731651593,
+    "outside_neck_drift_mm": 0.0,
+    "actual_elder_forward": [
+      -0.9217987060546875,
+      0.29034364223480225,
+      -0.2568807303905487
+    ],
+    "actual_hero_forward": [
+      0.8861175775527954,
+      -0.4142082631587982,
+      0.20791171491146088
+    ]
+  }
+]
