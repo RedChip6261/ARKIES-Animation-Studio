@@ -1,0 +1,43 @@
+{
+  "scope": "native frames 25\u2013120 (4.000 s at 24 fps), release 90\u201397 re-evaluated; other 88 curves exactly equal",
+  "frames": 96,
+  "crossing_failures": [],
+  "wrist_deg": {
+    "l": [
+      17.43044468638661,
+      30.594585877548592
+    ],
+    "r": [
+      29.609611127530222,
+      33.99925076369236
+    ]
+  },
+  "max_arm_length_error_mm": 0.0001043081283569336,
+  "max_foot_drift_mm": 0.00028788565227928244,
+  "held_tip_gap_mm": {
+    "1": [
+      0.47774831182323396,
+      0.49238826613873243
+    ],
+    "2": [
+      0.39111965452320874,
+      0.41354403947480023
+    ]
+  },
+  "support_gap_mm": [
+    0.49853732343763113,
+    0.4997559590265155
+  ],
+  "ring_clearance_mm": [
+    0.3128961834590882,
+    2.1425820887088776
+  ],
+  "preservation": {
+    "all_mesh_assets_exact": true,
+    "asset_differences": {},
+    "all_rest_skeletons_exact": true,
+    "krishna_original_pose_action_exact": true,
+    "original_elder_action_preserved": true,
+    "unchanged_88_core_pose_fcurve_delta": 0.0
+  }
+}
