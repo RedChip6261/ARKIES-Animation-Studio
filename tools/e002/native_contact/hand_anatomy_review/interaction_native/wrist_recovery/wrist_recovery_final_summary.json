@@ -1,0 +1,46 @@
+{
+  "full_actor": 0,
+  "actor_l": 0,
+  "actor_r": 0,
+  "elder_interhands": 0,
+  "skin_saree": 0,
+  "skin_blouse": 0,
+  "saree_vs_krishna": 0,
+  "blouse_vs_krishna": 0,
+  "bridge_nonroot_pairs": 0,
+  "elder_self_max": 0,
+  "Krishna_distal_max": 0,
+  "bridge_inherited_thumb_root_pair_range": [
+    26,
+    29
+  ],
+  "source_layer_pair_range": [
+    626,
+    1652
+  ],
+  "source_digit_root_pairs": {
+    "Near": 20,
+    "Far": 22
+  },
+  "frames": 144,
+  "pinch_gaps_mm": {
+    "1": [
+      0.28207272407598794,
+      0.28555496828630567
+    ],
+    "2": [
+      0.47496272600255907,
+      0.4904475645162165
+    ]
+  },
+  "foot_drift_mm": 0.00023324006561187697,
+  "kinematic_bones": {
+    "Ammamma": 49,
+    "Krishna": 46
+  },
+  "frame_qa_status": "144/144 local contact and new bridge non-root gate pass; inherited internal root/layer overlaps reported; actual before/after local wrist visual repair passed internal review; NOT whole-episode approval",
+  "sha256": {
+    "E002_Wrist_Organic_Repair_Review_Only.mp4": "0da06f795fed7205d5e2dbe6443820b41d45dc464dc8f400a2e63359bccc2212",
+    "E002_V11_Krishna_Wrist_Yarn_Candidate.blend": "b8a9041bfdfbcda14c575fc7b6e6e4f3ce47413cb07af2562728b18bc3914d29"
+  }
+}
