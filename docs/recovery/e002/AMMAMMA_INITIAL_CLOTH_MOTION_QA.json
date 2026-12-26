@@ -1,0 +1,2605 @@
+{
+  "scope": "Blender native authored bone and pallu shape-key action, 144 frames 24fps, diagnostics only; contacts are BVH pairs, hidden tuck intersections not automatically visible errors.",
+  "frames": 144,
+  "fps": 24,
+  "skin_saree_max_pairs": 265,
+  "skin_blouse_max_pairs": 0,
+  "blouse_saree_max_pairs": 992,
+  "max_edge_m": 0.11023764263157718,
+  "max_one_frame_motion_m": 0.12243714584538722,
+  "max_ankle_drift_m": 2.8196781084189207e-07,
+  "rows": [
+    {
+      "frame": 1,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 2,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 3,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 4,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 5,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 6,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 7,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 8,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 9,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 10,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 11,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 12,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 13,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 14,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 15,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 16,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 17,
+      "reach": 0.0037354227405247808,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.018287209897985778,
+      "max_frame_surface_motion_m": 0.0035375625481584507,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945215702056885
+    },
+    {
+      "frame": 18,
+      "reach": 0.014577259475218658,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.018272335494371916,
+      "max_frame_surface_motion_m": 0.0035307268842051454,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2944070100784302
+    },
+    {
+      "frame": 19,
+      "reach": 0.03197886297376093,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 48,
+      "max_surface_edge_m": 0.018248660289397232,
+      "max_frame_surface_motion_m": 0.003613090488705899,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.294227957725525
+    },
+    {
+      "frame": 20,
+      "reach": 0.0553935860058309,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018216842954879128,
+      "max_frame_surface_motion_m": 0.003384963988295377,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06631039083003998,
+      "cloth_z_max": 1.2940001487731934
+    },
+    {
+      "frame": 21,
+      "reach": 0.08427478134110787,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.01817746957451518,
+      "max_frame_surface_motion_m": 0.0028579815106207517,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06638775765895844,
+      "cloth_z_max": 1.2937110662460327
+    },
+    {
+      "frame": 22,
+      "reach": 0.11807580174927114,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.06730195542189471,
+      "max_frame_surface_motion_m": 0.061109891435838684,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0665121003985405,
+      "cloth_z_max": 1.2933614253997803
+    },
+    {
+      "frame": 23,
+      "reach": 0.15625,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018079581824746296,
+      "max_frame_surface_motion_m": 0.06099322786234239,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06667967140674591,
+      "cloth_z_max": 1.2929519414901733
+    },
+    {
+      "frame": 24,
+      "reach": 0.19825072886297376,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 52,
+      "max_surface_edge_m": 0.018123104746818042,
+      "max_frame_surface_motion_m": 0.0037315689810439546,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06688670814037323,
+      "cloth_z_max": 1.292483925819397
+    },
+    {
+      "frame": 25,
+      "reach": 0.24353134110787178,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 56,
+      "max_surface_edge_m": 0.018175706922647028,
+      "max_frame_surface_motion_m": 0.005206480546186681,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06712944060564041,
+      "cloth_z_max": 1.2919580936431885
+    },
+    {
+      "frame": 26,
+      "reach": 0.2915451895043732,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 58,
+      "max_surface_edge_m": 0.0653946795326016,
+      "max_frame_surface_motion_m": 0.05935385091706934,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0674041137099266,
+      "cloth_z_max": 1.2913768291473389
+    },
+    {
+      "frame": 27,
+      "reach": 0.3417456268221574,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 58,
+      "max_surface_edge_m": 0.018297348505964706,
+      "max_frame_surface_motion_m": 0.05913894745269188,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06770698726177216,
+      "cloth_z_max": 1.2907743453979492
+    },
+    {
+      "frame": 28,
+      "reach": 0.39358600583090375,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 60,
+      "max_surface_edge_m": 0.018362014380571952,
+      "max_frame_surface_motion_m": 0.005766329753748719,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06803427636623383,
+      "cloth_z_max": 1.2901543378829956
+    },
+    {
+      "frame": 29,
+      "reach": 0.4465196793002915,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 60,
+      "max_surface_edge_m": 0.01842837554280731,
+      "max_frame_surface_motion_m": 0.006762077892088705,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06838224083185196,
+      "cloth_z_max": 1.2894917726516724
+    },
+    {
+      "frame": 30,
+      "reach": 0.5,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 62,
+      "max_surface_edge_m": 0.01849568200535637,
+      "max_frame_surface_motion_m": 0.005103424981053441,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06874711066484451,
+      "cloth_z_max": 1.2887927293777466
+    },
+    {
+      "frame": 31,
+      "reach": 0.5534803206997084,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 64,
+      "max_surface_edge_m": 0.018563412449713674,
+      "max_frame_surface_motion_m": 0.006788171971748013,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06912512332201004,
+      "cloth_z_max": 1.2880635261535645
+    },
+    {
+      "frame": 32,
+      "reach": 0.6064139941690961,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 70,
+      "max_surface_edge_m": 0.018630992032334336,
+      "max_frame_surface_motion_m": 0.005066434366408335,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06951253116130829,
+      "cloth_z_max": 1.2873122692108154
+    },
+    {
+      "frame": 33,
+      "reach": 0.6582543731778425,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.018697471753188203,
+      "max_frame_surface_motion_m": 0.006688013261924141,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06990557909011841,
+      "cloth_z_max": 1.2865849733352661
+    },
+    {
+      "frame": 34,
+      "reach": 0.7084548104956269,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.018762263529542925,
+      "max_frame_surface_motion_m": 0.006441166971164065,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07030048221349716,
+      "cloth_z_max": 1.2858781814575195
+    },
+    {
+      "frame": 35,
+      "reach": 0.7564686588921283,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.01882452398049397,
+      "max_frame_surface_motion_m": 0.006762695854482646,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07069353014230728,
+      "cloth_z_max": 1.2851780652999878
+    },
+    {
+      "frame": 36,
+      "reach": 0.8017492711370262,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 76,
+      "max_surface_edge_m": 0.018883784186415134,
+      "max_frame_surface_motion_m": 0.005104639951286604,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07108090817928314,
+      "cloth_z_max": 1.284495234489441
+    },
+    {
+      "frame": 37,
+      "reach": 0.84375,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 82,
+      "max_surface_edge_m": 0.018938979525511865,
+      "max_frame_surface_motion_m": 0.006317512332636059,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07145890593528748,
+      "cloth_z_max": 1.2838430404663086
+    },
+    {
+      "frame": 38,
+      "reach": 0.8819241982507289,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 86,
+      "max_surface_edge_m": 0.018989593485048695,
+      "max_frame_surface_motion_m": 0.006947172309510628,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07182373851537704,
+      "cloth_z_max": 1.2832344770431519
+    },
+    {
+      "frame": 39,
+      "reach": 0.915725218658892,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 88,
+      "max_surface_edge_m": 0.01903472384096007,
+      "max_frame_surface_motion_m": 0.004839196888526942,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0721716657280922,
+      "cloth_z_max": 1.2826827764511108
+    },
+    {
+      "frame": 40,
+      "reach": 0.9446064139941691,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 88,
+      "max_surface_edge_m": 0.019073621576544943,
+      "max_frame_surface_motion_m": 0.004671896856842225,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07249890267848969,
+      "cloth_z_max": 1.282202124595642
+    },
+    {
+      "frame": 41,
+      "reach": 0.968021137026239,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 90,
+      "max_surface_edge_m": 0.01910538540936521,
+      "max_frame_surface_motion_m": 0.005875170477280601,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07280172407627106,
+      "cloth_z_max": 1.2818081378936768
+    },
+    {
+      "frame": 42,
+      "reach": 0.9854227405247813,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 92,
+      "max_surface_edge_m": 0.019129372422557005,
+      "max_frame_surface_motion_m": 0.004566922388642479,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07307635247707367,
+      "cloth_z_max": 1.2815309762954712
+    },
+    {
+      "frame": 43,
+      "reach": 0.9962645772594753,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 94,
+      "max_surface_edge_m": 0.019144808749145995,
+      "max_frame_surface_motion_m": 0.005002483979773593,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07331904768943787,
+      "cloth_z_max": 1.281356692314148
+    },
+    {
+      "frame": 44,
+      "reach": 1,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 94,
+      "max_surface_edge_m": 0.019150879092721004,
+      "max_frame_surface_motion_m": 0.004405741903439621,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07352603226900101,
+      "cloth_z_max": 1.2812962532043457
+    },
+    {
+      "frame": 45,
+      "reach": 0.9949363425925926,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 94,
+      "max_surface_edge_m": 0.019145122363863287,
+      "max_frame_surface_motion_m": 0.006995281351151936,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07369355857372284,
+      "cloth_z_max": 1.2813780307769775
+    },
+    {
+      "frame": 46,
+      "reach": 0.9803240740740741,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 90,
+      "max_surface_edge_m": 0.019126789873667532,
+      "max_frame_surface_motion_m": 0.004796923847729914,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07381787896156311,
+      "cloth_z_max": 1.2816123962402344
+    },
+    {
+      "frame": 47,
+      "reach": 0.95703125,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 90,
+      "max_surface_edge_m": 0.0190968507237939,
+      "max_frame_surface_motion_m": 0.005227363530841721,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07389523088932037,
+      "cloth_z_max": 1.2819925546646118
+    },
+    {
+      "frame": 48,
+      "reach": 0.9259259259259259,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 88,
+      "max_surface_edge_m": 0.019056295766290754,
+      "max_frame_surface_motion_m": 0.005227879964789243,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07392185181379318,
+      "cloth_z_max": 1.282513976097107
+    },
+    {
+      "frame": 49,
+      "reach": 0.8878761574074074,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 86,
+      "max_surface_edge_m": 0.019006424628439458,
+      "max_frame_surface_motion_m": 0.005237515573120286,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07387978583574295,
+      "cloth_z_max": 1.2831379175186157
+    },
+    {
+      "frame": 50,
+      "reach": 0.84375,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 84,
+      "max_surface_edge_m": 0.01894826150599971,
+      "max_frame_surface_motion_m": 0.0052214513623793195,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07375863939523697,
+      "cloth_z_max": 1.2838430404663086
+    },
+    {
+      "frame": 51,
+      "reach": 0.7944155092592592,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 78,
+      "max_surface_edge_m": 0.01888325719445128,
+      "max_frame_surface_motion_m": 0.0070232205132723475,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07356594502925873,
+      "cloth_z_max": 1.2846072912216187
+    },
+    {
+      "frame": 52,
+      "reach": 0.7407407407407407,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 74,
+      "max_surface_edge_m": 0.01881252197930396,
+      "max_frame_surface_motion_m": 0.006761707639020946,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07330921292304993,
+      "cloth_z_max": 1.285409927368164
+    },
+    {
+      "frame": 53,
+      "reach": 0.68359375,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 74,
+      "max_surface_edge_m": 0.01873749001647165,
+      "max_frame_surface_motion_m": 0.004632002588710617,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07299597561359406,
+      "cloth_z_max": 1.2862317562103271
+    },
+    {
+      "frame": 54,
+      "reach": 0.6238425925925926,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.018659241178167273,
+      "max_frame_surface_motion_m": 0.007114930044428526,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0726337879896164,
+      "cloth_z_max": 1.2870583534240723
+    },
+    {
+      "frame": 55,
+      "reach": 0.5623553240740741,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.01857898625290358,
+      "max_frame_surface_motion_m": 0.004923598887074749,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07223016023635864,
+      "cloth_z_max": 1.287939429283142
+    },
+    {
+      "frame": 56,
+      "reach": 0.5,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 68,
+      "max_surface_edge_m": 0.0184981639683175,
+      "max_frame_surface_motion_m": 0.007328413482955984,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07179263979196548,
+      "cloth_z_max": 1.2887927293777466
+    },
+    {
+      "frame": 57,
+      "reach": 0.43764467592592604,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 68,
+      "max_surface_edge_m": 0.01841776945355467,
+      "max_frame_surface_motion_m": 0.007220734254463262,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07132872939109802,
+      "cloth_z_max": 1.289604902267456
+    },
+    {
+      "frame": 58,
+      "reach": 0.37615740740740733,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 64,
+      "max_surface_edge_m": 0.018339085578778978,
+      "max_frame_surface_motion_m": 0.00628436079249778,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07084599882364273,
+      "cloth_z_max": 1.2903660535812378
+    },
+    {
+      "frame": 59,
+      "reach": 0.31640625,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 60,
+      "max_surface_edge_m": 0.018263272026903424,
+      "max_frame_surface_motion_m": 0.006332069079303937,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07035194337368011,
+      "cloth_z_max": 1.2910672426223755
+    },
+    {
+      "frame": 60,
+      "reach": 0.2592592592592593,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 60,
+      "max_surface_edge_m": 0.018191182834571974,
+      "max_frame_surface_motion_m": 0.004916363887913938,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06985413283109665,
+      "cloth_z_max": 1.291770339012146
+    },
+    {
+      "frame": 61,
+      "reach": 0.2055844907407407,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 58,
+      "max_surface_edge_m": 0.01812631801454122,
+      "max_frame_surface_motion_m": 0.005164864579103828,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06936006247997284,
+      "cloth_z_max": 1.2924002408981323
+    },
+    {
+      "frame": 62,
+      "reach": 0.15625,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 56,
+      "max_surface_edge_m": 0.018079581824746296,
+      "max_frame_surface_motion_m": 0.00544820437007861,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06887729465961456,
+      "cloth_z_max": 1.2929519414901733
+    },
+    {
+      "frame": 63,
+      "reach": 0.11212384259259267,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 54,
+      "max_surface_edge_m": 0.018139533704212583,
+      "max_frame_surface_motion_m": 0.005181167754721864,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06841334700584412,
+      "cloth_z_max": 1.2934240102767944
+    },
+    {
+      "frame": 64,
+      "reach": 0.07407407407407396,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018191357458861208,
+      "max_frame_surface_motion_m": 0.0036444561371839082,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06797576695680618,
+      "cloth_z_max": 1.2938141822814941
+    },
+    {
+      "frame": 65,
+      "reach": 0.04296875,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018233691290661175,
+      "max_frame_surface_motion_m": 0.004960684387713538,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06757207959890366,
+      "cloth_z_max": 1.2941218614578247
+    },
+    {
+      "frame": 66,
+      "reach": 0.01967592592592593,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 48,
+      "max_surface_edge_m": 0.01826526187850838,
+      "max_frame_surface_motion_m": 0.0044938802865213,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06720982491970062,
+      "cloth_z_max": 1.2943527698516846
+    },
+    {
+      "frame": 67,
+      "reach": 0.005063657407407329,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.018285356320178657,
+      "max_frame_surface_motion_m": 0.0038497157270588815,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06689653545618057,
+      "cloth_z_max": 1.294507622718811
+    },
+    {
+      "frame": 68,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.003951318725214235,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06663975864648819,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 69,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.003849421566319871,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06644701212644577,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 70,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 46,
+      "max_surface_edge_m": 0.01829219723205029,
+      "max_frame_surface_motion_m": 0.0032409474954641,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0663258284330368,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 71,
+      "reach": 0,
+      "turn": 0.006586761688802504,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 48,
+      "max_surface_edge_m": 0.01830291728170378,
+      "max_frame_surface_motion_m": 0.004458137738026696,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 72,
+      "reach": 0,
+      "turn": 0.025483209156678538,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018333782215776438,
+      "max_frame_surface_motion_m": 0.004483919475587955,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 73,
+      "reach": 0,
+      "turn": 0.0553935860058309,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.01838290688863329,
+      "max_frame_surface_motion_m": 0.003496310118557986,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 74,
+      "reach": 0,
+      "turn": 0.09502213583846235,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 51,
+      "max_surface_edge_m": 0.018448329735374476,
+      "max_frame_surface_motion_m": 0.0037081289684550473,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06628376990556717,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 75,
+      "reach": 0,
+      "turn": 0.14307310225677572,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 52,
+      "max_surface_edge_m": 0.018528418057771282,
+      "max_frame_surface_motion_m": 0.0037276102743247076,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06633063405752182,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 76,
+      "reach": 0,
+      "turn": 0.19825072886297376,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 54,
+      "max_surface_edge_m": 0.01862139957277549,
+      "max_frame_surface_motion_m": 0.004853604350206196,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06646475195884705,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 77,
+      "reach": 0,
+      "turn": 0.25925925925925924,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 54,
+      "max_surface_edge_m": 0.018725302700613712,
+      "max_frame_surface_motion_m": 0.01469968589163231,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06667643785476685,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 78,
+      "reach": 0,
+      "turn": 0.32480293704783497,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 58,
+      "max_surface_edge_m": 0.01883824353063023,
+      "max_frame_surface_motion_m": 0.006525502084668027,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06695599108934402,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 79,
+      "reach": 0,
+      "turn": 0.39358600583090375,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 72,
+      "max_surface_edge_m": 0.018958242157589237,
+      "max_frame_surface_motion_m": 0.004568757290376453,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06729371100664139,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 80,
+      "reach": 0,
+      "turn": 0.4643127092106683,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 79,
+      "max_surface_edge_m": 0.01908307273282553,
+      "max_frame_surface_motion_m": 0.013333294253646906,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06767991185188293,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 81,
+      "reach": 0,
+      "turn": 0.5356872907893316,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 88,
+      "max_surface_edge_m": 0.01921052796176776,
+      "max_frame_surface_motion_m": 0.004734506684425998,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06810487806797028,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 82,
+      "reach": 0,
+      "turn": 0.6064139941690961,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 112,
+      "max_surface_edge_m": 0.019338434810976607,
+      "max_frame_surface_motion_m": 0.005180750142640099,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06855893135070801,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 83,
+      "reach": 0,
+      "turn": 0.675197062952165,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 130,
+      "max_surface_edge_m": 0.019464162256479848,
+      "max_frame_surface_motion_m": 0.015251807045948411,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06903236359357834,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 84,
+      "reach": 0,
+      "turn": 0.7407407407407407,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 136,
+      "max_surface_edge_m": 0.01958514243792913,
+      "max_frame_surface_motion_m": 0.013602784418098186,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06951548159122467,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 85,
+      "reach": 0,
+      "turn": 0.8017492711370262,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 150,
+      "max_surface_edge_m": 0.01969985402732342,
+      "max_frame_surface_motion_m": 0.0075033344838278,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.069998599588871,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 86,
+      "reach": 0,
+      "turn": 0.8569268977432242,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 163,
+      "max_surface_edge_m": 0.019804785877398208,
+      "max_frame_surface_motion_m": 0.004649014305547132,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07047200947999954,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 87,
+      "reach": 0,
+      "turn": 0.9049778641615376,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 170,
+      "max_surface_edge_m": 0.019896901450453006,
+      "max_frame_surface_motion_m": 0.006870681088079728,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07092601805925369,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 88,
+      "reach": 0,
+      "turn": 0.9446064139941691,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 174,
+      "max_surface_edge_m": 0.019973241611469066,
+      "max_frame_surface_motion_m": 0.004519209368668189,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07135095447301865,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 89,
+      "reach": 0,
+      "turn": 0.9745167908433215,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 178,
+      "max_surface_edge_m": 0.020031158048326468,
+      "max_frame_surface_motion_m": 0.005016114946736091,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07173709571361542,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 90,
+      "reach": 0,
+      "turn": 0.9934132383111975,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 178,
+      "max_surface_edge_m": 0.020067865150693684,
+      "max_frame_surface_motion_m": 0.0045966631023280895,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0720747709274292,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 91,
+      "reach": 0,
+      "turn": 1,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 178,
+      "max_surface_edge_m": 0.020080657715285465,
+      "max_frame_surface_motion_m": 0.00490038967557018,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0723542794585228,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 92,
+      "reach": 0,
+      "turn": 0.990026460411154,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 178,
+      "max_surface_edge_m": 0.020061171761767575,
+      "max_frame_surface_motion_m": 0.006507836566021496,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07256592810153961,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 93,
+      "reach": 0,
+      "turn": 0.9617341746387136,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 176,
+      "max_surface_edge_m": 0.020006310645003047,
+      "max_frame_surface_motion_m": 0.004934753538937036,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07270002365112305,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 94,
+      "reach": 0,
+      "turn": 0.9175656421738245,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 172,
+      "max_surface_edge_m": 0.01992111211898504,
+      "max_frame_surface_motion_m": 0.005139409057573298,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0727468729019165,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 95,
+      "reach": 0,
+      "turn": 0.8599633625076328,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 162,
+      "max_surface_edge_m": 0.019810646435215143,
+      "max_frame_surface_motion_m": 0.007405260836597574,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07267430424690247,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 96,
+      "reach": 0,
+      "turn": 0.7913698351312843,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 146,
+      "max_surface_edge_m": 0.01968019436966804,
+      "max_frame_surface_motion_m": 0.004535250140611165,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07246919721364975,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 97,
+      "reach": 0,
+      "turn": 0.7142275595359251,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 134,
+      "max_surface_edge_m": 0.019536064530574836,
+      "max_frame_surface_motion_m": 0.006566312113833906,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07215048372745514,
+      "cloth_z_max": 1.2945606708526611
+    },
+    {
+      "frame": 98,
+      "reach": 0,
+      "turn": 0.6309790352127009,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 118,
+      "max_surface_edge_m": 0.019383186465483454,
+      "max_frame_surface_motion_m": 0.013484924078964277,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07173709571361542,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 99,
+      "reach": 0,
+      "turn": 0.544066761652758,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 92,
+      "max_surface_edge_m": 0.01922570580174909,
+      "max_frame_surface_motion_m": 0.015556000268139924,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07124798744916916,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 100,
+      "reach": 0,
+      "turn": 0.455933238347242,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 77,
+      "max_surface_edge_m": 0.019068226852064423,
+      "max_frame_surface_motion_m": 0.005846263267666994,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07070205360651016,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 101,
+      "reach": 0,
+      "turn": 0.36902096478729896,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 70,
+      "max_surface_edge_m": 0.01891516533255362,
+      "max_frame_surface_motion_m": 0.013249733458693676,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.07011823356151581,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 102,
+      "reach": 0,
+      "turn": 0.2857724404640749,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 54,
+      "max_surface_edge_m": 0.018770754759663583,
+      "max_frame_surface_motion_m": 0.005531172258644235,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06951548159122467,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 103,
+      "reach": 0,
+      "turn": 0.20863016486871555,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 54,
+      "max_surface_edge_m": 0.018638990373373816,
+      "max_frame_surface_motion_m": 0.015022866480692298,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06891271471977234,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 104,
+      "reach": 0,
+      "turn": 0.14003663749236717,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 52,
+      "max_surface_edge_m": 0.01852329851485864,
+      "max_frame_surface_motion_m": 0.004810495495801638,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.0683288723230362,
+      "cloth_z_max": 1.2945605516433716
+    },
+    {
+      "frame": 105,
+      "reach": 0,
+      "turn": 0.08243435782617548,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.01842747468138691,
+      "max_frame_surface_motion_m": 0.005203649298721093,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06778290122747421,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 106,
+      "reach": 0,
+      "turn": 0.03826582536128642,
+      "seat": 0,
+      "ankle_drift_m": {
+        "l": 2.9802322387695312e-08,
+        "r": 5.3726900748371916e-08
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 50,
+      "max_surface_edge_m": 0.018354732725153457,
+      "max_frame_surface_motion_m": 0.004441603912203358,
+      "seat_shape_value": 0.10734142363071442,
+      "cloth_z_min": 0.06729371100664139,
+      "cloth_z_max": 1.2945607900619507
+    },
+    {
+      "frame": 107,
+      "reach": 0,
+      "turn": 0.009973539588845837,
+      "seat": 0.00254427030327702,
+      "ankle_drift_m": {
+        "l": 1.548574096771071e-07,
+        "r": 1.1926748300777466e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 68,
+      "max_surface_edge_m": 0.06828631643803183,
+      "max_frame_surface_motion_m": 0.06273864098577515,
+      "seat_shape_value": 0.1167735904455185,
+      "cloth_z_min": 0.06718222051858902,
+      "cloth_z_max": 1.2937878370285034
+    },
+    {
+      "frame": 108,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.00997353958884592,
+      "ankle_drift_m": {
+        "l": 3.003425057343598e-08,
+        "r": 1.8005141576520461e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 70,
+      "max_surface_edge_m": 0.018254781981882146,
+      "max_frame_surface_motion_m": 0.06229791272746275,
+      "seat_shape_value": 0.1318613737821579,
+      "cloth_z_min": 0.06781350821256638,
+      "cloth_z_max": 1.2915287017822266
+    },
+    {
+      "frame": 109,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.02198249542031346,
+      "ankle_drift_m": {
+        "l": 4.956176391113576e-08,
+        "r": 1.4694841893997804e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 78,
+      "max_surface_edge_m": 0.018209715418127864,
+      "max_frame_surface_motion_m": 0.010367105379514727,
+      "seat_shape_value": 0.15528421103954315,
+      "cloth_z_min": 0.06909292936325073,
+      "cloth_z_max": 1.2879048585891724
+    },
+    {
+      "frame": 110,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.038265825361286386,
+      "ankle_drift_m": {
+        "l": 1.0058283805847168e-07,
+        "r": 1.7381583373678036e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 88,
+      "max_surface_edge_m": 0.01814910498500997,
+      "max_frame_surface_motion_m": 0.01460496947033334,
+      "seat_shape_value": 0.18545427918434143,
+      "cloth_z_min": 0.07095986604690552,
+      "cloth_z_max": 1.2829742431640625
+    },
+    {
+      "frame": 111,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.05851821697537147,
+      "ankle_drift_m": {
+        "l": 3.960037906741593e-08,
+        "r": 1.744136200952474e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 105,
+      "max_surface_edge_m": 0.018221858467144275,
+      "max_frame_surface_motion_m": 0.01757752404736867,
+      "seat_shape_value": 0.22092534601688385,
+      "cloth_z_min": 0.07328621298074722,
+      "cloth_z_max": 1.2768163681030273
+    },
+    {
+      "frame": 112,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.08243435782617546,
+      "ankle_drift_m": {
+        "l": 2.365779326752935e-07,
+        "r": 2.0407655723098423e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 119,
+      "max_surface_edge_m": 0.061490740867607745,
+      "max_frame_surface_motion_m": 0.05595955562140208,
+      "seat_shape_value": 0.2605035901069641,
+      "cloth_z_min": 0.07594117522239685,
+      "cloth_z_max": 1.2695118188858032
+    },
+    {
+      "frame": 113,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.1097089354773051,
+      "ankle_drift_m": {
+        "l": 1.9328477637578318e-07,
+        "r": 2.8196781084189207e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 126,
+      "max_surface_edge_m": 0.02275327628669578,
+      "max_frame_surface_motion_m": 0.057180309705942664,
+      "seat_shape_value": 0.30324700474739075,
+      "cloth_z_min": 0.07886761426925659,
+      "cloth_z_max": 1.2611466646194458
+    },
+    {
+      "frame": 114,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.1400366374923672,
+      "ankle_drift_m": {
+        "l": 3.332000937312528e-08,
+        "r": 1.3818768405162847e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 140,
+      "max_surface_edge_m": 0.025208575326766607,
+      "max_frame_surface_motion_m": 0.02603139516039072,
+      "seat_shape_value": 0.3484255373477936,
+      "cloth_z_min": 0.08202801644802094,
+      "cloth_z_max": 1.251882791519165
+    },
+    {
+      "frame": 115,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.17311215143496847,
+      "ankle_drift_m": {
+        "l": 8.560065398421926e-08,
+        "r": 1.4994004217906377e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 151,
+      "max_surface_edge_m": 0.027415433335763472,
+      "max_frame_surface_motion_m": 0.03126196377888403,
+      "seat_shape_value": 0.3954695463180542,
+      "cloth_z_min": 0.0854301005601883,
+      "cloth_z_max": 1.2417794466018677
+    },
+    {
+      "frame": 116,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.20863016486871566,
+      "ankle_drift_m": {
+        "l": 9.424321830774485e-08,
+        "r": 1.9726458631267736e-07
+      },
+      "saree_skin_overlap_pairs": 0,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 157,
+      "max_surface_edge_m": 0.03094825144299159,
+      "max_frame_surface_motion_m": 0.033949680832113395,
+      "seat_shape_value": 0.4439275562763214,
+      "cloth_z_min": 0.08906207978725433,
+      "cloth_z_max": 1.2309232950210571
+    },
+    {
+      "frame": 117,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.24628536535721557,
+      "ankle_drift_m": {
+        "l": 1.0437463019879088e-07,
+        "r": 8.886203499046388e-08
+      },
+      "saree_skin_overlap_pairs": 6,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 166,
+      "max_surface_edge_m": 0.03310847092093032,
+      "max_frame_surface_motion_m": 0.031595410243705935,
+      "seat_shape_value": 0.4934293329715729,
+      "cloth_z_min": 0.09291522949934006,
+      "cloth_z_max": 1.2194370031356812
+    },
+    {
+      "frame": 118,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.2857724404640749,
+      "ankle_drift_m": {
+        "l": 9.06402249678704e-08,
+        "r": 1.1691715439018022e-07
+      },
+      "saree_skin_overlap_pairs": 12,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 190,
+      "max_surface_edge_m": 0.04243704958352412,
+      "max_frame_surface_motion_m": 0.04958443171821186,
+      "seat_shape_value": 0.5436597466468811,
+      "cloth_z_min": 0.09698061645030975,
+      "cloth_z_max": 1.2075294256210327
+    },
+    {
+      "frame": 119,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.3267860777529005,
+      "ankle_drift_m": {
+        "l": 1.0276670920948477e-07,
+        "r": 8.024520884654677e-08
+      },
+      "saree_skin_overlap_pairs": 31,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 242,
+      "max_surface_edge_m": 0.04495111532535917,
+      "max_frame_surface_motion_m": 0.053165156375065636,
+      "seat_shape_value": 0.5943406224250793,
+      "cloth_z_min": 0.10124868899583817,
+      "cloth_z_max": 1.1952680349349976
+    },
+    {
+      "frame": 120,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.369020964787299,
+      "ankle_drift_m": {
+        "l": 7.450580596923828e-09,
+        "r": 2.0078588989692727e-07
+      },
+      "saree_skin_overlap_pairs": 33,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 251,
+      "max_surface_edge_m": 0.045829735037382,
+      "max_frame_surface_motion_m": 0.05459263322571272,
+      "seat_shape_value": 0.6452155709266663,
+      "cloth_z_min": 0.10538811981678009,
+      "cloth_z_max": 1.182780146598816
+    },
+    {
+      "frame": 121,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.41217178913087726,
+      "ankle_drift_m": {
+        "l": 6.332993507385254e-08,
+        "r": 1.592752212765213e-07
+      },
+      "saree_skin_overlap_pairs": 28,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 308,
+      "max_surface_edge_m": 0.04625070266250528,
+      "max_frame_surface_motion_m": 0.053758153723889666,
+      "seat_shape_value": 0.6960409283638,
+      "cloth_z_min": 0.10909219831228256,
+      "cloth_z_max": 1.170203685760498
+    },
+    {
+      "frame": 122,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.455933238347242,
+      "ankle_drift_m": {
+        "l": 1.9202417088836242e-07,
+        "r": 1.038414229807731e-07
+      },
+      "saree_skin_overlap_pairs": 51,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 330,
+      "max_surface_edge_m": 0.11023764263157718,
+      "max_frame_surface_motion_m": 0.12243714584538722,
+      "seat_shape_value": 0.7465770244598389,
+      "cloth_z_min": 0.11300087720155716,
+      "cloth_z_max": 1.1576690673828125
+    },
+    {
+      "frame": 123,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.5,
+      "ankle_drift_m": {
+        "l": 9.431681708374741e-08,
+        "r": 4.012260442327338e-08
+      },
+      "saree_skin_overlap_pairs": 54,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 332,
+      "max_surface_edge_m": 0.05405019584671848,
+      "max_frame_surface_motion_m": 0.0931405470337273,
+      "seat_shape_value": 0.7965825200080872,
+      "cloth_z_min": 0.11708987504243851,
+      "cloth_z_max": 1.1452919244766235
+    },
+    {
+      "frame": 124,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.544066761652758,
+      "ankle_drift_m": {
+        "l": 1.043081283569336e-07,
+        "r": 9.685754776000977e-08
+      },
+      "saree_skin_overlap_pairs": 40,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 310,
+      "max_surface_edge_m": 0.048500660228313314,
+      "max_frame_surface_motion_m": 0.0524017214240501,
+      "seat_shape_value": 0.8458130955696106,
+      "cloth_z_min": 0.12132824957370758,
+      "cloth_z_max": 1.133170485496521
+    },
+    {
+      "frame": 125,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.5878282108691227,
+      "ankle_drift_m": {
+        "l": 1.0848209096909341e-07,
+        "r": 1.0563021062879134e-07
+      },
+      "saree_skin_overlap_pairs": 40,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 520,
+      "max_surface_edge_m": 0.05243394225718648,
+      "max_frame_surface_motion_m": 0.05216639726047085,
+      "seat_shape_value": 0.8940184116363525,
+      "cloth_z_min": 0.12567898631095886,
+      "cloth_z_max": 1.1213841438293457
+    },
+    {
+      "frame": 126,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.630979035212701,
+      "ankle_drift_m": {
+        "l": 7.607258057840965e-08,
+        "r": 3.650024149988857e-08
+      },
+      "saree_skin_overlap_pairs": 36,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 662,
+      "max_surface_edge_m": 0.05383026457736587,
+      "max_frame_surface_motion_m": 0.04272907233770285,
+      "seat_shape_value": 0.9409417510032654,
+      "cloth_z_min": 0.13009876012802124,
+      "cloth_z_max": 1.1099929809570312
+    },
+    {
+      "frame": 127,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.6732139222470995,
+      "ankle_drift_m": {
+        "l": 1.2561466768449073e-07,
+        "r": 7.82310962677002e-08
+      },
+      "saree_skin_overlap_pairs": 64,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 937,
+      "max_surface_edge_m": 0.1088420284888352,
+      "max_frame_surface_motion_m": 0.12061584830443971,
+      "seat_shape_value": 0.9863198399543762,
+      "cloth_z_min": 0.13453933596611023,
+      "cloth_z_max": 1.0990428924560547
+    },
+    {
+      "frame": 128,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.7142275595359251,
+      "ankle_drift_m": {
+        "l": 9.721508883461273e-08,
+        "r": 6.664001874625056e-08
+      },
+      "saree_skin_overlap_pairs": 90,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 970,
+      "max_surface_edge_m": 0.10856893901685245,
+      "max_frame_surface_motion_m": 0.11888954702422047,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.13678285479545593,
+      "cloth_z_max": 1.088569164276123
+    },
+    {
+      "frame": 129,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.7537146346427845,
+      "ankle_drift_m": {
+        "l": 1.3348812510944096e-07,
+        "r": 6.143906154658885e-08
+      },
+      "saree_skin_overlap_pairs": 122,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 919,
+      "max_surface_edge_m": 0.05456788719033516,
+      "max_frame_surface_motion_m": 0.09268666855766679,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.1381330043077469,
+      "cloth_z_max": 1.0786019563674927
+    },
+    {
+      "frame": 130,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.7913698351312844,
+      "ankle_drift_m": {
+        "l": 9.685754776000977e-08,
+        "r": 9.453726962543667e-08
+      },
+      "saree_skin_overlap_pairs": 151,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 940,
+      "max_surface_edge_m": 0.054543880153273404,
+      "max_frame_surface_motion_m": 0.04765247857371,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.13954509794712067,
+      "cloth_z_max": 1.0691739320755005
+    },
+    {
+      "frame": 131,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.8268878485650317,
+      "ankle_drift_m": {
+        "l": 9.996002811937585e-08,
+        "r": 8.024520884654677e-08
+      },
+      "saree_skin_overlap_pairs": 198,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 966,
+      "max_surface_edge_m": 0.10175202229459418,
+      "max_frame_surface_motion_m": 0.11031672177741221,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.1409766525030136,
+      "cloth_z_max": 1.0603857040405273
+    },
+    {
+      "frame": 132,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.8599633625076328,
+      "ankle_drift_m": {
+        "l": 7.82310962677002e-08,
+        "r": 1.2013700229374393e-07
+      },
+      "saree_skin_overlap_pairs": 207,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 992,
+      "max_surface_edge_m": 0.054470116054044296,
+      "max_frame_surface_motion_m": 0.08818331377604388,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14238670468330383,
+      "cloth_z_max": 1.0522383451461792
+    },
+    {
+      "frame": 133,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.8902910645226949,
+      "ankle_drift_m": {
+        "l": 7.82310962677002e-08,
+        "r": 1.1786291017797869e-07
+      },
+      "saree_skin_overlap_pairs": 214,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 938,
+      "max_surface_edge_m": 0.0549366050702147,
+      "max_frame_surface_motion_m": 0.04831911100361901,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14373630285263062,
+      "cloth_z_max": 1.0447663068771362
+    },
+    {
+      "frame": 134,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9175656421738245,
+      "ankle_drift_m": {
+        "l": 9.215859231988326e-08,
+        "r": 2.3853496601554932e-08
+      },
+      "saree_skin_overlap_pairs": 265,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 985,
+      "max_surface_edge_m": 0.05485474635234748,
+      "max_frame_surface_motion_m": 0.04342640649438166,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.1449909210205078,
+      "cloth_z_max": 1.0380330085754395
+    },
+    {
+      "frame": 135,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9414817830246286,
+      "ankle_drift_m": {
+        "l": 1.1372817696983924e-07,
+        "r": 1.299587156065733e-07
+      },
+      "saree_skin_overlap_pairs": 262,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 976,
+      "max_surface_edge_m": 0.05434404148490257,
+      "max_frame_surface_motion_m": 0.032477808716913886,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14611928164958954,
+      "cloth_z_max": 1.0321099758148193
+    },
+    {
+      "frame": 136,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9617341746387136,
+      "ankle_drift_m": {
+        "l": 1.3838839248572819e-07,
+        "r": 1.1076084336130698e-07
+      },
+      "saree_skin_overlap_pairs": 230,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 938,
+      "max_surface_edge_m": 0.054305437606767315,
+      "max_frame_surface_motion_m": 0.03357149225592059,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.147094264626503,
+      "cloth_z_max": 1.0271273851394653
+    },
+    {
+      "frame": 137,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9780175045796865,
+      "ankle_drift_m": {
+        "l": 8.2378627313286e-08,
+        "r": 7.300048299977713e-08
+      },
+      "saree_skin_overlap_pairs": 138,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 925,
+      "max_surface_edge_m": 0.05427268819615518,
+      "max_frame_surface_motion_m": 0.04067115445754518,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.1478927880525589,
+      "cloth_z_max": 1.023112416267395
+    },
+    {
+      "frame": 138,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9900264604111542,
+      "ankle_drift_m": {
+        "l": 1.739355553676002e-07,
+        "r": 4.53201124839352e-08
+      },
+      "saree_skin_overlap_pairs": 129,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 935,
+      "max_surface_edge_m": 0.054248399064344,
+      "max_frame_surface_motion_m": 0.049810893483507014,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14849501848220825,
+      "cloth_z_max": 1.0201423168182373
+    },
+    {
+      "frame": 139,
+      "reach": 0,
+      "turn": 0,
+      "seat": 0.9974557296967229,
+      "ankle_drift_m": {
+        "l": 1.3783574104309082e-07,
+        "r": 8.059035112255788e-08
+      },
+      "saree_skin_overlap_pairs": 117,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 947,
+      "max_surface_edge_m": 0.05423514327656503,
+      "max_frame_surface_motion_m": 0.05002753397892093,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14888329803943634,
+      "cloth_z_max": 1.0183007717132568
+    },
+    {
+      "frame": 140,
+      "reach": 0,
+      "turn": 0,
+      "seat": 1,
+      "ankle_drift_m": {
+        "l": 6.664001874625056e-08,
+        "r": 2.0188873864470763e-07
+      },
+      "saree_skin_overlap_pairs": 121,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 956,
+      "max_surface_edge_m": 0.05423452535155069,
+      "max_frame_surface_motion_m": 0.03616097317833738,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14904192090034485,
+      "cloth_z_max": 1.0176692008972168
+    },
+    {
+      "frame": 141,
+      "reach": 0,
+      "turn": 0,
+      "seat": 1,
+      "ankle_drift_m": {
+        "l": 6.664001874625056e-08,
+        "r": 2.0188873864470763e-07
+      },
+      "saree_skin_overlap_pairs": 131,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 922,
+      "max_surface_edge_m": 0.054240381806539714,
+      "max_frame_surface_motion_m": 0.0327142419154763,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14907622337341309,
+      "cloth_z_max": 1.0176692008972168
+    },
+    {
+      "frame": 142,
+      "reach": 0,
+      "turn": 0,
+      "seat": 1,
+      "ankle_drift_m": {
+        "l": 6.664001874625056e-08,
+        "r": 2.0188873864470763e-07
+      },
+      "saree_skin_overlap_pairs": 129,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 962,
+      "max_surface_edge_m": 0.0542446314857195,
+      "max_frame_surface_motion_m": 0.03395239062842229,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.14910146594047546,
+      "cloth_z_max": 1.0176692008972168
+    },
+    {
+      "frame": 143,
+      "reach": 0,
+      "turn": 0,
+      "seat": 1,
+      "ankle_drift_m": {
+        "l": 6.664001874625056e-08,
+        "r": 2.0188873864470763e-07
+      },
+      "saree_skin_overlap_pairs": 129,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 929,
+      "max_surface_edge_m": 0.05424726624972267,
+      "max_frame_surface_motion_m": 0.0339486944152943,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.149117112159729,
+      "cloth_z_max": 1.0176692008972168
+    },
+    {
+      "frame": 144,
+      "reach": 0,
+      "turn": 0,
+      "seat": 1,
+      "ankle_drift_m": {
+        "l": 6.664001874625056e-08,
+        "r": 2.0188873864470763e-07
+      },
+      "saree_skin_overlap_pairs": 131,
+      "blouse_skin_overlap_pairs": 0,
+      "blouse_saree_overlap_pairs": 915,
+      "max_surface_edge_m": 0.054248139133362044,
+      "max_frame_surface_motion_m": 0.023151265923709675,
+      "seat_shape_value": 1.0,
+      "cloth_z_min": 0.1491224616765976,
+      "cloth_z_max": 1.0176692008972168
+    }
+  ]
+}
