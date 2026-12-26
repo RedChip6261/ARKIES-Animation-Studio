@@ -1,0 +1,124 @@
+{
+  "native_frames": 127,
+  "source_range": [
+    18,
+    144
+  ],
+  "fps": 24,
+  "duration_seconds": 5.291666666666667,
+  "failed_frames": [],
+  "unchanged_prefix": {
+    "unchanged_native_frames": [
+      18,
+      35
+    ],
+    "elder_pose_fcurve_max_delta": 0.0,
+    "all_other_object_actions_exact": true,
+    "all_shape_key_actions_exact": true,
+    "band_local_transforms_exact": true
+  },
+  "wrist_deg": {
+    "l": [
+      23.28851693749354,
+      30.648356541789514
+    ],
+    "r": [
+      33.998219405127685,
+      33.998219405127685
+    ],
+    "Far": [
+      21.36258288401566,
+      44.79508874694953
+    ]
+  },
+  "max_link_error_mm": 0.00017881393432617188,
+  "max_elder_foot_drift_mm": 0.0,
+  "band_skin_clearance_mm": [
+    0.3542500489857048,
+    2.2468643728643656
+  ],
+  "mouth_rim_gap_mm_sip": [
+    1.2888869969174266,
+    1.2888869969174266
+  ],
+  "held_hero_cup_gap_mm": {
+    "0": [
+      0.6740348762832582,
+      0.6750287138856947
+    ],
+    "1": [
+      3.5124386195093393,
+      3.5136863589286804
+    ],
+    "2": [
+      0.9256646153517067,
+      0.9265329572372139
+    ],
+    "3": [
+      4.58154920488596,
+      4.582521505653858
+    ],
+    "4": [
+      2.3376871831715107,
+      2.3389148991554976
+    ],
+    "5": [
+      0.6462885066866875,
+      0.6471470696851611
+    ]
+  },
+  "held_elder_cup_gap_mm": {
+    "0": [
+      0.6370999035425484,
+      0.6370999035425484
+    ],
+    "1": [
+      2.981913974508643,
+      2.981913974508643
+    ],
+    "2": [
+      3.586455946788192,
+      3.586455946788192
+    ],
+    "3": [
+      3.277269657701254,
+      3.277269657701254
+    ],
+    "4": [
+      3.321034135296941,
+      3.321034135296941
+    ],
+    "5": [
+      2.5616083294153214,
+      2.5616083294153214
+    ]
+  },
+  "visible_final_cup_xyz": [
+    -0.1599999964237213,
+    -0.4699999988079071,
+    0.9100000262260437
+  ],
+  "source_preservation": {
+    "approved_source_sha256": "929729149fe81c7d8bda874af519f98f57d6e5502cc417fbb4657ab5b322be95",
+    "target_sha256": "4d42a8231dd73ae1d8c20b4c1fe682bbf359dd416b04efb0353d6fb619e3381b",
+    "all_original_mesh_asset_positions_topology_weights_colors_exact": true,
+    "asset_diffs": {
+      "Buttermilk inside cup": [
+        "keys"
+      ]
+    },
+    "unexpected_asset_diffs": {},
+    "rest_rigs_exact": true,
+    "original_thread_actions_present": true,
+    "missing_original_actions": [],
+    "new_meshes": []
+  },
+  "liquid_plane": {
+    "native_frames": 127,
+    "max_world_plane_z_spread_mm": 3.027972050873018e-05,
+    "min_actual_outer_wall_margin_mm": 6.087096274147212,
+    "max_outside_approx_inner_profile_mm": 0.00020785845625259647,
+    "internal_cup_wall_contact_pairs": 22693,
+    "note": "Intentional internal fluid-to-cup wall boundary contact; actual outer-wall containment all frames, no outward spill."
+  }
+}
