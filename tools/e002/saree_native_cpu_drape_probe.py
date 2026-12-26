@@ -26,7 +26,9 @@ mods=[m for m in r.modifiers if m.type!='ARMATURE']
 for m in mods:m.show_viewport=False
 bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
 verts,faces=evalmesh(r)
-nu=r['cloth_cross_width_samples'];n=r['cloth_length_samples'];row0=234
+nu=r['cloth_cross_width_samples'];n=r['cloth_length_samples']
+if n!=275 or r.get('cloth_topology')=='continuous_visible_tuck_shell':raise ValueError('Historical ribbon2 experiment only. New tuck topology needs a new solver probe after design approval.')
+row0=234
 first=row0*nu;local=verts[first:];lf=[tuple(x-first for x in f) for f in faces if min(f)>=first]
 tail=newmesh('Actual rear pallu native Blender cloth settle test',local,lf)
 # The underlying wrap mid-surface is a static collision layer, not a skin

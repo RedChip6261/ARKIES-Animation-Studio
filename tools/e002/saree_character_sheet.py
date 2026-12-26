@@ -75,7 +75,11 @@ while remaining:
  while q:
   for n in adj[q.pop()]:
    if n in remaining:remaining.remove(n);q.append(n)
-report={'scope':'Actual frozen retargeted cut2 neutral rig, native 270x480; artist review mandatory, not motion QA',
+from collections import Counter
+edge_uses=Counter(tuple(sorted((p.vertices[i],p.vertices[(i+1)%len(p.vertices)]))) for p in saree.data.polygons for i in range(len(p.vertices)))
+seam=list(saree.get('visible_tuck_vertex_indices',[]))
+shared=sum(edge_uses[tuple(sorted((a,b)))]==2 for a,b in zip(seam,seam[1:]))
+report={'welded_tuck_shared_edges':shared,'nonmanifold_edges':sum(v>2 for v in edge_uses.values()),'scope':'Actual frozen retargeted cut2 neutral rig, native 270x480; artist review mandatory, not motion QA',
  'pose_frame':1,'connected_mid_surface_components':components,'vertex_count':len(adj),'quad_faces':len(saree.data.polygons),
  'skin_collision_pairs':{ob.name:len(tree(ob).overlap(skin)) for ob in (shirt,saree)},
  'blouse_saree_overlap_pairs':len(tree(shirt).overlap(tree(saree))),
