@@ -1,0 +1,28 @@
+{
+  "support_top": 0.3644825849533081,
+  "seat_center": [
+    0.37544652819633484,
+    -0.08076689392328262,
+    0.3384825885295868
+  ],
+  "audit": {
+    "skin_saree_pairs": 1284,
+    "blouse_saree_pairs": 999,
+    "seat_saree_pairs": 0,
+    "seat_leg_saree_pairs": 186,
+    "seat_skin_pairs": 0,
+    "skin_floor_pairs": 0,
+    "cloth_floor_pairs": 0,
+    "min_cloth_z": 0.0642445981502533,
+    "native_leg_fixed_drift_mm": {
+      "l": 7.607258057840965e-05,
+      "r": 0.00013539777580936436
+    },
+    "wrist_deg": {
+      "l": 4.357658982920842,
+      "r": 5.85507849381635
+    },
+    "max_edge_m": 0.15021593555124546
+  },
+  "method": "Connected original quad cloth posed on conservative cross-sectional body and actual stool envelope. Retains source material indices and upper drape. Static not animation."
+}
