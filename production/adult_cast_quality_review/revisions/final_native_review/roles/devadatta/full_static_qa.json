@@ -1,0 +1,2233 @@
+{
+  "role": "devadatta",
+  "file": "devadatta_Native_Review.blend",
+  "principal_topology": [
+    {
+      "object": "Connected CC0 body, hands and continued neck",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 13380,
+        "edges": 26756,
+        "faces": 13378,
+        "tri": 0,
+        "quad": 13378,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.8991319933518618e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            6269,
+            6400,
+            12996,
+            13127
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 26756,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 13380,
+        "edges": 26756,
+        "faces": 13378,
+        "tri": 0,
+        "quad": 13378,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.899132015246088e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            6269,
+            6400,
+            12996,
+            13127
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 26756,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=4",
+        "evaluated.nonconvex_or_flat_quads=4"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Continuous fitted torso and sleeve garment · source quads",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2184,
+        "edges": 4294,
+        "faces": 2110,
+        "tri": 0,
+        "quad": 2110,
+        "ngon": 0,
+        "face_islands": 3,
+        "epsilon": 9.054817667887297e-08,
+        "counts": {
+          "boundary_edges": 148,
+          "nonconvex_or_flat_quads": 6
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            223,
+            227,
+            229,
+            230,
+            236,
+            240
+          ],
+          "nonconvex_or_flat_quads": [
+            88,
+            91,
+            92,
+            1126,
+            1128,
+            1129
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 3
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4220,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2184,
+        "edges": 4294,
+        "faces": 2110,
+        "tri": 0,
+        "quad": 2110,
+        "ngon": 0,
+        "face_islands": 3,
+        "epsilon": 9.054818032116657e-08,
+        "counts": {
+          "boundary_edges": 148,
+          "nonconvex_or_flat_quads": 6
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            223,
+            227,
+            229,
+            230,
+            236,
+            240
+          ],
+          "nonconvex_or_flat_quads": [
+            88,
+            91,
+            92,
+            1126,
+            1128,
+            1129
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 3
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4220,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=6",
+        "evaluated.nonconvex_or_flat_quads=6"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Shoulder attached flowing cloth panel",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 3690,
+        "edges": 7253,
+        "faces": 3564,
+        "tri": 0,
+        "quad": 3564,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0752953894745722e-07,
+        "counts": {
+          "boundary_edges": 250
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 7128,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 3690,
+        "edges": 7253,
+        "faces": 3564,
+        "tri": 0,
+        "quad": 3564,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0752953898361951e-07,
+        "counts": {
+          "boundary_edges": 250
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 7128,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Continuous bifurcating tailored dhoti and waist cloth",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 16619,
+        "edges": 33084,
+        "faces": 16464,
+        "tri": 0,
+        "quad": 16464,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0663539206941146e-07,
+        "counts": {
+          "boundary_edges": 312
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 32928,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 16619,
+        "edges": 33084,
+        "faces": 16464,
+        "tri": 0,
+        "quad": 16464,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0663538180845598e-07,
+        "counts": {
+          "boundary_edges": 312
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 32928,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 0",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.3916455500404432e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.3916455500404432e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 1",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.4475537477953074e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 6
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            945,
+            970,
+            995,
+            1019,
+            1044,
+            1069
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.4475537477953074e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 6
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            945,
+            970,
+            995,
+            1019,
+            1044,
+            1069
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=6",
+        "evaluated.nonconvex_or_flat_quads=6"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 2",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.5952067399088008e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            683,
+            707,
+            731,
+            732
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.5952067399088008e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            683,
+            707,
+            731,
+            732
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=4",
+        "evaluated.nonconvex_or_flat_quads=4"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 3",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.7006235330664565e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 7
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            603,
+            604,
+            971,
+            995,
+            996,
+            1073
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.7006235330664565e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 7
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            603,
+            604,
+            971,
+            995,
+            996,
+            1073
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=7",
+        "evaluated.nonconvex_or_flat_quads=7"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 4",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0827895111500137e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0827895111500137e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 5",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.2137236017977755e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.2137236017977755e-08,
+        "counts": {
+          "boundary_edges": 184
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 6",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.494358140360313e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 29
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            615,
+            639,
+            640,
+            666,
+            667,
+            668
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1809,
+        "edges": 3524,
+        "faces": 1716,
+        "tri": 0,
+        "quad": 1716,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.494358140360313e-08,
+        "counts": {
+          "boundary_edges": 184,
+          "nonconvex_or_flat_quads": 29
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ],
+          "nonconvex_or_flat_quads": [
+            615,
+            639,
+            640,
+            666,
+            667,
+            668
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3432,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=29",
+        "evaluated.nonconvex_or_flat_quads=29"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "One coherent real scalp groom with role-specific integrated wav",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 25760,
+        "edges": 51296,
+        "faces": 25536,
+        "tri": 0,
+        "quad": 25536,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.4490255494438044e-08,
+        "counts": {
+          "boundary_edges": 448
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 51072,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 25760,
+        "edges": 51296,
+        "faces": 25536,
+        "tri": 0,
+        "quad": 25536,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.4490255494438044e-08,
+        "counts": {
+          "boundary_edges": 448
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 51072,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Integrated rear coiffure from actual scalp root · monotonic na",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 11718,
+        "edges": 23217,
+        "faces": 11500,
+        "tri": 0,
+        "quad": 11500,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 2.9423930031520588e-08,
+        "counts": {
+          "boundary_edges": 434
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 23000,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 11718,
+        "edges": 23217,
+        "faces": 11500,
+        "tri": 0,
+        "quad": 11500,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 2.9423930031520588e-08,
+        "counts": {
+          "boundary_edges": 434
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 23000,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    }
+  ],
+  "principal_pass": true,
+  "detail_topology": [
+    {
+      "object": "Woven continuous sash",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2048,
+        "edges": 3968,
+        "faces": 1920,
+        "tri": 0,
+        "quad": 1920,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.278065974865329e-08,
+        "counts": {
+          "boundary_edges": 256
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3840,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2048,
+        "edges": 3968,
+        "faces": 1920,
+        "tri": 0,
+        "quad": 1920,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.278065974865329e-08,
+        "counts": {
+          "boundary_edges": 256
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3840,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Warrior broad diagonal blue-black cloak closure",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2380,
+        "edges": 4657,
+        "faces": 2278,
+        "tri": 0,
+        "quad": 2278,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.5074152888128567e-08,
+        "counts": {
+          "boundary_edges": 202
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4556,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2380,
+        "edges": 4657,
+        "faces": 2278,
+        "tri": 0,
+        "quad": 2278,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.5074152888128567e-08,
+        "counts": {
+          "boundary_edges": 202
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4556,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Warrior inner asymmetric vest opening",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2380,
+        "edges": 4657,
+        "faces": 2278,
+        "tri": 0,
+        "quad": 2278,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.134980737035795e-08,
+        "counts": {
+          "boundary_edges": 202
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4556,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2380,
+        "edges": 4657,
+        "faces": 2278,
+        "tri": 0,
+        "quad": 2278,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.1349804747006955e-08,
+        "counts": {
+          "boundary_edges": 202
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4556,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 0",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1989,
+        "edges": 3978,
+        "faces": 1989,
+        "tri": 0,
+        "quad": 1989,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 2.8207168389164354e-08,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3978,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1989,
+        "edges": 3978,
+        "faces": 1989,
+        "tri": 0,
+        "quad": 1989,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 2.820716780392763e-08,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3978,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 1",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 639,
+        "edges": 1278,
+        "faces": 639,
+        "tri": 0,
+        "quad": 639,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.092640341840172e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 1278,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 639,
+        "edges": 1278,
+        "faces": 639,
+        "tri": 0,
+        "quad": 639,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.092640176777728e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 1278,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 2",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2925,
+        "edges": 5850,
+        "faces": 2925,
+        "tri": 0,
+        "quad": 2925,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.984689486521303e-08,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 5850,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2925,
+        "edges": 5850,
+        "faces": 2925,
+        "tri": 0,
+        "quad": 2925,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 3.984689486521303e-08,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 5850,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 3",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 144,
+        "edges": 288,
+        "faces": 144,
+        "tri": 0,
+        "quad": 144,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.973868729925468e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 288,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 144,
+        "edges": 288,
+        "faces": 144,
+        "tri": 0,
+        "quad": 144,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.973868729925468e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 288,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 4",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 639,
+        "edges": 1278,
+        "faces": 639,
+        "tri": 0,
+        "quad": 639,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.094581643213456e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 1278,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 639,
+        "edges": 1278,
+        "faces": 639,
+        "tri": 0,
+        "quad": 639,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.094581478166796e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 1278,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 5",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 144,
+        "edges": 288,
+        "faces": 144,
+        "tri": 0,
+        "quad": 144,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.9916963012928172e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 288,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 144,
+        "edges": 288,
+        "faces": 144,
+        "tri": 0,
+        "quad": 144,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.9916963012928172e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 288,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Warrior hair tie worn cloth",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 315,
+        "edges": 630,
+        "faces": 315,
+        "tri": 0,
+        "quad": 315,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 7.56834295033863e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 630,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 315,
+        "edges": 630,
+        "faces": 315,
+        "tri": 0,
+        "quad": 315,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 7.56834295033863e-09,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 630,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    }
+  ],
+  "detail_pass": true,
+  "skin_to_material": [
+    {
+      "object": "Continuous fitted torso and sleeve garment · source quads",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Woven continuous sash",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Shoulder attached flowing cloth panel",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Warrior broad diagonal blue-black cloak closure",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Warrior inner asymmetric vest opening",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Continuous bifurcating tailored dhoti and waist cloth",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 0",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 1",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 2",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 3",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 4",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 5",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Scalp-conforming rooted tapered groom lock 6",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 0",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 1",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 2",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 3",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 4",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Rebuilt sewn edge from actual corrected boundary 5",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "One coherent real scalp groom with role-specific integrated wav",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Integrated rear coiffure from actual scalp root · monotonic na",
+      "pairs": 0,
+      "samples": []
+    },
+    {
+      "object": "Warrior hair tie worn cloth",
+      "pairs": 0,
+      "samples": []
+    }
+  ],
+  "skin_cross_total": 0,
+  "static_only": true,
+  "production_approved": false
+}

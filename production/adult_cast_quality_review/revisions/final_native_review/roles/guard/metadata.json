@@ -1,0 +1,137 @@
+{
+  "role": "guard",
+  "design": {
+    "age": 0.28,
+    "muscle": 0.87,
+    "weight": 0.18,
+    "shape": [
+      1.13,
+      1.14,
+      0.95,
+      1.08
+    ],
+    "eye": 0.75,
+    "slant": 0.1,
+    "stare": -0.34,
+    "beard": "stubble",
+    "hair": "wrap",
+    "robe": "guard",
+    "hairline": 0.65,
+    "stance": 0.13,
+    "details": "heavy shoulder guard, square strong jaw, low helix and head cloth, quilted tunic and handloom under-robe"
+  },
+  "bible": {
+    "id": "guard",
+    "name": "Guard",
+    "kind": "role",
+    "source": "E075_S2_B2_D2",
+    "speaker": {
+      "labels_te": [
+        "కాపలాదారుడు"
+      ],
+      "dialogueLines": 7,
+      "firstLine": "E075_S2_B2_D2",
+      "lastLine": "E104_S2_B2_D1"
+    },
+    "voice": {
+      "id": "te.guard",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "guard",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.82,
+      "weightKg": 85.3,
+      "physique": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "skull": {
+        "lengthM": 0.23947368421052634,
+        "widthM": 0.16444370526315788,
+        "depthM": 0.2000563157894737,
+        "jawWidthM": 0.16575925490526314,
+        "chinM": 0.05268421052631579,
+        "browRidgeM": 0.006465789473684211,
+        "noseLengthM": 0.05981094736842107,
+        "noseWidthM": 0.036744842105263166,
+        "eyeSpacingM": 0.05594105263157895
+      },
+      "neck": {
+        "lengthM": 0.05507894736842106,
+        "widthM": 0.12296575200000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.4729452,
+        "chestDepthM": 0.2531256,
+        "waistWidthM": 0.36416780400000004,
+        "hipWidthM": 0.31088512,
+        "lengthM": 0.5608473684210526,
+        "belly": 0.08,
+        "muscle": 0.6799999999999999
+      },
+      "limbs": {
+        "armLengthM": 0.70798,
+        "upperArmM": 0.31304,
+        "forearmM": 0.26389999999999997,
+        "handLengthM": 0.17654,
+        "handWidthM": 0.10657920000000001,
+        "legLengthM": 0.9646000000000001,
+        "thighM": 0.46300800000000003,
+        "shinM": 0.43407000000000007,
+        "footLengthM": 0.25116000000000005,
+        "footWidthM": 0.1154608
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "guard_wrap",
+      "costume": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "props": [
+        "key"
+      ],
+      "castId": "guard",
+      "hairShape": "wrap",
+      "clothStyle": "guard-armour",
+      "designStyle": "guard_armor"
+    },
+    "design": {
+      "age": "30–45 (proposal A)",
+      "cm": 182,
+      "heads": 7.6,
+      "width": 1.22,
+      "jaw": 1.05,
+      "eye": 0.8,
+      "nose": 1.12,
+      "skin": "#925F48",
+      "hair": "guard_wrap",
+      "hairc": "#2D2825",
+      "style": "guard_armor",
+      "colors": [
+        "#727169",
+        "#3C4642",
+        "#AE8A54"
+      ],
+      "prop": "key",
+      "cue": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "face": "stern"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 39,
+  "verts": 96701,
+  "quad_faces": 95155,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "cc91b94b0a37f18c31446809f9eed1553001b992bd0d297c47823b97d09c2cd4",
+  "drape_refine_source_sha256": "20aa5c3430e2110c49f8701e37377b211400b844a2a5e1f5a8c43c27bfc41aa8",
+  "collision_source_sha256": "20aa5c3430e2110c49f8701e37377b211400b844a2a5e1f5a8c43c27bfc41aa8",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 4
+}

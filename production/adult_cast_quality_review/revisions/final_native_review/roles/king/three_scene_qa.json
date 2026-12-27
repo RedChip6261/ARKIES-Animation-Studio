@@ -1,0 +1,23 @@
+{
+  "role": "king",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 118008,
+  "triangles": 231360,
+  "mesh_sections": 76,
+  "bounds": {
+    "min": [
+      -0.3802402913570404,
+      -0.20454885065555573,
+      0
+    ],
+    "max": [
+      0.3802402913570404,
+      0.14501230418682098,
+      1.8013172149658203
+    ]
+  },
+  "source_sha256": "def77116ebf14415d07b44efe4f008ee9f774f79ce13439b5f23fb900248e7a2",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

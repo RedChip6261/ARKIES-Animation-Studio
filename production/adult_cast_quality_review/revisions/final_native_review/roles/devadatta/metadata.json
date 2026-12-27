@@ -1,0 +1,154 @@
+{
+  "role": "devadatta",
+  "design": {
+    "age": 0.4,
+    "muscle": 0.74,
+    "weight": 0.13,
+    "shape": [
+      1.04,
+      1.11,
+      0.98,
+      1.13
+    ],
+    "eye": 0.9,
+    "slant": 0.12,
+    "stare": -0.15,
+    "beard": "warrior",
+    "hair": "warrior",
+    "robe": "cloak",
+    "hairline": 0.63,
+    "stance": 0.1,
+    "details": "broad warrior face, less round chin, swept-back dark long hair, dense cropped beard, layered blue-black cloak"
+  },
+  "bible": {
+    "id": "devadatta",
+    "name": "Devadatta",
+    "kind": "named",
+    "source": "story/sources/cast.md §9",
+    "sourceTitle": "Devadatta (Krishna's missing father)",
+    "speaker": {
+      "labels_te": [
+        "దేవదత్త"
+      ],
+      "dialogueLines": 23,
+      "firstLine": "E091_S1_B2_D1",
+      "lastLine": "E108_S1_B1_D1"
+    },
+    "storyProfile": {
+      "Role": "Mystery, later reveal",
+      "Truth": "A 7th Realm warrior who sealed his infant son's nadis to hide him from Kalanemi, then vanished into the Nine Hells to buy time.",
+      "Payoff": "Returns in Arc 9."
+    },
+    "startingRealm": null,
+    "voice": {
+      "id": "te.devadatta",
+      "language": "te",
+      "direction": null,
+      "source": null
+    },
+    "design": {
+      "sources": [
+        "story/sources/cast.md §9"
+      ],
+      "look": "Broad, bearded, a blue-black war cloak, a broken sword.",
+      "palette": null
+    }
+  },
+  "source": {
+    "id": "devadatta",
+    "anatomy": {
+      "basis": "bible: mystery figure; authored lean and wrapped",
+      "heightM": 1.76,
+      "weightKg": 62,
+      "physique": "lean, narrow-hipped, hidden gait",
+      "skull": {
+        "lengthM": 0.222,
+        "widthM": 0.144,
+        "depthM": 0.19,
+        "jawWidthM": 0.11,
+        "chinM": 0.056,
+        "browRidgeM": 0.012,
+        "noseLengthM": 0.052,
+        "noseWidthM": 0.03,
+        "eyeSpacingM": 0.065
+      },
+      "neck": {
+        "lengthM": 0.066,
+        "widthM": 0.086
+      },
+      "torso": {
+        "shoulderWidthM": 0.352,
+        "chestDepthM": 0.184,
+        "waistWidthM": 0.242,
+        "hipWidthM": 0.25,
+        "lengthM": 0.492,
+        "belly": 0.02,
+        "muscle": 0.42
+      },
+      "limbs": {
+        "armLengthM": 0.722,
+        "upperArmM": 0.314,
+        "forearmM": 0.264,
+        "handLengthM": 0.188,
+        "handWidthM": 0.082,
+        "legLengthM": 0.93,
+        "thighM": 0.452,
+        "shinM": 0.414,
+        "footLengthM": 0.252,
+        "footWidthM": 0.088
+      },
+      "ageMarks": {
+        "stoopDeg": 3,
+        "skinSag": 0.06
+      },
+      "hair": "wrapped head cloth, no visible fringe",
+      "costume": "travel-worn ochre wrap, deep hood",
+      "props": [
+        "sealed letter"
+      ],
+      "realm": null,
+      "castId": "devadatta",
+      "hairShape": "warrior",
+      "clothStyle": "war-cloak",
+      "designStyle": "war_cloak"
+    },
+    "design": {
+      "age": "Mature adult (proposal)",
+      "cm": 186,
+      "heads": 7.8,
+      "width": 1.24,
+      "jaw": 1.1,
+      "eye": 0.86,
+      "nose": 1.17,
+      "skin": "#9C6245",
+      "hair": "warrior_beard",
+      "hairc": "#24272D",
+      "style": "war_cloak",
+      "colors": [
+        "#243645",
+        "#324E66",
+        "#8A7350"
+      ],
+      "prop": "broken_sword",
+      "cue": "Broad mature warrior • close beard • blue-black heavy war cloak • broken ceremonial sword • preserve family resemblance without hero clone",
+      "face": "solemn"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 62,
+  "verts": 136079,
+  "quad_faces": 133275,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "a5e615ecbad4a95ceec3b101efdf7f4324196df0d1d448179880f71f096f2f20",
+  "groom_refine_source_sha256": "208c6797aeaba91f8a53a7e4edffbd74618d94abd8d9db6cfafd4d8619317fd1",
+  "drape_refine_source_sha256": "50d7f704d970b6b790428572d10ff6f688ff6d7fd69e5e7d1dcd9a7557db5044",
+  "collision_source_sha256": "2462fdd922148018aa05c899084740ce0b5b8e57f700459f626590d563f44998",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 6,
+  "native_groom_local_self_cross_correction": true
+}

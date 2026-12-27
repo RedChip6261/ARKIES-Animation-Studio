@@ -1,0 +1,23 @@
+{
+  "role": "announcer",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 87460,
+  "triangles": 172468,
+  "mesh_sections": 31,
+  "bounds": {
+    "min": [
+      -0.3265429437160492,
+      -0.1985756754875183,
+      0
+    ],
+    "max": [
+      0.3265429437160492,
+      0.12676620483398438,
+      1.7031933069229126
+    ]
+  },
+  "source_sha256": "84b50de6a3bcaa9a7dd1cc37238d1cfbbb8841551a847d000050494e2f868a8a",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

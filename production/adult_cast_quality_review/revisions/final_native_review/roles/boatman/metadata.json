@@ -1,0 +1,138 @@
+{
+  "role": "boatman",
+  "design": {
+    "age": 0.39,
+    "muscle": 0.8,
+    "weight": 0.25,
+    "shape": [
+      1.02,
+      1.08,
+      1.03,
+      1.1
+    ],
+    "eye": 0.89,
+    "slant": -0.07,
+    "stare": 0.42,
+    "beard": "short",
+    "hair": "band",
+    "robe": "boatman",
+    "hairline": 0.61,
+    "stance": 0.13,
+    "details": "strong sun-browned forearms, warm working smile, tied headband, cropped dhoti and sleeveless work vest"
+  },
+  "bible": {
+    "id": "boatman",
+    "name": "Boatman",
+    "kind": "role",
+    "source": "E079_S2_B1_D1",
+    "speaker": {
+      "labels_te": [
+        "పడవవాడు"
+      ],
+      "dialogueLines": 2,
+      "firstLine": "E079_S2_B1_D1",
+      "lastLine": "E079_S2_B2_D1"
+    },
+    "voice": {
+      "id": "te.boatman",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "boatman",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.71,
+      "weightKg": 73.4,
+      "physique": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "skull": {
+        "lengthM": 0.2375,
+        "widthM": 0.1623018,
+        "depthM": 0.19872812499999998,
+        "jawWidthM": 0.15425163071999998,
+        "chinM": 0.05225,
+        "browRidgeM": 0.0064125,
+        "noseLengthM": 0.06090687499999999,
+        "noseWidthM": 0.037418125,
+        "eyeSpacingM": 0.061028
+      },
+      "neck": {
+        "lengthM": 0.054625,
+        "widthM": 0.112692762
+      },
+      "torso": {
+        "shoulderWidthM": 0.4334337,
+        "chestDepthM": 0.23197859999999998,
+        "waistWidthM": 0.333743949,
+        "hipWidthM": 0.28887372,
+        "lengthM": 0.511575,
+        "belly": 0.08,
+        "muscle": 0.6349999999999999
+      },
+      "limbs": {
+        "armLengthM": 0.6651900000000001,
+        "upperArmM": 0.29412,
+        "forearmM": 0.24794999999999998,
+        "handLengthM": 0.16587,
+        "handWidthM": 0.09767519999999999,
+        "legLengthM": 0.9063,
+        "thighM": 0.43502399999999997,
+        "shinM": 0.407835,
+        "footLengthM": 0.23598000000000002,
+        "footWidthM": 0.1058148
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "boatman_headband",
+      "costume": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "props": [
+        "rope"
+      ],
+      "castId": "boatman",
+      "hairShape": "band",
+      "clothStyle": "boatman-dhoti",
+      "designStyle": "boatman"
+    },
+    "design": {
+      "age": "35–45 (proposal)",
+      "cm": 171,
+      "heads": 7.2,
+      "width": 1.19,
+      "jaw": 0.99,
+      "eye": 0.88,
+      "nose": 1.15,
+      "skin": "#945E40",
+      "hair": "boatman_headband",
+      "hairc": "#302A24",
+      "style": "boatman",
+      "colors": [
+        "#57747C",
+        "#B8AA82",
+        "#765C3F"
+      ],
+      "prop": "rope",
+      "cue": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "face": "warm"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 42,
+  "verts": 107652,
+  "quad_faces": 105794,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "26cf47eb9e1e53055907247ed18b279afe74d176120626c13eddad158beb4b9b",
+  "collision_source_sha256": "291d4a702148e3de2aa3093c7e157d4a735178121b0f3126df3af90d83be1b0d",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 4,
+  "local_source_self_cross_correction": true,
+  "boatman_hairline_trimmed_behind_actual_headband": true
+}

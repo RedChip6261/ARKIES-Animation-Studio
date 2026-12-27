@@ -1,0 +1,137 @@
+{
+  "role": "announcer",
+  "design": {
+    "age": 0.33,
+    "muscle": 0.32,
+    "weight": 0.43,
+    "shape": [
+      1.05,
+      0.9,
+      0.88,
+      0.93
+    ],
+    "eye": 1.02,
+    "slant": -0.02,
+    "stare": 0.52,
+    "beard": "thin",
+    "hair": "wave",
+    "robe": "festival",
+    "hairline": 0.61,
+    "stance": 0.09,
+    "details": "bright raised expressive brows, short energetic wave, lively orange-red festival vest, open smiling face"
+  },
+  "bible": {
+    "id": "announcer",
+    "name": "Announcer",
+    "kind": "role",
+    "source": "E023_S1_B2_D1",
+    "speaker": {
+      "labels_te": [
+        "ప్రకటకుడు"
+      ],
+      "dialogueLines": 4,
+      "firstLine": "E023_S1_B2_D1",
+      "lastLine": "E039_S1_B2_D1"
+    },
+    "voice": {
+      "id": "te.announcer",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "announcer",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.7,
+      "weightKg": 62.8,
+      "physique": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "skull": {
+        "lengthM": 0.24285714285714285,
+        "widthM": 0.1616729142857143,
+        "depthM": 0.20222714285714286,
+        "jawWidthM": 0.14123745792,
+        "chinM": 0.05342857142857143,
+        "browRidgeM": 0.006557142857142857,
+        "noseLengthM": 0.05740657142857143,
+        "noseWidthM": 0.03526771428571429,
+        "eyeSpacingM": 0.07375085714285713
+      },
+      "neck": {
+        "lengthM": 0.05585714285714286,
+        "widthM": 0.09697038
+      },
+      "torso": {
+        "shoulderWidthM": 0.372963,
+        "chestDepthM": 0.199614,
+        "waistWidthM": 0.28718151,
+        "hipWidthM": 0.2701028,
+        "lengthM": 0.5002857142857142,
+        "belly": 0.08,
+        "muscle": 0.395
+      },
+      "limbs": {
+        "armLengthM": 0.6613,
+        "upperArmM": 0.2924,
+        "forearmM": 0.24649999999999997,
+        "handLengthM": 0.1649,
+        "handWidthM": 0.08404800000000001,
+        "legLengthM": 0.901,
+        "thighM": 0.43248,
+        "shinM": 0.40545000000000003,
+        "footLengthM": 0.2346,
+        "footWidthM": 0.091052
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "festival_wave",
+      "costume": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "props": [
+        "festival_bell"
+      ],
+      "castId": "announcer",
+      "hairShape": "wave",
+      "clothStyle": "festival",
+      "designStyle": "festival"
+    },
+    "design": {
+      "age": "35–45 (proposal)",
+      "cm": 170,
+      "heads": 7.0,
+      "width": 1.03,
+      "jaw": 0.91,
+      "eye": 1.04,
+      "nose": 1.06,
+      "skin": "#C89161",
+      "hair": "festival_wave",
+      "hairc": "#3A2C25",
+      "style": "festival",
+      "colors": [
+        "#D19643",
+        "#A74F3E",
+        "#6C4C35"
+      ],
+      "prop": "festival_bell",
+      "cue": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "face": "cheerful"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 31,
+  "verts": 87460,
+  "quad_faces": 86234,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "254bf0f43ea8e8ebf170fc9e6668facca2655a86a44e4f9375abc85b0437e890",
+  "collision_source_sha256": "84b50de6a3bcaa9a7dd1cc37238d1cfbbb8841551a847d000050494e2f868a8a",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 4,
+  "local_source_self_cross_correction": true
+}

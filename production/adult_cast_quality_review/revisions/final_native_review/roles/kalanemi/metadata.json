@@ -1,0 +1,157 @@
+{
+  "role": "kalanemi",
+  "design": {
+    "age": 0.66,
+    "muscle": 0.15,
+    "weight": -0.48,
+    "shape": [
+      0.9,
+      0.81,
+      0.98,
+      1.22
+    ],
+    "eye": 0.73,
+    "slant": -0.05,
+    "stare": -0.68,
+    "beard": "none",
+    "hair": "bald",
+    "robe": "hollow",
+    "hairline": 0.95,
+    "stance": 0.055,
+    "details": "tall gaunt, narrow long skeletal face, ash-gray eyes, pronounced brow, bare scalp and black iron crown, closed dark chest motif in dried-red robe"
+  },
+  "bible": {
+    "id": "kalanemi",
+    "name": "Kalanemi",
+    "kind": "named",
+    "source": "story/sources/cast.md §6",
+    "sourceTitle": "Kalanemi (the Hollow Emperor)",
+    "speaker": {
+      "labels_te": [
+        "కాలనేమి"
+      ],
+      "dialogueLines": 33,
+      "firstLine": "E062_S1_B1_D1",
+      "lastLine": "E107_S2_B3_D1"
+    },
+    "storyProfile": {
+      "Age": "Unknown",
+      "Role": "Main villain",
+      "Motif": "a broken conch that makes no sound.",
+      "Voice habit": "speaks very slowly, never in anger.",
+      "Backstory": "A sage who reached the 9th Realm and found it empty, so he began to *devour* other people's nadis to fill himself.",
+      "Powers": "Shakti-Harana (drains power from nadis), Hollow Sphere, Silent Conch.",
+      "Weakness": "Cannot drain a Pūrṇa-Nādi without destroying himself, which is why he hunts Krishna."
+    },
+    "startingRealm": "Brahmā (hollow)",
+    "voice": {
+      "id": "te.kalanemi",
+      "language": "te",
+      "direction": "speaks very slowly, never in anger.",
+      "source": "story/sources/cast.md §6"
+    },
+    "design": {
+      "sources": [
+        "story/sources/cast.md §6"
+      ],
+      "look": "Tall, crowned in black iron, robes of dried-blood red, a chest with no glow, a hollow where a heart should be, and eyes like cold ash.",
+      "palette": "black, dried red."
+    }
+  },
+  "source": {
+    "id": "kalanemi",
+    "anatomy": {
+      "basis": "bible: main villain; authored tall gaunt presence",
+      "heightM": 1.97,
+      "weightKg": 84,
+      "physique": "very tall, gaunt, long neck, broad hands",
+      "skull": {
+        "lengthM": 0.248,
+        "widthM": 0.15,
+        "depthM": 0.212,
+        "jawWidthM": 0.122,
+        "chinM": 0.07,
+        "browRidgeM": 0.024,
+        "noseLengthM": 0.066,
+        "noseWidthM": 0.032,
+        "eyeSpacingM": 0.07
+      },
+      "neck": {
+        "lengthM": 0.086,
+        "widthM": 0.092
+      },
+      "torso": {
+        "shoulderWidthM": 0.448,
+        "chestDepthM": 0.206,
+        "waistWidthM": 0.252,
+        "hipWidthM": 0.256,
+        "lengthM": 0.56,
+        "belly": 0,
+        "muscle": 0.52
+      },
+      "limbs": {
+        "armLengthM": 0.85,
+        "upperArmM": 0.372,
+        "forearmM": 0.308,
+        "handLengthM": 0.216,
+        "handWidthM": 0.098,
+        "legLengthM": 1.01,
+        "thighM": 0.492,
+        "shinM": 0.452,
+        "footLengthM": 0.276,
+        "footWidthM": 0.096
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0.1
+      },
+      "hair": "shaved scalp, dark brow tattoos",
+      "costume": "dark layered armour cloth, void trim",
+      "props": [
+        "Silent Conch"
+      ],
+      "realm": "unknown",
+      "castId": "kalanemi",
+      "hairShape": "crown",
+      "clothStyle": "long-hollow-robe",
+      "designStyle": "hollow_robe"
+    },
+    "design": {
+      "age": "Unknown (canon)",
+      "cm": 199,
+      "heads": 8.5,
+      "width": 0.89,
+      "jaw": 0.7,
+      "eye": 0.75,
+      "nose": 1.24,
+      "skin": "#92796D",
+      "hair": "iron_crown",
+      "hairc": "#2A272D",
+      "style": "hollow_robe",
+      "colors": [
+        "#742F36",
+        "#26252C",
+        "#8D7B72"
+      ],
+      "prop": "broken_conch",
+      "cue": "Gaunt long silhouette • cold ash eyes • black iron crown • dried-red robes • closed dark chest opening motif",
+      "face": "cold",
+      "elder": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 33,
+  "verts": 68793,
+  "quad_faces": 67545,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": false,
+  "refine_source_sha256": "36190d36b504bf70f155e85efd3bd33a5d7d75d6877bb43cf15a414e3964e44b",
+  "collision_source_sha256": "11234f831036e54535818b476a0930980fbb91c65f7b4104ff48184d2edf5b4e",
+  "static_skin_cross_after": 0,
+  "drape_refine_source_sha256": "5cffd686cd6dd9f7eaee1f2dc37fab0eb4aea9afba241904a818ce74a2076824",
+  "recreated_boundary_loops": 4
+}

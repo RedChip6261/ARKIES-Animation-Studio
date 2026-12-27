@@ -1,0 +1,23 @@
+{
+  "role": "guard",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 96701,
+  "triangles": 190310,
+  "mesh_sections": 39,
+  "bounds": {
+    "min": [
+      -0.4105338156223297,
+      -0.2133082002401352,
+      0
+    ],
+    "max": [
+      0.4105338156223297,
+      0.12786316871643066,
+      1.8206684589385986
+    ]
+  },
+  "source_sha256": "dcbeef914b54ec038a5c6114c15c672ae93c7e1a5322f29fe5f994fd020b8553",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

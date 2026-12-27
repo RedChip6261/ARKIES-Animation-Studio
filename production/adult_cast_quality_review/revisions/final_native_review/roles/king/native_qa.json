@@ -1,0 +1,863 @@
+{
+  "role": "king",
+  "native_vertices": 118008,
+  "native_quad_faces": 115680,
+  "native_triangle_faces": 0,
+  "native_sections": 76,
+  "bones": 49,
+  "render_style": "user approved existing C++ renderer evaluated input matches generated native vertices; no motion approval",
+  "objects": [
+    {
+      "name": "Connected CC0 body, hands and continued neck",
+      "bind": "body",
+      "vertices": 13380,
+      "faces": 13378,
+      "quad": 13378,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural age lower lid -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural age lower lid 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural forehead furrow 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural forehead furrow 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural forehead furrow 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Separate sculpted nasolabial crease -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Separate sculpted nasolabial crease 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe l",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe r",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Role-fitted single swept moustache",
+      "bind": "head",
+      "vertices": 975,
+      "faces": 888,
+      "quad": 888,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 3",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 4",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 5",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 3",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 4",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 5",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Full anatomically fitted front jaw beard royal",
+      "bind": "head",
+      "vertices": 8775,
+      "faces": 8576,
+      "quad": 8576,
+      "tri": 0
+    },
+    {
+      "name": "One coherent real scalp groom with role-specific integrated waves",
+      "bind": "head",
+      "vertices": 25760,
+      "faces": 25536,
+      "quad": 25536,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 0",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 1",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 2",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 3",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 0",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 1",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 2",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 3",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "bind": "torso",
+      "vertices": 2171,
+      "faces": 2106,
+      "quad": 2106,
+      "tri": 0
+    },
+    {
+      "name": "Single lower robe circumference \u00b7 continuous pleats",
+      "bind": "hips",
+      "vertices": 14784,
+      "faces": 14616,
+      "quad": 14616,
+      "tri": 0
+    },
+    {
+      "name": "Woven continuous sash",
+      "bind": "hips",
+      "vertices": 2048,
+      "faces": 1920,
+      "quad": 1920,
+      "tri": 0
+    },
+    {
+      "name": "Royal broad embroidered court lapel",
+      "bind": "torso",
+      "vertices": 2380,
+      "faces": 2278,
+      "quad": 2278,
+      "tri": 0
+    },
+    {
+      "name": "Royal under collar lapel",
+      "bind": "torso",
+      "vertices": 2380,
+      "faces": 2278,
+      "quad": 2278,
+      "tri": 0
+    },
+    {
+      "name": "Royal woven chest collar cord",
+      "bind": "torso",
+      "vertices": 408,
+      "faces": 402,
+      "quad": 402,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 0",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 1",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 2",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 3",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 4",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 5",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 6",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 7",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Court collar small gold bead 8",
+      "bind": "torso",
+      "vertices": 242,
+      "faces": 220,
+      "quad": 220,
+      "tri": 0
+    },
+    {
+      "name": "Crown \u00b7 formed open ring",
+      "bind": "head",
+      "vertices": 4320,
+      "faces": 4176,
+      "quad": 4176,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 0",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 1",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 2",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 3",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 4",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 5",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 6",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 7",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "Inset royal gem 8",
+      "bind": "head",
+      "vertices": 216,
+      "faces": 198,
+      "quad": 198,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border l",
+      "bind": "head",
+      "vertices": 329,
+      "faces": 322,
+      "quad": 322,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border l",
+      "bind": "head",
+      "vertices": 329,
+      "faces": 322,
+      "quad": 322,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border r",
+      "bind": "head",
+      "vertices": 329,
+      "faces": 322,
+      "quad": 322,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border r",
+      "bind": "head",
+      "vertices": 329,
+      "faces": 322,
+      "quad": 322,
+      "tri": 0
+    },
+    {
+      "name": "Actual radial temple sideburn integrated with beard -1",
+      "bind": "head",
+      "vertices": 1026,
+      "faces": 954,
+      "quad": 954,
+      "tri": 0
+    },
+    {
+      "name": "Actual radial temple sideburn integrated with beard 1",
+      "bind": "head",
+      "vertices": 1026,
+      "faces": 954,
+      "quad": 954,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 0",
+      "bind": "torso",
+      "vertices": 2313,
+      "faces": 2313,
+      "quad": 2313,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 1",
+      "bind": "torso",
+      "vertices": 711,
+      "faces": 711,
+      "quad": 711,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 2",
+      "bind": "torso",
+      "vertices": 3339,
+      "faces": 3339,
+      "quad": 3339,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 3",
+      "bind": "torso",
+      "vertices": 711,
+      "faces": 711,
+      "quad": 711,
+      "tri": 0
+    }
+  ],
+  "weight_qa": {
+    "body_weight_sum_max_error": 3.3306690738754696e-16,
+    "body_nonzero_vertices": 13380,
+    "actual_cc0_anatomical_rest_correspondence": 13380,
+    "topology_neighbor_iterations": 7,
+    "rigid_face_vertices": 3934
+  },
+  "native_rest_geom_max_deviation_m": 2.4033897374973483e-07,
+  "native_forearm_test": {
+    "angle_rad": 0.15,
+    "max_movement_m": 0.06432675315785315,
+    "moved_vertices": 2207,
+    "visual_motion_not_reviewed": true
+  },
+  "all_30_finger_joint_tests": [
+    {
+      "bone": "l-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.014328180304697053,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.009798747789981315,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.0043898058142424435,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.011552768968938294,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.007845845801699794,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.004164345965453663,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.01349145479444828,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.008382049853418966,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.003980767584806174,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 346,
+      "max_movement_m": 0.012547069627510805,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.008132560773488692,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.004219381270377465,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 395,
+      "max_movement_m": 0.008760563779035497,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.005605561454919159,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.0031141033486700416,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.014328180304697053,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.009798747789981315,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.0043898058142424435,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.011552768968938294,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.007845845801699794,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.004164345965453663,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.01349145479444828,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.008382049853418966,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.003980767584806174,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 346,
+      "max_movement_m": 0.012547069627510805,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.008132560773488692,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.004219381270377465,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 395,
+      "max_movement_m": 0.008760563779035497,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.005605561454919159,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.0031141033486700416,
+      "unrelated_max_movement_m": 0.0
+    }
+  ],
+  "finger_influence_all_nonzero": true,
+  "neutral_restore_max_error_m": 0.0,
+  "modular_detail_patch": {
+    "removed": [
+      "Rolled sewn edge 0",
+      "Rolled sewn edge 1",
+      "Rolled sewn edge 2",
+      "Rolled sewn edge 3"
+    ],
+    "created": [
+      "Rebuilt sewn edge from actual corrected boundary 0",
+      "Rebuilt sewn edge from actual corrected boundary 1",
+      "Rebuilt sewn edge from actual corrected boundary 2",
+      "Rebuilt sewn edge from actual corrected boundary 3"
+    ],
+    "exact_body_weight_sha256": "050c38b6339e26e6ce4f27ad9b9c307e9e196c3afd2e09fea01ca7e4457f60ee",
+    "body_rig_unchanged": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "role": "gatekeeper",
+  "design": {
+    "age": 0.57,
+    "muscle": 0.48,
+    "weight": 0.24,
+    "shape": [
+      1.07,
+      1.08,
+      0.93,
+      1.07
+    ],
+    "eye": 0.8,
+    "slant": 0.1,
+    "stare": -0.3,
+    "beard": "moustache",
+    "hair": "gate",
+    "robe": "keeper",
+    "hairline": 0.8,
+    "stance": 0.075,
+    "details": "strong square torso and nose, shaved crown with temples, plain institutional robe with staff slot"
+  },
+  "bible": {
+    "id": "gatekeeper",
+    "name": "Gatekeeper",
+    "kind": "role",
+    "source": "E037_S1_B2_D1",
+    "speaker": {
+      "labels_te": [
+        "ద్వారపాలకుడు"
+      ],
+      "dialogueLines": 1,
+      "firstLine": "E037_S1_B2_D1",
+      "lastLine": "E037_S1_B2_D1"
+    },
+    "voice": {
+      "id": "te.gatekeeper",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "gatekeeper",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.76,
+      "weightKg": 71.9,
+      "physique": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "skull": {
+        "lengthM": 0.23624161073825503,
+        "widthM": 0.15909455033557046,
+        "depthM": 0.19756885906040267,
+        "jawWidthM": 0.15273076832214763,
+        "chinM": 0.051973154362416105,
+        "browRidgeM": 0.006378523489932886,
+        "noseLengthM": 0.06005734228187919,
+        "noseWidthM": 0.036896214765100674,
+        "eyeSpacingM": 0.055186040268456374
+      },
+      "neck": {
+        "lengthM": 0.05433557046979866,
+        "widthM": 0.10721568000000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.412368,
+        "chestDepthM": 0.22070400000000004,
+        "waistWidthM": 0.31752336000000003,
+        "hipWidthM": 0.28737280000000004,
+        "lengthM": 0.5366228187919462,
+        "belly": 0.08,
+        "muscle": 0.5000000000000001
+      },
+      "limbs": {
+        "armLengthM": 0.68464,
+        "upperArmM": 0.30272,
+        "forearmM": 0.2552,
+        "handLengthM": 0.17072,
+        "handWidthM": 0.09292800000000001,
+        "legLengthM": 0.9328000000000001,
+        "thighM": 0.44774400000000003,
+        "shinM": 0.41976,
+        "footLengthM": 0.24288,
+        "footWidthM": 0.100672
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "gate_shave",
+      "costume": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "props": [
+        "gate_staff"
+      ],
+      "castId": "gatekeeper",
+      "hairShape": "elder-crop",
+      "clothStyle": "gatekeeper-robe",
+      "designStyle": "gatekeeper"
+    },
+    "design": {
+      "age": "45–55 (proposal)",
+      "cm": 176,
+      "heads": 7.45,
+      "width": 1.1,
+      "jaw": 1.0,
+      "eye": 0.8,
+      "nose": 1.14,
+      "skin": "#9C704E",
+      "hair": "gate_shave",
+      "hairc": "#4A4037",
+      "style": "gatekeeper",
+      "colors": [
+        "#A3A195",
+        "#514D45",
+        "#9F7D49"
+      ],
+      "prop": "gate_staff",
+      "cue": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "face": "strict"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 54,
+  "verts": 96674,
+  "quad_faces": 95302,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "42a4fc3354778cc990819b0f0b973c2ca63daed2ba9345ca7ab8dbef95b80527",
+  "drape_refine_source_sha256": "0adae863fe266995d7a11c6264caa8b6c9b63de2d5046a90bb87bf9cee692497",
+  "collision_source_sha256": "0adae863fe266995d7a11c6264caa8b6c9b63de2d5046a90bb87bf9cee692497",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 4
+}
