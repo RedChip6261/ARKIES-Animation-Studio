@@ -1,0 +1,1811 @@
+[
+  {
+    "id": "P001",
+    "views": [
+      {
+        "file": "P001_front3q.png",
+        "coverage": 0.3132,
+        "sha256": "de72cb54564d0283a1b72a111772558f5bf27df139b32c29ccc93cf47a565bee",
+        "stddev": [
+          18.00255715836885,
+          24.75114339944529,
+          35.591811819229385
+        ]
+      },
+      {
+        "file": "P001_reverse3q.png",
+        "coverage": 0.3105,
+        "sha256": "8233593ca5c22f7abb9ca83f4bb5c6d3332957eca818e717f9f381517b96b670",
+        "stddev": [
+          16.307147026104246,
+          27.882331745767683,
+          38.80800586568232
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P002",
+    "views": [
+      {
+        "file": "P002_front3q.png",
+        "coverage": 0.2265,
+        "sha256": "7173f67c0d67a0c4c2a33e0fe4ccef2f9f7039be9c9b691fa0f52c481c235308",
+        "stddev": [
+          18.516371478152887,
+          17.787508672133697,
+          27.659153549111842
+        ]
+      },
+      {
+        "file": "P002_reverse3q.png",
+        "coverage": 0.2229,
+        "sha256": "f1ff24b03fc30b68f863589cd6cd7d7f201a943ddc7c685af12b9e815f228afa",
+        "stddev": [
+          12.476295572012328,
+          21.104450041044863,
+          31.362972802105144
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P003",
+    "views": [
+      {
+        "file": "P003_front3q.png",
+        "coverage": 0.2165,
+        "sha256": "a60967246e1f57b92ee1c9615be764f8742b9b470df07f9575911c3ff4d1a64b",
+        "stddev": [
+          16.25856794625196,
+          20.40180109950803,
+          29.67033143281765
+        ]
+      },
+      {
+        "file": "P003_reverse3q.png",
+        "coverage": 0.2143,
+        "sha256": "2a6a728debcecc8c645abd49ab56f09b117cbc9c11b9378b7a894df4ddbda09b",
+        "stddev": [
+          13.518272268988632,
+          22.95944461795641,
+          32.66327290011741
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P004",
+    "views": [
+      {
+        "file": "P004_front3q.png",
+        "coverage": 0.2145,
+        "sha256": "95bdcd53633b1321a98303ff8997138deb4cc9f774cd596662cd2ae0c3857b9b",
+        "stddev": [
+          14.769323196460917,
+          23.516714181655626,
+          33.12040427954984
+        ]
+      },
+      {
+        "file": "P004_reverse3q.png",
+        "coverage": 0.2168,
+        "sha256": "2bb268882f5bc2bfbd1447df5fa8d2fb5cb4420cf1323c1ab669cc76c249f281",
+        "stddev": [
+          16.93497410410198,
+          26.437278475258793,
+          35.684204558705936
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P005",
+    "views": [
+      {
+        "file": "P005_front3q.png",
+        "coverage": 0.2952,
+        "sha256": "c8299d86d5eeb77f93151b5a0523fb4df3cd742382c08f587ab47e6215766bdf",
+        "stddev": [
+          19.492428486938525,
+          19.700046193916368,
+          30.60001131565235
+        ]
+      },
+      {
+        "file": "P005_reverse3q.png",
+        "coverage": 0.2885,
+        "sha256": "e3916a2c9ec7a4a7b33c2b8f2763b635a02c4d622aed74bc6422dd8b6e739b6b",
+        "stddev": [
+          15.804676404118554,
+          21.307935297376236,
+          34.170184840664554
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P006",
+    "views": [
+      {
+        "file": "P006_front3q.png",
+        "coverage": 0.2758,
+        "sha256": "ba9fd19888f8594004aea122f62753c2aec7afb9a6ed17ee71a69222ead719af",
+        "stddev": [
+          19.637252088099192,
+          20.48412167802773,
+          31.538342465891805
+        ]
+      },
+      {
+        "file": "P006_reverse3q.png",
+        "coverage": 0.2712,
+        "sha256": "77a031be9b4da9260326e01a4747fafc8c01f572382b85773798c8dd283a998c",
+        "stddev": [
+          14.629902908636547,
+          23.145503285892342,
+          34.780456909998
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P007",
+    "views": [
+      {
+        "file": "P007_front3q.png",
+        "coverage": 0.3003,
+        "sha256": "73d6e7172d1f8b3e1d2736c8fa5c88a69f450528fc58b96cc114f6836d1b5546",
+        "stddev": [
+          19.470024297072126,
+          22.067142980259394,
+          32.47577825388089
+        ]
+      },
+      {
+        "file": "P007_reverse3q.png",
+        "coverage": 0.2994,
+        "sha256": "d15bb63e41fb1927322c08beceb1ccfe8c9636772e4557f2bd4a2c697d60e584",
+        "stddev": [
+          15.227681825964405,
+          25.49812430610575,
+          36.21050757547314
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P008",
+    "views": [
+      {
+        "file": "P008_front3q.png",
+        "coverage": 0.2823,
+        "sha256": "1078b4453c4899b8202fc3745ec98d6c9f9b6b9b061160ab77a05d97a8b48e09",
+        "stddev": [
+          19.388311078126204,
+          21.404416595106095,
+          31.75392931353433
+        ]
+      },
+      {
+        "file": "P008_reverse3q.png",
+        "coverage": 0.2802,
+        "sha256": "e45584d0d522897f66e6f45809b916abd7ab7e52a0a5164425bd8751464d03fa",
+        "stddev": [
+          14.826053591000175,
+          24.647632371893373,
+          35.261630352774176
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P009",
+    "views": [
+      {
+        "file": "P009_front3q.png",
+        "coverage": 0.2385,
+        "sha256": "49583b966c6c8f96df237d555541b04d959dde66097fe6141e8a4f54a57e7538",
+        "stddev": [
+          14.787388877093312,
+          13.798038431048559,
+          22.76679142267472
+        ]
+      },
+      {
+        "file": "P009_reverse3q.png",
+        "coverage": 0.223,
+        "sha256": "df64e4b47b1ca85e06fa51176124af695166bece507b6d067ad2b0b3ebd11490",
+        "stddev": [
+          14.62869905053097,
+          15.147891729268478,
+          24.34871311116366
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P010",
+    "views": [
+      {
+        "file": "P010_front3q.png",
+        "coverage": 0.348,
+        "sha256": "74cc8094d2994b9cc99c6cc66114f9e9ed6118ae246b6cc73141a7108078941b",
+        "stddev": [
+          20.48933619309532,
+          31.13308079232426,
+          43.13301753263748
+        ]
+      },
+      {
+        "file": "P010_reverse3q.png",
+        "coverage": 0.3448,
+        "sha256": "f4a0ad13bd2807d4a4d5675d03a1daaf3244a195be55c0f45474e439dba331e9",
+        "stddev": [
+          28.09684431474733,
+          39.73241166182246,
+          49.10824298154219
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P011",
+    "views": [
+      {
+        "file": "P011_front3q.png",
+        "coverage": 0.1802,
+        "sha256": "56d18d21af5b62b4f0571a732ae40207b79bde259ae223f0ddb5044806e34821",
+        "stddev": [
+          15.426185069303683,
+          18.387441398178787,
+          28.75698989837617
+        ]
+      },
+      {
+        "file": "P011_reverse3q.png",
+        "coverage": 0.1687,
+        "sha256": "38eb167ff259763de892f457b6f49d095cf05180dea9e2aed3b8c73629c4e309",
+        "stddev": [
+          11.975427257112665,
+          20.004069706726703,
+          30.307971376248865
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P012",
+    "views": [
+      {
+        "file": "P012_front3q.png",
+        "coverage": 0.1852,
+        "sha256": "dc19080160683d0c30894ea43d8df77ca6d0833e96eee7bde55a10517ae27172",
+        "stddev": [
+          19.544250835787167,
+          28.59399960906238,
+          36.10365254697691
+        ]
+      },
+      {
+        "file": "P012_reverse3q.png",
+        "coverage": 0.1837,
+        "sha256": "fb4176b89622cf6c1900631b02dbeb6fdee255bfbf04c578bb588c526c398ead",
+        "stddev": [
+          22.01885541937497,
+          30.62437401535736,
+          37.757805416534424
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P013",
+    "views": [
+      {
+        "file": "P013_front3q.png",
+        "coverage": 0.2758,
+        "sha256": "6129b730e921f3cfecdd4e0e660eb42ebc04f02f88ab24084351062f9cb3d2b1",
+        "stddev": [
+          15.784223254365518,
+          21.692827982853682,
+          34.09552509171763
+        ]
+      },
+      {
+        "file": "P013_reverse3q.png",
+        "coverage": 0.2711,
+        "sha256": "93a55d6da0cc13cdf5efb2eada3e6763198c440302447e325841212cb5cf02dd",
+        "stddev": [
+          15.243192123508596,
+          24.411266802407816,
+          36.634102934359035
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P014",
+    "views": [
+      {
+        "file": "P014_front3q.png",
+        "coverage": 0.3891,
+        "sha256": "7097f3548fb2763f485365b2ad2f7929372da92ada2cdb27c10c3cf7b5dface8",
+        "stddev": [
+          24.02530746902391,
+          33.16274384888414,
+          42.24651137068703
+        ]
+      },
+      {
+        "file": "P014_reverse3q.png",
+        "coverage": 0.3779,
+        "sha256": "07ed6f95054141f09ca4a45028f333286692fdd356b95e05782833fdcd25dc58",
+        "stddev": [
+          27.175243014628737,
+          36.76790157385177,
+          45.55497503835721
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P015",
+    "views": [
+      {
+        "file": "P015_front3q.png",
+        "coverage": 0.111,
+        "sha256": "22c8aedfe6e4a6894c81fbe07f60c394cd3959776fe6d2d48a32df5724ebbafb",
+        "stddev": [
+          28.732201025495087,
+          31.889700563526105,
+          33.635455175181136
+        ]
+      },
+      {
+        "file": "P015_reverse3q.png",
+        "coverage": 0.1113,
+        "sha256": "7ebd41ea3d4dd3f85060f40c70ddf58a409ffd5bc2569d9869d05d7272a5915d",
+        "stddev": [
+          31.34446258583861,
+          34.383185739533474,
+          36.384637099304385
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P016",
+    "views": [
+      {
+        "file": "P016_front3q.png",
+        "coverage": 0.2475,
+        "sha256": "e2499b8a00ab3096a51a1d0109b1e067c6b6d1628e091e55bb7c3e0f8b2f410c",
+        "stddev": [
+          20.7250157816241,
+          17.1534570953084,
+          19.61325988046498
+        ]
+      },
+      {
+        "file": "P016_reverse3q.png",
+        "coverage": 0.2415,
+        "sha256": "96677ba9fa4390864149622559462dea56cc1bf8af750a7b24b6af7608e25aed",
+        "stddev": [
+          14.9231733878157,
+          15.879570726324184,
+          22.908305095524202
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P017",
+    "views": [
+      {
+        "file": "P017_front3q.png",
+        "coverage": 0.1241,
+        "sha256": "d9ac9a959699b9dc09512ce7433eddc4d20e5f8d5f119c4037b720466f9e544f",
+        "stddev": [
+          17.406188704931125,
+          10.6884427879108,
+          15.834144372382383
+        ]
+      },
+      {
+        "file": "P017_reverse3q.png",
+        "coverage": 0.1117,
+        "sha256": "53538fdcda68a1911ecdc522697eedc33941b3ed770b31b832e916ffe2f5e9fb",
+        "stddev": [
+          13.788517508490841,
+          5.99773409713004,
+          16.53916626518284
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P018",
+    "views": [
+      {
+        "file": "P018_front3q.png",
+        "coverage": 0.1673,
+        "sha256": "fdc9fed164b7f7a4b6f230046b4e20d9e39b5a0f6171328fc23c2e72e39f830e",
+        "stddev": [
+          23.378655000337787,
+          16.115547620675265,
+          20.814443439199152
+        ]
+      },
+      {
+        "file": "P018_reverse3q.png",
+        "coverage": 0.156,
+        "sha256": "8dea7eaf58180c8ac09081646717e6e09d4809b59a9696e72df0e1b5be5f04f1",
+        "stddev": [
+          13.330008571453751,
+          13.238873476172913,
+          23.550762748946077
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P019",
+    "views": [
+      {
+        "file": "P019_front3q.png",
+        "coverage": 0.0352,
+        "sha256": "34861c4aa17c5107c892297ee02e9584a72142b8c840029449d2524eab1331ad",
+        "stddev": [
+          8.57548057601235,
+          8.719657228532917,
+          11.91545134058305
+        ]
+      },
+      {
+        "file": "P019_reverse3q.png",
+        "coverage": 0.0367,
+        "sha256": "65831b46b244f8ae06eefc2a9c4ae2c32d8a5a0a24103469c90ab9e6367f81ff",
+        "stddev": [
+          6.243243505733124,
+          9.118635945135352,
+          13.082560956371431
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P020",
+    "views": [
+      {
+        "file": "P020_front3q.png",
+        "coverage": 0.1142,
+        "sha256": "5555a497f81a5dc5d698d9cbfa122c3c757315b38595d1dc81c172f6f3071f52",
+        "stddev": [
+          12.550375605444296,
+          16.410483424930003,
+          23.852999519086232
+        ]
+      },
+      {
+        "file": "P020_reverse3q.png",
+        "coverage": 0.114,
+        "sha256": "7cf7946554b71f9196f45517f8d56d20a32b08a3763ce8ef4b6b5a899c01f0ef",
+        "stddev": [
+          12.597895138696126,
+          18.786223889396954,
+          26.27749134841478
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P021",
+    "views": [
+      {
+        "file": "P021_front3q.png",
+        "coverage": 0.2206,
+        "sha256": "5125759636ee05d7c66c72bbb2b156e92aadee29c1085e9f0d2f37d5b3018573",
+        "stddev": [
+          22.489344469039068,
+          17.497464736745393,
+          22.269417241751206
+        ]
+      },
+      {
+        "file": "P021_reverse3q.png",
+        "coverage": 0.2153,
+        "sha256": "a7c4adb2e51f16f264a304a79b961fa4a5f1f0215634bfc03d6fece164fc932e",
+        "stddev": [
+          14.388906165008837,
+          16.012172741928346,
+          25.912598784415263
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P022",
+    "views": [
+      {
+        "file": "P022_front3q.png",
+        "coverage": 0.1978,
+        "sha256": "ef3bd5099ece95478d1227c42f5e4a18a5408c44a371ec36fff3272dbc2f999c",
+        "stddev": [
+          17.953562778997856,
+          16.09281160827635,
+          24.70034569900886
+        ]
+      },
+      {
+        "file": "P022_reverse3q.png",
+        "coverage": 0.187,
+        "sha256": "1558f2b752fc7a1aacee46046876dcd2f6a0073ff9f329d8a11ce9ead4832eec",
+        "stddev": [
+          12.731296889561523,
+          18.676556242175106,
+          28.173099059691516
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P023",
+    "views": [
+      {
+        "file": "P023_front3q.png",
+        "coverage": 0.1773,
+        "sha256": "341a6bba25a9bc7f2d6021d49c5fbd67dbe6687579664f5aa087dad5610e8427",
+        "stddev": [
+          12.80177800976202,
+          13.016974493857772,
+          23.11641768471632
+        ]
+      },
+      {
+        "file": "P023_reverse3q.png",
+        "coverage": 0.1832,
+        "sha256": "73a7a81c6e759a01bd78600042b8ee723673d6bdbde8c7dab25c4002ea77337d",
+        "stddev": [
+          9.888078388045901,
+          14.763343311290438,
+          26.401848703326777
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P024",
+    "views": [
+      {
+        "file": "P024_front3q.png",
+        "coverage": 0.2021,
+        "sha256": "d7e975fbe05ac9fe0519569b822dad3e65cfea8443cd2e80beab55c860197306",
+        "stddev": [
+          21.83352148871267,
+          16.551245389187173,
+          16.97588626906551
+        ]
+      },
+      {
+        "file": "P024_reverse3q.png",
+        "coverage": 0.1951,
+        "sha256": "6aae434a03a2ba7d6e57859627861db283b029d205c30f5b287c5ecf31008c75",
+        "stddev": [
+          12.207852535707037,
+          12.008728432817104,
+          19.538611163930703
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P025",
+    "views": [
+      {
+        "file": "P025_front3q.png",
+        "coverage": 0.2255,
+        "sha256": "cc875bd892a331feee94ac0474abd7cf0c4be674aaac571efe737352f85943e0",
+        "stddev": [
+          23.636765718461497,
+          20.835909985699555,
+          17.220464085553626
+        ]
+      },
+      {
+        "file": "P025_reverse3q.png",
+        "coverage": 0.2127,
+        "sha256": "e029a4de0e3550235b6e02069c78df28edf44cc8173cc9c972c8f656bae7b400",
+        "stddev": [
+          24.102172640522696,
+          21.992814050649486,
+          19.085144520802945
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P026",
+    "views": [
+      {
+        "file": "P026_front3q.png",
+        "coverage": 0.1211,
+        "sha256": "7c5268029a7b7125a3350fbbe884dc5a75a4af2081239c48c58e3a7a89d1127c",
+        "stddev": [
+          21.712162657273105,
+          19.165666609258984,
+          15.466570258862232
+        ]
+      },
+      {
+        "file": "P026_reverse3q.png",
+        "coverage": 0.1037,
+        "sha256": "1143af3915a6661506f8a57c59bbd51cc05c1c24cb7bd305ce7f33ba194857a5",
+        "stddev": [
+          12.926480417749179,
+          11.00366080085317,
+          9.89514863103951
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P027",
+    "views": [
+      {
+        "file": "P027_front3q.png",
+        "coverage": 0.2329,
+        "sha256": "082b9b3cb1915cb055b215242a59dbffd9e28964820fdfa41300be8abe5a7b99",
+        "stddev": [
+          20.98261702201179,
+          17.948265674875596,
+          16.87801174527299
+        ]
+      },
+      {
+        "file": "P027_reverse3q.png",
+        "coverage": 0.2213,
+        "sha256": "b2276e9308e3bdb7548e9eb3ca12adc2d235e6850580b2b801cade4b673b2f12",
+        "stddev": [
+          21.262997738329748,
+          19.05010912036739,
+          17.90262438835761
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P028",
+    "views": [
+      {
+        "file": "P028_front3q.png",
+        "coverage": 0.1769,
+        "sha256": "4c78a51d7a7cdd010e6d7c9b48340c4ac6f093b8a4193c4228b24192d1be19f7",
+        "stddev": [
+          17.543589355347912,
+          16.665607256388657,
+          23.653544520608932
+        ]
+      },
+      {
+        "file": "P028_reverse3q.png",
+        "coverage": 0.1573,
+        "sha256": "93f5c2995b3985bfd6654d6c92bd304ba75fd3b2dd722bd422278a057bbf89bd",
+        "stddev": [
+          10.480108647018493,
+          15.846335772715333,
+          24.98096639400687
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P029",
+    "views": [
+      {
+        "file": "P029_front3q.png",
+        "coverage": 0.1298,
+        "sha256": "8adfebf3c272905371b899914cc4904bc044d6624b77c2eba268380bda5fc6f8",
+        "stddev": [
+          8.416016934777765,
+          20.20265603585842,
+          26.161316561629032
+        ]
+      },
+      {
+        "file": "P029_reverse3q.png",
+        "coverage": 0.1202,
+        "sha256": "166995b22ca741bfbde1c93c7f8ee17ac9deda9db4ff2db2a5fe179209f72db4",
+        "stddev": [
+          5.321950538615813,
+          21.937820805074796,
+          27.867769706165202
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P030",
+    "views": [
+      {
+        "file": "P030_front3q.png",
+        "coverage": 0.0574,
+        "sha256": "12ed7b1459a50b223df0d18e79de9302f04940dcaf159356ffc3a0bd0e44cb0a",
+        "stddev": [
+          6.027884779582455,
+          9.308704098457856,
+          13.411844842338065
+        ]
+      },
+      {
+        "file": "P030_reverse3q.png",
+        "coverage": 0.0553,
+        "sha256": "809891d0d0e5998cd1c51df1e8bf71fe8e39f8b4a84381a2afdb61936b805b39",
+        "stddev": [
+          4.971573855058903,
+          10.598632763348899,
+          14.799463496791244
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P031",
+    "views": [
+      {
+        "file": "P031_front3q.png",
+        "coverage": 0.1991,
+        "sha256": "8950fbd1d5324e2480b700a08770298500b13d1d82649d2c4ef6cc427d4e20fe",
+        "stddev": [
+          15.160188422402051,
+          20.546570357224056,
+          26.92825021156124
+        ]
+      },
+      {
+        "file": "P031_reverse3q.png",
+        "coverage": 0.2021,
+        "sha256": "d30f110283f2f60f7a1884e0b2d212916e898e06445afabfb1efeeefb12dc016",
+        "stddev": [
+          12.46220751899805,
+          18.351219371879395,
+          29.78098381179367
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P032",
+    "views": [
+      {
+        "file": "P032_front3q.png",
+        "coverage": 0.0279,
+        "sha256": "9cce4835a9862c093324f7acac39416ac8936f62e3cf3af823730dc14c90923b",
+        "stddev": [
+          6.7812618723500515,
+          4.811446002128649,
+          8.543285732076793
+        ]
+      },
+      {
+        "file": "P032_reverse3q.png",
+        "coverage": 0.0286,
+        "sha256": "ec6905e247cddd5e2baf2509ca1ef0067a5212cf0f96cb55a65db3067febdcc2",
+        "stddev": [
+          4.085508890530341,
+          5.6856604513360915,
+          10.403514913530316
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P033",
+    "views": [
+      {
+        "file": "P033_front3q.png",
+        "coverage": 0.0847,
+        "sha256": "f31958ac6745c281dc48e7b2a48f417ac993047a102dde751ed84d82c501d3af",
+        "stddev": [
+          11.309334110689425,
+          7.802998553043567,
+          8.066560594366026
+        ]
+      },
+      {
+        "file": "P033_reverse3q.png",
+        "coverage": 0.0771,
+        "sha256": "33b37cca84e50e6f6cbe936f334608ef875cfe8b6c2b32ce738c5488bb9c84cf",
+        "stddev": [
+          8.454758814781862,
+          6.553646483736905,
+          10.05009013149804
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P034",
+    "views": [
+      {
+        "file": "P034_front3q.png",
+        "coverage": 0.0389,
+        "sha256": "e9f53273c4875c2bfd70c15c29f6e0f508d6cb50c1b7b8c40a5bddadf991b4fb",
+        "stddev": [
+          11.352363986091266,
+          8.701048377623213,
+          9.887825634535373
+        ]
+      },
+      {
+        "file": "P034_reverse3q.png",
+        "coverage": 0.039,
+        "sha256": "5ac9305a6dd77d4856c7d0855a0f818db534189bd99077c6e492ac18ebf06496",
+        "stddev": [
+          7.937692031487998,
+          7.687887961057592,
+          11.407379079439695
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P035",
+    "views": [
+      {
+        "file": "P035_front3q.png",
+        "coverage": 0.1505,
+        "sha256": "0cc768b60dc1b0d69fb11b248a4e109cc56792a489fb18472dde8ce2cebc3d43",
+        "stddev": [
+          14.564079348084935,
+          11.167820121796492,
+          14.40613911928449
+        ]
+      },
+      {
+        "file": "P035_reverse3q.png",
+        "coverage": 0.1382,
+        "sha256": "6b89496f152d11970e0cecaa1b61eeb96e569fd006945e5a0371af1d097e0735",
+        "stddev": [
+          11.130783851156774,
+          11.259979933989854,
+          17.434944374415696
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P036",
+    "views": [
+      {
+        "file": "P036_front3q.png",
+        "coverage": 0.1617,
+        "sha256": "6fd57d575e1e91636ee816a06254303b0856ec01a578c01a85e41903c82eaecd",
+        "stddev": [
+          18.683361289350312,
+          14.048868131564259,
+          15.439448043515945
+        ]
+      },
+      {
+        "file": "P036_reverse3q.png",
+        "coverage": 0.1757,
+        "sha256": "29ecd110534018120b375e5dc511749770f0d8f373a1d7126395ef961df48d8a",
+        "stddev": [
+          10.170049624155862,
+          14.588729826498888,
+          26.302134352809677
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P037",
+    "views": [
+      {
+        "file": "P037_front3q.png",
+        "coverage": 0.2836,
+        "sha256": "7cf10a03ee92a060bc3e770a18e2ab8dd931a834d0669ec1d71f918b40a17d91",
+        "stddev": [
+          14.798396462642824,
+          20.029699606854265,
+          29.882962130086582
+        ]
+      },
+      {
+        "file": "P037_reverse3q.png",
+        "coverage": 0.2693,
+        "sha256": "37229045f9902819f245e77366e4c936e53e19999e9e8a449b8883533d1b780b",
+        "stddev": [
+          11.50180356814598,
+          19.895083821767304,
+          31.108725396230597
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P038",
+    "views": [
+      {
+        "file": "P038_front3q.png",
+        "coverage": 0.3055,
+        "sha256": "5d56c0000d80f6490960bea99d012f9060bb5a72df461ce2f820b8cc1ead3e6f",
+        "stddev": [
+          21.816951202968617,
+          20.325113075187172,
+          30.080158139682563
+        ]
+      },
+      {
+        "file": "P038_reverse3q.png",
+        "coverage": 0.3051,
+        "sha256": "bdefe7e07939f8279d6c271c138c0a249342ec4d80e7d23b30b666c731ba3c53",
+        "stddev": [
+          15.472705539017705,
+          22.125923434256585,
+          33.6897023852207
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P039",
+    "views": [
+      {
+        "file": "P039_front3q.png",
+        "coverage": 0.3186,
+        "sha256": "8f102b5c42140c73fbc4259df5b74ab208677bbfe8ede34d146c2d89e5bea2ef",
+        "stddev": [
+          20.26801188571198,
+          21.73840620128678,
+          32.42056301090369
+        ]
+      },
+      {
+        "file": "P039_reverse3q.png",
+        "coverage": 0.3092,
+        "sha256": "e86aade572cf8d9e4e878d2677c277b9ed6a4f27d31ac95115dfc2b841146e3d",
+        "stddev": [
+          14.48098187218154,
+          23.472820890714395,
+          36.27312329656402
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P040",
+    "views": [
+      {
+        "file": "P040_front3q.png",
+        "coverage": 0.2303,
+        "sha256": "6545762f894aeaabf1ef609d5da140ee22959a7888cba0d34205aa2f76eccd5a",
+        "stddev": [
+          23.209057084185183,
+          16.328980462418375,
+          20.24154304843038
+        ]
+      },
+      {
+        "file": "P040_reverse3q.png",
+        "coverage": 0.2185,
+        "sha256": "0a660909398714fbe1a011995baea6a4effa6d63773e1d99326aac9e83ae8059",
+        "stddev": [
+          16.872884537732336,
+          16.282919456599068,
+          23.29231682791372
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P041",
+    "views": [
+      {
+        "file": "P041_front3q.png",
+        "coverage": 0.1626,
+        "sha256": "04a0bf749c0901ff83dd6530420ea55167f85331f96bd564bee5f6e544be6bac",
+        "stddev": [
+          26.087756671683167,
+          25.581602436999184,
+          26.135390015203452
+        ]
+      },
+      {
+        "file": "P041_reverse3q.png",
+        "coverage": 0.16,
+        "sha256": "268d7e640074cbd7872b3a58fb1fd69bb344277c1085420635477f5960e3b91d",
+        "stddev": [
+          16.96698686451959,
+          18.72337627215178,
+          22.668235906961527
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P042",
+    "views": [
+      {
+        "file": "P042_front3q.png",
+        "coverage": 0.2653,
+        "sha256": "c5cf03d8b5e54635ea5eb1b6a95bad747df76d67c3fd2b46aed93867d9ceec14",
+        "stddev": [
+          19.18281331773382,
+          25.079346383638455,
+          32.431205965842366
+        ]
+      },
+      {
+        "file": "P042_reverse3q.png",
+        "coverage": 0.2716,
+        "sha256": "c87b2c4c865b5fef612bc981171560bee4e5efcd082f4458e855cddd87f37cac",
+        "stddev": [
+          14.074838202729127,
+          28.219342498311324,
+          35.541343089903066
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P043",
+    "views": [
+      {
+        "file": "P043_front3q.png",
+        "coverage": 0.1297,
+        "sha256": "246e95cdbf0f39b7a48920c27589d69909c6c6b9174d476f31bf0af34f548b1d",
+        "stddev": [
+          22.38849204171892,
+          16.597825288213695,
+          14.52007469790463
+        ]
+      },
+      {
+        "file": "P043_reverse3q.png",
+        "coverage": 0.1251,
+        "sha256": "295d3cd7e7628511e9a35f5c332218e60e8cff811b76f40744f7e24b2284df0c",
+        "stddev": [
+          12.93599261554615,
+          10.12481753572128,
+          16.689776552005785
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P044",
+    "views": [
+      {
+        "file": "P044_front3q.png",
+        "coverage": 0.2042,
+        "sha256": "e3ec55deb7f0facbf922dae70c21ac14074479af958c330e682df2cdc0f5ccde",
+        "stddev": [
+          13.620326717216575,
+          15.060698279607513,
+          25.579796048067088
+        ]
+      },
+      {
+        "file": "P044_reverse3q.png",
+        "coverage": 0.2038,
+        "sha256": "3d8573be87acec410ff695f834a49b7a490443d9d2ea96e90482bd1e4ef45bc0",
+        "stddev": [
+          11.04096566568944,
+          18.04107540609618,
+          29.29243088113968
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P045",
+    "views": [
+      {
+        "file": "P045_front3q.png",
+        "coverage": 0.1505,
+        "sha256": "4b4092bcc11ec5acee2ad97d8d0af6f7da6c24dbd038c01aa342942b095278c6",
+        "stddev": [
+          15.432957224201466,
+          11.635903205469855,
+          14.961026348331902
+        ]
+      },
+      {
+        "file": "P045_reverse3q.png",
+        "coverage": 0.1382,
+        "sha256": "3b42b4a41a4263b7152286d2aaf48330115cee300dd08bae009a166ead290455",
+        "stddev": [
+          11.425081141419417,
+          11.747163737537752,
+          17.88853833587868
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P046",
+    "views": [
+      {
+        "file": "P046_front3q.png",
+        "coverage": 0.2563,
+        "sha256": "f0cf749e0d7e023f2e52d11614ced699ef4f7fa2ee879d6c904520431de24198",
+        "stddev": [
+          21.888867801932754,
+          19.03014840782558,
+          21.646091176900306
+        ]
+      },
+      {
+        "file": "P046_reverse3q.png",
+        "coverage": 0.2372,
+        "sha256": "505e092ad390e60790f4d408247d2ad75d17da7813acbbbf7b18e0c5a767f3ac",
+        "stddev": [
+          18.930322628160393,
+          18.82161726671319,
+          23.960369821879176
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P047",
+    "views": [
+      {
+        "file": "P047_front3q.png",
+        "coverage": 0.2618,
+        "sha256": "3a799434149c133f6255a18bf670b55f25cb690ae249fbb759f0969adf95e0b1",
+        "stddev": [
+          34.210479018352004,
+          29.90271825036169,
+          22.618514460211422
+        ]
+      },
+      {
+        "file": "P047_reverse3q.png",
+        "coverage": 0.2363,
+        "sha256": "fe9a2d1622060ffde9d498b17a7402e4c41661370de74d3689de84a5e3cd2c2e",
+        "stddev": [
+          19.171153273852784,
+          16.88631022289226,
+          16.003450380249923
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P048",
+    "views": [
+      {
+        "file": "P048_front3q.png",
+        "coverage": 0.1756,
+        "sha256": "3179a68a982fc7aebf36db90520be23d2c8a2b7929bd7c2d4b6478f6826fb012",
+        "stddev": [
+          16.04181496568717,
+          14.412960325811422,
+          16.25208977188325
+        ]
+      },
+      {
+        "file": "P048_reverse3q.png",
+        "coverage": 0.1769,
+        "sha256": "b554474d5bfc1a38d3fc0837ab936851e6f7d7ef0e15d356559b2ebc288abfe6",
+        "stddev": [
+          17.663141152749283,
+          13.412334063861369,
+          14.521833225760993
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P049",
+    "views": [
+      {
+        "file": "P049_front3q.png",
+        "coverage": 0.0537,
+        "sha256": "17195ec734291695079bcf1e00bcfc8602d4cc9c78804f5765460ccbc173b209",
+        "stddev": [
+          9.24402160535354,
+          7.8579145632222085,
+          12.00021661005632
+        ]
+      },
+      {
+        "file": "P049_reverse3q.png",
+        "coverage": 0.0535,
+        "sha256": "b96281755f2297dfd46c1eaa9d57e1ec1ac0e341e8d0d36c70805acac16dc242",
+        "stddev": [
+          6.509679296967107,
+          8.125674989241077,
+          13.808633917700135
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P050",
+    "views": [
+      {
+        "file": "P050_front3q.png",
+        "coverage": 0.0304,
+        "sha256": "6ee339f55c9b3a0d227369538400b7d6b34950f632cc62c64df2fb5d9bb7c0db",
+        "stddev": [
+          5.870612722944307,
+          6.653240342522063,
+          10.951495583766711
+        ]
+      },
+      {
+        "file": "P050_reverse3q.png",
+        "coverage": 0.0307,
+        "sha256": "584731300da5b8be3cbc341614edce8b478ad533f822ae5f0b8690cfb17e34cd",
+        "stddev": [
+          4.613370657561785,
+          7.775773451751002,
+          12.472454139764094
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P051",
+    "views": [
+      {
+        "file": "P051_front3q.png",
+        "coverage": 0.1638,
+        "sha256": "c5f10e6fb77ceb5da0092bc3cc4e366227fbcad80d546315713541e10612d9e1",
+        "stddev": [
+          13.303181360718845,
+          21.038745298969353,
+          27.677234614709704
+        ]
+      },
+      {
+        "file": "P051_reverse3q.png",
+        "coverage": 0.1623,
+        "sha256": "f0530069bfeb13013b0162ca00b0b5bf64a7577e9aed419b55d2e285b6dd5996",
+        "stddev": [
+          12.987060508967375,
+          23.50114154987747,
+          30.42242719690247
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P052",
+    "views": [
+      {
+        "file": "P052_front3q.png",
+        "coverage": 0.1241,
+        "sha256": "53e159f39c1f10b1b4ea9a400c6e370bc219a0f45a0f735484504ea4df7891a1",
+        "stddev": [
+          13.543632477866758,
+          16.457369127172488,
+          23.60028857894675
+        ]
+      },
+      {
+        "file": "P052_reverse3q.png",
+        "coverage": 0.1209,
+        "sha256": "6ee70220cdeab06aa5619b5b6433e47d072a46881e5be02b1e0d7b7472bae543",
+        "stddev": [
+          12.88522876942147,
+          18.2257221175696,
+          25.78832728883443
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P053",
+    "views": [
+      {
+        "file": "P053_front3q.png",
+        "coverage": 0.1525,
+        "sha256": "8ec909e5cb1dc95d93d71d5bacc615d6d627d39596c2cf30c1daaa77b4ad69af",
+        "stddev": [
+          17.869796206447127,
+          18.32560556485008,
+          23.318218128183062
+        ]
+      },
+      {
+        "file": "P053_reverse3q.png",
+        "coverage": 0.1425,
+        "sha256": "b72b51ad254548086d3b691d4901ecb7b092c028206b649135411c0c835aa4ac",
+        "stddev": [
+          9.787013787136399,
+          20.162029535723054,
+          25.502202701861503
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P054",
+    "views": [
+      {
+        "file": "P054_front3q.png",
+        "coverage": 0.2885,
+        "sha256": "1fb2eca623f1ed7485809073d3f4cf70b0624334c71624caf974ebd5a5d224db",
+        "stddev": [
+          22.792940864736288,
+          19.610467061177534,
+          20.619830979189427
+        ]
+      },
+      {
+        "file": "P054_reverse3q.png",
+        "coverage": 0.2775,
+        "sha256": "0bd9331514b965023c50bbd9086f438119224d5da2e625fcb2aa3b11a74ed346",
+        "stddev": [
+          17.577765789012112,
+          18.327218351625138,
+          23.705202830378052
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P055",
+    "views": [
+      {
+        "file": "P055_front3q.png",
+        "coverage": 0.2213,
+        "sha256": "688ea15da9fa47e53d0251179592f0141f2a1d9b663e78e53817dc4f1bd18ec9",
+        "stddev": [
+          21.10033681317773,
+          16.586747412330347,
+          18.957214493431344
+        ]
+      },
+      {
+        "file": "P055_reverse3q.png",
+        "coverage": 0.2148,
+        "sha256": "4e0d08e829ac73969f3ebbfb869a1d6415472cfcc6081e7eabf026d796cbf521",
+        "stddev": [
+          11.707620235603924,
+          13.442238556629986,
+          22.12763803502501
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P056",
+    "views": [
+      {
+        "file": "P056_front3q.png",
+        "coverage": 0.1298,
+        "sha256": "10d9f181430c053c9bdcb3aa153b7a6dd41f1675ccd5111a09629359d12468f0",
+        "stddev": [
+          21.821182889354624,
+          23.23335279485488,
+          26.62662638243441
+        ]
+      },
+      {
+        "file": "P056_reverse3q.png",
+        "coverage": 0.1202,
+        "sha256": "2872a711c00fa1686217d8c33ee6f964ee1b623b306b62edfe0e1fab9a6ad945",
+        "stddev": [
+          22.066744639271395,
+          24.49924079982852,
+          28.258999644417823
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P057",
+    "views": [
+      {
+        "file": "P057_front3q.png",
+        "coverage": 0.1777,
+        "sha256": "385f19702b07d9b8b30c35a49097640f54e119d6d3d35f57358ab5d5b831105a",
+        "stddev": [
+          23.962066217688463,
+          20.900977087239333,
+          21.243966027739972
+        ]
+      },
+      {
+        "file": "P057_reverse3q.png",
+        "coverage": 0.1593,
+        "sha256": "e6986a0ddf5a69094ccb041718e557cfb7ab85e7918b48d3fc605c7c5e797891",
+        "stddev": [
+          13.76449544555085,
+          13.821440982860796,
+          16.96250398027556
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P058",
+    "views": [
+      {
+        "file": "P058_front3q.png",
+        "coverage": 0.2657,
+        "sha256": "206e9057d0c305eb00f12afa19885389690361979fb858b78ca19f8dfbad668e",
+        "stddev": [
+          18.98333833733608,
+          17.883035556052935,
+          26.994285165238562
+        ]
+      },
+      {
+        "file": "P058_reverse3q.png",
+        "coverage": 0.2675,
+        "sha256": "35366a07d5ad8f9c454aafbb4886ee64ae5c6f76104a4e8a88c3266a70740cf1",
+        "stddev": [
+          14.442359968171264,
+          20.01395320425555,
+          30.938631474642957
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P059",
+    "views": [
+      {
+        "file": "P059_front3q.png",
+        "coverage": 0.0254,
+        "sha256": "55d61823d19cbf2913c8f9293a9958909c265f49ff51ef245483a228f04f8987",
+        "stddev": [
+          7.544377918316397,
+          4.351130750934472,
+          6.9424678590288105
+        ]
+      },
+      {
+        "file": "P059_reverse3q.png",
+        "coverage": 0.0258,
+        "sha256": "4d12837178fc3b78d3dffc4242e0decb6d47d862e28dcb9baaace809c16221ae",
+        "stddev": [
+          4.287102197301283,
+          4.182294342715926,
+          8.696222552941697
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P060",
+    "views": [
+      {
+        "file": "P060_front3q.png",
+        "coverage": 0.2024,
+        "sha256": "b4184f704bca78a9d3a73a9ace93d8bd03ade1e4caef1c5199a5b3539306887a",
+        "stddev": [
+          15.518205189049029,
+          18.487337667170102,
+          28.314113147497192
+        ]
+      },
+      {
+        "file": "P060_reverse3q.png",
+        "coverage": 0.1679,
+        "sha256": "09ac89c9e26a6848343dd455f32180794f97f8e2a31955adb4e9cfbbd11499ad",
+        "stddev": [
+          12.577500222632795,
+          20.87629674112513,
+          30.85244054282416
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P061",
+    "views": [
+      {
+        "file": "P061_front3q.png",
+        "coverage": 0.1732,
+        "sha256": "db1fa5979c80aa2a95878a307210fb7f4045998c9eb37ddafeca17ee8c5d3a3c",
+        "stddev": [
+          17.565182943102062,
+          19.788396456585957,
+          27.021557686297317
+        ]
+      },
+      {
+        "file": "P061_reverse3q.png",
+        "coverage": 0.1457,
+        "sha256": "e33de8b09fc05ca6f936631e2c533fa213012650623d52a55ac5823e67acccb8",
+        "stddev": [
+          12.707623428529143,
+          19.77939222777306,
+          28.759476724158493
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P062",
+    "views": [
+      {
+        "file": "P062_front3q.png",
+        "coverage": 0.2907,
+        "sha256": "bf7feb05512afe1ce443b641d93fd02e9526ff0ca47862758d3729bb75965892",
+        "stddev": [
+          17.402089848222726,
+          20.61089268252455,
+          31.52210575054514
+        ]
+      },
+      {
+        "file": "P062_reverse3q.png",
+        "coverage": 0.2898,
+        "sha256": "e7f12fde384d66e8c876bc9a688c81440220d366df545ff65eec70c32d3ca342",
+        "stddev": [
+          17.144540910618876,
+          23.395383586521348,
+          34.543129841375794
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P063",
+    "views": [
+      {
+        "file": "P063_front3q.png",
+        "coverage": 0.1658,
+        "sha256": "cebeecce54cfa8bd46d152505fad0333602a070a2d9d3f5924e70622a2dbc102",
+        "stddev": [
+          15.481306289386863,
+          13.77527707410502,
+          20.06687780745562
+        ]
+      },
+      {
+        "file": "P063_reverse3q.png",
+        "coverage": 0.1603,
+        "sha256": "2f8693ca4896c2e4f72b52fe09f7a14ce4c5b80686ad31abf449715d775506b4",
+        "stddev": [
+          11.010976626227857,
+          14.163670996703873,
+          23.70859756097193
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P064",
+    "views": [
+      {
+        "file": "P064_front3q.png",
+        "coverage": 0.1217,
+        "sha256": "4630498f7401305d15eaa80f581c32f99bc36c74564ea5fea529116b88d8e503",
+        "stddev": [
+          11.296982079949075,
+          13.93022497491334,
+          21.01774230540938
+        ]
+      },
+      {
+        "file": "P064_reverse3q.png",
+        "coverage": 0.1131,
+        "sha256": "47db08c48a2a8104d26f6d6c62dcdf07bc9bff87e16ed75672fbfc98301fcf8e",
+        "stddev": [
+          10.10651526730309,
+          15.101965351239564,
+          22.847444529482456
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P065",
+    "views": [
+      {
+        "file": "P065_front3q.png",
+        "coverage": 0.1719,
+        "sha256": "9a9050f3a9fd1d6536a5ea6bc9b53e1cf2be4498bb925e15943d8236cc14c484",
+        "stddev": [
+          22.12512531448168,
+          24.120600439323564,
+          26.997673409188838
+        ]
+      },
+      {
+        "file": "P065_reverse3q.png",
+        "coverage": 0.1687,
+        "sha256": "bf55c0f63d301855673155a2a9b56ea721dc44bc2db302e5035393faaf6f58dd",
+        "stddev": [
+          24.76179467402598,
+          26.942745537498975,
+          29.978008050536634
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P066",
+    "views": [
+      {
+        "file": "P066_front3q.png",
+        "coverage": 0.0701,
+        "sha256": "548d5238b2d98ee3fc5027717533013888fa9cb8238a842a01391d61d9acff13",
+        "stddev": [
+          16.969199168124053,
+          14.320073669031409,
+          9.986783919366955
+        ]
+      },
+      {
+        "file": "P066_reverse3q.png",
+        "coverage": 0.0728,
+        "sha256": "947c4faf6bbaa645a289a75dd371b1d30befec3b8940237c75abe6c60499970e",
+        "stddev": [
+          9.76365263991318,
+          8.935397215705187,
+          9.689957140914794
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  },
+  {
+    "id": "P067",
+    "views": [
+      {
+        "file": "P067_front3q.png",
+        "coverage": 0.2849,
+        "sha256": "5b60f465841cfd9666d875b497d7eea8e7ab2947717405876ddb2146d583a082",
+        "stddev": [
+          23.05967102658672,
+          18.809101400660797,
+          27.012650122660702
+        ]
+      },
+      {
+        "file": "P067_reverse3q.png",
+        "coverage": 0.2683,
+        "sha256": "fe768787400e40ef006854f739c9cd95aa2c4fb79ea51f7e2fb3e86bc903f64d",
+        "stddev": [
+          16.04657646524905,
+          17.497941192392105,
+          29.49514299550279
+        ]
+      }
+    ],
+    "nonblank": true,
+    "different_views": true
+  }
+]
