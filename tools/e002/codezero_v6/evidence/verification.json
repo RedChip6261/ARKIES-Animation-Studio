@@ -1,0 +1,128 @@
+{
+  "movie": "E002_V6_Review.mp4",
+  "sha256": "11511118d558b8fddf103f17af10d11c04d63ea471cc3ca961d83b2741982b3e",
+  "bytes": 6635871,
+  "video": {
+    "width": 540,
+    "height": 960,
+    "r_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "duration": "20.000000",
+    "nb_frames": "480"
+  },
+  "uniform_pts": true,
+  "frames": 480,
+  "unique_decoded_proxy": 480,
+  "native_png_unique": 480,
+  "smallest_step": 0.002,
+  "cuts_by_difference": [
+    [
+      129,
+      68.519
+    ],
+    [
+      192,
+      67.687
+    ],
+    [
+      217,
+      65.331
+    ],
+    [
+      88,
+      63.92
+    ],
+    [
+      337,
+      62.14
+    ],
+    [
+      391,
+      61.836
+    ],
+    [
+      235,
+      60.737
+    ],
+    [
+      282,
+      60.497
+    ],
+    [
+      444,
+      55.358
+    ],
+    [
+      409,
+      52.701
+    ],
+    [
+      352,
+      49.057
+    ],
+    [
+      385,
+      48.139
+    ],
+    [
+      313,
+      15.292
+    ],
+    [
+      236,
+      8.679
+    ]
+  ],
+  "cuts": [
+    [
+      "opening",
+      1,
+      216
+    ],
+    [
+      "pour_pre",
+      1,
+      26
+    ],
+    [
+      "pour_contact",
+      27,
+      62
+    ],
+    [
+      "pour_post",
+      63,
+      96
+    ],
+    [
+      "thread",
+      25,
+      120
+    ],
+    [
+      "cup",
+      18,
+      89
+    ]
+  ],
+  "pcm_samples": 960000,
+  "decoded_aac_samples": 960512,
+  "clips": [
+    {
+      "cue": "D01",
+      "start_sample": 35200,
+      "end_sample_exclusive": 203402,
+      "exact_mix": true,
+      "aac_zero_lag_correlation": 0.9999284579939978
+    },
+    {
+      "cue": "D02",
+      "start_sample": 260800,
+      "end_sample_exclusive": 379288,
+      "exact_mix": true,
+      "aac_zero_lag_correlation": 0.9995847205233825
+    }
+  ],
+  "d03": "excluded",
+  "silent_tail_s": 11
+}

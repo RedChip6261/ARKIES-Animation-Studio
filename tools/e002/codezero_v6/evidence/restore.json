@@ -1,0 +1,85 @@
+{
+  "archive": "e2a6402bf5bbe81a9919274685605d79a1e8217f218e002360f5f752239409d6",
+  "proof": {
+    "build/E002_V6_Review.mp4": "11511118d558b8fddf103f17af10d11c04d63ea471cc3ca961d83b2741982b3e",
+    "build/dialogue.wav": "0a2087a4f5d0c8f4e1bc062345d9b2682212b1a69878eedfd3c4676f4de9443e",
+    "build/review.te.srt": "8a58cf0ef93faf690fd119d85527233d46f27ef56618f5e2e8863e821406c300"
+  },
+  "tasks": {
+    "executed": 9,
+    "hits": 0,
+    "hash_reads": 28,
+    "tasks": {
+      "opening": {
+        "status": "executed",
+        "seconds": 1.5942491690000224,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 216
+      },
+      "pour_pre": {
+        "status": "executed",
+        "seconds": 0.15777784400006567,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 26
+      },
+      "pour_contact": {
+        "status": "executed",
+        "seconds": 0.20689013600008366,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 36
+      },
+      "pour_post": {
+        "status": "executed",
+        "seconds": 0.20847425800002384,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 34
+      },
+      "thread": {
+        "status": "executed",
+        "seconds": 0.6633107209997888,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 96
+      },
+      "cup": {
+        "status": "executed",
+        "seconds": 0.4445173880001221,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 72
+      },
+      "mix": {
+        "status": "executed",
+        "seconds": 0.11110463099998924,
+        "peak_rss": 274432,
+        "rendered": 0,
+        "resumed": 0
+      },
+      "captions": {
+        "status": "executed",
+        "seconds": 0.10520214799998939,
+        "peak_rss": 90112,
+        "rendered": 0,
+        "resumed": 0
+      },
+      "delivery": {
+        "status": "executed",
+        "seconds": 9.146537640999895,
+        "peak_rss": 10260480,
+        "rendered": 0,
+        "resumed": 0
+      }
+    },
+    "seconds": 12.710518934999982,
+    "uncacheable": [],
+    "workers": 1,
+    "auto_cap": 1,
+    "free_ram": 9586749440,
+    "cpus": 9,
+    "learned": false
+  }
+}
