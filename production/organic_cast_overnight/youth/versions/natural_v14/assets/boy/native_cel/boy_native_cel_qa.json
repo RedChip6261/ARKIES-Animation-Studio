@@ -1,0 +1,29 @@
+{
+  "role": "boy",
+  "source_file": "boy_studio_review.blend",
+  "source_sha256": "1a889e269468cfead94b983fbfbb1c0ebea2599229df26ac74130ba5a5763731",
+  "raw_geometry_sha": "b1fca56646e1827fbed101cf2516088ede1d170fde55570d9e510c71c3d328f0",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "boy_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "5631507f6065b7904762b670f8e16e76474677a75b4eb0be1c6f365b45a1d802"
+    },
+    {
+      "view": "face_front",
+      "path": "boy_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "a3c758b6e51e693c15aabb4df4964a18ce6a8d03c28e28056548655253ce9fd8"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

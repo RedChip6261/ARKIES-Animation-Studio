@@ -1,0 +1,16 @@
+{
+  "role": "traveller",
+  "layer_pair": "actual outer tunic vs actual underlying leg fabric",
+  "before": 44,
+  "after": 0,
+  "max_coat_displacement_m": 0.005000007338821888,
+  "max_edge_displacement_m": 0.00428300304338336,
+  "iterations": [
+    {
+      "step": 1,
+      "radial_allowance_m": 0.005,
+      "remaining_pairs": 0
+    }
+  ],
+  "scope": "neutral actual layer fit only, final pose/readback/visible validation required"
+}

@@ -1,0 +1,73 @@
+{
+  "role": "messenger",
+  "scope": "neutral Blender actual loop-triangle intersections between separate principal garment layers, unclassified intentional seams vs unwanted penetration",
+  "pairs": [
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 flared continuous woven tunic",
+      "pairs": 73,
+      "a_face_center_bbox_min_m": [
+        0.05512959882616997,
+        -0.1564229279756546,
+        1.0056694746017456
+      ],
+      "a_face_center_bbox_max_m": [
+        0.0884508267045021,
+        0.10083582252264023,
+        1.0142359733581543
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 37,
+      "a_face_center_bbox_min_m": [
+        0.05512959882616997,
+        0.07756176590919495,
+        1.0056694746017456
+      ],
+      "a_face_center_bbox_max_m": [
+        0.0884508267045021,
+        0.10083582252264023,
+        1.0151177644729614
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 physically separated leg fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 19,
+      "a_face_center_bbox_min_m": [
+        -0.010670185089111328,
+        0.08491816371679306,
+        0.9847137928009033
+      ],
+      "a_face_center_bbox_max_m": [
+        0.03821048140525818,
+        0.0994241014122963,
+        1.001029372215271
+      ]
+    }
+  ],
+  "overlap_pair_total": 129
+}

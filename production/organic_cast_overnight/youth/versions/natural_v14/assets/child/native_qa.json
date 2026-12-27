@@ -1,0 +1,234 @@
+{
+  "role": "child",
+  "body_connected_components": 1,
+  "integrated_body_vertices": 20051,
+  "integrated_body_polygons": 20204,
+  "body_boundary_edges": 0,
+  "body_nonmanifold_edges": 0,
+  "body_quad_ratio": 0.9834686200752326,
+  "body_geometry": "Measured edge graph components; all neck vertices bridged by shared indices.",
+  "bone_count": 49,
+  "finger_bones": 30,
+  "nonzero_weight_vertices": 20051,
+  "max_normalization_error": 4.440892098500626e-16,
+  "neutral_rest_error_m": 1.7881393432617188e-07,
+  "neutral_restore_error_m": 0.0,
+  "pose_tests": [
+    {
+      "bone": "RFinger2_2",
+      "degrees": 23,
+      "affected": 359,
+      "direct_vertices": 191,
+      "max_mm": 13.690253257751465,
+      "direct_max_mm": 9.590555191040039,
+      "opposite_drift_mm": 0.0,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Wardrobe \u2022 hand-sewn flower decorations": 0
+      }
+    },
+    {
+      "bone": "LFinger3_2",
+      "degrees": 22,
+      "affected": 327,
+      "direct_vertices": 187,
+      "max_mm": 14.16191577911377,
+      "direct_max_mm": 10.769715309143066,
+      "opposite_drift_mm": 0.0,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Wardrobe \u2022 hand-sewn flower decorations": 0
+      }
+    },
+    {
+      "bone": "RForearm",
+      "degrees": 17,
+      "affected": 2356,
+      "direct_vertices": 359,
+      "max_mm": 85.15702056884766,
+      "direct_max_mm": 53.656185150146484,
+      "opposite_drift_mm": 0.001762681407853961,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Wardrobe \u2022 hand-sewn flower decorations": 0
+      }
+    },
+    {
+      "bone": "LUpperArm",
+      "degrees": 13,
+      "affected": 2717,
+      "direct_vertices": 540,
+      "max_mm": 96.42267608642578,
+      "direct_max_mm": 44.929344177246094,
+      "opposite_drift_mm": 0.01563604176044464,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 26,
+        "Wardrobe \u2022 belt woven edging": 40,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Wardrobe \u2022 hand-sewn flower decorations": 0
+      }
+    },
+    {
+      "bone": "RForearm",
+      "degrees": -12,
+      "affected": 2296,
+      "direct_vertices": 359,
+      "max_mm": 60.221641540527344,
+      "direct_max_mm": 37.944820404052734,
+      "opposite_drift_mm": 0.0012531006941571832,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Wardrobe \u2022 hand-sewn flower decorations": 0
+      }
+    }
+  ],
+  "contact": {
+    "Wardrobe \u2022 physically separated leg fabric": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0009098111040657386,
+      "corrected_vertices": 35,
+      "max_correction_m": 0.0065546524710953236
+    },
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0011380560099496506,
+      "corrected_vertices": 127,
+      "max_correction_m": 0.006675540003925562
+    },
+    "Wardrobe \u2022 flared continuous woven tunic": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.010590176898404025,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 hem woven border": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.01917808516009245,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 fitted cloth belt": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.022294329362921417,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 belt woven edging": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.01881714165210724,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.006693671748507768,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 hand-sewn flower decorations": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.04072025220375508,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    }
+  },
+  "principal_cloth_self": {
+    "Wardrobe \u2022 physically separated leg fabric": {
+      "source_triangle_self_pairs_before": 9,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    },
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": {
+      "source_triangle_self_pairs_before": 50,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 4
+        },
+        {
+          "step": 2,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    }
+  },
+  "remaining_body_contact_pairs": 0,
+  "remaining_body_cloth_triangle_pairs": 0,
+  "native_eval_SHA": "08023ecb6868fbf4c89cf6b7c19082580366151cbe0fd4057812e07f6ce2302a",
+  "limitations": [
+    "Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.",
+    "Face blink study is a preliminary shape key, not a full facial rig.",
+    "Still aesthetic pending user review."
+  ]
+}

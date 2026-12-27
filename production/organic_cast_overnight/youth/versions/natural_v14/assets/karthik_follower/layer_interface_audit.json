@@ -1,0 +1,73 @@
+{
+  "role": "karthik_follower",
+  "scope": "neutral Blender actual loop-triangle intersections between separate principal garment layers, unclassified intentional seams vs unwanted penetration",
+  "pairs": [
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 flared continuous woven tunic",
+      "pairs": 81,
+      "a_face_center_bbox_min_m": [
+        -0.09591678529977798,
+        -0.1559988260269165,
+        0.9991378784179688
+      ],
+      "a_face_center_bbox_max_m": [
+        -0.04737210273742676,
+        0.10301896929740906,
+        1.0088170766830444
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 38,
+      "a_face_center_bbox_min_m": [
+        -0.09474559873342514,
+        0.07585998624563217,
+        1.0006600618362427
+      ],
+      "a_face_center_bbox_max_m": [
+        -0.04737210273742676,
+        0.10279303789138794,
+        1.0093961954116821
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 physically separated leg fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 16,
+      "a_face_center_bbox_min_m": [
+        -0.011853995732963085,
+        0.08180689066648483,
+        0.9795138835906982
+      ],
+      "a_face_center_bbox_max_m": [
+        0.032929982990026474,
+        0.09181040525436401,
+        0.9950079917907715
+      ]
+    }
+  ],
+  "overlap_pair_total": 135
+}

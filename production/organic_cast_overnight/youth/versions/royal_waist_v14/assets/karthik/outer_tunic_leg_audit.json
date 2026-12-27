@@ -1,0 +1,32 @@
+{
+  "role": "karthik",
+  "source_file": "karthik_studio_review.blend",
+  "results": [
+    {
+      "pose": "neutral",
+      "actual_tunic_leg_triangle_pairs": 0,
+      "min_center_m": null,
+      "max_center_m": null
+    },
+    {
+      "pose": "Contact-safe RForearm 17 deg",
+      "actual_tunic_leg_triangle_pairs": 0,
+      "min_center_m": null,
+      "max_center_m": null
+    },
+    {
+      "pose": "Contact-safe LUpperArm 13 deg",
+      "actual_tunic_leg_triangle_pairs": 0,
+      "min_center_m": null,
+      "max_center_m": null
+    },
+    {
+      "pose": "Contact-safe RForearm -12 deg",
+      "actual_tunic_leg_triangle_pairs": 0,
+      "min_center_m": null,
+      "max_center_m": null
+    }
+  ],
+  "pass": true,
+  "scope": "actual outer coat vs lower fabric, scoped states; not full cloth simulation."
+}

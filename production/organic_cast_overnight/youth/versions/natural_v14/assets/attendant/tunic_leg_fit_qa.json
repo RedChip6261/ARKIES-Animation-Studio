@@ -1,0 +1,16 @@
+{
+  "role": "attendant",
+  "layer_pair": "actual outer tunic vs actual underlying leg fabric",
+  "before": 17,
+  "after": 0,
+  "max_coat_displacement_m": 0.002000003820285201,
+  "max_edge_displacement_m": 0.0018241922371089458,
+  "iterations": [
+    {
+      "step": 1,
+      "radial_allowance_m": 0.002,
+      "remaining_pairs": 0
+    }
+  ],
+  "scope": "neutral actual layer fit only, final pose/readback/visible validation required"
+}

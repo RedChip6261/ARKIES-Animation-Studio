@@ -1,0 +1,48 @@
+{
+  "role": "karthik_follower",
+  "source_file": "karthik_follower_studio_review.blend",
+  "results": [
+    {
+      "pose": "neutral",
+      "actual_belt_principal_triangle_pairs": 0,
+      "by_part": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      },
+      "contact_bounds": {}
+    },
+    {
+      "pose": "Contact-safe RForearm 17 deg",
+      "actual_belt_principal_triangle_pairs": 0,
+      "by_part": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      },
+      "contact_bounds": {}
+    },
+    {
+      "pose": "Contact-safe LUpperArm 13 deg",
+      "actual_belt_principal_triangle_pairs": 0,
+      "by_part": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      },
+      "contact_bounds": {}
+    },
+    {
+      "pose": "Contact-safe RForearm -12 deg",
+      "actual_belt_principal_triangle_pairs": 0,
+      "by_part": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      },
+      "contact_bounds": {}
+    }
+  ],
+  "pass": true,
+  "scope": "actual outer belt versus three principal underlying clothing surfaces. Tied knots, decorative seams and all arbitrary motion not asserted."
+}

@@ -1,0 +1,46 @@
+{
+  "role": "traveller",
+  "affected_components": [
+    "Anatomy \u2022 integrated CC0 body and original head",
+    "Face \u2022 eye, lids, brow -1",
+    "Face \u2022 eye, lids, brow 1",
+    "Face \u2022 sculpt details mouth and nose"
+  ],
+  "neutral_restore_error_m": 0.0,
+  "body_self_pairs_neutral": 0,
+  "tests": [
+    {
+      "expression": "Warm smile",
+      "moved_vertices": 25789,
+      "max_mm": 6.4273152351379395,
+      "body_self_pairs": 0,
+      "packet": "expression_warm_smile.npz",
+      "pass": true
+    },
+    {
+      "expression": "Concern",
+      "moved_vertices": 21127,
+      "max_mm": 3.9969823360443115,
+      "body_self_pairs": 0,
+      "packet": "expression_concern.npz",
+      "pass": true
+    },
+    {
+      "expression": "Focus",
+      "moved_vertices": 16842,
+      "max_mm": 3.626230478286743,
+      "body_self_pairs": 0,
+      "packet": "expression_focus.npz",
+      "pass": true
+    },
+    {
+      "expression": "Blink study",
+      "moved_vertices": 9984,
+      "max_mm": 10.580897331237793,
+      "body_self_pairs": 0,
+      "packet": "expression_blink_study.npz",
+      "pass": true
+    }
+  ],
+  "scope": "Closed-mouth expression key studies only; no phoneme/viseme, tear dynamics or full facial muscle deformation validated"
+}

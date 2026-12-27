@@ -1,0 +1,15 @@
+{
+  "role": "child",
+  "checks": {
+    "neutral": true,
+    "arm": true,
+    "finger": true,
+    "neutral_exact": true,
+    "readback": true,
+    "topology": true,
+    "three_cpu": true,
+    "belt_layer": true
+  },
+  "all_measured_pass": true,
+  "visual_approval": false
+}

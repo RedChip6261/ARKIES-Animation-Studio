@@ -1,0 +1,29 @@
+{
+  "role": "messenger",
+  "source_file": "messenger_studio_review.blend",
+  "source_sha256": "e8ae87cccfa5a2fb12813cebcb910b0f8516a56e118e079602159aa7b4770375",
+  "raw_geometry_sha": "55554d888a18a4ef22c4a894920cc0fad3685c6ee66a15ffc67c90a746ba902c",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "messenger_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "2af1612cef33fd862fae25737153c7b12b21038b62436abf48fc01bbda75197f"
+    },
+    {
+      "view": "face_front",
+      "path": "messenger_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "7c10e88c34d093f65aaa7c2f9dbf5903b78b8d475f6be6b24e3ae30c46190221"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

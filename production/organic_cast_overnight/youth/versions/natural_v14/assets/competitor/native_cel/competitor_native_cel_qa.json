@@ -1,0 +1,29 @@
+{
+  "role": "competitor",
+  "source_file": "competitor_studio_review.blend",
+  "source_sha256": "4622b831df9483dcb3d0a7ca6a00f823f365b5320ebc34586add07c610fffa4d",
+  "raw_geometry_sha": "b59fd36ae1a7d0fb858212ff960cb27db304ccd09bfd66075021637174ec37b8",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "competitor_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "94f122d82815748465d09a2058e18c83383e081022940769f59aca90c8eb3e6b"
+    },
+    {
+      "view": "face_front",
+      "path": "competitor_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "2ec8c08218db85de0403281e54fb6297743fa807285ffd02e7b7a9f7bbf40782"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

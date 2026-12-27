@@ -1,0 +1,29 @@
+{
+  "role": "karthik",
+  "source_file": "karthik_studio_review.blend",
+  "source_sha256": "86a913d9ea534a251b208350749b6de89e6400816bf79cd283b6e0c66b310331",
+  "raw_geometry_sha": "1e2d3a968c838bde1b091473ec55812aef7b74f38242c5484835c5f57a3f2f24",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "karthik_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "0fd14da0f029f829a79917aa93b215f7532f61a91564cb0e1e0e4c569e982674"
+    },
+    {
+      "view": "face_front",
+      "path": "karthik_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "79473d5eeba8efc3bba5a42fb754073587d3f485127217fdda178927aabd9d9f"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

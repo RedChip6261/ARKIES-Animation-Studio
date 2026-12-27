@@ -1,0 +1,29 @@
+{
+  "role": "student",
+  "source_file": "student_studio_review.blend",
+  "source_sha256": "39c66d5cb9e0dc78b6c80a5d7c971dccf15905e38b3ae4f9fa92cee5dd847829",
+  "raw_geometry_sha": "59d1df6c3c4810c9a7038d4ca2b6761bb316a64b2462f2dec58c4692bc263c3a",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "student_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "4de8a2f84e2d49be9ac0c21604ebc10f5af0a347df5766010ea5570396df4d90"
+    },
+    {
+      "view": "face_front",
+      "path": "student_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "4b42f8505beeb2c11d17a0aa5027d7f73572a24e098dfca0512de5d5a0e48afe"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

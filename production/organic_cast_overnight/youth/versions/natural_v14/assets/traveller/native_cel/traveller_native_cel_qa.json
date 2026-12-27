@@ -1,0 +1,29 @@
+{
+  "role": "traveller",
+  "source_file": "traveller_studio_review.blend",
+  "source_sha256": "419f316c509b08843040258e6189ba45fdf1419d36e61014ed2fac56edc04cc5",
+  "raw_geometry_sha": "f4083e9e00766d617696f0ad84d7b095ebd8f6e1abc679edf587a93cb77266e7",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "traveller_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "18207e207c9107b6da578199c7b81dde497a712ab29726920d5a0f1ce5d069ff"
+    },
+    {
+      "view": "face_front",
+      "path": "traveller_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "9670a0d14b2ac6ee2334314c9bbcc224cb4832855ca4e4cc6b5ee2bdc263b368"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

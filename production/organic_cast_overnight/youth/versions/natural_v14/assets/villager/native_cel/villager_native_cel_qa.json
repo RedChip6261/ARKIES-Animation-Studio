@@ -1,0 +1,29 @@
+{
+  "role": "villager",
+  "source_file": "villager_studio_review.blend",
+  "source_sha256": "df993122da6f0664d6556bf90e7819e3596fdc7b42c2356de350158ce158dea5",
+  "raw_geometry_sha": "37a21cab73fca55b9bfc6bde2aba9aab19a8e65b361a2729aea735358a7c608f",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "villager_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "cb15facbadc7eeb6ad7eebdfabdf49dd0c063a244da42473fbdec30ccc1f82a5"
+    },
+    {
+      "view": "face_front",
+      "path": "villager_face_front.png",
+      "resolution": [
+        520,
+        610
+      ],
+      "sha256": "510d3e7ae9f4cb4de5ad585c62c65476b71161f35fa176fb370394988d87f741"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

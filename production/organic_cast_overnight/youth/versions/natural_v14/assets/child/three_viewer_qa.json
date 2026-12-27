@@ -1,0 +1,31 @@
+{
+  "native_vertices": 66310,
+  "triangles": 128148,
+  "render_source": "evaluated native Blender neutral and actual right index test pose",
+  "quantization_max_error_m": 0.00001666655937830608,
+  "size_bytes": 767555,
+  "sha256": "d818f1c29e941fd14eb4e6297c11f041f2750b8d7cb9ed816ef77e193b56ebf5",
+  "browser_runtime": "UNVERIFIED WebGL browser: local Chromium binary absent, official download 403; actual Three.js CPU module data and pose round-trip tested, not browser rendering",
+  "three_cpu_runtime": {
+    "pass": true,
+    "revision": "180",
+    "actual_embedded_geometry_vertices": 66310,
+    "triangles": 128148,
+    "normals": 66310,
+    "native_pose_moved_vertices": 398,
+    "max_pose_motion_m": 0.013691408815797527,
+    "neutral_restore_error_m": 0,
+    "front_ray_hits": 11,
+    "bound_min": [
+      -0.2715666592121124,
+      -0.15770000219345093,
+      -0.000011498333151394036
+    ],
+    "bound_max": [
+      0.2715666592121124,
+      0.09726666659116745,
+      1.178455114364624
+    ],
+    "exact_embedded_module_sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+  }
+}

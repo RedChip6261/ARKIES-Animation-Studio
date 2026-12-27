@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>Ammamma · ARKIES</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#171c1d;color:#fff2d3}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}header{display:flex;align-items:center;justify-content:space-between;min-height:72px;padding:12px clamp(16px,4vw,50px);background:#152725}
+h1{font:normal clamp(23px,3.5vw,30px)/1.16 Georgia,serif;margin:2px 0 1px}small{color:#ddbf80;letter-spacing:.22em;font-size:10px}button{border:1px solid #6a7975;background:#19302d;border-radius:30px;padding:11px 17px;color:#fef3db;font:500 14px/1 system-ui;cursor:pointer;touch-action:manipulation}
+button[aria-pressed=true]{background:#ffdb94;color:#162c28;border-color:#ffdb94}button:focus-visible{outline:3px solid #fff}button:hover{border-color:#ffedae}
+main{position:relative;flex:1;overflow:hidden;min-height:190px;background:#b57965}
+canvas{position:absolute;inset:0;display:block;touch-action:none;cursor:grab;width:100%;height:100%}canvas:active{cursor:grabbing}
+aside{font-size:14px;position:absolute;inset:40% 0 auto;text-align:center;color:#172525;padding:8px}
+footer{background:#152725;display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(22px,5vw,74px);padding:14px 14px max(12px,env(safe-area-inset-bottom))}
+nav{display:flex;gap:6px}p{width:100%;text-align:center;font-size:12px;color:#c3d7ce;margin:0}
+@media(max-width:710px){footer{gap:9px;padding:11px 4px max(12px,env(safe-area-inset-bottom))}nav{width:96%;justify-content:center}button{font-size:13px;padding:11px 14px}nav button{flex:1;max-width:155px;padding:11px 5px}header{min-height:61px;padding-top:9px;padding-bottom:9px}}
+@media(max-height:535px){header{min-height:40px;padding:4px 14px}h1{display:inline;margin-left:12px;font-size:20px}button{padding:9px 14px}footer{padding:7px;gap:8px}p{display:none}}
+</style></head>
+<body><header><div><small>ARKIES &nbsp; / &nbsp; 02</small><h1>Ammamma Lakshmi</h1></div><button id="spin" aria-pressed="false">↻ Turn</button></header>
+<main id="stage"><canvas aria-label="Interactive three-dimensional model of Ammamma Lakshmi"></canvas><aside id="status">Opening the character…</aside></main>
+<footer><nav id="shot" aria-label="Camera"><button>Face</button><button>Waist up</button><button>Full body</button></nav>
+<nav id="pose" aria-label="Pose"><button>Concern</button><button>Listening</button><button>Warm smile</button></nav><p>Drag to rotate · Pinch or scroll to zoom · Double tap to reset</p></footer>
+<!-- @@license@@ -->
+<script type="module">
+const canvas=document.querySelector('canvas'),stage=document.querySelector('main'),msg=document.querySelector('aside'),spin=document.querySelector('#spin');
+const decode=async data=> {const bytes=Uint8Array.from(atob(data), c=>c.charCodeAt(0));return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()};
+const js=txt=>URL.createObjectURL(new Blob([txt],{type:'text/javascript'}));
+async function boot(){
+ const [core,mod,body]=await Promise.all([decode('@@core@@'),decode('@@module@@'),decode('@@mesh@@')]);
+ const coreURL=js(core),url=js(new TextDecoder().decode(mod).replaceAll('./three.core.min.js',coreURL));
+ const T=await import(url);
+ const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(1.85,window.devicePixelRatio||1));
+ const world=new T.Scene(),camera=new T.PerspectiveCamera(29,1,.01,15);
+ camera.up.set(0,0,1);
+ const n=@@n@@,nt=@@nt@@,f=new Int32Array(body,0,nt*3);
+ for(let i=1;i<f.length;i++)f[i]+=f[i-1];
+ const rgba=new Uint8Array(body,nt*12,n*4),g=new T.BufferGeometry(),p=new Float32Array(n*3);
+ const start=12*nt+4*n,keys=[0,1,2].map(i=>new Int16Array(body,start+i*6*n,3*n));
+ g.setIndex(new T.BufferAttribute(new Uint32Array(f.buffer,0,f.length),1));
+ g.setAttribute('position',new T.BufferAttribute(p,3));g.setAttribute('ink',new T.BufferAttribute(rgba,4));
+ const mat=new T.ShaderMaterial({side:T.DoubleSide,vertexShader:`
+ attribute vec4 ink; varying vec4 dye;varying vec3 N,P;
+ void main(){dye=vec4(ink.rgb/255.,ink.a);N=normal;P=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`varying vec4 dye;varying vec3 N,P;void main(){
+ vec3 v=normalize(cameraPosition-P),n=normalize(N);if(dot(v,n)<0.)n=-n;
+ vec3 key=normalize(vec3(-.49,-.83,.59)),rim=normalize(vec3(.96,.51,.43));float nv=clamp(dot(v,n),0.,1.),nl=dot(n,key),nr=max(0.,dot(n,rim));
+ float k=floor(dye.w+.5);float q=.10+.215*smoothstep(-.62,.28,nl)+.385*smoothstep(.025,.177,nl)+.28*smoothstep(.27,1.,nl);
+ vec3 st=(k==1.)?vec3(.77,.554,.575):vec3(.546,.505,.649);
+ vec3 c=dye.rgb*mix(st,vec3(1.055,1.02,.971),q)+vec3(.051,.027,.06)*(1.-q);
+ float sh=pow(max(0.,dot(n,normalize(v+key))),k==2.?27.:51.);
+ c+=vec3(1.,.844,.555)*(k==2.?.62:k==4.?.145:.03)*(.32*sh+.68*smoothstep(.33,.64,sh));
+ c+=vec3(.74,.45,.18)*(.18+.82*smoothstep(.48,.7,nr))*smoothstep(.12,.75,nr)*pow(1.-nv,1.4);
+ c=mix(c,vec3(.105,.049,.107),.78*(1.-smoothstep(.01,.135,nv)));if(k==3.)c=dye.rgb;
+ gl_FragColor=vec4(c,1.);}`});
+ const actor=new T.Mesh(g,mat);actor.frustumCulled=false;world.add(actor);
+ const bg=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({depthWrite:false,depthTest:false,uniforms:{ratio:{value:1}},vertexShader:`varying vec2 st;void main(){st=uv;gl_Position=vec4(position.xy,.99,1.);}`,fragmentShader:`
+ varying vec2 st;uniform float ratio;
+ void main(){vec2 p=vec2((st.x-.5)*ratio,st.y);float h=p.y;
+ float r=length(p-vec2(min(.31,.323*ratio),.732));
+ vec3 c=mix(vec3(1,.79,.55),vec3(.409,.314,.508),smoothstep(.32,1.1,h));c+=.38*exp(-4.*r)*vec3(1.,.75,.5);
+ c=mix(c,vec3(1.,1.,.84),1.-smoothstep(.089,.092,r));
+ for(int j=0;j<4;j++){float a=float(j);float x=p.x+a*3.1;
+ float ridge=.561-.106*a+.041*sin(x*8.)+.024*sin(x*21.)+.014*sin(x*56.)+.006*sin(x*112.);
+ vec3 l=mix(vec3(.877,.584,.488),vec3(.282,.252,.323),a*.333);
+ c=mix(c,l,1.-smoothstep(ridge-.014,ridge+.014,h));}
+ gl_FragColor=vec4(c,1.);}`}));
+ bg.frustumCulled=false;bg.renderOrder=-10;world.add(bg);
+ let angle=.181,pitch=.01,zoom=1,shot=1,pose=2,playing=false,request=0,last=0;
+ const buttons=(id,k)=>document.querySelectorAll('#'+id+' button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
+ function render(){let h=[.411,.923,1.859][shot],z=[1.416,1.211,.79][shot],y=[-.047,-.037,0][shot];
+ let d=Math.max(h,[.257,.636,.77][shot]/camera.aspect)*1.94*zoom;
+ camera.position.set(d*Math.sin(angle)*Math.cos(pitch),y-d*Math.cos(angle)*Math.cos(pitch),z+d*Math.sin(pitch));camera.lookAt(0,y,z);renderer.render(world,camera);}
+ function choose(i){pose=i;const q=keys[0],b=keys[i];for(let a=0;a<p.length;a++)p[a]=(((q[a]+(i?b[a]:0))<<16)>>16)/38000+(a%3===2?.788:0);g.attributes.position.needsUpdate=true;g.computeVertexNormals();g.computeBoundingSphere();buttons('pose',i);render();render()}
+ function setShot(i){shot=i;zoom=1;pitch=.012;buttons('shot',i);render()}
+ function resize(){const w=stage.clientWidth,h=stage.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();bg.material.uniforms.ratio.value=w/h;renderer.setSize(w,h,false);render()}
+ function animate(t){if(!playing)return;if(last)angle+=Math.min(.05,(t-last)/1e3)*.53;last=t;render();request=requestAnimationFrame(animate)}
+ function turn(state){playing=state;spin.setAttribute('aria-pressed',playing);spin.textContent=playing?'Ⅱ Pause':'↻ Turn';cancelAnimationFrame(request);if(playing){last=0;request=requestAnimationFrame(animate)}}
+ spin.onclick=()=>turn(!playing);document.querySelectorAll('#shot button').forEach((b,i)=>b.onclick=()=>setShot(i));document.querySelectorAll('#pose button').forEach((b,i)=>b.onclick=()=>choose(i));
+ const touch=new Map();let tap=0;
+ function constrain(){zoom=Math.min(2.1,Math.max(.54,zoom));pitch=Math.max(-.54,Math.min(.6,pitch));render()}
+ canvas.onpointerdown=e=>{turn(false);canvas.setPointerCapture(e.pointerId);touch.set(e.pointerId,[e.clientX,e.clientY]);if(e.isPrimary){if(Date.now()-tap<270){pitch=.012;angle=.18;zoom=1;render()}tap=Date.now()}};
+ const span=()=>{let a=[...touch.values()];return Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])};
+ canvas.onpointermove=e=>{let old=touch.get(e.pointerId);if(!old)return;let gap=touch.size===2?span():0;touch.set(e.pointerId,[e.clientX,e.clientY]);if(touch.size===2)zoom*=Math.max(1,gap)/Math.max(1,span());else{angle-=(e.clientX-old[0])*.009;pitch+=(e.clientY-old[1])*.006}constrain()};
+ canvas.onpointerup=canvas.onpointercancel=e=>touch.delete(e.pointerId);
+ canvas.onwheel=e=>{e.preventDefault();zoom*=Math.exp(e.deltaY*.0009);constrain()};
+ choose(pose);setShot(shot);resize();new ResizeObserver(resize).observe(stage);msg.hidden=true;
+}
+boot().catch(e=>{msg.textContent="Open the saved page in Chrome with WebGL 2 enabled.";console.error(e)});
+</script></body></html>
