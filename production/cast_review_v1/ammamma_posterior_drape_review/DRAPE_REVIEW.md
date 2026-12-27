@@ -1,0 +1,12 @@
+# Ammamma posterior drape isolation — review only, RED
+Exact approved Astra Blender source SHA-256 73aec46e89420c90d7060e8f76bd67d47686d803126b0dd39520c590614239c3. Original unchanged. Candidate V5 saved SHA-256 a6559effed32734b0100539088f6a522823c99ee83355a28885192dcfbe84115. This branch is a rejected corrective experiment, not an approved production asset.
+
+Native mesh displacement only on Pallu, Mango weave, Wrapped pleats and Hem weave. Existing bone rig, face, hair, hands, other clothing materials, animation curves, topology and pigment remain intact. At exact frame 136 and gesture frame 307, all evaluated non-cloth vertex arrays are byte-exact. Gold border/embroidery field follows cloth. Actual four-view source and candidate C++ raster output uses identical camera parameters, lighting, geometry evaluator and original scene.
+
+V1 uniform deformation rejected due exposed skin/clipping. V2 BVH ray clearance refined visually but several cross-layer overlaps regressed. V3 narrowed affected rear only; all 12 cross-contact pair counts exact baseline in 11 poses, but introduced self-overlap in both cloth surfaces. V4 monotone posterior projection prevented new pallu self-intersection; skirt self count increased 12, sharp pallu cutoff silhouette. V5 smooth cut reduced the excessive hip silhouette (max displacement 48.1 mm) and posterior pallu (62.6 mm) while preserving old cloth identity. The 12 cross-contact counts exactly match original across 11 native sampled poses; 5 rear-specific pairs remain zero. Pallu self 335→335 exact set; skirt self 682→684 (4 new triangle pairs, two removed), repeated at two evaluated poses. Existing front contacts remain. The profile still has visible rear pallu stand-off; no full motion or seated proof. Therefore V5 is RED and is not promoted to studio production.
+
+Ammamma_Drape_V5_Review.jpg: real proof; top original, bottom native V5. qa_v5.json, self_qa_v5.json: exact scoped checks. Ammamma_drape_patch.npz stores actual four replacement coordinate arrays for byte-verified original. To reproduce only V5, run:
+
+    blender -b Ammamma.blend --python-exit-code 1 -P apply_patch.py -- Ammamma_drape_patch.npz Ammamma_drape_review.blend
+
+Candidate is NOT integrated in any episode render. Continue with a physically feasible redesigned back drape and actual cloth collision; do not rerun full E002 until approved design and contact proof. Prior original source remains unchanged.
