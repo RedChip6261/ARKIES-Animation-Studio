@@ -1,0 +1,15 @@
+# Ammamma V4 native garment and elbow contact recovery — scoped proof
+Use exact V2 quad native model SHA 3e82c3257772ad295adbf3801cf58b55afa4755cb4e74e1ae587bb747f329fbf, Library Ammamma_Quad_Drape_V2.blend. V2 proved OVM strict quad PASS both panels and only 6 sampled pallu–blouse contacts remained. V4 native source SHA ee077234deb8b6e3a61bf549733f60773523ffe472dad72daf5df40f66ed02d9, Library Ammamma_Quad_Drape_V4.blend.
+
+Two local pose-gated garment shape keys (shoulder 22mm+9mm rear clearance at early pose, chest 6mm toward exterior during gesture) drive identical garment and ornament regions; neutral form and original topology stay unchanged. First pass achieved 11/11 all 12 cross categories and both self intersections clear, but complete audit found 10 forearm contacts f292–301. Wrist-fixed two-bone swivel of right elbow corrected only 22 frames: wrist drift max 1.475e-7 m, upper/forearm length changes max 2.316e-7 m and 1.013e-7 m. Acted pose preserved. Complete 348-frame standalone native cross-contact audit: pallu-vs-skirt, pallu-vs-body, pallu-vs-blouse, skirt-vs-body, skirt-vs-blouse all zero at every frame. Body/head/hair/pigment unchanged except targeted arm pose rotation. No full episode test or seated/clipped cloth physical simulation claim.
+
+A 64-frame actual native low-resolution motion study (640x400, two camera angles, 24fps, 2.667s, silent) is included, decoded and sampled visually. It demonstrates wrist-fixed gesture and cloth clearance; palm does not necessarily touch the chest at every angle. Do not describe it as a completed Episode2 animation.
+
+Separate exact latest Episode 2 source audit: five actual composed pour frames 437/455/478/490/509 and five thread frames 565/584/602/620/640. Native source archive restored to original 55-shot renderer; exact C++ frame samples reconstructed. Every measured original Ammamma hand–pitcher/cup/Krishna triangle overlap and hand self test zero. Left cup minimum about 0.64mm, right pitcher body 0.50mm, thread contact ~0.3–0.5mm. Earlier reported bad hand appearance is not proven penetration in these 10 samples; mesh faceting and contact animation aesthetics still require attention. Do not overstate all-frame E002 coverage. Native donor pour 8 sampled frames likewise zero hand-object pair overlap.
+
+## Reproduce
+Unpack the V2 quad kit at an isolated root, then add this kit's contact_recovery folder. Original approved Ammamma_Studio folder must be present. Export ARKIES_AMMAMMA_STUDIO absolute path. Run Blender 4.3.2 from isolated root:
+    blender -b quad_trial/Ammamma_Quad_Drape_V2.blend --python-exit-code 1 -P contact_recovery/correct.py
+    blender -b contact_recovery/Ammamma_Quad_Drape_V3.blend --python-exit-code 1 -P contact_recovery/swivel_fix.py
+    blender -b contact_recovery/Ammamma_Quad_Drape_V4.blend --python-exit-code 1 -P contact_recovery/full_cross.py
+V2 file checksum enforced. Original source is not overwritten. Motion sample/render uses original C++ raster and V2 render packet; script follows exact native evaluation.

@@ -1,0 +1,418 @@
+{
+  "pairs": [
+    [
+      "pallu",
+      "skirt"
+    ],
+    [
+      "pallu",
+      "body"
+    ],
+    [
+      "pallu",
+      "blouse"
+    ],
+    [
+      "skirt",
+      "body"
+    ],
+    [
+      "skirt",
+      "blouse"
+    ],
+    [
+      "rearP",
+      "rearS"
+    ],
+    [
+      "rearP",
+      "body"
+    ],
+    [
+      "rearP",
+      "blouse"
+    ],
+    [
+      "rearS",
+      "body"
+    ],
+    [
+      "rearS",
+      "blouse"
+    ],
+    [
+      "frontP",
+      "body"
+    ],
+    [
+      "frontP",
+      "blouse"
+    ]
+  ],
+  "results": [
+    {
+      "frame": 2,
+      "baseline": [
+        0,
+        0,
+        288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        178
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 51,
+      "baseline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 85,
+      "baseline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 136,
+      "baseline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 166,
+      "baseline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 228,
+      "baseline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 275,
+      "baseline": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 282,
+      "baseline": [
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 307,
+      "baseline": [
+        0,
+        0,
+        138,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        138
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 309,
+      "baseline": [
+        0,
+        0,
+        134,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        134
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    },
+    {
+      "frame": 348,
+      "baseline": [
+        0,
+        0,
+        112,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        112
+      ],
+      "candidate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pallu_self": 0,
+      "skirt_self": 0
+    }
+  ],
+  "method": "native sampled evaluated triangles; local pose-gated corrective keys, no source skin/rig edits; appliques have corresponding key displacement"
+}
