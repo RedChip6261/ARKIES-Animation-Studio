@@ -1,0 +1,407 @@
+{
+  "baseline_commit": "710c5f3983339e165929224629a0bc715e928fcb",
+  "scope": "Three targeted visual/rig review candidates, not production approvals; original 13 role bundle remains untouched.",
+  "roles": [
+    {
+      "role": "dronavarma",
+      "changes": "Connected diagonal-folded inner dhoti, asymmetrical physically open robe, waist tuck and native cloth surface tie. Prior face/scalp identity unchanged. Guarded adjacent shoulder compensation required when wearing the larger robe.",
+      "native_file_sha256": "41016f2391c81d4b2b1fe3510ce1d3cff28534b1c0d79358733860caa1c5c7c0",
+      "geometry_sha256": "c51855a616ed875a00a661c6c17689d1a0bf545f5b433fc72eb01b46bf95343d",
+      "same_camera_sheet_sha256": "0d704ded59a8b1af17d800d875ebc5f38a6362217e0c6500131938e39342e78c",
+      "static_principal_pass": true,
+      "static_detail_pass": true,
+      "rest_skin_contact_pairs": 0,
+      "body_rig_unchanged": true,
+      "raw_motion_endpoints_pass": 2,
+      "raw_motion_endpoints_tested": 5,
+      "guarded_motion_pass": 5,
+      "guarded_eased_samples": 85,
+      "raw_layer_rows": [],
+      "raw_layer_pairs": 0,
+      "all_30_fingers_nonzero": true,
+      "native_blender_workbench": true,
+      "threejs_scene_verified": true,
+      "threejs_webgl_render_verified": false,
+      "artistic_approval": false
+    },
+    {
+      "role": "devadatta",
+      "changes": "Native short beard rooted in facial topology plus 78 localized groom clusters and curved upper lip; broad diagonal leg folds and native asymmetrical front waist-tucked dark cloth. Prior approved-style gap remains.",
+      "native_file_sha256": "3bea9678c12dd9c41136b961ea9f58ddbf595372d7af66d94855f5c52ae40c26",
+      "geometry_sha256": "b7f8b2da5a1e4a712b9de4dbf9d89281da15e8d5d55806176b5024f66cdc6f53",
+      "same_camera_sheet_sha256": "bcc849a13fb6722dd82ed1ba9cca877b59664d5186c4ad82df020b2f687502ed",
+      "static_principal_pass": true,
+      "static_detail_pass": true,
+      "rest_skin_contact_pairs": 0,
+      "body_rig_unchanged": true,
+      "raw_motion_endpoints_pass": 5,
+      "raw_motion_endpoints_tested": 5,
+      "guarded_motion_pass": null,
+      "guarded_eased_samples": null,
+      "raw_layer_rows": [],
+      "raw_layer_pairs": 0,
+      "all_30_fingers_nonzero": true,
+      "native_blender_workbench": true,
+      "threejs_scene_verified": true,
+      "threejs_webgl_render_verified": false,
+      "artistic_approval": false
+    },
+    {
+      "role": "king",
+      "changes": "Fitted gold leaf relief diadem and ruby, native flaring silk wrap with asymmetric folded waist-tucked front panel. Prior original King beard retained after new groom candidates failed.",
+      "native_file_sha256": "a80bf99242b1336bf4ed961e76dc9bb5613864843bafd1b684cc6aa84a1498be",
+      "geometry_sha256": "c77c6d92499ae18c7d19c0417536f4d90e0bcba2e0eff28262960c63e56ef971",
+      "same_camera_sheet_sha256": "ecd1358de6ea5fb7349f81bacd6818ff36d6d84f45c74e3feefef161162ea02f",
+      "static_principal_pass": true,
+      "static_detail_pass": true,
+      "rest_skin_contact_pairs": 0,
+      "body_rig_unchanged": true,
+      "raw_motion_endpoints_pass": 5,
+      "raw_motion_endpoints_tested": 5,
+      "guarded_motion_pass": null,
+      "guarded_eased_samples": null,
+      "raw_layer_rows": [
+        {
+          "mesh_a": "Woven continuous sash",
+          "mesh_b": "Royal ceremonial front folded drape \u00b7 native woven silk",
+          "raw_intersecting_polygon_pairs": 37,
+          "z_range_m": [
+            1.0541296005249023,
+            1.0541296005249023
+          ],
+          "sample_world_face_centers": [
+            [
+              -0.12119394540786743,
+              -0.18023481965065002,
+              1.0541296005249023
+            ],
+            [
+              -0.12119394540786743,
+              -0.18023481965065002,
+              1.0541296005249023
+            ],
+            [
+              -0.12119394540786743,
+              -0.18023481965065002,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.09934862703084946,
+              -0.18678151071071625,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ],
+            [
+              -0.11080849170684814,
+              -0.18452462553977966,
+              1.0541296005249023
+            ]
+          ]
+        },
+        {
+          "mesh_a": "Crown \u00b7 formed open ring \u00b7 central royal leaf crest",
+          "mesh_b": "Royal central ruby cabochon",
+          "raw_intersecting_polygon_pairs": 118,
+          "z_range_m": [
+            1.7466272115707397,
+            1.764464259147644
+          ],
+          "sample_world_face_centers": [
+            [
+              0.0023891942109912634,
+              -0.15271928906440735,
+              1.7632025480270386
+            ],
+            [
+              0.0023891942109912634,
+              -0.15271928906440735,
+              1.7632025480270386
+            ],
+            [
+              0.0023891942109912634,
+              -0.15271928906440735,
+              1.7632025480270386
+            ],
+            [
+              0.0023830500431358814,
+              -0.15244171023368835,
+              1.764464259147644
+            ],
+            [
+              0.0023830500431358814,
+              -0.15244171023368835,
+              1.764464259147644
+            ],
+            [
+              0.007333135697990656,
+              -0.1548500508069992,
+              1.7538114786148071
+            ],
+            [
+              0.007333135697990656,
+              -0.1548500508069992,
+              1.7538114786148071
+            ],
+            [
+              0.007333135697990656,
+              -0.1548500508069992,
+              1.7538114786148071
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007365244906395674,
+              -0.15534129738807678,
+              1.7525765895843506
+            ],
+            [
+              0.007365244906395674,
+              -0.15534129738807678,
+              1.7525765895843506
+            ],
+            [
+              0.007218399550765753,
+              -0.15314404666423798,
+              1.7587414979934692
+            ],
+            [
+              0.007218399550765753,
+              -0.15314404666423798,
+              1.7587414979934692
+            ],
+            [
+              0.007218399550765753,
+              -0.15314404666423798,
+              1.7587414979934692
+            ],
+            [
+              0.007195023354142904,
+              -0.15280009806156158,
+              1.7599716186523438
+            ],
+            [
+              0.007271318696439266,
+              -0.15392060577869415,
+              1.7562785148620605
+            ],
+            [
+              0.007271318696439266,
+              -0.15392060577869415,
+              1.7562785148620605
+            ],
+            [
+              0.007271318696439266,
+              -0.15392060577869415,
+              1.7562785148620605
+            ]
+          ]
+        },
+        {
+          "mesh_a": "Crown \u00b7 formed open ring \u00b7 central royal leaf crest",
+          "mesh_b": "Royal central embossed gold bezel",
+          "raw_intersecting_polygon_pairs": 86,
+          "z_range_m": [
+            1.7463867664337158,
+            1.755430817604065
+          ],
+          "sample_world_face_centers": [
+            [
+              0.012180875986814499,
+              -0.15418922901153564,
+              1.7538459300994873
+            ],
+            [
+              0.012180875986814499,
+              -0.15418922901153564,
+              1.7538459300994873
+            ],
+            [
+              0.012180875986814499,
+              -0.15418922901153564,
+              1.7538459300994873
+            ],
+            [
+              0.012180875986814499,
+              -0.15418922901153564,
+              1.7538459300994873
+            ],
+            [
+              0.012180875986814499,
+              -0.15418922901153564,
+              1.7538459300994873
+            ],
+            [
+              0.012286672368645668,
+              -0.15515507757663727,
+              1.7514867782592773
+            ],
+            [
+              0.012286672368645668,
+              -0.15515507757663727,
+              1.7514867782592773
+            ],
+            [
+              0.012286672368645668,
+              -0.15515507757663727,
+              1.7514867782592773
+            ],
+            [
+              0.012232828885316849,
+              -0.15466535091400146,
+              1.7526671886444092
+            ],
+            [
+              0.012232828885316849,
+              -0.15466535091400146,
+              1.7526671886444092
+            ],
+            [
+              0.012232828885316849,
+              -0.15466535091400146,
+              1.7526671886444092
+            ],
+            [
+              0.012232828885316849,
+              -0.15466535091400146,
+              1.7526671886444092
+            ],
+            [
+              0.007333135697990656,
+              -0.1548500508069992,
+              1.7538114786148071
+            ],
+            [
+              0.007333135697990656,
+              -0.1548500508069992,
+              1.7538114786148071
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007396951783448458,
+              -0.155826598405838,
+              1.7513405084609985
+            ],
+            [
+              0.007365244906395674,
+              -0.15534129738807678,
+              1.7525765895843506
+            ],
+            [
+              0.007365244906395674,
+              -0.15534129738807678,
+              1.7525765895843506
+            ],
+            [
+              0.007365244906395674,
+              -0.15534129738807678,
+              1.7525765895843506
+            ]
+          ]
+        }
+      ],
+      "raw_layer_pairs": 241,
+      "all_30_fingers_nonzero": true,
+      "native_blender_workbench": true,
+      "threejs_scene_verified": true,
+      "threejs_webgl_render_verified": false,
+      "artistic_approval": false,
+      "layer_note": "37 sash/cloth pairs at one waist z plane (1.0541296m), and 118+86 physically attached gemstone/bezel pairs; disclosed, not universal zero."
+    }
+  ]
+}

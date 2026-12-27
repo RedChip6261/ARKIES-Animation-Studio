@@ -1,0 +1,696 @@
+{
+  "file": "/workspace/scratch/06e52428a14f/adults_overnight/adult_art_pass/wrap_v4_native/dronavarma/dronavarma_Native_Review.blend",
+  "poses": [
+    {
+      "pose": "neutral",
+      "joint_changes_rad": [],
+      "body_max_movement_m": 0.0,
+      "body_self_approx": 0,
+      "skin_material_total": 0,
+      "skin_material": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "pairs": 0
+        },
+        {
+          "object": "Woven continuous sash",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar 1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar -1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 0",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 2",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 3",
+          "pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 0",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 1",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 2",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 3",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 4",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 5",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 6",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 7",
+          "pairs": 0
+        },
+        {
+          "object": "Short woven tied sash tail anchored to waist",
+          "pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "pairs": 0
+        }
+      ],
+      "principal_cloth_self_approx": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        }
+      ]
+    },
+    {
+      "pose": "right_forearm",
+      "joint_changes_rad": [
+        [
+          "r-forearm",
+          0,
+          0.14
+        ]
+      ],
+      "body_max_movement_m": 0.0562726208247189,
+      "body_self_approx": 0,
+      "skin_material_total": 19,
+      "skin_material": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "pairs": 0
+        },
+        {
+          "object": "Woven continuous sash",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar 1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar -1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 0",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 2",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 3",
+          "pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 0",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 1",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 2",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 3",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 4",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 5",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 6",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 7",
+          "pairs": 0
+        },
+        {
+          "object": "Short woven tied sash tail anchored to waist",
+          "pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "pairs": 19
+        }
+      ],
+      "principal_cloth_self_approx": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        }
+      ]
+    },
+    {
+      "pose": "left_arm_gentle",
+      "joint_changes_rad": [
+        [
+          "l-upperarm",
+          0,
+          0.045
+        ],
+        [
+          "l-forearm",
+          0,
+          0.14
+        ]
+      ],
+      "body_max_movement_m": 0.08412744825142103,
+      "body_self_approx": 0,
+      "skin_material_total": 52,
+      "skin_material": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "pairs": 0
+        },
+        {
+          "object": "Woven continuous sash",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar 1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar -1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 0",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 2",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 3",
+          "pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 0",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 1",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 2",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 3",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 4",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 5",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 6",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 7",
+          "pairs": 0
+        },
+        {
+          "object": "Short woven tied sash tail anchored to waist",
+          "pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "pairs": 52
+        }
+      ],
+      "principal_cloth_self_approx": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        }
+      ]
+    },
+    {
+      "pose": "right_hand_gentle_curl",
+      "joint_changes_rad": [
+        [
+          "r-finger-2-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-3-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-4-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-5-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-2-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-3-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-4-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-5-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-1-1",
+          1,
+          0.09
+        ]
+      ],
+      "body_max_movement_m": 0.017239872160321832,
+      "body_self_approx": 0,
+      "skin_material_total": 18,
+      "skin_material": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "pairs": 0
+        },
+        {
+          "object": "Woven continuous sash",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar 1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar -1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 0",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 2",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 3",
+          "pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 0",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 1",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 2",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 3",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 4",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 5",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 6",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 7",
+          "pairs": 0
+        },
+        {
+          "object": "Short woven tied sash tail anchored to waist",
+          "pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "pairs": 18
+        }
+      ],
+      "principal_cloth_self_approx": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        }
+      ]
+    },
+    {
+      "pose": "head_attention",
+      "joint_changes_rad": [
+        [
+          "head",
+          2,
+          0.105
+        ],
+        [
+          "neck",
+          2,
+          0.035
+        ]
+      ],
+      "body_max_movement_m": 0.024902870580312403,
+      "body_self_approx": 0,
+      "skin_material_total": 0,
+      "skin_material": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "pairs": 0
+        },
+        {
+          "object": "Woven continuous sash",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar 1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam 1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Tailored overlapping folded cloth collar -1",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 0",
+          "pairs": 0
+        },
+        {
+          "object": "Folded collar seam -1 -1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 0",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 1",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 2",
+          "pairs": 0
+        },
+        {
+          "object": "Rebuilt sewn edge from actual corrected boundary 3",
+          "pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 0",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 1",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 2",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 3",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 4",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 5",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 6",
+          "pairs": 0
+        },
+        {
+          "object": "Scalp-conforming rooted tapered groom lock 7",
+          "pairs": 0
+        },
+        {
+          "object": "Short woven tied sash tail anchored to waist",
+          "pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "pairs": 0
+        }
+      ],
+      "principal_cloth_self_approx": [
+        {
+          "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "One coherent real scalp groom \u00b7 receding silver asymmetric cro",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Continuous bifurcating tailored dhoti and waist cloth \u00b7 author",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        },
+        {
+          "object": "Open single outer robe wrap with real overlap and asymmetrical ",
+          "approx_nonadjacent_polygon_self_pairs": 0
+        }
+      ]
+    }
+  ],
+  "neutral_restore_max_error_m": 0.0,
+  "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+}

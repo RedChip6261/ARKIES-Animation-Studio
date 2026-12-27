@@ -1,0 +1,10 @@
+# ARKIES adult source art pass v2
+
+Three independent actual organic quad-mesh character review candidates. The previously published 13-role fallback is preserved exactly. This is not a perfect cast or cinematic episode approval.
+
+## Source changes
+- **dronavarma**: Connected diagonal-folded inner dhoti, asymmetrical physically open robe, waist tuck and native cloth surface tie. Prior face/scalp identity unchanged. Guarded adjacent shoulder compensation required when wearing the larger robe. Native rest principal/detail pass; skin/material pairs 0; raw scoped bounded endpoints 2/5. Guarded scoped motion 5/5, 85 eased native evaluations.
+- **devadatta**: Native short beard rooted in facial topology plus 78 localized groom clusters and curved upper lip; broad diagonal leg folds and native asymmetrical front waist-tucked dark cloth. Prior approved-style gap remains. Native rest principal/detail pass; skin/material pairs 0; raw scoped bounded endpoints 5/5.
+- **king**: Fitted gold leaf relief diadem and ruby, native flaring silk wrap with asymmetric folded waist-tucked front panel. Prior original King beard retained after new groom candidates failed. Native rest principal/detail pass; skin/material pairs 0; raw scoped bounded endpoints 5/5. 37 sash/cloth pairs at one waist z plane (1.0541296m), and 118+86 physically attached gemstone/bezel pairs; disclosed, not universal zero.
+
+All 3 actual preserved body weights/49-bone armatures, nonzero localized deformation of all 30 individual finger joints, exact neutral restoration. Native Workbench and C++ same-camera actual review, r180 Three.js scene geometry reconstruction (not a browser WebGL image), independent actual native Cycles preview. Static and bounded poses are not a complete walking/sitting/interaction/clothing simulation. King original moustache/beard remains visibly stylized and artificial; Devadatta's new short groom improves the pasted silhouette but still has patchiness; Dronavarma's more purposeful silhouette cannot establish exact lead style likeness. No final episode, no paid API, no claim of character approval.

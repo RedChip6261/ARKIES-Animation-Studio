@@ -1,0 +1,154 @@
+{
+  "role": "dronavarma",
+  "design": {
+    "age": 0.83,
+    "muscle": 0.36,
+    "weight": 0.55,
+    "shape": [
+      0.985,
+      1.13,
+      0.96,
+      1.22
+    ],
+    "eye": 0.88,
+    "slant": 0.18,
+    "stare": -0.62,
+    "beard": "moustache",
+    "hair": "silver_crop",
+    "robe": "overlap",
+    "hairline": 0.67,
+    "stance": 0.06,
+    "details": "wide chest, compact square jaw, high set stern eyes, receding swept silver hair, close moustache, grey structured crossed robe"
+  },
+  "bible": {
+    "id": "dronavarma",
+    "name": "Acharya Dronavarma",
+    "kind": "named",
+    "source": "story/sources/cast.md §10",
+    "sourceTitle": "Acharya Dronavarma (Academy Head)",
+    "speaker": {
+      "labels_te": [
+        "ద్రోణవర్మ"
+      ],
+      "dialogueLines": 13,
+      "firstLine": "E037_S2_B2_D1",
+      "lastLine": "E056_S2_B3_D1"
+    },
+    "storyProfile": {
+      "Role": "Gatekeeper of the Academy",
+      "Personality": "Strict, fair, bound by the rules. Rejects Krishna at first, and later bends the rules for him."
+    },
+    "startingRealm": "Ājñā 4",
+    "voice": {
+      "id": "te.dronavarma",
+      "language": "te",
+      "direction": null,
+      "source": null
+    },
+    "design": {
+      "sources": [
+        "story/sources/cast.md §10"
+      ],
+      "look": "Silver hair, a stiff grey robe, a staff of black teak.",
+      "palette": null
+    }
+  },
+  "source": {
+    "id": "dronavarma",
+    "anatomy": {
+      "basis": "bible: academy gatekeeper; authored heavy older master",
+      "heightM": 1.71,
+      "weightKg": 78,
+      "physique": "stocky older master, deep chest, short neck",
+      "skull": {
+        "lengthM": 0.228,
+        "widthM": 0.158,
+        "depthM": 0.194,
+        "jawWidthM": 0.128,
+        "chinM": 0.06,
+        "browRidgeM": 0.02,
+        "noseLengthM": 0.056,
+        "noseWidthM": 0.038,
+        "eyeSpacingM": 0.068
+      },
+      "neck": {
+        "lengthM": 0.05,
+        "widthM": 0.114
+      },
+      "torso": {
+        "shoulderWidthM": 0.424,
+        "chestDepthM": 0.238,
+        "waistWidthM": 0.312,
+        "hipWidthM": 0.294,
+        "lengthM": 0.478,
+        "belly": 0.26,
+        "muscle": 0.5
+      },
+      "limbs": {
+        "armLengthM": 0.694,
+        "upperArmM": 0.3,
+        "forearmM": 0.252,
+        "handLengthM": 0.19,
+        "handWidthM": 0.094,
+        "legLengthM": 0.878,
+        "thighM": 0.426,
+        "shinM": 0.388,
+        "footLengthM": 0.252,
+        "footWidthM": 0.098
+      },
+      "ageMarks": {
+        "stoopDeg": 5,
+        "skinSag": 0.34,
+        "greying": true
+      },
+      "hair": "cropped grey, full grey beard",
+      "costume": "academy master saffron sash over white",
+      "props": [
+        "gate staff"
+      ],
+      "realm": "Tejas 6",
+      "castId": "dronavarma",
+      "hairShape": "silver-crop",
+      "clothStyle": "stiff-robe",
+      "designStyle": "grey_robe"
+    },
+    "design": {
+      "age": "Older adult (proposal)",
+      "cm": 173,
+      "heads": 7.3,
+      "width": 1.03,
+      "jaw": 0.82,
+      "eye": 0.72,
+      "nose": 1.23,
+      "skin": "#AD7E5D",
+      "hair": "silver_crop",
+      "hairc": "#CAC8BE",
+      "style": "grey_robe",
+      "colors": [
+        "#777B7E",
+        "#B4AFA0",
+        "#4A413B"
+      ],
+      "prop": "black_staff",
+      "cue": "Silver cropped hair • upright, restrained posture • stiff grey overlap robe • black teak staff",
+      "face": "strict",
+      "elder": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 47,
+  "verts": 139441,
+  "quad_faces": 136755,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": false,
+  "refine_source_sha256": "6c39c69da56cb4101f12bbe148def121aff743543744cea7f4a1171aadd4cb09",
+  "recreated_boundary_loops": 4,
+  "elderly_groom_source": "asymmetrical receding silver crop over exact same scalp and body",
+  "collision_source_sha256": "512dcb48b520d084210638eee8cd865f2edb1040c79eefd65ebfa9c19ce6134c",
+  "static_skin_cross_after": 0,
+  "authority_art_pass": "Actual connected inner dhoti with broad diagonal gathers and asymmetric open knee/calf overlap robe, fitted over actual new garment envelope; exact source body/face/upper robe retained."
+}

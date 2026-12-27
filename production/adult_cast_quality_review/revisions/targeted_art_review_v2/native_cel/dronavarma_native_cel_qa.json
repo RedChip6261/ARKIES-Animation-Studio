@@ -1,0 +1,29 @@
+{
+  "role": "dronavarma",
+  "source_file": "dronavarma_Native_Review.blend",
+  "source_sha256": "41016f2391c81d4b2b1fe3510ce1d3cff28534b1c0d79358733860caa1c5c7c0",
+  "raw_geometry_sha": "c51855a616ed875a00a661c6c17689d1a0bf545f5b433fc72eb01b46bf95343d",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "dronavarma_body_3quarter.png",
+      "resolution": [
+        400,
+        600
+      ],
+      "sha256": "d73372d462d7a81fe57a95e076c243879ebeda373c9eb0bf13d5fa644bb5657e"
+    },
+    {
+      "view": "face_front",
+      "path": "dronavarma_face_front.png",
+      "resolution": [
+        420,
+        490
+      ],
+      "sha256": "288fc5911110583979716147987dc9d53c2844ddbe7041cae81cd2eea86da403"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

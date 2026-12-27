@@ -1,0 +1,29 @@
+{
+  "role": "king",
+  "source_file": "king_Native_Review.blend",
+  "source_sha256": "a80bf99242b1336bf4ed961e76dc9bb5613864843bafd1b684cc6aa84a1498be",
+  "raw_geometry_sha": "c77c6d92499ae18c7d19c0417536f4d90e0bcba2e0eff28262960c63e56ef971",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "king_body_3quarter.png",
+      "resolution": [
+        400,
+        600
+      ],
+      "sha256": "5ea08b7b05427a0f57805640a8e24503e3a91972375e0e1bca632efc8390b530"
+    },
+    {
+      "view": "face_front",
+      "path": "king_face_front.png",
+      "resolution": [
+        420,
+        490
+      ],
+      "sha256": "a95a169aaaa7887cff07eb318ce290a365826f4b5574a11b6e50f14306e96516"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

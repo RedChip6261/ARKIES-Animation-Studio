@@ -1,0 +1,29 @@
+{
+  "role": "devadatta",
+  "source_file": "devadatta_Native_Review.blend",
+  "source_sha256": "3bea9678c12dd9c41136b961ea9f58ddbf595372d7af66d94855f5c52ae40c26",
+  "raw_geometry_sha": "b7f8b2da5a1e4a712b9de4dbf9d89281da15e8d5d55806176b5024f66cdc6f53",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "devadatta_body_3quarter.png",
+      "resolution": [
+        400,
+        600
+      ],
+      "sha256": "96e87732c78b09c39b23060bd4b4dc6c8200b6c600fcca637799e88aa20b304c"
+    },
+    {
+      "view": "face_front",
+      "path": "devadatta_face_front.png",
+      "resolution": [
+        420,
+        490
+      ],
+      "sha256": "3253de907a1014d4a37f3f0518615b8bab80f30be614289304d7b4ca6b69033d"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

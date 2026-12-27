@@ -1,0 +1,141 @@
+{
+  "role": "king",
+  "design": {
+    "age": 0.73,
+    "muscle": 0.53,
+    "weight": 0.45,
+    "shape": [
+      1.09,
+      1.17,
+      1.02,
+      1.1
+    ],
+    "eye": 0.78,
+    "slant": 0.08,
+    "stare": -0.32,
+    "beard": "royal",
+    "hair": "royal",
+    "robe": "royal",
+    "hairline": 0.73,
+    "stance": 0.08,
+    "details": "wide confident mature face, heavier lids, groomed broad beard, layered red-gold garments and royal crown"
+  },
+  "bible": {
+    "id": "king",
+    "name": "King",
+    "kind": "role",
+    "source": "E078_S1_B2_D1",
+    "speaker": {
+      "labels_te": [
+        "రాజు"
+      ],
+      "dialogueLines": 4,
+      "firstLine": "E078_S1_B2_D1",
+      "lastLine": "E078_S3_B2_D1"
+    },
+    "voice": {
+      "id": "te.king",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "king",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.8,
+      "weightKg": 80.0,
+      "physique": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "skull": {
+        "lengthM": 0.23376623376623376,
+        "widthM": 0.1592340779220779,
+        "depthM": 0.19612987012987013,
+        "jawWidthM": 0.15592200910129866,
+        "chinM": 0.05142857142857143,
+        "browRidgeM": 0.006311688311688312,
+        "noseLengthM": 0.06255584415584416,
+        "noseWidthM": 0.03843116883116883,
+        "eyeSpacingM": 0.052559999999999996
+      },
+      "neck": {
+        "lengthM": 0.05376623376623377,
+        "widthM": 0.11663028
+      },
+      "torso": {
+        "shoulderWidthM": 0.448578,
+        "chestDepthM": 0.24008400000000002,
+        "waistWidthM": 0.34540506,
+        "hipWidthM": 0.30181680000000005,
+        "lengthM": 0.5584675324675324,
+        "belly": 0.25,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.7002,
+        "upperArmM": 0.3096,
+        "forearmM": 0.261,
+        "handLengthM": 0.1746,
+        "handWidthM": 0.101088,
+        "legLengthM": 0.9540000000000001,
+        "thighM": 0.45792,
+        "shinM": 0.4293,
+        "footLengthM": 0.24840000000000004,
+        "footWidthM": 0.109512
+      },
+      "ageMarks": {
+        "stoopDeg": 7,
+        "skinSag": 0.35
+      },
+      "hair": "royal_crown",
+      "costume": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "props": [
+        "royal_seal"
+      ],
+      "castId": "king",
+      "hairShape": "crown",
+      "clothStyle": "king-robe",
+      "designStyle": "king_robe"
+    },
+    "design": {
+      "age": "50–60 (proposal)",
+      "cm": 180,
+      "heads": 7.7,
+      "width": 1.17,
+      "jaw": 1.02,
+      "eye": 0.77,
+      "nose": 1.2,
+      "skin": "#AE7851",
+      "hair": "royal_crown",
+      "hairc": "#4B3D33",
+      "style": "king_robe",
+      "colors": [
+        "#7B3C35",
+        "#C49C52",
+        "#E2CFA2"
+      ],
+      "prop": "royal_seal",
+      "cue": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "face": "strict",
+      "elder": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 80,
+  "verts": 139011,
+  "quad_faces": 136050,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": false,
+  "refine_source_sha256": "c0e37b261c68f66fa77915d747336aa451d6d10997249f3c87151441708f2248",
+  "collision_source_sha256": "c77c6d92499ae18c7d19c0417536f4d90e0bcba2e0eff28262960c63e56ef971",
+  "static_skin_cross_after": 0,
+  "drape_refine_source_sha256": "64c1d6d2440f49aac52efd23761f8ea55f3415200089694dba964f5da4279d79",
+  "recreated_boundary_loops": 4,
+  "royal_art_pass": "Actual fitted asymmetrical leaf crest diadem with raised native gold foliage and ruby cabochon. Exact existing body preserved.",
+  "royal_silk_art_pass": "Real broad diagonal geometry folds and asymmetric lower ceremonial flare with woven gold hem; exact body, upper costume and crown preserved.",
+  "royal_ceremonial_actual_drape": true
+}
