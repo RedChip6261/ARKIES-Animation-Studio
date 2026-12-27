@@ -1,0 +1,182 @@
+{
+  "role": "karthik",
+  "baseline": {
+    "self_pairs": 0,
+    "clothing_pairs": 0,
+    "by_part": {
+      "Royal \u2022 curved shoulder gold plate -1": 0,
+      "Royal \u2022 curved shoulder gold plate 1": 0,
+      "Royal \u2022 embossed chest piping": 0,
+      "Royal \u2022 embossed shoulder edging -1": 0,
+      "Royal \u2022 embossed shoulder edging 1": 0,
+      "Royal \u2022 lion seal clasp": 0,
+      "Royal \u2022 right signet ring": 0,
+      "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+      "Wardrobe \u2022 belt woven edging": 0,
+      "Wardrobe \u2022 fitted cloth belt": 0,
+      "Wardrobe \u2022 flared continuous woven tunic": 0,
+      "Wardrobe \u2022 hem woven border": 0,
+      "Wardrobe \u2022 physically separated leg fabric": 0,
+      "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+    }
+  },
+  "tests": [
+    {
+      "primary": "RForearm",
+      "degrees": 17,
+      "axis": 0,
+      "raw": {
+        "self_pairs": 0,
+        "clothing_pairs": 0,
+        "by_part": {
+          "Royal \u2022 curved shoulder gold plate -1": 0,
+          "Royal \u2022 curved shoulder gold plate 1": 0,
+          "Royal \u2022 embossed chest piping": 0,
+          "Royal \u2022 embossed shoulder edging -1": 0,
+          "Royal \u2022 embossed shoulder edging 1": 0,
+          "Royal \u2022 lion seal clasp": 0,
+          "Royal \u2022 right signet ring": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 0,
+          "Wardrobe \u2022 fitted cloth belt": 0,
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 hem woven border": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        }
+      },
+      "candidate_count": 0,
+      "best": {
+        "correction": [],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "by_part": {
+            "Royal \u2022 curved shoulder gold plate -1": 0,
+            "Royal \u2022 curved shoulder gold plate 1": 0,
+            "Royal \u2022 embossed chest piping": 0,
+            "Royal \u2022 embossed shoulder edging -1": 0,
+            "Royal \u2022 embossed shoulder edging 1": 0,
+            "Royal \u2022 lion seal clasp": 0,
+            "Royal \u2022 right signet ring": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "primary": "LUpperArm",
+      "degrees": 13,
+      "axis": 2,
+      "raw": {
+        "self_pairs": 131,
+        "clothing_pairs": 463,
+        "by_part": {
+          "Royal \u2022 curved shoulder gold plate -1": 0,
+          "Royal \u2022 curved shoulder gold plate 1": 0,
+          "Royal \u2022 embossed chest piping": 0,
+          "Royal \u2022 embossed shoulder edging -1": 0,
+          "Royal \u2022 embossed shoulder edging 1": 0,
+          "Royal \u2022 lion seal clasp": 0,
+          "Royal \u2022 right signet ring": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 28,
+          "Wardrobe \u2022 fitted cloth belt": 19,
+          "Wardrobe \u2022 flared continuous woven tunic": 229,
+          "Wardrobe \u2022 hem woven border": 13,
+          "Wardrobe \u2022 physically separated leg fabric": 174,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        }
+      },
+      "candidate_count": 8,
+      "best": {
+        "correction": [
+          [
+            "LShoulder",
+            0,
+            8
+          ]
+        ],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "by_part": {
+            "Royal \u2022 curved shoulder gold plate -1": 0,
+            "Royal \u2022 curved shoulder gold plate 1": 0,
+            "Royal \u2022 embossed chest piping": 0,
+            "Royal \u2022 embossed shoulder edging -1": 0,
+            "Royal \u2022 embossed shoulder edging 1": 0,
+            "Royal \u2022 lion seal clasp": 0,
+            "Royal \u2022 right signet ring": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "primary": "RForearm",
+      "degrees": -12,
+      "axis": 0,
+      "raw": {
+        "self_pairs": 0,
+        "clothing_pairs": 0,
+        "by_part": {
+          "Royal \u2022 curved shoulder gold plate -1": 0,
+          "Royal \u2022 curved shoulder gold plate 1": 0,
+          "Royal \u2022 embossed chest piping": 0,
+          "Royal \u2022 embossed shoulder edging -1": 0,
+          "Royal \u2022 embossed shoulder edging 1": 0,
+          "Royal \u2022 lion seal clasp": 0,
+          "Royal \u2022 right signet ring": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 0,
+          "Wardrobe \u2022 fitted cloth belt": 0,
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 hem woven border": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        }
+      },
+      "candidate_count": 0,
+      "best": {
+        "correction": [],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "by_part": {
+            "Royal \u2022 curved shoulder gold plate -1": 0,
+            "Royal \u2022 curved shoulder gold plate 1": 0,
+            "Royal \u2022 embossed chest piping": 0,
+            "Royal \u2022 embossed shoulder edging -1": 0,
+            "Royal \u2022 embossed shoulder edging 1": 0,
+            "Royal \u2022 lion seal clasp": 0,
+            "Royal \u2022 right signet ring": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          }
+        }
+      },
+      "pass": true
+    }
+  ],
+  "method": "Keep exact instructed primary joint rotation; evaluate bounded corrective degrees of freedom at parent shoulder/arm; choose minimal angular correction with zero actual mesh contact. If no solution, fail. No geometry hidden or shrunk."
+}

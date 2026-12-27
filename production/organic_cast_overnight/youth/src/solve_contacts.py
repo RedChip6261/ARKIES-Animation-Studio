@@ -40,6 +40,8 @@ def target(n,axis,deg,fix):
  bpy.context.view_layer.update()
  return actual()
 report={'role':role,'baseline':actual(),'tests':[],'method':'Keep exact instructed primary joint rotation; evaluate bounded corrective degrees of freedom at parent shoulder/arm; choose minimal angular correction with zero actual mesh contact. If no solution, fail. No geometry hidden or shrunk.'}
+if report['baseline']['self_pairs'] or report['baseline']['clothing_pairs']:
+ report['blocked_by_invalid_baseline']=True;(o/'contact_solver.json').write_text(json.dumps(report,indent=2));raise RuntimeError('Invalid native neutral contact baseline; repair actual source before pose solving')
 for n,deg,axis in [('RForearm',17,0),('LUpperArm',13,2),('RForearm',-12,0)]:
  raw=target(n,axis,deg,[]);side=n[0];fixn=side+('Shoulder' if 'UpperArm' in n else 'UpperArm')
  candidates=[]

@@ -67,7 +67,7 @@ async function boot(){
  function render(){let h=[.411,.923,1.859][shot],z=[1.416,1.211,.79][shot],y=[-.047,-.037,0][shot];
  let d=Math.max(h,[.257,.636,.77][shot]/camera.aspect)*1.94*zoom;
  camera.position.set(d*Math.sin(angle)*Math.cos(pitch),y-d*Math.cos(angle)*Math.cos(pitch),z+d*Math.sin(pitch));camera.lookAt(0,y,z);renderer.render(world,camera);}
- function choose(i){pose=i;const q=keys[0],b=keys[i];for(let a=0;a<p.length;a++)p[a]=(((q[a]+(i?b[a]:0))<<16)>>16)/38000+(a%3===2?.788:0);g.attributes.position.needsUpdate=true;g.computeVertexNormals();buttons('pose',i);render()}
+ function choose(i){pose=i;const q=keys[0],b=keys[i];for(let a=0;a<p.length;a++)p[a]=(((q[a]+(i?b[a]:0))<<16)>>16)/38000+(a%3===2?.788:0);g.attributes.position.needsUpdate=true;g.computeVertexNormals();g.computeBoundingSphere();buttons('pose',i);render();render()}
  function setShot(i){shot=i;zoom=1;pitch=.012;buttons('shot',i);render()}
  function resize(){const w=stage.clientWidth,h=stage.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();bg.material.uniforms.ratio.value=w/h;renderer.setSize(w,h,false);render()}
  function animate(t){if(!playing)return;if(last)angle+=Math.min(.05,(t-last)/1e3)*.53;last=t;render();request=requestAnimationFrame(animate)}
