@@ -14,15 +14,18 @@ ward=[x for x in bpy.data.objects if x.type=='MESH' and x.name.startswith(('Ward
 def points(obj):
  m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
  p=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',p);return p.reshape(-1,3)
+def tri_faces_eval(obj):
+ m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles()
+ return [tuple(x.vertices)for x in m.loop_triangles]
 def tree(obj):
- p=points(obj);f=[tuple(v.vertices) for v in obj.data.polygons]
- return BVHTree.FromPolygons([Vector(x)for x in p],f,all_triangles=False,epsilon=0)
+ p=points(obj);f=tri_faces_eval(obj)
+ return BVHTree.FromPolygons([Vector(x)for x in p],f,all_triangles=True,epsilon=0)
 def principal_self(obj):
  m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles();q=points(obj)
  faces=[tuple(x.vertices)for x in m.loop_triangles];ss=[set(x)for x in faces]
  T=BVHTree.FromPolygons([Vector(v)for v in q],faces,all_triangles=True,epsilon=0)
  return int(sum(i<j and not ss[i].intersection(ss[j])for i,j in T.overlap(T)))
-bf=[set(f.vertices) for f in body.data.polygons];baseline=src['p']
+baseline=src['p']
 report=[]
 for t in solver['tests']:
  if not t['pass']:continue
@@ -37,7 +40,7 @@ for t in solver['tests']:
  frames=[]
  for f in range(1,26):
   bpy.context.scene.frame_set(f);bpy.context.view_layer.update()
-  b=tree(body);ss=sum(i<j and not bf[i].intersection(bf[j]) for i,j in b.overlap(b))
+  b=tree(body);bf=[set(f)for f in tri_faces_eval(body)];ss=sum(i<j and not bf[i].intersection(bf[j]) for i,j in b.overlap(b))
   cc={ob.name:len(b.overlap(tree(ob))) for ob in ward}
   cs={ob.name:principal_self(ob)for ob in ward if ob.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic'))}
   primary=math.degrees(arm.pose.bones[t['primary']].rotation_euler[t['axis']])

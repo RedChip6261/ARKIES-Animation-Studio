@@ -1,0 +1,328 @@
+{
+  "verdict": "pass",
+  "blender": "4.3.2",
+  "file": "attendant_candidate.blend",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1.0,
+  "summary": {
+    "total": 3,
+    "pass": 3,
+    "fail": 0,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "Wardrobe • flared continuous woven tunic",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 2592,
+        "edges": 5088,
+        "faces": 2496,
+        "tri": 0,
+        "quad": 2496,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 7.417258114491386e-08,
+        "counts": {
+          "boundary_edges": 192
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4992,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 2592,
+        "edges": 5088,
+        "faces": 2496,
+        "tri": 0,
+        "quad": 2496,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 7.417258433196809e-08,
+        "counts": {
+          "boundary_edges": 192
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 4992,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Wardrobe • physically separated leg fabric",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1531,
+        "edges": 3016,
+        "faces": 1484,
+        "tri": 8,
+        "quad": 1466,
+        "ngon": 10,
+        "face_islands": 1,
+        "epsilon": 1.0927942541733635e-07,
+        "counts": {
+          "boundary_edges": 94,
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            2,
+            7,
+            10,
+            15,
+            18,
+            20
+          ],
+          "nonconvex_or_flat_quads": [
+            5,
+            685
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 2970,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1531,
+        "edges": 3016,
+        "faces": 1484,
+        "tri": 8,
+        "quad": 1466,
+        "ngon": 10,
+        "face_islands": 1,
+        "epsilon": 1.0927941724984925e-07,
+        "counts": {
+          "boundary_edges": 94,
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            2,
+            7,
+            10,
+            15,
+            18,
+            20
+          ],
+          "nonconvex_or_flat_quads": [
+            5,
+            685
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 2970,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=2",
+        "evaluated.nonconvex_or_flat_quads=2"
+      ],
+      "degraded_reasons": []
+    },
+    {
+      "object": "Wardrobe • smoothly tailored collar and sleeves",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 1938,
+        "edges": 3808,
+        "faces": 1868,
+        "tri": 20,
+        "quad": 1828,
+        "ngon": 20,
+        "face_islands": 1,
+        "epsilon": 7.557069949218006e-08,
+        "counts": {
+          "boundary_edges": 144,
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            117,
+            121,
+            124,
+            126,
+            128,
+            130
+          ],
+          "nonconvex_or_flat_quads": [
+            321,
+            1111,
+            1233,
+            1254
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3736,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 1938,
+        "edges": 3808,
+        "faces": 1868,
+        "tri": 20,
+        "quad": 1828,
+        "ngon": 20,
+        "face_islands": 1,
+        "epsilon": 7.55707051248772e-08,
+        "counts": {
+          "boundary_edges": 144,
+          "nonconvex_or_flat_quads": 4
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            117,
+            121,
+            124,
+            126,
+            128,
+            130
+          ],
+          "nonconvex_or_flat_quads": [
+            321,
+            1111,
+            1233,
+            1254
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 3736,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=4",
+        "evaluated.nonconvex_or_flat_quads=4"
+      ],
+      "degraded_reasons": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "verdict": "pass",
+  "blender": "4.3.2",
+  "file": "competitor_candidate.blend",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1.0,
+  "summary": {
+    "total": 1,
+    "pass": 1,
+    "fail": 0,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "Anatomy • integrated CC0 body and original head",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 20114,
+        "edges": 40378,
+        "faces": 20266,
+        "tri": 318,
+        "quad": 19938,
+        "ngon": 10,
+        "face_islands": 1,
+        "epsilon": 1.9753653310653023e-07,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40224,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 20114,
+        "edges": 40378,
+        "faces": 20266,
+        "tri": 318,
+        "quad": 19938,
+        "ngon": 10,
+        "face_islands": 1,
+        "epsilon": 1.975365326464453e-07,
+        "counts": {},
+        "sample_indices": {},
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40224,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    }
+  ]
+}

@@ -101,9 +101,9 @@
         "Wardrobe \u2022 physically separated leg fabric": 174,
         "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
         "Wardrobe \u2022 flared continuous woven tunic": 229,
-        "Wardrobe \u2022 hem woven border": 13,
+        "Wardrobe \u2022 hem woven border": 14,
         "Wardrobe \u2022 fitted cloth belt": 19,
-        "Wardrobe \u2022 belt woven edging": 28,
+        "Wardrobe \u2022 belt woven edging": 30,
         "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
         "Royal \u2022 curved shoulder gold plate -1": 0,
         "Royal \u2022 embossed shoulder edging -1": 0,
@@ -142,26 +142,26 @@
   ],
   "contact": {
     "Wardrobe \u2022 physically separated leg fabric": {
-      "skin_intersections_before": 18,
+      "skin_intersections_before": 0,
       "skin_intersections_after": 0,
-      "inside_vertices_initial": 3,
-      "min_signed_initial_m": -0.001085757259716047,
-      "corrected_vertices": 7,
-      "max_correction_m": 0.004885758738964796
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0011048577889596345,
+      "corrected_vertices": 35,
+      "max_correction_m": 0.012610331177711487
     },
     "Wardrobe \u2022 smoothly tailored collar and sleeves": {
-      "skin_intersections_before": 16,
+      "skin_intersections_before": 0,
       "skin_intersections_after": 0,
-      "inside_vertices_initial": 1,
-      "min_signed_initial_m": -0.00019694145782978012,
-      "corrected_vertices": 9,
-      "max_correction_m": 0.0039969682693481445
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0014732269369233109,
+      "corrected_vertices": 88,
+      "max_correction_m": 0.006178851705044508
     },
     "Wardrobe \u2022 flared continuous woven tunic": {
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.025634576828451827,
+      "min_signed_initial_m": 0.025604312038922217,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -169,7 +169,7 @@
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.024780741088079594,
+      "min_signed_initial_m": 0.02477874258556767,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -177,7 +177,7 @@
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.028056240640580654,
+      "min_signed_initial_m": 0.027325195726007223,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -185,47 +185,47 @@
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.02724993135780096,
+      "min_signed_initial_m": 0.026517406338825822,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
     "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": {
+      "skin_intersections_before": 54,
+      "skin_intersections_after": 0,
+      "inside_vertices_initial": 14,
+      "min_signed_initial_m": -0.0019202915063942783,
+      "corrected_vertices": 72,
+      "max_correction_m": 0.00572029547765851
+    },
+    "Royal \u2022 curved shoulder gold plate -1": {
+      "skin_intersections_before": 30,
+      "skin_intersections_after": 0,
+      "inside_vertices_initial": 6,
+      "min_signed_initial_m": -0.004253954874002375,
+      "corrected_vertices": 8,
+      "max_correction_m": 0.008053977973759174
+    },
+    "Royal \u2022 embossed shoulder edging -1": {
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.00410289887804538,
+      "min_signed_initial_m": 0.006647782327490859,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
-    "Royal \u2022 curved shoulder gold plate -1": {
-      "skin_intersections_before": 39,
-      "skin_intersections_after": 0,
-      "inside_vertices_initial": 11,
-      "min_signed_initial_m": -0.0062991582381073385,
-      "corrected_vertices": 18,
-      "max_correction_m": 0.010099168866872787
-    },
-    "Royal \u2022 embossed shoulder edging -1": {
-      "skin_intersections_before": 8,
-      "skin_intersections_after": 0,
-      "inside_vertices_initial": 2,
-      "min_signed_initial_m": -0.0005091393795737531,
-      "corrected_vertices": 15,
-      "max_correction_m": 0.004309146665036678
-    },
     "Royal \u2022 curved shoulder gold plate 1": {
-      "skin_intersections_before": 32,
+      "skin_intersections_before": 24,
       "skin_intersections_after": 0,
-      "inside_vertices_initial": 6,
-      "min_signed_initial_m": -0.005001010794330796,
+      "inside_vertices_initial": 4,
+      "min_signed_initial_m": -0.0026297028052795213,
       "corrected_vertices": 8,
-      "max_correction_m": 0.008800994604825974
+      "max_correction_m": 0.006429713685065508
     },
     "Royal \u2022 embossed shoulder edging 1": {
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.0033164314063469646,
+      "min_signed_initial_m": 0.007207026821561158,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -233,7 +233,7 @@
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.009134006162639707,
+      "min_signed_initial_m": 0.00816906604450196,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -241,7 +241,7 @@
       "skin_intersections_before": 0,
       "skin_intersections_after": 0,
       "inside_vertices_initial": 0,
-      "min_signed_initial_m": 0.050939018257849966,
+      "min_signed_initial_m": 0.05038653666997561,
       "corrected_vertices": 0,
       "max_correction_m": 0.0
     },
@@ -254,8 +254,34 @@
       "max_correction_m": 0.0
     }
   },
+  "principal_cloth_self": {
+    "Wardrobe \u2022 physically separated leg fabric": {
+      "source_triangle_self_pairs_before": 13,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    },
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": {
+      "source_triangle_self_pairs_before": 37,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    }
+  },
   "remaining_body_contact_pairs": 0,
-  "native_eval_SHA": "0acb43e48905cf470fefe99c54df9af5178cf7f8966cd3ae9552761cb9b8421e",
+  "native_eval_SHA": "537622885e89d21b7d12ebb8e681b79811468d405df2960166c9edab40b11777",
   "limitations": [
     "Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.",
     "Face blink study is a preliminary shape key, not a full facial rig.",

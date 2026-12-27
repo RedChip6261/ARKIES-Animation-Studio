@@ -27,7 +27,7 @@
       "axis": 0,
       "raw": {
         "self_pairs": 2,
-        "clothing_pairs": 89,
+        "clothing_pairs": 163,
         "cloth_self_pairs": 0,
         "cloth_self_by_part": {
           "Wardrobe \u2022 flared continuous woven tunic": 0,
@@ -38,20 +38,20 @@
           "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
           "Wardrobe \u2022 belt woven edging": 0,
           "Wardrobe \u2022 fitted cloth belt": 0,
-          "Wardrobe \u2022 flared continuous woven tunic": 33,
-          "Wardrobe \u2022 hem woven border": 56,
+          "Wardrobe \u2022 flared continuous woven tunic": 61,
+          "Wardrobe \u2022 hem woven border": 102,
           "Wardrobe \u2022 physically separated leg fabric": 0,
           "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
           "Wardrobe \u2022 tied waist sash": 0
         }
       },
-      "candidate_count": 1,
+      "candidate_count": 12,
       "best": {
         "correction": [
           [
             "RUpperArm",
-            2,
-            4
+            0,
+            -8
           ]
         ],
         "result": {
@@ -82,8 +82,8 @@
       "degrees": 13,
       "axis": 2,
       "raw": {
-        "self_pairs": 132,
-        "clothing_pairs": 249,
+        "self_pairs": 213,
+        "clothing_pairs": 425,
         "cloth_self_pairs": 0,
         "cloth_self_by_part": {
           "Wardrobe \u2022 flared continuous woven tunic": 0,
@@ -92,16 +92,16 @@
         },
         "by_part": {
           "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
-          "Wardrobe \u2022 belt woven edging": 48,
-          "Wardrobe \u2022 fitted cloth belt": 22,
-          "Wardrobe \u2022 flared continuous woven tunic": 25,
+          "Wardrobe \u2022 belt woven edging": 84,
+          "Wardrobe \u2022 fitted cloth belt": 40,
+          "Wardrobe \u2022 flared continuous woven tunic": 36,
           "Wardrobe \u2022 hem woven border": 0,
-          "Wardrobe \u2022 physically separated leg fabric": 148,
-          "Wardrobe \u2022 smoothly tailored collar and sleeves": 6,
+          "Wardrobe \u2022 physically separated leg fabric": 255,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 10,
           "Wardrobe \u2022 tied waist sash": 0
         }
       },
-      "candidate_count": 33,
+      "candidate_count": 1,
       "best": {
         "correction": [
           [
@@ -134,7 +134,8 @@
             "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
             "Wardrobe \u2022 tied waist sash": 0
           }
-        }
+        },
+        "source": "previous candidate independently retested"
       },
       "pass": true
     },
@@ -144,7 +145,7 @@
       "axis": 0,
       "raw": {
         "self_pairs": 0,
-        "clothing_pairs": 22,
+        "clothing_pairs": 36,
         "cloth_self_pairs": 0,
         "cloth_self_by_part": {
           "Wardrobe \u2022 flared continuous woven tunic": 0,
@@ -157,12 +158,12 @@
           "Wardrobe \u2022 fitted cloth belt": 0,
           "Wardrobe \u2022 flared continuous woven tunic": 0,
           "Wardrobe \u2022 hem woven border": 0,
-          "Wardrobe \u2022 physically separated leg fabric": 22,
+          "Wardrobe \u2022 physically separated leg fabric": 36,
           "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
           "Wardrobe \u2022 tied waist sash": 0
         }
       },
-      "candidate_count": 2,
+      "candidate_count": 1,
       "best": {
         "correction": [
           [
@@ -190,7 +191,8 @@
             "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
             "Wardrobe \u2022 tied waist sash": 0
           }
-        }
+        },
+        "source": "previous candidate independently retested"
       },
       "pass": true
     }

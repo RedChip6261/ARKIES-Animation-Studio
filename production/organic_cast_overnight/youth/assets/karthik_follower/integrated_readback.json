@@ -1,0 +1,33 @@
+{
+  "role": "karthik_follower",
+  "native_neutral_max_error_m": 0.0,
+  "actions": [
+    "Contact-safe LUpperArm 13 deg",
+    "Contact-safe RForearm -12 deg",
+    "Contact-safe RForearm 17 deg"
+  ],
+  "expressions": [
+    {
+      "expression": "Warm smile",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Concern",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Focus",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Blink study",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    }
+  ],
+  "motion_frames": [],
+  "passed": true
+}

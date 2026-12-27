@@ -57,3 +57,16 @@ the verified production environment is Linux Blender 4.3.2.
 
 Do not infer arbitrary motion, full cloth layer/pallu simulation, hand-to-object
 grips, Telugu speech animation or user approval from these scoped tests.
+
+A later child inner-crotch inspection also found four tiny actual Blender
+loop-triangle body/cloth intersections not reported by alternate polygon BVH
+triangulation. Final static correction and independent pose/finger/motion
+readbacks therefore explicitly use Blender's evaluated loop triangles. Report
+both earlier polygon-scoped and later exact triangle-scoped evidence separately.
+
+Supplemental actual inter-garment audit (src/audit_cloth_layer_interfaces.py)
+reports every raw neutral triangle intersection between different principal
+garment layers, with physical bounds. Some waist seams are deliberately
+tucked and some shoulder textile overlaps require additional fitting. Their
+presence is not hidden under the body/self gates; blanket inter-layer and
+full-motion cloth clearance remains open.

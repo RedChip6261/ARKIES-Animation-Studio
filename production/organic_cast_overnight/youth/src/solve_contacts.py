@@ -14,8 +14,8 @@ body=next(x for x in bpy.data.objects if x.type=='MESH' and x.name.startswith('A
 ward=[x for x in bpy.data.objects if x.type=='MESH' and x.name.startswith(('Wardrobe','Royal','Envoy','Athlete'))]
 def mesh_eval(obj):
  dg=bpy.context.evaluated_depsgraph_get();m=obj.evaluated_get(dg).data
- p=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',p)
- return p.reshape(-1,3),[tuple(f.vertices) for f in obj.data.polygons]
+ p=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',p);m.calc_loop_triangles()
+ return p.reshape(-1,3),[tuple(f.vertices) for f in m.loop_triangles]
 bp,bf=mesh_eval(body);fset=[set(x) for x in bf]
 def principal_self(obj):
  dg=bpy.context.evaluated_depsgraph_get();m=obj.evaluated_get(dg).data;m.calc_loop_triangles()
@@ -25,13 +25,13 @@ def principal_self(obj):
  return int(sum(i<j and not ss[i].intersection(ss[j])for i,j in T.overlap(T)))
 def actual():
  bpy.context.view_layer.update()
- p,f=mesh_eval(body);tree=BVHTree.FromPolygons([Vector(v) for v in p],f,all_triangles=False,epsilon=0)
+ p,f=mesh_eval(body);fset=[set(x) for x in f];tree=BVHTree.FromPolygons([Vector(v) for v in p],f,all_triangles=True,epsilon=0)
  selfpairs=0
  for i,j in tree.overlap(tree):
   if i<j and not fset[i].intersection(fset[j]):selfpairs+=1
  ct={};cs={}
  for obj in ward:
-  q,f=mesh_eval(obj);b=BVHTree.FromPolygons([Vector(v) for v in q],f,all_triangles=False,epsilon=0)
+  q,f=mesh_eval(obj);b=BVHTree.FromPolygons([Vector(v) for v in q],f,all_triangles=True,epsilon=0)
   ct[obj.name]=len(tree.overlap(b))
   if obj.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic')):cs[obj.name]=principal_self(obj)
  return dict(self_pairs=selfpairs,clothing_pairs=sum(ct.values()),cloth_self_pairs=sum(cs.values()),cloth_self_by_part=cs,by_part=ct)

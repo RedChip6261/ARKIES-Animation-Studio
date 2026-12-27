@@ -159,56 +159,56 @@
     [
       "Royal \u2022 curved shoulder gold plate -1",
       71063,
-      271,
+      272,
       136766,
-      451,
+      453,
       "head"
     ],
     [
       "Royal \u2022 embossed shoulder edging -1",
-      71334,
+      71335,
       728,
-      137217,
+      137219,
       1456,
       "head"
     ],
     [
       "Royal \u2022 curved shoulder gold plate 1",
-      72062,
-      270,
-      138673,
-      449,
+      72063,
+      271,
+      138675,
+      451,
       "head"
     ],
     [
       "Royal \u2022 embossed shoulder edging 1",
-      72332,
+      72334,
       728,
-      139122,
+      139126,
       1456,
       "head"
     ],
     [
       "Royal \u2022 embossed chest piping",
-      73060,
+      73062,
       936,
-      140578,
+      140582,
       1836,
       "head"
     ],
     [
       "Royal \u2022 lion seal clasp",
-      73996,
+      73998,
       3757,
-      142414,
+      142418,
       6900,
       "head"
     ],
     [
       "Royal \u2022 right signet ring",
-      77753,
+      77755,
       880,
-      149314,
+      149318,
       1720,
       "head"
     ]
@@ -840,22 +840,22 @@
       0.00015922210087963764
     ]
   },
-  "geometrySHA": "937b5a03a8a01d9b3c776fc386c181f3ca20d82d8d5e2d833fa84ac2ac66b754",
+  "geometrySHA": "7d891c6df54bbf66af92e2cf6eae75bb914c64bf87a2c12a787276b707257c2d",
   "counts": {
-    "vertices": 78633,
-    "triangles": 151034,
-    "nativePolygons": 75673,
-    "quads": 75193
+    "vertices": 78635,
+    "triangles": 151038,
+    "nativePolygons": 75675,
+    "quads": 75195
   },
   "bounds": [
     [
       -0.37011706829071045,
-      -0.2253860980272293,
+      -0.22483304142951965,
       0.0
     ],
     [
       0.37011706829071045,
-      0.1553087830543518,
+      0.15295659005641937,
       1.854270577430725
     ]
   ],
@@ -866,5 +866,9 @@
     "ankle": 0.07492443025669952,
     "shoulder": 1.4513039591008918
   },
-  "scope": "Authentic candidate native geometry; no user approval. Pose/finger/cloth/mouth dynamic validation required."
+  "scope": "Authentic candidate native geometry; no user approval. Pose/finger/cloth/mouth dynamic validation required.",
+  "cloth_anchor_counts": {
+    "Wardrobe \u2022 physically separated leg fabric": 1545,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 1832
+  }
 }

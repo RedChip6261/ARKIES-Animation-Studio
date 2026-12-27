@@ -1,0 +1,92 @@
+[
+  {
+    "id": "WARD-LAYERS-10",
+    "scope": "separate principal garment layer interfaces",
+    "severity": "major",
+    "defect": "Supplemental exact native triangle audit detected unclassified contacts between independent clothing surfaces. Shoulder textile intersections are visible-risk, distinct from the measured skin and same-island cloth gates; waist layers may be deliberately tucked.",
+    "source_correction": "Independent shoulder-over-body fitting and isolated inter-layer correction experiments underway; do not automatically exclude seam contacts or certify unrestricted cloth movement.",
+    "validation": "per-role layer_interface_audit.json preserves all exact raw intersection counts and bounds",
+    "status": "OPEN: blanket zero garment-to-garment clipping NOT demonstrated"
+  },
+  {
+    "id": "WARD-SELF-09",
+    "scope": "principal leg/sleeve/tunic garment surfaces of all ten",
+    "severity": "critical",
+    "defect": "Independent OVM extended audit found prior internally self-crossed crotch/axilla cloth (Karthik V10 pants 91, shirt 54 same-island pairs despite zero body-to-cloth)",
+    "source_correction": "localized physically compressed source cloth allowances using exact original skin anchor mesh points, actual native triangle BVH self checks and topology-neighbour localized corrective shrink; no global collapse or hidden geometry",
+    "validation": "independent final principal cloth OVM and native before/after counts; corrected target motion native skin/cloth self/body-contact checks",
+    "status": "see per-role independent pass results; no claim about arbitrary layered clothing/prop or full locomotion"
+  },
+  {
+    "id": "CAST-NATIVE-01",
+    "scope": "ten assigned roles",
+    "severity": "critical",
+    "defect": "Prior construction blockouts were not human organic models",
+    "source_correction": "independent CC0 morph-selected quad skin, original sculpted head/face, connected neck and actual skin topology, 49-bone rig with 30 finger controls",
+    "validation": "all final native assets and OVM strict body audits, actual four-view C++ review",
+    "status": "verified measured structure; user visual approval pending"
+  },
+  {
+    "id": "FACE-02",
+    "scope": "nine nonroyal roles",
+    "severity": "major",
+    "defect": "Pinched triangular cheeks, overly narrow jaw and detached-looking groom curves in prior native reviews",
+    "source_correction": "bounded individual cheek/jaw controls and actual face vertical remap, retained identity-specific forehead/hair and age; removed visibly floating fine groom curves",
+    "validation": "actual preserved before/after same frontal-angle source renders, native OVM and expression recheck per role",
+    "status": "visual improvement confirmed locally; no production approval"
+  },
+  {
+    "id": "CHILD-03",
+    "scope": "child",
+    "severity": "critical",
+    "defect": "26 same-island self intersections from mixed age morphology in inner pelvis and lateral little toes",
+    "source_correction": "localized anatomical template-side pelvis separation and fitted child-space toe cage correction; age scale/body otherwise preserved",
+    "validation": "prior failed OVM report archived; actual corrected native strict closed body OVM report",
+    "status": "measured 0 remaining same-island body intersections if final OVM pass"
+  },
+  {
+    "id": "WARD-04",
+    "scope": "follower/traveller/villager/messenger",
+    "severity": "major",
+    "defect": "Shoulder and waist fabric floated from earlier body bounding estimate",
+    "source_correction": "actual garment-surface triangle ray projection and continuous cloth shoulder bridge; independent role-specific tied shoulder knot, bundle, head wrap and scroll",
+    "validation": "actual four-view native-source C++ renders plus body-clothing intersection counts",
+    "status": "neutral contact gate scoped only; full cloth self/collision dynamics unverified"
+  },
+  {
+    "id": "ROYAL-05",
+    "scope": "Karthik",
+    "severity": "major",
+    "defect": "Floating/oversized signet, shiny detached-looking shoulder plates, face too long and thin",
+    "source_correction": "true index-section contour ring with clearance; matte gold panels derived directly from actual tailored cloth topology; ray-projected chest trim; natural jaw/eyes/brows and asymmetrical groom",
+    "validation": "zero signet and neutral skin-clothing contacts; hand closeups, direct Blender and C++ four views; exact equal-scale locked Krishna comparison",
+    "status": "limited visual/neutral contact gate verified; not artistic approval"
+  },
+  {
+    "id": "RIG-06",
+    "scope": "ten assigned roles",
+    "severity": "critical",
+    "defect": "Raw inward upper arm and some forearm motion intersected actual body/clothing",
+    "source_correction": "anatomical rest arm spacing and topology-adjacent weight smoothing; physically measured bounded corrective neighboring joint angles with exact primary-angle retention",
+    "validation": "raw failures retained in native QA; actual corrected target action contact and independent reopened readback; Karthik 75-frame native motion exact match",
+    "status": "scoped action proof only; arbitrary movements and hand-to-prop contact unverified"
+  },
+  {
+    "id": "FACE-07",
+    "scope": "ten assigned roles",
+    "severity": "major",
+    "defect": "Only neutral facial shape / preliminary blink, reduced expressive coherence",
+    "source_correction": "coordinated native shared skin/face shapes for smile, concern, focus, blink with actual eyelid occlusion and unchanged separate brows",
+    "validation": "actual rendered expressions, body self contact, final native packet readback",
+    "status": "closed-mouth expressive studies; full Telugu viseme and emotional scene acting unverified"
+  },
+  {
+    "id": "VIEW-08",
+    "scope": "ten assigned roles",
+    "severity": "medium",
+    "defect": "Three.js pose-selection button did not immediately redraw character",
+    "source_correction": "recompute actual mesh normals and bounding sphere and render on pose selection; embedded offline geometry",
+    "validation": "actual embedded vendor Three.js r180 CPU BufferGeometry, Raycaster, pose motion and neutral round trip",
+    "status": "CPU runtime verified; WebGL browser and Android interaction unverified (local browser executable absent; official download returned 403)"
+  }
+]

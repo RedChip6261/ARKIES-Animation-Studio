@@ -698,6 +698,11 @@ def body_garments(M,d,p,faces,j,arm):
   qback=surface_ray(clothpoints,clothfaces,queries,axis=1,toward=1)
   fold=.0015+.002*cos(6*pi*u)*(sin(pi*t[:,None])**.8)
   qfront[:,:,1]-=.005+fold;qback[:,:,1]+=.005+fold
+  if sty=='farmer':
+   # Actual native BVH detected eight rear shoulder cloth chord crossings at
+   # x=-.18,y=.058,z=1.31m despite positive vertex clearances. Local natural
+   # fabric shoulder allowance follows that measured rear surface.
+   qback[:,:,1]+=.012*ga(qback[:,:,0],-.181,.033)*ga(qback[:,:,2],1.307,.048)
   bridge=[]
   for t in lin(14)[1:-1]:
    qq=(1-t)*qfront[-1]+t*qback[-1]

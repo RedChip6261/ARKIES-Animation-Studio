@@ -1,0 +1,44 @@
+{
+  "role": "student",
+  "scope": "neutral Blender actual loop-triangle intersections between separate principal garment layers, unclassified intentional seams vs unwanted penetration",
+  "pairs": [
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 6,
+      "a_face_center_bbox_min_m": [
+        -0.164441779255867,
+        -0.12737514078617096,
+        0.7107420563697815
+      ],
+      "a_face_center_bbox_max_m": [
+        -0.164441779255867,
+        -0.12737514078617096,
+        0.7107420563697815
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 physically separated leg fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 14,
+      "a_face_center_bbox_min_m": [
+        -0.010357671417295933,
+        0.08555454760789871,
+        0.9278088212013245
+      ],
+      "a_face_center_bbox_max_m": [
+        0.022504085674881935,
+        0.09582158178091049,
+        0.9413380026817322
+      ]
+    }
+  ],
+  "overlap_pair_total": 20
+}

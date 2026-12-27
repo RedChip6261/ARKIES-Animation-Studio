@@ -1,6 +1,23 @@
 {
   "role": "boy",
   "native_neutral_skin_self_triangle_pairs": 0,
+  "native_neutral_body_clothing_triangle_pairs": 0,
+  "native_neutral_principal_cloth_self_triangle_pairs": 0,
+  "native_neutral_body_cloth_by_part": {
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+    "Wardrobe \u2022 belt woven edging": 0,
+    "Wardrobe \u2022 fitted cloth belt": 0,
+    "Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 hem woven border": 0,
+    "Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 tied waist sash": 0
+  },
+  "native_neutral_cloth_self_by_part": {
+    "Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+  },
   "targets": [
     {
       "bone": "RFinger2_2",

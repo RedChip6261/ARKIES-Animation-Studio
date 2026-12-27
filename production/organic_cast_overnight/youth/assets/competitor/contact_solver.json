@@ -1,0 +1,190 @@
+{
+  "role": "competitor",
+  "baseline": {
+    "self_pairs": 0,
+    "clothing_pairs": 0,
+    "cloth_self_pairs": 0,
+    "cloth_self_by_part": {
+      "Wardrobe \u2022 flared continuous woven tunic": 0,
+      "Wardrobe \u2022 physically separated leg fabric": 0,
+      "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+    },
+    "by_part": {
+      "Athlete \u2022 registration tag and arm wraps": 0,
+      "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+      "Wardrobe \u2022 belt woven edging": 0,
+      "Wardrobe \u2022 fitted cloth belt": 0,
+      "Wardrobe \u2022 flared continuous woven tunic": 0,
+      "Wardrobe \u2022 hem woven border": 0,
+      "Wardrobe \u2022 physically separated leg fabric": 0,
+      "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+      "Wardrobe \u2022 tied waist sash": 0
+    }
+  },
+  "tests": [
+    {
+      "primary": "RForearm",
+      "degrees": 17,
+      "axis": 0,
+      "raw": {
+        "self_pairs": 0,
+        "clothing_pairs": 0,
+        "cloth_self_pairs": 0,
+        "cloth_self_by_part": {
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        },
+        "by_part": {
+          "Athlete \u2022 registration tag and arm wraps": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 0,
+          "Wardrobe \u2022 fitted cloth belt": 0,
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 hem woven border": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+          "Wardrobe \u2022 tied waist sash": 0
+        }
+      },
+      "candidate_count": 0,
+      "best": {
+        "correction": [],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "cloth_self_pairs": 0,
+          "cloth_self_by_part": {
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          },
+          "by_part": {
+            "Athlete \u2022 registration tag and arm wraps": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+            "Wardrobe \u2022 tied waist sash": 0
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "primary": "LUpperArm",
+      "degrees": 13,
+      "axis": 2,
+      "raw": {
+        "self_pairs": 0,
+        "clothing_pairs": 411,
+        "cloth_self_pairs": 0,
+        "cloth_self_by_part": {
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        },
+        "by_part": {
+          "Athlete \u2022 registration tag and arm wraps": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 40,
+          "Wardrobe \u2022 fitted cloth belt": 19,
+          "Wardrobe \u2022 flared continuous woven tunic": 75,
+          "Wardrobe \u2022 hem woven border": 54,
+          "Wardrobe \u2022 physically separated leg fabric": 223,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+          "Wardrobe \u2022 tied waist sash": 0
+        }
+      },
+      "candidate_count": 1,
+      "best": {
+        "correction": [
+          [
+            "LShoulder",
+            0,
+            4
+          ]
+        ],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "cloth_self_pairs": 0,
+          "cloth_self_by_part": {
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          },
+          "by_part": {
+            "Athlete \u2022 registration tag and arm wraps": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+            "Wardrobe \u2022 tied waist sash": 0
+          }
+        },
+        "source": "previous candidate independently retested"
+      },
+      "pass": true
+    },
+    {
+      "primary": "RForearm",
+      "degrees": -12,
+      "axis": 0,
+      "raw": {
+        "self_pairs": 0,
+        "clothing_pairs": 0,
+        "cloth_self_pairs": 0,
+        "cloth_self_by_part": {
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+        },
+        "by_part": {
+          "Athlete \u2022 registration tag and arm wraps": 0,
+          "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+          "Wardrobe \u2022 belt woven edging": 0,
+          "Wardrobe \u2022 fitted cloth belt": 0,
+          "Wardrobe \u2022 flared continuous woven tunic": 0,
+          "Wardrobe \u2022 hem woven border": 0,
+          "Wardrobe \u2022 physically separated leg fabric": 0,
+          "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+          "Wardrobe \u2022 tied waist sash": 0
+        }
+      },
+      "candidate_count": 0,
+      "best": {
+        "correction": [],
+        "result": {
+          "self_pairs": 0,
+          "clothing_pairs": 0,
+          "cloth_self_pairs": 0,
+          "cloth_self_by_part": {
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+          },
+          "by_part": {
+            "Athlete \u2022 registration tag and arm wraps": 0,
+            "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+            "Wardrobe \u2022 belt woven edging": 0,
+            "Wardrobe \u2022 fitted cloth belt": 0,
+            "Wardrobe \u2022 flared continuous woven tunic": 0,
+            "Wardrobe \u2022 hem woven border": 0,
+            "Wardrobe \u2022 physically separated leg fabric": 0,
+            "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+            "Wardrobe \u2022 tied waist sash": 0
+          }
+        }
+      },
+      "pass": true
+    }
+  ],
+  "method": "Keep exact instructed primary joint rotation; evaluate bounded corrective degrees of freedom at parent shoulder/arm; choose minimal angular correction with zero actual mesh contact. If no solution, fail. No geometry hidden or shrunk."
+}

@@ -27,7 +27,11 @@ def clear():
     if k.name!='Basis':k.value=0
  bpy.context.view_layer.update()
 clear();rest,rf,rt=evalmesh(body)
-report={'role':role,'native_neutral_skin_self_triangle_pairs':nonadj(rt,rf),'targets':[]}
+bc={};bs={}
+for ob in ward:
+ _,cf,ct=evalmesh(ob);bc[ob.name]=len(rt.overlap(ct))
+ if ob.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic')):bs[ob.name]=nonadj(ct,cf)
+report={'role':role,'native_neutral_skin_self_triangle_pairs':nonadj(rt,rf),'native_neutral_body_clothing_triangle_pairs':sum(bc.values()),'native_neutral_principal_cloth_self_triangle_pairs':sum(bs.values()),'native_neutral_body_cloth_by_part':bc,'native_neutral_cloth_self_by_part':bs,'targets':[]}
 for name,ang in [('RFinger2_2',23),('LFinger3_2',22)]:
  clear();arm.pose.bones[name].rotation_euler.x=math.radians(ang);bpy.context.view_layer.update()
  p,f,T=evalmesh(body);ss=nonadj(T,f);cc={};cs={}

@@ -13,7 +13,9 @@ def evalpts(obj):
  m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
  q=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',q)
  return q.reshape(-1,3)
-bf=[tuple(x.vertices)for x in body.data.polygons];fsets=[set(x)for x in bf]
+def tri_faces_eval(obj):
+ m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles()
+ return [tuple(x.vertices)for x in m.loop_triangles]
 def principal_self(obj):
  m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles();q=evalpts(obj)
  faces=[tuple(x.vertices)for x in m.loop_triangles];ss=[set(x)for x in faces]
@@ -32,13 +34,13 @@ for i,t in enumerate(report['tests']):
   n,a,b,*_=sec
   obj=bpy.data.objects[n]
   P[a:a+b]=evalpts(obj)
- tree=BVHTree.FromPolygons([Vector(v)for v in evalpts(body)],bf,all_triangles=False,epsilon=0)
+ bf=tri_faces_eval(body);fsets=[set(x)for x in bf];tree=BVHTree.FromPolygons([Vector(v)for v in evalpts(body)],bf,all_triangles=True,epsilon=0)
  sp=sum(i<j and not fsets[i].intersection(fsets[j])for i,j in tree.overlap(tree))
  cloth={};cs={}
  for ob in bpy.data.objects:
   if ob.type!='MESH' or not ob.name.startswith(('Wardrobe','Royal','Envoy','Athlete')):continue
-  q=evalpts(ob);f=[tuple(v.vertices)for v in ob.data.polygons]
-  cloth[ob.name]=len(tree.overlap(BVHTree.FromPolygons([Vector(v)for v in q],f,all_triangles=False,epsilon=0)))
+  q=evalpts(ob);f=tri_faces_eval(ob)
+  cloth[ob.name]=len(tree.overlap(BVHTree.FromPolygons([Vector(v)for v in q],f,all_triangles=True,epsilon=0)))
   if ob.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic')):cs[ob.name]=principal_self(ob)
  np.savez_compressed(o/f'contact_action_{i}.npz',p=P,tri=source['tri'],c=source['c'])
  proof.append({'action':act,'primary_angle_deg':angle,'body_self_pairs':int(sp),'body_clothing_pairs':sum(cloth.values()),'principal_cloth_self_pairs':sum(cs.values()),'cloth_self_by_part':cs,'by_part':cloth,'packet':f'contact_action_{i}.npz','pass':not(sp+sum(cloth.values())+sum(cs.values()))})
