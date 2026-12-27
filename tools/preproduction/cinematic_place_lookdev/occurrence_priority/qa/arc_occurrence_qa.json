@@ -1,0 +1,1611 @@
+[
+  {
+    "occurrence_id": "E005_S2",
+    "canonical_location": "Roadside",
+    "family": "village_lane",
+    "source_sha256": "f77989a8d1e203b6d1e6e8134d56458085a055df56f4ca39ca7193aad3018237",
+    "actual_render_sha256": "6dc576e19e215dece6dd5d3f611d73b5cf7b8b6a86a6f6d9bdfa5f6a26f0a735",
+    "actual_decoded_pixel_sha256": "8f513d5c2815a26928bdf6829fbd0437afd76355e87a672692ae100eafc4a716",
+    "actual_blend_sha256": "fb69ca758d66f8bd71fc3bb9c3b1067aca31bdd4c78e3197fd1c784d9ca2d5ef",
+    "three_mesh_sha256": "825b2df9c769ae3ca07b49f2c3364ab7d814c5731eb44256c0a4f7ec7fd7a051",
+    "feature_groups": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "noon inherited proposed",
+      "camera": [
+        [
+          -2.4,
+          -6.2,
+          1.55
+        ],
+        [
+          -0.3,
+          0.7,
+          1.03
+        ],
+        38
+      ],
+      "stage": "Roadside two-character stage; near well proposal retained; reserve open center and close dusty-palm action; ring/actors not preplaced."
+    },
+    "source_correction": null,
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": {
+      "occurrence_id": "E005_S2",
+      "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+      "dressing_groups": 6,
+      "house_groups": 16,
+      "group_pair_tests": 96,
+      "intersecting_group_pairs": [],
+      "pass": true
+    },
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E005_S3",
+    "canonical_location": "Departing caravan",
+    "family": "road_camp",
+    "source_sha256": "36ce60a1af48f17aa7755de185159e747881082e6c6649c40a1a748529ee3faf",
+    "actual_render_sha256": "af60299b4b5c5eeb027d7023531977ade91a2936ad79bd7759e0bee0d9229dfc",
+    "actual_decoded_pixel_sha256": "01a5873f23d76f1ba18981089d3a3996cca0b6a8ff180f216352c03b078cccc2",
+    "actual_blend_sha256": "24edc1bf60ce788f5564258d4aadfb7daca429d2111f709bb1d73b71dc0646ff",
+    "three_mesh_sha256": "e031f6c78505f33becb739c5de45e73f2907b8ff39d861d23f48cdeef3060b92",
+    "feature_groups": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "noon inherited proposed",
+      "camera": [
+        [
+          3.3,
+          -8.2,
+          1.7
+        ],
+        [
+          0.1,
+          -2.1,
+          0.8
+        ],
+        34
+      ],
+      "stage": "Side view of departing caravan road and shelters; actual unlit ash fire ring, water storage and clear travel path. Moving cart remains separate approved prop."
+    },
+    "source_correction": null,
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E006_S1",
+    "canonical_location": "Village pond · sunset",
+    "family": "pond",
+    "source_sha256": "fce0b9830d1d0a8533e4efcff90a9fbdb994305e92c31f491356bc6bfa971c64",
+    "actual_render_sha256": "d579676c54b1cb457f5a2847e14ee7a0d0198f9a46c02e5e2b27cc3af90c5c8e",
+    "actual_decoded_pixel_sha256": "9323ac5c7643c94cf7153487626849ae86adaa239d9d8e8a1937e0e36479c8c4",
+    "actual_blend_sha256": "3c6660cea44f468fd205375531b65bfff060b854277d09528ae6492877b1c2d0",
+    "three_mesh_sha256": "dd525a69ba46b49597e139fd8ca0edbdf71b0c54c71a644990be55792796b23e",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P04"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "sunset",
+      "camera": [
+        [
+          2.2,
+          -9.6,
+          2.32
+        ],
+        [
+          -0.95,
+          0.4,
+          0.82
+        ],
+        30
+      ],
+      "stage": "Golden pond, neutral static practice target on dry margin, bank ledge and unobstructed pebble throwing area."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E006_S2",
+    "canonical_location": "Pond bank",
+    "family": "pond",
+    "source_sha256": "4f98342c2a6746b6e6b186aa3ec6b497b0241a5dbb487a15828d38e42a1786ab",
+    "actual_render_sha256": "aa946a8be7a78969e1aa9574a0357412b11d56451d6795d093374afcda001c02",
+    "actual_decoded_pixel_sha256": "a40b0ff656b363f540907da7ce52da523d6e6919626698def2bb191549d6302b",
+    "actual_blend_sha256": "20809fe883c913e12e0a986297ae574b7861acb6ae9747a4ad2b88717ccffd3c",
+    "three_mesh_sha256": "56a4de2d55a6dfc565537e9b16d5e91e47fc26e4beb9bab7e48a3bfb6c0fa324",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P04"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "sunset inherited proposed",
+      "camera": [
+        [
+          5.1,
+          -5.2,
+          1.28
+        ],
+        [
+          3.1,
+          -1.2,
+          0.63
+        ],
+        39
+      ],
+      "stage": "Side view of open bank ledge and path to allow actors stand and offer hand; same target/shore static proposal."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E006_S3",
+    "canonical_location": "Pond reflection",
+    "family": "pond",
+    "source_sha256": "288acf627132643d0d019f263ff196ffc721236f3c5e0e54efdcf4c28aff75d8",
+    "actual_render_sha256": "a04dfb5c6b17e4f80c2ee6b211a2c2a34e96fa9cfef28ee52b4567d591a97515",
+    "actual_decoded_pixel_sha256": "85595bbc4af625a6514278abd88328b33bc657a8ca044a0c292f75d6c5825b80",
+    "actual_blend_sha256": "9b178f175313d486c791c7edf30b4f403dd1cf426626ec12464991a3fa42818b",
+    "three_mesh_sha256": "a7b0c0d82754c4b25d74c0d0ff706d3270a47511664587c3ae85a51706083fb7",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P04"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "sunset inherited proposed",
+      "camera": [
+        [
+          -1.3,
+          -4.5,
+          0.72
+        ],
+        [
+          0.6,
+          -0.25,
+          0.4
+        ],
+        38
+      ],
+      "stage": "Low pond reflection and supported bank stone for cub; preserve access along shore. No character reflections or magic prepainted."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E007_S1",
+    "canonical_location": "Pond crossing · afternoon",
+    "family": "pond_crossing",
+    "source_sha256": "7fb33d79ad3b490a83b2b9e1b215b14fe6f372411665bee77d9cb2c20d4e8ef0",
+    "actual_render_sha256": "1cd8ea780ddfc087727658231e0321a2425c9d9b7fe2b312223a6f83b66c9924",
+    "actual_decoded_pixel_sha256": "91f876dd87f9d524473e6fb6d4148b015b1d905903f4a5c7fc963b4621f195b9",
+    "actual_blend_sha256": "1eede8ca3627412d56551a8dbe8bb56d7b5d90b5b5e707c4d62306a3de037545",
+    "three_mesh_sha256": "2370114c22adcd9cd92d0b7a0e4ddfbf18a51402dc03cd49b062282fbc662b34",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "afternoon",
+      "camera": [
+        [
+          3.25,
+          -7.7,
+          2.1
+        ],
+        [
+          0,
+          0.6,
+          0.78
+        ],
+        36
+      ],
+      "stage": "Wide swollen pond crossing: actual one narrow intact timber plank, supported by banks, broken adjacent remnants, near/far posts and floating leaves. Preserve plank approach."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E007_S1",
+      "check": "One continuous spanning timber board, actual supported two bank ends",
+      "board_width_mm": 564,
+      "board_length_mm": 7424,
+      "board_bottom_mm": 75,
+      "support_count": 2,
+      "support_vertical_overlap_mm": [
+        10,
+        10
+      ],
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E007_S2",
+    "canonical_location": "Crossing",
+    "family": "pond_crossing",
+    "source_sha256": "3d2a92464c0ff29694fd725539126f392c05008fdd8b572f01a37746c46e19b8",
+    "actual_render_sha256": "ac646623abcc8ab8cfbee68c4341b13be2066a076e52d45a6a12cf0d92e3c7de",
+    "actual_decoded_pixel_sha256": "c5030f94ede4cd91acc5122af0f36c48992fd4a1fc53c6623f525427b2598706",
+    "actual_blend_sha256": "183000c58facdb4e871506e1c84bd1b6e1d13d6c445d67e6c7ef63b256a38684",
+    "three_mesh_sha256": "1e6b6f1cc207a2b362c69d7f440bd904e1aebc483181155863a2b236dcc0793d",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "afternoon inherited proposed",
+      "camera": [
+        [
+          -2.1,
+          -5.5,
+          1.05
+        ],
+        [
+          0,
+          0.0,
+          0.72
+        ],
+        40
+      ],
+      "stage": "Near-post low crossing stage: one intact plank, exposed hand-support post, open actor grip zone. No animated flex or actors."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E007_S2",
+      "check": "One continuous spanning timber board, actual supported two bank ends",
+      "board_width_mm": 564,
+      "board_length_mm": 7424,
+      "board_bottom_mm": 75,
+      "support_count": 2,
+      "support_vertical_overlap_mm": [
+        10,
+        10
+      ],
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E007_S3",
+    "canonical_location": "Far bank",
+    "family": "pond_crossing",
+    "source_sha256": "36f8db2ebaa3c972f26f636fbef3fdd7529aa8c3013d770b33327b31a260f42a",
+    "actual_render_sha256": "b0001f126fe2b288c8528e528e807382e9099e8f91cdbf3301573519e8da8a56",
+    "actual_decoded_pixel_sha256": "c3d9bd9a5418bf62b50c153f6640d6bae91745b8321e0a5066ad5806ba1dce5b",
+    "actual_blend_sha256": "6cbdfb4b2a1aa20dcc844230675399a218225dfc1e5f25b3349ee58e30cfd88d",
+    "three_mesh_sha256": "3ab064f7f3c7fac662bd8f58b29fd459444d537b342e6d49340308adff5ae1fc",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "sunset proposed from explicit far-bank action",
+      "camera": [
+        [
+          2.7,
+          7.0,
+          1.72
+        ],
+        [
+          0,
+          -0.45,
+          0.72
+        ],
+        35
+      ],
+      "stage": "Reverse far-bank relief view, exact same plank and posts; warm setting sun cue and clear rest area."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E007_S3",
+      "check": "One continuous spanning timber board, actual supported two bank ends",
+      "board_width_mm": 564,
+      "board_length_mm": 7424,
+      "board_bottom_mm": 75,
+      "support_count": 2,
+      "support_vertical_overlap_mm": [
+        10,
+        10
+      ],
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E008_S1",
+    "canonical_location": "Krishna's room · midnight",
+    "family": "home_room",
+    "source_sha256": "b4fff87f5aaab463eac9615fd43c65780f780a3f3a6b62c947e6392e6dd1f7e9",
+    "actual_render_sha256": "02faa1f00892b3d6a4b259a6179792ed50e36f995c6950929629c68093b84e3b",
+    "actual_decoded_pixel_sha256": "d6c9ccea03b0f42eeb105189e8b1020896f36d2df95a23c925a179f8cba90c8e",
+    "actual_blend_sha256": "c622357985fae642da72d29e16e296d8986020c86cbc5c73e29cc91120a945cd",
+    "three_mesh_sha256": "66b8e9da74730893ac6ad5f9b42f80d40eafd73fd93dfefaf14ccd7fe78489a4",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "midnight",
+      "camera": [
+        [
+          1.8,
+          -6.2,
+          1.42
+        ],
+        [
+          1.0,
+          1.0,
+          0.92
+        ],
+        38
+      ],
+      "stage": "Actual roofed village room with true window opening, bed/blanket, chest, ajar threshold door and ordinary little oil lamp. No sleeping actor."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": {
+      "occurrence": "E008_S1",
+      "scope": "Actual evaluated native rear-wall mesh aperture rays; frame bars/door and full scene excluded.",
+      "aperture_rays_clear": 12,
+      "aperture_rays_total": 12,
+      "adjacent_solid_rays_blocked": 12,
+      "adjacent_solid_rays_total": 12,
+      "pass": true
+    },
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E008_S2",
+    "canonical_location": "Forest edge",
+    "family": "forest",
+    "source_sha256": "10749899fb3106b94ee03d8d6feef0b8b8f922bdfeddc1a87ec7aa5ff03da66e",
+    "actual_render_sha256": "8fe98decbd243ee34f9b0b0d4420f8c7cc8c6f015d166abf1710ab9fbe67e40c",
+    "actual_decoded_pixel_sha256": "adf7b91f9e6d06ed6a8dc41c38c4e7c83b00499e25e0ecc0efe2b74cda5f48af",
+    "actual_blend_sha256": "c607602e096fa8c1bab54e3ec2b003850f82cda1c6ddcf3f481e1d1b48fdc996",
+    "three_mesh_sha256": "f8036f7ceefb28fee4c9279a54041439027c34b74f31f73d667159db604fbbc3",
+    "feature_groups": [
+      "P02",
+      "P03",
+      "P04",
+      "P05"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01",
+      "P06"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "midnight inherited proposed",
+      "camera": [
+        [
+          0.4,
+          -6.7,
+          1.14
+        ],
+        [
+          -0.25,
+          1.55,
+          0.73
+        ],
+        36
+      ],
+      "stage": "Moonlit forest edge and left fork with actual roots and low brush; preserve worn footpath and actor-carried lamp route."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E008_S3",
+    "canonical_location": "Banyan approach",
+    "family": "tree_rest",
+    "source_sha256": "1e95fe05e3d45ea3e7948c36f24f094d2035cf024b2f1c8d1f21d43ee7213182",
+    "actual_render_sha256": "727554665952ffc4f4c4faeac82bab907028d5a61db4c16fc56be929019aef0f",
+    "actual_decoded_pixel_sha256": "5579abe435c04a3f3377b74ad096051b0c09377ae0fc888501eae789fd61857c",
+    "actual_blend_sha256": "cbf04167b022e2ca34a4b53faad7c48df0faf20dbc20f78a2e1272f85a00d2f2",
+    "three_mesh_sha256": "a83229007db844751b6d1028a9db1d9f9e0531cc849821b8a6b1f8932e863913",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P05"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P04"
+    ],
+    "scene_specific_director_proposal": {
+      "time": "midnight inherited proposed",
+      "camera": [
+        [
+          2.7,
+          -6.7,
+          1.18
+        ],
+        [
+          -0.1,
+          1.5,
+          1.7
+        ],
+        34
+      ],
+      "stage": "Huge banyan proposal with connected branches, hanging aerial roots and a real stone arch in a clear route. Relative tree height expanded per story, exact footprint unchanged."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": null,
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E009_S1",
+    "canonical_location": "Marri Mandapam · night",
+    "family": "temple",
+    "source_sha256": "729980ea42baaf7fc51367755456436f878ebb5c05007bd394e30b6458ae743a",
+    "actual_render_sha256": "5ab384c54451b441870b3817def4830182a2a788e7bc09009209fbd0f97c7aae",
+    "actual_decoded_pixel_sha256": "ee9e2ecf68d54e984a2a61fdb76ecbdb0a943e9e5e942b07b05bc3c6a42167dc",
+    "actual_blend_sha256": "4c30d8631b46abab39c9842d23bbe3ca305992010b890b064b62d3b8751c67e4",
+    "three_mesh_sha256": "812c695ad773b2323cc1a4de9aceae8323be1e7c4593066019b6983360b6e367",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night",
+      "camera": [
+        [
+          2.25,
+          -6.6,
+          1.2
+        ],
+        [
+          0,
+          1.6,
+          1.13
+        ],
+        38
+      ],
+      "stage": "Ruined mandapam and dark ancient earthen diya in actual stone niche; ordinary lit lamp nearby, supported altar, roots framing entrance."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E009_S1",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E009_S2",
+    "canonical_location": "Temple altar",
+    "family": "temple",
+    "source_sha256": "37da2f15017aef18d3a126d54735d2e8fdee86f823c78c5796bdbc811b44d231",
+    "actual_render_sha256": "d388a0bffa46437cbe9482c9544d506bd4fbe105dc6c747ec8d9ff5c9c4dfdf9",
+    "actual_decoded_pixel_sha256": "08bbb21b0ed47ba8100c1d7fd9d7af3f435477a941f7d2e7a92b3a25aa1787d7",
+    "actual_blend_sha256": "dd8db7ed1a4cccfe494b93717eceb4286b2e2f89bd6ce6b205580c7fe4f77a24",
+    "three_mesh_sha256": "0c1b3f8e9a279b60540f1bf1aed6ea44c7328424ac90acf1af34eb78bf00d8fa",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night inherited proposed",
+      "camera": [
+        [
+          1.1,
+          -2.2,
+          1.32
+        ],
+        [
+          0,
+          1.75,
+          1.04
+        ],
+        52
+      ],
+      "stage": "Closer altar/niche view for cautious hand movement; ancient wick remains unlit, ordinary lamp offset. No active energy or hand contact staged."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E009_S2",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E009_S3",
+    "canonical_location": "Entrance",
+    "family": "temple_steps",
+    "source_sha256": "b3e00d3589b6fb09dfd4839dde7aa12fb24879e44f5842cd4ac8eb509a56de3b",
+    "actual_render_sha256": "92d1a334a33d28501031461a42c76d7148ee58feb0c101b43f8ec2900838f924",
+    "actual_decoded_pixel_sha256": "820aa7beaf7c005650bc192d50eebb4e6b4fa751ea1426b65165d767d7e4b85d",
+    "actual_blend_sha256": "eb2bdaa887a437462d63d7b15809c934c9647e473c189ba1b148d41813f1b0da",
+    "three_mesh_sha256": "65ffb533f47a6606f61009ca5310e7fac2cb71d3eb3cc27af88c4c811e1babab",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night inherited proposed",
+      "camera": [
+        [
+          -2.0,
+          -5.5,
+          1.27
+        ],
+        [
+          0,
+          2.0,
+          1.45
+        ],
+        38
+      ],
+      "stage": "Temple entry with actual steps, structural stone frame, root silhouette and moonlit open doorway; reserve Tata approach, bell actor-held."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E009_S3",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P02 Door frame",
+          "vertical_span_mm": [
+            750,
+            3280
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar west",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Pillar east",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": null,
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E010_S1",
+    "canonical_location": "Temple doorway · night",
+    "family": "temple_steps",
+    "source_sha256": "0c12e57239560d3eac81ea2438f7d662151c04676e69a8fb6ba2a956aae9c5aa",
+    "actual_render_sha256": "e4ce5d28934b85932b6420eef10cfa8e9f8a95897b50a2f85bf25e9ce3a91e07",
+    "actual_decoded_pixel_sha256": "2935ad5ccaddbcb51416fa9e0ecb7140778d8c46ce12f22aefbc0b6d9b7bdbb0",
+    "actual_blend_sha256": "aa9959a175f17c9766deedda66e8d2301c03e4155ed44805ad01122a4b635216",
+    "three_mesh_sha256": "fa0e221f5abd9edff0dfc1a4e6b98d53fc4f9e51b4df8ea92287d93deed963dc",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night",
+      "camera": [
+        [
+          2.3,
+          -5.2,
+          1.35
+        ],
+        [
+          0,
+          1.6,
+          1.12
+        ],
+        39
+      ],
+      "stage": "Doorway meeting stage: actual mat, supported water pitcher/cup and ordinary lit small wick; clear respectful seating separation."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E010_S1",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P02 Door frame",
+          "vertical_span_mm": [
+            750,
+            3280
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar west",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Pillar east",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": null,
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E010_S2",
+    "canonical_location": "Pillar",
+    "family": "temple",
+    "source_sha256": "d9c2c07927f05fa67bf8e3a19fab2fb3ca8e4ef8627179194f9144ddd607ec84",
+    "actual_render_sha256": "ae296c5cf2da894757887b0b63888c3d719a6e14aeeb852d413a4ef09862341c",
+    "actual_decoded_pixel_sha256": "e47824ebd8414a01d5c2e5e6382eb371d3af8ff90416b01d2cbe516c0346d50f",
+    "actual_blend_sha256": "fb5d08bd02f613444aa9eed9714a539296ff83fcf39c3a1ac038caf2f1ccbab0",
+    "three_mesh_sha256": "682d51cfb64f4c4f38b53b444cb5d3b7f3ea3b036f9d04bf7390fa2e798b4140",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night inherited proposed",
+      "camera": [
+        [
+          -1.3,
+          -3.0,
+          1.35
+        ],
+        [
+          -3.1,
+          1.1,
+          0.83
+        ],
+        36
+      ],
+      "stage": "Pillar-side stage, ordinary lamp shifted to side near pillar, ancient diya remains unlit; actor-held cracked bell and palm untouched."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E010_S2",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E010_S3",
+    "canonical_location": "Altar",
+    "family": "temple",
+    "source_sha256": "81e5a3ed8f2b9a78652288be790dc2e2295e53af247ffc917aa5637901da418e",
+    "actual_render_sha256": "a4c962d1dc8341f8f16e1914c93ef2a22e8a1e4a46898e1adc62df41b17a55cd",
+    "actual_decoded_pixel_sha256": "6a28eac64abe29800c833602146dcc72f4f4f09173dd817463d6dbf5dfcb0ac1",
+    "actual_blend_sha256": "f94c4e9526a3f1b99f27b8c6a7ac869a4e9121f4f0b48b704a25df24f79675a1",
+    "three_mesh_sha256": "4bc7c994bf1e68a85452b04583e49216b5f2af0a4da90153003de94184b27273",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night inherited proposed from explicit dawn instruction",
+      "camera": [
+        [
+          -2.299999952316284,
+          0.699999988079071,
+          1.649999976158142
+        ],
+        [
+          0.0,
+          -3.700000047683716,
+          0.8500000238418579
+        ],
+        30
+      ],
+      "stage": "Reverse viewpoint toward open mandapam threshold/roots and exit route; preserve story direction home and no invented actor."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies. Prior reverse camera hidden behind altar plinth; moved actual camera to clear side aisle, seeing rooted exit and doorway prospect.",
+    "scoped_support_check": {
+      "occurrence": "E010_S3",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E011_S1",
+    "canonical_location": "Temple · following night",
+    "family": "temple",
+    "source_sha256": "f8c26d02e05ce879701a658132b96e7d74b27ee7985e8546635e2c85d16ac812",
+    "actual_render_sha256": "6de8988ee8fd3050772743111605839317169c940d2b4ffd1adfe2158472b082",
+    "actual_decoded_pixel_sha256": "9a4a129b38ef44919807bc11b6de8f9d52d1cb5a52a25a1fd652994fb6cae79a",
+    "actual_blend_sha256": "be6bb0bc67ce95140cb4dd974212fe42b81a609beccbbea288c91c37a1e8aece",
+    "three_mesh_sha256": "333be3881b2a822745c23202075a0779899636613c3972d0138bd4edd0ffabb3",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "following night",
+      "camera": [
+        [
+          2.1,
+          -6.2,
+          1.55
+        ],
+        [
+          0,
+          0.65,
+          1.0
+        ],
+        36
+      ],
+      "stage": "Wider night altar training stage: actual woven mat, small ash bowl, ordinary lamp and dark ancient wick, open sitting area."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E011_S1",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E011_S2",
+    "canonical_location": "Altar",
+    "family": "temple",
+    "source_sha256": "c31ccdbccd96324f6b7bf6bc1e2ac010045f0f5312c802a3266e289e37053162",
+    "actual_render_sha256": "68b78368b16679792a6625de153d5c6066e45531b6cebe8d8508b4eeeebf0904",
+    "actual_decoded_pixel_sha256": "24a0fe29b606ed27f01346002571afcbaf8802a520244fe305ff8e974082fe27",
+    "actual_blend_sha256": "e5ed89beebf682339e985d88ee0f19cd72e9cfcb21fdcd12bb703735061c3a35",
+    "three_mesh_sha256": "1607609c3e414a3467c56565ded6cf14e3b340c51bfbe8a8c7eba9d9d04224d4",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "following night inherited proposed",
+      "camera": [
+        [
+          1.8,
+          -3.8,
+          1.4
+        ],
+        [
+          0.2,
+          0.7,
+          0.55
+        ],
+        37
+      ],
+      "stage": "Closer altar dry wick, supported cool cloth near sitting mat, ash bowl and ordinary lamp off-axis; no ember/hand FX."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E011_S2",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E011_S3",
+    "canonical_location": "Temple passage",
+    "family": "temple_passage",
+    "source_sha256": "b7f8121950c1612215497a1544cedfe278189a77a500252b750dbd2b0e244a75",
+    "actual_render_sha256": "954292c790851d4efd4f7089062f11835f8170ee90e7df9d70b20f4b50ad144a",
+    "actual_decoded_pixel_sha256": "4dd87e25cd56f3030d2d4422c29ceb26c9d6932a26380aa8f778abeb14ec2df0",
+    "actual_blend_sha256": "2eda33c1e36b6f57f584fb88f6680e7d357746afda503ca3d3a1c4c53b5872e3",
+    "three_mesh_sha256": "1a0f7eb4a0d638745a911c39883bb909d5f3f896e0c3955eba2676b217410d0c",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "following night inherited proposed",
+      "camera": [
+        [
+          0,
+          -6.45,
+          1.1
+        ],
+        [
+          0,
+          1.8,
+          1.14
+        ],
+        34
+      ],
+      "stage": "Ruined passage with actual open recess frames instead of blocking slabs, side approach pillars, roots and outside warm lantern-like staging light only."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E011_S3",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P04 Recess A",
+          "vertical_span_mm": [
+            35,
+            1835
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P05 Recess B",
+          "vertical_span_mm": [
+            35,
+            1835
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Arch opening",
+          "vertical_span_mm": [
+            35,
+            2065
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": null,
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E012_S1",
+    "canonical_location": "Temple floor · night",
+    "family": "temple",
+    "source_sha256": "da32d481d2faa69aad0b168ba26f64865f9b71aec8ea48a8ddf6bcb976c45e0d",
+    "actual_render_sha256": "6a3aaf2a2be1ff27156d1b7b443be414f9a52d8741e8032c31ec835f4eee1885",
+    "actual_decoded_pixel_sha256": "7b2280520acfab097f2573c918ae8c925d4fc3d658f2f93f40c6e8c053993f07",
+    "actual_blend_sha256": "799c7aa5a9849430e00a81adbace9ba33e1be54f72f0d09803e35a6be7f6de9c",
+    "three_mesh_sha256": "b3fd2b8c5a81aa1131c66cd96518eaf868e4764da058e357a9f17266a45fe6e3",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night",
+      "camera": {
+        "location": [
+          0.0,
+          -1.2000000476837158,
+          2.609999895095825
+        ],
+        "direction": "down -Z",
+        "ortho_scale": 4.1
+      },
+      "stage": "Overhead-biased floor stage: actual abstract ash circles, small counting pebbles and mat near still-unlit ancient altar; no real ritual instruction or actor."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies. Prior high-angle crop cut the ash circles; actual below-roof orthographic top-down frame includes full mat and circles/pebbles. Actual overhead inspection found perfectly white ring lines looked plastic and partly intersected mat footprint. Replaced with matte irregular ash powder mesh and small flecks, placed clear of mat and widened camera. Exact temple floor/actor route untouched.",
+    "scoped_support_check": {
+      "occurrence": "E012_S1",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E012_S2",
+    "canonical_location": "Moonlit altar",
+    "family": "temple",
+    "source_sha256": "147e29a012689048d1ba5297110023a7bc4647f7ecfbc6a94a632eb0a7fda2e4",
+    "actual_render_sha256": "6448c217ac8304e07a0630990d8fa4872b8eb3d4ede780aa3044416e77d86833",
+    "actual_decoded_pixel_sha256": "8d24e375ac3dcec33b902741f0cfa8de1d22b1d1dde8f39821ebe0f85102aa85",
+    "actual_blend_sha256": "3f283e1f6e12936df7ae8a8806ea03b469bc2106879eb896cbad48bf7447088b",
+    "three_mesh_sha256": "1aea8a93b2fc9af90e0daec8b0af689ef07ff0344cac68fa623c3286acb423d2",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "night with pre-dawn cue proposed",
+      "camera": [
+        [
+          2.2,
+          -4.6,
+          1.65
+        ],
+        [
+          0,
+          1.0,
+          0.95
+        ],
+        36
+      ],
+      "stage": "Moonlit altar close view, abstract static time-passage staging with ordinary lamps, ancient wick still unlit, no magical flicker prepainted."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E012_S2",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P05 Pillar west",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar east",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P08 Front pillar",
+          "vertical_span_mm": [
+            220,
+            2870
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": {
+        "ancient_altar_materials": [
+          "stone",
+          "stone_dark",
+          "stone_pale",
+          "tile",
+          "wood_hi"
+        ],
+        "has_torch_mesh": false,
+        "pass": true
+      },
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  },
+  {
+    "occurrence_id": "E012_S3",
+    "canonical_location": "Temple steps",
+    "family": "temple_steps",
+    "source_sha256": "d8dc44af1f5a6e1353c69aab26efd77cebc3f6dd224e5773f47ccf64440119a8",
+    "actual_render_sha256": "934e37ad47be3c6b86521eb7c30859d056ba49f11d5a50b98a9dc0bfc77fb03f",
+    "actual_decoded_pixel_sha256": "3664a379d066a3b713c0c068d3d2e9ec9e9739e02c2a928aab189228f3d23aff",
+    "actual_blend_sha256": "532c552d3fabfce3f946088bf614a64e2268397da7f004078b2d306c70e5c893",
+    "three_mesh_sha256": "f9bfaf28c3c10b0633f7b88939190649af19d717028d6fc5d625caa73c4c230a",
+    "feature_groups": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "scene_specific_director_proposal": {
+      "time": "dawn proposed from morning sky/rooster",
+      "camera": [
+        [
+          3.0,
+          -6.8,
+          1.65
+        ],
+        [
+          0,
+          1.44,
+          1.02
+        ],
+        34
+      ],
+      "stage": "Dawn temple steps, actual supported water pitcher/cup at side, clear route to morning village, remaining actor performance pending."
+    },
+    "source_correction": "Targeted actual visual diagnosis: connected pillar support; closed rear wall mortar light leaks; organic curved reeds; water-bank join and coplanar cap corrected; banyan cavity open, forest path union, night lamp/window lighting and ordinary earthen diya anatomy improved where scene applies.",
+    "scoped_support_check": {
+      "occurrence": "E012_S3",
+      "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+      "column_checks": [
+        {
+          "feature": "P02 Door frame",
+          "vertical_span_mm": [
+            750,
+            3280
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P06 Pillar west",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        },
+        {
+          "feature": "P07 Pillar east",
+          "vertical_span_mm": [
+            750,
+            2950
+          ],
+          "positive_vertical_gaps_mm": [],
+          "pass": true
+        }
+      ],
+      "cold_ancient_wick": null,
+      "pass": true
+    },
+    "scoped_room_aperture_check": null,
+    "scoped_house_dressing_bvh": null,
+    "state": "EXACT_OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED",
+    "visual_approval": false
+  }
+]

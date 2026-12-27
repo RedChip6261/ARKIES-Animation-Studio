@@ -1,4 +1,6 @@
 # Exact occurrence-level scene direction recovery
+
+**Latest bounded update:** [23 additional actual first-arc location drafts through E012](FIRST_ARC_REVIEW.md), for a total of 33 exact staged occurrence previews. Earlier 10 source packages and native E002 checkpoint remain unchanged. The complete occurrence map now includes the expanded 33 actual images.
 **Additional bounded location milestone, all unapproved.** The earlier 70 family candidates and three exact native E002 source lookdev references remain unchanged.
 
 ## 324 exact occurrence mapping

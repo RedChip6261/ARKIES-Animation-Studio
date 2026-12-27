@@ -1,0 +1,613 @@
+[
+  {
+    "occurrence": "E007_S1",
+    "check": "One continuous spanning timber board, actual supported two bank ends",
+    "board_width_mm": 564,
+    "board_length_mm": 7424,
+    "board_bottom_mm": 75,
+    "support_count": 2,
+    "support_vertical_overlap_mm": [
+      10,
+      10
+    ],
+    "pass": true
+  },
+  {
+    "occurrence": "E007_S2",
+    "check": "One continuous spanning timber board, actual supported two bank ends",
+    "board_width_mm": 564,
+    "board_length_mm": 7424,
+    "board_bottom_mm": 75,
+    "support_count": 2,
+    "support_vertical_overlap_mm": [
+      10,
+      10
+    ],
+    "pass": true
+  },
+  {
+    "occurrence": "E007_S3",
+    "check": "One continuous spanning timber board, actual supported two bank ends",
+    "board_width_mm": 564,
+    "board_length_mm": 7424,
+    "board_bottom_mm": 75,
+    "support_count": 2,
+    "support_vertical_overlap_mm": [
+      10,
+      10
+    ],
+    "pass": true
+  },
+  {
+    "occurrence": "E009_S1",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E009_S2",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E009_S3",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P02 Door frame",
+        "vertical_span_mm": [
+          750,
+          3280
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar west",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Pillar east",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": null,
+    "pass": true
+  },
+  {
+    "occurrence": "E010_S1",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P02 Door frame",
+        "vertical_span_mm": [
+          750,
+          3280
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar west",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Pillar east",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": null,
+    "pass": true
+  },
+  {
+    "occurrence": "E010_S2",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E010_S3",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E011_S1",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E011_S2",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E011_S3",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P04 Recess A",
+        "vertical_span_mm": [
+          35,
+          1835
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P05 Recess B",
+        "vertical_span_mm": [
+          35,
+          1835
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Arch opening",
+        "vertical_span_mm": [
+          35,
+          2065
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": null,
+    "pass": true
+  },
+  {
+    "occurrence": "E012_S1",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E012_S2",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P05 Pillar west",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar east",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P08 Front pillar",
+        "vertical_span_mm": [
+          220,
+          2870
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": {
+      "ancient_altar_materials": [
+        "stone",
+        "stone_dark",
+        "stone_pale",
+        "tile",
+        "wood_hi"
+      ],
+      "has_torch_mesh": false,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "occurrence": "E012_S3",
+    "check": "Vertical support continuity of authored pillar / doorway / recess components; cold ancient altar wick not pre-lit",
+    "column_checks": [
+      {
+        "feature": "P02 Door frame",
+        "vertical_span_mm": [
+          750,
+          3280
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P06 Pillar west",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      },
+      {
+        "feature": "P07 Pillar east",
+        "vertical_span_mm": [
+          750,
+          2950
+        ],
+        "positive_vertical_gaps_mm": [],
+        "pass": true
+      }
+    ],
+    "cold_ancient_wick": null,
+    "pass": true
+  }
+]
