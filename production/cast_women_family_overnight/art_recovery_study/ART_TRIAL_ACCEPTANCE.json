@@ -1,0 +1,157 @@
+{
+  "original_checkpoint": "6d26bb7e2a6b95525791b9b25c66dce0566e8c4d",
+  "selected_art_review_only": {
+    "ila_art_style_trial_v3": {
+      "geometrySHA": "892dce9389e2856ef43208c9bdfbcd380909537a3bc9cd76465906fea4fc36b8",
+      "static_raw_self": 0,
+      "static_raw_cross": 0,
+      "linked_shape_max_error_m": 2.5506679435238766e-07,
+      "native_rig": {
+        "native": {
+          "skeleton_sha256": "083918e148f9bab653edc3b965466e609faf1b91bf71cead02595c73d6bfbabb",
+          "vertex_group_weight_entries": 175922,
+          "weight_sha256": "34cefe108cc93442cb30d441bd32e18f7430afd49e1521d8b56bb57c229785c6",
+          "rest_error_m": 2.5506679435238766e-07,
+          "preserved_shape_delta_error_m": 0
+        },
+        "native_expression_rig": {
+          "skeleton_sha256": "083918e148f9bab653edc3b965466e609faf1b91bf71cead02595c73d6bfbabb",
+          "vertex_group_weight_entries": 175922,
+          "weight_sha256": "34cefe108cc93442cb30d441bd32e18f7430afd49e1521d8b56bb57c229785c6",
+          "rest_error_m": 2.5506679435238766e-07,
+          "preserved_shape_delta_error_m": 3.725290298461914e-09
+        }
+      },
+      "reach": "PASS",
+      "hand": "PASS",
+      "blink": 12,
+      "strict_closed": "pass"
+    },
+    "tata_art_style_trial": {
+      "geometrySHA": "1a5e471112675903961741e38efc6bd603d82ba2a4035fc0fe4a2d1592aeb490",
+      "static_raw_self": 0,
+      "static_raw_cross": 0,
+      "linked_shape_max_error_m": 3.1680303891334916e-07,
+      "native_rig": {
+        "native": {
+          "skeleton_sha256": "2c95b70e8cd274e0097acd842b0c8df98e9730f0c1febd82ddeba7c60f67169a",
+          "vertex_group_weight_entries": 220913,
+          "weight_sha256": "555d4594a2466d572433510da9d94227e015b6febc15e3842118667019d487ac",
+          "rest_error_m": 3.1680303891334916e-07,
+          "preserved_shape_delta_error_m": 0
+        },
+        "native_expression_rig": {
+          "skeleton_sha256": "2c95b70e8cd274e0097acd842b0c8df98e9730f0c1febd82ddeba7c60f67169a",
+          "vertex_group_weight_entries": 220913,
+          "weight_sha256": "555d4594a2466d572433510da9d94227e015b6febc15e3842118667019d487ac",
+          "rest_error_m": 3.1680303891334916e-07,
+          "preserved_shape_delta_error_m": 7.450580596923828e-09
+        }
+      },
+      "reach": "PASS",
+      "hand": "PASS",
+      "blink": 12,
+      "strict_closed": "pass"
+    }
+  },
+  "user_artistic_approval": false,
+  "full_episode_dynamic_approval": false,
+  "library": [
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_ExactSource_Part01.zip",
+      "library_file_id": "libfile_e814df621db48191b3106253c49a80c3",
+      "bytes": 4201911,
+      "sha256": "ee79f125177ded87537bd16284e7ba196f9ee745aa1b1ee5d04ed9271247a83a"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_ExactSource_Part02.zip",
+      "library_file_id": "libfile_baa14923d6988191a461e4f502ae678a",
+      "bytes": 4201911,
+      "sha256": "ac6ea9c1ab362f4032e9d29f024e19ae92a60e595e3c85544c318908bdbc79dc"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_ExactSource_Part03.zip",
+      "library_file_id": "libfile_1c1aada1f3748191a46d5e2ee21779d2",
+      "bytes": 4201911,
+      "sha256": "2fe8510f87831aeaacfddb8116218f4e8d446a880498802e0663250cd83f64c9"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_ExactSource_Part04.zip",
+      "library_file_id": "libfile_ac2177846b8c8191b836a3698bb229d2",
+      "bytes": 242246,
+      "sha256": "2750c298d0700b770b0319e60168c5c6786cab0da9bb8295a11640be878c6df4"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_NativeMotion_Part01.zip",
+      "library_file_id": "libfile_bfbce89b0e8081919dddb85686c7e30a",
+      "bytes": 4201666,
+      "sha256": "9fbaf64727f5575da42389dc0c73e2e8819511b4c6592cf956347d6d99f56c2d"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_NativeMotion_Part02.zip",
+      "library_file_id": "libfile_e1eff9dee72881918848167fec87e2d8",
+      "bytes": 4201666,
+      "sha256": "c344ab5b5b8870bf7acc2921c615e4bb5f767a85e403d016a8ae44a5c954c4ad"
+    },
+    {
+      "name": "ARKIES_ArtTrial_ila_art_style_trial_v3_NativeMotion_Part03.zip",
+      "library_file_id": "libfile_8b4b57304d8c81919ab744ec5e4f69e2",
+      "bytes": 3657250,
+      "sha256": "ff8d4a4371d5d950a20a1a9839cbe908b1a13e6a3aa5efaf892315a102de836b"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_ExactSource_Part01.zip",
+      "library_file_id": "libfile_08a6f056a4008191ac1a4a023763f297",
+      "bytes": 4201888,
+      "sha256": "1d8f7ea750ba8a0a8a7536e68be7e7c8d423a58a026296e4991248452cb24ca1"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_ExactSource_Part02.zip",
+      "library_file_id": "libfile_84b0f4e819508191a8896ef57e0050d2",
+      "bytes": 4201888,
+      "sha256": "259562ea7dbab95bff744256db6186236fe6b930e8b3b9be47723f32841b128a"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_ExactSource_Part03.zip",
+      "library_file_id": "libfile_4390b1a88d488191931276e92bf0cad2",
+      "bytes": 4201888,
+      "sha256": "b0f41e9237ccb6596dae21bf73cb550a63bf8b7b6e2f9234b48f84cf6bd83a36"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_ExactSource_Part04.zip",
+      "library_file_id": "libfile_c31d29470c708191be41104d3b63e92f",
+      "bytes": 3503057,
+      "sha256": "daa31c43992120b2a72889f9d6bc700f4b8cc354100dbce11f87089339d0692b"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_NativeMotion_Part01.zip",
+      "library_file_id": "libfile_5360df96143c8191909f780a8df35fe7",
+      "bytes": 4201900,
+      "sha256": "afa4decc31131c9a64f48c281144b5882a6e5d06653f6e2443f5cbf7c61bd117"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_NativeMotion_Part02.zip",
+      "library_file_id": "libfile_51cad6854ab4819180e20a1fe10917c1",
+      "bytes": 4201900,
+      "sha256": "82c42523fb3eb924aabec7987672affc212d6d155ecdd1f19da6094acbf58f0c"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_NativeMotion_Part03.zip",
+      "library_file_id": "libfile_bdb8c09509408191be66d040287c1674",
+      "bytes": 4201900,
+      "sha256": "d7f88a28bed6e33f1c430042fa61f01cfb41cd94f7e8e1139aec3ba4833cb119"
+    },
+    {
+      "name": "ARKIES_ArtTrial_tata_art_style_trial_NativeMotion_Part04.zip",
+      "library_file_id": "libfile_6e769b6533508191bce92bb1bc1ebd88",
+      "bytes": 1863890,
+      "sha256": "ff7d1b00af4bf157e0a35b9965f71381dd1f338f63bd79bab9eb0a2bfd40cd80"
+    },
+    {
+      "name": "ARKIES_ArtTrial_Comparison_Review.zip",
+      "library_file_id": "libfile_8bdd9c0f11008191a9c043fd7ed2c24d",
+      "bytes": 2242963,
+      "sha256": "eb3308edde7cc32f7733d9cb39cf8b5ab3be6199b9343af05ca42e0cd96c1b4c"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "verdict": "pass",
+  "blender": "4.3.2",
+  "file": "tata_art_style_trial_native.blend",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1.0,
+  "summary": {
+    "total": 1,
+    "pass": 1,
+    "fail": 0,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "Anatomy • integrated CC0 body and original head",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 20068,
+        "edges": 40288,
+        "faces": 20222,
+        "tri": 326,
+        "quad": 19882,
+        "ngon": 14,
+        "face_islands": 1,
+        "epsilon": 1.7508705667825888e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            4231,
+            8906
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40132,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 20068,
+        "edges": 40288,
+        "faces": 20222,
+        "tri": 326,
+        "quad": 19882,
+        "ngon": 14,
+        "face_islands": 1,
+        "epsilon": 1.75087061513302e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            4231,
+            8906
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40132,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=2",
+        "evaluated.nonconvex_or_flat_quads=2"
+      ],
+      "degraded_reasons": []
+    }
+  ]
+}
