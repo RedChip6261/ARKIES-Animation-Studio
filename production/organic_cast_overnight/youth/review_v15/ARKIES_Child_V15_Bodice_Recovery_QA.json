@@ -1,0 +1,81 @@
+{
+  "role": "child",
+  "version": "child_bodice_v15",
+  "source_native_sha256": "c3394c807368c9a7cd39dfeffa6efcb2d6cdf88cef4337872f76dc74e3a74104",
+  "source_geometry_sha256": "2248b0d1b781686962cb2df78376a2c6f3899bd18df580a81dfd09205492664a",
+  "visual_status": "Actual front/three-quarter/profile body inspection: corrected relaxed woven front without visible prior localized raised circular shapes; visual approval remains pending.",
+  "before_source": "V14 measured child, preserved unchanged; previous experiments V1-V5 rejected",
+  "root_cause": "Inherited dense local torso topology and pointwise cloth following created unnatural localized garment contours; not renderer or camera issue.",
+  "source_correction": "Bounded harmonic redistribution and smooth age-appropriate torso area, modest loose woven garment; only these three actual mesh sections changed. Face, hair, limbs, body height, skirt/belt/hem, entire triangle topology and all other position/color sections exact.",
+  "changed": [
+    {
+      "section": "Anatomy \u2022 integrated CC0 body and original head",
+      "positions_changed": 413,
+      "vertex_colors_changed": 388,
+      "max_mm": 15.467272758483887,
+      "source_bounds_changed": [
+        [
+          -0.08751124888658524,
+          -0.09028217941522598,
+          0.791215717792511
+        ],
+        [
+          0.08751124888658524,
+          -0.03191518038511276,
+          0.9257907271385193
+        ]
+      ]
+    },
+    {
+      "section": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "positions_changed": 472,
+      "vertex_colors_changed": 390,
+      "max_mm": 16.0216064453125,
+      "source_bounds_changed": [
+        [
+          -0.09878219664096832,
+          -0.10368713736534119,
+          0.7749507427215576
+        ],
+        [
+          0.0988193154335022,
+          -0.01858396828174591,
+          0.948890209197998
+        ]
+      ]
+    },
+    {
+      "section": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+      "positions_changed": 152,
+      "vertex_colors_changed": 0,
+      "max_mm": 0.937667965888977,
+      "source_bounds_changed": [
+        [
+          -0.06377139687538147,
+          -0.07863404601812363,
+          0.9261921644210815
+        ],
+        [
+          0.06283130496740341,
+          -0.044660892337560654,
+          0.9592773914337158
+        ]
+      ]
+    }
+  ],
+  "same_triangle_indices": true,
+  "all_other_sections_position_color_exact": true,
+  "actual_neutral_scope_zero": true,
+  "arm_endpoint_pass": 3,
+  "finger_target_pass": 2,
+  "expression_readback_pass": 4,
+  "belt_state_pass": 4,
+  "outer_tunic_state_pass": 4,
+  "strict_skin_topology_pass": true,
+  "principal_cloth_topology_pass": true,
+  "raw_source_reproduction_exact": true,
+  "three_cpu_pass": true,
+  "native_direct_render_count": 4,
+  "visual_approval": false,
+  "limitations": "No arbitrary full motion, objects, full Telugu lip sync, character interactions or WebGL browser claim. Hidden lower-tuck unclassified contact records retained; scoped tests only."
+}

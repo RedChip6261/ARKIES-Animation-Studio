@@ -1,0 +1,38 @@
+{
+  "role": "child",
+  "source_file": "child_studio_review.blend",
+  "source_sha256": "c3394c807368c9a7cd39dfeffa6efcb2d6cdf88cef4337872f76dc74e3a74104",
+  "raw_geometry_sha": "2248b0d1b781686962cb2df78376a2c6f3899bd18df580a81dfd09205492664a",
+  "rendered": [
+    {
+      "view": "body_front",
+      "path": "child_body_front.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "2da421a8bc691adac735e7782471b4de15429f8d09a773a2e372a2e97b5167f1"
+    },
+    {
+      "view": "body_3quarter",
+      "path": "child_body_3quarter.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "48b4e8dedcb033d7eccbf2c24e82fec72405e97715a8b36a6711dc908b2e67e5"
+    },
+    {
+      "view": "body_profile",
+      "path": "child_body_profile.png",
+      "resolution": [
+        540,
+        800
+      ],
+      "sha256": "88da950ede74ac4c293225e17e82d41234d865fc0e1235aa6e82da8cb0d186a3"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

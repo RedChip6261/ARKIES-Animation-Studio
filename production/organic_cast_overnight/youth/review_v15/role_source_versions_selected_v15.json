@@ -1,0 +1,99 @@
+{
+  "candidate_approval": false,
+  "locked_original_krishna_glb_blob": "d22691603b67d821eef552411b666459cd30a14e",
+  "locked_krishna_sheet_blob": "a54375fc1795c7ca4c7c6943010593c8fb29c309",
+  "locked_shiva_sheet_blob": "96499e0eff43059644d5b42403e59ddf28b3f7f6",
+  "roles": [
+    {
+      "role": "karthik",
+      "candidate_version": "royal_waist_v14",
+      "source_root": "versions/royal_waist_v14/src",
+      "asset_root": "versions/royal_waist_v14/assets/karthik",
+      "native_asset_sha256": "86a913d9ea534a251b208350749b6de89e6400816bf79cd283b6e0c66b310331",
+      "raw_geometry_sha256": "1e2d3a968c838bde1b091473ec55812aef7b74f38242c5484835c5f57a3f2f24",
+      "visual_approval": false
+    },
+    {
+      "role": "karthik_follower",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/karthik_follower",
+      "native_asset_sha256": "c509075be43cfa5521244f70b4ffb936cae1481e94355001145744f0c3256170",
+      "raw_geometry_sha256": "a4fa6ab6f7ca21be501c1c38c0a0f9f66115ef04fb50d4a7e269555553131e70",
+      "visual_approval": false
+    },
+    {
+      "role": "student",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/student",
+      "native_asset_sha256": "39c66d5cb9e0dc78b6c80a5d7c971dccf15905e38b3ae4f9fa92cee5dd847829",
+      "raw_geometry_sha256": "59d1df6c3c4810c9a7038d4ca2b6761bb316a64b2462f2dec58c4692bc263c3a",
+      "visual_approval": false
+    },
+    {
+      "role": "competitor",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/competitor",
+      "native_asset_sha256": "4622b831df9483dcb3d0a7ca6a00f823f365b5320ebc34586add07c610fffa4d",
+      "raw_geometry_sha256": "b59fd36ae1a7d0fb858212ff960cb27db304ccd09bfd66075021637174ec37b8",
+      "visual_approval": false
+    },
+    {
+      "role": "boy",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/boy",
+      "native_asset_sha256": "1a889e269468cfead94b983fbfbb1c0ebea2599229df26ac74130ba5a5763731",
+      "raw_geometry_sha256": "b1fca56646e1827fbed101cf2516088ede1d170fde55570d9e510c71c3d328f0",
+      "visual_approval": false
+    },
+    {
+      "role": "child",
+      "candidate_version": "child_bodice_v15",
+      "source_root": "versions/child_bodice_v15/src",
+      "asset_root": "versions/child_bodice_v15/assets/child",
+      "native_asset_sha256": "c3394c807368c9a7cd39dfeffa6efcb2d6cdf88cef4337872f76dc74e3a74104",
+      "raw_geometry_sha256": "2248b0d1b781686962cb2df78376a2c6f3899bd18df580a81dfd09205492664a",
+      "visual_approval": false
+    },
+    {
+      "role": "traveller",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/traveller",
+      "native_asset_sha256": "419f316c509b08843040258e6189ba45fdf1419d36e61014ed2fac56edc04cc5",
+      "raw_geometry_sha256": "f4083e9e00766d617696f0ad84d7b095ebd8f6e1abc679edf587a93cb77266e7",
+      "visual_approval": false
+    },
+    {
+      "role": "villager",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/villager",
+      "native_asset_sha256": "df993122da6f0664d6556bf90e7819e3596fdc7b42c2356de350158ce158dea5",
+      "raw_geometry_sha256": "37a21cab73fca55b9bfc6bde2aba9aab19a8e65b361a2729aea735358a7c608f",
+      "visual_approval": false
+    },
+    {
+      "role": "attendant",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/attendant",
+      "native_asset_sha256": "f22a3a614a1e8494fbc11b0a389dd8c62e7856ef0a86439e81ca1f6308650b4a",
+      "raw_geometry_sha256": "2bc1fe40a24d8dd95d93f54a20fd872f78b15fa463abf52eba53bd1a34f71fb0",
+      "visual_approval": false
+    },
+    {
+      "role": "messenger",
+      "candidate_version": "natural_v14",
+      "source_root": "versions/natural_v14/src",
+      "asset_root": "versions/natural_v14/assets/messenger",
+      "native_asset_sha256": "e8ae87cccfa5a2fb12813cebcb910b0f8516a56e118e079602159aa7b4770375",
+      "raw_geometry_sha256": "55554d888a18a4ef22c4a894920cc0fad3685c6ee66a15ffc67c90a746ba902c",
+      "visual_approval": false
+    }
+  ],
+  "update_scope": "Child alone updated to V15; all other V14 selections and locked original references unchanged. No user approval."
+}
