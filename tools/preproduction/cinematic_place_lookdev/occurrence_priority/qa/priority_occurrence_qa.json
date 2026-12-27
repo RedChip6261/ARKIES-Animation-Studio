@@ -1,0 +1,298 @@
+[
+  {
+    "occurrence_id": "E001_S1",
+    "canonical_location": "Village testing courtyard · morning",
+    "family": "testing",
+    "exact_metadata_sha256": "e5dfd354bd01ba54f24fe82a7fde7596360a3a83e47f05afef66daf8124cfcd3",
+    "actual_render_sha256": "208cb3441a319300abce3ae1ee5313b34d675c381fcbf547010b29c607de5160",
+    "actual_pixel_sha256": "a1f3cdf203ccfbe0095a6329ffa003e79591ecb6db72e984c8e0234bff7e39a6",
+    "actual_blend_sha256": "3741658b8aa096f5a750adcf433a48e4478793fc4c62bd009c2ce6e3e4592d3a",
+    "three_sha256": "3a6829f4743c129745ca0abde3897642681ad6768d10da5427990c0d1337774b",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "stone_support_scope": {
+      "feature": "P03 Test stone",
+      "support": "P02 Dais",
+      "bottom_z": 0.385,
+      "support_top_z": 0.385,
+      "gap_mm": 0.0
+    },
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E001_S2",
+    "canonical_location": "Courtyard",
+    "family": "testing",
+    "exact_metadata_sha256": "18e025a520b6e7de3b49cbd0580a871df81eef43eaee4d031a9cda3c885e494d",
+    "actual_render_sha256": "c66efde6cb90cc768cb1902e8e00ee315aa1b8f391de144309481186b665f799",
+    "actual_pixel_sha256": "73d406ebbdbe7971025eef93b01bcdfc31cc57080071394afa5fa748a30204ad",
+    "actual_blend_sha256": "46b621556802229ce36cc27614a8be2adcdebc072585d9ba9e5defa6ab93ceff",
+    "three_sha256": "532765b98f9a6aee522a29a27a80e98daffbf5a1cf8bff5de9686292c26f7b49",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "stone_support_scope": {
+      "feature": "P03 Test stone",
+      "support": "P02 Dais",
+      "bottom_z": 0.385,
+      "support_top_z": 0.385,
+      "gap_mm": 0.0
+    },
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E001_S3",
+    "canonical_location": "Courtyard exit",
+    "family": "village_lane",
+    "exact_metadata_sha256": "ec2fa4c83df9d7f1e46287cd29d15cb74f0124a1ff3b8132162f978e228ddb46",
+    "actual_render_sha256": "b0ba7f6ccc70c38a9df7cd3cca42eff071211a2e3047bf3d64a9fedde5c53caa",
+    "actual_pixel_sha256": "e70b31954bcbbfe4644463fe71c76d7e1ded251e085181813f4c0d06a2fc5574",
+    "actual_blend_sha256": "17eccfe0cf899641728cc0149f5563b322376440a1c939f3adcab2fb2c74b97c",
+    "three_sha256": "db3895e8e8d670a16fe14a533c201178b902ea19f61b0456441974ced376bedc",
+    "feature_ids_represented": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "stone_support_scope": null,
+    "frontage_dressing_clearance_scope": {
+      "occurrence_id": "E001_S3",
+      "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+      "dressing_groups": 5,
+      "house_groups": 16,
+      "group_pair_tests": 80,
+      "intersecting_group_pairs": [],
+      "pass": true
+    },
+    "visual_correction": "Actual native evaluated BVH found noticeboard wood/blank papers intersecting P02 house facade. Shifted all board/post/paper geometry +0.36m within exact adjacent veranda footprint, leaving all authored feature geometry and other props unchanged. Rerender and BVH recheck required.",
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E003_S1",
+    "canonical_location": "Village footpath · afternoon",
+    "family": "village_lane",
+    "exact_metadata_sha256": "4f9596fc06c72303082d1a4af3ee168adccd7b42d16d52995f9d03769d240ac7",
+    "actual_render_sha256": "8f0a8050e13170abd7bf88253ffed7a628fc4c02c0ba40ef1f0dd0fc2cafbcc7",
+    "actual_pixel_sha256": "9582e493df257aaf1ffc401ec87ebaef7a43d224f719e9215f2d47b57f8970b7",
+    "actual_blend_sha256": "d5d2e2503245eb7bcb0e8ef0d34b5afe0d59696a6213418ad51ddc906dd94642",
+    "three_sha256": "50a1e2d02bfa4648af4acd00ff7e1b5c3097779e146ac26f4d63776999a7a2f3",
+    "feature_ids_represented": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "stone_support_scope": null,
+    "frontage_dressing_clearance_scope": {
+      "occurrence_id": "E003_S1",
+      "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+      "dressing_groups": 7,
+      "house_groups": 16,
+      "group_pair_tests": 112,
+      "intersecting_group_pairs": [],
+      "pass": true
+    },
+    "visual_correction": "Repositioned grass or food-sharing stone clear of exact P03 frontage mesh; adjusted camera to show actual focal objects.",
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E003_S2",
+    "canonical_location": "Under a tree",
+    "family": "tree_rest",
+    "exact_metadata_sha256": "ae10b6f1c4ae7eb2892d9fd81b38ca5b89b188e0351a2ac4a5b32e9a4cdc3950",
+    "actual_render_sha256": "45bae90423c21a41347c9f1db682d4e9bf0df62785242589bf45d24d2f819fb5",
+    "actual_pixel_sha256": "1e79c8c82d6762b5f5a5162f5d4dc4bf744d867fa184d88da1c6b7a1f4672af2",
+    "actual_blend_sha256": "ff6a708a6f5cf305caf7fc9451bfb8f10aa5a7aa82c7a139168b4cfd812eb674",
+    "three_sha256": "438a72f985a5934afab999fd1dda41b15c52226660c8af18b54ed8167245de7f",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P05"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P04"
+    ],
+    "stone_support_scope": null,
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E003_S3",
+    "canonical_location": "Pathside",
+    "family": "village_lane",
+    "exact_metadata_sha256": "f5b83dea565850f3cdef11a722a83ebd7afb84e25ba6267a7e9d135b722c4a86",
+    "actual_render_sha256": "f15f330b8eed2f5ff6965a28c58480ff99324592a7705fc271c23996f06fb95c",
+    "actual_pixel_sha256": "d3e5fe665cc863ab6ffb4ed93af3f96372c996ea45e3624360f4f85be31fcad5",
+    "actual_blend_sha256": "5830004e90d3c2dbf543729d334b1a6d1db52e3bc1a1d6d847289d1a085875df",
+    "three_sha256": "43a0e63eb25a1b1de45a2be93f3f0163b61c3ba12a0c1913d3e0172e721fcd8e",
+    "feature_ids_represented": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "stone_support_scope": null,
+    "frontage_dressing_clearance_scope": {
+      "occurrence_id": "E003_S3",
+      "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+      "dressing_groups": 6,
+      "house_groups": 16,
+      "group_pair_tests": 96,
+      "intersecting_group_pairs": [],
+      "pass": true
+    },
+    "visual_correction": "Repositioned grass or food-sharing stone clear of exact P03 frontage mesh; adjusted camera to show actual focal objects.",
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E004_S1",
+    "canonical_location": "Village test stone · next morning",
+    "family": "testing",
+    "exact_metadata_sha256": "ed6e11aec1a6dfec461f8554414340d9ea74394fb250c8a97071002aeceac15a",
+    "actual_render_sha256": "7ad18b826c288562a84e6100d45efd7f4138d92f91c04d7cac62170e2851afea",
+    "actual_pixel_sha256": "5fdc1cd19474b00dc0706325ace32a3e497456dbd7e4d7520b7bbb6ed27222c8",
+    "actual_blend_sha256": "48671ee7e331f51f51d1400e13f987ef15113ba79c2931aff68a9ceb904a9154",
+    "three_sha256": "b34d008d285c4d3175b9cd9d0d9b0387f106ac7e62c15fb5d0fe2ad14e017bb4",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "stone_support_scope": {
+      "feature": "P03 Test stone",
+      "support": "P02 Dais",
+      "bottom_z": 0.385,
+      "support_top_z": 0.385,
+      "gap_mm": 0.0
+    },
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E004_S2",
+    "canonical_location": "Testing dais",
+    "family": "test_dais",
+    "exact_metadata_sha256": "b5ea87b94533ff52207bb0d49bf67249858ab8fa0776b5a66d7ac1549eb81287",
+    "actual_render_sha256": "b7dec993f36624db9c853b36c5ea18e049d342c294e39f2f4fbaf9e7392b1d56",
+    "actual_pixel_sha256": "7b1c981f2d1822f1089539c0208b32bdcb9385c169d36ae9e10691dedf636cd4",
+    "actual_blend_sha256": "195d825115e594e0da721ab917e9c06b2bba22ffe608aafc947dac6f4713b1a6",
+    "three_sha256": "de410f1575a56a05b9723f75d1d5389803e2cd6fca064167684091008c4e79a5",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "stone_support_scope": {
+      "feature": "P02 Measuring stone",
+      "support": "P01 Platform",
+      "bottom_z": 0.5,
+      "support_top_z": 0.5,
+      "gap_mm": 0.0
+    },
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E004_S3",
+    "canonical_location": "Dais steps",
+    "family": "test_dais",
+    "exact_metadata_sha256": "499935e7122936abe8151077c676b891b3e904d1287fb139324c56a5f0c66016",
+    "actual_render_sha256": "b9c220b6fed00ccca23fd157018d90460191d87775c20350c44119d522a1b0ed",
+    "actual_pixel_sha256": "a29448df26ebe6cf00206cd1b91a1b1a00b6f738dc7683d28213c12c5b57d0d2",
+    "actual_blend_sha256": "5b37a453ac4dc248495debad4e11a4aa9e1b4f4e7264abb2cae50c9b37f54f13",
+    "three_sha256": "b0b0c1a67a6d52b61cdb424ddce9d7a479b339c1d9352ad56c5123e374a92264",
+    "feature_ids_represented": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [],
+    "stone_support_scope": {
+      "feature": "P02 Measuring stone",
+      "support": "P01 Platform",
+      "bottom_z": 0.5,
+      "support_top_z": 0.5,
+      "gap_mm": 0.0
+    },
+    "frontage_dressing_clearance_scope": null,
+    "visual_correction": null,
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  },
+  {
+    "occurrence_id": "E005_S1",
+    "canonical_location": "Village road · noon",
+    "family": "village_lane",
+    "exact_metadata_sha256": "696c0b79d53d95a9e32abbf15d02440fde9cb6d37adabb913cb082861a8806e4",
+    "actual_render_sha256": "2658b2c28dd7a7a44c288b3ea907ccc36423fc223064930d88811220e81eaf9a",
+    "actual_pixel_sha256": "ef3384480a61d3c6254e42aff617fb69d68a3372164b3b6954973f3d50413a16",
+    "actual_blend_sha256": "5ec98fa988167e2232f582df5f825698aef936747c2d672f367d5dfcd677135f",
+    "three_sha256": "809e36c4488decfd168c76e2cfcfe59d98a266e7a50061ddb4dd964577c35bb9",
+    "feature_ids_represented": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "shared_WORLD_path_patch_ids": [
+      "P01"
+    ],
+    "stone_support_scope": null,
+    "frontage_dressing_clearance_scope": {
+      "occurrence_id": "E005_S1",
+      "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+      "dressing_groups": 6,
+      "house_groups": 16,
+      "group_pair_tests": 96,
+      "intersecting_group_pairs": [],
+      "pass": true
+    },
+    "visual_correction": "Widened actual arrival view so story-mentioned well and clear lane visible. Actual second visual review found left edge still partially cut; wider 28mm camera from slightly further left, no geometry changed.",
+    "state": "OCCURRENCE_CINEMATIC_DRAFT_UNAPPROVED"
+  }
+]

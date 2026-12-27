@@ -1,0 +1,30 @@
+{
+  "occurrence_id": "E001_S3",
+  "scope": "Evaluated native Blender mesh BVH: all DRESSING groups versus exact P02/P03 house frontage meshes. Not general collision guarantee or character test. Mesh surface intersections only.",
+  "dressing_groups": 5,
+  "house_groups": 16,
+  "group_pair_tests": 80,
+  "intersecting_group_pairs": [
+    {
+      "dressing": "DRESSING | E001_S3 | wood",
+      "house": "P02 House frontage A | plaster",
+      "overlap_pairs": 28
+    },
+    {
+      "dressing": "DRESSING | E001_S3 | wood",
+      "house": "P02 House frontage A | stone",
+      "overlap_pairs": 40
+    },
+    {
+      "dressing": "DRESSING | E001_S3 | wood_hi",
+      "house": "P02 House frontage A | plaster",
+      "overlap_pairs": 12
+    },
+    {
+      "dressing": "DRESSING | E001_S3 | paper",
+      "house": "P02 House frontage A | plaster",
+      "overlap_pairs": 8
+    }
+  ],
+  "pass": false
+}
