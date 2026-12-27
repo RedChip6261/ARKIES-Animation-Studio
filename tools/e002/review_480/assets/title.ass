@@ -1,0 +1,17 @@
+[Script Info]
+Title: E002 — నల్ల దారం
+ScriptType: v4.00+
+PlayResX: 480
+PlayResY: 854
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Number,DejaVu Sans,21,&H009EE2FF,&H000000FF,&H40281513,&H80211413,-1,0,0,0,100,100,3,0,1,1.6,1.2,5,10,10,0,1
+Style: Name,Noto Sans Telugu,56,&H00E7F7FF,&H000000FF,&H20271817,&H85211513,-1,0,0,0,100,100,0,0,1,2.2,1.8,5,10,10,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.62,0:00:05.00,Number,,0,0,0,,{\pos(241,607)\fad(370,460)}— 002 —
+Dialogue: 1,0:00:00.62,0:00:05.00,Name,,0,0,0,,{\pos(240,654)\fad(370,460)}నల్ల దారం
