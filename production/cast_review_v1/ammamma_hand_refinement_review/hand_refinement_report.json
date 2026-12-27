@@ -1,0 +1,21 @@
+{
+  "source_verts": 9615,
+  "source_faces": 19180,
+  "new_verts": 19545,
+  "new_faces": 39040,
+  "hand_selected_faces": 6606,
+  "protected_vertices": 449,
+  "actual_contact_anchors": 198,
+  "thumb_geometry_anchors": 9,
+  "max_old_vertex_shift_mm": 1.8609015941619873,
+  "changed_old_vertices": 2835,
+  "topology_before": {
+    "boundary": 48,
+    "nonmanifold": 0
+  },
+  "topology_after": {
+    "boundary": 48,
+    "nonmanifold": 0
+  },
+  "method": "connected conforming selective triangle subdivision and anchor-constrained local Loop smoothing; persistent barycentric sparse map, no image processing"
+}
