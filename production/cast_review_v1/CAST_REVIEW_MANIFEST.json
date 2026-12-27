@@ -1,0 +1,1861 @@
+{
+  "title": "ARKIES 41-role cast review V1",
+  "canonicalSource": {
+    "ref": "upgrade/cinematic-quality-v2.1",
+    "bibleBlob": "5e2f80fb62fb698fcb40acd5f19dc86ec72a0b1d",
+    "profilesBlob": "73213f7f62d5779dcd74ce0f327e5007aae1d198"
+  },
+  "canonicalCount": 41,
+  "lockedExisting": 2,
+  "visualConceptRecords": 33,
+  "audioOnly": 6,
+  "warning": "All 33 new visual sheets are editable WIP structural concept proposals. Actual reviewed previews do not yet match Krishna/Shiva native 3D quality and must be refined before approval. They are NOT native 3D models, expression rigs or final animation-quality character assets. First source references govern role facts; design ages/measurements/colors beyond canon are explicitly proposals. Background role labels can represent different people in different scenes, use new casting records when needed. Preserve Krishna and Shiva exact original reference sheets. Echo is voice-only based on E072 actual unseen echo beat, despite prior recurring role classification.",
+  "roles": [
+    {
+      "id": "krishna",
+      "name": "Krishna",
+      "source": "story/sources/cast.md §1",
+      "firstCue": "E001_S1_B1_D2",
+      "voice": "te.krishna",
+      "onScreenContext": {
+        "episode": 1,
+        "scene": "E001_S1_B1",
+        "action": "WS crane over waiting families; boys form a semicircle around the large stone. Krishna rehearses a palm movement off to the side; Shiva beckons him forward.",
+        "dialogue": [
+          {
+            "speaker_te": "కృష్ణ",
+            "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా.",
+            "start_frame": 243,
+            "end_frame": 339,
+            "start_timecode": "00:08.100",
+            "end_timecode": "00:11.300",
+            "estimated_seconds": 3.2
+          }
+        ]
+      },
+      "canonLook": "Lean, athletic frame, relaxed shoulders, warm brown skin, dark eyes, expressive brows, loose fringe and dark tied warrior topknot.",
+      "status": "LOCKED_EXISTING_3D_REFERENCE",
+      "approval": "user-approved identity — preserve source untouched",
+      "sheet": "qa/cast/krishna.jpg",
+      "asset_source": "samples/Krishna_F001.glb"
+    },
+    {
+      "id": "shiva",
+      "name": "Shiva",
+      "source": "story/sources/cast.md §2",
+      "firstCue": "E001_S1_B1_D1",
+      "voice": "te.shiva",
+      "onScreenContext": {
+        "episode": 1,
+        "scene": "E001_S1_B1",
+        "action": "WS crane over waiting families; boys form a semicircle around the large stone. Krishna rehearses a palm movement off to the side; Shiva beckons him forward.",
+        "dialogue": [
+          {
+            "speaker_te": "శివ",
+            "text_te": "నీ వంతు వచ్చాక భయపడకు మామా. నేను ఇక్కడే ఉంటా.",
+            "start_frame": 59,
+            "end_frame": 229,
+            "start_timecode": "00:01.967",
+            "end_timecode": "00:07.633",
+            "estimated_seconds": 5.67
+          }
+        ]
+      },
+      "canonLook": "Broader athletic build, full upper arms, broad clavicles, distinct face, short irregular dark curls, vermilion tilak and gold studs. No bun.",
+      "status": "LOCKED_EXISTING_3D_REFERENCE",
+      "approval": "user-approved identity — preserve source untouched",
+      "sheet": "qa/cast/shiva.jpg",
+      "asset_source": "qa/cast/shiva.jpg existing locked sheet; independent approved native rig not reverified"
+    },
+    {
+      "id": "tata",
+      "name": "Tata Rudrayya",
+      "source": "story/sources/cast.md §3",
+      "firstCue": "E009_S3_B2_D1",
+      "voice": "te.tata",
+      "onScreenContext": {},
+      "canonLook": "Stooped, limping, white stubble, a cloth bundle always on his shoulder, bare chest with old burn scars. Looks like a beggar.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/tata.svg",
+      "designProposal": {
+        "age": "70s (canon)",
+        "cm": 158,
+        "heads": 7.0,
+        "width": 0.9,
+        "jaw": 0.79,
+        "eye": 0.78,
+        "nose": 1.3,
+        "skin": "#9F7354",
+        "hair": "elder_stubble",
+        "hairc": "#D0CBC2",
+        "style": "ascetic",
+        "colors": [
+          "#D5CBB6",
+          "#5D788A",
+          "#796B54"
+        ],
+        "prop": "cracked_bell",
+        "cue": "Stooped slight limp • white stubble (length unapproved) • old burn marks • tied bundle and faded blue shoulder cloth",
+        "face": "wise",
+        "elder": true
+      },
+      "sha256": "9f9128c3d1b0472d229f361520581e6f34d36587cda42da4f99ee7cd69fe81ab"
+    },
+    {
+      "id": "ila",
+      "name": "Ila",
+      "source": "story/sources/cast.md §4",
+      "firstCue": "E032_S3_B3_D2",
+      "voice": "te.ila",
+      "onScreenContext": {
+        "episode": 32,
+        "scene": "E032_S3_B3",
+        "action": "Envoy notices Krishna's sling and asks for Shiva's full name. Ila's mirror reflects him from behind.",
+        "dialogue": [
+          {
+            "speaker_te": "ఇల",
+            "text_te": "నీ పక్కనున్న ఆ బాలుడు ఎవరు?",
+            "start_frame": 4193,
+            "end_frame": 4300,
+            "start_timecode": "02:19.767",
+            "end_timecode": "02:23.333",
+            "estimated_seconds": 3.57
+          }
+        ]
+      },
+      "canonLook": "Slim, long braid with a silver thread, kohl-lined eyes, a pale-blue sari-style wrap cut for movement, a small scroll case at her hip.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/ila.svg",
+      "designProposal": {
+        "age": "16 (canon)",
+        "cm": 165,
+        "heads": 7.6,
+        "width": 0.78,
+        "jaw": 0.72,
+        "eye": 1.13,
+        "nose": 0.83,
+        "skin": "#BC865E",
+        "hair": "braid",
+        "hairc": "#26272E",
+        "style": "movement_sari",
+        "colors": [
+          "#90BCCB",
+          "#254A6A",
+          "#D3DCE1"
+        ],
+        "prop": "mirror",
+        "cue": "Long silver-thread braid • sharp kohl eyes • mobile pale-blue wrap • scroll case and mirror",
+        "face": "focused",
+        "female": true
+      },
+      "sha256": "8583d4bb292d542d52338d8f2aab4f4b156cd81584987036503bfa7d032ac0ba"
+    },
+    {
+      "id": "karthik",
+      "name": "Karthik",
+      "source": "story/sources/cast.md §5",
+      "firstCue": "E005_S1_B1_D2",
+      "voice": "te.karthik",
+      "onScreenContext": {
+        "episode": 5,
+        "scene": "E005_S1_B1",
+        "action": "WS golden caravan enters the village, people move aside; a wheel hits a stone and Karthik's signet falls.",
+        "dialogue": [
+          {
+            "speaker_te": "కార్తీక్",
+            "text_te": "ఆగండి. నా ఉంగరం!",
+            "start_frame": 209,
+            "end_frame": 282,
+            "start_timecode": "00:06.967",
+            "end_timecode": "00:09.400",
+            "estimated_seconds": 2.43
+          }
+        ]
+      },
+      "canonLook": "Tall, sharp, golden armour trim over a white tunic, a lion-head clasp, perfectly kept hair, a spear named Suryakiran.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/karthik.svg",
+      "designProposal": {
+        "age": "17 (canon)",
+        "cm": 183,
+        "heads": 8.0,
+        "width": 1.13,
+        "jaw": 0.97,
+        "eye": 0.94,
+        "nose": 1.1,
+        "skin": "#C28D61",
+        "hair": "prince",
+        "hairc": "#312722",
+        "style": "royal_armor",
+        "colors": [
+          "#E5DDC8",
+          "#BB913F",
+          "#7C482B"
+        ],
+        "prop": "seal_ring",
+        "cue": "Tall precise posture • immaculate combed hair • lion-clasp white tunic and golden armour • royal seal ring",
+        "face": "stern"
+      },
+      "sha256": "8a864a531a9a8f8a3553d315543d488be830fac9c1959fbab262b92736d55413"
+    },
+    {
+      "id": "kalanemi",
+      "name": "Kalanemi",
+      "source": "story/sources/cast.md §6",
+      "firstCue": "E062_S1_B1_D1",
+      "voice": "te.kalanemi",
+      "onScreenContext": {},
+      "canonLook": "Tall, crowned in black iron, robes of dried-blood red, a chest with no glow, a hollow where a heart should be, and eyes like cold ash.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/kalanemi.svg",
+      "designProposal": {
+        "age": "Unknown (canon)",
+        "cm": 199,
+        "heads": 8.5,
+        "width": 0.89,
+        "jaw": 0.7,
+        "eye": 0.75,
+        "nose": 1.24,
+        "skin": "#92796D",
+        "hair": "iron_crown",
+        "hairc": "#2A272D",
+        "style": "hollow_robe",
+        "colors": [
+          "#742F36",
+          "#26252C",
+          "#8D7B72"
+        ],
+        "prop": "broken_conch",
+        "cue": "Gaunt long silhouette • cold ash eyes • black iron crown • dried-red robes • closed dark chest opening motif",
+        "face": "cold",
+        "elder": true
+      },
+      "sha256": "c1d175b7c7e54bd20bcbe9090b883df997ddefee13883b4562b1018cdde0c0e1"
+    },
+    {
+      "id": "vishakha",
+      "name": "Vishakha",
+      "source": "story/sources/cast.md §7",
+      "firstCue": "E046_S2_B1_D1",
+      "voice": "te.vishakha",
+      "onScreenContext": {
+        "episode": 46,
+        "scene": "E046_S2_B1",
+        "action": "Fantasy shadow liaison at service arch, messenger signals meeting with Vishakha; Krishna and Ila observe through pillars, no attack details.",
+        "dialogue": [
+          {
+            "speaker_te": "విశాఖ",
+            "text_te": "నేను కోరిన బాలుడి గుర్తు లేకపోతే సమాచారం పూర్తి కాదు.",
+            "start_frame": 1581,
+            "end_frame": 1747,
+            "start_timecode": "00:52.700",
+            "end_timecode": "00:58.233",
+            "estimated_seconds": 5.53
+          }
+        ]
+      },
+      "canonLook": "Green-black armour, a veil, twin curved blades, snake-scale tattoos along her arms.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/vishakha.svg",
+      "designProposal": {
+        "age": "30s (canon)",
+        "cm": 173,
+        "heads": 7.8,
+        "width": 0.88,
+        "jaw": 0.77,
+        "eye": 1.04,
+        "nose": 0.94,
+        "skin": "#AB7657",
+        "hair": "veil",
+        "hairc": "#25282A",
+        "style": "scale_armor",
+        "colors": [
+          "#24463E",
+          "#272C30",
+          "#72916A"
+        ],
+        "prop": "vial",
+        "cue": "Veiled dark braid • tapered athletic torso • green-black layered armour • snake-scale arm tattoo motif • antidote vial",
+        "face": "guarded",
+        "female": true
+      },
+      "sha256": "a95bbe8d40a30ca8075c3029a95b326ff5aa05a2426bf9545973ff02dc73b277"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Ammamma Lakshmi",
+      "source": "story/sources/cast.md §8",
+      "firstCue": "E002_S1_B1_D1",
+      "voice": "te.lakshmi",
+      "onScreenContext": {},
+      "canonLook": "Small, white-haired, a green cotton sari, hands rough from farm work.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/lakshmi.svg",
+      "designProposal": {
+        "age": "60s (canon)",
+        "cm": 151,
+        "heads": 6.65,
+        "width": 1.0,
+        "jaw": 0.83,
+        "eye": 0.87,
+        "nose": 1.02,
+        "skin": "#B9845D",
+        "hair": "silver_bun",
+        "hairc": "#C7C6C4",
+        "style": "sari",
+        "colors": [
+          "#356A4F",
+          "#6D333A",
+          "#C39648"
+        ],
+        "prop": "copper_pot",
+        "cue": "Soft oval cheeks • gentle crow’s feet • silver center-part low bun • rough hands • green cotton sari, continuous gold-edged pallu",
+        "face": "warm",
+        "elder": true,
+        "female": true
+      },
+      "sha256": "5ead6857ebd98b70cfa046e923ae6d178597aa68641ff30618822e0f7b6740f0"
+    },
+    {
+      "id": "devadatta",
+      "name": "Devadatta",
+      "source": "story/sources/cast.md §9",
+      "firstCue": "E091_S1_B2_D1",
+      "voice": "te.devadatta",
+      "onScreenContext": {},
+      "canonLook": "Broad, bearded, a blue-black war cloak, a broken sword.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/devadatta.svg",
+      "designProposal": {
+        "age": "Mature adult (proposal)",
+        "cm": 186,
+        "heads": 7.8,
+        "width": 1.24,
+        "jaw": 1.1,
+        "eye": 0.86,
+        "nose": 1.17,
+        "skin": "#9C6245",
+        "hair": "warrior_beard",
+        "hairc": "#24272D",
+        "style": "war_cloak",
+        "colors": [
+          "#243645",
+          "#324E66",
+          "#8A7350"
+        ],
+        "prop": "broken_sword",
+        "cue": "Broad mature warrior • close beard • blue-black heavy war cloak • broken ceremonial sword • preserve family resemblance without hero clone",
+        "face": "solemn"
+      },
+      "sha256": "b9b9beedcfc38c32d965af34787a4dc481c2b613ab34ac689c50cd6c90022a5c"
+    },
+    {
+      "id": "dronavarma",
+      "name": "Acharya Dronavarma",
+      "source": "story/sources/cast.md §10",
+      "firstCue": "E037_S2_B2_D1",
+      "voice": "te.dronavarma",
+      "onScreenContext": {
+        "episode": 37,
+        "scene": "E037_S2_B2",
+        "action": "Krishna balances two full earthen pots as he climbs, avoiding collisions with arriving students. Acharya Dronavarma silently counts the steps.",
+        "dialogue": [
+          {
+            "speaker_te": "ద్రోణవర్మ",
+            "text_te": "ఇన్ని మెట్లు ఎక్కినా నీరు ఒక్క చుక్క ఒలకలేదు.",
+            "start_frame": 2046,
+            "end_frame": 2192,
+            "start_timecode": "01:08.200",
+            "end_timecode": "01:13.067",
+            "estimated_seconds": 4.87
+          }
+        ]
+      },
+      "canonLook": "Silver hair, a stiff grey robe, a staff of black teak.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/dronavarma.svg",
+      "designProposal": {
+        "age": "Older adult (proposal)",
+        "cm": 173,
+        "heads": 7.3,
+        "width": 1.03,
+        "jaw": 0.82,
+        "eye": 0.72,
+        "nose": 1.23,
+        "skin": "#AD7E5D",
+        "hair": "silver_crop",
+        "hairc": "#CAC8BE",
+        "style": "grey_robe",
+        "colors": [
+          "#777B7E",
+          "#B4AFA0",
+          "#4A413B"
+        ],
+        "prop": "black_staff",
+        "cue": "Silver cropped hair • upright, restrained posture • stiff grey overlap robe • black teak staff",
+        "face": "strict",
+        "elder": true
+      },
+      "sha256": "f95a4a36de1ebb97cdea4894b465b5515f0d8b284c610c5459ef500a0e2f9d21"
+    },
+    {
+      "id": "chinni",
+      "name": "Chinni",
+      "source": "story/sources/cast.md §11",
+      "firstCue": "E003_S2_B2_D3",
+      "voice": "te.chinni",
+      "onScreenContext": {},
+      "canonLook": "A tiny spirit-monkey cub with ember-orange fur and a curled tail.",
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/chinni.svg",
+      "designProposal": {
+        "age": "Spirit cub (canon)",
+        "cm": 42,
+        "heads": 3.3,
+        "width": 0.55,
+        "jaw": 0.74,
+        "eye": 1.33,
+        "nose": 0.63,
+        "skin": "#F4C18A",
+        "hair": "creature",
+        "hairc": "#D97834",
+        "style": "spirit",
+        "colors": [
+          "#E47C32",
+          "#F3C389",
+          "#914B26"
+        ],
+        "prop": "peanuts",
+        "cue": "Tiny ember-orange spirit monkey • round muzzle • cream chest • unique curled tail • four-limb animal anatomy, never human child",
+        "face": "playful"
+      },
+      "sha256": "290cfaba7f794cb46d5ac7e72b8f2dfb131cacb1a0a270ba69b09d86af47bef4"
+    },
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "source": "E001_S3_B2_D3",
+      "firstCue": "E001_S3_B2_D3",
+      "voice": "te.narrator",
+      "onScreenContext": {
+        "episode": 1,
+        "scene": "E001_S3_B2",
+        "action": "Shiva wipes the stone's dusty surface, revealing five prints with a strangely clear center. Krishna looks back before they leave.",
+        "dialogue": [
+          {
+            "speaker_te": "కథకుడు",
+            "text_te": "ఆ రోజు రాయి వెలగలేదు. కానీ దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది.",
+            "start_frame": 3731,
+            "end_frame": 3939,
+            "start_timecode": "02:04.367",
+            "end_timecode": "02:11.300",
+            "estimated_seconds": 6.93
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/narrator.svg",
+      "sha256": "86aeaea8b7745834eb53b15d41d75d4384f53116eeb8a5924de28c57222571c7"
+    },
+    {
+      "id": "guru",
+      "name": "Guru",
+      "source": "E001_S1_B2_D1",
+      "firstCue": "E001_S1_B2_D1",
+      "voice": "te.guru",
+      "onScreenContext": {
+        "episode": 1,
+        "scene": "E001_S1_B2",
+        "action": "The teacher calls the children one by one. Shiva's hand makes the testing stone glow; the teacher records his result. Krishna steps forward, presses both palms against the cold stone and waits.",
+        "dialogue": [
+          {
+            "speaker_te": "గురువు",
+            "text_te": "తర్వాత కృష్ణ. నీ శక్తిని రాయిలోకి పంపించు.",
+            "start_frame": 565,
+            "end_frame": 696,
+            "start_timecode": "00:18.833",
+            "end_timecode": "00:23.200",
+            "estimated_seconds": 4.37
+          },
+          {
+            "speaker_te": "గురువు",
+            "text_te": "ఏ స్పందనా లేదు.",
+            "start_frame": 831,
+            "end_frame": 900,
+            "start_timecode": "00:27.700",
+            "end_timecode": "00:30.000",
+            "estimated_seconds": 2.3
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/guru.svg",
+      "designProposal": {
+        "age": "45–55 (proposal)",
+        "cm": 172,
+        "heads": 7.1,
+        "width": 1.05,
+        "jaw": 0.92,
+        "eye": 0.85,
+        "nose": 1.18,
+        "skin": "#A66F4C",
+        "hair": "teacher_knot",
+        "hairc": "#35312C",
+        "style": "teacher",
+        "colors": [
+          "#C6B58C",
+          "#6C5041",
+          "#9A7D42"
+        ],
+        "prop": "ledger",
+        "cue": "Village teacher separate from Dronavarma • plain cotton shawl • neat moustache • testing ledger • measured posture",
+        "face": "stern"
+      },
+      "sha256": "02ce3f63167516d4d0d08276d29c36a55d3d97f17cadc0e7e407bfbdc492ebdb"
+    },
+    {
+      "id": "boy",
+      "name": "Boy",
+      "source": "E001_S2_B1_D1",
+      "firstCue": "E001_S2_B1_D1",
+      "voice": "te.boy",
+      "onScreenContext": {
+        "episode": 1,
+        "scene": "E001_S2_B1",
+        "action": "Low tracking shot from Krishna's feet through the circle of jeering boys. One imitates the teacher, making his friends laugh; a boy blocks the exit.",
+        "dialogue": [
+          {
+            "speaker_te": "బాలుడు",
+            "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!",
+            "start_frame": 1552,
+            "end_frame": 1643,
+            "start_timecode": "00:51.733",
+            "end_timecode": "00:54.767",
+            "estimated_seconds": 3.03
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/boy.svg",
+      "designProposal": {
+        "age": "13–15 (proposal A)",
+        "cm": 153,
+        "heads": 6.85,
+        "width": 0.85,
+        "jaw": 0.88,
+        "eye": 1.04,
+        "nose": 0.89,
+        "skin": "#B0754C",
+        "hair": "short_tuft",
+        "hairc": "#272523",
+        "style": "short_tunic",
+        "colors": [
+          "#A87046",
+          "#5F6D57",
+          "#D1B88A"
+        ],
+        "prop": "none",
+        "cue": "Teasing boy A • flat-cropped uneven fringe • open collar • lean and restless • distinct plain local cloth, no hero styling",
+        "face": "smirk"
+      },
+      "sha256": "ff1dc7a02b5d158bec391170840bce971685e7195284c5c3ca91925960694f6c"
+    },
+    {
+      "id": "villager",
+      "name": "Villager",
+      "source": "E004_S2_B2_D3",
+      "firstCue": "E004_S2_B2_D3",
+      "voice": "te.villager",
+      "onScreenContext": {
+        "episode": 4,
+        "scene": "E004_S2_B2",
+        "action": "Krishna approaches the larger stone. He feels a faint heat behind his sternum but nothing reaches the surface. He begs for another breath.",
+        "dialogue": [
+          {
+            "speaker_te": "గ్రామస్థుడు",
+            "text_te": "ఏళ్లుగా ఇదే కథ!",
+            "start_frame": 2245,
+            "end_frame": 2314,
+            "start_timecode": "01:14.833",
+            "end_timecode": "01:17.133",
+            "estimated_seconds": 2.3
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/villager.svg",
+      "designProposal": {
+        "age": "40–50 (proposal A)",
+        "cm": 164,
+        "heads": 7.0,
+        "width": 1.16,
+        "jaw": 1.06,
+        "eye": 0.82,
+        "nose": 1.16,
+        "skin": "#956445",
+        "hair": "part_moustache",
+        "hairc": "#312B27",
+        "style": "farmer",
+        "colors": [
+          "#BFA983",
+          "#866345",
+          "#4A6655"
+        ],
+        "prop": "basket",
+        "cue": "Weathered village farmer A • sturdy waist • short side part • cotton dhoti and working shoulder cloth • dialogue role, not all villagers identical",
+        "face": "plain"
+      },
+      "sha256": "2aaee37a5d83f13bf6f87c1dd0493ada1a7445eca0a0badfc95d7087a070e7f5"
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "source": "E032_S3_B2_D2",
+      "firstCue": "E032_S3_B2_D2",
+      "voice": "te.messenger",
+      "onScreenContext": {
+        "episode": 32,
+        "scene": "E032_S3_B2",
+        "action": "Both knees touch the ground. The judges halt the match and recognize Shiva's skill; Karthik offers a stiff nod. An academy envoy opens a scroll.",
+        "dialogue": [
+          {
+            "speaker_te": "దూత",
+            "text_te": "శివా, తేజస్వి పీఠం నీతో మాట్లాడాలనుకుంటోంది.",
+            "start_frame": 3618,
+            "end_frame": 3735,
+            "start_timecode": "02:00.600",
+            "end_timecode": "02:04.500",
+            "estimated_seconds": 3.9
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/messenger.svg",
+      "designProposal": {
+        "age": "25–35 (proposal)",
+        "cm": 174,
+        "heads": 7.65,
+        "width": 0.88,
+        "jaw": 0.76,
+        "eye": 0.93,
+        "nose": 1.08,
+        "skin": "#AB7551",
+        "hair": "hood",
+        "hairc": "#312925",
+        "style": "messenger",
+        "colors": [
+          "#996D35",
+          "#513D32",
+          "#CFB878"
+        ],
+        "prop": "scroll",
+        "cue": "Mobile academy envoy • tight travel-wrap hood • rolled scroll • diagonal satchel • narrow silhouette",
+        "face": "focused"
+      },
+      "sha256": "ec47f062c6c9f0827d31dc040e69054664c53a35e666c03eb163b70aab44c425"
+    },
+    {
+      "id": "child",
+      "name": "Child",
+      "source": "E030_S1_B2_D2",
+      "firstCue": "E030_S1_B2_D2",
+      "voice": "te.child",
+      "onScreenContext": {
+        "episode": 30,
+        "scene": "E030_S1_B2",
+        "action": "A startled ox bolts down a crowded lane. A small child stands frozen near the cart's path. Krishna still wears the right-arm sling.",
+        "dialogue": [
+          {
+            "speaker_te": "చిన్నారి",
+            "text_te": "అమ్మా!",
+            "start_frame": 760,
+            "end_frame": 808,
+            "start_timecode": "00:25.333",
+            "end_timecode": "00:26.933",
+            "estimated_seconds": 1.6
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/child.svg",
+      "designProposal": {
+        "age": "6–8 (proposal, girl from E030)",
+        "cm": 117,
+        "heads": 5.5,
+        "width": 0.71,
+        "jaw": 0.71,
+        "eye": 1.24,
+        "nose": 0.75,
+        "skin": "#B68059",
+        "hair": "child_pigtails",
+        "hairc": "#352B28",
+        "style": "child_frock",
+        "colors": [
+          "#C49A4D",
+          "#8D5135",
+          "#D6CBA0"
+        ],
+        "prop": "none",
+        "cue": "Small frightened village girl • two low ribbons • circular cheek silhouette • modest mid-calf cotton dress • no adult proportions",
+        "face": "shy",
+        "female": true,
+        "child": true
+      },
+      "sha256": "701586bb47e18e0a20fd56cd092b2d5a154795cce353332461a87d60bc28c106"
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "source": "E072_S3_B3_D1",
+      "firstCue": "E072_S3_B3_D1",
+      "voice": "te.echo",
+      "onScreenContext": {
+        "episode": 72,
+        "scene": "E072_S3_B3",
+        "action": "He stands halfway when voice repeats; Shiva reaches his wrist to ground him. Fade on unseen dune.",
+        "dialogue": [
+          {
+            "speaker_te": "ప్రతిధ్వని",
+            "text_te": "కృష్ణా... బిడ్డా, తిన్నావా?",
+            "start_frame": 4127,
+            "end_frame": 4213,
+            "start_timecode": "02:17.567",
+            "end_timecode": "02:20.433",
+            "estimated_seconds": 2.87
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/echo.svg",
+      "sha256": "e52638daa87175b77b4186208f62ce86ce6c67e3fc88400d6010c2ecafddb0d1"
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "source": "E075_S2_B2_D2",
+      "firstCue": "E075_S2_B2_D2",
+      "voice": "te.guard",
+      "onScreenContext": {
+        "episode": 75,
+        "scene": "E075_S2_B2",
+        "action": "Vishakha asks to see her sister. A guard blocks her view; she hears only a weak cough through the wall.",
+        "dialogue": [
+          {
+            "speaker_te": "కాపలాదారుడు",
+            "text_te": "ఆజ్ఞ పూర్తి చేసిన తర్వాతే తలుపు తెరుస్తాం.",
+            "start_frame": 2140,
+            "end_frame": 2267,
+            "start_timecode": "01:11.333",
+            "end_timecode": "01:15.567",
+            "estimated_seconds": 4.23
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/guard.svg",
+      "designProposal": {
+        "age": "30–45 (proposal A)",
+        "cm": 182,
+        "heads": 7.6,
+        "width": 1.22,
+        "jaw": 1.05,
+        "eye": 0.8,
+        "nose": 1.12,
+        "skin": "#925F48",
+        "hair": "guard_wrap",
+        "hairc": "#2D2825",
+        "style": "guard_armor",
+        "colors": [
+          "#727169",
+          "#3C4642",
+          "#AE8A54"
+        ],
+        "prop": "key",
+        "cue": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+        "face": "stern"
+      },
+      "sha256": "314da4fbd8e340e0d981b1e4559c0c15d63f32fa240755081b155599e8a63b8c"
+    },
+    {
+      "id": "delegate",
+      "name": "Delegate",
+      "source": "E077_S1_B2_D2",
+      "firstCue": "E077_S1_B2_D2",
+      "voice": "te.delegate",
+      "onScreenContext": {
+        "episode": 77,
+        "scene": "E077_S1_B2",
+        "action": "Five kingdom delegates occupy ornate seats. Ila and Karthik present the Shunya mark and a damaged conch fragment recovered on the road.",
+        "dialogue": [
+          {
+            "speaker_te": "ప్రతినిధి",
+            "text_te": "ఒక చిన్న ఊరి కథతో ఐదు రాజ్యాల్ని యుద్ధంలోకి దింపలేం.",
+            "start_frame": 681,
+            "end_frame": 847,
+            "start_timecode": "00:22.700",
+            "end_timecode": "00:28.233",
+            "estimated_seconds": 5.53
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/delegate.svg",
+      "designProposal": {
+        "age": "45–60 (proposal A)",
+        "cm": 167,
+        "heads": 7.1,
+        "width": 1.1,
+        "jaw": 0.83,
+        "eye": 0.78,
+        "nose": 1.22,
+        "skin": "#BD8960",
+        "hair": "delegate_turban",
+        "hairc": "#514039",
+        "style": "delegate",
+        "colors": [
+          "#784A55",
+          "#B59B69",
+          "#D7C7A5"
+        ],
+        "prop": "seal",
+        "cue": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+        "face": "skeptical"
+      },
+      "sha256": "a85d9e2f33b633e9c8ee1434d383b629c2fc60b571b22c260d9caebb1e10d31e"
+    },
+    {
+      "id": "announcer",
+      "name": "Announcer",
+      "source": "E023_S1_B2_D1",
+      "firstCue": "E023_S1_B2_D1",
+      "voice": "te.announcer",
+      "onScreenContext": {
+        "episode": 23,
+        "scene": "E023_S1_B2",
+        "action": "Red and saffron banners sway above stalls. The village festival announcer explains the races, archery and sparring competitions.",
+        "dialogue": [
+          {
+            "speaker_te": "ప్రకటకుడు",
+            "text_te": "అగ్ని ఉత్సవానికి స్వాగతం! విజేతలకు తేజస్వి పీఠం అవకాశాలు లభిస్తాయి.",
+            "start_frame": 595,
+            "end_frame": 792,
+            "start_timecode": "00:19.833",
+            "end_timecode": "00:26.400",
+            "estimated_seconds": 6.57
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/announcer.svg",
+      "designProposal": {
+        "age": "35–45 (proposal)",
+        "cm": 170,
+        "heads": 7.0,
+        "width": 1.03,
+        "jaw": 0.91,
+        "eye": 1.04,
+        "nose": 1.06,
+        "skin": "#C89161",
+        "hair": "festival_wave",
+        "hairc": "#3A2C25",
+        "style": "festival",
+        "colors": [
+          "#D19643",
+          "#A74F3E",
+          "#6C4C35"
+        ],
+        "prop": "festival_bell",
+        "cue": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+        "face": "cheerful"
+      },
+      "sha256": "23d67d0ae609a975f05fb92bda7a1eb01a8e4adbcf8a60d1f71a529bf715d984"
+    },
+    {
+      "id": "scribe",
+      "name": "Scribe",
+      "source": "E024_S1_B1_D1",
+      "firstCue": "E024_S1_B1_D1",
+      "voice": "te.scribe",
+      "onScreenContext": {
+        "episode": 24,
+        "scene": "E024_S1_B1",
+        "action": "WS sign-up tent; line moves forward and an official calls Shiva. Krishna watches a child fill the form, his own page still blank.",
+        "dialogue": [
+          {
+            "speaker_te": "లేఖకుడు",
+            "text_te": "ఇద్దరి పేర్లు ఉన్నాయి. రెండో సంతకం ఎక్కడ?",
+            "start_frame": 79,
+            "end_frame": 210,
+            "start_timecode": "00:02.633",
+            "end_timecode": "00:07.000",
+            "estimated_seconds": 4.37
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/scribe.svg",
+      "designProposal": {
+        "age": "30–45 (proposal)",
+        "cm": 162,
+        "heads": 7.2,
+        "width": 0.83,
+        "jaw": 0.68,
+        "eye": 0.84,
+        "nose": 1.25,
+        "skin": "#A67958",
+        "hair": "scribe_part",
+        "hairc": "#312C26",
+        "style": "scribe",
+        "colors": [
+          "#D5C8AD",
+          "#705D4A",
+          "#82907F"
+        ],
+        "prop": "ledger",
+        "cue": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+        "face": "focused"
+      },
+      "sha256": "798e7c3e6874e224199e08e7eabc2156e270707debea4aad23d12aab0df70f7c"
+    },
+    {
+      "id": "sister",
+      "name": "Sister",
+      "source": "E075_S2_B3_D1",
+      "firstCue": "E075_S2_B3_D1",
+      "voice": "te.sister",
+      "onScreenContext": {
+        "episode": 75,
+        "scene": "E075_S2_B3",
+        "action": "A small hand reaches for vial, guard allows minimal contact then withdraws. Vishakha promises to return.",
+        "dialogue": [
+          {
+            "speaker_te": "చెల్లి",
+            "text_te": "అక్కా నువ్వు వెళ్తున్నావా?",
+            "start_frame": 2576,
+            "end_frame": 2651,
+            "start_timecode": "01:25.867",
+            "end_timecode": "01:28.367",
+            "estimated_seconds": 2.5
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/sister.svg",
+      "designProposal": {
+        "age": "Young adult (proposal)",
+        "cm": 158,
+        "heads": 7.05,
+        "width": 0.73,
+        "jaw": 0.73,
+        "eye": 1.12,
+        "nose": 0.8,
+        "skin": "#B78A72",
+        "hair": "loose_long",
+        "hairc": "#362C2A",
+        "style": "patient",
+        "colors": [
+          "#A9B4A4",
+          "#847E87",
+          "#D6C6B1"
+        ],
+        "prop": "vial",
+        "cue": "Vishakha’s ailing younger sister • soft tired eyes • loose long braid • muted pale wrap and shawl • no exaggerated illness",
+        "face": "tender",
+        "female": true
+      },
+      "sha256": "b4e6e3625e02af808307694ae64d6c4cbe7e5ee8953079dbc274601965a6dd16"
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "source": "E078_S1_B2_D1",
+      "firstCue": "E078_S1_B2_D1",
+      "voice": "te.king",
+      "onScreenContext": {
+        "episode": 78,
+        "scene": "E078_S1_B2",
+        "action": "Karthik confronts his father, the king, before a hall of courtiers. The king calls him home and dismisses Krishna as a servant.",
+        "dialogue": [
+          {
+            "speaker_te": "రాజు",
+            "text_te": "యువరాజా, ఈ బాలుడి కోసం రాజ్య బాధ్యత మర్చిపోతున్నావు.",
+            "start_frame": 512,
+            "end_frame": 662,
+            "start_timecode": "00:17.067",
+            "end_timecode": "00:22.067",
+            "estimated_seconds": 5
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/king.svg",
+      "designProposal": {
+        "age": "50–60 (proposal)",
+        "cm": 180,
+        "heads": 7.7,
+        "width": 1.17,
+        "jaw": 1.02,
+        "eye": 0.77,
+        "nose": 1.2,
+        "skin": "#AE7851",
+        "hair": "royal_crown",
+        "hairc": "#4B3D33",
+        "style": "king_robe",
+        "colors": [
+          "#7B3C35",
+          "#C49C52",
+          "#E2CFA2"
+        ],
+        "prop": "royal_seal",
+        "cue": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+        "face": "strict",
+        "elder": true
+      },
+      "sha256": "0019961925e8512be21e0aba13935b09f1da1a211aa000e388bba73f34bdcc2f"
+    },
+    {
+      "id": "wind_master",
+      "name": "Wind Master",
+      "source": "E080_S1_B1_D1",
+      "firstCue": "E080_S1_B1_D1",
+      "voice": "te.wind_master",
+      "onScreenContext": {
+        "episode": 80,
+        "scene": "E080_S1_B1",
+        "action": "Vayudurga archery terrace over cliffs; wind archers demonstrate arrows drifting. Shiva watches flags instead of rushing to shoot.",
+        "dialogue": [
+          {
+            "speaker_te": "వాయు గురువు",
+            "text_te": "గాలిని ఎదుర్కొనే బాణం వదలగలవా శివా?",
+            "start_frame": 90,
+            "end_frame": 197,
+            "start_timecode": "00:03.000",
+            "end_timecode": "00:06.567",
+            "estimated_seconds": 3.57
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/wind_master.svg",
+      "designProposal": {
+        "age": "50s (proposal)",
+        "cm": 177,
+        "heads": 7.7,
+        "width": 0.84,
+        "jaw": 0.82,
+        "eye": 0.81,
+        "nose": 1.2,
+        "skin": "#A77F5E",
+        "hair": "wind_wrap",
+        "hairc": "#777A76",
+        "style": "wind_robe",
+        "colors": [
+          "#C3CFCD",
+          "#688A97",
+          "#60706A"
+        ],
+        "prop": "wind_flag",
+        "cue": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+        "face": "calm"
+      },
+      "sha256": "9172f00a1ec7a6b7fbbb1dfb1b8894092f677823fdf62c3137fd3e91b432c26b"
+    },
+    {
+      "id": "attendant",
+      "name": "Attendant",
+      "source": "E005_S1_B3_D1",
+      "firstCue": "E005_S1_B3_D1",
+      "voice": "te.attendant",
+      "onScreenContext": {
+        "episode": 5,
+        "scene": "E005_S1_B3",
+        "action": "Krishna dusts the ring on his cloth, holds it out with open palm. Karthik delays taking it as his attendant whispers.",
+        "dialogue": [
+          {
+            "speaker_te": "సేవకుడు",
+            "text_te": "పరీక్షలో ఓడిపోయిన బాలుడే ఇతను యువరాజా.",
+            "start_frame": 1060,
+            "end_frame": 1178,
+            "start_timecode": "00:35.333",
+            "end_timecode": "00:39.267",
+            "estimated_seconds": 3.93
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/attendant.svg",
+      "designProposal": {
+        "age": "25–35 (proposal A)",
+        "cm": 167,
+        "heads": 7.1,
+        "width": 0.91,
+        "jaw": 0.84,
+        "eye": 0.9,
+        "nose": 1.04,
+        "skin": "#A2684B",
+        "hair": "attendant_crop",
+        "hairc": "#3A2C24",
+        "style": "attendant",
+        "colors": [
+          "#D2C4A8",
+          "#786548",
+          "#9A4736"
+        ],
+        "prop": "none",
+        "cue": "Royal household attendant A • short neat hair • simple cream tunic and wine waist ties • deferential posture without prince ornaments",
+        "face": "skeptical"
+      },
+      "sha256": "32f5ac6367237a7a1070ae5c35708aa5d0f03b8fec49d1b632aa97bc4accb083"
+    },
+    {
+      "id": "healer",
+      "name": "Healer",
+      "source": "E047_S2_B1_D1",
+      "firstCue": "E047_S2_B1_D1",
+      "voice": "te.healer",
+      "onScreenContext": {
+        "episode": 47,
+        "scene": "E047_S2_B1",
+        "action": "WS healer and Acharya arrive; students supported to benches. Shiva fetches blankets and assists safely.",
+        "dialogue": [
+          {
+            "speaker_te": "వైద్యుడు",
+            "text_te": "అందరినీ సురక్షితంగా ఇక్కడికి తీసుకురండి. ఎవరి నాడి స్పందన తగ్గిందో చూస్తాను.",
+            "start_frame": 1574,
+            "end_frame": 1787,
+            "start_timecode": "00:52.467",
+            "end_timecode": "00:59.567",
+            "estimated_seconds": 7.1
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/healer.svg",
+      "designProposal": {
+        "age": "40–55 (proposal)",
+        "cm": 168,
+        "heads": 7.2,
+        "width": 0.97,
+        "jaw": 0.75,
+        "eye": 0.98,
+        "nose": 0.96,
+        "skin": "#BC835D",
+        "hair": "healer_bun",
+        "hairc": "#604C41",
+        "style": "healer",
+        "colors": [
+          "#D0CBA8",
+          "#587967",
+          "#96734E"
+        ],
+        "prop": "medical_pouch",
+        "cue": "Attentive older healer • compact tied bun and silver streak • pale work tunic and herb-colour shawl • instrument-free medicine pouch",
+        "face": "warm"
+      },
+      "sha256": "d635e847529717125c1a47c7c1e81d7fbc016a0e87ffd8c55d9b90767c3c858a"
+    },
+    {
+      "id": "elder",
+      "name": "Elder",
+      "source": "E081_S1_B2_D1",
+      "firstCue": "E081_S1_B2_D1",
+      "voice": "te.elder",
+      "onScreenContext": {
+        "episode": 81,
+        "scene": "E081_S1_B2",
+        "action": "Shiva is asked to lift an ancestral boulder. He notices a living root trapped under one side and stops his attempt.",
+        "dialogue": [
+          {
+            "speaker_te": "వృద్ధుడు",
+            "text_te": "పర్వత వంశానికి చెందినవాడివైతే ఈ రాయి లేపు.",
+            "start_frame": 535,
+            "end_frame": 662,
+            "start_timecode": "00:17.833",
+            "end_timecode": "00:22.067",
+            "estimated_seconds": 4.23
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/elder.svg",
+      "designProposal": {
+        "age": "70s (proposal)",
+        "cm": 161,
+        "heads": 6.9,
+        "width": 0.88,
+        "jaw": 0.94,
+        "eye": 0.66,
+        "nose": 1.25,
+        "skin": "#875F46",
+        "hair": "elder_bald",
+        "hairc": "#C1BCAD",
+        "style": "mountain_elder",
+        "colors": [
+          "#A8A08A",
+          "#655648",
+          "#8A7B53"
+        ],
+        "prop": "walking_staff",
+        "cue": "Prithvigiri lineage elder • bald crown and white side fringe • deep jaw and squared grey beard • mountain cloth and plain walking staff",
+        "face": "wise",
+        "elder": true
+      },
+      "sha256": "ae3c9cb0a0ea70565f9611ffd90c1b05b2691d9a80333ba2df8acfab23c32a06"
+    },
+    {
+      "id": "competitor",
+      "name": "Competitor",
+      "source": "E024_S2_B1_D1",
+      "firstCue": "E024_S2_B1_D1",
+      "voice": "te.competitor",
+      "onScreenContext": {
+        "episode": 24,
+        "scene": "E024_S2_B1",
+        "action": "MS contestant laughs and points to the failed boy; Krishna rolls up sleeves and signs without looking at him.",
+        "dialogue": [
+          {
+            "speaker_te": "పోటీదారుడు",
+            "text_te": "పేరు పెట్టావంటే గెలుస్తావా నిర్బలుడా?",
+            "start_frame": 1577,
+            "end_frame": 1679,
+            "start_timecode": "00:52.567",
+            "end_timecode": "00:55.967",
+            "estimated_seconds": 3.4
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/competitor.svg",
+      "designProposal": {
+        "age": "17–22 (proposal A)",
+        "cm": 178,
+        "heads": 7.6,
+        "width": 1.17,
+        "jaw": 1.03,
+        "eye": 0.93,
+        "nose": 1.05,
+        "skin": "#B47C50",
+        "hair": "competitor_sidecrop",
+        "hairc": "#352B25",
+        "style": "competitor",
+        "colors": [
+          "#627D77",
+          "#C2AC80",
+          "#75543B"
+        ],
+        "prop": "registration_tag",
+        "cue": "Athletic contest participant A • cropped asymmetrical hair • square chin • sport wrap with competitor tag • no Shiva copy",
+        "face": "smirk"
+      },
+      "sha256": "5a9ef0a3fb4a7d628ff18c38fb42a405815948a56d1cba93e71f4a4c3a1c1a5a"
+    },
+    {
+      "id": "student",
+      "name": "Student",
+      "source": "E037_S2_B1_D1",
+      "firstCue": "E037_S2_B1_D1",
+      "voice": "te.student",
+      "onScreenContext": {
+        "episode": 37,
+        "scene": "E037_S2_B1",
+        "action": "LS water stair; Krishna fills pots evenly, times his steps between descending students. A trainee bumps near him but he steadies both.",
+        "dialogue": [
+          {
+            "speaker_te": "విద్యార్థి",
+            "text_te": "జాగ్రత్త సేవకుడా!",
+            "start_frame": 1583,
+            "end_frame": 1642,
+            "start_timecode": "00:52.767",
+            "end_timecode": "00:54.733",
+            "estimated_seconds": 1.97
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/student.svg",
+      "designProposal": {
+        "age": "15–18 (proposal A)",
+        "cm": 163,
+        "heads": 7.2,
+        "width": 0.88,
+        "jaw": 0.79,
+        "eye": 1.07,
+        "nose": 0.87,
+        "skin": "#C08D66",
+        "hair": "student_flat",
+        "hairc": "#313030",
+        "style": "student",
+        "colors": [
+          "#8A9D86",
+          "#DDD0AD",
+          "#766A50"
+        ],
+        "prop": "water_pot",
+        "cue": "Academy trainee A, distinguish E001 village students by episode wardrobe • straight side fringe • narrow adolescent frame and plain sash",
+        "face": "focused"
+      },
+      "sha256": "e91c89cd79bca5d4d70a93e84fbc84630ff2c6172a9fa97cdcecd97e5a4542f0"
+    },
+    {
+      "id": "traveller",
+      "name": "Traveller",
+      "source": "E056_S1_B2_D1",
+      "firstCue": "E056_S1_B2_D1",
+      "voice": "te.traveller",
+      "onScreenContext": {
+        "episode": 56,
+        "scene": "E056_S1_B2",
+        "action": "A frightened traveller stops his ash-covered cart at the gates. Krishna recognizes the road dust from his home.",
+        "dialogue": [
+          {
+            "speaker_te": "ప్రయాణికుడు",
+            "text_te": "పల్లవపాడు వైపు నల్ల పొగ. పక్షులూ తిరిగి రావట్లేదు!",
+            "start_frame": 555,
+            "end_frame": 705,
+            "start_timecode": "00:18.500",
+            "end_timecode": "00:23.500",
+            "estimated_seconds": 5
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/traveller.svg",
+      "designProposal": {
+        "age": "35–50 (proposal)",
+        "cm": 169,
+        "heads": 7.3,
+        "width": 0.91,
+        "jaw": 0.89,
+        "eye": 0.78,
+        "nose": 1.2,
+        "skin": "#946846",
+        "hair": "traveller_wrap",
+        "hairc": "#4A3B30",
+        "style": "traveller",
+        "colors": [
+          "#8E7964",
+          "#776955",
+          "#B8AA8D"
+        ],
+        "prop": "cloth_bundle",
+        "cue": "Ash-covered road traveller • loosely wrapped scarf • travel ragged tunic and bundled possessions • anxious drawn cheeks",
+        "face": "worried"
+      },
+      "sha256": "965ecaebd4f11837d69d399ffe24150c1f485347f8d01a52177db3a47ff3da0d"
+    },
+    {
+      "id": "boatman",
+      "name": "Boatman",
+      "source": "E079_S2_B1_D1",
+      "firstCue": "E079_S2_B1_D1",
+      "voice": "te.boatman",
+      "onScreenContext": {
+        "episode": 79,
+        "scene": "E079_S2_B1",
+        "action": "Canal dock, boatman mends existing frayed sail with help from Ila. Krishna steadies the boat, Shiva hands cloth.",
+        "dialogue": [
+          {
+            "speaker_te": "పడవవాడు",
+            "text_te": "ఇప్పుడే చూసినందుకు ధన్యవాదాలు అమ్మా.",
+            "start_frame": 1592,
+            "end_frame": 1699,
+            "start_timecode": "00:53.067",
+            "end_timecode": "00:56.633",
+            "estimated_seconds": 3.57
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/boatman.svg",
+      "designProposal": {
+        "age": "35–45 (proposal)",
+        "cm": 171,
+        "heads": 7.2,
+        "width": 1.19,
+        "jaw": 0.99,
+        "eye": 0.88,
+        "nose": 1.15,
+        "skin": "#945E40",
+        "hair": "boatman_headband",
+        "hairc": "#302A24",
+        "style": "boatman",
+        "colors": [
+          "#57747C",
+          "#B8AA82",
+          "#765C3F"
+        ],
+        "prop": "rope",
+        "cue": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+        "face": "warm"
+      },
+      "sha256": "6a6e24d9dc166c309845ca9cd11d13a6a1e17d86346f80661fa7c49951739b1a"
+    },
+    {
+      "id": "secret_voice",
+      "name": "Secret Voice",
+      "source": "E089_S1_B1_D1",
+      "firstCue": "E089_S1_B1_D1",
+      "voice": "te.secret_voice",
+      "onScreenContext": {
+        "episode": 89,
+        "scene": "E089_S1_B1",
+        "action": "Refugee camp medical team helps Tata; Krishna sets diya near him. Flame tilts downward, Chinni scratches ground where voice called.",
+        "dialogue": [
+          {
+            "speaker_te": "రహస్య స్వరం",
+            "text_te": "కృష్ణా... నా బిడ్డా...",
+            "start_frame": 81,
+            "end_frame": 171,
+            "start_timecode": "00:02.700",
+            "end_timecode": "00:05.700",
+            "estimated_seconds": 3
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/secret_voice.svg",
+      "sha256": "d58ca90c64b2d27875479ec182cd94f30150ccd1f564bac48e90d85825cc78aa"
+    },
+    {
+      "id": "voice",
+      "name": "Voice",
+      "source": "E090_S3_B2_D2",
+      "firstCue": "E090_S3_B2_D2",
+      "voice": "te.voice",
+      "onScreenContext": {
+        "episode": 90,
+        "scene": "E090_S3_B2",
+        "action": "Krishna's diya warms a carved lock. A door opens into the fictional Nine Hells. Chinni tightens the final rope knot with her teeth.",
+        "dialogue": [
+          {
+            "speaker_te": "స్వరం",
+            "text_te": "కృష్ణా... వచ్చావా బిడ్డా?",
+            "start_frame": 3698,
+            "end_frame": 3779,
+            "start_timecode": "02:03.267",
+            "end_timecode": "02:05.967",
+            "estimated_seconds": 2.7
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/voice.svg",
+      "sha256": "17fa4f458e36c7c7586c3affeac6b8b034946f291e746a6076e07fd4b281cfca"
+    },
+    {
+      "id": "illusion_voice",
+      "name": "Illusion Voice",
+      "source": "E095_S2_B1_D1",
+      "firstCue": "E095_S2_B1_D1",
+      "voice": "te.illusion_voice",
+      "onScreenContext": {
+        "episode": 95,
+        "scene": "E095_S2_B1",
+        "action": "Vision offers Lakshmi alive in exchange for absolute power. Krishna approaches emotional image, hears her earlier loving words.",
+        "dialogue": [
+          {
+            "speaker_te": "మాయా స్వరం",
+            "text_te": "శక్తి అంతా నువ్వు తీసుకుంటే ఆమెని తిరిగి పొందవచ్చు.",
+            "start_frame": 1573,
+            "end_frame": 1719,
+            "start_timecode": "00:52.433",
+            "end_timecode": "00:57.300",
+            "estimated_seconds": 4.87
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/illusion_voice.svg",
+      "sha256": "124a0c018c688c1cf91e762ea00783fc18357bd2b38692cd443712eff76f205e"
+    },
+    {
+      "id": "karthik_follower",
+      "name": "Karthik Follower",
+      "source": "E004_S1_B2_D2",
+      "firstCue": "E004_S1_B2_D2",
+      "voice": "te.karthik_follower",
+      "onScreenContext": {
+        "episode": 4,
+        "scene": "E004_S1_B2",
+        "action": "A formal public trial begins. The teacher demonstrates how a glowing stone identifies a cultivator's potential. Children touch it, and families applaud.",
+        "dialogue": [
+          {
+            "speaker_te": "కార్తీక్ అనుచరుడు",
+            "text_te": "ఎవరి రంగు ఎంత ప్రకాశిస్తుందో చూద్దాం!",
+            "start_frame": 789,
+            "end_frame": 896,
+            "start_timecode": "00:26.300",
+            "end_timecode": "00:29.867",
+            "estimated_seconds": 3.57
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/karthik_follower.svg",
+      "designProposal": {
+        "age": "16–18 (proposal)",
+        "cm": 173,
+        "heads": 7.5,
+        "width": 0.97,
+        "jaw": 0.86,
+        "eye": 0.96,
+        "nose": 1.06,
+        "skin": "#B7835C",
+        "hair": "follower_quiff",
+        "hairc": "#413026",
+        "style": "follower",
+        "colors": [
+          "#BAA477",
+          "#8D6540",
+          "#463D31"
+        ],
+        "prop": "none",
+        "cue": "E004 royal follower distinct from attendant/competitor • side quiff • decorative shoulder knot only • deferential social swagger",
+        "face": "smirk"
+      },
+      "sha256": "b9488065c8ef6abb503b3e1c8c893f0d4f4dca9560a827f7c3ea42b55050bcd5"
+    },
+    {
+      "id": "mother",
+      "name": "Mother",
+      "source": "E030_S3_B1_D1",
+      "firstCue": "E030_S3_B1_D1",
+      "voice": "te.mother",
+      "onScreenContext": {
+        "episode": 30,
+        "scene": "E030_S3_B1",
+        "action": "Porch: child's mother rushes to hug her, asks who helped, crowd compares stories. Shiva scans road and bends to collect thread.",
+        "dialogue": [
+          {
+            "speaker_te": "తల్లి",
+            "text_te": "ఎక్కడ పడిపోయావమ్మా? ఏమీ కాలేదుగా?",
+            "start_frame": 3083,
+            "end_frame": 3189,
+            "start_timecode": "01:42.767",
+            "end_timecode": "01:46.300",
+            "estimated_seconds": 3.53
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/mother.svg",
+      "designProposal": {
+        "age": "30s (proposal)",
+        "cm": 160,
+        "heads": 7.15,
+        "width": 0.9,
+        "jaw": 0.78,
+        "eye": 1.08,
+        "nose": 0.91,
+        "skin": "#AF7A53",
+        "hair": "mother_braid",
+        "hairc": "#352A23",
+        "style": "mother_sari",
+        "colors": [
+          "#B47D46",
+          "#854D47",
+          "#E3C185"
+        ],
+        "prop": "none",
+        "cue": "Child’s E030 mother • dark braid • youthful adult cheek contour • earth-orange sari draped continuously • warm worried gaze",
+        "face": "worried",
+        "female": true
+      },
+      "sha256": "c3105c70fed34f8e6a62a200be2111bc381526944ed243e846f297c43c41a885"
+    },
+    {
+      "id": "gatekeeper",
+      "name": "Gatekeeper",
+      "source": "E037_S1_B2_D1",
+      "firstCue": "E037_S1_B2_D1",
+      "voice": "te.gatekeeper",
+      "onScreenContext": {
+        "episode": 37,
+        "scene": "E037_S1_B2",
+        "action": "Krishna and Shiva reach a magnificent hill academy. Shiva shows his scroll at the main gate; monks direct Krishna toward lower service stairs.",
+        "dialogue": [
+          {
+            "speaker_te": "ద్వారపాలకుడు",
+            "text_te": "శిష్యుల దారి ఇది. నీళ్లు మోసేవాళ్ల దారి కింద ఉంది.",
+            "start_frame": 459,
+            "end_frame": 629,
+            "start_timecode": "00:15.300",
+            "end_timecode": "00:20.967",
+            "estimated_seconds": 5.67
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/gatekeeper.svg",
+      "designProposal": {
+        "age": "45–55 (proposal)",
+        "cm": 176,
+        "heads": 7.45,
+        "width": 1.1,
+        "jaw": 1.0,
+        "eye": 0.8,
+        "nose": 1.14,
+        "skin": "#9C704E",
+        "hair": "gate_shave",
+        "hairc": "#4A4037",
+        "style": "gatekeeper",
+        "colors": [
+          "#A3A195",
+          "#514D45",
+          "#9F7D49"
+        ],
+        "prop": "gate_staff",
+        "cue": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+        "face": "strict"
+      },
+      "sha256": "20a493a76f0a4f81ed551ea4a70ae5f4bb793957d9eb31bf1cb4d64822aae1f1"
+    },
+    {
+      "id": "spy",
+      "name": "Spy",
+      "source": "E046_S2_B2_D2",
+      "firstCue": "E046_S2_B2_D2",
+      "voice": "te.spy",
+      "onScreenContext": {
+        "episode": 46,
+        "scene": "E046_S2_B2",
+        "action": "The figure meets Vishakha's hidden messenger briefly, then heads toward the rows of water and milk pots. Ila watches from behind a pillar.",
+        "dialogue": [
+          {
+            "speaker_te": "గూఢచారి",
+            "text_te": "పీఠం రేపటికి బలహీనమవుతుంది.",
+            "start_frame": 2200,
+            "end_frame": 2286,
+            "start_timecode": "01:13.333",
+            "end_timecode": "01:16.200",
+            "estimated_seconds": 2.87
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/spy.svg",
+      "designProposal": {
+        "age": "20–35 (proposal)",
+        "cm": 174,
+        "heads": 7.6,
+        "width": 0.79,
+        "jaw": 0.65,
+        "eye": 0.97,
+        "nose": 1.1,
+        "skin": "#97705C",
+        "hair": "spy_hood",
+        "hairc": "#363433",
+        "style": "spy",
+        "colors": [
+          "#424D49",
+          "#655B4B",
+          "#888070"
+        ],
+        "prop": "sealed_letter",
+        "cue": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+        "face": "guarded"
+      },
+      "sha256": "2f6a021cc52022878e48fb1b294a761df7858b25402a53f2c7f1d29132367685"
+    },
+    {
+      "id": "guard_voice",
+      "name": "Guard Voice",
+      "source": "E100_S1_B2_D1",
+      "firstCue": "E100_S1_B2_D1",
+      "voice": "te.guard_voice",
+      "onScreenContext": {
+        "episode": 100,
+        "scene": "E100_S1_B2",
+        "action": "A royal-emblem mechanism demands a signet. Karthik's ring is still behind at Suryavarta. He refuses to claim false privilege.",
+        "dialogue": [
+          {
+            "speaker_te": "కాపలా స్వరం",
+            "text_te": "రాజముద్ర చూపించు!",
+            "start_frame": 605,
+            "end_frame": 659,
+            "start_timecode": "00:20.167",
+            "end_timecode": "00:21.967",
+            "estimated_seconds": 1.8
+          }
+        ]
+      },
+      "canonLook": null,
+      "status": "VOICE_ONLY_RECORD_NO_BODY",
+      "approval": "no visual model applicable",
+      "sheet": "production/cast_review_v1/sheets/guard_voice.svg",
+      "sha256": "1c032c8854f31b5dd553a88590a4ab62504e6f2dbd525c229c9b8281cda6d384"
+    },
+    {
+      "id": "families",
+      "name": "Families",
+      "source": "E001_S1_B1.action",
+      "firstCue": null,
+      "voice": null,
+      "onScreenContext": {},
+      "canonLook": null,
+      "status": "ORIGINAL_BACKGROUND_CAST_CONCEPT_UNAPPROVED",
+      "approval": "pending",
+      "sheet": "production/cast_review_v1/sheets/families.svg",
+      "proposals": [
+        {
+          "id": "family_a",
+          "age": "Mature woman (proposal)",
+          "cm": 158,
+          "heads": 7.05,
+          "width": 1.0,
+          "jaw": 0.8,
+          "eye": 0.98,
+          "nose": 0.95,
+          "skin": "#A97350",
+          "hair": "mother_braid",
+          "hairc": "#322B27",
+          "style": "mother_sari",
+          "colors": [
+            "#847C54",
+            "#806044",
+            "#D0B177"
+          ],
+          "prop": "none",
+          "cue": "Background adult A, cotton wrap",
+          "face": "warm",
+          "female": true
+        },
+        {
+          "id": "family_b",
+          "age": "Mature man (proposal)",
+          "cm": 171,
+          "heads": 7.15,
+          "width": 1.1,
+          "jaw": 0.99,
+          "eye": 0.82,
+          "nose": 1.16,
+          "skin": "#996345",
+          "hair": "part_moustache",
+          "hairc": "#383029",
+          "style": "farmer",
+          "colors": [
+            "#D1BB94",
+            "#715646",
+            "#A38D62"
+          ],
+          "prop": "basket",
+          "cue": "Background adult B, work clothes",
+          "face": "plain"
+        },
+        {
+          "id": "family_c",
+          "age": "Older woman (proposal)",
+          "cm": 149,
+          "heads": 6.6,
+          "width": 0.94,
+          "jaw": 0.77,
+          "eye": 0.83,
+          "nose": 1.02,
+          "skin": "#916C50",
+          "hair": "silver_bun",
+          "hairc": "#B7B2A2",
+          "style": "sari",
+          "colors": [
+            "#857A7A",
+            "#54475B",
+            "#C0AD73"
+          ],
+          "prop": "none",
+          "cue": "Background elder C, modest drape",
+          "face": "wise",
+          "female": true,
+          "elder": true
+        },
+        {
+          "id": "family_d",
+          "age": "9–11 (proposal)",
+          "cm": 132,
+          "heads": 5.95,
+          "width": 0.75,
+          "jaw": 0.72,
+          "eye": 1.18,
+          "nose": 0.82,
+          "skin": "#B98156",
+          "hair": "short_tuft",
+          "hairc": "#382C26",
+          "style": "short_tunic",
+          "colors": [
+            "#B48B5C",
+            "#707E60",
+            "#D3C29A"
+          ],
+          "prop": "none",
+          "cue": "Background child D, plain tunic",
+          "face": "curious",
+          "child": true
+        }
+      ],
+      "sha256": "6c2ae72baff24a8ae75938294dd0a2c390d07e22cf6e3289af3ed4201e622da5"
+    }
+  ]
+}
