@@ -1,0 +1,8 @@
+# ARKIES place occurrence catalog — draft renders, NOT approved
+All 324 scene occurrences (108 episodes): 321 newly generated Blender 4.3.2 3D layout workbench stills and 3 unchanged native Episode 2 environment reference stills. This is actual rendered preproduction, not completed cinematic sets or animation. 70 shared concept layout families, no physical identity merge by place name.
+ 
+- **[Review montage](delivery/ARKIES_Place_Render_Review.jpg)** and all six occurrence contact sheets under `qa/`.
+- **[All 9 review ZIPs](delivery/)**: each contains 36 occurrence-level actual render JPEGs, exact metadata, generated mesh geometry, ready-to-open HTML catalog and licensed Three.js r180 viewer source. Extract an archive to review. Each ZIP is under 5 MiB.
+- **[All 18 exact original PNG archives](delivery/originals/)**: 18 PNGs per ZIP; all 324 original rendered PNG bytes preserved (native references exact), each archive under 5 MiB. [Checksums](delivery/originals/ORIGINALS_SHA256.json).
+- **[Source](source/)** and **[QA results](qa/QA_REPORT.md)**: Blender native renderer, three editable example blend sources, C++ PNG CRC/dimensions/uniqueness validator, Three.js geometry validator, actual 324/324 decoded unique PNGs, 321/321 valid Three.js geometry records; visual contact sheets inspected, 53 circular-trim artifacts rerendered after source fix. No browser executable in cloud, so WebGL interactive surface and physical Android operation remain unverified.
+- Original approved character assets and all previous place sheets remain unchanged. The catalog archives contain the preview/gallery, exact original PNGs and geometry; no final location or storyboard locks granted. 
