@@ -1,0 +1,20 @@
+{
+  "role": "family_a",
+  "base_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68",
+  "eyes": {
+    "Face \u2022 eye, lids, brow -1": {
+      "original_brow_max_delta_m": 0.006812063045799732,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.011580933816730976
+    },
+    "Face \u2022 eye, lids, brow 1": {
+      "original_brow_max_delta_m": 0.006812063045799732,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.011572906747460365
+    }
+  },
+  "all_other_expression_targets_byte_identical": true,
+  "scope": "actual source indexed lids, hidden sclera and fixed eyebrow, static closed target only"
+}

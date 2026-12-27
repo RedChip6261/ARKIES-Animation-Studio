@@ -1,0 +1,20 @@
+{
+  "role": "vishakha",
+  "base_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136",
+  "eyes": {
+    "Face \u2022 eye, lids, brow -1": {
+      "original_brow_max_delta_m": 0.006434226408600807,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.010992676019668579
+    },
+    "Face \u2022 eye, lids, brow 1": {
+      "original_brow_max_delta_m": 0.006434226408600807,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.010980989784002304
+    }
+  },
+  "all_other_expression_targets_byte_identical": true,
+  "scope": "actual source indexed lids, hidden sclera and fixed eyebrow, static closed target only"
+}

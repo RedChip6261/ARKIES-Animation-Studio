@@ -1,0 +1,20 @@
+{
+  "role": "sister",
+  "base_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192",
+  "eyes": {
+    "Face \u2022 eye, lids, brow -1": {
+      "original_brow_max_delta_m": 0.006521494593471289,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.011588254012167454
+    },
+    "Face \u2022 eye, lids, brow 1": {
+      "original_brow_max_delta_m": 0.006521494593471289,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.011583455838263035
+    }
+  },
+  "all_other_expression_targets_byte_identical": true,
+  "scope": "actual source indexed lids, hidden sclera and fixed eyebrow, static closed target only"
+}

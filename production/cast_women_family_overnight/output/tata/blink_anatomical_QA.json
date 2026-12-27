@@ -1,0 +1,20 @@
+{
+  "role": "tata",
+  "base_geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8",
+  "eyes": {
+    "Face \u2022 eye, lids, brow -1": {
+      "original_brow_max_delta_m": 0.009542645886540413,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.009172865189611912
+    },
+    "Face \u2022 eye, lids, brow 1": {
+      "original_brow_max_delta_m": 0.009542645886540413,
+      "corrected_brow_max_delta_m": 0.0,
+      "corrected_sclera_behind_actual_skin_m": 0.0045,
+      "maximum_actual_target_delta_m": 0.009172924794256687
+    }
+  },
+  "all_other_expression_targets_byte_identical": true,
+  "scope": "actual source indexed lids, hidden sclera and fixed eyebrow, static closed target only"
+}

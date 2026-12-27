@@ -1,0 +1,30 @@
+{
+ "role": "tata",
+ "source_sha": "c9a2f92e93480c97b7e569baa721c4fe4969c5087323ddbe9c94cafb45a1ba48",
+ "geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8",
+ "body_wardrobe_other_sections_exact_unchanged": true,
+ "ears": {
+  "Face \u2022 ear -1": {
+   "old_raw_skin_pairs": 34,
+   "new_raw_skin_pairs_intentional_anchor": 138,
+   "self_nonadjacent_pairs": 0,
+   "geometry_vertices": 2962,
+   "quads": 2880,
+   "skin_anchor_embedded_vertices": 1342,
+   "max_visible_ear_offset_m": 0.013581819832324982,
+   "max_embedded_m": 0.002199999988079071,
+   "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+  },
+  "Face \u2022 ear 1": {
+   "old_raw_skin_pairs": 34,
+   "new_raw_skin_pairs_intentional_anchor": 138,
+   "self_nonadjacent_pairs": 0,
+   "geometry_vertices": 2962,
+   "quads": 2880,
+   "skin_anchor_embedded_vertices": 1342,
+   "max_visible_ear_offset_m": 0.013581350445747375,
+   "max_embedded_m": 0.002199999988079071,
+   "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+  }
+ }
+}

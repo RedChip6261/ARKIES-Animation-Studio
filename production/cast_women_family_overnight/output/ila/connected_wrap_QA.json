@@ -1,0 +1,34 @@
+{
+ "role": "ila",
+ "source_sha": "7c120d1f2aac6ecf8ab90d7be3dca381ceef19e3f412709cc4255b295053eb9f",
+ "geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca",
+ "actual_connected_cloth_islands": 1,
+ "actual_topology_shared_skirt_ring_vertices": 16,
+ "skirt_vertices": 14688,
+ "pallu_vertices": 18761,
+ "blend_rows": 24,
+ "front_lift_m": 0.0015,
+ "raw_whole_wrap_self_pairs": 0,
+ "raw_cross": {
+  "Anatomy \u2022 integrated CC0 body and original head": 0,
+  "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+  "Ila \u2022 hip scroll case": 0,
+  "Wardrobe \u2022 small fitted wrist bangles": 0,
+  "Ila \u2022 hip scroll case strap": 0
+ },
+ "verdict": "PASS",
+ "attempts": [
+  {
+   "blend_rows": 24,
+   "front_lift_m": 0.0015,
+   "self": 0,
+   "cross": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+    "Ila \u2022 hip scroll case": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0,
+    "Ila \u2022 hip scroll case strap": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "role": "family_a",
+ "source_sha": "7cc523aa3964c478d2bf383b73488f9feb067e1cc2cb5b49bf412f3cbc29f2ac",
+ "geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68",
+ "actual_connected_cloth_islands": 1,
+ "actual_topology_shared_skirt_ring_vertices": 14,
+ "skirt_vertices": 14688,
+ "pallu_vertices": 18761,
+ "blend_rows": 24,
+ "front_lift_m": 0.0015,
+ "raw_whole_wrap_self_pairs": 0,
+ "raw_cross": {
+  "Anatomy \u2022 integrated CC0 body and original head": 0,
+  "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+  "Wardrobe \u2022 small fitted wrist bangles": 0
+ },
+ "verdict": "PASS",
+ "attempts": [
+  {
+   "blend_rows": 24,
+   "front_lift_m": 0.0015,
+   "self": 0,
+   "cross": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0
+   }
+  }
+ ]
+}

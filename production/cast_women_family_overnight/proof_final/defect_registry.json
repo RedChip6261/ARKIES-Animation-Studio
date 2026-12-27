@@ -1,0 +1,725 @@
+{
+  "count": 34,
+  "scope": "Actual technical correction registry, no user approval",
+  "defects": [
+    {
+      "id": "CLOTH-TUCK-ila",
+      "role": "ila",
+      "severity": "high",
+      "technical_cause": "Separate protruding waist ring and skirt/pallu boundary; exaggerated hip profile; jagged lower-pallu source folds.",
+      "implemented_native_correction": "Shared exact native waist ring indices, one connected cloth island, smooth measured Hermite lower tuck and body/blouse support rays; retained woven hem, upper drape and palette.",
+      "evidence": "output/ila/connected_wrap_QA.json; actual same-angle before/after four views",
+      "status": "RESOLVED_IN_STATIC_SCOPED_EVIDENCE_ONLY",
+      "before": {
+        "separate_waist_ring": true,
+        "actual_skirt_pallu_topological_connection": false
+      },
+      "after": {
+        "one_island": 1,
+        "shared_native_skirt_ring_vertices": 16,
+        "raw_wrap_self": 0,
+        "raw_cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CLOTH-TUCK-mother",
+      "role": "mother",
+      "severity": "high",
+      "technical_cause": "Separate protruding waist ring and skirt/pallu boundary; exaggerated hip profile; jagged lower-pallu source folds.",
+      "implemented_native_correction": "Shared exact native waist ring indices, one connected cloth island, smooth measured Hermite lower tuck and body/blouse support rays; retained woven hem, upper drape and palette.",
+      "evidence": "output/mother/connected_wrap_QA.json; actual same-angle before/after four views",
+      "status": "RESOLVED_IN_STATIC_SCOPED_EVIDENCE_ONLY",
+      "before": {
+        "separate_waist_ring": true,
+        "actual_skirt_pallu_topological_connection": false
+      },
+      "after": {
+        "one_island": 1,
+        "shared_native_skirt_ring_vertices": 15,
+        "raw_wrap_self": 0,
+        "raw_cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CLOTH-TUCK-sister",
+      "role": "sister",
+      "severity": "high",
+      "technical_cause": "Separate protruding waist ring and skirt/pallu boundary; exaggerated hip profile; jagged lower-pallu source folds.",
+      "implemented_native_correction": "Shared exact native waist ring indices, one connected cloth island, smooth measured Hermite lower tuck and body/blouse support rays; retained woven hem, upper drape and palette.",
+      "evidence": "output/sister/connected_wrap_QA.json; actual same-angle before/after four views",
+      "status": "RESOLVED_IN_STATIC_SCOPED_EVIDENCE_ONLY",
+      "before": {
+        "separate_waist_ring": true,
+        "actual_skirt_pallu_topological_connection": false
+      },
+      "after": {
+        "one_island": 1,
+        "shared_native_skirt_ring_vertices": 17,
+        "raw_wrap_self": 0,
+        "raw_cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CLOTH-TUCK-family_a",
+      "role": "family_a",
+      "severity": "high",
+      "technical_cause": "Separate protruding waist ring and skirt/pallu boundary; exaggerated hip profile; jagged lower-pallu source folds.",
+      "implemented_native_correction": "Shared exact native waist ring indices, one connected cloth island, smooth measured Hermite lower tuck and body/blouse support rays; retained woven hem, upper drape and palette.",
+      "evidence": "output/family_a/connected_wrap_QA.json; actual same-angle before/after four views",
+      "status": "RESOLVED_IN_STATIC_SCOPED_EVIDENCE_ONLY",
+      "before": {
+        "separate_waist_ring": true,
+        "actual_skirt_pallu_topological_connection": false
+      },
+      "after": {
+        "one_island": 1,
+        "shared_native_skirt_ring_vertices": 14,
+        "raw_wrap_self": 0,
+        "raw_cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CLOTH-TUCK-family_c",
+      "role": "family_c",
+      "severity": "high",
+      "technical_cause": "Separate protruding waist ring and skirt/pallu boundary; exaggerated hip profile; jagged lower-pallu source folds.",
+      "implemented_native_correction": "Shared exact native waist ring indices, one connected cloth island, smooth measured Hermite lower tuck and body/blouse support rays; retained woven hem, upper drape and palette.",
+      "evidence": "output/family_c/connected_wrap_QA.json; actual same-angle before/after four views",
+      "status": "RESOLVED_IN_STATIC_SCOPED_EVIDENCE_ONLY",
+      "before": {
+        "separate_waist_ring": true,
+        "actual_skirt_pallu_topological_connection": false
+      },
+      "after": {
+        "one_island": 1,
+        "shared_native_skirt_ring_vertices": 16,
+        "raw_wrap_self": 0,
+        "raw_cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "PINNA-tata",
+      "role": "tata",
+      "severity": "high",
+      "technical_cause": "Oval ear inserts read as dangling/disconnected in front, no shaped concha.",
+      "implemented_native_correction": "Actual closed native helix/concha/lobule shell supported against true skull rays with embedded root; V1 small contour refined V2. Independent OVM left/right strict-closed audits.",
+      "evidence": "Actual before/after face renders and measured native pinna root report, selected native OVM evidence",
+      "status": "RESOLVED_VISIBLE_OVAL_IN_SCOPED_REVIEW_ONLY",
+      "before": {
+        "old_separate_oval": true
+      },
+      "after": {
+        "ears": {
+          "Face \u2022 ear -1": {
+            "old_raw_skin_pairs": 34,
+            "new_raw_skin_pairs_intentional_anchor": 138,
+            "self_nonadjacent_pairs": 0,
+            "geometry_vertices": 2962,
+            "quads": 2880,
+            "skin_anchor_embedded_vertices": 1342,
+            "max_visible_ear_offset_m": 0.013581819832324982,
+            "max_embedded_m": 0.002199999988079071,
+            "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+          },
+          "Face \u2022 ear 1": {
+            "old_raw_skin_pairs": 34,
+            "new_raw_skin_pairs_intentional_anchor": 138,
+            "self_nonadjacent_pairs": 0,
+            "geometry_vertices": 2962,
+            "quads": 2880,
+            "skin_anchor_embedded_vertices": 1342,
+            "max_visible_ear_offset_m": 0.013581350445747375,
+            "max_embedded_m": 0.002199999988079071,
+            "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+          }
+        }
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "PINNA-elder",
+      "role": "elder",
+      "severity": "high",
+      "technical_cause": "Oval ear inserts read as dangling/disconnected in front, no shaped concha.",
+      "implemented_native_correction": "Actual closed native helix/concha/lobule shell supported against true skull rays with embedded root; V1 small contour refined V2. Independent OVM left/right strict-closed audits.",
+      "evidence": "Actual before/after face renders and measured native pinna root report, selected native OVM evidence",
+      "status": "RESOLVED_VISIBLE_OVAL_IN_SCOPED_REVIEW_ONLY",
+      "before": {
+        "old_separate_oval": true
+      },
+      "after": {
+        "ears": {
+          "Face \u2022 ear -1": {
+            "old_raw_skin_pairs": 102,
+            "new_raw_skin_pairs_intentional_anchor": 136,
+            "self_nonadjacent_pairs": 0,
+            "geometry_vertices": 2962,
+            "quads": 2880,
+            "skin_anchor_embedded_vertices": 1336,
+            "max_visible_ear_offset_m": 0.013319499790668488,
+            "max_embedded_m": 0.002199999988079071,
+            "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+          },
+          "Face \u2022 ear 1": {
+            "old_raw_skin_pairs": 102,
+            "new_raw_skin_pairs_intentional_anchor": 136,
+            "self_nonadjacent_pairs": 0,
+            "geometry_vertices": 2962,
+            "quads": 2880,
+            "skin_anchor_embedded_vertices": 1336,
+            "max_visible_ear_offset_m": 0.013320229947566986,
+            "max_embedded_m": 0.002199999988079071,
+            "shape_scope": "fitted separate closed ear shell with embedded root; not welded to head"
+          }
+        }
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BEARD-ELDER",
+      "role": "elder",
+      "severity": "high",
+      "technical_cause": "Opaque volumetric white collar read as neck pillow.",
+      "implemented_native_correction": "Removed opaque beard sheet; regenerated native irregular tapered silver fibres directly rooted to real skin triangles, refined warm grey root tint; beard participates in linked facial targets.",
+      "evidence": "output/elder/beard_rooted_QA.json; actual before/after face render and native facial proof",
+      "status": "VISIBLE_COLLAR_CORRECTED_REVIEW_ONLY",
+      "before": {
+        "opaque_beard_collar": true
+      },
+      "after": {
+        "native_rooted_strands": 1900,
+        "native_hair_quads": 102600,
+        "body_vertex_positions_unchanged": true
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-ila",
+      "role": "ila",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/ila/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.0064794765785336494
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-tata",
+      "role": "tata",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/tata/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.009542645886540413
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-elder",
+      "role": "elder",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/elder/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.00896612461656332
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-mother",
+      "role": "mother",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/mother/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.006617843639105558
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-sister",
+      "role": "sister",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/sister/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.006521494593471289
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-vishakha",
+      "role": "vishakha",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/vishakha/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.006434226408600807
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-healer",
+      "role": "healer",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/healer/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.0065809329971671104
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-family_a",
+      "role": "family_a",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/family_a/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.006812063045799732
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-family_b",
+      "role": "family_b",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/family_b/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.006499064154922962
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-family_c",
+      "role": "family_c",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/family_c/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.005864705890417099
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "BLINK-family_d",
+      "role": "family_d",
+      "severity": "high",
+      "technical_cause": "Generic eye-region compression dragged brow patches over eyes, left iris sclera or dark/white artifacts.",
+      "implemented_native_correction": "Actual indexed sclera, skin-fit upper hood, upper lash and lower lid; native skin ray support; eyebrows remain source-exact; other linked expression targets preserved.",
+      "evidence": "output/family_d/blink_anatomical_QA.json and actual old/new closed-target source images",
+      "status": "STATIC_TARGET_RESOLVED_REVIEW_ONLY",
+      "before": {
+        "max_brow_delta_m": 0.00626059016212821
+      },
+      "after": {
+        "brow_delta_m": 0.0,
+        "sclera_hidden_behind_actual_skin_m": 0.0045
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-ila",
+      "role": "ila",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/ila/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 32,
+        "max_raw_self": 85,
+        "max_raw_cross": 20,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "7c120d1f2aac6ecf8ab90d7be3dca381ceef19e3f412709cc4255b295053eb9f"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-tata",
+      "role": "tata",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/tata/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "c9a2f92e93480c97b7e569baa721c4fe4969c5087323ddbe9c94cafb45a1ba48"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-elder",
+      "role": "elder",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/elder/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 34,
+        "max_raw_self": 75,
+        "max_raw_cross": 17,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "ed0d6320e97653da42987290ba1ff627d61ad877bf339331860e885acbbe5d1e"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "ed0d6320e97653da42987290ba1ff627d61ad877bf339331860e885acbbe5d1e"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-mother",
+      "role": "mother",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/mother/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 25,
+        "max_raw_self": 28,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-sister",
+      "role": "sister",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/sister/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 26,
+        "max_raw_self": 10,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 26,
+        "actual_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-family_a",
+      "role": "family_a",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/family_a/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 28,
+        "max_raw_self": 31,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 28,
+        "actual_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-family_c",
+      "role": "family_c",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/family_c/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 20,
+        "max_raw_self": 21,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "d8a79ee31cd5f004ceb53cb55be23e69752661982a83b1683251464e3a881d9f"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 13,
+        "actual_geometry_sha": "d8a79ee31cd5f004ceb53cb55be23e69752661982a83b1683251464e3a881d9f"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-vishakha",
+      "role": "vishakha",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/vishakha/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RED_DYNAMIC_RESIDUAL",
+      "before": null,
+      "after": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 37,
+        "max_raw_self": 13,
+        "max_raw_cross": 49,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-healer",
+      "role": "healer",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/healer/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RED_DYNAMIC_RESIDUAL",
+      "before": null,
+      "after": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 32,
+        "max_raw_self": 15,
+        "max_raw_cross": 10,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-family_b",
+      "role": "family_b",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/family_b/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RED_DYNAMIC_RESIDUAL",
+      "before": null,
+      "after": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 28,
+        "max_raw_self": 12,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "NATIVE-REACH-family_d",
+      "role": "family_d",
+      "severity": "high",
+      "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
+      "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
+      "evidence": "output/family_d/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
+      "status": "RED_DYNAMIC_RESIDUAL",
+      "before": null,
+      "after": {
+        "verdict": "RED",
+        "frames": 48,
+        "failed_frames": 15,
+        "max_raw_self": 1,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "a88f9a06b6f8381bb5ad9cceb4218a4118fb03c2765e436a458923352ac8cdca"
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CHILD-LEG-CLOTH",
+      "role": "family_d",
+      "severity": "high",
+      "technical_cause": "Redundant lower cotton envelope intersected child body/tunic and itself.",
+      "implemented_native_correction": "Rebuilt two anatomically fitted native leg sleeves with true source skin-ray radius and modest under-tunic coverage.",
+      "evidence": "output/family_d/child_leg_wrap_QA.json; actual four-view render",
+      "status": "STATIC_CONTACT_SCOPE_RESOLVED",
+      "before": {
+        "previous_raw_self": 35,
+        "previous_skin_cross": 68,
+        "previous_tunic_cross": 135
+      },
+      "after": {
+        "self": 0,
+        "cross": 0
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "CHINNI-SKIN",
+      "role": "chinni",
+      "severity": "high",
+      "technical_cause": "Native all-quad simian sculpt contained nine nonadjacent body pairs.",
+      "implemented_native_correction": "Local measured mesh repair, preserve 9111 original vertices and same topology; actual OVM strict-quads/closed pass.",
+      "evidence": "Actual Chinni before/after body report, native topology and 24-frame paw curl proof",
+      "status": "STATIC_AND_SCOPED_PAW_RESOLVED",
+      "before": {
+        "raw_body_self": 9
+      },
+      "after": {
+        "raw_body_self": 0,
+        "max_change_m": 0.0019890375609442016
+      },
+      "user_artistic_approval": false
+    },
+    {
+      "id": "ALL-ART-REVIEW",
+      "role": "all",
+      "severity": "high",
+      "technical_cause": "Current native faces, body posture and hair/fabric styling still simpler than locked approved leads; many preproduction role designs require user art direction.",
+      "implemented_native_correction": "Actual four views, corrective source, anatomy/motion proofs supplied; no substitute hero meshes, no production animation claim.",
+      "evidence": "Cohort actual selected rendered sheets and native proof registry",
+      "status": "RED_USER_ART_APPROVAL",
+      "before": null,
+      "after": null,
+      "user_artistic_approval": false
+    },
+    {
+      "id": "ALL-FULL-MOTION",
+      "role": "all",
+      "severity": "high",
+      "technical_cause": "No integrated full-body choreography, walking/foot planting, object contact, cloth simulation, eye tracking or Telugu phoneme/lip sync approved for this cohort.",
+      "implemented_native_correction": "Only measured isolated digit curl, blink and explanatory reach actions where valid; actual bodies and native source are reusable foundations.",
+      "evidence": "Actual native scope QA reports",
+      "status": "RED_FULL_EPISODE_PRODUCTION",
+      "before": null,
+      "after": null,
+      "user_artistic_approval": false
+    }
+  ]
+}

@@ -1,28 +1,28 @@
 {
   "role": "ila",
-  "base_geometry_sha": "7c120d1f2aac6ecf8ab90d7be3dca381ceef19e3f412709cc4255b295053eb9f",
+  "base_geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca",
   "rest_max_error_m": 0.0,
   "native_shape_objects": 4,
   "checks": {
     "warm_smile": {
-      "max_native_delta_error_m": 1.8189184913808276e-07,
+      "max_native_delta_error_m": 2.5506679435238766e-07,
       "actual_max_movement_m": 0.006733705755323172,
       "changed_source_vertices": 20358
     },
     "concern": {
-      "max_native_delta_error_m": 1.8189184913808276e-07,
+      "max_native_delta_error_m": 2.5506679435238766e-07,
       "actual_max_movement_m": 0.004772540181875229,
       "changed_source_vertices": 20593
     },
     "quiet_resolve": {
-      "max_native_delta_error_m": 1.8189184913808276e-07,
+      "max_native_delta_error_m": 2.5506679435238766e-07,
       "actual_max_movement_m": 0.004110659006983042,
       "changed_source_vertices": 19949
     },
     "blink": {
-      "max_native_delta_error_m": 1.8189184913808276e-07,
-      "actual_max_movement_m": 0.01284555159509182,
-      "changed_source_vertices": 10446
+      "max_native_delta_error_m": 2.5506679435238766e-07,
+      "actual_max_movement_m": 0.011704714968800545,
+      "changed_source_vertices": 10080
     }
   },
   "scope": "Actual shape key application verified; no dynamic or user visual approval"

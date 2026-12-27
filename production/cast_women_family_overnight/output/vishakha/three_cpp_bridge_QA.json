@@ -1,0 +1,203 @@
+{
+  "role": "vishakha",
+  "three_revision": "180",
+  "vertices": 103350,
+  "triangles": 200398,
+  "scene_meshes": 1,
+  "actual_three_scene_projection": true,
+  "actual_WebGL": false,
+  "cameras": [
+    {
+      "angle_deg": 0,
+      "actual_camera_fov": 18.913272945144136,
+      "three_projection_matrix": [
+        8.630281195628855,
+        0,
+        0,
+        0,
+        0,
+        6.0036738752200725,
+        0,
+        0,
+        0,
+        0,
+        -1.000003138589363,
+        -1,
+        0,
+        0,
+        -0.0020000031385893633,
+        0
+      ],
+      "three_view_matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0.034978582175618673,
+        -0.9993880621605322,
+        0,
+        0,
+        0.9993880621605322,
+        0.034978582175618673,
+        0,
+        0,
+        -0.8677774505272373,
+        -6.451021376111994,
+        1
+      ],
+      "finite_projected_coordinates": true
+    },
+    {
+      "angle_deg": 42,
+      "actual_camera_fov": 18.913272945144136,
+      "three_projection_matrix": [
+        8.630281195628855,
+        0,
+        0,
+        0,
+        0,
+        6.0036738752200725,
+        0,
+        0,
+        0,
+        0,
+        -1.000003138589363,
+        -1,
+        0,
+        0,
+        -0.0020000031385893633,
+        0
+      ],
+      "three_view_matrix": [
+        0.7431448254773944,
+        -0.023405239900744938,
+        0.6687211400212811,
+        0,
+        0.6691306063588581,
+        0.025994152346346902,
+        -0.7426900670384798,
+        0,
+        1.0061396160665479e-16,
+        0.9993880621605319,
+        0.03497858217561876,
+        0,
+        0.032332452633809204,
+        -0.8682115790054976,
+        -6.438617705304523,
+        1
+      ],
+      "finite_projected_coordinates": true
+    },
+    {
+      "angle_deg": 90,
+      "actual_camera_fov": 18.913272945144136,
+      "three_projection_matrix": [
+        8.630281195628855,
+        0,
+        0,
+        0,
+        0,
+        6.0036738752200725,
+        0,
+        0,
+        0,
+        0,
+        -1.000003138589363,
+        -1,
+        0,
+        0,
+        -0.0020000031385893633,
+        0
+      ],
+      "three_view_matrix": [
+        1.7419835103194413e-16,
+        -0.03497858217561891,
+        0.9993880621605324,
+        0,
+        1.0000000000000002,
+        6.71273900473416e-17,
+        -3.3092138977883644e-16,
+        0,
+        -2.1608362333421086e-16,
+        0.9993880621605324,
+        0.03497858217561874,
+        0,
+        0.04832009226083709,
+        -0.8694676188451153,
+        -6.402730852744019,
+        1
+      ],
+      "finite_projected_coordinates": true
+    },
+    {
+      "angle_deg": 180,
+      "actual_camera_fov": 18.913272945144136,
+      "three_projection_matrix": [
+        8.630281195628855,
+        0,
+        0,
+        0,
+        0,
+        6.0036738752200725,
+        0,
+        0,
+        0,
+        0,
+        -1.000003138589363,
+        -1,
+        0,
+        0,
+        -0.0020000031385893633,
+        0
+      ],
+      "three_view_matrix": [
+        -1,
+        -4.283640870008407e-18,
+        1.2238973914309718e-16,
+        0,
+        1.2246467991473535e-16,
+        -0.034978582175618673,
+        0.9993880621605322,
+        0,
+        7.703719777548945e-34,
+        0.9993880621605322,
+        0.03497858217561856,
+        0,
+        5.9175046321739224e-18,
+        -0.8711577871629956,
+        -6.354440329376041,
+        1
+      ],
+      "finite_projected_coordinates": true
+    }
+  ],
+  "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136",
+  "actual_glb_world_error_m": 4.2793854809463415e-17,
+  "actual_color_roundtrip_error": 1.1920928955078125e-07,
+  "exact_indices": true,
+  "rendered_actual_Cpp": true,
+  "camera_cross_check": [
+    {
+      "angle": 0,
+      "mean_absolute_rgb8_error_vs_native_camera": 0.0001358695652173913,
+      "pixels_diff_gt_8": 2
+    },
+    {
+      "angle": 42,
+      "mean_absolute_rgb8_error_vs_native_camera": 7.749597423510467e-05,
+      "pixels_diff_gt_8": 0
+    },
+    {
+      "angle": 90,
+      "mean_absolute_rgb8_error_vs_native_camera": 4.2270531400966186e-05,
+      "pixels_diff_gt_8": 0
+    },
+    {
+      "angle": 180,
+      "mean_absolute_rgb8_error_vs_native_camera": 4.4283413848631237e-05,
+      "pixels_diff_gt_8": 0
+    }
+  ],
+  "scope": "Actual Three.js WebGL-independent CPU scene and camera projection bridge to native C++ raster, not WebGL."
+}

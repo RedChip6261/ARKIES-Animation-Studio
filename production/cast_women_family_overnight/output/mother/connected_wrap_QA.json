@@ -1,0 +1,30 @@
+{
+ "role": "mother",
+ "source_sha": "8293a84c8dcf6876f6e3ee0e5c176fb3ec6ecffdd6e7ac3b1fb7a040b840d0fc",
+ "geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe",
+ "actual_connected_cloth_islands": 1,
+ "actual_topology_shared_skirt_ring_vertices": 15,
+ "skirt_vertices": 14688,
+ "pallu_vertices": 18761,
+ "blend_rows": 24,
+ "front_lift_m": 0.0015,
+ "raw_whole_wrap_self_pairs": 0,
+ "raw_cross": {
+  "Anatomy \u2022 integrated CC0 body and original head": 0,
+  "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+  "Wardrobe \u2022 small fitted wrist bangles": 0
+ },
+ "verdict": "PASS",
+ "attempts": [
+  {
+   "blend_rows": 24,
+   "front_lift_m": 0.0015,
+   "self": 0,
+   "cross": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0
+   }
+  }
+ ]
+}
