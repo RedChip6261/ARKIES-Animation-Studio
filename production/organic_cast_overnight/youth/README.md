@@ -34,3 +34,26 @@ Versions are archived. Karthik V10 reference source snapshots in versions/karthi
 match the source of the verified standalone Karthik model. Later face recovery
 changes affect nonroyal candidates only. No full episode rendering or storyboard
 production is begun by this checkpoint.
+
+## Stronger principal-cloth and final bundle validation
+
+The native garment fitter keeps original source-skin anchor coordinates for
+principal leg and shirt/sleeve surfaces, applies anatomically compressed
+allowance only around medial crotch and axilla, and uses iterative actual
+triangle-BVH overlap correction locally. It does not shrink entire garments,
+remove triangles, or hide defects. The independent OVM auditor then tests
+all three principal open garment meshes (leg, shirt/sleeve, outer tunic)
+in addition to strict-closed body skin. The audited exact MIT source is
+vendored under tools/ovm_review from
+https://github.com/Somiona/OpenVibeModel revision
+401b4e6e905898565145cc15b2992b39800ac273 (unmodified).
+
+Use `src/build_role_review.sh ROLE` after `make raster` for the full actual
+native source/rig, C++ four-view, independent topology, principal-cloth,
+corrective target action, expression, independent final readback, two finger
+target, and Three.js CPU runtime checks. On compilers without OpenMP support,
+override CXXFLAGS to -O3 -std=c++17 -fPIC (untested other environments);
+the verified production environment is Linux Blender 4.3.2.
+
+Do not infer arbitrary motion, full cloth layer/pallu simulation, hand-to-object
+grips, Telugu speech animation or user approval from these scoped tests.

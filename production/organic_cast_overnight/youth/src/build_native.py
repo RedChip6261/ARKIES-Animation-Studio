@@ -33,7 +33,17 @@ edges=Counter(tuple(sorted((f[i],f[(i+1)%len(f)])))for f in bodyf for i in range
 skinbvh=BVHTree.FromPolygons([Vector(v)for v in bodyp],bodyf,all_triangles=False,epsilon=0)
 # Body BVH normal is measured actual source. Detect and correct true intersections
 # of authored cloth, keeping displacement at the asset level rather than masking.
-contact={}
+contact={};principal_cloth_self={}
+def garment_self(ob):
+ m=ob.data;m.calc_loop_triangles()
+ q=np.array([tuple(v.co)for v in m.vertices],np.float32)
+ tri=[tuple(x.vertices)for x in m.loop_triangles];sets=[set(x)for x in tri]
+ T=BVHTree.FromPolygons([Vector(x)for x in q],tri,all_triangles=True,epsilon=0)
+ bad=set();count=0
+ for i,j in T.overlap(T):
+  if i<j and not sets[i].intersection(sets[j]):
+   count+=1;bad.update(tri[i]);bad.update(tri[j])
+ return count,bad
 def garment_tree(ob,fs):
  q=np.array([tuple(v.co)for v in ob.data.vertices],np.float32)
  return BVHTree.FromPolygons([Vector(v)for v in q],fs,all_triangles=False,epsilon=0)
@@ -42,6 +52,7 @@ for name,(ob,a,n,fs) in sections.items():
  # decorative trim intentionally embeds in cloth/ornaments but should not go into body.
  oldq=P[a:a+n].copy();q=oldq.copy()
  pre=skinbvh.overlap(garment_tree(ob,fs))
+ anch=r.get('cloth_anchors',{}).get(name);self_before,bad0=garment_self(ob) if anch else (0,set())
  min0=1.e9;inside0=0;nearest=[]
  for v in q:
   loc,nor,i,dist=skinbvh.find_nearest(Vector(v))
@@ -65,6 +76,41 @@ for name,(ob,a,n,fs) in sections.items():
   # Source geometry persisted so final C++ images can be regenerated from corrected native mesh.
   P[a:a+n]=q
  else:post=pre
+ if anch:
+  # True source anchor on the original body skin. Local compressed cloth
+  # allowance eliminates opposed medial offsets without globally shrinking
+  # the designed outer garment. Repeated actual BVH triangle overlap checks.
+  base=np.asarray(anch['points'],np.float32);normal=np.asarray(anch['normals'],np.float32)
+  assert base.shape==q.shape
+  adj=[set()for _ in range(n)]
+  for face in fs:
+   for ka,kb in zip(face,face[1:]+face[:1]):adj[ka].add(kb);adj[kb].add(ka)
+  iterations=[]
+  for step in range(18):
+   selfcnt,bad=garment_self(ob)
+   if selfcnt==0:break
+   strength=np.zeros(n,np.float32);ii=np.array(sorted(bad),int);strength[ii]=1
+   near=set().union(*(adj[x]for x in bad))-bad
+   if near:strength[list(near)]=.29
+   # only source-anchored contact patches and immediate topological neighbours
+   d0=q-base;length=np.linalg.norm(d0,axis=1)
+   scl=np.maximum(.00075/np.maximum(length,1.e-6),1-.58*strength)
+   scl=np.minimum(1.,scl)
+   new=base+d0*scl[:,None]
+   for k in ii:
+    loc,no,ix,dd=skinbvh.find_nearest(Vector(new[k]));signed=(Vector(new[k])-loc).dot(no) if loc else .01
+    if signed<.0006:new[k]+=np.array(no)*(.00085-signed)
+   ob.data.vertices.foreach_set('co',new.astype(np.float32).ravel());ob.data.update()
+   pnew=skinbvh.overlap(garment_tree(ob,fs));scnew,_=garment_self(ob)
+   # Prefer a strictly better actual intersection score; keep best source
+   # state rather than loop indefinitely or hide difficult topology.
+   if len(pnew)>len(post)+4 and scnew>=selfcnt:
+    ob.data.vertices.foreach_set('co',q.astype(np.float32).ravel());ob.data.update();break
+   q=new;post=pnew;iterations.append({'step':step+1,'skin_pairs':len(pnew),'self_triangle_pairs':scnew})
+   if scnew==0 and not pnew:break
+  finalself,_=garment_self(ob);post=skinbvh.overlap(garment_tree(ob,fs))
+  P[a:a+n]=q
+  principal_cloth_self[name]={'source_triangle_self_pairs_before':self_before,'native_triangle_self_pairs_after':finalself,'skin_pairs_after':len(post),'iterations':iterations}
  dist=np.linalg.norm(q-oldq,axis=1)
  contact[name]={'skin_intersections_before':len(pre),'skin_intersections_after':len(post),'inside_vertices_initial':inside0,'min_signed_initial_m':float(min0),'corrected_vertices':int(sum(dist>1.e-6)),'max_correction_m':float(dist.max(initial=0))}
 # actual independent armature joints sourced from CC0 actor-specific helpers.
@@ -234,6 +280,6 @@ for a,b in edges:
  a=find(a);b=find(b)
  if a!=b:parent[b]=a
 body_components=len({find(i)for i in range(len(parent))})
-report=dict(role=role,body_connected_components=body_components,integrated_body_vertices=len(bodyp),integrated_body_polygons=len(bodyf),body_boundary_edges=int(sum(v==1 for v in edges.values())),body_nonmanifold_edges=int(sum(v!=2 for v in edges.values())),body_quad_ratio=sum(len(f)==4 for f in bodyf)/len(bodyf),body_geometry='Measured edge graph components; all neck vertices bridged by shared indices.',bone_count=len(names),finger_bones=sum('Finger' in n for n in names),nonzero_weight_vertices=int((W.sum(1)>0).sum()),max_normalization_error=float(np.max(np.abs(W.sum(1)-1))),neutral_rest_error_m=resterr,neutral_restore_error_m=neutralerr,pose_tests=tests,contact=contact,remaining_body_contact_pairs=sum(x['skin_intersections_after']for x in contact.values()),native_eval_SHA=hashlib.sha256(P.tobytes()+T.tobytes()).hexdigest(),limitations=['Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.','Face blink study is a preliminary shape key, not a full facial rig.','Still aesthetic pending user review.'])
+report=dict(role=role,body_connected_components=body_components,integrated_body_vertices=len(bodyp),integrated_body_polygons=len(bodyf),body_boundary_edges=int(sum(v==1 for v in edges.values())),body_nonmanifold_edges=int(sum(v!=2 for v in edges.values())),body_quad_ratio=sum(len(f)==4 for f in bodyf)/len(bodyf),body_geometry='Measured edge graph components; all neck vertices bridged by shared indices.',bone_count=len(names),finger_bones=sum('Finger' in n for n in names),nonzero_weight_vertices=int((W.sum(1)>0).sum()),max_normalization_error=float(np.max(np.abs(W.sum(1)-1))),neutral_rest_error_m=resterr,neutral_restore_error_m=neutralerr,pose_tests=tests,contact=contact,principal_cloth_self=principal_cloth_self,remaining_body_contact_pairs=sum(x['skin_intersections_after']for x in contact.values()),native_eval_SHA=hashlib.sha256(P.tobytes()+T.tobytes()).hexdigest(),limitations=['Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.','Face blink study is a preliminary shape key, not a full facial rig.','Still aesthetic pending user review.'])
 (o/'native_qa.json').write_text(json.dumps(report,indent=2))
 print('NATIVE',role,report['bone_count'],report['body_boundary_edges'],report['remaining_body_contact_pairs'],report['neutral_restore_error_m'],flush=True)

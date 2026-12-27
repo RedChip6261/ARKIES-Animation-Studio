@@ -14,6 +14,11 @@ def evalpts(obj):
  q=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',q)
  return q.reshape(-1,3)
 bf=[tuple(x.vertices)for x in body.data.polygons];fsets=[set(x)for x in bf]
+def principal_self(obj):
+ m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles();q=evalpts(obj)
+ faces=[tuple(x.vertices)for x in m.loop_triangles];ss=[set(x)for x in faces]
+ T=BVHTree.FromPolygons([Vector(v)for v in q],faces,all_triangles=True,epsilon=0)
+ return int(sum(i<j and not ss[i].intersection(ss[j])for i,j in T.overlap(T)))
 proof=[]
 for i,t in enumerate(report['tests']):
  if not t['pass']:continue
@@ -29,12 +34,13 @@ for i,t in enumerate(report['tests']):
   P[a:a+b]=evalpts(obj)
  tree=BVHTree.FromPolygons([Vector(v)for v in evalpts(body)],bf,all_triangles=False,epsilon=0)
  sp=sum(i<j and not fsets[i].intersection(fsets[j])for i,j in tree.overlap(tree))
- cloth={}
+ cloth={};cs={}
  for ob in bpy.data.objects:
   if ob.type!='MESH' or not ob.name.startswith(('Wardrobe','Royal','Envoy','Athlete')):continue
   q=evalpts(ob);f=[tuple(v.vertices)for v in ob.data.polygons]
   cloth[ob.name]=len(tree.overlap(BVHTree.FromPolygons([Vector(v)for v in q],f,all_triangles=False,epsilon=0)))
+  if ob.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic')):cs[ob.name]=principal_self(ob)
  np.savez_compressed(o/f'contact_action_{i}.npz',p=P,tri=source['tri'],c=source['c'])
- proof.append({'action':act,'primary_angle_deg':angle,'body_self_pairs':int(sp),'body_clothing_pairs':sum(cloth.values()),'by_part':cloth,'packet':f'contact_action_{i}.npz','pass':not(sp+sum(cloth.values()))})
+ proof.append({'action':act,'primary_angle_deg':angle,'body_self_pairs':int(sp),'body_clothing_pairs':sum(cloth.values()),'principal_cloth_self_pairs':sum(cs.values()),'cloth_self_by_part':cs,'by_part':cloth,'packet':f'contact_action_{i}.npz','pass':not(sp+sum(cloth.values())+sum(cs.values()))})
 (o/'contact_action_readback.json').write_text(json.dumps(proof,indent=2))
 print(proof,flush=True)

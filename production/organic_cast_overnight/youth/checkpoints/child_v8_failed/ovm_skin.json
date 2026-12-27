@@ -1,0 +1,216 @@
+{
+  "verdict": "fail",
+  "blender": "4.3.2",
+  "file": "child_candidate.blend",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1.0,
+  "summary": {
+    "total": 1,
+    "pass": 0,
+    "fail": 1,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "Anatomy • integrated CC0 body and original head",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 20051,
+        "edges": 40253,
+        "faces": 20204,
+        "tri": 322,
+        "quad": 19870,
+        "ngon": 12,
+        "face_islands": 1,
+        "epsilon": 1.3057163975247098e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 4,
+          "same_island_self_intersections": 26
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            2837,
+            3317,
+            7386,
+            7929
+          ],
+          "same_island_self_intersections": [
+            [
+              2787,
+              7324
+            ],
+            [
+              2780,
+              7317
+            ],
+            [
+              8315,
+              8839
+            ],
+            [
+              8315,
+              8781
+            ],
+            [
+              8315,
+              8838
+            ],
+            [
+              8315,
+              8772
+            ]
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40098,
+          "same_island": 26,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [
+            [
+              2787,
+              7324
+            ],
+            [
+              2780,
+              7317
+            ],
+            [
+              8315,
+              8839
+            ],
+            [
+              8315,
+              8781
+            ],
+            [
+              8315,
+              8838
+            ],
+            [
+              8315,
+              8772
+            ]
+          ],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 20051,
+        "edges": 40253,
+        "faces": 20204,
+        "tri": 322,
+        "quad": 19870,
+        "ngon": 12,
+        "face_islands": 1,
+        "epsilon": 1.3057164031437827e-07,
+        "counts": {
+          "nonconvex_or_flat_quads": 4,
+          "same_island_self_intersections": 26
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            2837,
+            3317,
+            7386,
+            7929
+          ],
+          "same_island_self_intersections": [
+            [
+              2780,
+              7317
+            ],
+            [
+              2787,
+              7324
+            ],
+            [
+              8315,
+              8839
+            ],
+            [
+              8315,
+              8781
+            ],
+            [
+              8315,
+              8838
+            ],
+            [
+              8315,
+              8772
+            ]
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 40098,
+          "same_island": 26,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [
+            [
+              2780,
+              7317
+            ],
+            [
+              2787,
+              7324
+            ],
+            [
+              8315,
+              8839
+            ],
+            [
+              8315,
+              8781
+            ],
+            [
+              8315,
+              8838
+            ],
+            [
+              8315,
+              8772
+            ]
+          ],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "fail",
+      "failures": [
+        "cage.same_island_self_intersections=26",
+        "evaluated.same_island_self_intersections=26"
+      ],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=4",
+        "evaluated.nonconvex_or_flat_quads=4"
+      ],
+      "degraded_reasons": []
+    }
+  ]
+}

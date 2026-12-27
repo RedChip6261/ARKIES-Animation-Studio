@@ -17,6 +17,11 @@ def points(obj):
 def tree(obj):
  p=points(obj);f=[tuple(v.vertices) for v in obj.data.polygons]
  return BVHTree.FromPolygons([Vector(x)for x in p],f,all_triangles=False,epsilon=0)
+def principal_self(obj):
+ m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;m.calc_loop_triangles();q=points(obj)
+ faces=[tuple(x.vertices)for x in m.loop_triangles];ss=[set(x)for x in faces]
+ T=BVHTree.FromPolygons([Vector(v)for v in q],faces,all_triangles=True,epsilon=0)
+ return int(sum(i<j and not ss[i].intersection(ss[j])for i,j in T.overlap(T)))
 bf=[set(f.vertices) for f in body.data.polygons];baseline=src['p']
 report=[]
 for t in solver['tests']:
@@ -34,14 +39,15 @@ for t in solver['tests']:
   bpy.context.scene.frame_set(f);bpy.context.view_layer.update()
   b=tree(body);ss=sum(i<j and not bf[i].intersection(bf[j]) for i,j in b.overlap(b))
   cc={ob.name:len(b.overlap(tree(ob))) for ob in ward}
+  cs={ob.name:principal_self(ob)for ob in ward if ob.name.startswith(('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves','Wardrobe • flared continuous woven tunic'))}
   primary=math.degrees(arm.pose.bones[t['primary']].rotation_euler[t['axis']])
   p=baseline.copy()
   for n,a,v,*_ in R['sections']:p[a:a+v]=points(bpy.data.objects[n])
-  frames.append({'frame':f,'primary_angle_deg':primary,'skin_self_pairs':int(ss),'body_clothing_pairs':sum(cc.values()),'by_part':cc,'max_mm':float(np.linalg.norm(p-baseline,axis=1).max()*1000)})
+  frames.append({'frame':f,'primary_angle_deg':primary,'skin_self_pairs':int(ss),'body_clothing_pairs':sum(cc.values()),'principal_cloth_self_pairs':sum(cs.values()),'cloth_self_by_part':cs,'by_part':cc,'max_mm':float(np.linalg.norm(p-baseline,axis=1).max()*1000)})
   if f in [1,7,13,19,25]:
    key=t['primary']+'_'+str(t['degrees']);np.savez_compressed(o/f'motion_{key}_{f:02d}.npz',p=p,tri=src['tri'],c=src['c'])
  assert abs(frames[12]['primary_angle_deg']-t['degrees'])<1.e-4
- rec={'action':label,'requested_midpoint_deg':t['degrees'],'frames':frames,'pass_frames':sum(x['skin_self_pairs']+x['body_clothing_pairs']==0 for x in frames)}
+ rec={'action':label,'requested_midpoint_deg':t['degrees'],'frames':frames,'pass_frames':sum(x['skin_self_pairs']+x['body_clothing_pairs']+x['principal_cloth_self_pairs']==0 for x in frames)}
  report.append(rec);(o/'motion_frame_contacts.json').write_text(json.dumps(report,indent=2))
  print(label,rec['pass_frames'],'/25',flush=True)
  arm.animation_data.action=None

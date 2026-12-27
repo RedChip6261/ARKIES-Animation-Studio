@@ -10,7 +10,7 @@ from scipy.spatial import cKDTree
 ROOT=Path(__file__).parent.parent
 OUT=Path(os.environ.get("CAST_OUT",str(ROOT/"output")));OUT.mkdir(parents=True,exist_ok=True)
 class NativeMesh(Mesh):
- def __init__(self):super().__init__(); self.poly=[]
+ def __init__(self):super().__init__(); self.poly=[]; self.cloth_anchors={}
  def addpoly(self,p,faces,col,kind=1,weight=None):
   offs=self.n;ts=[]
   for f in faces:
@@ -344,7 +344,7 @@ class Face:
    'prince':[(-.44,.925,.85,.665,.32),(-.32,.975,1.28,.70,.34),(-.10,.975,1.74,.65,.27),(-.35,.92,-1.08,.68,.24),(-.16,.965,-1.50,.67,.27),(1.1,.93,2.45,.61,.28),(-1.0,.94,-2.61,.59,.24),(.8,.96,2.9,.56,.19),(1.8,.94,3.14,.53,.20),(-.8,.96,-2.95,.55,.20),(-1.8,.94,-3.14,.53,.20),(.1,.985,2.0,.76,.21)],
    'quiff':[(.15,.88,1.30,.66,.27),(.05,.94,-1.20,.69,.22),(.15,.95,1.73,.65,.25),(-.80,.91,-2.45,.56,.22),(.9,.90,2.47,.57,.25)],
    'fringe':[(-.30,.93,-.24,.65,.20),(.0,.955,.42,.65,.21),(.25,.93,.91,.68,.23),(-.62,.93,-1.55,.64,.26),(.55,.94,1.85,.59,.23)],
-   'tuft':[(.0,.91,-.60,.64,.24),(-.1,.96,-1.1,.69,.20),(.07,.96,.48,.65,.20),(.28,.96,1.25,.63,.23),(-.5,.91,-1.8,.52,.23)],
+   'tuft':[(.0,.91,-.60,.64,.24),(-.1,.96,-1.1,.69,.20),(.07,.96,.48,.65,.20),(.28,.96,1.25,.63,.23),(-.5,.91,-1.45,.64,.19)],
   }.get(style,[(-.2,.94,-1.4,.72,.22),(.2,.94,1.4,.70,.22),(.4,.97,2.4,.63,.22),(-.4,.97,-2.4,.63,.22)])
   for i,(a0,y0,a1,y1,wd) in enumerate(locks):
    t=lin(38)[:,None];u=lin(13)[None,:]*2-1
@@ -376,7 +376,7 @@ class Face:
     'prince':[(-.63,.935,.37,.660,.30),(-.40,.956,.79,.685,.31),(-.14,.975,1.14,.638,.30),(-.47,.933,-.95,.625,.25),(1.14,.810,1.53,.622,.15),(-1.19,.800,-1.54,.608,.15),(-1.85,.890,-2.63,.525,.19),(1.87,.892,2.66,.538,.18)],
     'quiff':[(.30,.965,-.38,.58,.26),(.50,.946,-.70,.67,.28),(.69,.91,-1.22,.67,.25),(-.24,.955,.85,.66,.22)],
     'fringe':[(-.47,.895,-.68,.61,.15),(-.29,.925,-.37,.61,.16),(-.08,.943,-.05,.62,.18),(.12,.946,.34,.622,.20),(.36,.93,.73,.65,.21)],
-    'tuft':[(-.5,.95,-.73,.63,.20),(-.25,.96,-.21,.58,.17),(.06,.975,.29,.57,.17),(.24,.96,.68,.61,.19),(1.11,.90,1.46,.67,.13),(-1.05,.897,-1.43,.66,.13)],
+    'tuft':[(-.5,.95,-.73,.63,.20),(-.25,.96,-.21,.58,.17),(.06,.975,.29,.57,.17),(.24,.96,.68,.61,.19)],
     'neat':[(-.20,.91,-1.0,.69,.17),(.11,.92,1.46,.70,.17),(-1.64,.76,-2.6,.545,.18),(1.62,.74,2.61,.54,.19)],
     'farmer':[(-.39,.93,.61,.70,.22),(-.15,.958,1.05,.67,.24),(.18,.945,1.44,.69,.17),(-1.39,.81,-2.10,.57,.12)],
    }[style]
@@ -411,7 +411,7 @@ class Face:
    for j in [0,.055,.11]:
     yy=base+j;curve=self.surface(a,yy,.0147)
     M.tube(curve,.0024,grad(cloth,'c8a67d',.24),1,8,loop=True,normal=(0,0,1))
-def patch_from_body(M,p,faces,n,field,name,col,offset=.008,fold=.004,mode=1):
+def patch_from_body(M,p,faces,n,field,name,col,offset=.008,fold=.004,mode=1,custom=None,fit=None):
  # Clip actual native polygons at continuous field rather than jagged face selection.
  pts=[];norm=[];fs=[];idx={}
  values=np.array([field(v)for v in p],float)
@@ -433,6 +433,10 @@ def patch_from_body(M,p,faces,n,field,name,col,offset=.008,fold=.004,mode=1):
  q=np.asarray(pts);nn=unit(np.asarray(norm))
  factor=offset+fold*(.5+.5*sin(q[:,2]*44+q[:,1]*18+3*sin(q[:,0]*15)))**2
  pp=q+nn*factor[:,None]
+ if custom is not None:pp=custom(q,nn,pp)
+ if fit is not None:pp=q+(pp-q)*fit(q)[:,None]
+ if name in ('Wardrobe • physically separated leg fabric','Wardrobe • smoothly tailored collar and sleeves'):
+  M.cloth_anchors[name]={'points':q.tolist(),'normals':nn.tolist()}
  cc=grad(col,'c8ab77',.04+.04*sin(q[:,2]*6)**2)
  M.section(name);M.addpoly(pp,fs,cc,mode)
  # add contiguous native boundary reinforcement from actual clipped mesh.
@@ -508,7 +512,23 @@ def body_garments(M,d,p,faces,j,arm):
   x,y,z=c;lim=(.128 if z>H*.39 else .20)*H
   return min(z-pant_lo,waist+.025*H-z,lim-abs(x))
  delta=.015 if sty=='royal' else .023
- leg_pp,leg_bd,leg_sel=patch_from_body(M,p,corefaces,N,leg_mask,'Wardrobe • physically separated leg fabric',pants,delta,.014 if sty=='royal'else .015)
+ def dhoti_shaping(q,nn,pp):
+  # Same connected source leg cloth shell: sculpt gathered dhoti pleats into
+  # its own coordinates, not an added apron or disconnected pasted panel.
+  t=np.clip((hip+.025-q[:,2])/(hip+.025-pant_lo),0,1)
+  amp=np.sin(pi*t)**.70
+  xx=q[:,0];yy=q[:,1]
+  extra=.019*amp*(.35+.65*(.5+.5*cos(xx*65+2.1*t))**1.7)
+  out=pp+nn*extra[:,None]
+  front=sm(0,-.080,yy);back=sm(0,.080,yy)
+  pleat=.013*amp*ga(abs(xx),.075,.09)*(.5+.5*cos(xx*74+2*t))**1.35
+  out[:,1]-=front*pleat;out[:,1]+=back*pleat*.52
+  return out
+ # Anatomically compressed cloth allowance near the mutually facing crotch.
+ # Preserve larger actual outer cloth folds while removing fold-through risk.
+ def leg_fit(q):
+  return 1-.93*ga(abs(q[:,0]),0,.030*H)*ga(q[:,2],hip-.057*H,.072*H)
+ leg_pp,leg_bd,leg_sel=patch_from_body(M,p,corefaces,N,leg_mask,'Wardrobe • physically separated leg fabric',pants,delta,.014 if sty=='royal'else .015,custom=dhoti_shaping if sty=='farmer' else None,fit=leg_fit)
  # Torso cloth sleeve line follows body A-pose actual surfaces, tangent-based
  # shoulder opening and neckline cut. Garment top individually varied in length.
  sleeve={'royal':.115,'follower':.13,'student':.12,'athlete':.085,'boy':.12,'child_frock':.13,'traveller':.18,'farmer':.10,'attendant':.13,'messenger':.145}[sty]*H
@@ -520,7 +540,11 @@ def body_garments(M,d,p,faces,j,arm):
   maxneck=neck-.043*H+.040*H*sm(.023*H,.073*H,ax)
   low=upperlo+(sleeve_cut-upperlo)*sm(sw*.82,sw*1.12,ax)
   return min(z-low,maxneck-z)
- pp,bd,sel=patch_from_body(M,p,faces,N,topmask,'Wardrobe • smoothly tailored collar and sleeves',pal[0],.0095,.007)
+ # Fit only the inner axilla crease to a compressed cloth allowance; outer
+ # shoulders, body and sleeve retain their intended stylized fabric volume.
+ def shirt_fit(q):
+  return 1-.91*ga(abs(q[:,0]),sw*.91,.039*H)*ga(q[:,2],shoulder-.105*H,.061*H)
+ pp,bd,sel=patch_from_body(M,p,faces,N,topmask,'Wardrobe • smoothly tailored collar and sleeves',pal[0],.0095,.007,fit=shirt_fit)
  # gravity-driven tunic skirt over hip, flared hem actual continuous ring
  hem=hip-.115*H
  if sty=='royal':hem=hip-.14*H
@@ -753,7 +777,7 @@ def write_asset(role,M,d,j,morphs,clo,face):
  o=OUT/role;o.mkdir(exist_ok=True)
  # preserve native per-component polygon cages as actual editable Blender polygon topology.
  np.savez_compressed(o/'geometry.npz',p=M.p.astype(np.float32),tri=M.t.astype(np.int32),c=M.c.astype(np.float32))
- rec=dict(role=role,design=d,morphs=morphs,sections=M.obj,polygons=M.poly,joints={k:v.tolist()for k,v in j.items() if k.startswith('joint-')},geometrySHA=hashlib.sha256(M.p.tobytes()+M.t.tobytes()).hexdigest(),counts=dict(vertices=int(len(M.p)),triangles=int(len(M.t)),nativePolygons=len(M.poly),quads=sum(len(f)==4 for f in M.poly)),bounds=[M.p.min(0).tolist(),M.p.max(0).tolist()],neck_plane=face.z0,garment=clo,scope='Authentic candidate native geometry; no user approval. Pose/finger/cloth/mouth dynamic validation required.')
+ rec=dict(role=role,design=d,morphs=morphs,sections=M.obj,polygons=M.poly,cloth_anchors=M.cloth_anchors,joints={k:v.tolist()for k,v in j.items() if k.startswith('joint-')},geometrySHA=hashlib.sha256(M.p.tobytes()+M.t.tobytes()).hexdigest(),counts=dict(vertices=int(len(M.p)),triangles=int(len(M.t)),nativePolygons=len(M.poly),quads=sum(len(f)==4 for f in M.poly)),bounds=[M.p.min(0).tolist(),M.p.max(0).tolist()],neck_plane=face.z0,garment=clo,scope='Authentic candidate native geometry; no user approval. Pose/finger/cloth/mouth dynamic validation required.')
  (o/'native.json').write_text(json.dumps(rec,indent=1))
  return o,rec
 def render_sheets(role,M,d,face,o,quality=1):
