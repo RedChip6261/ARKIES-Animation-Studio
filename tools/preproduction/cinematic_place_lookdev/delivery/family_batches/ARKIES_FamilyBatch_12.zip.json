@@ -1,0 +1,57 @@
+{
+  "batch": 12,
+  "families": [
+    "ledge",
+    "refugee",
+    "patala_gate",
+    "patala_passage",
+    "patala_chamber"
+  ],
+  "file": "ARKIES_FamilyBatch_12.zip",
+  "bytes": 4658517,
+  "sha256": "c1e38e1973a448437494fff122e38cb4620f77b9ba7bc55a11f3c5c25d555196",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_12.zip.part01",
+      "bytes": 4194304,
+      "sha256": "b69c04b1485fbdd96f308e995369e9e4cc9464c0c47ae0bd08c0647d92553537"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_12.zip.part02",
+      "bytes": 464213,
+      "sha256": "6ef6746815bc6a66ce4ee5662e169c46c8d4f49fec482b3e522d3e9b1e5a9c7c"
+    }
+  ],
+  "input_sha256": {
+    "ledge": {
+      "QA.json": "7ebf33293f43e8528a7414a6c423f0322cd329ae0843a66aa0286c5157983e91",
+      "Hero.png": "34087d33e1de53bad949d5bdd0dabd0abca4047a290868bf6cffdbcdaa89057f",
+      "Family.blend": "87e9a1d1cc510f07818738a05b125d0468748e8e3d17dfd7a29eb239b4d705d2",
+      "ThreeMesh.json": "17c70db43b63c31dbf831d1744fa500c09b818a28edb3fb2045134e11ee35575"
+    },
+    "refugee": {
+      "QA.json": "0e84034bd6649f6780eb5117d401e5fa282030fb15aa284410aa3c297eae787c",
+      "Hero.png": "55c08c058105ba24cbd734f9e057ca08fe6952dfd7ef76df4b60679689601f17",
+      "Family.blend": "fe5e4ebcd64e2d4ac9c9450ea04c99e9ecfd6a11ae67c35346586276d6f1d3bb",
+      "ThreeMesh.json": "ecd9f848b45f4a27100dbf850cd9becfefca735884c9f05d0a0258a5f2fbda3b"
+    },
+    "patala_gate": {
+      "QA.json": "eaff06ea3172cb91dcdc277d2b9e027007e800f05695355bf0ef8d6a21b07afb",
+      "Hero.png": "02a793b7f91ce48b02be41699be417880c09d079ac23791d7105ad69d51ac5e0",
+      "Family.blend": "349444e0ea8217fe15113640ce35db5c19bd6f0ee00e880c08a8309b933300fd",
+      "ThreeMesh.json": "a7a79492382f6f6a5a30a0242ac942dbd783ace5813f21c7777bc4a1e4261f59"
+    },
+    "patala_passage": {
+      "QA.json": "82d025c4a6a29d0c84c4deec0c3f05980cc97a365d8a86735376251760ec77f3",
+      "Hero.png": "d2cde2df3d193f7c623976e996acbc8bf88c03305a4d7bc0553e459f52ca316f",
+      "Family.blend": "e379fdb26b6848be7ef5502694e4b41d8223fed2c003ea1c0466438e2f66f451",
+      "ThreeMesh.json": "056b6ecf6e195677122fb107b3f03e7b212561cdbbeb78121bd67862eeab7c2a"
+    },
+    "patala_chamber": {
+      "QA.json": "5fc7249f4d49e6bd6d2753051015ef9982845d52578c935d9049dc71ad23a10a",
+      "Hero.png": "54d602998d830e7ae352ba1f676c5e29298beffc74061040919df2ff38a4def9",
+      "Family.blend": "27f9f89dddde2a3113ebc3d971422d4c263fe8e8fd8335c55f7f73b7d262cc4d",
+      "ThreeMesh.json": "ab27681ba3b27c7a6585e17ba010fee20845d3d83a0e80aec8dea6ea157bff00"
+    }
+  }
+}

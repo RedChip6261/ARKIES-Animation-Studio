@@ -1,0 +1,57 @@
+{
+  "batch": 11,
+  "families": [
+    "fortress_outer",
+    "fortress_gate",
+    "city_siege",
+    "city_bridge",
+    "tower"
+  ],
+  "file": "ARKIES_FamilyBatch_11.zip",
+  "bytes": 4866454,
+  "sha256": "a630a33a1b5ee7e242dc2fd5b19a6dc7b590b05f27e57644157760573280719a",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_11.zip.part01",
+      "bytes": 4194304,
+      "sha256": "66abaaef33cce79273c4c6dc0a0d3f2cf70005cbb49464d9b07d8e87723f5962"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_11.zip.part02",
+      "bytes": 672150,
+      "sha256": "65c3f928c4892c104b04a779c4a20d1bb2bc753c4b8294cddf24b908a7c503d7"
+    }
+  ],
+  "input_sha256": {
+    "fortress_outer": {
+      "QA.json": "0189aaad8ec7128a52a0f62b19e2bf1f43b5f2fba3af3ea853cbb573bfd340b0",
+      "Hero.png": "f348f6cce9593007cbcfbfe67920ed3b54989c33a208fc0b0ae0aa0c3a958fe1",
+      "Family.blend": "57f30716ec93ee162bbcd03c0cb8e4aefb76abee39cdcdb24e0beb4aca45c92c",
+      "ThreeMesh.json": "7b09105e8b4b2c2988fb2f91a2a738504dbf62d29987aa1d0f042b003026bcb8"
+    },
+    "fortress_gate": {
+      "QA.json": "159aaa9601a1bfced35de4ca383b13d690cf88bacdfce24c61647db20881f965",
+      "Hero.png": "e229c88d7de95f2200d5fcea2cfbfd7027d17f9eecc1e4935bcfbc403ec1edb4",
+      "Family.blend": "58201e045673ecb83fad72eec51315dd03e87d1130a385a966b4172b377d4d63",
+      "ThreeMesh.json": "2dbc3144f1d1410f39a3caa14efcee3f612a7e9ff70070c467bda21186cebee2"
+    },
+    "city_siege": {
+      "QA.json": "e3b997b43056c6f147c9f85587629a45f24bfd802ff465b816d640fa2c349a0b",
+      "Hero.png": "4d2139f7b03ed7a1e8d3f4409aebcb8a4170cbae0a600add075384f20ecb3957",
+      "Family.blend": "c8dde491703fd7acf5fbdb03f9ebc438fc5d2fef563a97f7851bba1e8eb28a63",
+      "ThreeMesh.json": "f3f0a4f781af4c218a6a06fd21af27570ec065a260ddb7ad444234c0bcc37e84"
+    },
+    "city_bridge": {
+      "QA.json": "e6d550d6d5bfd366ab818888e0e688d04a8bd2c1f46f22bbcf22393d539933f1",
+      "Hero.png": "29427ef8a1be4a6cfd4096e7eeb9c275a41fdc63f1493a2378cd1351a7d917a4",
+      "Family.blend": "2c3b7dd55eab01452b7fc991867c81660ba1ea3376102cc5a28a39ad717b4a0f",
+      "ThreeMesh.json": "4a3e8d98c81b125a6c61c136d76a4820974cd8c65ea86ec2eb535c1833892ee6"
+    },
+    "tower": {
+      "QA.json": "ed61d9dbdfb5279e0557ac6027e83e33ec1d32bbdf3081394fa9c6479b2d2dd4",
+      "Hero.png": "68f31856199efffae59d5a85fd0ae13bce87099d822fc3c74547ecd18e7d0443",
+      "Family.blend": "fd653995866b1d61882de4650fa00ccded3cd506c118ea826831598ac2007f44",
+      "ThreeMesh.json": "e6af1359414984a2d5692669054f8700b5609f0791e1eab71661127d1a67fb6c"
+    }
+  }
+}

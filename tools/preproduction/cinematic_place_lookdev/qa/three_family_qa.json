@@ -1,8 +1,206 @@
 {
   "three_revision": "180",
-  "scenes": 20,
-  "passed": 20,
+  "scenes": 70,
+  "passed": 70,
   "rows": [
+    {
+      "id": "E038_S1",
+      "verts": 48739,
+      "triangles": 53760,
+      "bounds": [
+        70,
+        58,
+        5.843
+      ],
+      "pass": true
+    },
+    {
+      "id": "E037_S2",
+      "verts": 49203,
+      "triangles": 54652,
+      "bounds": [
+        70,
+        58,
+        5.318
+      ],
+      "pass": true
+    },
+    {
+      "id": "E038_S3",
+      "verts": 4565,
+      "triangles": 8300,
+      "bounds": [
+        46,
+        46,
+        2.61
+      ],
+      "pass": true
+    },
+    {
+      "id": "E107_S3",
+      "verts": 15661,
+      "triangles": 28116,
+      "bounds": [
+        46,
+        46,
+        5.809
+      ],
+      "pass": true
+    },
+    {
+      "id": "E081_S1",
+      "verts": 24349,
+      "triangles": 26980,
+      "bounds": [
+        46,
+        46,
+        4.713
+      ],
+      "pass": true
+    },
+    {
+      "id": "E027_S1",
+      "verts": 58021,
+      "triangles": 60688,
+      "bounds": [
+        70,
+        58,
+        5.239
+      ],
+      "pass": true
+    },
+    {
+      "id": "E080_S1",
+      "verts": 49459,
+      "triangles": 55068,
+      "bounds": [
+        70,
+        58,
+        5.628
+      ],
+      "pass": true
+    },
+    {
+      "id": "E053_S1",
+      "verts": 49259,
+      "triangles": 54832,
+      "bounds": [
+        70,
+        58,
+        5.285
+      ],
+      "pass": true
+    },
+    {
+      "id": "E079_S1",
+      "verts": 62399,
+      "triangles": 71454,
+      "bounds": [
+        70,
+        58,
+        5.063
+      ],
+      "pass": true
+    },
+    {
+      "id": "E087_S2",
+      "verts": 13132,
+      "triangles": 24868,
+      "bounds": [
+        66,
+        56,
+        7.308
+      ],
+      "pass": true
+    },
+    {
+      "id": "E077_S1",
+      "verts": 4289,
+      "triangles": 7772,
+      "bounds": [
+        46,
+        46,
+        3.14
+      ],
+      "pass": true
+    },
+    {
+      "id": "E087_S1",
+      "verts": 61697,
+      "triangles": 63082,
+      "bounds": [
+        70,
+        58,
+        5.474
+      ],
+      "pass": true
+    },
+    {
+      "id": "E043_S1",
+      "verts": 4337,
+      "triangles": 7896,
+      "bounds": [
+        46,
+        46,
+        3.04
+      ],
+      "pass": true
+    },
+    {
+      "id": "E072_S1",
+      "verts": 14426,
+      "triangles": 26624,
+      "bounds": [
+        64,
+        54.7,
+        2.409
+      ],
+      "pass": true
+    },
+    {
+      "id": "E072_S3",
+      "verts": 10465,
+      "triangles": 19998,
+      "bounds": [
+        64,
+        54.7,
+        2.409
+      ],
+      "pass": true
+    },
+    {
+      "id": "E074_S1",
+      "verts": 10304,
+      "triangles": 19672,
+      "bounds": [
+        64,
+        54.7,
+        2.409
+      ],
+      "pass": true
+    },
+    {
+      "id": "E097_S2",
+      "verts": 12620,
+      "triangles": 24008,
+      "bounds": [
+        66,
+        56,
+        5.369
+      ],
+      "pass": true
+    },
+    {
+      "id": "E103_S1",
+      "verts": 5866,
+      "triangles": 10272,
+      "bounds": [
+        46,
+        46,
+        4.01
+      ],
+      "pass": true
+    },
     {
       "id": "E019_S1",
       "verts": 181447,
@@ -11,6 +209,94 @@
         70,
         58,
         5.348
+      ],
+      "pass": true
+    },
+    {
+      "id": "E086_S1",
+      "verts": 11612,
+      "triangles": 20616,
+      "bounds": [
+        46,
+        46,
+        4.892
+      ],
+      "pass": true
+    },
+    {
+      "id": "E099_S1",
+      "verts": 17025,
+      "triangles": 30716,
+      "bounds": [
+        46,
+        46,
+        5.798
+      ],
+      "pass": true
+    },
+    {
+      "id": "E075_S1",
+      "verts": 14552,
+      "triangles": 26044,
+      "bounds": [
+        46,
+        46,
+        4.438
+      ],
+      "pass": true
+    },
+    {
+      "id": "E084_S1",
+      "verts": 16309,
+      "triangles": 29410,
+      "bounds": [
+        46,
+        46,
+        5.825
+      ],
+      "pass": true
+    },
+    {
+      "id": "E085_S1",
+      "verts": 6156,
+      "triangles": 10632,
+      "bounds": [
+        46,
+        46,
+        3.9
+      ],
+      "pass": true
+    },
+    {
+      "id": "E054_S1",
+      "verts": 114573,
+      "triangles": 111600,
+      "bounds": [
+        70,
+        58,
+        5.747
+      ],
+      "pass": true
+    },
+    {
+      "id": "E039_S1",
+      "verts": 4049,
+      "triangles": 7448,
+      "bounds": [
+        46,
+        46,
+        4.45
+      ],
+      "pass": true
+    },
+    {
+      "id": "E099_S2",
+      "verts": 6201,
+      "triangles": 10884,
+      "bounds": [
+        46,
+        46,
+        3.09
       ],
       "pass": true
     },
@@ -37,6 +323,28 @@
       "pass": true
     },
     {
+      "id": "E048_S1",
+      "verts": 4323,
+      "triangles": 7740,
+      "bounds": [
+        46,
+        46,
+        2.82
+      ],
+      "pass": true
+    },
+    {
+      "id": "E100_S1",
+      "verts": 5610,
+      "triangles": 10096,
+      "bounds": [
+        46,
+        46,
+        4.01
+      ],
+      "pass": true
+    },
+    {
       "id": "E019_S3",
       "verts": 5545,
       "triangles": 10432,
@@ -48,6 +356,50 @@
       "pass": true
     },
     {
+      "id": "E088_S3",
+      "verts": 16744,
+      "triangles": 31248,
+      "bounds": [
+        66,
+        56,
+        5.4
+      ],
+      "pass": true
+    },
+    {
+      "id": "E044_S1",
+      "verts": 5057,
+      "triangles": 8892,
+      "bounds": [
+        46,
+        46,
+        2.87
+      ],
+      "pass": true
+    },
+    {
+      "id": "E095_S1",
+      "verts": 15057,
+      "triangles": 28278,
+      "bounds": [
+        66,
+        56,
+        5.573
+      ],
+      "pass": true
+    },
+    {
+      "id": "E094_S2",
+      "verts": 12332,
+      "triangles": 23536,
+      "bounds": [
+        66,
+        56,
+        5.696
+      ],
+      "pass": true
+    },
+    {
       "id": "E023_S1",
       "verts": 58921,
       "triangles": 61354,
@@ -55,6 +407,83 @@
         70,
         58,
         5.494
+      ],
+      "pass": true
+    },
+    {
+      "id": "E094_S1",
+      "verts": 89355,
+      "triangles": 92820,
+      "bounds": [
+        70,
+        58,
+        6.314
+      ],
+      "pass": true
+    },
+    {
+      "id": "E037_S1",
+      "verts": 103021,
+      "triangles": 106344,
+      "bounds": [
+        70,
+        58,
+        6.33
+      ],
+      "pass": true
+    },
+    {
+      "id": "E083_S1",
+      "verts": 49707,
+      "triangles": 55760,
+      "bounds": [
+        70,
+        58,
+        5.724
+      ],
+      "pass": true
+    },
+    {
+      "id": "E091_S1",
+      "verts": 8714,
+      "triangles": 15696,
+      "bounds": [
+        46,
+        46,
+        4.221
+      ],
+      "pass": true
+    },
+    {
+      "id": "E090_S1",
+      "verts": 16229,
+      "triangles": 29220,
+      "bounds": [
+        46,
+        46,
+        5.901
+      ],
+      "pass": true
+    },
+    {
+      "id": "E090_S2",
+      "verts": 10422,
+      "triangles": 18750,
+      "bounds": [
+        46,
+        46,
+        4.421
+      ],
+      "pass": true
+    },
+    {
+      "id": "E033_S1",
+      "verts": 60201,
+      "triangles": 62952,
+      "bounds": [
+        70,
+        58,
+        5.175
       ],
       "pass": true
     },
@@ -92,6 +521,17 @@
       "pass": true
     },
     {
+      "id": "E089_S1",
+      "verts": 52275,
+      "triangles": 55168,
+      "bounds": [
+        70,
+        58,
+        4.918
+      ],
+      "pass": true
+    },
+    {
       "id": "E024_S1",
       "verts": 59210,
       "triangles": 60956,
@@ -103,6 +543,17 @@
       "pass": true
     },
     {
+      "id": "E028_S1",
+      "verts": 59689,
+      "triangles": 61444,
+      "bounds": [
+        70,
+        58,
+        4.944
+      ],
+      "pass": true
+    },
+    {
       "id": "E071_S3",
       "verts": 85281,
       "triangles": 84768,
@@ -110,6 +561,39 @@
         70,
         58,
         5.515
+      ],
+      "pass": true
+    },
+    {
+      "id": "E066_S1",
+      "verts": 86957,
+      "triangles": 86890,
+      "bounds": [
+        70,
+        58,
+        5.763
+      ],
+      "pass": true
+    },
+    {
+      "id": "E078_S1",
+      "verts": 5137,
+      "triangles": 9452,
+      "bounds": [
+        46,
+        46,
+        3.82
+      ],
+      "pass": true
+    },
+    {
+      "id": "E096_S1",
+      "verts": 13836,
+      "triangles": 26120,
+      "bounds": [
+        66,
+        56,
+        5.406
       ],
       "pass": true
     },
@@ -180,6 +664,28 @@
       "pass": true
     },
     {
+      "id": "E105_S1",
+      "verts": 5929,
+      "triangles": 10640,
+      "bounds": [
+        46,
+        46,
+        3.87
+      ],
+      "pass": true
+    },
+    {
+      "id": "E088_S1",
+      "verts": 13964,
+      "triangles": 25956,
+      "bounds": [
+        66,
+        56,
+        5.552
+      ],
+      "pass": true
+    },
+    {
       "id": "E035_S1",
       "verts": 115493,
       "triangles": 112136,
@@ -187,6 +693,17 @@
         70,
         58,
         5.399
+      ],
+      "pass": true
+    },
+    {
+      "id": "E061_S1",
+      "verts": 78003,
+      "triangles": 85181,
+      "bounds": [
+        70,
+        58,
+        5.447
       ],
       "pass": true
     },
@@ -203,12 +720,34 @@
     },
     {
       "id": "E062_S1",
-      "verts": 58834,
-      "triangles": 60846,
+      "verts": 58876,
+      "triangles": 60894,
       "bounds": [
         70,
         58,
         4.734
+      ],
+      "pass": true
+    },
+    {
+      "id": "E080_S3",
+      "verts": 48851,
+      "triangles": 53916,
+      "bounds": [
+        70,
+        58,
+        5.583
+      ],
+      "pass": true
+    },
+    {
+      "id": "E040_S1",
+      "verts": 10441,
+      "triangles": 20084,
+      "bounds": [
+        46,
+        46,
+        3.04
       ],
       "pass": true
     },
@@ -220,6 +759,17 @@
         70,
         58,
         5.657
+      ],
+      "pass": true
+    },
+    {
+      "id": "E069_S2",
+      "verts": 52127,
+      "triangles": 54828,
+      "bounds": [
+        70,
+        58,
+        5.188
       ],
       "pass": true
     }

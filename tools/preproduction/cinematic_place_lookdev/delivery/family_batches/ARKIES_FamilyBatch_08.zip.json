@@ -1,0 +1,57 @@
+{
+  "batch": 8,
+  "families": [
+    "road_shelter",
+    "wind_shrine",
+    "desert",
+    "desert_camp",
+    "desert_shrine"
+  ],
+  "file": "ARKIES_FamilyBatch_08.zip",
+  "bytes": 6542335,
+  "sha256": "a8329c2bc1c6bd2d9bbacaf1103bd1c47fa5645a3fad8d7aaa242eb0f1856a7f",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_08.zip.part01",
+      "bytes": 4194304,
+      "sha256": "35bf1ca65457e6d0d215bf4a8aec8d88ff3ac114e359e078f9c618edc86417f1"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_08.zip.part02",
+      "bytes": 2348031,
+      "sha256": "aae1442b30af02cf44451c835b4efca6e914fbf827ddc092d30bcfde5ea21cdb"
+    }
+  ],
+  "input_sha256": {
+    "road_shelter": {
+      "QA.json": "17a59f24ac38b2cded58ce4ecf580e8b3f46f1c872d4275b634c8e2217d1addd",
+      "Hero.png": "8371008ec2fff4dfaf95b64682861df93131efdca9b15b474402a7af6e0b33c7",
+      "Family.blend": "ba2afe2430ae46a0ea032d06e9cf47b4219ee7e48d296bd3e0961f2c888f678f",
+      "ThreeMesh.json": "49648a8630e94b1b395b12b4ec50c66fe8532bb91b6e0bfc61b4a88ab79d76c1"
+    },
+    "wind_shrine": {
+      "QA.json": "165482f2d2b289810dd4e2ee1ca3e35f9c122b143c18e37099994177a7cdfe1d",
+      "Hero.png": "955336de8cda7fc2ceb4b91daf92c32c9cf7da0c58c4d9c7d0da7b03d9d796fd",
+      "Family.blend": "8ca801a23ea64a31b6b8354e4166143bc1ef186a3ec75a7e7721813ea10f66af",
+      "ThreeMesh.json": "39e920f46a096efb06fced8ef7744006f91c1d120b5c2eb9b8a5b79561dec561"
+    },
+    "desert": {
+      "QA.json": "739bab3d4bd7f5948a23cc0e2f523b219e8db07a59e1d596321be319958f1cff",
+      "Hero.png": "4290f9964065e420e223993cbc0953fd60979d815826077bdca1ed2bb22c22e4",
+      "Family.blend": "0296b6ab84028efe217a11c6e1f9c859a2cfdc67e4c5d04ff190ae67bd702395",
+      "ThreeMesh.json": "964068abc75dffb3c1fad6fe9ab55511598f090dd9b3d0c5149672ac98c35564"
+    },
+    "desert_camp": {
+      "QA.json": "fa519af4378e46c73a5bf85ce3b3d26ba403f5a91a35467bb881c8590f04176a",
+      "Hero.png": "1efee187d632e671e3fe0be67790c2513679d2657805f75ac58741ac75d89b7c",
+      "Family.blend": "88eedf67199dbad420e7abaa4101c29547cba1771d7a029dc2205cc83a60e87a",
+      "ThreeMesh.json": "7bba2f5d93f145d08b385d04bf1eec1af8db029e4f4a90627e9850f7a6f8106e"
+    },
+    "desert_shrine": {
+      "QA.json": "9ceca6c2fff8a91d33714b61b5bbe9ec93b2ce9667717e62abb5e71a371499ec",
+      "Hero.png": "81de99034e45b5c57ecffd290ee43b07be56d536a15860681cfecd5c00ca68f0",
+      "Family.blend": "96bd013736735b440fa211c93f89a97ba8533b6c486d940f2e717d198c1fec27",
+      "ThreeMesh.json": "60f10a581b352479a21532599d9163a23df9da67a4859dfa804127f05b5afc63"
+    }
+  }
+}

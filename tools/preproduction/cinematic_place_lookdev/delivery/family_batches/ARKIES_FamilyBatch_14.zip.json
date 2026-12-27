@@ -1,0 +1,52 @@
+{
+  "batch": 14,
+  "families": [
+    "hollow_court",
+    "inner_gate",
+    "final_hall",
+    "throne_hall",
+    "aftermath"
+  ],
+  "file": "ARKIES_FamilyBatch_14.zip",
+  "bytes": 2726209,
+  "sha256": "3160563153feb6c8f2e082c5486fcde45e1801a890975c1032d0e4f77f2b368c",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_14.zip",
+      "bytes": 2726209,
+      "sha256": "3160563153feb6c8f2e082c5486fcde45e1801a890975c1032d0e4f77f2b368c"
+    }
+  ],
+  "input_sha256": {
+    "hollow_court": {
+      "QA.json": "70f3bab7ee7003660633547328194d549bc0b7771c3f37ec98e417ae34d61c62",
+      "Hero.png": "dd483d48cb1fac88f375e61c6e28782e425c00ea2bc4d94bbd60f0da58d4bcc9",
+      "Family.blend": "bf6e197693cd9131e5ca66cdfd8152536d333217468231d6f799d87e78d498e7",
+      "ThreeMesh.json": "a049337f4f4ce84aa0c61acf712c3869f27c232f870683e3db20b83e385bfdc2"
+    },
+    "inner_gate": {
+      "QA.json": "9581769deef357b3d1a40e6c641eebd66bf6ce5957f62fbe01773f7a573ea671",
+      "Hero.png": "768d334ecbbea54db4c9971d4f23653cee32df404c3c3d22713f4cc8d5bcc924",
+      "Family.blend": "5aa2ee1b196de5cb0ec5902bb57bd1ac6db8b6fea4e56cebca163094ff80f127",
+      "ThreeMesh.json": "6ea75df21d64f2e57502e60cb0837a23c5bc6e84b4352cfc8bc56e0bb4081a46"
+    },
+    "final_hall": {
+      "QA.json": "cd6c6557c906eee4f40de508d816667706db9b44aca01629ba5771a77fadc13a",
+      "Hero.png": "6f39b6b9eda7ab93f88032b243db13ee50173f3050e678d36892c9d16c439bf7",
+      "Family.blend": "9a5becb6f7727831aab2302c34c94dd247c79c8c525f32c6d59f3e6b6c2b2928",
+      "ThreeMesh.json": "6c7cecdc7b4a362374f71c00d55b1407fdcabf37df01331cf5a0690e9004be45"
+    },
+    "throne_hall": {
+      "QA.json": "4566dd9350c5d8c1ba6b76bf7c432b90f839fb80edb00ee4ea7db3be67edc4ef",
+      "Hero.png": "5d714f317c816c1e3814cde0492a91889e2312ef328fee980a0197dd89c2338b",
+      "Family.blend": "60bd881168b98df7d3e4352474f110b5f1462880adfbf758b68d25b3cde9c3a0",
+      "ThreeMesh.json": "7f7b84b40351f48b64d5f7b00582d454b0f44c77b3770ae451aca86ce618a65a"
+    },
+    "aftermath": {
+      "QA.json": "53a281565f24eac0fb4fd3906852e1209631fcbf602633232f1d0889c03da2dd",
+      "Hero.png": "94c43a5bab4234b2e7e9223b0f29c42828c4909d5521301bffb6339b93fdf903",
+      "Family.blend": "cef5d5cbfb3fc55c06228459536ed8c3b520b988c95c13c76e0e19a5d9512b06",
+      "ThreeMesh.json": "55e238ce53a80f5cf0a2e6c5d40752cb8576e5e10b935d08406f3b29c1259943"
+    }
+  }
+}

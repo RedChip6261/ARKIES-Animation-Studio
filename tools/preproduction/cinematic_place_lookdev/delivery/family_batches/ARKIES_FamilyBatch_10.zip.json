@@ -1,0 +1,57 @@
+{
+  "batch": 10,
+  "families": [
+    "canal",
+    "archery_terrace",
+    "watchtower",
+    "ancestral",
+    "observatory"
+  ],
+  "file": "ARKIES_FamilyBatch_10.zip",
+  "bytes": 8169296,
+  "sha256": "a4489528194cee6dcbb86dbbcaaa77afbd8ef367048e519876548279dc8f63dc",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_10.zip.part01",
+      "bytes": 4194304,
+      "sha256": "c284a3032d6421931f46c89730265f33e1a1bf19c6d49972b21810cc23cad6d7"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_10.zip.part02",
+      "bytes": 3974992,
+      "sha256": "48d9b2cbfe16e989b19632fcb4b33e1cdf7a4bf1756e3df12938cde99472eb21"
+    }
+  ],
+  "input_sha256": {
+    "canal": {
+      "QA.json": "e45e0dc823336d90b9a2626404e3633fb44f6358398f535170ffe547dbc4f2b0",
+      "Hero.png": "9974ab787518b335c5638e6b223fb93be2a21f0357dde5abd674be39fd1b486e",
+      "Family.blend": "06b7c81da9f1c3041fea6d56c315f66984839742366ee45de9237e755ef8e3e1",
+      "ThreeMesh.json": "5d711e8c479be2ee286d79d7ebee9bc099916319091ed657589d5010bdb41762"
+    },
+    "archery_terrace": {
+      "QA.json": "f7f083e3be2b7ce5c080c9fecb5d06cd367081378af96b69962c7d6727c52dc7",
+      "Hero.png": "22b78e41f290ea380c9651ba171f2caa58478b5e52b42b0543e2d28ed2d8b1af",
+      "Family.blend": "7908668a1b7d891c143e829506867fef4bd79e90c69b80d97be81fb13233cd21",
+      "ThreeMesh.json": "81764ce816a675619d51a3a5f1c1f65e050e4d3456a50251d6cf1c88f05104a6"
+    },
+    "watchtower": {
+      "QA.json": "13b2d242242083db44debf2f6938bbac0f79aa9e2dc563554e37baa3815670ed",
+      "Hero.png": "31c1a0b136b47b085212884bbfe4979058843522a6616cb165670d12932031a7",
+      "Family.blend": "8dfb1c8a1d7f63d01770b273b21d6a4736308458af1dba87df079593ad3a331e",
+      "ThreeMesh.json": "a00ef006bd7786ec4a5b69c1e13017401305f7fa04a8fa1375ce8b9f145e47e8"
+    },
+    "ancestral": {
+      "QA.json": "c57b5e186855bcb64b9d86e576eab7fbc9239a21bab42876c57cb99b30058dc4",
+      "Hero.png": "505c1ccc5886778410fd97685ff1995c3623290b812f769f761ebfa3074f9c60",
+      "Family.blend": "db7e46a765dc061b1fc5d31d7704850e5b2e4a6007c2b1f61556d4ff2ef8029e",
+      "ThreeMesh.json": "dfdb2a4fe8715bf9c1d839e2764719121a698ca3b150e2a5f6c4f930a8a7777e"
+    },
+    "observatory": {
+      "QA.json": "66b78a5af4e3267e337f30d6bb4641297bd90696f396bebca9288b0fe1e734e6",
+      "Hero.png": "a77ab3c06b71f1b0573d5beb7857863a3b1f0d2cb935e2a42c59c7c6af4941ed",
+      "Family.blend": "097f4868ba8da1a0f216d1c3452e6d87c7f94fa9455c15ff039572edb0ee6c84",
+      "ThreeMesh.json": "112d67ef90610d8238f36d742c708e2d20a78de6fb33d94c6c625de240f3241b"
+    }
+  }
+}

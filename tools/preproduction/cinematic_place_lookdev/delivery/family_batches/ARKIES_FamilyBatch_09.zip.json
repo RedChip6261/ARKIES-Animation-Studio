@@ -1,0 +1,52 @@
+{
+  "batch": 9,
+  "families": [
+    "fortress_hidden",
+    "fortress_prison",
+    "fortress_corridor",
+    "city_council",
+    "royal"
+  ],
+  "file": "ARKIES_FamilyBatch_09.zip",
+  "bytes": 2839933,
+  "sha256": "40fd41bba116502e66a721bf0e37011b1018971f48a341643398633de74d598b",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_09.zip",
+      "bytes": 2839933,
+      "sha256": "40fd41bba116502e66a721bf0e37011b1018971f48a341643398633de74d598b"
+    }
+  ],
+  "input_sha256": {
+    "fortress_hidden": {
+      "QA.json": "4b6f98e13d94acbc2a37fd33d424b2e46ca5ab5900986f4baa881b9d3b486371",
+      "Hero.png": "a3ceae1d39bef683beca6c51bcd14a65d31986ffc3cc40dd044c9670cd44f604",
+      "Family.blend": "a22748c0747d386a40307357239b24e3df759be579a54d6e2a27f1b5fd90bc2e",
+      "ThreeMesh.json": "2b3382364a2d21f90edeadf036ed5cb7f328009c88953f69bf959434b57c1dd8"
+    },
+    "fortress_prison": {
+      "QA.json": "55798f67e81bb197902a779a4efc45d67ab3214082bc7062237bc1bb5b7f8f6d",
+      "Hero.png": "ab99924506869b7459aaa6b02a3c2390e122b281c422acd3a2eae684486f6459",
+      "Family.blend": "e11ef20697c0c10bfe11755f0157d446a5a04a385e0c24578493b5d4fe8a909e",
+      "ThreeMesh.json": "6bac6aee5a5ec6bc4fba7463be8ed00b023c5d0c06be696392412dbcc2c11021"
+    },
+    "fortress_corridor": {
+      "QA.json": "50aad8104108ce003d55db38c873c75167d09d51e20e5a9a3e01321950fe626a",
+      "Hero.png": "77b10617d354bf28eacc742adb528ab74d11a7b1616aca318b11a94578cb6676",
+      "Family.blend": "704a661ef6653c896e83152abd77831dc8c70f9c787d999e8343bdbd9a3b69f4",
+      "ThreeMesh.json": "bfe47796923aa0ed072019acf82abbb34d14415b957e5b68318cfa5d69713fce"
+    },
+    "city_council": {
+      "QA.json": "452762df10b1aa35428f3491f9f007c9a9e232b776540533720a3ce0798204b1",
+      "Hero.png": "36951f324da84f502a080d3ae692784aa21c0dea66f5b060ca19103d91ad344f",
+      "Family.blend": "6135c78d3b071ee17790fda9278463941f23748db0bb8690cac20ca97a437163",
+      "ThreeMesh.json": "7bc3d07e4b0c7602cc3923e5db4f663853572f1c6148398af636d997f9654414"
+    },
+    "royal": {
+      "QA.json": "db6474c0f6c15818acef8256f4054d58cef0826687a5253d89a4af8005a3a93a",
+      "Hero.png": "d31b151a132f4439731074d5973a3ef6e9e21f5f17b913a23030cf8d21f7d366",
+      "Family.blend": "dad80c664b407d20044c807c93ea48a388576d31bbe35bd94c012555d8d9ee4b",
+      "ThreeMesh.json": "3bdcafaed7d9ccf03f6f916d11be306e9b33cec0a10e2641a99c0ef920528c81"
+    }
+  }
+}
