@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FRAME_PLANNING_ONLY_NOT_VISUAL_APPROVAL",
+  "checks": [
+    "108 source SHA256 and Git blob identities matched",
+    "324 scenes / 972 canonical beats / 1496 canonical dialogue spans",
+    "388,800 frame records round-trip equality and complete exact 24fps indexing",
+    "E002 detailed proposed shot intervals cover 0–3599 without gaps/overlap within original beat bounds",
+    "D03 wrong-left archived content blocked, corrected right-wrist recording unverified",
+    "No rendered image or final animation falsely declared",
+    "All 108 computed Git blob SHA1 match immutable canonical Git tree at 152ed8408fd235fcd5772a54365303b68008b130"
+  ],
+  "counts": {
+    "episodes": 108,
+    "scenes": 324,
+    "beats": 972,
+    "cues": 1496,
+    "frames": 388800,
+    "actual_images": 0
+  },
+  "git_tree_match_count": 108
+}

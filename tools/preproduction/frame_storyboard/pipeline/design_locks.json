@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "status": "VISUAL_GENERATION_BLOCKED_PENDING_CHARACTER_SHEETS_AND_EXPLICIT_APPROVAL",
+  "policy": "Storyboard must be generated from exact approved individual character sheet visual/source identity, not legacy candidate silhouettes. This is a reference lock, never an approval of a provisional model or rig. Every native frame must have its own actual storyboard image artifact after approval.",
+  "known_locked_designs": {
+    "krishna": {
+      "status": "USER_LOCKED_EXISTING_DESIGN",
+      "sheet": {"repo": "RedChip6261/ARKIES-Animation-Studio", "ref": "upgrade/cinematic-quality-v2.1", "path": "qa/cast/krishna.jpg", "git_blob_sha1": "a54375fc1795c7ca4c7c6943010593c8fb29c309"},
+      "source": {"path":"samples/Krishna_F001.glb", "git_blob_sha1":"d22691603b67d821eef552411b666459cd30a14e"},
+      "instruction": "Preserve exact existing identity, approved hand anatomy and body proportion. No unrelated redraw."
+    },
+    "shiva": {
+      "status": "USER_LOCKED_EXISTING_DESIGN",
+      "sheet": {"repo": "RedChip6261/ARKIES-Animation-Studio", "ref": "upgrade/cinematic-quality-v2.1", "path": "qa/cast/shiva.jpg", "git_blob_sha1": "96499e0eff43059644d5b42403e59ddf28b3f7f6"},
+      "source": null,
+      "instruction": "Older sheet text was proposed; latest user specifically locked exact existing design. Do not alter identity; exact renderable asset must be resolved independently."
+    },
+    "lakshmi": {
+      "status": "AWAITING_USER_APPROVED_CHARACTER_SHEET",
+      "sheet": null,
+      "source": null,
+      "instruction": "No provisional visual used in final storyboard. Must read as elderly grandmother in Krishna-compatible style; natural saree and approved hand design."
+    }
+  },
+  "episode_002_required_visible": ["krishna","lakshmi"],
+  "episode_002_additional_artifact": "Approved father portrait/hand design and location/prop sheets; narrator is offscreen, not an invented visible human.",
+  "gate": {
+    "character_sheets_first": true,
+    "actual_frame_images_after_approval_only": true,
+    "frame_images_expected_e002": 3600,
+    "images_generated_now": 0,
+    "no_animation_before_storyboard_approval": true
+  }
+}
