@@ -1,0 +1,19 @@
+{
+  "assets": 67,
+  "native_exact_snapshots": 15,
+  "revised_concepts": 52,
+  "actual_styled_blender_stills": 134,
+  "both_views_nonblank": 67,
+  "distinct_view_hashes": 67,
+  "actual_neutral_shape_stills": 67,
+  "native_bbox_max_delta_mm": 0.0,
+  "native_unique_world_coordinates_identical": 14,
+  "portrait_packed_image_exact": true,
+  "technical_totals": {
+    "triangles": 385194,
+    "zero_area_before": 1048,
+    "zero_area_after": 0,
+    "invalid_after": 0
+  },
+  "notes": "Static visual and source QA only. Native exact snapshots retain physical envelopes; draft props require art and story-state review. Character contact, animations, cloth collisions, temporal continuity and Android WebGL not verified here."
+}

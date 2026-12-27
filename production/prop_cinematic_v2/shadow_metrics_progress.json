@@ -1,0 +1,5323 @@
+[
+  {
+    "id": "P001",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.052000001072883606,
+        -0.05199998617172241,
+        0.0
+      ],
+      [
+        0.052000001072883606,
+        0.05199998617172241,
+        0.09600001573562622
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.052000001072883606,
+        -0.05199998617172241,
+        0.0
+      ],
+      [
+        0.052000001072883606,
+        0.05199998617172241,
+        0.09600001573562622
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Buttermilk cup.001",
+        96,
+        0,
+        528,
+        434
+      ],
+      [
+        "Buttermilk inside cup.001",
+        0,
+        0,
+        97,
+        97
+      ]
+    ],
+    "degenerate_triangles_before": 96,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P002",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.11298343539237976,
+        -0.0820000171661377,
+        0.0
+      ],
+      [
+        0.11298340559005737,
+        0.0820000171661377,
+        0.19199997186660767
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11298343539237976,
+        -0.0820000171661377,
+        0.0
+      ],
+      [
+        0.11298340559005737,
+        0.0820000171661377,
+        0.19199997186660767
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Pouring pitcher.001",
+        96,
+        0,
+        528,
+        434
+      ],
+      [
+        "Pitcher handle.001",
+        0,
+        0,
+        50,
+        50
+      ],
+      [
+        "Pitcher lip.001",
+        0,
+        0,
+        120,
+        120
+      ]
+    ],
+    "degenerate_triangles_before": 96,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P003",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.11399999260902405,
+        -0.11400002241134644,
+        0.0
+      ],
+      [
+        0.11400002241134644,
+        0.11399999260902405,
+        0.30826103687286377
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11399999260902405,
+        -0.11400002241134644,
+        0.0
+      ],
+      [
+        0.11400002241134644,
+        0.11399999260902405,
+        0.30826103687286377
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Traditional buttermilk churn.001",
+        88,
+        0,
+        484,
+        398
+      ],
+      [
+        "Churn milk surface.001",
+        0,
+        0,
+        88,
+        88
+      ],
+      [
+        "Churn wooden spindle.001",
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        "Churn grip crossbar.001",
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "degenerate_triangles_before": 88,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P004",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.21500001847743988,
+        -0.13999998569488525,
+        0.0
+      ],
+      [
+        0.2150000035762787,
+        0.13999998569488525,
+        0.6475000381469727
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.21500001847743988,
+        -0.13999998569488525,
+        0.0
+      ],
+      [
+        0.2150000035762787,
+        0.13999998569488525,
+        0.6475000381469727
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Buttermilk work stool.001",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Stool leg.004",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Stool leg.005",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Stool leg.006",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Stool leg.007",
+        0,
+        0,
+        56,
+        56
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P005",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.15999996662139893,
+        -0.1599999964237213,
+        0.0
+      ],
+      [
+        0.15999996662139893,
+        0.15999996662139893,
+        0.1899999976158142
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.15999996662139893,
+        -0.1599999964237213,
+        0.0
+      ],
+      [
+        0.15999996662139893,
+        0.15999996662139893,
+        0.1899999976158142
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Harvest reed basket.001",
+        0,
+        0,
+        320,
+        320
+      ],
+      [
+        "Harvest reed basket coiled reed 1.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 2.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 3.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 4.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 5.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 6.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 7.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 8.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 9.001",
+        0,
+        0,
+        330,
+        330
+      ],
+      [
+        "Harvest reed basket coiled reed 10.001",
+        0,
+        0,
+        330,
+        330
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P006",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.09500002861022949,
+        -0.0949999988079071,
+        0.0
+      ],
+      [
+        0.09500002861022949,
+        0.09499996900558472,
+        0.15000003576278687
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.09500002861022949,
+        -0.0949999988079071,
+        0.0
+      ],
+      [
+        0.09500002861022949,
+        0.09499996900558472,
+        0.15000003576278687
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Small bronze vessel.001",
+        44,
+        0,
+        440,
+        397
+      ]
+    ],
+    "degenerate_triangles_before": 44,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P007",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.20000004768371582,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        0.20000004768371582,
+        0.20000000298023224,
+        0.38999998569488525
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.20000004768371582,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        0.20000004768371582,
+        0.20000000298023224,
+        0.38999998569488525
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Water storage pot.001",
+        40,
+        0,
+        400,
+        361
+      ]
+    ],
+    "degenerate_triangles_before": 40,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P008",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.16999995708465576,
+        -0.17000001668930054,
+        0.0
+      ],
+      [
+        0.16999995708465576,
+        0.17000001668930054,
+        0.2900000214576721
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.16999995708465576,
+        -0.17000001668930054,
+        0.0
+      ],
+      [
+        0.16999995708465576,
+        0.17000001668930054,
+        0.2900000214576721
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Water pot beside entrance.001",
+        44,
+        0,
+        440,
+        397
+      ]
+    ],
+    "degenerate_triangles_before": 44,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P009",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.15999996662139893,
+        -0.1300000250339508,
+        0.0
+      ],
+      [
+        0.16000008583068848,
+        0.12999999523162842,
+        0.010999977588653564
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.15999996662139893,
+        -0.1300000250339508,
+        0.0
+      ],
+      [
+        0.16000008583068848,
+        0.12999999523162842,
+        0.010999977588653564
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Reed mat individual warp.013",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.014",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.015",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.016",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.017",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.018",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.019",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.020",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.021",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.022",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.023",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.024",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat individual warp.025",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.006",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.007",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.008",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.009",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.010",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Reed mat transverse weft.011",
+        0,
+        0,
+        56,
+        56
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P010",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.11010164022445679,
+        -0.14735305309295654,
+        0.0
+      ],
+      [
+        0.11010164022445679,
+        0.14735305309295654,
+        0.3842020034790039
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11010164022445679,
+        -0.14735305309295654,
+        0.0
+      ],
+      [
+        0.11010164022445679,
+        0.14735305309295654,
+        0.3842020034790039
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Scene2 father portrait backing.001",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 teak frame vertical.002",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 teak frame vertical.003",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 teak frame horizontal.002",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 teak frame horizontal.003",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Exact inherited father portrait painting.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Portrait finger brush line 0.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Portrait finger brush line 1.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Portrait finger brush line 2.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Portrait finger brush line 3.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Original-style sleeve edge over painted wrist.001",
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        "Portrait wooden rear stay.001",
+        0,
+        0,
+        56,
+        56
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "native_style_repair": "Exact packed father portrait image sampled by clean camera-ray shader; preserved pixels and geometry.",
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P011",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.04800000786781311,
+        -0.04799997806549072,
+        0.0
+      ],
+      [
+        0.04800000786781311,
+        0.04799997806549072,
+        0.06500005722045898
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.04800000786781311,
+        -0.04799997806549072,
+        0.0
+      ],
+      [
+        0.04800000786781311,
+        0.04799997806549072,
+        0.06500005722045898
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Scene2 small clay diya.001",
+        0,
+        0,
+        252,
+        252
+      ],
+      [
+        "Scene2 diya oil dark reservoir.001",
+        0,
+        0,
+        108,
+        108
+      ],
+      [
+        "Scene2 small wick flame.001",
+        0,
+        0,
+        144,
+        144
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "native_style_repair": "Supplemental cotton wick joins existing oil surface to existing flame base; added within prior original physical envelope, original meshes unchanged.",
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P012",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.15000000596046448,
+        -0.14500001072883606,
+        0.0
+      ],
+      [
+        0.15000003576278687,
+        0.14500001072883606,
+        0.6450000405311584
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.15000000596046448,
+        -0.14500001072883606,
+        0.0
+      ],
+      [
+        0.15000003576278687,
+        0.14500001072883606,
+        0.6450000405311584
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Scene2 heirloom portrait stand top.001",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine wooden leg.004",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine wooden leg.005",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine wooden leg.006",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine wooden leg.007",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine crossbrace.002",
+        0,
+        0,
+        56,
+        56
+      ],
+      [
+        "Scene2 shrine crossbrace.003",
+        0,
+        0,
+        56,
+        56
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P013",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.14499999582767487,
+        -0.14499998092651367,
+        0.0
+      ],
+      [
+        0.14499999582767487,
+        0.14499998092651367,
+        0.2510000467300415
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.14499999582767487,
+        -0.14499998092651367,
+        0.0
+      ],
+      [
+        0.14499999582767487,
+        0.14499998092651367,
+        0.2510000467300415
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "S3 brass milk vessel.001",
+        128,
+        0,
+        896,
+        770
+      ],
+      [
+        "S3 fitted trembling brass lid.001",
+        128,
+        0,
+        512,
+        386
+      ],
+      [
+        "S3 lid turned lifting knob.001",
+        128,
+        0,
+        384,
+        258
+      ],
+      [
+        "S3 milk surface inside vessel.001",
+        128,
+        0,
+        256,
+        130
+      ]
+    ],
+    "degenerate_triangles_before": 512,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P014",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.23999999463558197,
+        -0.2174999713897705,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.2175000011920929,
+        0.6799999475479126
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.23999999463558197,
+        -0.2174999713897705,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.2175000011920929,
+        0.6799999475479126
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "S3 plastered support plinth.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 clay stove left wall.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 clay stove right wall.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 clay stove back wall.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 soot recess.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 ember 0.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 ember 1.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 ember 2.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 ember 3.001",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "S3 ember 4.001",
+        0,
+        0,
+        96,
+        96
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "native_style_repair": "Exact source stove/chunks unchanged; actual inward wall soot pigmentation and restrained charcoal ember fissure shader.",
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P015",
+    "source_kind": "NATIVE SOURCE SNAPSHOT (NOT APPROVAL)",
+    "native": true,
+    "before_bounds_m": [
+      [
+        -0.03596266359090805,
+        -0.03226982057094574,
+        -0.014130838215351105
+      ],
+      [
+        0.03596266359090805,
+        0.03226982057094574,
+        0.014130838215351105
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.03596266359090805,
+        -0.03226982057094574,
+        -0.014130838215351105
+      ],
+      [
+        0.03596266359090805,
+        0.03226982057094574,
+        0.014130838215351105
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Exact right wrist thread, knot and tails",
+        0,
+        0,
+        554,
+        554
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Isolated thread macro; no ground plane rendered"
+  },
+  {
+    "id": "P016",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.49000000953674316,
+        -0.49000000953674316,
+        0.0
+      ],
+      [
+        0.49000000953674316,
+        0.49000000953674316,
+        0.800000011920929
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.49000000953674316,
+        -0.49000000953674316,
+        0.0
+      ],
+      [
+        0.49000000953674316,
+        0.49000000953674316,
+        0.800000011920929
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Ancient stone test plinth",
+        0,
+        0,
+        242,
+        242
+      ],
+      [
+        "Carved organic rock body",
+        0,
+        0,
+        216,
+        216
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P017",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.11909930408000946,
+        -0.11909929662942886,
+        0.003000000026077032
+      ],
+      [
+        0.11909930408000946,
+        0.11909929662942886,
+        0.06854483485221863
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11909930408000946,
+        -0.11909929662942886,
+        0.003000000026077032
+      ],
+      [
+        0.11909930408000946,
+        0.11909929662942886,
+        0.06854483485221863
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Folded leaf parcel",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Folded leaf parcel.001",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Folded leaf parcel.002",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Folded leaf parcel.003",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Roasted peanut large lobe",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut large lobe.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut large lobe.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut large lobe.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut large lobe.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut large lobe.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Roasted peanut smaller lobe.005",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P018",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.06599999964237213,
+        -0.06599999964237213,
+        0.0009999973699450493
+      ],
+      [
+        0.06599999964237213,
+        0.08100000023841858,
+        0.03500000014901161
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.06599999964237213,
+        -0.06599999964237213,
+        0.0009999973699450493
+      ],
+      [
+        0.06599999964237213,
+        0.08100000023841858,
+        0.03500000014901161
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "seal stone",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "engraved bead.007",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Royal signet attached gold bezel",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P019",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.024806950241327286,
+        -0.020437274128198624,
+        -0.01417012233287096
+      ],
+      [
+        0.06499999761581421,
+        0.2329999953508377,
+        0.934170126914978
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.024806950241327286,
+        -0.020437274128198624,
+        -0.01417012233287096
+      ],
+      [
+        0.06499999761581421,
+        0.2329999953508377,
+        0.934170126914978
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P020",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.11699999868869781,
+        -0.11699999868869781,
+        0.0
+      ],
+      [
+        0.20399224758148193,
+        0.11699999868869781,
+        0.8119999766349792
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11699999868869781,
+        -0.11699999868869781,
+        0.0
+      ],
+      [
+        0.20399224758148193,
+        0.11699999868869781,
+        0.8119999766349792
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Leather bow bag",
+        0,
+        0,
+        480,
+        480
+      ],
+      [
+        "decorative arrow shafts",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "fletch",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "decorative arrow shafts.001",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "fletch.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "decorative arrow shafts.002",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "fletch.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "decorative arrow shafts.003",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "fletch.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "decorative arrow shafts.004",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "fletch.004",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P021",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.12399999797344208,
+        -0.12399999797344208,
+        0.0
+      ],
+      [
+        0.12399999797344208,
+        0.12399999797344208,
+        0.22300000488758087
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.12399999797344208,
+        -0.12399999797344208,
+        0.0
+      ],
+      [
+        0.12399999797344208,
+        0.12399999797344208,
+        0.22300000488758087
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Bell shell",
+        0,
+        0,
+        528,
+        528
+      ],
+      [
+        "clapper",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.007",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.008",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.009",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.010",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Cast bell rim bead.011",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P022",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.14000000059604645,
+        -0.16099998354911804,
+        0.0
+      ],
+      [
+        0.14000000059604645,
+        0.14000000059604645,
+        0.09197381138801575
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.14000000059604645,
+        -0.16099998354911804,
+        0.0
+      ],
+      [
+        0.14000000059604645,
+        0.14000000059604645,
+        0.09197381138801575
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Ancient temple diya",
+        0,
+        0,
+        528,
+        528
+      ],
+      [
+        "spout",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.007",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.008",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.009",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.010",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.011",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P023",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.11999999731779099,
+        -0.11999999731779099,
+        0.004999998956918716
+      ],
+      [
+        0.11999999731779099,
+        0.11999999731779099,
+        0.42800000309944153
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.11999999731779099,
+        -0.11999999731779099,
+        0.004999998956918716
+      ],
+      [
+        0.11999999731779099,
+        0.11999999731779099,
+        0.42800000309944153
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "base",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "top",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion.001",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion.002",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion.003",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion.004",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "metal stanchion.005",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "gold fire",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P024",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.2199999988079071,
+        -0.1664125770330429,
+        -0.04483729600906372
+      ],
+      [
+        0.2199999988079071,
+        0.1664125919342041,
+        0.3360373079776764
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.2199999988079071,
+        -0.1664125770330429,
+        -0.04483729600906372
+      ],
+      [
+        0.2199999988079071,
+        0.1664125919342041,
+        0.3360373079776764
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Carved organic rock body.001",
+        0,
+        0,
+        216,
+        216
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P025",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.36500000953674316,
+        -0.31138521432876587,
+        -0.016136765480041504
+      ],
+      [
+        0.36500000953674316,
+        0.3100915551185608,
+        0.1285712718963623
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.36500000953674316,
+        -0.31138521432876587,
+        -0.016136765480041504
+      ],
+      [
+        0.36500000953674316,
+        0.3100915551185608,
+        0.1285712718963623
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Handwoven patched blanket",
+        0,
+        0,
+        720,
+        720
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P026",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.3149999976158142,
+        -0.1417543888092041,
+        -0.009311755187809467
+      ],
+      [
+        0.3149999976158142,
+        0.14129142463207245,
+        0.32186493277549744
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.3149999976158142,
+        -0.1417543888092041,
+        -0.009311755187809467
+      ],
+      [
+        0.3149999976158142,
+        0.14129142463207245,
+        0.32186493277549744
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Cloth arm sling",
+        0,
+        0,
+        720,
+        720
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P027",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.18240000307559967,
+        -0.18129096925258636,
+        0.0
+      ],
+      [
+        0.18240000307559967,
+        0.18121643364429474,
+        0.1428065001964569
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.18240000307559967,
+        -0.18129096925258636,
+        0.0
+      ],
+      [
+        0.18240000307559967,
+        0.18121643364429474,
+        0.1428065001964569
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Covered earthen serving bowl",
+        0,
+        0,
+        480,
+        480
+      ],
+      [
+        "Cotton cloth cover",
+        0,
+        0,
+        400,
+        400
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P028",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.13429366052150726,
+        -0.15199999511241913,
+        0.004999999888241291
+      ],
+      [
+        0.13748601078987122,
+        0.15199999511241913,
+        0.08792612701654434
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.13429366052150726,
+        -0.15199999511241913,
+        0.004999999888241291
+      ],
+      [
+        0.13748601078987122,
+        0.15199999511241913,
+        0.08792612701654434
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Shaped leather sole",
+        0,
+        0,
+        96,
+        96
+      ],
+      [
+        "Shaped leather sole.001",
+        0,
+        0,
+        96,
+        96
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P029",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.27799999713897705,
+        -0.039018385112285614,
+        0.0
+      ],
+      [
+        0.25123363733291626,
+        0.017999999225139618,
+        0.8399999737739563
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.27799999713897705,
+        -0.039018385112285614,
+        0.0
+      ],
+      [
+        0.25123363733291626,
+        0.017999999225139618,
+        0.8399999737739563
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "banner pole",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cloth pennant",
+        0,
+        0,
+        180,
+        180
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P030",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.10000000149011612,
+        0.699999988079071
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.10000000149011612,
+        0.699999988079071
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Race standard",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Marker flag",
+        0,
+        0,
+        3,
+        3
+      ],
+      [
+        "marker base",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P031",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.2800000011920929,
+        -0.125,
+        0.0002149140927940607
+      ],
+      [
+        0.2800000011920929,
+        0.032499998807907104,
+        0.8600000143051147
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.2800000011920929,
+        -0.125,
+        0.0002149140927940607
+      ],
+      [
+        0.2800000011920929,
+        0.032499998807907104,
+        0.8600000143051147
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Target stand leg",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Target stand leg.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "woven target",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "painted circular ring",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "painted circular ring.001",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "painted circular ring.002",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "painted circular ring.003",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P032",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.041999999433755875,
+        -0.041999999433755875,
+        0.0
+      ],
+      [
+        0.041999999433755875,
+        0.041999999433755875,
+        1.399999976158142
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.041999999433755875,
+        -0.041999999433755875,
+        0.0
+      ],
+      [
+        0.041999999433755875,
+        0.041999999433755875,
+        1.399999976158142
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Wooden training staff",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P033",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.20499999821186066,
+        -0.06877916306257248,
+        0.0017226089257746935
+      ],
+      [
+        0.20499999821186066,
+        0.06230466440320015,
+        0.03195488825440407
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.20499999821186066,
+        -0.06877916306257248,
+        0.0017226089257746935
+      ],
+      [
+        0.20499999821186066,
+        0.06230466440320015,
+        0.03195488825440407
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Bound flat palm leaf form",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Bound flat palm leaf form.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Bound flat palm leaf form.002",
+        0,
+        0,
+        8,
+        8
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P034",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.007000001147389412,
+        -0.15000000596046448,
+        0.0
+      ],
+      [
+        0.1379999816417694,
+        0.18799999356269836,
+        0.052000001072883606
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.007000001147389412,
+        -0.15000000596046448,
+        0.0
+      ],
+      [
+        0.1379999816417694,
+        0.18799999356269836,
+        0.052000001072883606
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Dark ink pot",
+        0,
+        0,
+        482,
+        482
+      ],
+      [
+        "Visible dark ink surface",
+        0,
+        0,
+        482,
+        482
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P035",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.24199999868869781,
+        -0.125,
+        0.012999994680285454
+      ],
+      [
+        0.24199999868869781,
+        0.125,
+        0.05700000375509262
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.24199999868869781,
+        -0.125,
+        0.012999994680285454
+      ],
+      [
+        0.24199999868869781,
+        0.125,
+        0.05700000375509262
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Invitation scroll leaf",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "rolled ends.002",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "rolled ends.003",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P036",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.15200001001358032,
+        -0.03999928757548332,
+        -0.03500000014901161
+      ],
+      [
+        0.15200001001358032,
+        0.026000000536441803,
+        0.421999990940094
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.15200001001358032,
+        -0.03999928757548332,
+        -0.03500000014901161
+      ],
+      [
+        0.15200001001358032,
+        0.026000000536441803,
+        0.421999990940094
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "mirror bronze back",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "silver face",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "rim bead.012",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.013",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.014",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.015",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.016",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.017",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.018",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.019",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.020",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.021",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.022",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.023",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.024",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.025",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.026",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "rim bead.027",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "grip",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "grip pommel",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P037",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.20499999821186066,
+        -0.18691125512123108,
+        -0.0010000001639127731
+      ],
+      [
+        0.20499999821186066,
+        0.15000000596046448,
+        0.09398165345191956
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.20499999821186066,
+        -0.18691125512123108,
+        -0.0010000001639127731
+      ],
+      [
+        0.20499999821186066,
+        0.15000000596046448,
+        0.09398165345191956
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Water ledger leaf stack",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Water ledger cover",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Water ledger cover.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.005",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.006",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "ink ruled leaf.007",
+        0,
+        0,
+        8,
+        8
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P038",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.1818000078201294,
+        -0.1818000078201294,
+        0.0
+      ],
+      [
+        0.1818000078201294,
+        0.1818000078201294,
+        0.3400000035762787
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.1818000078201294,
+        -0.1818000078201294,
+        0.0
+      ],
+      [
+        0.1818000078201294,
+        0.1818000078201294,
+        0.3400000035762787
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Earthen water storage jar",
+        0,
+        0,
+        816,
+        816
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P039",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.46000000834465027,
+        -0.05650000646710396,
+        0.0
+      ],
+      [
+        0.46000000834465027,
+        0.04500000178813934,
+        0.9200000166893005
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.46000000834465027,
+        -0.05650000646710396,
+        0.0
+      ],
+      [
+        0.46000000834465027,
+        0.04500000178813934,
+        0.9200000166893005
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "wooden stand",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "wooden stand.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "crossbeam",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "bronze resonator",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "gong boss",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P040",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.17000000178813934,
+        -0.17000000178813934,
+        0.0
+      ],
+      [
+        0.17000000178813934,
+        0.17000000178813934,
+        0.10700000077486038
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.17000000178813934,
+        -0.17000000178813934,
+        0.0
+      ],
+      [
+        0.17000000178813934,
+        0.17000000178813934,
+        0.10700000077486038
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Water bowl",
+        0,
+        0,
+        528,
+        528
+      ],
+      [
+        "Water surface",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P041",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.054999999701976776,
+        -0.054999999701976776,
+        0.0
+      ],
+      [
+        0.14248628914356232,
+        0.054999999701976776,
+        0.10599999874830246
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.054999999701976776,
+        -0.054999999701976776,
+        0.0
+      ],
+      [
+        0.14248628914356232,
+        0.054999999701976776,
+        0.10599999874830246
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Spool core",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Spool top",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Spool foot",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P042",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.20478197932243347,
+        -0.13600000739097595,
+        0.019999999552965164
+      ],
+      [
+        0.20478197932243347,
+        0.22571584582328796,
+        0.38055047392845154
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.20478197932243347,
+        -0.13600000739097595,
+        0.019999999552965164
+      ],
+      [
+        0.20478197932243347,
+        0.22571584582328796,
+        0.38055047392845154
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Soft sewn travel satchel",
+        0,
+        0,
+        1056,
+        1056
+      ],
+      [
+        "Folded flap",
+        0,
+        0,
+        192,
+        192
+      ],
+      [
+        "Brass fastener",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Brass fastener.001",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P043",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.15399999916553497,
+        -0.15399999916553497,
+        0.006039733067154884
+      ],
+      [
+        0.27396437525749207,
+        0.20549921691417694,
+        0.05800000578165054
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.15399999916553497,
+        -0.15399999916553497,
+        0.006039733067154884
+      ],
+      [
+        0.27396437525749207,
+        0.20549921691417694,
+        0.05800000578165054
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P044",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.06800000369548798,
+        -0.06800000369548798,
+        -0.00400000112131238
+      ],
+      [
+        0.06800000369548798,
+        0.06800000369548798,
+        0.22999998927116394
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.06800000369548798,
+        -0.06800000369548798,
+        -0.00400000112131238
+      ],
+      [
+        0.06800000369548798,
+        0.06800000369548798,
+        0.22999998927116394
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Seal handle",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Seal pommel",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Brass seal",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P045",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.24199999868869781,
+        -0.125,
+        0.012999994680285454
+      ],
+      [
+        0.24199999868869781,
+        0.125,
+        0.05700000375509262
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.24199999868869781,
+        -0.125,
+        0.012999994680285454
+      ],
+      [
+        0.24199999868869781,
+        0.125,
+        0.05700000375509262
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Travel map leaf",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "rolled ends.004",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "rolled ends.005",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P046",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.09000000357627869,
+        -0.09000000357627869,
+        0.02200000174343586
+      ],
+      [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.05700000375509262
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.09000000357627869,
+        -0.09000000357627869,
+        0.02200000174343586
+      ],
+      [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.05700000375509262
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "symbol disk",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P047",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.04184389114379883,
+        -0.051330097019672394,
+        0.03369218111038208
+      ],
+      [
+        0.08422437310218811,
+        0.051330097019672394,
+        0.22297579050064087
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.04184389114379883,
+        -0.051330097019672394,
+        0.03369218111038208
+      ],
+      [
+        0.08422437310218811,
+        0.051330097019672394,
+        0.22297579050064087
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Silent damaged shell | sculpted continuous spiral",
+        0,
+        0,
+        4353,
+        4353
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P048",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.054999999701976776,
+        -0.054999999701976776,
+        0.0
+      ],
+      [
+        0.054999999701976776,
+        0.054999999701976776,
+        0.2175000011920929
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.054999999701976776,
+        -0.054999999701976776,
+        0.0
+      ],
+      [
+        0.054999999701976776,
+        0.054999999701976776,
+        0.2175000011920929
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Small mythical vial",
+        0,
+        0,
+        672,
+        672
+      ],
+      [
+        "Cork stopper",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P049",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.0689999982714653,
+        -0.14999999105930328,
+        0.01799999549984932
+      ],
+      [
+        0.0689999982714653,
+        0.21900001168251038,
+        0.04200000315904617
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.0689999982714653,
+        -0.14999999105930328,
+        0.01799999549984932
+      ],
+      [
+        0.0689999982714653,
+        0.21900001168251038,
+        0.04200000315904617
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "key shank",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "ward",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "tooth",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "tooth.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Ornate key raised flower point",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Ornate key raised flower point.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Ornate key raised flower point.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Ornate key raised flower point.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Ornate key raised flower point.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Ornate key raised flower point.005",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P050",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.0899999588727951,
+        -0.04600000008940697,
+        0.0
+      ],
+      [
+        0.08999998867511749,
+        0.04600000008940697,
+        1.4800000190734863
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.0899999588727951,
+        -0.04600000008940697,
+        0.0
+      ],
+      [
+        0.08999998867511749,
+        0.04600000008940697,
+        1.4800000190734863
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Stylized decorative staff silhouette",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Decorative fantasy crest",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crystal crest",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P051",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.37599998712539673,
+        -0.918936014175415,
+        -0.01600000075995922
+      ],
+      [
+        0.3760000169277191,
+        0.4650000035762787,
+        0.8548093438148499
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.37599998712539673,
+        -0.918936014175415,
+        -0.01600000075995922
+      ],
+      [
+        0.3760000169277191,
+        0.4650000035762787,
+        0.8548093438148499
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "wood cart chassis",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "hub",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "hub.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Gold trimmed cloth canopy",
+        0,
+        0,
+        200,
+        200
+      ],
+      [
+        "Wooden joint peg",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.007",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P052",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.37599998712539673,
+        -0.918936014175415,
+        -0.01600000075995922
+      ],
+      [
+        0.3760000169277191,
+        0.4650000035762787,
+        0.6800000071525574
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.37599998712539673,
+        -0.918936014175415,
+        -0.01600000075995922
+      ],
+      [
+        0.3760000169277191,
+        0.4650000035762787,
+        0.6800000071525574
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "wood cart chassis.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.005",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.006",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "corner stake.007",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.005",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.006",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cart side plank.007",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "hub.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "hub.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.008",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.009",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.010",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.011",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.012",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.013",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.014",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Wooden joint peg.015",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P053",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.1720000058412552,
+        -0.1720000058412552,
+        0.00800000037997961
+      ],
+      [
+        0.1720000058412552,
+        0.1720000058412552,
+        0.09648565948009491
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.1720000058412552,
+        -0.1720000058412552,
+        0.00800000037997961
+      ],
+      [
+        0.1720000058412552,
+        0.1720000058412552,
+        0.09648565948009491
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Organic layered cupped lotus petal",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.001",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.002",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.003",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.004",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.005",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.006",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.007",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.008",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.009",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.010",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.011",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.012",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.013",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Organic layered cupped lotus petal.014",
+        0,
+        0,
+        216,
+        216
+      ],
+      [
+        "Natural lotus seed pod",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.007",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.008",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Seed opening.009",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P054",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.3400000035762787,
+        -0.3400000035762787,
+        0.0
+      ],
+      [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.27000001072883606
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.3400000035762787,
+        -0.3400000035762787,
+        0.0
+      ],
+      [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.27000001072883606
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Carved stone lotus pedestal",
+        0,
+        0,
+        242,
+        242
+      ],
+      [
+        "Sculpted stone lotus petal",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.001",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.002",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.003",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.004",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.005",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.006",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Sculpted stone lotus petal.007",
+        0,
+        0,
+        160,
+        160
+      ],
+      [
+        "Stone seed pod",
+        0,
+        0,
+        194,
+        194
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P055",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.31873586773872375,
+        -0.1323409080505371,
+        0.0
+      ],
+      [
+        0.39987465739250183,
+        0.15375646948814392,
+        0.8600000143051147
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.31873586773872375,
+        -0.1323409080505371,
+        0.0
+      ],
+      [
+        0.39987465739250183,
+        0.15375646948814392,
+        0.8600000143051147
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Carved organic rock body.002",
+        0,
+        0,
+        216,
+        216
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P056",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.27799999713897705,
+        -0.039018385112285614,
+        0.0
+      ],
+      [
+        0.25123363733291626,
+        0.017999999225139618,
+        0.8399999737739563
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.27799999713897705,
+        -0.039018385112285614,
+        0.0
+      ],
+      [
+        0.25123363733291626,
+        0.017999999225139618,
+        0.8399999737739563
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "banner pole.001",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cloth pennant.001",
+        0,
+        0,
+        180,
+        180
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P057",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.17100000381469727,
+        -0.040999993681907654,
+        -0.024000000208616257
+      ],
+      [
+        0.17100000381469727,
+        0.009000002406537533,
+        0.36899518966674805
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.17100000381469727,
+        -0.040999993681907654,
+        -0.024000000208616257
+      ],
+      [
+        0.17100000381469727,
+        0.009000002406537533,
+        0.36899518966674805
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Actual separated irregular silver mirror shard",
+        0,
+        0,
+        68,
+        68
+      ],
+      [
+        "Actual separated irregular silver mirror shard.001",
+        0,
+        0,
+        68,
+        68
+      ],
+      [
+        "Separated original handle",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P058",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.18939025700092316,
+        -0.18939025700092316,
+        -0.010999999940395355
+      ],
+      [
+        0.18939025700092316,
+        0.18939025700092316,
+        0.4909999966621399
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.18939025700092316,
+        -0.18939025700092316,
+        -0.010999999940395355
+      ],
+      [
+        0.18939025700092316,
+        0.18939025700092316,
+        0.4909999966621399
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Festival mridangam",
+        0,
+        0,
+        336,
+        336
+      ],
+      [
+        "drum head",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "drum head.001",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P059",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.09101682156324387,
+        -0.08470792323350906,
+        0.024114899337291718
+      ],
+      [
+        0.08886495977640152,
+        0.08811544626951218,
+        0.8849999904632568
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.09101682156324387,
+        -0.08470792323350906,
+        0.024114899337291718
+      ],
+      [
+        0.08886495977640152,
+        0.08811544626951218,
+        0.8849999904632568
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "broom handle",
+        0,
+        0,
+        64,
+        64
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P060",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.23999999463558197,
+        -0.23000000417232513,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.2524999976158142,
+        0.9600000381469727
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.23999999463558197,
+        -0.23000000417232513,
+        0.0
+      ],
+      [
+        0.23999999463558197,
+        0.2524999976158142,
+        0.9600000381469727
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "leg",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "seat",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.005",
+        0,
+        0,
+        8,
+        8
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P061",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.2800000011920929,
+        -0.23000000417232513,
+        0.0
+      ],
+      [
+        0.2800000011920929,
+        0.25999999046325684,
+        1.1299999952316284
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.2800000011920929,
+        -0.23000000417232513,
+        0.0
+      ],
+      [
+        0.2800000011920929,
+        0.25999999046325684,
+        1.1299999952316284
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "leg.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.005",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.006",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.007",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "seat.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.006",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.007",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.008",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.009",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.010",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "back spindles.011",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "red seat cushion",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "carved arm rest",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "carved arm rest.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "royal crest",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Crest cast rosette dot.006",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P062",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.3449999988079071,
+        -0.2610405385494232,
+        0.0
+      ],
+      [
+        0.3449999988079071,
+        0.2610405385494232,
+        0.76500004529953
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.3449999988079071,
+        -0.2610405385494232,
+        0.0
+      ],
+      [
+        0.3449999988079071,
+        0.2610405385494232,
+        0.76500004529953
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "leg.008",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.009",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.010",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "leg.011",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "table top",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "lower support",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "lower support.001",
+        0,
+        0,
+        8,
+        8
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P063",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.335999995470047,
+        -0.5860000252723694,
+        0.0
+      ],
+      [
+        0.335999995470047,
+        0.5860000252723694,
+        0.38499999046325684
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.335999995470047,
+        -0.5860000252723694,
+        0.0
+      ],
+      [
+        0.335999995470047,
+        0.5860000252723694,
+        0.38499999046325684
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "cot leg",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cot leg.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cot leg.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "cot leg.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "side rail",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "side rail.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "end rail",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "end rail.001",
+        0,
+        0,
+        8,
+        8
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P064",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.699999988079071,
+        -0.3297213613986969,
+        0.06000328063964844
+      ],
+      [
+        0.699999988079071,
+        0.3297213613986969,
+        0.8999999761581421
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.699999988079071,
+        -0.3297213613986969,
+        0.06000328063964844
+      ],
+      [
+        0.699999988079071,
+        0.3297213613986969,
+        0.8999999761581421
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Wooden hull",
+        0,
+        0,
+        390,
+        390
+      ],
+      [
+        "seat.002",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "seat.003",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "seat.004",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "mast",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Curved hand-sewn sail",
+        19,
+        0,
+        400,
+        381
+      ]
+    ],
+    "degenerate_triangles_before": 19,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P065",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.2849999964237213,
+        -0.0279999990016222,
+        0.0
+      ],
+      [
+        0.2849999964237213,
+        0.019999999552965164,
+        0.7200000286102295
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.2849999964237213,
+        -0.0279999990016222,
+        0.0
+      ],
+      [
+        0.2849999964237213,
+        0.019999999552965164,
+        0.7200000286102295
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Cell bar",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cell bar.001",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cell bar.002",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cell bar.003",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cell bar.004",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Cell rail",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Cell rail.001",
+        0,
+        0,
+        8,
+        8
+      ],
+      [
+        "Forged rivet head",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.007",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.008",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Forged rivet head.009",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P066",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        0.05410374701023102,
+        -0.08385034650564194,
+        0.07173139601945877
+      ],
+      [
+        0.24342212080955505,
+        0.08385034650564194,
+        0.515116810798645
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        0.05410374701023102,
+        -0.08385034650564194,
+        0.07173139601945877
+      ],
+      [
+        0.24342212080955505,
+        0.08385034650564194,
+        0.515116810798645
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Single curved continuous ceremonial horn",
+        0,
+        0,
+        2960,
+        2960
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  },
+  {
+    "id": "P067",
+    "source_kind": "CONCEPT RECONSTRUCTION - UNAPPROVED",
+    "native": false,
+    "before_bounds_m": [
+      [
+        -0.07199999690055847,
+        -0.07199999690055847,
+        0.013000001199543476
+      ],
+      [
+        0.07199999690055847,
+        0.07199999690055847,
+        0.05400000140070915
+      ]
+    ],
+    "after_bounds_m": [
+      [
+        -0.07199999690055847,
+        -0.07199999690055847,
+        0.013000001199543476
+      ],
+      [
+        0.07199999690055847,
+        0.07199999690055847,
+        0.05400000140070915
+      ]
+    ],
+    "max_bbox_coordinate_delta_m": 0.0,
+    "mesh_cleanup": [
+      [
+        "Bronze challenge token",
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        "Raised radial decoration",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.001",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.002",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.003",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.004",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.005",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.006",
+        0,
+        0,
+        266,
+        266
+      ],
+      [
+        "Raised radial decoration.007",
+        0,
+        0,
+        266,
+        266
+      ]
+    ],
+    "degenerate_triangles_before": 0,
+    "degenerate_triangles_after": 0,
+    "cast_shadow_stage": "Actual C++ 21-sample projection into packed Blender ground texture plus native AO"
+  }
+]
