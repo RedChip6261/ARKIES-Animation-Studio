@@ -1,0 +1,1821 @@
+{
+  "bible": {
+    "series": "అదృశ్య అగ్ని",
+    "sourceManifest": "story/sources/references.json",
+    "conflicts": "story/conflicts.json",
+    "timeline": "story/continuity.json",
+    "scope": "Character direction and voice labels. Model, motion, expression, recording and rig availability must be checked in the asset library separately.",
+    "rules": [
+      "Current brief and approved kit control the look. Legacy wardrobe and palette text for the two leads remain only in the original cast sheet.",
+      "Height and mass in proposed fields are design targets. Crown height excludes hair. Palette swatches sample the flat colour bars on pages 1 and 2 of the character PDF.",
+      "The named entries describe story identities. Role labels can denote different people in different scenes and need individual casting. Telugu voice IDs reserve production slots. They do not establish a recording or speaker model.",
+      "A spoken line associates a speaker with a cue. Set on-camera casting independently. Do not place characters in a scene just because they are mentioned.",
+      "Source relationships and powers cover the whole series. Check the episode and continuity ledger before using a power, memory, injury or prop."
+    ],
+    "characters": [
+      {
+        "id": "krishna",
+        "name": "Krishna",
+        "kind": "named",
+        "source": "story/sources/cast.md §1",
+        "sourceTitle": "Krishna (Nirbala, the Powerless)",
+        "speaker": {
+          "labels_te": [
+            "కృష్ణ",
+            "కృష్ణ దూర స్వరం"
+          ],
+          "dialogueLines": 541,
+          "firstLine": "E001_S1_B1_D2",
+          "lastLine": "E108_S3_B3_D1"
+        },
+        "storyProfile": {
+          "Age": "16",
+          "Role": "Hero",
+          "Realm at start": "none (all nadis sealed)",
+          "Motif": "an unlit clay diya he carries everywhere.",
+          "Voice habit": "speaks softly, says \"చూద్దాం\" (let's see) instead of boasting.",
+          "Personality": "Observant, patient, quietly stubborn, and funny when he feels safe. He hides his strength not from fear but from a promise. He counts everything: steps, breaths, people's tells.",
+          "Secret": "He is a *Pūrṇa-Nādi*, a body that can hold all elements. Every night he trains *Agni-Yoga* in the forgotten banyan temple, so he is strong long before anyone sees it.",
+          "Powers (by arc)": "Ember Breath (heat control), Silent Step (movement without sound), Nadi Reading (sees others' flow), later Flame Domain, then all five elements.",
+          "Flaw": "He carries every burden alone and refuses help until it is almost too late.",
+          "Arc": "From hidden and underestimated, to chosen, to the one who must decide whether to take or give up ultimate power.",
+          "Animation notes": "Slow, small movements at first. Hands always do the talking. His eyes are the only thing that glows."
+        },
+        "startingRealm": "Sealed (no realm), secretly training",
+        "voice": {
+          "id": "te.krishna",
+          "language": "te",
+          "direction": "speaks softly, says \"చూద్దాం\" (let's see) instead of boasting.",
+          "source": "story/sources/cast.md §1"
+        },
+        "design": {
+          "sources": [
+            "Current user brief, §3",
+            "ARKIES_Krishna_3D_Kit.zip → Krishna_ThreeJS/src",
+            "Adrishya_Character_Bible.pdf pp. 1, 3, 7",
+            "Nirbala_Gemini_Repair.txt §1"
+          ],
+          "look": "Lean, athletic frame, relaxed shoulders, warm brown skin, dark eyes, expressive brows, loose fringe and dark tied warrior topknot.",
+          "costume": "Gold-edged sleeveless indigo vest, pleated ivory dhoti with maroon and gold borders, rust-red sash tied at the actor’s left hip, dark forearm bracers, bare feet.",
+          "props": "The distinct black seal thread and knot sit on the actor’s right wrist. See episode 064 for its destruction.",
+          "paletteSwatches": [
+            "#282E49",
+            "#F3DFBD",
+            "#AB4824",
+            "#292430",
+            "#CE963E"
+          ],
+          "portraitTargets": [
+            "Neutral",
+            "Grin",
+            "Determined",
+            "Disappointed",
+            "Surprised",
+            "Resolve"
+          ],
+          "heads": 7.5,
+          "proposed": {
+            "statureCm": 170,
+            "storyWeightKg": 58,
+            "headCm": 22.67,
+            "shoulderSpanCm": 42,
+            "chinCm": 147.3,
+            "shoulderPivotCm": 132,
+            "hipPivotCm": 92.2,
+            "anklePivotCm": 8
+          }
+        }
+      },
+      {
+        "id": "shiva",
+        "name": "Shiva",
+        "kind": "named",
+        "source": "story/sources/cast.md §2",
+        "sourceTitle": "Shiva",
+        "speaker": {
+          "labels_te": [
+            "శివ"
+          ],
+          "dialogueLines": 275,
+          "firstLine": "E001_S1_B1_D1",
+          "lastLine": "E108_S3_B1_D1"
+        },
+        "storyProfile": {
+          "Age": "16",
+          "Role": "Best friend, deuteragonist",
+          "Realm at start": "Mūla, 6th Pada (a village prodigy)",
+          "Motif": "a handful of roasted peanuts he always shares.",
+          "Voice habit": "laughs before every serious line, and calls Krishna \"రా మామా\".",
+          "Personality": "Loud, loyal, generous, brave, terrible at secrets. He believes in Krishna without any proof, and that belief is his greatest power.",
+          "Powers": "Earth path. Stone Skin, Rooted Stance, Gravity Arrows (arrows that get heavier on impact), later Mountain Heart.",
+          "Flaw": "He cannot stand being left behind. When Krishna rises, Shiva fears he will lose him.",
+          "Arc": "From protector to equal. Eventually he learns the truth and chooses loyalty over envy.",
+          "Animation notes": "Heavy, grounded footsteps, big gestures, dust kicks. The camera stays low on him to make him feel solid."
+        },
+        "startingRealm": "Mūla 6",
+        "voice": {
+          "id": "te.shiva",
+          "language": "te",
+          "direction": "laughs before every serious line, and calls Krishna \"రా మామా\".",
+          "source": "story/sources/cast.md §2"
+        },
+        "design": {
+          "sources": [
+            "Current user brief, §3",
+            "Adrishya_Character_Bible.pdf pp. 2, 5, 7",
+            "Nirbala_Gemini_Repair.txt §1"
+          ],
+          "look": "Broader athletic build, full upper arms, broad clavicles, distinct face, short irregular dark curls, vermilion tilak and gold studs. No bun.",
+          "costume": "Umber vest, saffron angavastram over the actor’s left shoulder to the right hip, long rear tail, right hip knot, terracotta pleated dhoti and bare feet.",
+          "paletteSwatches": [
+            "#603424",
+            "#BB5233",
+            "#762521",
+            "#EF9A32",
+            "#CD9238"
+          ],
+          "portraitTargets": [
+            "Neutral",
+            "Playful",
+            "Laughing",
+            "Concerned",
+            "Protective",
+            "Reassuring"
+          ],
+          "heads": 7.8,
+          "proposed": {
+            "statureCm": 179,
+            "storyWeightKg": 73,
+            "headCm": 22.95,
+            "shoulderSpanCm": 48,
+            "chinCm": 156.1,
+            "shoulderPivotCm": 139,
+            "hipPivotCm": 97.1,
+            "anklePivotCm": 8.4
+          }
+        }
+      },
+      {
+        "id": "tata",
+        "name": "Tata Rudrayya",
+        "kind": "named",
+        "source": "story/sources/cast.md §3",
+        "sourceTitle": "Tata Rudrayya (the Temple Keeper)",
+        "speaker": {
+          "labels_te": [
+            "తాత",
+            "తాత రుద్రయ్య"
+          ],
+          "dialogueLines": 97,
+          "firstLine": "E009_S3_B2_D1",
+          "lastLine": "E103_S3_B2_D1"
+        },
+        "storyProfile": {
+          "Age": "70s (appears)",
+          "Role": "Hidden mentor",
+          "Motif": "a cracked brass bell.",
+          "Voice habit": "answers every question with a story that is never about the question.",
+          "Secret": "A fallen master of the 8th Realm (Mokṣa-Dvāra) who hid himself after failing to stop Kalanemi. He knows what Krishna is and why he was sealed.",
+          "Powers (hidden)": "Time Slowing, Bell Resonance, Soul Sight.",
+          "Arc": "Teaches Krishna the true path, then must choose whether to break his own hiding to save him."
+        },
+        "startingRealm": "Mokṣa-Dvāra (hidden)",
+        "voice": {
+          "id": "te.tata",
+          "language": "te",
+          "direction": "answers every question with a story that is never about the question.",
+          "source": "story/sources/cast.md §3"
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §3",
+            "Current user brief, §3"
+          ],
+          "look": "Stooped, limping, white stubble, a cloth bundle always on his shoulder, bare chest with old burn scars. Looks like a beggar.",
+          "palette": "dusty white, faded blue.",
+          "direction": "Elderly, bearded mentor. Original sheet describes white stubble. Beard length is undecided."
+        }
+      },
+      {
+        "id": "ila",
+        "name": "Ila",
+        "kind": "named",
+        "source": "story/sources/cast.md §4",
+        "sourceTitle": "Ila",
+        "speaker": {
+          "labels_te": [
+            "ఇల"
+          ],
+          "dialogueLines": 115,
+          "firstLine": "E032_S3_B3_D2",
+          "lastLine": "E102_S3_B3_D1"
+        },
+        "storyProfile": {
+          "Age": "16",
+          "Role": "Seer, heroine, academy rival turned ally",
+          "Realm at start": "Svādhi, 3rd Pada",
+          "Motif": "a hand mirror that shows the near future, a few seconds at a time.",
+          "Voice habit": "precise, dry humour, finishes other people's sentences because she has already seen them.",
+          "Personality": "Brilliant, proud, lonely. She trusts proof, not people, and Krishna is the first person she cannot read.",
+          "Powers": "Water path with Ājñā talent: Mirror Sight (short foresight), Tide Step, Water Blades.",
+          "Flaw": "Believes knowing the future means she can control it.",
+          "Arc": "Learns that trust is choosing without certainty."
+        },
+        "startingRealm": "Svādhi 3",
+        "voice": {
+          "id": "te.ila",
+          "language": "te",
+          "direction": "precise, dry humour, finishes other people's sentences because she has already seen them.",
+          "source": "story/sources/cast.md §4"
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §4"
+          ],
+          "look": "Slim, long braid with a silver thread, kohl-lined eyes, a pale-blue sari-style wrap cut for movement, a small scroll case at her hip.",
+          "palette": "moon blue, silver."
+        }
+      },
+      {
+        "id": "karthik",
+        "name": "Karthik",
+        "kind": "named",
+        "source": "story/sources/cast.md §5",
+        "sourceTitle": "Karthik (the Golden Prince)",
+        "speaker": {
+          "labels_te": [
+            "కార్తీక్"
+          ],
+          "dialogueLines": 77,
+          "firstLine": "E005_S1_B1_D2",
+          "lastLine": "E100_S3_B2_D1"
+        },
+        "storyProfile": {
+          "Age": "17",
+          "Role": "Rival",
+          "Realm at start": "Maṇi, 2nd Pada, a once-in-a-generation genius",
+          "Motif": "a gold ring bearing his royal house's seal.",
+          "Voice habit": "formal speech, never raises his voice, which makes him more frightening.",
+          "Personality": "Proud, disciplined, honourable. He despises weakness because he fears it in himself.",
+          "Powers": "Fire path (open flame, the opposite of Krishna's hidden ember): Solar Spear, Lion Roar, Gold Flame.",
+          "Flaw": "Believes rank equals worth.",
+          "Arc": "Humbled by Krishna, then becomes the loudest defender of the \"powerless\" boy."
+        },
+        "startingRealm": "Maṇi 2",
+        "voice": {
+          "id": "te.karthik",
+          "language": "te",
+          "direction": "formal speech, never raises his voice, which makes him more frightening.",
+          "source": "story/sources/cast.md §5"
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §5"
+          ],
+          "look": "Tall, sharp, golden armour trim over a white tunic, a lion-head clasp, perfectly kept hair, a spear named Suryakiran.",
+          "palette": "gold, white."
+        }
+      },
+      {
+        "id": "kalanemi",
+        "name": "Kalanemi",
+        "kind": "named",
+        "source": "story/sources/cast.md §6",
+        "sourceTitle": "Kalanemi (the Hollow Emperor)",
+        "speaker": {
+          "labels_te": [
+            "కాలనేమి"
+          ],
+          "dialogueLines": 33,
+          "firstLine": "E062_S1_B1_D1",
+          "lastLine": "E107_S2_B3_D1"
+        },
+        "storyProfile": {
+          "Age": "Unknown",
+          "Role": "Main villain",
+          "Motif": "a broken conch that makes no sound.",
+          "Voice habit": "speaks very slowly, never in anger.",
+          "Backstory": "A sage who reached the 9th Realm and found it empty, so he began to *devour* other people's nadis to fill himself.",
+          "Powers": "Shakti-Harana (drains power from nadis), Hollow Sphere, Silent Conch.",
+          "Weakness": "Cannot drain a Pūrṇa-Nādi without destroying himself, which is why he hunts Krishna."
+        },
+        "startingRealm": "Brahmā (hollow)",
+        "voice": {
+          "id": "te.kalanemi",
+          "language": "te",
+          "direction": "speaks very slowly, never in anger.",
+          "source": "story/sources/cast.md §6"
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §6"
+          ],
+          "look": "Tall, crowned in black iron, robes of dried-blood red, a chest with no glow, a hollow where a heart should be, and eyes like cold ash.",
+          "palette": "black, dried red."
+        }
+      },
+      {
+        "id": "vishakha",
+        "name": "Vishakha",
+        "kind": "named",
+        "source": "story/sources/cast.md §7",
+        "sourceTitle": "Vishakha (the Poison Blade)",
+        "speaker": {
+          "labels_te": [
+            "విశాఖ"
+          ],
+          "dialogueLines": 49,
+          "firstLine": "E046_S2_B1_D1",
+          "lastLine": "E104_S1_B2_D1"
+        },
+        "storyProfile": {
+          "Age": "30s",
+          "Role": "Kalanemi's general, a tragic antagonist",
+          "Motif": "a vial of antidote she wears but never drinks.",
+          "Powers": "Poison path (Viṣa): Venom Mist, Serpent Cut, Numbing Touch.",
+          "Arc": "Serves Kalanemi to save her sister's life, and later breaks from him."
+        },
+        "startingRealm": "Viśuddha 5",
+        "voice": {
+          "id": "te.vishakha",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §7"
+          ],
+          "look": "Green-black armour, a veil, twin curved blades, snake-scale tattoos along her arms.",
+          "palette": "venom green, black."
+        }
+      },
+      {
+        "id": "lakshmi",
+        "name": "Ammamma Lakshmi",
+        "kind": "named",
+        "source": "story/sources/cast.md §8",
+        "sourceTitle": "Ammamma Lakshmi (Krishna's grandmother)",
+        "speaker": {
+          "labels_te": [
+            "అమ్మమ్మ",
+            "అమ్మమ్మ జ్ఞాపకం"
+          ],
+          "dialogueLines": 51,
+          "firstLine": "E002_S1_B1_D1",
+          "lastLine": "E106_S2_B2_D1"
+        },
+        "storyProfile": {
+          "Age": "60s",
+          "Role": "Emotional anchor",
+          "Motif": "a copper pot of buttermilk.",
+          "Voice habit": "blesses everyone with a complaint (\"తిన్నావా, లేదా?\").",
+          "Secret": "She knows the thread on Krishna's wrist is a seal and who placed it. Her silence is love, not weakness."
+        },
+        "startingRealm": null,
+        "voice": {
+          "id": "te.lakshmi",
+          "language": "te",
+          "direction": "blesses everyone with a complaint (\"తిన్నావా, లేదా?\").",
+          "source": "story/sources/cast.md §8"
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §8"
+          ],
+          "look": "Small, white-haired, a green cotton sari, hands rough from farm work.",
+          "palette": null
+        }
+      },
+      {
+        "id": "devadatta",
+        "name": "Devadatta",
+        "kind": "named",
+        "source": "story/sources/cast.md §9",
+        "sourceTitle": "Devadatta (Krishna's missing father)",
+        "speaker": {
+          "labels_te": [
+            "దేవదత్త"
+          ],
+          "dialogueLines": 23,
+          "firstLine": "E091_S1_B2_D1",
+          "lastLine": "E108_S1_B1_D1"
+        },
+        "storyProfile": {
+          "Role": "Mystery, later reveal",
+          "Truth": "A 7th Realm warrior who sealed his infant son's nadis to hide him from Kalanemi, then vanished into the Nine Hells to buy time.",
+          "Payoff": "Returns in Arc 9."
+        },
+        "startingRealm": null,
+        "voice": {
+          "id": "te.devadatta",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §9"
+          ],
+          "look": "Broad, bearded, a blue-black war cloak, a broken sword.",
+          "palette": null
+        }
+      },
+      {
+        "id": "dronavarma",
+        "name": "Acharya Dronavarma",
+        "kind": "named",
+        "source": "story/sources/cast.md §10",
+        "sourceTitle": "Acharya Dronavarma (Academy Head)",
+        "speaker": {
+          "labels_te": [
+            "ద్రోణవర్మ"
+          ],
+          "dialogueLines": 13,
+          "firstLine": "E037_S2_B2_D1",
+          "lastLine": "E056_S2_B3_D1"
+        },
+        "storyProfile": {
+          "Role": "Gatekeeper of the Academy",
+          "Personality": "Strict, fair, bound by the rules. Rejects Krishna at first, and later bends the rules for him."
+        },
+        "startingRealm": "Ājñā 4",
+        "voice": {
+          "id": "te.dronavarma",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §10"
+          ],
+          "look": "Silver hair, a stiff grey robe, a staff of black teak.",
+          "palette": null
+        }
+      },
+      {
+        "id": "chinni",
+        "name": "Chinni",
+        "kind": "named",
+        "source": "story/sources/cast.md §11",
+        "sourceTitle": "Chinni (spirit companion)",
+        "speaker": {
+          "labels_te": [
+            "చిన్ని"
+          ],
+          "dialogueLines": 3,
+          "firstLine": "E003_S2_B2_D3",
+          "lastLine": "E049_S2_B2_D2"
+        },
+        "storyProfile": {
+          "Role": "Comic relief, emotional spark",
+          "Motif": "steals peanuts from Shiva.",
+          "Function": "Can sense Krishna's hidden power, and is the first to react to it."
+        },
+        "startingRealm": null,
+        "voice": {
+          "id": "te.chinni",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "design": {
+          "sources": [
+            "story/sources/cast.md §11"
+          ],
+          "look": "A tiny spirit-monkey cub with ember-orange fur and a curled tail.",
+          "palette": null
+        }
+      },
+      {
+        "id": "narrator",
+        "name": "Narrator",
+        "kind": "audio",
+        "source": "E001_S3_B2_D3",
+        "speaker": {
+          "labels_te": [
+            "కథకుడు"
+          ],
+          "dialogueLines": 103,
+          "firstLine": "E001_S3_B2_D3",
+          "lastLine": "E108_S3_B3_D2"
+        },
+        "voice": {
+          "id": "te.narrator",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "E001": {
+          "sources": [
+            "story/sources/Nirbala_Gemini_Repair.txt §4",
+            "story/original/episode_001.json"
+          ],
+          "direction": "E001 voice only. No performer responds to the narrator with a speaking mouth.",
+          "appearance": "Further design choices remain proposals."
+        }
+      },
+      {
+        "id": "guru",
+        "name": "Guru",
+        "kind": "role",
+        "source": "E001_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "గురువు"
+          ],
+          "dialogueLines": 19,
+          "firstLine": "E001_S1_B2_D1",
+          "lastLine": "E079_S3_B2_D2"
+        },
+        "voice": {
+          "id": "te.guru",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "E001": {
+          "sources": [
+            "story/sources/Nirbala_Gemini_Repair.txt §4",
+            "story/original/episode_001.json"
+          ],
+          "direction": "E001 village teacher. Calls the students individually, records Shiva’s success and draws a dash for Krishna. No identification with Dronavarma.",
+          "appearance": "Further design choices remain proposals."
+        }
+      },
+      {
+        "id": "boy",
+        "name": "Boy",
+        "kind": "role",
+        "source": "E001_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "బాలుడు"
+          ],
+          "dialogueLines": 6,
+          "firstLine": "E001_S2_B1_D1",
+          "lastLine": "E025_S2_B3_D1"
+        },
+        "voice": {
+          "id": "te.boy",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "E001": {
+          "sources": [
+            "story/sources/Nirbala_Gemini_Repair.txt §4",
+            "story/original/episode_001.json"
+          ],
+          "direction": "E001 teasing schoolboys. Vary the imitation, laughter and blocking of the exit among distinct boys in plain local clothes. No crowns, beards or hero copies.",
+          "appearance": "Further design choices remain proposals."
+        }
+      },
+      {
+        "id": "villager",
+        "name": "Villager",
+        "kind": "role",
+        "source": "E004_S2_B2_D3",
+        "speaker": {
+          "labels_te": [
+            "గ్రామస్థుడు"
+          ],
+          "dialogueLines": 9,
+          "firstLine": "E004_S2_B2_D3",
+          "lastLine": "E063_S2_B2_D1"
+        },
+        "voice": {
+          "id": "te.villager",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "messenger",
+        "name": "Messenger",
+        "kind": "role",
+        "source": "E032_S3_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "దూత"
+          ],
+          "dialogueLines": 8,
+          "firstLine": "E032_S3_B2_D2",
+          "lastLine": "E097_S3_B2_D3"
+        },
+        "voice": {
+          "id": "te.messenger",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "child",
+        "name": "Child",
+        "kind": "role",
+        "source": "E030_S1_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "చిన్నారి"
+          ],
+          "dialogueLines": 7,
+          "firstLine": "E030_S1_B2_D2",
+          "lastLine": "E108_S1_B3_D1"
+        },
+        "voice": {
+          "id": "te.child",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "kind": "role",
+        "source": "E072_S3_B3_D1",
+        "speaker": {
+          "labels_te": [
+            "ప్రతిధ్వని"
+          ],
+          "dialogueLines": 7,
+          "firstLine": "E072_S3_B3_D1",
+          "lastLine": "E090_S2_B2_D1"
+        },
+        "voice": {
+          "id": "te.echo",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "guard",
+        "name": "Guard",
+        "kind": "role",
+        "source": "E075_S2_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "కాపలాదారుడు"
+          ],
+          "dialogueLines": 7,
+          "firstLine": "E075_S2_B2_D2",
+          "lastLine": "E104_S2_B2_D1"
+        },
+        "voice": {
+          "id": "te.guard",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "delegate",
+        "name": "Delegate",
+        "kind": "role",
+        "source": "E077_S1_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "ప్రతినిధి"
+          ],
+          "dialogueLines": 5,
+          "firstLine": "E077_S1_B2_D2",
+          "lastLine": "E082_S3_B2_D1"
+        },
+        "voice": {
+          "id": "te.delegate",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "announcer",
+        "name": "Announcer",
+        "kind": "role",
+        "source": "E023_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "ప్రకటకుడు"
+          ],
+          "dialogueLines": 4,
+          "firstLine": "E023_S1_B2_D1",
+          "lastLine": "E039_S1_B2_D1"
+        },
+        "voice": {
+          "id": "te.announcer",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "scribe",
+        "name": "Scribe",
+        "kind": "role",
+        "source": "E024_S1_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "లేఖకుడు"
+          ],
+          "dialogueLines": 4,
+          "firstLine": "E024_S1_B1_D1",
+          "lastLine": "E039_S1_B2_D3"
+        },
+        "voice": {
+          "id": "te.scribe",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "sister",
+        "name": "Sister",
+        "kind": "role",
+        "source": "E075_S2_B3_D1",
+        "speaker": {
+          "labels_te": [
+            "చెల్లి"
+          ],
+          "dialogueLines": 4,
+          "firstLine": "E075_S2_B3_D1",
+          "lastLine": "E086_S2_B3_D1"
+        },
+        "voice": {
+          "id": "te.sister",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "king",
+        "name": "King",
+        "kind": "role",
+        "source": "E078_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "రాజు"
+          ],
+          "dialogueLines": 4,
+          "firstLine": "E078_S1_B2_D1",
+          "lastLine": "E078_S3_B2_D1"
+        },
+        "voice": {
+          "id": "te.king",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "wind_master",
+        "name": "Wind Master",
+        "kind": "role",
+        "source": "E080_S1_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "వాయు గురువు"
+          ],
+          "dialogueLines": 4,
+          "firstLine": "E080_S1_B1_D1",
+          "lastLine": "E080_S3_B3_D1"
+        },
+        "voice": {
+          "id": "te.wind_master",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "attendant",
+        "name": "Attendant",
+        "kind": "role",
+        "source": "E005_S1_B3_D1",
+        "speaker": {
+          "labels_te": [
+            "సేవకుడు"
+          ],
+          "dialogueLines": 3,
+          "firstLine": "E005_S1_B3_D1",
+          "lastLine": "E026_S2_B1_D1"
+        },
+        "voice": {
+          "id": "te.attendant",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "healer",
+        "name": "Healer",
+        "kind": "role",
+        "source": "E047_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "వైద్యుడు"
+          ],
+          "dialogueLines": 3,
+          "firstLine": "E047_S2_B1_D1",
+          "lastLine": "E048_S3_B1_D1"
+        },
+        "voice": {
+          "id": "te.healer",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "elder",
+        "name": "Elder",
+        "kind": "role",
+        "source": "E081_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "వృద్ధుడు"
+          ],
+          "dialogueLines": 3,
+          "firstLine": "E081_S1_B2_D1",
+          "lastLine": "E081_S2_B3_D1"
+        },
+        "voice": {
+          "id": "te.elder",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "competitor",
+        "name": "Competitor",
+        "kind": "role",
+        "source": "E024_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "పోటీదారుడు"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E024_S2_B1_D1",
+          "lastLine": "E028_S1_B3_D1"
+        },
+        "voice": {
+          "id": "te.competitor",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "student",
+        "name": "Student",
+        "kind": "role",
+        "source": "E037_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "విద్యార్థి"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E037_S2_B1_D1",
+          "lastLine": "E038_S1_B1_D1"
+        },
+        "voice": {
+          "id": "te.student",
+          "language": "te",
+          "direction": null,
+          "source": null
+        },
+        "E001": {
+          "sources": [
+            "story/sources/Nirbala_Gemini_Repair.txt §4",
+            "story/original/episode_001.json"
+          ],
+          "direction": "E001 testing students. Ordinary village boys in plain local clothes, with varied faces and silhouettes. No crowns, beards, guards or hero copies.",
+          "appearance": "Further design choices remain proposals."
+        }
+      },
+      {
+        "id": "traveller",
+        "name": "Traveller",
+        "kind": "role",
+        "source": "E056_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "ప్రయాణికుడు"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E056_S1_B2_D1",
+          "lastLine": "E056_S1_B3_D1"
+        },
+        "voice": {
+          "id": "te.traveller",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "boatman",
+        "name": "Boatman",
+        "kind": "role",
+        "source": "E079_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "పడవవాడు"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E079_S2_B1_D1",
+          "lastLine": "E079_S2_B2_D1"
+        },
+        "voice": {
+          "id": "te.boatman",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "secret_voice",
+        "name": "Secret Voice",
+        "kind": "role",
+        "source": "E089_S1_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "రహస్య స్వరం"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E089_S1_B1_D1",
+          "lastLine": "E089_S1_B2_D1"
+        },
+        "voice": {
+          "id": "te.secret_voice",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "voice",
+        "name": "Voice",
+        "kind": "role",
+        "source": "E090_S3_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "స్వరం"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E090_S3_B2_D2",
+          "lastLine": "E090_S3_B3_D1"
+        },
+        "voice": {
+          "id": "te.voice",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "illusion_voice",
+        "name": "Illusion Voice",
+        "kind": "role",
+        "source": "E095_S2_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "మాయా స్వరం"
+          ],
+          "dialogueLines": 2,
+          "firstLine": "E095_S2_B1_D1",
+          "lastLine": "E095_S2_B2_D1"
+        },
+        "voice": {
+          "id": "te.illusion_voice",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "karthik_follower",
+        "name": "Karthik Follower",
+        "kind": "role",
+        "source": "E004_S1_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "కార్తీక్ అనుచరుడు"
+          ],
+          "dialogueLines": 1,
+          "firstLine": "E004_S1_B2_D2",
+          "lastLine": "E004_S1_B2_D2"
+        },
+        "voice": {
+          "id": "te.karthik_follower",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "mother",
+        "name": "Mother",
+        "kind": "role",
+        "source": "E030_S3_B1_D1",
+        "speaker": {
+          "labels_te": [
+            "తల్లి"
+          ],
+          "dialogueLines": 1,
+          "firstLine": "E030_S3_B1_D1",
+          "lastLine": "E030_S3_B1_D1"
+        },
+        "voice": {
+          "id": "te.mother",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "gatekeeper",
+        "name": "Gatekeeper",
+        "kind": "role",
+        "source": "E037_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "ద్వారపాలకుడు"
+          ],
+          "dialogueLines": 1,
+          "firstLine": "E037_S1_B2_D1",
+          "lastLine": "E037_S1_B2_D1"
+        },
+        "voice": {
+          "id": "te.gatekeeper",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "spy",
+        "name": "Spy",
+        "kind": "role",
+        "source": "E046_S2_B2_D2",
+        "speaker": {
+          "labels_te": [
+            "గూఢచారి"
+          ],
+          "dialogueLines": 1,
+          "firstLine": "E046_S2_B2_D2",
+          "lastLine": "E046_S2_B2_D2"
+        },
+        "voice": {
+          "id": "te.spy",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "guard_voice",
+        "name": "Guard Voice",
+        "kind": "role",
+        "source": "E100_S1_B2_D1",
+        "speaker": {
+          "labels_te": [
+            "కాపలా స్వరం"
+          ],
+          "dialogueLines": 1,
+          "firstLine": "E100_S1_B2_D1",
+          "lastLine": "E100_S1_B2_D1"
+        },
+        "voice": {
+          "id": "te.guard_voice",
+          "language": "te",
+          "direction": null,
+          "source": null
+        }
+      },
+      {
+        "id": "families",
+        "name": "Families",
+        "kind": "role",
+        "source": "E001_S1_B1.action",
+        "speaker": {
+          "labels_te": [],
+          "dialogueLines": 0,
+          "firstLine": null,
+          "lastLine": null
+        },
+        "voice": null,
+        "E001": {
+          "sources": [
+            "story/sources/Nirbala_Gemini_Repair.txt §4",
+            "story/original/episode_001.json"
+          ],
+          "direction": "E001 waiting families form a background group around the courtyard, leaving the two friends and test visible.",
+          "appearance": "Further design choices remain proposals."
+        }
+      }
+    ],
+    "speakerMap": {
+      "కృష్ణ": "krishna",
+      "శివ": "shiva",
+      "తాత": "tata",
+      "తాత రుద్రయ్య": "tata",
+      "ఇల": "ila",
+      "కార్తీక్": "karthik",
+      "కాలనేమి": "kalanemi",
+      "విశాఖ": "vishakha",
+      "అమ్మమ్మ": "lakshmi",
+      "దేవదత్త": "devadatta",
+      "ద్రోణవర్మ": "dronavarma",
+      "చిన్ని": "chinni",
+      "కృష్ణ దూర స్వరం": "krishna",
+      "అమ్మమ్మ జ్ఞాపకం": "lakshmi",
+      "కథకుడు": "narrator",
+      "గురువు": "guru",
+      "బాలుడు": "boy",
+      "గ్రామస్థుడు": "villager",
+      "దూత": "messenger",
+      "చిన్నారి": "child",
+      "ప్రతిధ్వని": "echo",
+      "కాపలాదారుడు": "guard",
+      "ప్రతినిధి": "delegate",
+      "ప్రకటకుడు": "announcer",
+      "లేఖకుడు": "scribe",
+      "చెల్లి": "sister",
+      "రాజు": "king",
+      "వాయు గురువు": "wind_master",
+      "సేవకుడు": "attendant",
+      "వైద్యుడు": "healer",
+      "వృద్ధుడు": "elder",
+      "పోటీదారుడు": "competitor",
+      "విద్యార్థి": "student",
+      "ప్రయాణికుడు": "traveller",
+      "పడవవాడు": "boatman",
+      "రహస్య స్వరం": "secret_voice",
+      "స్వరం": "voice",
+      "మాయా స్వరం": "illusion_voice",
+      "కార్తీక్ అనుచరుడు": "karthik_follower",
+      "తల్లి": "mother",
+      "ద్వారపాలకుడు": "gatekeeper",
+      "గూఢచారి": "spy",
+      "కాపలా స్వరం": "guard_voice"
+    },
+    "relationships": [
+      "Krishna and Shiva: brothers by choice. Shiva protects, Krishna hides.",
+      "Krishna and Ila: mutual mystery. She cannot read his future.",
+      "Krishna and Karthik: rival, then respect.",
+      "Krishna and Kalanemi: hunter and hunted, and a mirror of what Krishna could become.",
+      "Shiva and Karthik: class tension, then shared battlefield respect.",
+      "Ila and Vishakha: two women who tried to control fate in opposite ways."
+    ],
+    "startingRealms": {
+      "Krishna": "Sealed (no realm), secretly training",
+      "Shiva": "Mūla 6",
+      "Ila": "Svādhi 3",
+      "Karthik": "Maṇi 2",
+      "Vishakha": "Viśuddha 5",
+      "Acharya Dronavarma": "Ājñā 4",
+      "Tata Rudrayya": "Mokṣa-Dvāra (hidden)",
+      "Kalanemi": "Brahmā (hollow)"
+    },
+    "castingRules": [
+      "Every character has one **element**, one **motif object**, one **colour signature**, and one **voice habit**, so they are recognisable in 2 seconds of a short video.",
+      "Power grows with *character*: Krishna by patience, Shiva by loyalty, Karthik by humility, Kalanemi by hunger.",
+      "Silhouette test: each character must be identifiable as a black shape."
+    ],
+    "renderableModels": {
+      "krishna": {
+        "id": "krishna",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/krishna.jpg",
+        "status": "Approved base, optional thread",
+        "sheetExport": "Models → Render sheet"
+      },
+      "shiva": {
+        "id": "shiva",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/shiva.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      },
+      "guru": {
+        "id": "guru",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/guru.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      },
+      "boy": {
+        "id": "boy",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/boy.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      },
+      "student": {
+        "id": "student",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/student.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      },
+      "ila": {
+        "id": "ila",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/ila.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      },
+      "tata": {
+        "id": "tata",
+        "rig": "Sunforge 47",
+        "turnaround": "qa/cast/tata.jpg",
+        "status": "Proposed",
+        "sheetExport": "Models → Render sheet"
+      }
+    }
+  },
+  "scriptContext": {
+    "krishna": {
+      "episode": 1,
+      "scene": "E001_S1_B1",
+      "action": "WS crane over waiting families; boys form a semicircle around the large stone. Krishna rehearses a palm movement off to the side; Shiva beckons him forward.",
+      "dialogue": [
+        {
+          "speaker_te": "కృష్ణ",
+          "text_te": "అందరి ముందు ఇంకోసారి ప్రయత్నిస్తా.",
+          "start_frame": 243,
+          "end_frame": 339,
+          "start_timecode": "00:08.100",
+          "end_timecode": "00:11.300",
+          "estimated_seconds": 3.2
+        }
+      ]
+    },
+    "shiva": {
+      "episode": 1,
+      "scene": "E001_S1_B1",
+      "action": "WS crane over waiting families; boys form a semicircle around the large stone. Krishna rehearses a palm movement off to the side; Shiva beckons him forward.",
+      "dialogue": [
+        {
+          "speaker_te": "శివ",
+          "text_te": "నీ వంతు వచ్చాక భయపడకు మామా. నేను ఇక్కడే ఉంటా.",
+          "start_frame": 59,
+          "end_frame": 229,
+          "start_timecode": "00:01.967",
+          "end_timecode": "00:07.633",
+          "estimated_seconds": 5.67
+        }
+      ]
+    },
+    "ila": {
+      "episode": 32,
+      "scene": "E032_S3_B3",
+      "action": "Envoy notices Krishna's sling and asks for Shiva's full name. Ila's mirror reflects him from behind.",
+      "dialogue": [
+        {
+          "speaker_te": "ఇల",
+          "text_te": "నీ పక్కనున్న ఆ బాలుడు ఎవరు?",
+          "start_frame": 4193,
+          "end_frame": 4300,
+          "start_timecode": "02:19.767",
+          "end_timecode": "02:23.333",
+          "estimated_seconds": 3.57
+        }
+      ]
+    },
+    "karthik": {
+      "episode": 5,
+      "scene": "E005_S1_B1",
+      "action": "WS golden caravan enters the village, people move aside; a wheel hits a stone and Karthik's signet falls.",
+      "dialogue": [
+        {
+          "speaker_te": "కార్తీక్",
+          "text_te": "ఆగండి. నా ఉంగరం!",
+          "start_frame": 209,
+          "end_frame": 282,
+          "start_timecode": "00:06.967",
+          "end_timecode": "00:09.400",
+          "estimated_seconds": 2.43
+        }
+      ]
+    },
+    "vishakha": {
+      "episode": 46,
+      "scene": "E046_S2_B1",
+      "action": "Fantasy shadow liaison at service arch, messenger signals meeting with Vishakha; Krishna and Ila observe through pillars, no attack details.",
+      "dialogue": [
+        {
+          "speaker_te": "విశాఖ",
+          "text_te": "నేను కోరిన బాలుడి గుర్తు లేకపోతే సమాచారం పూర్తి కాదు.",
+          "start_frame": 1581,
+          "end_frame": 1747,
+          "start_timecode": "00:52.700",
+          "end_timecode": "00:58.233",
+          "estimated_seconds": 5.53
+        }
+      ]
+    },
+    "dronavarma": {
+      "episode": 37,
+      "scene": "E037_S2_B2",
+      "action": "Krishna balances two full earthen pots as he climbs, avoiding collisions with arriving students. Acharya Dronavarma silently counts the steps.",
+      "dialogue": [
+        {
+          "speaker_te": "ద్రోణవర్మ",
+          "text_te": "ఇన్ని మెట్లు ఎక్కినా నీరు ఒక్క చుక్క ఒలకలేదు.",
+          "start_frame": 2046,
+          "end_frame": 2192,
+          "start_timecode": "01:08.200",
+          "end_timecode": "01:13.067",
+          "estimated_seconds": 4.87
+        }
+      ]
+    },
+    "narrator": {
+      "episode": 1,
+      "scene": "E001_S3_B2",
+      "action": "Shiva wipes the stone's dusty surface, revealing five prints with a strangely clear center. Krishna looks back before they leave.",
+      "dialogue": [
+        {
+          "speaker_te": "కథకుడు",
+          "text_te": "ఆ రోజు రాయి వెలగలేదు. కానీ దాని నిశ్శబ్దమే ఒక రహస్యానికి మొదలైంది.",
+          "start_frame": 3731,
+          "end_frame": 3939,
+          "start_timecode": "02:04.367",
+          "end_timecode": "02:11.300",
+          "estimated_seconds": 6.93
+        }
+      ]
+    },
+    "guru": {
+      "episode": 1,
+      "scene": "E001_S1_B2",
+      "action": "The teacher calls the children one by one. Shiva's hand makes the testing stone glow; the teacher records his result. Krishna steps forward, presses both palms against the cold stone and waits.",
+      "dialogue": [
+        {
+          "speaker_te": "గురువు",
+          "text_te": "తర్వాత కృష్ణ. నీ శక్తిని రాయిలోకి పంపించు.",
+          "start_frame": 565,
+          "end_frame": 696,
+          "start_timecode": "00:18.833",
+          "end_timecode": "00:23.200",
+          "estimated_seconds": 4.37
+        },
+        {
+          "speaker_te": "గురువు",
+          "text_te": "ఏ స్పందనా లేదు.",
+          "start_frame": 831,
+          "end_frame": 900,
+          "start_timecode": "00:27.700",
+          "end_timecode": "00:30.000",
+          "estimated_seconds": 2.3
+        }
+      ]
+    },
+    "boy": {
+      "episode": 1,
+      "scene": "E001_S2_B1",
+      "action": "Low tracking shot from Krishna's feet through the circle of jeering boys. One imitates the teacher, making his friends laugh; a boy blocks the exit.",
+      "dialogue": [
+        {
+          "speaker_te": "బాలుడు",
+          "text_te": "రాయి కూడా వీడిని గుర్తుపట్టలేదు!",
+          "start_frame": 1552,
+          "end_frame": 1643,
+          "start_timecode": "00:51.733",
+          "end_timecode": "00:54.767",
+          "estimated_seconds": 3.03
+        }
+      ]
+    },
+    "villager": {
+      "episode": 4,
+      "scene": "E004_S2_B2",
+      "action": "Krishna approaches the larger stone. He feels a faint heat behind his sternum but nothing reaches the surface. He begs for another breath.",
+      "dialogue": [
+        {
+          "speaker_te": "గ్రామస్థుడు",
+          "text_te": "ఏళ్లుగా ఇదే కథ!",
+          "start_frame": 2245,
+          "end_frame": 2314,
+          "start_timecode": "01:14.833",
+          "end_timecode": "01:17.133",
+          "estimated_seconds": 2.3
+        }
+      ]
+    },
+    "messenger": {
+      "episode": 32,
+      "scene": "E032_S3_B2",
+      "action": "Both knees touch the ground. The judges halt the match and recognize Shiva's skill; Karthik offers a stiff nod. An academy envoy opens a scroll.",
+      "dialogue": [
+        {
+          "speaker_te": "దూత",
+          "text_te": "శివా, తేజస్వి పీఠం నీతో మాట్లాడాలనుకుంటోంది.",
+          "start_frame": 3618,
+          "end_frame": 3735,
+          "start_timecode": "02:00.600",
+          "end_timecode": "02:04.500",
+          "estimated_seconds": 3.9
+        }
+      ]
+    },
+    "child": {
+      "episode": 30,
+      "scene": "E030_S1_B2",
+      "action": "A startled ox bolts down a crowded lane. A small child stands frozen near the cart's path. Krishna still wears the right-arm sling.",
+      "dialogue": [
+        {
+          "speaker_te": "చిన్నారి",
+          "text_te": "అమ్మా!",
+          "start_frame": 760,
+          "end_frame": 808,
+          "start_timecode": "00:25.333",
+          "end_timecode": "00:26.933",
+          "estimated_seconds": 1.6
+        }
+      ]
+    },
+    "echo": {
+      "episode": 72,
+      "scene": "E072_S3_B3",
+      "action": "He stands halfway when voice repeats; Shiva reaches his wrist to ground him. Fade on unseen dune.",
+      "dialogue": [
+        {
+          "speaker_te": "ప్రతిధ్వని",
+          "text_te": "కృష్ణా... బిడ్డా, తిన్నావా?",
+          "start_frame": 4127,
+          "end_frame": 4213,
+          "start_timecode": "02:17.567",
+          "end_timecode": "02:20.433",
+          "estimated_seconds": 2.87
+        }
+      ]
+    },
+    "guard": {
+      "episode": 75,
+      "scene": "E075_S2_B2",
+      "action": "Vishakha asks to see her sister. A guard blocks her view; she hears only a weak cough through the wall.",
+      "dialogue": [
+        {
+          "speaker_te": "కాపలాదారుడు",
+          "text_te": "ఆజ్ఞ పూర్తి చేసిన తర్వాతే తలుపు తెరుస్తాం.",
+          "start_frame": 2140,
+          "end_frame": 2267,
+          "start_timecode": "01:11.333",
+          "end_timecode": "01:15.567",
+          "estimated_seconds": 4.23
+        }
+      ]
+    },
+    "delegate": {
+      "episode": 77,
+      "scene": "E077_S1_B2",
+      "action": "Five kingdom delegates occupy ornate seats. Ila and Karthik present the Shunya mark and a damaged conch fragment recovered on the road.",
+      "dialogue": [
+        {
+          "speaker_te": "ప్రతినిధి",
+          "text_te": "ఒక చిన్న ఊరి కథతో ఐదు రాజ్యాల్ని యుద్ధంలోకి దింపలేం.",
+          "start_frame": 681,
+          "end_frame": 847,
+          "start_timecode": "00:22.700",
+          "end_timecode": "00:28.233",
+          "estimated_seconds": 5.53
+        }
+      ]
+    },
+    "announcer": {
+      "episode": 23,
+      "scene": "E023_S1_B2",
+      "action": "Red and saffron banners sway above stalls. The village festival announcer explains the races, archery and sparring competitions.",
+      "dialogue": [
+        {
+          "speaker_te": "ప్రకటకుడు",
+          "text_te": "అగ్ని ఉత్సవానికి స్వాగతం! విజేతలకు తేజస్వి పీఠం అవకాశాలు లభిస్తాయి.",
+          "start_frame": 595,
+          "end_frame": 792,
+          "start_timecode": "00:19.833",
+          "end_timecode": "00:26.400",
+          "estimated_seconds": 6.57
+        }
+      ]
+    },
+    "scribe": {
+      "episode": 24,
+      "scene": "E024_S1_B1",
+      "action": "WS sign-up tent; line moves forward and an official calls Shiva. Krishna watches a child fill the form, his own page still blank.",
+      "dialogue": [
+        {
+          "speaker_te": "లేఖకుడు",
+          "text_te": "ఇద్దరి పేర్లు ఉన్నాయి. రెండో సంతకం ఎక్కడ?",
+          "start_frame": 79,
+          "end_frame": 210,
+          "start_timecode": "00:02.633",
+          "end_timecode": "00:07.000",
+          "estimated_seconds": 4.37
+        }
+      ]
+    },
+    "sister": {
+      "episode": 75,
+      "scene": "E075_S2_B3",
+      "action": "A small hand reaches for vial, guard allows minimal contact then withdraws. Vishakha promises to return.",
+      "dialogue": [
+        {
+          "speaker_te": "చెల్లి",
+          "text_te": "అక్కా నువ్వు వెళ్తున్నావా?",
+          "start_frame": 2576,
+          "end_frame": 2651,
+          "start_timecode": "01:25.867",
+          "end_timecode": "01:28.367",
+          "estimated_seconds": 2.5
+        }
+      ]
+    },
+    "king": {
+      "episode": 78,
+      "scene": "E078_S1_B2",
+      "action": "Karthik confronts his father, the king, before a hall of courtiers. The king calls him home and dismisses Krishna as a servant.",
+      "dialogue": [
+        {
+          "speaker_te": "రాజు",
+          "text_te": "యువరాజా, ఈ బాలుడి కోసం రాజ్య బాధ్యత మర్చిపోతున్నావు.",
+          "start_frame": 512,
+          "end_frame": 662,
+          "start_timecode": "00:17.067",
+          "end_timecode": "00:22.067",
+          "estimated_seconds": 5
+        }
+      ]
+    },
+    "wind_master": {
+      "episode": 80,
+      "scene": "E080_S1_B1",
+      "action": "Vayudurga archery terrace over cliffs; wind archers demonstrate arrows drifting. Shiva watches flags instead of rushing to shoot.",
+      "dialogue": [
+        {
+          "speaker_te": "వాయు గురువు",
+          "text_te": "గాలిని ఎదుర్కొనే బాణం వదలగలవా శివా?",
+          "start_frame": 90,
+          "end_frame": 197,
+          "start_timecode": "00:03.000",
+          "end_timecode": "00:06.567",
+          "estimated_seconds": 3.57
+        }
+      ]
+    },
+    "attendant": {
+      "episode": 5,
+      "scene": "E005_S1_B3",
+      "action": "Krishna dusts the ring on his cloth, holds it out with open palm. Karthik delays taking it as his attendant whispers.",
+      "dialogue": [
+        {
+          "speaker_te": "సేవకుడు",
+          "text_te": "పరీక్షలో ఓడిపోయిన బాలుడే ఇతను యువరాజా.",
+          "start_frame": 1060,
+          "end_frame": 1178,
+          "start_timecode": "00:35.333",
+          "end_timecode": "00:39.267",
+          "estimated_seconds": 3.93
+        }
+      ]
+    },
+    "healer": {
+      "episode": 47,
+      "scene": "E047_S2_B1",
+      "action": "WS healer and Acharya arrive; students supported to benches. Shiva fetches blankets and assists safely.",
+      "dialogue": [
+        {
+          "speaker_te": "వైద్యుడు",
+          "text_te": "అందరినీ సురక్షితంగా ఇక్కడికి తీసుకురండి. ఎవరి నాడి స్పందన తగ్గిందో చూస్తాను.",
+          "start_frame": 1574,
+          "end_frame": 1787,
+          "start_timecode": "00:52.467",
+          "end_timecode": "00:59.567",
+          "estimated_seconds": 7.1
+        }
+      ]
+    },
+    "elder": {
+      "episode": 81,
+      "scene": "E081_S1_B2",
+      "action": "Shiva is asked to lift an ancestral boulder. He notices a living root trapped under one side and stops his attempt.",
+      "dialogue": [
+        {
+          "speaker_te": "వృద్ధుడు",
+          "text_te": "పర్వత వంశానికి చెందినవాడివైతే ఈ రాయి లేపు.",
+          "start_frame": 535,
+          "end_frame": 662,
+          "start_timecode": "00:17.833",
+          "end_timecode": "00:22.067",
+          "estimated_seconds": 4.23
+        }
+      ]
+    },
+    "competitor": {
+      "episode": 24,
+      "scene": "E024_S2_B1",
+      "action": "MS contestant laughs and points to the failed boy; Krishna rolls up sleeves and signs without looking at him.",
+      "dialogue": [
+        {
+          "speaker_te": "పోటీదారుడు",
+          "text_te": "పేరు పెట్టావంటే గెలుస్తావా నిర్బలుడా?",
+          "start_frame": 1577,
+          "end_frame": 1679,
+          "start_timecode": "00:52.567",
+          "end_timecode": "00:55.967",
+          "estimated_seconds": 3.4
+        }
+      ]
+    },
+    "student": {
+      "episode": 37,
+      "scene": "E037_S2_B1",
+      "action": "LS water stair; Krishna fills pots evenly, times his steps between descending students. A trainee bumps near him but he steadies both.",
+      "dialogue": [
+        {
+          "speaker_te": "విద్యార్థి",
+          "text_te": "జాగ్రత్త సేవకుడా!",
+          "start_frame": 1583,
+          "end_frame": 1642,
+          "start_timecode": "00:52.767",
+          "end_timecode": "00:54.733",
+          "estimated_seconds": 1.97
+        }
+      ]
+    },
+    "traveller": {
+      "episode": 56,
+      "scene": "E056_S1_B2",
+      "action": "A frightened traveller stops his ash-covered cart at the gates. Krishna recognizes the road dust from his home.",
+      "dialogue": [
+        {
+          "speaker_te": "ప్రయాణికుడు",
+          "text_te": "పల్లవపాడు వైపు నల్ల పొగ. పక్షులూ తిరిగి రావట్లేదు!",
+          "start_frame": 555,
+          "end_frame": 705,
+          "start_timecode": "00:18.500",
+          "end_timecode": "00:23.500",
+          "estimated_seconds": 5
+        }
+      ]
+    },
+    "boatman": {
+      "episode": 79,
+      "scene": "E079_S2_B1",
+      "action": "Canal dock, boatman mends existing frayed sail with help from Ila. Krishna steadies the boat, Shiva hands cloth.",
+      "dialogue": [
+        {
+          "speaker_te": "పడవవాడు",
+          "text_te": "ఇప్పుడే చూసినందుకు ధన్యవాదాలు అమ్మా.",
+          "start_frame": 1592,
+          "end_frame": 1699,
+          "start_timecode": "00:53.067",
+          "end_timecode": "00:56.633",
+          "estimated_seconds": 3.57
+        }
+      ]
+    },
+    "secret_voice": {
+      "episode": 89,
+      "scene": "E089_S1_B1",
+      "action": "Refugee camp medical team helps Tata; Krishna sets diya near him. Flame tilts downward, Chinni scratches ground where voice called.",
+      "dialogue": [
+        {
+          "speaker_te": "రహస్య స్వరం",
+          "text_te": "కృష్ణా... నా బిడ్డా...",
+          "start_frame": 81,
+          "end_frame": 171,
+          "start_timecode": "00:02.700",
+          "end_timecode": "00:05.700",
+          "estimated_seconds": 3
+        }
+      ]
+    },
+    "voice": {
+      "episode": 90,
+      "scene": "E090_S3_B2",
+      "action": "Krishna's diya warms a carved lock. A door opens into the fictional Nine Hells. Chinni tightens the final rope knot with her teeth.",
+      "dialogue": [
+        {
+          "speaker_te": "స్వరం",
+          "text_te": "కృష్ణా... వచ్చావా బిడ్డా?",
+          "start_frame": 3698,
+          "end_frame": 3779,
+          "start_timecode": "02:03.267",
+          "end_timecode": "02:05.967",
+          "estimated_seconds": 2.7
+        }
+      ]
+    },
+    "illusion_voice": {
+      "episode": 95,
+      "scene": "E095_S2_B1",
+      "action": "Vision offers Lakshmi alive in exchange for absolute power. Krishna approaches emotional image, hears her earlier loving words.",
+      "dialogue": [
+        {
+          "speaker_te": "మాయా స్వరం",
+          "text_te": "శక్తి అంతా నువ్వు తీసుకుంటే ఆమెని తిరిగి పొందవచ్చు.",
+          "start_frame": 1573,
+          "end_frame": 1719,
+          "start_timecode": "00:52.433",
+          "end_timecode": "00:57.300",
+          "estimated_seconds": 4.87
+        }
+      ]
+    },
+    "karthik_follower": {
+      "episode": 4,
+      "scene": "E004_S1_B2",
+      "action": "A formal public trial begins. The teacher demonstrates how a glowing stone identifies a cultivator's potential. Children touch it, and families applaud.",
+      "dialogue": [
+        {
+          "speaker_te": "కార్తీక్ అనుచరుడు",
+          "text_te": "ఎవరి రంగు ఎంత ప్రకాశిస్తుందో చూద్దాం!",
+          "start_frame": 789,
+          "end_frame": 896,
+          "start_timecode": "00:26.300",
+          "end_timecode": "00:29.867",
+          "estimated_seconds": 3.57
+        }
+      ]
+    },
+    "mother": {
+      "episode": 30,
+      "scene": "E030_S3_B1",
+      "action": "Porch: child's mother rushes to hug her, asks who helped, crowd compares stories. Shiva scans road and bends to collect thread.",
+      "dialogue": [
+        {
+          "speaker_te": "తల్లి",
+          "text_te": "ఎక్కడ పడిపోయావమ్మా? ఏమీ కాలేదుగా?",
+          "start_frame": 3083,
+          "end_frame": 3189,
+          "start_timecode": "01:42.767",
+          "end_timecode": "01:46.300",
+          "estimated_seconds": 3.53
+        }
+      ]
+    },
+    "gatekeeper": {
+      "episode": 37,
+      "scene": "E037_S1_B2",
+      "action": "Krishna and Shiva reach a magnificent hill academy. Shiva shows his scroll at the main gate; monks direct Krishna toward lower service stairs.",
+      "dialogue": [
+        {
+          "speaker_te": "ద్వారపాలకుడు",
+          "text_te": "శిష్యుల దారి ఇది. నీళ్లు మోసేవాళ్ల దారి కింద ఉంది.",
+          "start_frame": 459,
+          "end_frame": 629,
+          "start_timecode": "00:15.300",
+          "end_timecode": "00:20.967",
+          "estimated_seconds": 5.67
+        }
+      ]
+    },
+    "spy": {
+      "episode": 46,
+      "scene": "E046_S2_B2",
+      "action": "The figure meets Vishakha's hidden messenger briefly, then heads toward the rows of water and milk pots. Ila watches from behind a pillar.",
+      "dialogue": [
+        {
+          "speaker_te": "గూఢచారి",
+          "text_te": "పీఠం రేపటికి బలహీనమవుతుంది.",
+          "start_frame": 2200,
+          "end_frame": 2286,
+          "start_timecode": "01:13.333",
+          "end_timecode": "01:16.200",
+          "estimated_seconds": 2.87
+        }
+      ]
+    },
+    "guard_voice": {
+      "episode": 100,
+      "scene": "E100_S1_B2",
+      "action": "A royal-emblem mechanism demands a signet. Karthik's ring is still behind at Suryavarta. He refuses to claim false privilege.",
+      "dialogue": [
+        {
+          "speaker_te": "కాపలా స్వరం",
+          "text_te": "రాజముద్ర చూపించు!",
+          "start_frame": 605,
+          "end_frame": 659,
+          "start_timecode": "00:20.167",
+          "end_timecode": "00:21.967",
+          "estimated_seconds": 1.8
+        }
+      ]
+    }
+  },
+  "source": {
+    "ref": "upgrade/cinematic-quality-v2.1",
+    "bibleBlob": "5e2f80fb62fb698fcb40acd5f19dc86ec72a0b1d",
+    "profilesBlob": "73213f7f62d5779dcd74ce0f327e5007aae1d198"
+  }
+}
