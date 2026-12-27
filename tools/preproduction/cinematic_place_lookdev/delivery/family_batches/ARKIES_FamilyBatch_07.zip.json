@@ -1,0 +1,62 @@
+{
+  "batch": 7,
+  "families": [
+    "balcony",
+    "ledger",
+    "infirmary",
+    "garden",
+    "village_hut"
+  ],
+  "file": "ARKIES_FamilyBatch_07.zip",
+  "bytes": 8883532,
+  "sha256": "024bfc3b2f601297ebdd8796a25c7ed38c8ec70a0371469d70b6d2058c5cc9ba",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_07.zip.part01",
+      "bytes": 4194304,
+      "sha256": "7840c46b268d114e4d27a48bb2230253255d4121830e7475f1224e119bd82680"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_07.zip.part02",
+      "bytes": 4194304,
+      "sha256": "896d65f308c0c964f54b73cb50619b5e573d63ac9e4477b61ee486e6499e946f"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_07.zip.part03",
+      "bytes": 494924,
+      "sha256": "bb7fead27d9a113de607c791332a891692904d3beb4b5985b96c367afd8949e0"
+    }
+  ],
+  "input_sha256": {
+    "balcony": {
+      "QA.json": "65f74bccd1789a6341dc029ed726f28f0cc2cc34c769060ce316954c654be883",
+      "Hero.png": "06c1f65b462b50641eeb69a086650710e32451c2b580e8cb39d1f29151d59ceb",
+      "Family.blend": "21a503c56518e4a99e580d6aac8351a99bfd5042799cc05e2525892990018431",
+      "ThreeMesh.json": "028fc6b08e167d815d39297550879316d5ecf044614101486130b67230ba5479"
+    },
+    "ledger": {
+      "QA.json": "559b6ec6b736baa4c593d387b998d8e186a92793bef2f6a1493ce8a0737ed549",
+      "Hero.png": "5f63fc4643b1d5b20a524c117f840c6317e4b210911f68d063054be581d05aa7",
+      "Family.blend": "9c5198183567bb8b4ba6275c0b476cb2ce07a9c81fc7b69f71fa0657c300afd5",
+      "ThreeMesh.json": "260de9116c2b3373ce56bedae1120d6dc25de9cb2ad93d5ac984370b92ca4ea5"
+    },
+    "infirmary": {
+      "QA.json": "8b17236fcff9071a09c35cada36967149df7e6ed092ba1aa6d893aa414a0e933",
+      "Hero.png": "5d4f30eaf90eadbe80495d07d93e915d5f832ab69b1bcc294df29b77568b4188",
+      "Family.blend": "3ababbd52ebbf61c8bf47b849290b542b13be042c9aa00b928dcecfe8ef9b7d6",
+      "ThreeMesh.json": "a9e49456f94046d3d80f53c23073ea99d7e8086de83ed6a927daa9fbe6f665d6"
+    },
+    "garden": {
+      "QA.json": "237295dde2439c4f032e3a3825bd9c2eda33a2bc5eb9ea02f5d558c9af5bb1a7",
+      "Hero.png": "a5b21d14f220481c10f8fac08e122f090c7970a215c2ccb03ed4830505b14895",
+      "Family.blend": "c284423831ccd54325e76e9b7dc3d70a5f442a5e5347cfbca4f9a5216e578b53",
+      "ThreeMesh.json": "bf00020200634bb49a08c903d0edbc357a855bc8bcd19679388715154738dc60"
+    },
+    "village_hut": {
+      "QA.json": "9738bf1feb73c46124dce82ecdbb6bde238fc099b3a38a8f878b20b186962c08",
+      "Hero.png": "910d77b565e84920eda034934df679bf52ea846c489a69d750c016d4e66a9903",
+      "Family.blend": "3b6ee7e6bf8827b0833d89c041fa39d6bedd9835e6b04fe4adcd92f7c93220c6",
+      "ThreeMesh.json": "7c107e717b1acb7f2e6b47a05034635e0a0ee0c2b91c5ac9091bff9d29959f2a"
+    }
+  }
+}

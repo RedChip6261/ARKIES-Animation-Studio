@@ -1,0 +1,52 @@
+{
+  "batch": 6,
+  "families": [
+    "academy_court",
+    "academy_room",
+    "gong",
+    "corridor",
+    "water_hall"
+  ],
+  "file": "ARKIES_FamilyBatch_06.zip",
+  "bytes": 3752790,
+  "sha256": "9d1456f536e4909cc08cac4b2ed858849a5c1cd5dc23cc3116138e1e5ec1f8fa",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_06.zip",
+      "bytes": 3752790,
+      "sha256": "9d1456f536e4909cc08cac4b2ed858849a5c1cd5dc23cc3116138e1e5ec1f8fa"
+    }
+  ],
+  "input_sha256": {
+    "academy_court": {
+      "QA.json": "f96fad0b454aa81a95faff1de5dc3af1eed7da26faea0956abdfa27641cbb237",
+      "Hero.png": "e05f533edf5d3528afce66327a9f432f878db620901239ad7d26825b20282a82",
+      "Family.blend": "5e195e46895e0611b1974b3d5e77611332fb3021baf411c714efdd4260d4b2a4",
+      "ThreeMesh.json": "fd8bd99987d0081cf26f2a86d469cf6030a840cf2486e1c68139106cbf37c967"
+    },
+    "academy_room": {
+      "QA.json": "add4358deed956b40449e6ffdfe362dc31d17b5460cd3dc13e6b55d2246141c4",
+      "Hero.png": "ee97c4e3d99ec47fb7e6fe4307ef0a208cfb7e3eaa346d353ed3c944d370db03",
+      "Family.blend": "e3f39666db55b6b84098c43952f4278d373ce1df6d0d495d65e37f823ada066b",
+      "ThreeMesh.json": "d6bfbbcd6938b990e0222670ede0fe56f4197a54cc04bcf47d655a162a0ff67c"
+    },
+    "gong": {
+      "QA.json": "882bb146317a9277a914b89114cdb45c1d1927f7c0fb0c55f2427a111cbc7817",
+      "Hero.png": "abb955be82e2cc87dd77990f84fcc70f65ac89b538336ce6670537c31feaac82",
+      "Family.blend": "b2817c0c483566320efd018b71f027586e86d1384ed8fe84b5b5897733ef42cc",
+      "ThreeMesh.json": "448cdbae878e7880c720e0a4edebe2eefd978f3e68266699e8af7a0564d4f26c"
+    },
+    "corridor": {
+      "QA.json": "996a34b5e1582f3a23c4a0201183f410235da37c970dadc4a07c5786d32b78a3",
+      "Hero.png": "ddae235cbd329c3d9013b86754249ca4f5552579d0a60f61ba1e5b2b4a1fb112",
+      "Family.blend": "31637934d8a91bbe9450d31c429aa5fbf653ae97d93ec46a59a1527597b21a84",
+      "ThreeMesh.json": "229bd06c7e217981e3c3aab92aa88c319854e1f6ae00af58f833d3da6051ecb7"
+    },
+    "water_hall": {
+      "QA.json": "02dba9c46a322abaef2da87a42c2f0feac6a23c11c83e605e8a049e2754a8a7a",
+      "Hero.png": "f9fc129585ba6d28dddb61ffd040dde7ad95b67da53ded3f16cf83d9bc06c30f",
+      "Family.blend": "a9b3259f5da699cf60f712131015c7734e500383cf60c4631d3373fe5cb0cba8",
+      "ThreeMesh.json": "124946032ab107547d6a06d91c5062b64b274e9a5670b643fa377c47e89c61a0"
+    }
+  }
+}

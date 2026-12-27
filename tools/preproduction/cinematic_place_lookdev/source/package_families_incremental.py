@@ -1,6 +1,6 @@
 """Create durable deterministic five-family archives as they finish, preserving exact render and blend bytes."""
 from pathlib import Path
-import hashlib,json,zipfile
+import hashlib,json,zipfile,os
 B=Path(__file__).resolve().parents[1]
 out=B/'delivery/family_batches'; out.mkdir(exist_ok=True)
 m=B.parent/'places_recovery/generated/metadata'
@@ -15,6 +15,7 @@ def add(z,p,arc):
 manifest=[]
 for i in range(0,len(keys),5):
     batch=i//5+1; ids=keys[i:i+5]; data=[]
+    if batch>int(os.environ.get("MAX_FAMILY_BATCH",14)):break
     for fam in ids:
         f=B/'families'/fam
         if not all((f/n).exists() for n in ['QA.json','Hero.png','Family.blend','ThreeMesh.json']):break

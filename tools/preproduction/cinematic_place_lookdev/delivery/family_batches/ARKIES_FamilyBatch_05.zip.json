@@ -1,0 +1,62 @@
+{
+  "batch": 5,
+  "families": [
+    "archery",
+    "ring",
+    "pavilion",
+    "mountain_road",
+    "academy_gate"
+  ],
+  "file": "ARKIES_FamilyBatch_05.zip",
+  "bytes": 11277900,
+  "sha256": "7ca6cd0daf78cbc05962ee032e22053002abf03fd21efdb0e8ff34cd989dce0b",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_05.zip.part01",
+      "bytes": 4194304,
+      "sha256": "086d1b1acbf425f03e076fefc293e9014c1341e0b7b48fd988e13abe6ac6350c"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_05.zip.part02",
+      "bytes": 4194304,
+      "sha256": "5d926812e47388b5d3d76c909dc1c26d7b70dcbf28c44ff659e22e70179b131a"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_05.zip.part03",
+      "bytes": 2889292,
+      "sha256": "a86eaf65e7e6b1cae0254805c9b47c2e43b147e4185bec7f4d5cbedf0d82e4d2"
+    }
+  ],
+  "input_sha256": {
+    "archery": {
+      "QA.json": "a069aef44fbf44c88876ecd58c182ce14f1deaa190d01946839d9f70617dc1dd",
+      "Hero.png": "852f727dff2eca5303d9be3754a539f4dd47657b2e6bc96b5feee13aa7c43fef",
+      "Family.blend": "94f290ac3015b3f2b774c12410f535f480b786961e95d15c793066410ec8f09a",
+      "ThreeMesh.json": "14aea74ebb7f68d20075da051e927ac3f5607831c7070f769a4ceeb8551623e5"
+    },
+    "ring": {
+      "QA.json": "295b7a678e91ee83b9afaba99732c4d1fca414f7adf4025bb1f4eb8621d933d1",
+      "Hero.png": "5b84f47a6a41117948c2aa6f1f150a26f053a210b64bc7cedff40be588d46ad4",
+      "Family.blend": "841597c0b1690b50a8bf8a27f0e1f7cf856eaf1d695f0e20873fdf6ce673d91a",
+      "ThreeMesh.json": "711623fce9a826ca5a1dcdba3f9f22a125b4d36061ee2b7486d519054e60cb30"
+    },
+    "pavilion": {
+      "QA.json": "1e4b802091cf6a9d24b866422283ac83960a5f36bc06596656adc1e0f406e127",
+      "Hero.png": "dc625bf72bacc61dc5125ea224a5471524414987ae8ef39ad3ec0d2785b44859",
+      "Family.blend": "15025aad93992cb83333c66ff1f8cdc613e5008d45e27300af95f9c74fe59aa6",
+      "ThreeMesh.json": "db34adb3e1e6a2f95efd5c9d3513f707feba1a87e982b7118b8a6300a13e3e51"
+    },
+    "mountain_road": {
+      "QA.json": "34fe889decf4e0788d99869af1bd2cb0c7d1426d16d889d308e58ac9beaa9734",
+      "Hero.png": "21ffad522b8f3f15c5a30f80bc542f29ff05e4b0d822b2fd00aaff0193e3a13f",
+      "Family.blend": "0364796101113e9ff6bf08e3db2fd7db653fdfdef9d69d1301ff6c99223a2ccf",
+      "ThreeMesh.json": "9b0e3852ad89f18cea383b0376684f9d0e9f08755cf417fefbc41afc0975246c"
+    },
+    "academy_gate": {
+      "QA.json": "cbadc555018ebdd8b38acb999bd0471e548e5072c1ba0f079864caacc6440c9f",
+      "Hero.png": "bd2697e1b528ca2260b6ecdbe2463e455bd995d19212ff01dcb307e3d0499d24",
+      "Family.blend": "b9a39180230637b58424b283df96567cb3ab89cb3c1c4416041d7c81623b2064",
+      "ThreeMesh.json": "0803c12ce0653e1d8ce475ee4f50cfb8f3444694c9c61a398c55679376f6f30b"
+    }
+  }
+}

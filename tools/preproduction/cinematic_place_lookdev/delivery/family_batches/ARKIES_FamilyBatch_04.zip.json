@@ -1,0 +1,62 @@
+{
+  "batch": 4,
+  "families": [
+    "test_dais",
+    "road_camp",
+    "temple_passage",
+    "well",
+    "race"
+  ],
+  "file": "ARKIES_FamilyBatch_04.zip",
+  "bytes": 11134278,
+  "sha256": "a8488b033b746375c05d2cd9330f9ed20e7eaa076539abe1f831016ed0d15ac9",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_04.zip.part01",
+      "bytes": 4194304,
+      "sha256": "3a65dff936ef02bf4c0f957f9c1d361455a585fd4c00b58b3ff34546860f5add"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_04.zip.part02",
+      "bytes": 4194304,
+      "sha256": "0ce477fd4baa71fafa566b73886b592658133b0e37b6ffb0850ac4c8cc071a22"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_04.zip.part03",
+      "bytes": 2745670,
+      "sha256": "0217d5fddff88a2b0c226427dd92289be62fd4777168d046c5f70a33ec6d95ce"
+    }
+  ],
+  "input_sha256": {
+    "test_dais": {
+      "QA.json": "c5fd459eb8a21ef475e09cbd3f46639626540e41ebf9c0525a8c4051832141b5",
+      "Hero.png": "eabdf773267d187d25644056bb9f0dc4469aa8d03a8050021432498562f21e32",
+      "Family.blend": "be1da4db4cc621d601747beb9774b23dcd1dd88a44904666875e1de4d21b4753",
+      "ThreeMesh.json": "b8b775319e6e5bab47603c75acdc743d08082de343fd72a30320f97d2b00cd5a"
+    },
+    "road_camp": {
+      "QA.json": "2e7fbf1530b8f1cbfdd898d38a9a741f22841d607f55b57761514bf3ae1e9464",
+      "Hero.png": "f004c620476583515dafd7189356fc8b9205f8c41e2d75a41d811974d4d848ae",
+      "Family.blend": "5dc82439fd84f1ff221f5c28a559a8eb067574ba1831296dbe6ce41063400afc",
+      "ThreeMesh.json": "fdf5f3161ecdc37be3818970706f73465b5e8ecdd3df3a772bef34ce709e3b2d"
+    },
+    "temple_passage": {
+      "QA.json": "8d76cb5049ed0822ff1d51e29eee373340839f632b754b4aac59d858bd2c777a",
+      "Hero.png": "f3ded626454f776a58c8f58dd08ec25c10a98db93f39bfb03bedefd100f039bb",
+      "Family.blend": "447a7c9e9fb002155752b66adb3df2e5e358faddba724681ea1f0e5d2adebf95",
+      "ThreeMesh.json": "be4c4ee1bee23585b5eaefe42ab1b3aaf2c2d16c22a6e35e9cd91fb3eb603f79"
+    },
+    "well": {
+      "QA.json": "1bca471210b55572821c93bc4f33ea1645f393c379317c708c204f03a8c40ae3",
+      "Hero.png": "ff264be8ede04ffa746b1916f4bb48a363381780d8a3b0b7874e119b824837a7",
+      "Family.blend": "7ab1aa6f9279d4fb5f67f02f7b5cbcbb00c96414f1f30036ead721f0f962d72d",
+      "ThreeMesh.json": "6b35b4403a67f02a644df0c7e831a4cc52e0d771393146f8c23479ca1eb61042"
+    },
+    "race": {
+      "QA.json": "58d878eed7682e571a35d2cab59d3564e5c3a411242c2f8f67968e60dc65d80e",
+      "Hero.png": "8ab63d5746214d9482082f5bc721bbd7b4c19d0baaf530b76649a8f9f4700e4a",
+      "Family.blend": "265cac7041d4f0c0ac24c40e2d0fadd348b59c041b2d11b3e445a069021afa64",
+      "ThreeMesh.json": "c0ba01e0fafa038f88c35725a6fbe01f631831ab9146c68a2d5075a7878352e6"
+    }
+  }
+}
