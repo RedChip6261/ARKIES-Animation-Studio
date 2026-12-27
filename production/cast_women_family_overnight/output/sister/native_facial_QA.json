@@ -1,0 +1,29 @@
+{
+  "role": "sister",
+  "base_geometry_sha": "ece12bdf24173bd173876aedc383d53f16e94059f4f3954c1dda1a3eb042cefe",
+  "rest_max_error_m": 0.0,
+  "native_shape_objects": 4,
+  "checks": {
+    "warm_smile": {
+      "max_native_delta_error_m": 1.7429422882742074e-07,
+      "actual_max_movement_m": 0.006813884247094393,
+      "changed_source_vertices": 20381
+    },
+    "concern": {
+      "max_native_delta_error_m": 1.7429422882742074e-07,
+      "actual_max_movement_m": 0.004770004190504551,
+      "changed_source_vertices": 20625
+    },
+    "quiet_resolve": {
+      "max_native_delta_error_m": 1.7429422882742074e-07,
+      "actual_max_movement_m": 0.004152683541178703,
+      "changed_source_vertices": 20004
+    },
+    "blink": {
+      "max_native_delta_error_m": 1.7429422882742074e-07,
+      "actual_max_movement_m": 0.01261092722415924,
+      "changed_source_vertices": 10466
+    }
+  },
+  "scope": "Actual shape key application verified; no dynamic or user visual approval"
+}

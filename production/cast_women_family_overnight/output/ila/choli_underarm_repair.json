@@ -1,0 +1,82 @@
+{
+  "role": "ila",
+  "initial_self_pairs": 16,
+  "final_self_pairs": 0,
+  "cross_before": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+    "Wardrobe \u2022 fitted waist edging": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+    "Ila \u2022 hip scroll case": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0
+  },
+  "cross_after": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+    "Wardrobe \u2022 fitted waist edging": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+    "Ila \u2022 hip scroll case": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0
+  },
+  "unchanged_other_vertices": 106166,
+  "maximum_change_m": 0.0016318975489967265,
+  "iterations": [
+    {
+      "iteration": 0,
+      "remaining": 10,
+      "cross": {
+        "Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+        "Wardrobe \u2022 fitted waist edging": 0,
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+        "Ila \u2022 hip scroll case": 0,
+        "Wardrobe \u2022 small fitted wrist bangles": 0
+      },
+      "max_change_m": 0.0004658127932944776,
+      "phase": 2
+    },
+    {
+      "iteration": 1,
+      "remaining": 10,
+      "cross": {
+        "Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+        "Wardrobe \u2022 fitted waist edging": 0,
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+        "Ila \u2022 hip scroll case": 0,
+        "Wardrobe \u2022 small fitted wrist bangles": 0
+      },
+      "max_change_m": 0.0008897877929427417,
+      "phase": 2
+    },
+    {
+      "iteration": 2,
+      "remaining": 6,
+      "cross": {
+        "Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+        "Wardrobe \u2022 fitted waist edging": 0,
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+        "Ila \u2022 hip scroll case": 0,
+        "Wardrobe \u2022 small fitted wrist bangles": 0
+      },
+      "max_change_m": 0.0012772090221976975,
+      "phase": 2
+    },
+    {
+      "iteration": 3,
+      "remaining": 0,
+      "cross": {
+        "Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+        "Wardrobe \u2022 fitted waist edging": 0,
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+        "Ila \u2022 hip scroll case": 0,
+        "Wardrobe \u2022 small fitted wrist bangles": 0
+      },
+      "max_change_m": 0.0016318975489967265,
+      "phase": 2
+    }
+  ],
+  "geometry_sha": "65267c0f8af1903eb9bf31b895279f0c1635955fc59bc1c5472521192a7f47f1"
+}

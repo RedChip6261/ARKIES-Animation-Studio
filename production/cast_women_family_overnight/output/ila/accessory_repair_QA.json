@@ -1,0 +1,48 @@
+{
+  "role": "ila",
+  "bangles": [
+    {
+      "side": "l",
+      "ring": 0,
+      "old_radius_m": 0.02399999778984954,
+      "measured_skin_radius_m": 0.023096430889863823,
+      "fitted_radius_m": 0.02729643088986382
+    },
+    {
+      "side": "l",
+      "ring": 1,
+      "old_radius_m": 0.024000002125337202,
+      "measured_skin_radius_m": 0.02337903529405594,
+      "fitted_radius_m": 0.027579035294055938
+    },
+    {
+      "side": "r",
+      "ring": 0,
+      "old_radius_m": 0.023999997789849535,
+      "measured_skin_radius_m": 0.02309643088986382,
+      "fitted_radius_m": 0.027296430889863818
+    },
+    {
+      "side": "r",
+      "ring": 1,
+      "old_radius_m": 0.024000002125337205,
+      "measured_skin_radius_m": 0.02337903529405594,
+      "fitted_radius_m": 0.027579035294055938
+    }
+  ],
+  "scroll_case_center_m": [
+    0.2425853943824768,
+    -0.10755945682525635,
+    0.854861855506897
+  ],
+  "scroll_case_cross_pairs": {
+    "Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+    "Wardrobe \u2022 fitted waist edging": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with woven border": 0,
+    "Wardrobe \u2022 small fitted wrist bangles": 0
+  },
+  "note": "Integrated scroll-case bands and single lathed native mesh, case chosen as nearest clear hip position; final garment attachment and dynamics remain unapproved",
+  "geometry_sha": "3a12826832f42bf2ad9023733d36f701680f430c74b35806474bb1de8e192e3c"
+}

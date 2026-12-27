@@ -1,0 +1,21 @@
+{
+  "role": "sister",
+  "initial_self_pairs": 16,
+  "final_self_pairs": 0,
+  "pallu_vs_body_before": 0,
+  "pallu_vs_body_after": 0,
+  "source_topology_unchanged": true,
+  "unchanged_body_vertices": 19818,
+  "unchanged_nonbody_vertices": 86317,
+  "maximum_change_m": 0.0011068626419621025,
+  "iterations": [
+    {
+      "iteration": 0,
+      "before": 16,
+      "after": 0,
+      "affected_vertices": 122,
+      "maximum_change_m": 0.0011068626419621025
+    }
+  ],
+  "geometry_sha": "542719839a63059e58dcbf5457dec0d00384fbdef8dcdb13677ab1889a576aca"
+}
