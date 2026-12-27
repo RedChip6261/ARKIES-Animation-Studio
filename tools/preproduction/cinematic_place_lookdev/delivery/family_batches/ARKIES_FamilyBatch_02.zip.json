@@ -1,0 +1,67 @@
+{
+  "batch": 2,
+  "families": [
+    "temple_court",
+    "tree_rest",
+    "pond_crossing",
+    "market",
+    "registration"
+  ],
+  "file": "ARKIES_FamilyBatch_02.zip",
+  "bytes": 12803981,
+  "sha256": "a3221e3580bf42f10e010b9f18a5aac2ea8918f190a49f9ed037f7b5b1e6f8c0",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_02.zip.part01",
+      "bytes": 4194304,
+      "sha256": "81e190652852b7e26234f225e1d501f3d207769d8536ede3612568212d5d7522"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_02.zip.part02",
+      "bytes": 4194304,
+      "sha256": "1eda60838753143f142e84d624b78788b407df23c53b38daba4742be1b16a509"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_02.zip.part03",
+      "bytes": 4194304,
+      "sha256": "f3944e25991b531d943ffd3f1ab0841fb4e202e81d381ce246bb7c74dc3f495c"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_02.zip.part04",
+      "bytes": 221069,
+      "sha256": "e5ae65d8b7963f92876d3f7afc28e19bf272f7cc5bf498b549ace85b65d20622"
+    }
+  ],
+  "input_sha256": {
+    "temple_court": {
+      "QA.json": "ea78ceddf64ce45cf966a6e8a4cf65d730ce670b82a8a9a152c71cf6b250da48",
+      "Hero.png": "98cc25b0d9c81947bfaf1d75d38a82b6a44efa6bb7cfb8eed8d639eb7d70bda1",
+      "Family.blend": "20b757d77b2ddbdb283a64abdf89f011567bdfdd02b6b6404f3342322fabfce5",
+      "ThreeMesh.json": "d6aef84100c900a37f3241da9bbf1695bc2d36061d71e59a9a7565639c67d7c4"
+    },
+    "tree_rest": {
+      "QA.json": "b5e298d58db24997177678cda2d71e3c262dc164c9848140cf5668d351eb1fa4",
+      "Hero.png": "9326de24dc6c7132b6512d7cf34750129bf97cee1cb3e61af0fc98e47dd1adfa",
+      "Family.blend": "34be7847ab8b518a20767c3dfc78cb0070d121e054e00087d7573883b18b0cd2",
+      "ThreeMesh.json": "d2645588ed5556755582666b4d65a955c27db46391ff280e0d8054467e01aff0"
+    },
+    "pond_crossing": {
+      "QA.json": "1a3a322319c1e60588d3814b8470157d4f0f47f5854de09867d5f87c486d8623",
+      "Hero.png": "0cc5168bf245372575ee598e43d7251af2ac6394bb965306414d076750a52020",
+      "Family.blend": "c8eaa8b33c51b82a4fc40e4f653be04a84906744547086960f487767ba99963f",
+      "ThreeMesh.json": "df680414ce6e5b9f12fc716555547664e5040716796c9073229b7cbdfd9b6d77"
+    },
+    "market": {
+      "QA.json": "ab30002e6f93be40e577b1a1933799cd759a2601633785916685dfad1ea1da54",
+      "Hero.png": "350aab4c7006b8ec4c57c1316a10f1bcd191b06f088d735756b9ead284ab65e8",
+      "Family.blend": "896aae53073035febce0b65234b21a4c1a9e1dd264eb49a2b1fb3537905b60a2",
+      "ThreeMesh.json": "7f6915f57951d5da38f97428ee16436cabf752f95e30f3a9410b8bf0037a6c72"
+    },
+    "registration": {
+      "QA.json": "42de308397a31737473198eb0e700843892cef29027665204e0fd9e65d020b93",
+      "Hero.png": "fe621765d7ef9b2021166ca427da2efcf611bcbee4d7fbc72a83739d951b5abd",
+      "Family.blend": "e2a148712c16498dff8befef8aa170db70507be3ee1daea4ac2919c397887831",
+      "ThreeMesh.json": "e323bf0bd7ab147b23d100c4bae8aa7d26867a6b203889a0c1717c959c840f48"
+    }
+  }
+}

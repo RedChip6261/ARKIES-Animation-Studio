@@ -1,0 +1,9 @@
+# Cinematic place family recovery: first 15 rendered candidates (review only)
+
+Actual Blender 4.3.2 Cycles CPU stills, 540x334, 8 samples, OpenImageDenoise. Separated from 3 exact E002 native stills. First 15 physical layout-family drafts, mapped to representative exact per-occurrence metadata within each checksummed source archive. 0 design approvals. These are not 321 unique production environment rebuilds or storyboard frames.
+
+Visual inspection detected structural home defects (step depicted as furniture instead of masonry and pasted short door); source fixed with solid exact 0.20m step and true recessed doorway. Home room and kitchen were open-stage with exposed sky; added connected ceiling, rafters, supports and functional material detail, camera/light revisions. Visual results retain slight open-front camera cutaway at the outer frame edge, deliberately not described as final. Prior candidates retained as local review evidence. E002 locked native exact geometry and props not modified.
+
+Four earlier pilot defects were addressed: hollow rings instead of filled caps, natural continuous uneven pond bank and foliage, temple roof support, connected forest clearing terrain. Family source engine and images remain stylized; general environmental fidelity, full scene continuity, integration with character rigs, per-occurrence decoration, and artist approval are still pending. No final cinematic quality claim. Actual production animation remains gated.
+
+Archive parts individually verified SHA; restore by concatenating in manifest order with prior published source/join_parts.py, then unzip. ThreeMesh JSON is Blender base geometry before modifier evaluation, for Three.js runtime review; not a final WebGL shading claim. Native .blend file retains actual Cycles materials and lighting. Original library/shot references unchanged.

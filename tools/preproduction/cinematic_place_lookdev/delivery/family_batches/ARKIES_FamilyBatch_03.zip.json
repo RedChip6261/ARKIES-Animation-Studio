@@ -1,0 +1,67 @@
+{
+  "batch": 3,
+  "families": [
+    "village_square",
+    "pond",
+    "village_lane",
+    "temple",
+    "forest"
+  ],
+  "file": "ARKIES_FamilyBatch_03.zip",
+  "bytes": 14267039,
+  "sha256": "f1e28627eb88355d68a078e0691c81bad36c88941050cd8f77fd33bd8abafe83",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_03.zip.part01",
+      "bytes": 4194304,
+      "sha256": "393ed6a4213092a401f2e6c8ae0b3ceed6ab71b315db64579c5c180e7ec61960"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_03.zip.part02",
+      "bytes": 4194304,
+      "sha256": "b66daa3a845f48023504a6a670daa35daf433a63e21bd2623ab69e012547096c"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_03.zip.part03",
+      "bytes": 4194304,
+      "sha256": "93886a3ebbbff7a7b0890c88216633cec23bd8e87305da48d6a990fc72919796"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_03.zip.part04",
+      "bytes": 1684127,
+      "sha256": "cd01551de1c1ac906d794d9b5843207b9d212fa2c9a07bb7349f76607d78f6cb"
+    }
+  ],
+  "input_sha256": {
+    "village_square": {
+      "QA.json": "3a48ec887475728a6ba9ee738183f5f612a218bbdbefe471e0f35278e25f3cdd",
+      "Hero.png": "746f06d52bc5ff86d35517c7c01918b99e6c9050b23e46d62359b1837c50979a",
+      "Family.blend": "76ef0fe2b781f513441b499b5ce78cfe53983b4fd99c7137c0f3a6542a9ef7a4",
+      "ThreeMesh.json": "5348e65f82c058b7eec87e1e1c1464f5dd5fecd4f2e2c07cdf67ac32c262e88c"
+    },
+    "pond": {
+      "QA.json": "4564055df36dbbf4ca6ade9227fea3adf777315f51fd223afccbc17b9e262c16",
+      "Hero.png": "4733efecc3cc464d762c033f4c5e03f39279a993cd0b13a5cdf45658ec7b5ab7",
+      "Family.blend": "1226ef18a31bb31170330eb84dab7ad40f44680db6d9c5b7cb3d26e150d4a020",
+      "ThreeMesh.json": "43cbb71f2e839d809e6a0fb7d78a48738a019d77d6841a69629e0e014fdc6e53"
+    },
+    "village_lane": {
+      "QA.json": "ba0ba94b48c8f4e816686186b78161809fe7beb94489b00d0548a6106ed3375c",
+      "Hero.png": "acdefbb65a18eb7905dd7dbdf4948fb613ffb33bd1ad7c3b889ca0122752db3c",
+      "Family.blend": "bdaa821c0242907ee883d5bf0de23d34d4411f5aef99a8c59daf5f1d5682a4ef",
+      "ThreeMesh.json": "bbbea22deade8f331e184b07fb2d7d3763f82eb0377530a3883616046f913552"
+    },
+    "temple": {
+      "QA.json": "46b3fc5580504787ab197b4f0eef6e46ef38bd7d572c5680730dc7d7e6b6c963",
+      "Hero.png": "db79dc5725dc54b9f660ead2163e19a825ff358d32d91c9dc0b3b9534f9a4a35",
+      "Family.blend": "144e0aa86363da67dc87e02c9251012acf0d037e19ceb3580a7164dcfce0f1b3",
+      "ThreeMesh.json": "901b7bec5a13de81db4a941d02cd14be6f430e6d48cf5e77ee453071e47db6ef"
+    },
+    "forest": {
+      "QA.json": "7c128ec95e0c8825103a310b752b6b97687ba0a83cc2fdb38a20d13e7e160ff7",
+      "Hero.png": "c670115ee2fc41d557c4040a781e35f56970d4d50b3498abfa86ea7368eab142",
+      "Family.blend": "e36bcb3aad0fb42f89d04c8bda1f739899bcc7b6e1fe3d6d47fccdf552fda464",
+      "ThreeMesh.json": "d2b4377a5ee2064b507a1deeae75e5423f25e63453245bfda35333c7663dfc9c"
+    }
+  }
+}

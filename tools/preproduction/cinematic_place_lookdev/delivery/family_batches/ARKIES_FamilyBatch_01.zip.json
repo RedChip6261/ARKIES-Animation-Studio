@@ -1,0 +1,57 @@
+{
+  "batch": 1,
+  "families": [
+    "home",
+    "kitchen",
+    "home_room",
+    "testing",
+    "temple_steps"
+  ],
+  "file": "ARKIES_FamilyBatch_01.zip",
+  "bytes": 7098354,
+  "sha256": "6feed6f066d5cd2d1abd891b5b1ef8ac8cd9e897ad8b163c1a89b2ac10779505",
+  "parts": [
+    {
+      "name": "ARKIES_FamilyBatch_01.zip.part01",
+      "bytes": 4194304,
+      "sha256": "ced9f848083e955338f60cbf0d2a00c162394c272a3296e5d33377e0412c356f"
+    },
+    {
+      "name": "ARKIES_FamilyBatch_01.zip.part02",
+      "bytes": 2904050,
+      "sha256": "ffd6c8e62a2f0ef7c43a6e1226379a891885baabb23df9ff06153f55504c6fe3"
+    }
+  ],
+  "input_sha256": {
+    "home": {
+      "QA.json": "fc1de52f89ef09cdd8bd76c9dd9d2e5b5793415446c21ff569fdd840401309e5",
+      "Hero.png": "06d20625df56141cecd42d2a9f79d73337f3266642afeca585008202eb7abc47",
+      "Family.blend": "ea4a3433b1714eba920d6166e25c26fbcf18ff3df4a25ebeb1534059ffccb991",
+      "ThreeMesh.json": "8a232cc055447674cb0bde385dd3615d39264bad8c542ef6ef7f6581b9bf2507"
+    },
+    "kitchen": {
+      "QA.json": "10bd3e201fb4bc8f1afc2edd9ddbba84eb6782e3d7d2762aed60df20cc99d246",
+      "Hero.png": "c2678eb6b64a70c39be3dd32954c702b8967ecd547bf937f5fdc8901ad78312d",
+      "Family.blend": "9492af347a108573245a4c207985c62d6fd2325f7cb3b0721c4bde6ab7445910",
+      "ThreeMesh.json": "48125c2f5c41430d4801ec5530d453595f1bfa43ab525454fb933e91a115b3a5"
+    },
+    "home_room": {
+      "QA.json": "3055bfc35983a848b6fa496840d49fa807292e09b819da51478cc09066ba7dfd",
+      "Hero.png": "a101d523aef036934abe260443e471019a29165b97124aed3b98ca3a11dde031",
+      "Family.blend": "b85d1bd168add5b9d8c8f666442e0f09eecb2f14d70bc2a4201f98819674c597",
+      "ThreeMesh.json": "760ba4abd64b138d73a59c9e15c33efbce9ac24eeb02a32245e02d03a4e4a9ea"
+    },
+    "testing": {
+      "QA.json": "33d54af6edeae5f17d2580ded4e2ae5d513b0158856aa671f5ef4e39847a005f",
+      "Hero.png": "9e461fc453ff354d02f738c5db2c2a363740e24ccc5f5544c563e1404927ba39",
+      "Family.blend": "7336b078aa066e7546bc4e00d97b05099fdc58f3e7915ea28934d0a798b533e2",
+      "ThreeMesh.json": "97a09bf445e572ddd41f1a1cb8d164b66734a651abdedc2c4130621f868c842e"
+    },
+    "temple_steps": {
+      "QA.json": "f6ce8e922e7fa000eed6fb7e57b6a81fca8a5dd89576c6ba8a2882f4d4cf9318",
+      "Hero.png": "82d1bb35ad2bd718c30d30b671fbd88b2039f6c3a95b9e3bb81f7bcd7fe8d654",
+      "Family.blend": "2b6930bdca70f332b12754955a7f5fa0a22b73e1b20c60919b0c77b651b854d1",
+      "ThreeMesh.json": "97475afa22fb0e46eca85a2f51a4fa3e35879d4a787f516cea8926e3d4fac344"
+    }
+  }
+}
