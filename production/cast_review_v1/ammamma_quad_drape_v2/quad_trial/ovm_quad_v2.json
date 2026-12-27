@@ -1,0 +1,219 @@
+{
+  "verdict": "pass",
+  "blender": "4.3.2",
+  "file": "Ammamma_Quad_Drape.blend",
+  "scene": "ARKIES • Lakshmi | Character review",
+  "view_layer": "ViewLayer",
+  "frame": 136.0,
+  "summary": {
+    "total": 2,
+    "pass": 2,
+    "fail": 0,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "031 • Pallu",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 30401,
+        "edges": 60400,
+        "faces": 30000,
+        "tri": 0,
+        "quad": 30000,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.41925001900978e-08,
+        "counts": {
+          "boundary_edges": 800
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 60000,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 30401,
+        "edges": 60400,
+        "faces": 30000,
+        "tri": 0,
+        "quad": 30000,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 9.390563636607177e-08,
+        "counts": {
+          "boundary_edges": 800
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 60000,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [],
+      "degraded_reasons": []
+    },
+    {
+      "object": "032 • Wrapped pleats",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 31500,
+        "edges": 62580,
+        "faces": 31080,
+        "tri": 0,
+        "quad": 31080,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0795573487942415e-07,
+        "counts": {
+          "boundary_edges": 840,
+          "nonconvex_or_flat_quads": 3
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            110,
+            186,
+            259,
+            335,
+            408
+          ],
+          "nonconvex_or_flat_quads": [
+            871,
+            22959,
+            22960
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 62160,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 31500,
+        "edges": 62580,
+        "faces": 31080,
+        "tri": 0,
+        "quad": 31080,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 1.0795573487942415e-07,
+        "counts": {
+          "boundary_edges": 840,
+          "nonconvex_or_flat_quads": 3
+        },
+        "sample_indices": {
+          "boundary_edges": [
+            0,
+            110,
+            186,
+            259,
+            335,
+            408
+          ],
+          "nonconvex_or_flat_quads": [
+            871,
+            22959,
+            22960
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "open": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 62160,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=3",
+        "evaluated.nonconvex_or_flat_quads=3"
+      ],
+      "degraded_reasons": []
+    }
+  ]
+}
