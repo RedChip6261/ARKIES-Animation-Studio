@@ -1,0 +1,115 @@
+{
+  "asset_scope": "Chinni V5 native editable candidate; strict quad/closed static body PASS; character art/dynamic approval pending",
+  "sources": {
+    "output/chinni/chinni_native.blend": {
+      "bytes": 1127473,
+      "sha256": "ea6861bd0579519ab075c5c5cc48ff313e82f331ca8e5508dfd1313b8d7751fb"
+    },
+    "output/chinni/chinni.glb": {
+      "bytes": 1593704,
+      "sha256": "0672657a5ca8cee352177f51e2fa8e5bf61670bf9669322d47123fe670af387b"
+    },
+    "output/chinni/four_view.jpg": {
+      "bytes": 467202,
+      "sha256": "6feb78c74896e2cfa05413334b17c3a2223d771d351b044084c72f095cad6e3e"
+    },
+    "output/chinni/face_views.jpg": {
+      "bytes": 357772,
+      "sha256": "a9476915e494037616227cfd708686a08923615fd4dc957d1042329d3ba79b4f"
+    },
+    "output/chinni/native_0.png": {
+      "bytes": 319238,
+      "sha256": "2a8bf51ccaf5b4c6717779ed3f45fa836d8223de56e593b77e6688495d321734"
+    },
+    "output/chinni/native_45.png": {
+      "bytes": 324267,
+      "sha256": "0b449f5211123f886b580addedb55e079775332b71d7df3bc70508d7e03de2d0"
+    },
+    "output/chinni/geometry.npz": {
+      "bytes": 686469,
+      "sha256": "2dbbb2e6b51c91361d5afc8beb6124c68dcdefe399b9921b94bb9d10ac07c6e2"
+    },
+    "output/chinni/native.json": {
+      "bytes": 1515430,
+      "sha256": "b654e2b53850a4201c7d20b629f8a4584408969d17dd5be3058a5b948ab25638"
+    },
+    "output/chinni/native_blender_QA.json": {
+      "bytes": 2760,
+      "sha256": "844a4a0c14d7f376bc4c62c732f0c648f9bb88299273ff6c6d603e6a50cf5c42"
+    },
+    "output/chinni/ovm_topology_V5_QA.json": {
+      "bytes": 2489,
+      "sha256": "23050dd8384d0b53761814130d05adbef506f76d026008886f7f56da3b93ea72"
+    },
+    "output/chinni/three_buffer_QA.json": {
+      "bytes": 327,
+      "sha256": "2f0a94447f987c86c51f6c8f404aa5fa5a8d1a94771ec4f76847faa7d290c543"
+    },
+    "src/chinni_native.py": {
+      "bytes": 3696,
+      "sha256": "3e8469e80c00997bd1bb8b5bad23224ffd398efc9f55fd0a1f0e13f378799557"
+    },
+    "src/repair_chinni_body.py": {
+      "bytes": 1674,
+      "sha256": "7d1c8959171f12bfe07c9650e20945bb59f2b05f9660c0fb444d60f85b7e7ea5"
+    },
+    "src/chinni_v5.py": {
+      "bytes": 7862,
+      "sha256": "b8d33e77d48bb3ece43a886d5f2875207164dffeb3b706a796d8a8bbf8dfacac"
+    },
+    "src/chinni.py": {
+      "bytes": 5583,
+      "sha256": "46295563909a319bfbc9d49920ee36ff9604b8fddc67b2e905a89567ca955d40"
+    },
+    "src/wardrobe.py": {
+      "bytes": 16518,
+      "sha256": "1741f6101394be0523053cb826d188b40cad404ba7cc1adf800c5beeda954bb9"
+    },
+    "src/organic_cast.py": {
+      "bytes": 30740,
+      "sha256": "4034becea3ef861b7973c3bc7092ade79d86d80d149269ce354bc9882ed1d757"
+    },
+    "src/form.py": {
+      "bytes": 4445,
+      "sha256": "cae97a16d18532c1b722a76c0b2a6f701f906c215c704df8714acf293e737192"
+    },
+    "src/native_rig.py": {
+      "bytes": 10699,
+      "sha256": "cdfd2d3e1ec69079421cf8d785910cf4723d86a9cd0826c56b26b9514ff6993f"
+    },
+    "src/export_glb.py": {
+      "bytes": 1922,
+      "sha256": "d70d3012ac522aef992a58a9ae9f47848f66093917a561f7413b8d843ee6797e"
+    },
+    "src/validate_three.mjs": {
+      "bytes": 1420,
+      "sha256": "0440120f0a9ed4ac879323219a08764a6b32d864af515ab2fd2f4a963c55a938"
+    },
+    "src/raster.cpp": {
+      "bytes": 7689,
+      "sha256": "4ad87778076005953bb40b1e4e395c1ad5c70cebec96e2739343ee26525e8f2c"
+    },
+    "src/designs.py": {
+      "bytes": 3447,
+      "sha256": "dd07b6131ce4941a710999e88eb5927eb0d3bd370f24cd6fda490b8c6e91ae0d"
+    },
+    "work/chinni_body_faces.json": {
+      "bytes": 234039,
+      "sha256": "8f7e3b2a22da2343e78c974eeab1c2876d40c9d77350b10e67c7ee2e3de7b21c"
+    },
+    "work/chinni_body.npz": {
+      "bytes": 100786,
+      "sha256": "1502ab77a167a0a439d72c24273600b2da1e4525e0b241991854de718e1547ac"
+    },
+    "work/chinni_body_quad_repaired.npz": {
+      "bytes": 100781,
+      "sha256": "7d722334274cc4e7052742d0aebc4b03ce73429ab7c48ba7c13ca0b63396fe8b"
+    },
+    "work/chinni_quad_repair.json": {
+      "bytes": 461,
+      "sha256": "15288562d55bb101fa7673b13eade946ba90afc0330a0680ba2dabea49c54d81"
+    }
+  },
+  "three": "Actual r180 BufferGeometry validated; headless WebGL unavailable because installed chromium binary missing",
+  "technical": "exact native C++ renders and Blender Workbench renders complete, actual rig forearm and finger deform tests measured."
+}

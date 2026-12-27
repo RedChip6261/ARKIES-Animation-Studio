@@ -1,0 +1,23 @@
+{
+  "initial": 9,
+  "final": 0,
+  "same_indices": true,
+  "unchanged_vertices": 9111,
+  "max_displacement_m": 0.0019890375609442016,
+  "iterations": [
+    {
+      "iteration": 0,
+      "before": 9,
+      "after": 2,
+      "affected_vertices": 63,
+      "max_displacement_m": 0.0012425960111096608
+    },
+    {
+      "iteration": 1,
+      "before": 2,
+      "after": 0,
+      "affected_vertices": 55,
+      "max_displacement_m": 0.0019890375609442016
+    }
+  ]
+}

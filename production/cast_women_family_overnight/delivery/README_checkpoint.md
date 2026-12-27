@@ -1,0 +1,22 @@
+# ARKIES women and family recovery — independent native candidates
+
+This is an additive work-in-progress branch; it must not replace approved Krishna/Shiva, the existing Astra Ammamma, the screenplay or published assets. Human roles are independently selected from the canonical cast records; distinct unapproved interpretation when canon does not supply age/face/clothes details. Tata's first explicit role occurrence is E009 (not E002). Chinni is a small ember-orange spirit monkey cub, not a human asset with a recolour/tail.
+
+**Verified Chinni V5**: native connected sculpt and retopology, 9,174 body cage vertices, 9,172 quads, single island, native OpenVibeModel strict-quad/strict-closed static mesh audit PASS (2 nonconvex-quad warnings). Local repair removed 9 nonadjacent intersections, 9,111/9,174 vertices unchanged, max 1.989mm shift. The full candidate includes 33,916 vertices and 32,446 quad polygons; actual C++ four camera stills and two actual Blender Workbench stills were visually reviewed. Native rig 46 bones, including 18 simian finger joints, and actual small forearm/digit deformation measured; no motion/whole skin-contact approval. Actual Three.js r180 BufferGeometry readback validated finite normals and bounds. Browser GPU screenshot not available: installed Chromium launcher points to absent binary. Do not claim a Three.js render.
+
+The twelve distinct role/variant candidate renders are not user approved. Human revisions were deliberately rejected after actual visible flaws, including hand-engulfing hips, pasted cloth, floating pallu loops, material holes and rigid head geometry. V9 classifies torso vs arm geometry to remove cloth balloon; local collision repair targets actual native overlap faces and retains best measured candidate. Sister's body/blouse/skirt/belt/pallu self contact count dropped 338→6→0 in static pallu scope. Whole body self-intersection audit identified 12 separate overlaps; correcting independently. No global acceptance claims.
+
+## Restore procedural sources
+
+- `src/wardrobe_v9.py` human body, distinct face/hair and shoulder-drape generator; `src/wardrobe_v10.py` elder-specific visual grooming variant.
+- `src/repair_drape_local.py`, `src/repair_body_contact.py`: measured BVH local geometry correction using Blender 4.3.2.
+- `src/chinni_native.py`, `src/repair_chinni_body.py`, `src/chinni_v5.py`: native simian body sculpt, explicit retopology repair, actual triangle-projected eye and scalp geometry.
+- `src/native_rig.py`: native editable weights with measured small-joint tests; no dynamic cloth or action approval.
+- `src/form.py`, `src/raster.cpp`: same generated geometry C++ camera proof, not a 2D sprite or raster enhancement.
+- `src/export_glb.py`, `src/validate_three.mjs`: exact coordinate-converted GLB and actual Three.js BufferGeometry readback.
+
+To execute from this folder create `work` and `output`. Restore `data` inputs from the provided CC0 exact source archive (license and SHA manifest) and the `work/chinni*` donor-independent sculpt cache. Build C++ library with `g++ -O3 -shared -fPIC -std=c++17 src/raster.cpp -o work/raster.so`. Python environment requires numpy/scipy/Pillow, Blender headless 4.3.2. Existing ARKIES `vendor/three.module.min.js` and `three.core.min.js` r180 plus MIT license must be copied to `work/vendor`; a `package.json` of `{"type":"module"}` is needed for the local Node validator.
+
+For a canonical human example: `python src/wardrobe_v9.py ila`, then `blender -b --factory-startup --disable-autoexec -t 1 --python-exit-code 1 --python src/repair_drape_local.py -- ila`, followed by `python src/render_packet.py ila`, `blender ... --python src/native_rig.py -- ila`, and `python src/export_glb.py ila`. Inspect actual images and reports, repeat correction only with evidence. Preserve prior outputs before modifying. For Chinni exact rebuilt candidate: `blender ... --python src/chinni_native.py`, `blender ... --python src/repair_chinni_body.py`, `python src/chinni_v5.py`, `blender ... --python src/native_rig.py -- chinni`, `python src/export_glb.py chinni`. User must approve visual and dynamic motion separately.
+
+Native and visual Chinni V5 archives (mobile-sized) are saved in the user's Library; original 2,230,114-byte native archive and 2,082,725-byte review archive include actual rig and source manifest. Never claim perfection or approval based on topology counts alone.

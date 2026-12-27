@@ -1,0 +1,105 @@
+{
+  "verdict": "pass",
+  "blender": "4.3.2",
+  "file": "chinni_native.blend",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1.0,
+  "summary": {
+    "total": 1,
+    "pass": 1,
+    "fail": 0,
+    "degraded": 0
+  },
+  "objects": [
+    {
+      "object": "Chinni • continuous organic remeshed and retopologized simian",
+      "negative_scale": false,
+      "has_flip_normals_solidify": false,
+      "cage": {
+        "vertices": 9174,
+        "edges": 18344,
+        "faces": 9172,
+        "tri": 0,
+        "quad": 9172,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.3993364273027296e-08,
+        "counts": {
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            986,
+            987
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 18344,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "viewport_modifiers": [
+        "ARMATURE"
+      ],
+      "evaluated": {
+        "vertices": 9174,
+        "edges": 18344,
+        "faces": 9172,
+        "tri": 0,
+        "quad": 9172,
+        "ngon": 0,
+        "face_islands": 1,
+        "epsilon": 5.399336341375839e-08,
+        "counts": {
+          "nonconvex_or_flat_quads": 2
+        },
+        "sample_indices": {
+          "nonconvex_or_flat_quads": [
+            986,
+            987
+          ]
+        },
+        "shell_orientation": {
+          "inverted": [],
+          "nested_cavities": [],
+          "unknown": [],
+          "summary": {
+            "outward": 1
+          }
+        },
+        "self_intersection": {
+          "status": "checked",
+          "tri_estimate": 18344,
+          "same_island": 0,
+          "cross_island": 0,
+          "cross_island_minor": 0,
+          "same_island_samples": [],
+          "cross_island_samples": []
+        },
+        "degraded_reasons": []
+      },
+      "verdict": "pass",
+      "failures": [],
+      "warnings": [
+        "cage.nonconvex_or_flat_quads=2",
+        "evaluated.nonconvex_or_flat_quads=2"
+      ],
+      "degraded_reasons": []
+    }
+  ]
+}

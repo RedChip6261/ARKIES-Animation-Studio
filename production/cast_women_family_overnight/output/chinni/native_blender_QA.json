@@ -1,0 +1,116 @@
+{
+  "role": "chinni",
+  "source_vertices": 33916,
+  "source_faces": 32446,
+  "actual_objects": 8,
+  "actual_vertices": 33916,
+  "actual_faces": 32446,
+  "actual_quads": 32446,
+  "section_report": [
+    {
+      "weight_check": {
+        "vertex_groups": 46,
+        "min_weight_sum": 0.9999999999999997,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Chinni \u2022 continuous organic remeshed and retopologized simian",
+      "verts": 9174,
+      "faces": 9172,
+      "quads": 9172
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 huge glossy eye -1",
+      "verts": 6216,
+      "faces": 5893,
+      "quads": 5893
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 huge glossy eye 1",
+      "verts": 6216,
+      "faces": 5893,
+      "quads": 5893
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 rounded macaque nose and smile",
+      "verts": 1846,
+      "faces": 1768,
+      "quads": 1768
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 sculpted rounded ear -1",
+      "verts": 2400,
+      "faces": 2316,
+      "quads": 2316
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 sculpted rounded ear 1",
+      "verts": 2400,
+      "faces": 2316,
+      "quads": 2316
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 swept ember fur tufts",
+      "verts": 3360,
+      "faces": 3042,
+      "quads": 3042
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Chinni \u2022 cheek fur tufts",
+      "verts": 2304,
+      "faces": 2046,
+      "quads": 2046
+    }
+  ],
+  "static_only": false,
+  "rigging": {
+    "rest_max_deviation_m": 3.3333022460664214e-08,
+    "bones": 46,
+    "finger_bones": 18,
+    "r-forearm": {
+      "angle_rad": 0.16,
+      "vertices_displaced_over_0.1mm": 1373,
+      "max_displacement_m": 0.020041050204932104
+    },
+    "r-finger-2-2": {
+      "angle_rad": 0.28,
+      "vertices_displaced_over_0.1mm": 85,
+      "max_displacement_m": 0.003971826140950292
+    }
+  },
+  "dynamic_acceptance": "RED; no complete motion or collision proof"
+}
