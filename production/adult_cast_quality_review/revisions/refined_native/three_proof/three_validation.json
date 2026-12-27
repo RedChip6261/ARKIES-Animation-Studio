@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 132896,
+  "triangles": 261438,
+  "mesh_sections": 95,
+  "bounds": {
+    "min": [
+      -0.35416725277900696,
+      -0.20513863861560822,
+      0
+    ],
+    "max": [
+      0.35416725277900696,
+      0.16792850196361542,
+      1.7113173007965088
+    ]
+  },
+  "source_sha256": "6c39c69da56cb4101f12bbe148def121aff743543744cea7f4a1171aadd4cb09",
+  "webgl_render_verified": false,
+  "reason": "Chromium executable missing in the current CPU environment; actual Three.js BufferGeometry/scene loaded and validated."
+}
