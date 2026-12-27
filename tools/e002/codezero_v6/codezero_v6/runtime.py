@@ -16,6 +16,9 @@ class Runtime:
  def batch(self,queries,budget=2048):
   # Shared budget across unique queries; exact results are cached locally.
   unique=list(dict.fromkeys(queries));out={};remaining=max(0,budget)
+  # Reserve JSON keys, spaces and separators before dividing the payload budget.
+  while unique and len(json.dumps(dict.fromkeys(unique,[]),ensure_ascii=False).encode())>budget:unique.pop()
+  remaining-=len(json.dumps(dict.fromkeys(unique,[]),ensure_ascii=False).encode())-2*len(unique)
   for i,q in enumerate(unique):
    allowance=remaining//(len(unique)-i)
    if allowance<2:break

@@ -1,0 +1,22 @@
+{
+  "id": "opening",
+  "source": "source/opening.blend",
+  "entry": "codezero_v6/render_native_opening_or_cup.py",
+  "seed": 0,
+  "blender": "4.3.2",
+  "size": [
+    180,
+    320
+  ],
+  "samples": 4,
+  "threads": 8,
+  "timing": "cfg/timing.json",
+  "authored_onsets": [
+    35200,
+    260800
+  ],
+  "authored_pcm": {
+    "source/E002_D01.wav": "103d3bd9f4cffece356059dcc5832b483df20887decd689acf25aae0d98c653a",
+    "source/E002_D02.wav": "79517efe0d567ecc5e9b647724710321b8343a1929a52a2dafa501e509b676d6"
+  }
+}

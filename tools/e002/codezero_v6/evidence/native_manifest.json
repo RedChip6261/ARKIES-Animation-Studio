@@ -1,0 +1,24 @@
+{
+  "scope": "V6 four excerpt review. No publication approval. New opening, liquid contact and handoff in separate files. Private project audio only. Incorrect D03 omitted.",
+  "archive_origin": "libfile_e10030fe4de081918b5d8e00bbccc23b",
+  "origin_sha256": "bd530ae1e808186558120e1fb3e21e7311bc5a136459e72a2ed808950b3268c3",
+  "base": "f5bd5c3ca34235ad05d8b761369bb6009989cf3a",
+  "branch": "astra/e002-v6-native24-review-r1",
+  "directory": "tools/e002/codezero_v6",
+  "entry": "python3 codezero_v6/stage.py /path/to/E002_V6_Native.zip",
+  "command": "python3 codezero_v6/production.py && python3 codezero_v6/arkies.py shot_spec.json --workers 1 --target encode",
+  "telugu_font_sha256": "cb3165071121b1e80c55a041d0c1f79b3bbc68e4b0eab37b0d881958dfc3ed7a",
+  "sha256": {
+    "source/opening.blend": "972dc90b7ed9bc9ddb175ddbf4bae68109561ef960a8f24ea019706fa6d59faf",
+    "source/pour_contact.blend": "cacb284bd35c121dbba1c59cb9db55d6c8281aa18e4aac60a9f3e4eb0a6d91ee",
+    "source/cup.blend": "79cff10450b46497d93ec0f9a9da1d22fac2485d55261809920c6d92d40ec139",
+    "source/E002_Pour_Liquid_Contained_Candidate.blend": "e3be3ad621c43863a637cf8e95355ebd75cec018279e7cd593dc663f159fe2db",
+    "source/E002_Thread_Prop_Continuity_Candidate.blend": "52da815cff74d75c60d9d60f92b49b058ad10894cfa4440755059ac66458643d",
+    "source/E002_D01.wav": "103d3bd9f4cffece356059dcc5832b483df20887decd689acf25aae0d98c653a",
+    "source/Conversation_D01_D02_Original_PCM.wav": "f505697cfc6afa2cd9f5c8fd004f8038391a8a409bb4881da9b3b28ec644f708",
+    "source/E002_D02.wav": "79517efe0d567ecc5e9b647724710321b8343a1929a52a2dafa501e509b676d6",
+    "registry/series.json": "aa2df100cf5ad810cb90d61dc20557f016d27b1e767af8e2151df8a3135f9e58",
+    "registry/shots.jsonl": "908561fe6a8d51b88bc127e45f2235c7502b0ccf4ea130a68458174ba56d46bd",
+    "story/original/episode_002.json": "1e6db91611cd763081b9984103fda9483fc564d1600d07b226544458fd3c989f"
+  }
+}

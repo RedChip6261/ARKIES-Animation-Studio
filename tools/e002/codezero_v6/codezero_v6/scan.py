@@ -12,7 +12,7 @@ def scan(k):
  entry='codezero_v6/'+('render_corrected_'+k+'_benchmark.py' if k in ['pour','thread'] else 'render_native_opening_or_cup.py')
  cfg=dict(id=k,source=str(p),entry=entry,seed=r['seed'],blender=r['blender'],size=[180,320],samples=4,threads=8)
  if k=='opening':
-  cfg.update(timing='cfg/timing.json',authored_onsets=[35200,260800],authored_pcm={str(p):h(p) for p in Path('source').glob('E002_D0?.wav')})
+  cfg.update(timing='cfg/timing.json',authored_onsets=[35200,260800],authored_pcm={'source/E002_D01.wav': '103d3bd9f4cffece356059dcc5832b483df20887decd689acf25aae0d98c653a', 'source/E002_D02.wav': '79517efe0d567ecc5e9b647724710321b8343a1929a52a2dafa501e509b676d6'})
  Path('cfg',k+'.json').write_text(json.dumps(cfg,indent=2))
  print(k, r['blender'],r['rig'],r['frame_range'],r['files'],r['unresolved'],r['weak_append_only'],flush=True)
  return cfg,r
