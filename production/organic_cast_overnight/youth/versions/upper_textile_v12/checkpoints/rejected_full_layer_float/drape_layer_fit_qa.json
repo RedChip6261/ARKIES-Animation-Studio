@@ -1,0 +1,70 @@
+{
+  "before": {
+    "Wardrobe \u2022 physically separated leg fabric": 128,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 161,
+    "Wardrobe \u2022 flared continuous woven tunic": 110
+  },
+  "after": {
+    "Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 flared continuous woven tunic": 0
+  },
+  "passes": [
+    {
+      "step": 1,
+      "clearance_step_m": 0.012,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 132,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 44
+      }
+    },
+    {
+      "step": 2,
+      "clearance_step_m": 0.008,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 153,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 13
+      }
+    },
+    {
+      "step": 3,
+      "clearance_step_m": 0.012,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 152,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    },
+    {
+      "step": 4,
+      "clearance_step_m": 0.012,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 107,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    },
+    {
+      "step": 5,
+      "clearance_step_m": 0.012,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 12,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    },
+    {
+      "step": 6,
+      "clearance_step_m": 0.005,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    }
+  ],
+  "max_displacement_m": 0.04784078150987625,
+  "scope": "actual static principal layer crossing counts only; motion still requires validation"
+}

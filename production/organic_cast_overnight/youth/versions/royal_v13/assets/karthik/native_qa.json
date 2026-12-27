@@ -1,0 +1,319 @@
+{
+  "role": "karthik",
+  "body_connected_components": 1,
+  "integrated_body_vertices": 20118,
+  "integrated_body_polygons": 20270,
+  "body_boundary_edges": 0,
+  "body_nonmanifold_edges": 0,
+  "body_quad_ratio": 0.9838184509126788,
+  "body_geometry": "Measured edge graph components; all neck vertices bridged by shared indices.",
+  "bone_count": 49,
+  "finger_bones": 30,
+  "nonzero_weight_vertices": 20118,
+  "max_normalization_error": 4.440892098500626e-16,
+  "neutral_rest_error_m": 1.1920928955078125e-07,
+  "neutral_restore_error_m": 0.0,
+  "pose_tests": [
+    {
+      "bone": "RFinger2_2",
+      "degrees": 23,
+      "affected": 370,
+      "direct_vertices": 185,
+      "max_mm": 23.289525985717773,
+      "direct_max_mm": 16.851465225219727,
+      "opposite_drift_mm": 0.0,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Royal \u2022 curved shoulder gold plate -1": 0,
+        "Royal \u2022 embossed shoulder edging -1": 0,
+        "Royal \u2022 curved shoulder gold plate 1": 0,
+        "Royal \u2022 embossed shoulder edging 1": 0,
+        "Royal \u2022 embossed chest piping": 0,
+        "Royal \u2022 lion seal clasp": 0,
+        "Royal \u2022 right signet ring": 0
+      }
+    },
+    {
+      "bone": "LFinger3_2",
+      "degrees": 22,
+      "affected": 359,
+      "direct_vertices": 185,
+      "max_mm": 23.564002990722656,
+      "direct_max_mm": 17.29135513305664,
+      "opposite_drift_mm": 0.0,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Royal \u2022 curved shoulder gold plate -1": 0,
+        "Royal \u2022 embossed shoulder edging -1": 0,
+        "Royal \u2022 curved shoulder gold plate 1": 0,
+        "Royal \u2022 embossed shoulder edging 1": 0,
+        "Royal \u2022 embossed chest piping": 0,
+        "Royal \u2022 lion seal clasp": 0,
+        "Royal \u2022 right signet ring": 0
+      }
+    },
+    {
+      "bone": "RForearm",
+      "degrees": 17,
+      "affected": 2464,
+      "direct_vertices": 377,
+      "max_mm": 141.3135528564453,
+      "direct_max_mm": 90.59771728515625,
+      "opposite_drift_mm": 0.006310162600129843,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Royal \u2022 curved shoulder gold plate -1": 0,
+        "Royal \u2022 embossed shoulder edging -1": 0,
+        "Royal \u2022 curved shoulder gold plate 1": 0,
+        "Royal \u2022 embossed shoulder edging 1": 0,
+        "Royal \u2022 embossed chest piping": 0,
+        "Royal \u2022 lion seal clasp": 0,
+        "Royal \u2022 right signet ring": 0
+      }
+    },
+    {
+      "bone": "LUpperArm",
+      "degrees": 13,
+      "affected": 2697,
+      "direct_vertices": 540,
+      "max_mm": 164.9282989501953,
+      "direct_max_mm": 75.28962707519531,
+      "opposite_drift_mm": 0.06990426778793335,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 123,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 205,
+        "Wardrobe \u2022 hem woven border": 16,
+        "Wardrobe \u2022 fitted cloth belt": 21,
+        "Wardrobe \u2022 belt woven edging": 36,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Royal \u2022 curved shoulder gold plate -1": 0,
+        "Royal \u2022 embossed shoulder edging -1": 0,
+        "Royal \u2022 curved shoulder gold plate 1": 0,
+        "Royal \u2022 embossed shoulder edging 1": 0,
+        "Royal \u2022 embossed chest piping": 0,
+        "Royal \u2022 lion seal clasp": 0,
+        "Royal \u2022 right signet ring": 0
+      }
+    },
+    {
+      "bone": "RForearm",
+      "degrees": -12,
+      "affected": 2427,
+      "direct_vertices": 377,
+      "max_mm": 99.93465423583984,
+      "direct_max_mm": 64.06927490234375,
+      "opposite_drift_mm": 0.0044654179364442825,
+      "body_clothing_contacts": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 hem woven border": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 belt woven edging": 0,
+        "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": 0,
+        "Royal \u2022 curved shoulder gold plate -1": 0,
+        "Royal \u2022 embossed shoulder edging -1": 0,
+        "Royal \u2022 curved shoulder gold plate 1": 0,
+        "Royal \u2022 embossed shoulder edging 1": 0,
+        "Royal \u2022 embossed chest piping": 0,
+        "Royal \u2022 lion seal clasp": 0,
+        "Royal \u2022 right signet ring": 0
+      }
+    }
+  ],
+  "contact": {
+    "Wardrobe \u2022 physically separated leg fabric": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0010668213203643973,
+      "corrected_vertices": 59,
+      "max_correction_m": 0.00963668618351221
+    },
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0014732269369233109,
+      "corrected_vertices": 88,
+      "max_correction_m": 0.006178851705044508
+    },
+    "Wardrobe \u2022 flared continuous woven tunic": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.016043136740336195,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 hem woven border": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.014850151786049537,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 fitted cloth belt": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.021040057996287942,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 belt woven edging": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.020654407562687993,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": {
+      "skin_intersections_before": 54,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 14,
+      "min_signed_initial_m": -0.0019202915063942783,
+      "corrected_vertices": 72,
+      "max_correction_m": 0.00572029547765851
+    },
+    "Royal \u2022 curved shoulder gold plate -1": {
+      "skin_intersections_before": 30,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 6,
+      "min_signed_initial_m": -0.004253954874002375,
+      "corrected_vertices": 8,
+      "max_correction_m": 0.008053977973759174
+    },
+    "Royal \u2022 embossed shoulder edging -1": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.006647782327490859,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Royal \u2022 curved shoulder gold plate 1": {
+      "skin_intersections_before": 24,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 4,
+      "min_signed_initial_m": -0.0026297028052795213,
+      "corrected_vertices": 8,
+      "max_correction_m": 0.006429713685065508
+    },
+    "Royal \u2022 embossed shoulder edging 1": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.007207026821561158,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Royal \u2022 embossed chest piping": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.00816906604450196,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Royal \u2022 lion seal clasp": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.04112578573585779,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    },
+    "Royal \u2022 right signet ring": {
+      "skin_intersections_before": 0,
+      "skin_intersections_after": 0,
+      "body_cloth_triangle_pairs_before": 0,
+      "body_cloth_triangle_pairs_after": 0,
+      "inside_vertices_initial": 0,
+      "min_signed_initial_m": 0.0008644709741929546,
+      "corrected_vertices": 0,
+      "max_correction_m": 0.0
+    }
+  },
+  "principal_cloth_self": {
+    "Wardrobe \u2022 physically separated leg fabric": {
+      "source_triangle_self_pairs_before": 22,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    },
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": {
+      "source_triangle_self_pairs_before": 37,
+      "native_triangle_self_pairs_after": 0,
+      "skin_pairs_after": 0,
+      "iterations": [
+        {
+          "step": 1,
+          "skin_pairs": 0,
+          "self_triangle_pairs": 0
+        }
+      ]
+    }
+  },
+  "remaining_body_contact_pairs": 0,
+  "remaining_body_cloth_triangle_pairs": 0,
+  "native_eval_SHA": "7068d222c333ebc56143897b863068c1ece60a4a4858d0523c421eb241e9dead",
+  "limitations": [
+    "Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.",
+    "Face blink study is a preliminary shape key, not a full facial rig.",
+    "Still aesthetic pending user review."
+  ]
+}

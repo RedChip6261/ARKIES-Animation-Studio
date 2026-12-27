@@ -1,0 +1,487 @@
+{
+  "role": "karthik",
+  "native_neutral_max_error_m": 0.0,
+  "actions": [
+    "Contact-safe LUpperArm 13 deg",
+    "Contact-safe RForearm -12 deg",
+    "Contact-safe RForearm 17 deg",
+    "Motion LUpperArm 13deg",
+    "Motion RForearm -12deg",
+    "Motion RForearm 17deg"
+  ],
+  "expressions": [
+    {
+      "expression": "Warm smile",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Concern",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Focus",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "expression": "Blink study",
+      "max_readback_error_m": 0.0,
+      "pass": true
+    }
+  ],
+  "motion_frames": [
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 1,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 2,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 3,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 4,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 5,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 6,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 7,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 8,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 9,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 10,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 11,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 12,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 13,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 14,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 15,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 16,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 17,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 18,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 19,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 20,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 21,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 22,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 23,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 24,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm 17deg",
+      "frame": 25,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 1,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 2,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 3,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 4,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 5,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 6,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 7,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 8,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 9,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 10,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 11,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 12,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 13,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 14,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 15,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 16,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 17,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 18,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 19,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 20,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 21,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 22,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 23,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 24,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion LUpperArm 13deg",
+      "frame": 25,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 1,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 2,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 3,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 4,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 5,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 6,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 7,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 8,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 9,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 10,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 11,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 12,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 13,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 14,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 15,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 16,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 17,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 18,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 19,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 20,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 21,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 22,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 23,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 24,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    },
+    {
+      "action": "Motion RForearm -12deg",
+      "frame": 25,
+      "max_readback_error_m": 0.0,
+      "pass": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,44 @@
+{
+  "before": {
+    "Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 191,
+    "Wardrobe \u2022 flared continuous woven tunic": 0
+  },
+  "after": {
+    "Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 flared continuous woven tunic": 0
+  },
+  "raw_before": {
+    "Wardrobe \u2022 physically separated leg fabric": 125,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 191,
+    "Wardrobe \u2022 flared continuous woven tunic": 138
+  },
+  "raw_after": {
+    "Wardrobe \u2022 physically separated leg fabric": 125,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 flared continuous woven tunic": 138
+  },
+  "passes": [
+    {
+      "step": 1,
+      "clearance_step_m": 0.012,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 16,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    },
+    {
+      "step": 2,
+      "clearance_step_m": 0.003,
+      "remaining": {
+        "Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic": 0
+      }
+    }
+  ],
+  "max_displacement_m": 0.014999988488852978,
+  "scope": "actual static shoulder/chest principal layer crossing above waist+7.5cm; raw intentionally tucked waist contacts retained and exposed for review; motion still requires validation"
+}

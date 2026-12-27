@@ -1,0 +1,73 @@
+{
+  "role": "villager",
+  "scope": "neutral Blender actual loop-triangle intersections between separate principal garment layers, unclassified intentional seams vs unwanted penetration",
+  "pairs": [
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 flared continuous woven tunic",
+      "pairs": 138,
+      "a_face_center_bbox_min_m": [
+        0.02711624838411808,
+        -0.1681145876646042,
+        0.9547030329704285
+      ],
+      "a_face_center_bbox_max_m": [
+        0.12083853036165237,
+        0.11876406520605087,
+        0.9664411544799805
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 125,
+      "a_face_center_bbox_min_m": [
+        0.026954954490065575,
+        -0.16860830783843994,
+        0.9547030329704285
+      ],
+      "a_face_center_bbox_max_m": [
+        0.12083853036165237,
+        0.11876406520605087,
+        0.9676039814949036
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 physically separated leg fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 26,
+      "a_face_center_bbox_min_m": [
+        -0.013159751892089844,
+        0.08374428749084473,
+        0.9122026562690735
+      ],
+      "a_face_center_bbox_max_m": [
+        0.027906211093068123,
+        0.0953076183795929,
+        0.9488281607627869
+      ]
+    }
+  ],
+  "overlap_pair_total": 289
+}

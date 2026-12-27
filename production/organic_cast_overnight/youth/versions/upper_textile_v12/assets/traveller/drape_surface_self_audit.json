@@ -1,0 +1,38 @@
+{
+  "role": "traveller",
+  "results": [
+    {
+      "pose": "neutral",
+      "actual_surface_vertices": 1728,
+      "actual_surface_triangles": 3230,
+      "nonadjacent_self_triangle_pairs": 0,
+      "bad_triangle_center_min": null,
+      "bad_triangle_center_max": null
+    },
+    {
+      "pose": "Contact-safe RForearm 17 deg",
+      "actual_surface_vertices": 1728,
+      "actual_surface_triangles": 3230,
+      "nonadjacent_self_triangle_pairs": 0,
+      "bad_triangle_center_min": null,
+      "bad_triangle_center_max": null
+    },
+    {
+      "pose": "Contact-safe LUpperArm 13 deg",
+      "actual_surface_vertices": 1728,
+      "actual_surface_triangles": 3230,
+      "nonadjacent_self_triangle_pairs": 0,
+      "bad_triangle_center_min": null,
+      "bad_triangle_center_max": null
+    },
+    {
+      "pose": "Contact-safe RForearm -12 deg",
+      "actual_surface_vertices": 1728,
+      "actual_surface_triangles": 3230,
+      "nonadjacent_self_triangle_pairs": 0,
+      "bad_triangle_center_min": null,
+      "bad_triangle_center_max": null
+    }
+  ],
+  "scope": "actual core drape cloth surface self intersections, excludes separate attached edge cords and waist layers"
+}

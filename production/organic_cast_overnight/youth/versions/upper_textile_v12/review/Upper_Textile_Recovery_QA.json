@@ -1,0 +1,66 @@
+{
+  "scope": "Actual upper shoulder/chest principal layer contacts (>waist+75mm), exact skin/bodycloth/same-island principal cloth gates and actual drape core geometry. Raw waist tuck layer contacts are reported, not falsely classified globally as zero. Visual approval pending.",
+  "roles": [
+    {
+      "role": "karthik_follower",
+      "upper_layer_before": 161,
+      "upper_layer_after": 0,
+      "max_mm": 12.000042013823986,
+      "raw_layer_pairs_before": 399,
+      "raw_layer_pairs_after": 238,
+      "waist_tuck_displacement_m": 0.0,
+      "actual_endpoint_pass": 3,
+      "actual_finger_pass": 2,
+      "actual_core_self_pass": 4,
+      "other_vertices_exact": true
+    },
+    {
+      "role": "traveller",
+      "upper_layer_before": 169,
+      "upper_layer_after": 0,
+      "max_mm": 15.000002458691597,
+      "raw_layer_pairs_before": 438,
+      "raw_layer_pairs_after": 269,
+      "waist_tuck_displacement_m": 0.0,
+      "actual_endpoint_pass": 3,
+      "actual_finger_pass": 2,
+      "actual_core_self_pass": 4,
+      "other_vertices_exact": true
+    },
+    {
+      "role": "villager",
+      "upper_layer_before": 191,
+      "upper_layer_after": 0,
+      "max_mm": 14.999988488852978,
+      "raw_layer_pairs_before": 454,
+      "raw_layer_pairs_after": 263,
+      "waist_tuck_displacement_m": 0.0,
+      "actual_endpoint_pass": 3,
+      "actual_finger_pass": 2,
+      "actual_core_self_pass": 4,
+      "other_vertices_exact": true
+    },
+    {
+      "role": "messenger",
+      "upper_layer_before": 172,
+      "upper_layer_after": 0,
+      "max_mm": 3.000047290697694,
+      "raw_layer_pairs_before": 466,
+      "raw_layer_pairs_after": 294,
+      "waist_tuck_displacement_m": 0.0,
+      "actual_endpoint_pass": 3,
+      "actual_finger_pass": 2,
+      "actual_core_self_pass": 4,
+      "other_vertices_exact": true
+    }
+  ],
+  "counts": {
+    "roles": 4,
+    "upper_layer_pairs_before": 693,
+    "upper_layer_pairs_after": 0,
+    "actual_endpoints": 12,
+    "actual_finger_targets": 8,
+    "actual_core_self_poses": 16,
+    "exact_unchanged_waist_and_other_vertices": 4
+  }
+}

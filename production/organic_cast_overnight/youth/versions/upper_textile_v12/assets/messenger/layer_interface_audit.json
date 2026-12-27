@@ -1,0 +1,81 @@
+{
+  "role": "messenger",
+  "scope": "neutral Blender actual loop-triangle intersections between separate principal garment layers, unclassified intentional seams vs unwanted penetration",
+  "pairs": [
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 flared continuous woven tunic",
+      "pairs": 142,
+      "a_face_center_bbox_min_m": [
+        0.04468952491879463,
+        -0.16799074411392212,
+        1.0189601182937622
+      ],
+      "a_face_center_bbox_max_m": [
+        0.10888036340475082,
+        0.1051972508430481,
+        1.0292900800704956
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 152,
+      "a_face_center_bbox_min_m": [
+        0.04468952491879463,
+        -0.16799074411392212,
+        1.0189601182937622
+      ],
+      "a_face_center_bbox_max_m": [
+        0.10888036340475082,
+        0.1051972508430481,
+        1.0308411121368408
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 continuous shoulder and rear fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 physically separated leg fabric",
+      "pairs": 6,
+      "a_face_center_bbox_min_m": [
+        0.17587488889694214,
+        -0.13254891335964203,
+        0.7492456436157227
+      ],
+      "a_face_center_bbox_max_m": [
+        0.17587488889694214,
+        -0.13254891335964203,
+        0.7492456436157227
+      ]
+    },
+    {
+      "garment_a": "Wardrobe \u2022 flared continuous woven tunic",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 0,
+      "a_face_center_bbox_min_m": null,
+      "a_face_center_bbox_max_m": null
+    },
+    {
+      "garment_a": "Wardrobe \u2022 physically separated leg fabric",
+      "garment_b": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "pairs": 26,
+      "a_face_center_bbox_min_m": [
+        -0.017049292102456093,
+        0.08203011751174927,
+        0.9866619110107422
+      ],
+      "a_face_center_bbox_max_m": [
+        0.023660490289330482,
+        0.097811259329319,
+        1.034169316291809
+      ]
+    }
+  ],
+  "overlap_pair_total": 326
+}

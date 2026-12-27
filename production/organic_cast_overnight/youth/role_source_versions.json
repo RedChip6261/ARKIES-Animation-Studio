@@ -1,0 +1,96 @@
+{
+  "scope": "Current selected measured candidates; assets are additive versions, original locked Krishna and Shiva unchanged",
+  "baseline_git_commit": "3175e6aa7d079c5d5d0ed1cb530706e53d45d61c",
+  "roles": [
+    {
+      "role": "karthik",
+      "selected_measured_candidate_version": "royal_v13",
+      "asset_root": "versions/royal_v13/assets/karthik",
+      "source_root": "versions/royal_v13/src",
+      "geometry_sha256": "ad9463ee8bcefb66fb1bc4aca5f853f4749924e17fb00c4dd9ace2299cad6b45",
+      "native_file_sha256": "5e368167c08051e46edc5f63e5de15002c3c30d604daa9e75af5fbb9129f7f72",
+      "artistic_approval": false
+    },
+    {
+      "role": "karthik_follower",
+      "selected_measured_candidate_version": "upper_textile_v12",
+      "asset_root": "versions/upper_textile_v12/assets/karthik_follower",
+      "source_root": "versions/upper_textile_v12/src",
+      "geometry_sha256": "8980effebca806c26d7b8ca5553c23bbf0549197a91ecf75867dff9e34ab6de7",
+      "native_file_sha256": "56eeb62f162deccf3433d8508187287e2d0b9000fc8051bd6e990614a04eecd9",
+      "artistic_approval": false
+    },
+    {
+      "role": "student",
+      "selected_measured_candidate_version": "baseline_10role",
+      "asset_root": "assets/student",
+      "source_root": "src",
+      "geometry_sha256": "1e51ae8fe2ac2412b70797110c4f4c5b873e13a639f449bc17cd213655a4bd46",
+      "native_file_sha256": "81aad713f2863bbaaae9e8266cc7865c2395f7b6d5bf36c02c913e6c4a508135",
+      "artistic_approval": false
+    },
+    {
+      "role": "competitor",
+      "selected_measured_candidate_version": "baseline_10role",
+      "asset_root": "assets/competitor",
+      "source_root": "src",
+      "geometry_sha256": "f47c61dbc6b4f55cd0bcd81c269979efce0dc0629ab57ab07039ab9a1e6b787c",
+      "native_file_sha256": "c6014a974b187636b10850c0aeae55347a36fdd301b2684b660951ac2392766e",
+      "artistic_approval": false
+    },
+    {
+      "role": "boy",
+      "selected_measured_candidate_version": "baseline_10role",
+      "asset_root": "assets/boy",
+      "source_root": "src",
+      "geometry_sha256": "f4b1259585a51169f2c6a4a5ae170631499d5fafb519f84b3ea59e99a103fe61",
+      "native_file_sha256": "fbfd560de97fe4beaa4b1281e8136fdf6ae9523905560ddc5e9179ffcfff10ac",
+      "artistic_approval": false
+    },
+    {
+      "role": "child",
+      "selected_measured_candidate_version": "baseline_10role",
+      "asset_root": "assets/child",
+      "source_root": "src",
+      "geometry_sha256": "ba61cf1978103c1cfc3005ef6f77729857912865ba2c341113d53db806a86a57",
+      "native_file_sha256": "2f251949345cab53c25e58b29fb2be026cc8f730ce8d583b03cdea7a06611112",
+      "artistic_approval": false
+    },
+    {
+      "role": "traveller",
+      "selected_measured_candidate_version": "upper_textile_v12",
+      "asset_root": "versions/upper_textile_v12/assets/traveller",
+      "source_root": "versions/upper_textile_v12/src",
+      "geometry_sha256": "a1ab2ebfa634850e3d6f6471e3bc4edce605bd27846516261da7b5168480e50b",
+      "native_file_sha256": "3452b9b02521b9979c7ace4bbd2205f8c30f474b9f15adf708ec94365cb61970",
+      "artistic_approval": false
+    },
+    {
+      "role": "villager",
+      "selected_measured_candidate_version": "upper_textile_v12",
+      "asset_root": "versions/upper_textile_v12/assets/villager",
+      "source_root": "versions/upper_textile_v12/src",
+      "geometry_sha256": "e31e0114900599dfcc503c225da7229b18176c8f06b8aa776d30f7c096e1b0b6",
+      "native_file_sha256": "c763bec441b68755500ce0bf712d67cc3000e446dff30bdbc0be32556b79ff7c",
+      "artistic_approval": false
+    },
+    {
+      "role": "attendant",
+      "selected_measured_candidate_version": "baseline_10role",
+      "asset_root": "assets/attendant",
+      "source_root": "src",
+      "geometry_sha256": "09568db1d0a38027eee673643b4d5baf5de88e669fb707932feffe9ad5d792c0",
+      "native_file_sha256": "ed4d9054e74f0a54f0faca500f03c072ccd6ebda5c85e18e6ad68277a78ceb25",
+      "artistic_approval": false
+    },
+    {
+      "role": "messenger",
+      "selected_measured_candidate_version": "upper_textile_v12",
+      "asset_root": "versions/upper_textile_v12/assets/messenger",
+      "source_root": "versions/upper_textile_v12/src",
+      "geometry_sha256": "5cf11c92cabee3959e5f79d01753262e6792d4ca3af57ae5baea806c763b0f87",
+      "native_file_sha256": "fbcddab6fa0ad028512339881bbe52d35d63ebeb39615eb6fc9a4396269b2df8",
+      "artistic_approval": false
+    }
+  ]
+}
