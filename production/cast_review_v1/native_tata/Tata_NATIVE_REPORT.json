@@ -1,0 +1,67 @@
+{
+  "name": "Tata Rudrayya independent static native design review",
+  "source": "Public CC0 base.obj and three old male target delta assets; no other character mesh imported",
+  "input_sha256": {
+    "base.obj": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+    "asian-male-old.target": "36dc5a3a135ded33885e814806b0e3668ca5bf44bddcebdee48ae75ae68bc3d3",
+    "caucasian-male-old.target": "b0d2b1d58cba0358af59833740e70229265f7da1c20a11240f4123b7192cfd6d",
+    "african-male-old.target": "59ec94956b3525dbb30238d1239b2bce52adc3bfae091f12cd85d2570aa1933c"
+  },
+  "macro_weights": {
+    "asian-male-old.target": 0.55,
+    "caucasian-male-old.target": 0.3,
+    "african-male-old.target": 0.15
+  },
+  "body_original_topology": [
+    13380,
+    13378
+  ],
+  "source_skin_connected": true,
+  "source_stature_m": 1.588,
+  "eye_helper_records": [
+    [
+      "l",
+      [
+        0.028568655252456665,
+        -0.14080742001533508,
+        1.4801337718963623
+      ],
+      [
+        0.014615784399211407,
+        0.015298090875148773,
+        0.013248264789581299
+      ]
+    ],
+    [
+      "r",
+      [
+        -0.028568655252456665,
+        -0.14080742001533508,
+        1.4801337718963623
+      ],
+      [
+        0.014615784399211407,
+        0.015298090875148773,
+        0.013248264789581299
+      ]
+    ]
+  ],
+  "native_objects": 20,
+  "candidate_sha256": "50097aabcae4c5c08c6e42bd007ffc1cfb1c7c6abf8b71261baaaec593b0350f",
+  "approval": false,
+  "scope": "Static independently authored elderly male model/carved fold geometry. No armature binding, motion, cloth collision or production quality gate completed.",
+  "status": "RED_REJECTED_NATIVE",
+  "visual_QA": {
+    "front": "V2 waist belt no longer floats, but generic body and face; shawl shoulders remain lifted.",
+    "threequarter": "Shawl rear surface warps, beard and hair are not matched to approved leads.",
+    "side": "Open shoulder gap, abrupt hair patch, unconvincing back cloth. Reject.",
+    "motion": "Not tested; no rig."
+  },
+  "v1_preserved_sha256": "af55322e731e69e6729b5f2563202d5e56145759db9852022194ec32bab75906",
+  "rendered_files": {
+    "front.png": "f22a054ccaca495c067f6f0b409d7154a4e87dcb7ac3c7b3959841629cacb0b1",
+    "threequarter.png": "55cae635caeb1eb9a9540c1694c0809e8f8de8743ff779cf986e5094225e8b81",
+    "side.png": "2db67d4dad6c5efc4d83f6e96ddf772ca4cf79cc7264aa1b42a73e9d6d3a0333",
+    "Tata_Native_REJECTED_Three_View.jpg": "005649f9ce99a60d9d0f223a7138932958aca3a8bb4db80d27faccab04082a79"
+  }
+}
