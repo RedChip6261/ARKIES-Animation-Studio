@@ -1,0 +1,145 @@
+{
+  "place_sheet_id": "E068_S2",
+  "episode": "E068",
+  "episode_number": 68,
+  "episode_title": "Tata's Return",
+  "episode_title_te": "తాత తిరిగొచ్చాడు",
+  "scene": 2,
+  "canonical_location": "Shelter",
+  "canonical_previous_location": "Roadside shelter · morning",
+  "canonical_next_location": "Road",
+  "canonical_episode_opening_location": "Roadside shelter · morning",
+  "canonical_source_sha256": "68d11ff89b8957f7c716097cdc8e15facaf1ced7274a9ed727ed515389e857c6",
+  "canonical_source_blob_sha1": "0daea058036ca45987bf50fee654f1a9ebd474b2",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E068_S2_B1",
+      "action": "Tata points to old map and Devadatta rubbing, says former ally went underground to conceal Krishna. He doesn't claim to know all details.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E068_S2_B2",
+      "action": "Tata admits he protected Devadatta's secret, not knowing the village would be found so soon. He hands Krishna the bell instead of making excuses.",
+      "camera": "OTS map, marked underground gate.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E068_S2_B3",
+      "action": "Tata hands bell toward Krishna as gesture of trust, Krishna doesn't take it yet. They agree to find truth with allies.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Paper, breath, hope tone.",
+  "layout_family": "road_shelter",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E068_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "road_shelter",
+    "title": "Roadside rain shelter",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 5.3,
+        "w": 10.0,
+        "h": 1.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.1,
+        "y": 1.0,
+        "w": 7.8,
+        "h": 3.9,
+        "height": 0.23,
+        "material": "stone",
+        "label": "Shelter platform"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.2,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.4,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 3.1,
+        "y": 1.2,
+        "w": 5.8,
+        "h": 0.4,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Shelter back wall"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 3.4,
+        "y": 2.0,
+        "w": 2.7,
+        "h": 1.0,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Bench"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

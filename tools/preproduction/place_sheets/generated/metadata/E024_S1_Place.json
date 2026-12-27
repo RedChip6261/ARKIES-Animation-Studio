@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E024_S1",
+  "episode": "E024",
+  "episode_number": 24,
+  "episode_title": "Registration",
+  "episode_title_te": "సంతకం",
+  "scene": 1,
+  "canonical_location": "Registration booth · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Booth",
+  "canonical_episode_opening_location": "Registration booth · morning",
+  "canonical_source_sha256": "f8b446495aea6088b3d2480730fced93f386cad2476eeb01ce70fb7eba3f6920",
+  "canonical_source_blob_sha1": "59b2a00b6086682577dd171759cf97ec256a84b4",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E024_S1_B1",
+      "action": "WS sign-up tent; line moves forward and an official calls Shiva. Krishna watches a child fill the form, his own page still blank.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E024_S1_B2",
+      "action": "Shiva pushes the palm-leaf form toward Krishna, then takes his hand off it.",
+      "camera": "CU pen transferred then set on table; hold Krishna's indecision.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E024_S1_B3",
+      "action": "Krishna takes pen, pauses at laughter from behind. Shiva lifts his hands, showing he will accept either decision.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "shelter / tent"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Ink scratch, festival crowd, warm strings.",
+  "layout_family": "registration",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E024_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "registration",
+    "title": "Festival registration booth",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 10.0,
+        "h": 4.6,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Queue court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.6,
+        "w": 4.0,
+        "h": 1.15,
+        "height": 0.65,
+        "material": "wood",
+        "label": "Registration table"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.4,
+        "w": 5.0,
+        "h": 0.7,
+        "height": 1.5,
+        "material": "cloth",
+        "label": "Booth canopy"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.1,
+        "y": 3.0,
+        "w": 1.1,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Queue entrance"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.9,
+        "y": 2.9,
+        "w": 1.15,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Exit aisle"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 1.8,
+        "w": 1.0,
+        "h": 0.35,
+        "height": 0.12,
+        "material": "bronze",
+        "label": "Ledger station"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E099_S1",
+  "episode": "E099",
+  "episode_number": 99,
+  "episode_title": "The Hollow Courtyard",
+  "episode_title_te": "నీడలేని ప్రాంగణం",
+  "scene": 1,
+  "canonical_location": "Shunya Durg gate · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Hollow courtyard",
+  "canonical_episode_opening_location": "Shunya Durg gate · night",
+  "canonical_source_sha256": "d437b3448a1e5d467563c1da54ce01d13eaa12b6c20bf2933bbc2c198605ada3",
+  "canonical_source_blob_sha1": "74567882121a8d536a58a99f24efc8ea6191ef1a",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E099_S1_B1",
+      "action": "Outer gate allies line up, diya center, shadows stop at threshold. Krishna looks back at their missing outlines, warns against separation.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E099_S1_B2",
+      "action": "Krishna, Shiva, Ila, Karthik, Vishakha and the recovered but weakened Tata enter with the diya. Their shadows stop at the threshold.",
+      "camera": "Wide gate and missing shadows, tracking into courtyard.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E099_S1_B3",
+      "action": "Ila holds mirror but cannot see projected futures, Vishakha guides them by real landmarks. Chinni stays secured.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Hollow ambience, muted steps.",
+  "layout_family": "fortress_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E099_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_gate",
+    "title": "Shunya Durg gate / gate ledge",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.5,
+        "y": 0.6,
+        "w": 7.0,
+        "h": 6.8,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Gate court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.1,
+        "y": 0.6,
+        "w": 1.2,
+        "h": 2.5,
+        "height": 3.2,
+        "material": "dark",
+        "label": "Gate pier west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.7,
+        "y": 0.6,
+        "w": 1.2,
+        "h": 2.5,
+        "height": 3.2,
+        "material": "dark",
+        "label": "Gate pier east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.3,
+        "y": 1.3,
+        "w": 5.4,
+        "h": 0.5,
+        "height": 2.5,
+        "material": "wood",
+        "label": "Gate barrier"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 3.3,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 0.28,
+        "material": "stone",
+        "label": "Gate ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.45,
+        "y": 6.8,
+        "w": 3.1,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Lower approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

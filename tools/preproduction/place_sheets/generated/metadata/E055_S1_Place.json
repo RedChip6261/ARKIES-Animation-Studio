@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E055_S1",
+  "episode": "E055",
+  "episode_number": 55,
+  "episode_title": "Brothers",
+  "episode_title_te": "తోబుట్టు వులు",
+  "scene": 1,
+  "canonical_location": "Garden · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Garden path",
+  "canonical_episode_opening_location": "Garden · night",
+  "canonical_source_sha256": "15902b088bb33415c7c0b594318fa5698087085a0a6f260be09537043797cc99",
+  "canonical_source_blob_sha1": "0a65222bcd1ee6a7c369b1ffd686833e8556b990",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E055_S1_B1",
+      "action": "Garden darkness Shiva notices light reflecting into hall and arranges cloth shield without suffocating supernatural diya; Ila approaches quietly.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E055_S1_B2",
+      "action": "Shiva wraps a cloth around the diya so the light cannot be seen from the hall. Ila promises not to reveal the flame without Krishna's permission.",
+      "camera": "OTS shielded light, Ila sees their trust restored.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E055_S1_B3",
+      "action": "Ila promises secrecy, asks them to decide together if others need to know. Krishna thanks her sincerely.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "fire / ember",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Cloth, secretive music.",
+  "layout_family": "garden",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E055_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "garden",
+    "title": "Quiet academy garden",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.4,
+        "w": 2.4,
+        "h": 7.2,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Garden path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 3.4,
+        "h": 2.6,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 7.6,
+        "y": 4.3,
+        "w": 3.4,
+        "h": 2.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 0.8,
+        "y": 4.5,
+        "w": 2.7,
+        "h": 2.5,
+        "height": 2.5,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.5,
+        "y": 1.1,
+        "w": 2.9,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Garden bench"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 5.55,
+        "y": 2.75,
+        "w": 0.7,
+        "h": 0.7,
+        "height": 0.4,
+        "material": "bronze",
+        "label": "Diya stand"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E008_S2",
+  "episode": "E008",
+  "episode_number": 8,
+  "episode_title": "A Bell in the Night",
+  "episode_title_te": "రాత్రి గంట",
+  "scene": 2,
+  "canonical_location": "Forest edge",
+  "canonical_previous_location": "Krishna's room · midnight",
+  "canonical_next_location": "Banyan approach",
+  "canonical_episode_opening_location": "Krishna's room · midnight",
+  "canonical_source_sha256": "2e6b4db133e54e394e3a9dc9a6c3be7e55666d56ee1650842ffd70b11f641170",
+  "canonical_source_blob_sha1": "8eb1341d1e0a518a1b47a4fb5651919236e3640e",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E008_S2_B1",
+      "action": "Tracking through forest edge; Krishna brushes aside branches and examines a worn footpath; Chinni waits rather than disappear.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E008_S2_B2",
+      "action": "Krishna slips out, carries a small lamp and follows the direction of the note. Chinni darts from root to root.",
+      "camera": "Low follow with lamp parallax; scan from rustling brush to still branches.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E008_S2_B3",
+      "action": "He reaches a fork; the lamp briefly tilts toward the left path. He chooses it after the thread warms, not because a voice commands him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Branch rustles, footfalls, soft ambient drone.",
+  "layout_family": "forest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E008_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "forest",
+    "title": "Forest edge / footpath",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.7,
+        "y": 0.0,
+        "w": 2.3,
+        "h": 8.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Forest path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.6,
+        "y": 0.7,
+        "w": 3.5,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 8.1,
+        "y": 0.4,
+        "w": 3.3,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 1.2,
+        "y": 4.8,
+        "w": 3.0,
+        "h": 2.7,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Tree group"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 8.4,
+        "y": 5.1,
+        "w": 3.0,
+        "h": 2.5,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Edge vegetation"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 3.2,
+        "w": 3.8,
+        "h": 1.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open clearing"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

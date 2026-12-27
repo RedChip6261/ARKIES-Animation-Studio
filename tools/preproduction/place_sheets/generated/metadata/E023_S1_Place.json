@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E023_S1",
+  "episode": "E023",
+  "episode_number": 23,
+  "episode_title": "Festival of Fire",
+  "episode_title_te": "అగ్ని ఉత్సవం",
+  "scene": 1,
+  "canonical_location": "Village square · festival morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Registration table",
+  "canonical_episode_opening_location": "Village square · festival morning",
+  "canonical_source_sha256": "22a99bffdba9f87c4bc37d2cea5d75cafcf5e705461ab9f4fb22068c43dfa81f",
+  "canonical_source_blob_sha1": "38a50c702d4aad0772509dd417b97c79c4183b14",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E023_S1_B1",
+      "action": "Crane from colorful market stalls to competition notice board: children run past while Shiva reads categories aloud, Chinni follows underfoot.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E023_S1_B2",
+      "action": "Red and saffron banners sway above stalls. The village festival announcer explains the races, archery and sparring competitions.",
+      "camera": "MS announcer and crowded arena, insert blank registration.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E023_S1_B3",
+      "action": "Shiva takes the form, explains academy scouts are watching. Krishna sees the name Tejaswi Peetham and his interest grows.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "race marker",
+    "archery target"
+  ],
+  "canonical_time_variant": "festival morning",
+  "canonical_audio_palette": "Festival drums, vendors, bright flute.",
+  "layout_family": "market",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E023_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "market",
+    "title": "Village festival market",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.1,
+        "y": 0.45,
+        "w": 5.8,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Centre aisle"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.4,
+        "w": 2.6,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 4.1,
+        "w": 2.6,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.75,
+        "y": 1.4,
+        "w": 2.5,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall C"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.75,
+        "y": 4.1,
+        "w": 2.5,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall D"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.6,
+        "w": 2.5,
+        "h": 0.7,
+        "height": 0.5,
+        "material": "cloth",
+        "label": "Festival gate"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

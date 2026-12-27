@@ -1,0 +1,149 @@
+{
+  "place_sheet_id": "E066_S2",
+  "episode": "E066",
+  "episode_number": 66,
+  "episode_title": "A Place for Three",
+  "episode_title_te": "మూడో చోటు",
+  "scene": 2,
+  "canonical_location": "Shelter",
+  "canonical_previous_location": "Southern road shelter · rain",
+  "canonical_next_location": "Road · early dawn",
+  "canonical_episode_opening_location": "Southern road shelter · rain",
+  "canonical_source_sha256": "40a93f3c33608f6809820714683470085ccf0b85f0adc52daed5ea1c9722a0c0",
+  "canonical_source_blob_sha1": "39e9e59aa4463ca3ba7a91a42ce294c410f9e245",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E066_S2_B1",
+      "action": "Shelter Krishna questions flame and failure; he holds bare wrist where thread used to be. Shiva listens rather than defend.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E066_S2_B2",
+      "action": "Krishna places the second bowl empty beside the diya. Chinni rests her head on his knee; Shiva stays silent beside him.",
+      "camera": "CU wrist, Shiva's steady presence.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E066_S2_B3",
+      "action": "Shiva reminds him of children she saved, gently points to sleeping evacuees at safe shelter beyond. Krishna watches Chinni rest.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "shelter / tent",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Rain and breathing, low strings.",
+  "layout_family": "road_shelter",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E066_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "road_shelter",
+    "title": "Roadside rain shelter",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 5.3,
+        "w": 10.0,
+        "h": 1.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.1,
+        "y": 1.0,
+        "w": 7.8,
+        "h": 3.9,
+        "height": 0.23,
+        "material": "stone",
+        "label": "Shelter platform"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.2,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.4,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 3.1,
+        "y": 1.2,
+        "w": 5.8,
+        "h": 0.4,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Shelter back wall"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 3.4,
+        "y": 2.0,
+        "w": 2.7,
+        "h": 1.0,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Bench"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

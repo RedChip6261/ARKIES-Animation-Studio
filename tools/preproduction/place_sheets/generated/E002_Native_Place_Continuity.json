@@ -1,0 +1,261 @@
+{
+  "scope": "exact source object transforms at sampled native frames; original source not changed; no full collision/acting approval",
+  "source_sha256": {
+    "E002_S1": "bbca7817e31926f24d36e8b524d0f9687edb463f9d6ef4b5cbe30293f986ffba",
+    "E002_S2": "df78a0a519dde2a89602e9041c032093921c5fece429a3443827177ab8e88b2e",
+    "E002_S3": "6ef2d355441f1bec3e4d00b76d595765620892719c897877d7dbb21565d4db74"
+  },
+  "shell_sample_matches": [
+    {
+      "name": "Continuous veranda masonry base",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Below veranda lower step",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Courtyard lime wall masonry 0",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Courtyard lime wall masonry 1",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Courtyard lime wall masonry 2",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Courtyard lime wall masonry 3",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Visible inner room floor",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Carved door jamb",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Carved door jamb.001",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Timber post",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Timber post.001",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Recess shutter",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Recess shutter.001",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Recess shutter.002",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Tulsi pot",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    },
+    {
+      "name": "Water storage pot",
+      "world_bounds_equal_all_three": true,
+      "world_origin_equal_all_three": true
+    }
+  ],
+  "prop_states": {
+    "E002_S1": {
+      "Buttermilk work stool": {
+        "origin": [
+          0.173,
+          -0.61,
+          0.61
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Buttermilk cup": {
+        "origin": [
+          0.0675,
+          -0.61,
+          0.6527
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Pouring pitcher": {
+        "origin": [
+          0.2675,
+          -0.61,
+          0.6527
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Buttermilk inside cup": {
+        "origin": [
+          0.0675,
+          -0.61,
+          0.636865
+        ],
+        "hidden": true,
+        "parent": "Buttermilk cup"
+      }
+    },
+    "E002_S2": {
+      "Buttermilk work stool": {
+        "origin": [
+          0.173,
+          -0.61,
+          0.61
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Buttermilk cup": {
+        "origin": [
+          0.0675,
+          -0.61,
+          0.6527
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Pouring pitcher": {
+        "origin": [
+          0.2675,
+          -0.61,
+          0.6527
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Buttermilk inside cup": {
+        "origin": [
+          0.0675,
+          -0.61,
+          0.636865
+        ],
+        "hidden": false,
+        "parent": "Buttermilk cup"
+      },
+      "Scene2 heirloom portrait stand top": {
+        "origin": [
+          0.535,
+          -0.48,
+          0.61
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Scene2 small clay diya": {
+        "origin": [
+          0.45,
+          -0.57,
+          0.645
+        ],
+        "hidden": false,
+        "parent": null
+      }
+    },
+    "E002_S3": {
+      "Buttermilk work stool": {
+        "origin": [
+          0.173,
+          -0.61,
+          0.61
+        ],
+        "hidden": true,
+        "parent": null
+      },
+      "Buttermilk cup": {
+        "origin": [
+          -0.145,
+          -0.315,
+          0.84
+        ],
+        "hidden": false,
+        "parent": "Krishna actual source native rig"
+      },
+      "Pouring pitcher": {
+        "origin": [
+          0.237,
+          -0.615,
+          0.652
+        ],
+        "hidden": true,
+        "parent": null
+      },
+      "Buttermilk inside cup": {
+        "origin": [
+          -0.145,
+          -0.315,
+          0.84
+        ],
+        "hidden": false,
+        "parent": "Buttermilk cup"
+      },
+      "Scene2 heirloom portrait stand top": {
+        "origin": [
+          0.535,
+          -0.48,
+          0.61
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "Scene2 small clay diya": {
+        "origin": [
+          0.45,
+          -0.57,
+          0.645
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "S3 brass milk vessel": {
+        "origin": [
+          0.105,
+          -0.695,
+          0.68
+        ],
+        "hidden": false,
+        "parent": null
+      },
+      "S3 fitted trembling brass lid": {
+        "origin": [
+          0.105,
+          -0.695,
+          0.878
+        ],
+        "hidden": false,
+        "parent": null
+      }
+    }
+  },
+  "note": "S1 empty cup on work stool; S2 filled cup on same coordinates; S3 cup parented to Krishna; placed environment-only objects retained except held cup intentionally hidden from reference still. Source shows S2 portrait/lamp crowded by vessel/churn placement, S3 stool/pitcher hidden and pot close-up needs filmic blocking correction. This checkpoint is not a full native set approval."
+}

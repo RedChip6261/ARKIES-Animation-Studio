@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E023_S3",
+  "episode": "E023",
+  "episode_number": 23,
+  "episode_title": "Festival of Fire",
+  "episode_title_te": "అగ్ని ఉత్సవం",
+  "scene": 3,
+  "canonical_location": "Stall · evening",
+  "canonical_previous_location": "Registration table",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village square · festival morning",
+  "canonical_source_sha256": "22a99bffdba9f87c4bc37d2cea5d75cafcf5e705461ab9f4fb22068c43dfa81f",
+  "canonical_source_blob_sha1": "38a50c702d4aad0772509dd417b97c79c4183b14",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E023_S3_B1",
+      "action": "Track through sweets stall, Chinni steals a crumb and Krishna returns a coin. Strong contestant runs past; Krishna's foot instinctively shifts to match speed.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E023_S3_B2",
+      "action": "Chinni steals a sweet crumb. Krishna watches gifted contestants practice, knowing he could surpass many of them.",
+      "camera": "Low angle on quick foot stops, then CU on Shiva.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E023_S3_B3",
+      "action": "Krishna turns to look at the sign-up tent with mixed determination and fear. He folds the blank sheet in his pocket.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "shelter / tent"
+  ],
+  "canonical_time_variant": "evening",
+  "canonical_audio_palette": "Sweets stall, footsteps, festival motif becomes mystery.",
+  "layout_family": "market",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E023_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "market",
+    "title": "Village festival market",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.1,
+        "y": 0.45,
+        "w": 5.8,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Centre aisle"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.4,
+        "w": 2.6,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 4.1,
+        "w": 2.6,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.75,
+        "y": 1.4,
+        "w": 2.5,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall C"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.75,
+        "y": 4.1,
+        "w": 2.5,
+        "h": 2.2,
+        "height": 1.2,
+        "material": "wood",
+        "label": "Vendor stall D"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.6,
+        "w": 2.5,
+        "h": 0.7,
+        "height": 0.5,
+        "material": "cloth",
+        "label": "Festival gate"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Warm low-angle key, cooler ambient fill; maintain direction across cuts.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

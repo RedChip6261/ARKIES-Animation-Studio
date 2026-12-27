@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E074_S2",
+  "episode": "E074",
+  "episode_number": 74,
+  "episode_title": "Trial of the Voice",
+  "episode_title_te": "మౌన పరీక్ష",
+  "scene": 2,
+  "canonical_location": "Shrine",
+  "canonical_previous_location": "Desert shrine · dawn",
+  "canonical_next_location": "Dunes",
+  "canonical_episode_opening_location": "Desert shrine · dawn",
+  "canonical_source_sha256": "fd6a4352a2170c08707dcca2cf1b90292bc817480b9017d605fef559055a40fa",
+  "canonical_source_blob_sha1": "94df9e169522e3aef9c34554fd0337f1f09e6887",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E074_S2_B1",
+      "action": "He places cracked bell on ground and listens to desert echo without responding to illusion. His hands slowly relax; Tata observes.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E074_S2_B2",
+      "action": "Tata says the trial is not about denying grief. Krishna puts the bell on the ground, closes his mouth, and lets the echo pass without chasing it.",
+      "camera": "Time passage through leaves of sand and expression changes.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E074_S2_B3",
+      "action": "The echo loses clarity; silence opens a path. Krishna looks at Tata and exhales, no forced extra magic demonstration.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Echo decays, stillness.",
+  "layout_family": "desert_shrine",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E074_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "desert_shrine",
+    "title": "Desert shrine",
+    "ground": "sand",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.3,
+        "y": 1.1,
+        "w": 5.4,
+        "h": 5.5,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Weathered platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.2,
+        "y": 1.5,
+        "w": 3.6,
+        "h": 1.65,
+        "height": 1.4,
+        "material": "stone",
+        "label": "Ancient shrine"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.65,
+        "y": 6.4,
+        "w": 2.7,
+        "h": 0.62,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Steps"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 0.8,
+        "y": 0.9,
+        "w": 2.2,
+        "h": 5.1,
+        "height": 0.55,
+        "material": "sand",
+        "label": "Dune windbreak"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 9.3,
+        "y": 3.1,
+        "w": 2.0,
+        "h": 3.2,
+        "height": 0.55,
+        "material": "sand",
+        "label": "Dune windbreak"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.65,
+        "y": 2.0,
+        "w": 0.3,
+        "h": 3.0,
+        "height": 0.8,
+        "material": "stone",
+        "label": "Standing fragment"
+      }
+    ]
+  },
+  "focus_feature_id": "P02",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

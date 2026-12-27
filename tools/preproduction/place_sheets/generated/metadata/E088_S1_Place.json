@@ -1,0 +1,129 @@
+{
+  "place_sheet_id": "E088_S1",
+  "episode": "E088",
+  "episode_number": 88,
+  "episode_title": "The Fall of the Sky",
+  "episode_title_te": "కూలిన నగరం",
+  "scene": 1,
+  "canonical_location": "Akashanagari central tower · continuous",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Evacuation ledge",
+  "canonical_episode_opening_location": "Akashanagari central tower · continuous",
+  "canonical_source_sha256": "60df36717c1b9513c16e5080a7f293cace2762cad129292428419968e4bbe8b7",
+  "canonical_source_blob_sha1": "ce9af98e8e5fc8f6c9188bccf04d7aa25b8839ee",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E088_S1_B1",
+      "action": "Sky city tower trembling, families trapped on stair landing. Tata grips cracked bell, Krishna signals evacuation; Tata chooses to ring once.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E088_S1_B2",
+      "action": "Tata rings his bell to buy one heartbeat for people crossing the failing stairs. He falls when the supporting stone gives way; the bell remains in his grip.",
+      "camera": "WS collapsing support, freeze-like fantasy heartbeat effect.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E088_S1_B3",
+      "action": "Families cross in borrowed moment; Tata stumbles as quake resumes. Krishna catches him, keeps lamp safe.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "stone",
+    "ring / boundary",
+    "tower"
+  ],
+  "canonical_time_variant": "continuous",
+  "canonical_audio_palette": "Cracked bell, sound drop, rumble.",
+  "layout_family": "tower",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E088_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "tower",
+    "title": "Central tower / evacuation ledge",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.75,
+        "w": 8.0,
+        "h": 6.5,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Tower floor"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.2,
+        "y": 1.65,
+        "w": 3.6,
+        "h": 3.6,
+        "height": 2.3,
+        "material": "stone",
+        "label": "Tower central core"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.75,
+        "w": 0.38,
+        "h": 6.5,
+        "height": 1.15,
+        "material": "stone",
+        "label": "West rail"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.62,
+        "y": 0.75,
+        "w": 0.38,
+        "h": 6.5,
+        "height": 1.15,
+        "material": "stone",
+        "label": "East rail"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.1,
+        "y": 6.25,
+        "w": 3.8,
+        "h": 1.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Evacuation ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 6.7,
+        "y": 3.1,
+        "w": 2.8,
+        "h": 0.75,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Access route"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Continue preceding approved light/weather state, not an arbitrary reset.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

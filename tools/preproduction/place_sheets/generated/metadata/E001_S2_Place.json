@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E001_S2",
+  "episode": "E001",
+  "episode_number": 1,
+  "episode_title": "Nirbala",
+  "episode_title_te": "నిర్బలుడు",
+  "scene": 2,
+  "canonical_location": "Courtyard",
+  "canonical_previous_location": "Village testing courtyard · morning",
+  "canonical_next_location": "Courtyard exit",
+  "canonical_episode_opening_location": "Village testing courtyard · morning",
+  "canonical_source_sha256": "1031c7875dbfda42a906d1a1cbd662161bf53ef70e4f3ccb50fe253063658de3",
+  "canonical_source_blob_sha1": "9b78894f303821b25599180f6613492ba6190c46",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E001_S2_B1",
+      "action": "Low tracking shot from Krishna's feet through the circle of jeering boys. One imitates the teacher, making his friends laugh; a boy blocks the exit.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E001_S2_B2",
+      "action": "A group of boys laugh. Krishna rubs his right palm as if he can erase the failure. Shiva steps between the boys and the stone.",
+      "camera": "Shot/reverse-shot; hold on Krishna's restrained jaw and Shiva stepping across frame.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E001_S2_B3",
+      "action": "Shiva opens a route instead of striking the boys. Krishna gently pulls his friend's sleeve; they walk out together as the laughs recede.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "stone"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Mocking chatter distant, then two footfalls in sync; restrained strings.",
+  "layout_family": "testing",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E001_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "testing",
+    "title": "Village testing courtyard",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 1.0,
+        "w": 8.0,
+        "h": 6.0,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Court paving"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.9,
+        "y": 2.4,
+        "w": 4.2,
+        "h": 2.4,
+        "height": 0.35,
+        "material": "brick",
+        "label": "Testing dais"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 5.25,
+        "y": 2.85,
+        "w": 1.5,
+        "h": 1.5,
+        "height": 0.8,
+        "material": "stone",
+        "label": "Test stone"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.2,
+        "y": 1.0,
+        "w": 1.2,
+        "h": 5.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Witness shade"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 9.9,
+        "y": 1.0,
+        "w": 1.1,
+        "h": 5.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Queue side"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.35,
+        "height": 1.2,
+        "material": "plaster",
+        "label": "Boundary wall"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

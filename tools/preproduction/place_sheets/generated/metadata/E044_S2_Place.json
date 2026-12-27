@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E044_S2",
+  "episode": "E044",
+  "episode_number": 44,
+  "episode_title": "The Night Library",
+  "episode_title_te": "రాత్రి గ్రంథాలయం",
+  "scene": 2,
+  "canonical_location": "Shelves",
+  "canonical_previous_location": "Ledger room · midnight",
+  "canonical_next_location": "Room doorway",
+  "canonical_episode_opening_location": "Ledger room · midnight",
+  "canonical_source_sha256": "90902af064aefae73ef0d13e0e9013750c54a3883a5ffef2b1e7a5cd1c4eca44",
+  "canonical_source_blob_sha1": "e8930cb89f79e1b23d65e2fff95118398661bd79",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E044_S2_B1",
+      "action": "Close on Pūrṇa-Nādi drawing, Krishna reads aloud cautiously; diagram shows seven linked pathways and multiple elemental symbols.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E044_S2_B2",
+      "action": "He reads a forbidden description of Pūrṇa-Nādi, a body capable of carrying every spiritual element. He finds his father's signature at the bottom.",
+      "camera": "Macro signature and matching seal shape.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E044_S2_B3",
+      "action": "He memorizes father's name and drawing, hears the door creak. He returns page as found rather than take it.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Paper rustle, revelation chord.",
+  "layout_family": "ledger",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E044_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledger",
+    "title": "Academy ledger room / alcove",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 10.0,
+        "h": 6.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Record room floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.45,
+        "w": 10.0,
+        "h": 0.35,
+        "height": 2.45,
+        "material": "plaster",
+        "label": "Back wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.0,
+        "w": 1.35,
+        "h": 5.05,
+        "height": 2.0,
+        "material": "wood",
+        "label": "Ledger shelves west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.3,
+        "y": 1.0,
+        "w": 1.35,
+        "h": 5.05,
+        "height": 2.0,
+        "material": "wood",
+        "label": "Ledger shelves east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.7,
+        "w": 3.6,
+        "h": 1.65,
+        "height": 0.65,
+        "material": "wood",
+        "label": "Ledger worktable"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 5.05,
+        "y": 3.1,
+        "w": 1.2,
+        "h": 0.65,
+        "height": 0.08,
+        "material": "cloth",
+        "label": "Open record"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.65,
+        "w": 2.5,
+        "h": 0.4,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Room doorway"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

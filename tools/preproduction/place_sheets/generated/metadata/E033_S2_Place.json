@@ -1,0 +1,136 @@
+{
+  "place_sheet_id": "E033_S2",
+  "episode": "E033",
+  "episode_number": 33,
+  "episode_title": "The Envoy",
+  "episode_title_te": "దూత",
+  "scene": 2,
+  "canonical_location": "Pavilion",
+  "canonical_previous_location": "Festival pavilion · afternoon",
+  "canonical_next_location": "Village lane · sunset",
+  "canonical_episode_opening_location": "Festival pavilion · afternoon",
+  "canonical_source_sha256": "26f5ec5e60e8f3293a6311ab7182344255d9b140db0357d346441dd26dc36fd9",
+  "canonical_source_blob_sha1": "1f28d89743049585432bfb10fe2a761126838535",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E033_S2_B1",
+      "action": "Ila tests mirror on envoy and Shiva first, briefly shows silhouettes' energy patterns. She turns its angle toward Krishna.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E033_S2_B2",
+      "action": "Ila raises her silver mirror. Shiva's image appears clearly; the place where Krishna stands is blank. She lowers the mirror and sees him in person.",
+      "camera": "Close reflection with blank region; tilt to real Krishna.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E033_S2_B3",
+      "action": "Krishna moves left and right; mirror remains blank. Ila lowers it, breathes out and refrains from accusing.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Silver chord, room hush.",
+  "layout_family": "pavilion",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E033_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pavilion",
+    "title": "Festival pavilion",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.1,
+        "y": 1.15,
+        "w": 7.8,
+        "h": 5.7,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Pavilion platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.2,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.4,
+        "material": "wood",
+        "label": "Post NW"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 9.3,
+        "y": 1.2,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.4,
+        "material": "wood",
+        "label": "Post NE"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.2,
+        "y": 6.25,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.4,
+        "material": "wood",
+        "label": "Post SW"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 9.3,
+        "y": 6.25,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.4,
+        "material": "wood",
+        "label": "Post SE"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.7,
+        "y": 2.15,
+        "w": 4.6,
+        "h": 1.15,
+        "height": 0.55,
+        "material": "wood",
+        "label": "Meeting bench"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.8,
+        "w": 2.6,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Front steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E028_S2",
+  "episode": "E028",
+  "episode_number": 28,
+  "episode_title": "The Dirty Match",
+  "episode_title_te": "గంట తర్వాత",
+  "scene": 2,
+  "canonical_location": "Ring",
+  "canonical_previous_location": "Sparring ring · day",
+  "canonical_next_location": "Ring exit",
+  "canonical_episode_opening_location": "Sparring ring · day",
+  "canonical_source_sha256": "a422128fc65ea30708db1157ff123da406802375ab4b263f125532f67a9eb4ce",
+  "canonical_source_blob_sha1": "b5f40aa0cec0e7c460f1de72795f8f5209586f4b",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E028_S2_B1",
+      "action": "CU opponent strikes illegally; keep injury non-graphic. Krishna bends knees and protects his right arm. Shiva drops bow bag and runs.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E028_S2_B2",
+      "action": "The opponent strikes after the gong; Krishna's right arm buckles. Shiva rushes forward, furious, but Krishna catches his scarf with the uninjured hand.",
+      "camera": "Side action with referee stepping in; CU injured arm supported.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E028_S2_B3",
+      "action": "Krishna stops Shiva from retaliating; referee escorts offender out, officials fetch help. Krishna tries to hide wince.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "gong"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Crowd gasp, bell, restrained tension.",
+  "layout_family": "ring",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E028_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ring",
+    "title": "Sparring practice ring",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.3,
+        "y": 1.1,
+        "w": 7.4,
+        "h": 5.8,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Round ring"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 2.75,
+        "y": 1.5,
+        "w": 6.5,
+        "h": 5.0,
+        "height": 0.04,
+        "material": "earth",
+        "label": "Action ground"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Spectator bench"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Marshal edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 6.4,
+        "w": 2.0,
+        "h": 0.6,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Ring steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

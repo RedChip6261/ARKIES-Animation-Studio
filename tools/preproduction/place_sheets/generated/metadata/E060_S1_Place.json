@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E060_S1",
+  "episode": "E060",
+  "episode_number": 60,
+  "episode_title": "Vishakha",
+  "episode_title_te": "విశాఖ",
+  "scene": 1,
+  "canonical_location": "Village pond · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Bank",
+  "canonical_episode_opening_location": "Village pond · night",
+  "canonical_source_sha256": "ef4f99ba9a2ab128d0433fbb0cca0620c3eaa26ee81d296201219ca289bf337b",
+  "canonical_source_blob_sha1": "5373cfb3f038ef075c0995afefa0cfd2fabfc57d",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E060_S1_B1",
+      "action": "Wide pond thick fantasy mist, Vishakha's silhouette appears beside shoreline; Krishna calls out, Shiva positions near shelter.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E060_S1_B2",
+      "action": "Green mist hangs over the water. Vishakha stands on the bank with curved fantasy weapons and a small medicine vial held close to her body.",
+      "camera": "MS Vishakha with vial and weapons, keep threats non-graphic.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E060_S1_B3",
+      "action": "Vishakha looks at Krishna's lamp, gestures for him to place it down; he refuses while rescue route stays open.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "pond / water",
+    "shelter / tent"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Green magical hiss, low drum.",
+  "layout_family": "pond",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E060_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pond",
+    "title": "Village pond and bank",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 8.9,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "water",
+        "label": "Pond surface"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.5,
+        "y": 3.2,
+        "w": 1.0,
+        "h": 1.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Reed edge west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 5.0,
+        "w": 2.8,
+        "h": 1.4,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Bank ledge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.3,
+        "y": 6.1,
+        "w": 9.0,
+        "h": 1.35,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Bank path"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.3,
+        "w": 0.9,
+        "h": 0.95,
+        "height": 2.0,
+        "material": "tree",
+        "label": "Bank shade"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.2,
+        "w": 1.6,
+        "h": 0.65,
+        "height": 0.1,
+        "material": "grass",
+        "label": "Reed shallows"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

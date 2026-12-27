@@ -1,0 +1,148 @@
+{
+  "place_sheet_id": "E068_S1",
+  "episode": "E068",
+  "episode_number": 68,
+  "episode_title": "Tata's Return",
+  "episode_title_te": "తాత తిరిగొచ్చాడు",
+  "scene": 1,
+  "canonical_location": "Roadside shelter · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Shelter",
+  "canonical_episode_opening_location": "Roadside shelter · morning",
+  "canonical_source_sha256": "68d11ff89b8957f7c716097cdc8e15facaf1ced7274a9ed727ed515389e857c6",
+  "canonical_source_blob_sha1": "0daea058036ca45987bf50fee654f1a9ebd474b2",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E068_S1_B1",
+      "action": "Shelter: Tata sits near memorial, places cracked bell between boys, confesses old confrontation; Krishna listens, angry and sad.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E068_S1_B2",
+      "action": "Tata bows before Lakshmi's memorial and tells the boys he once faced Kalanemi but chose to hide the bell rather than risk confronting him.",
+      "camera": "CU bell crack, Tata unable to meet gaze.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E068_S1_B3",
+      "action": "Tata describes his failure without excuses, says he was afraid to reveal Krishna's seal; Shiva watches mentor honestly admit fault.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "shelter / tent"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Bell scrape, somber strings.",
+  "layout_family": "road_shelter",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E068_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "road_shelter",
+    "title": "Roadside rain shelter",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 5.3,
+        "w": 10.0,
+        "h": 1.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.1,
+        "y": 1.0,
+        "w": 7.8,
+        "h": 3.9,
+        "height": 0.23,
+        "material": "stone",
+        "label": "Shelter platform"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 1.05,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.2,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.4,
+        "y": 4.5,
+        "w": 0.4,
+        "h": 0.4,
+        "height": 2.2,
+        "material": "wood",
+        "label": "Post"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 3.1,
+        "y": 1.2,
+        "w": 5.8,
+        "h": 0.4,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Shelter back wall"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 3.4,
+        "y": 2.0,
+        "w": 2.7,
+        "h": 1.0,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Bench"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

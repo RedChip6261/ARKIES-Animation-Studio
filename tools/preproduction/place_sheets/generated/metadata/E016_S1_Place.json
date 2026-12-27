@@ -1,0 +1,159 @@
+{
+  "place_sheet_id": "E016_S1",
+  "episode": "E016",
+  "episode_number": 16,
+  "episode_title": "Chinni's Secret",
+  "episode_title_te": "చిన్ని రహస్యం",
+  "scene": 1,
+  "canonical_location": "Temple alcove · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Altar",
+  "canonical_episode_opening_location": "Temple alcove · night",
+  "canonical_source_sha256": "b73fdb2d1ebc36342677b90f00ea6c01983f304952a54085627308f38618e4c9",
+  "canonical_source_blob_sha1": "768a4934664efc328f7f3c8f24ae376d5c995a91",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E016_S1_B1",
+      "action": "Temple niche, Chinni sniffs a whole peanut, then moves past it repeatedly toward Krishna's closed hand. Krishna chuckles.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E016_S1_B2",
+      "action": "Krishna offers Chinni a peanut. She ignores it and climbs onto his closed hand, searching for the heat inside.",
+      "camera": "Ground CU on nose and paw; tilt to fist.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E016_S1_B3",
+      "action": "Chinni presses her ears flat as the ember pulses stronger; Krishna relaxes his palm so she calms down.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "fire / ember",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Cub chirps, tiny paw taps, ember hum.",
+  "layout_family": "temple",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E016_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple",
+    "title": "Temple mandapam / altar",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.9,
+        "w": 9.8,
+        "h": 6.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Mandapam floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.4,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Rear sanctum wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.25,
+        "w": 3.1,
+        "h": 1.8,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Altar plinth"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.4,
+        "y": 1.5,
+        "w": 1.2,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Altar object"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.5,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar east"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.5,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.55,
+        "w": 3.4,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Temple threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

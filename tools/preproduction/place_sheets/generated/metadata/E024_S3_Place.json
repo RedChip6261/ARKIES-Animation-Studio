@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E024_S3",
+  "episode": "E024",
+  "episode_number": 24,
+  "episode_title": "Registration",
+  "episode_title_te": "సంతకం",
+  "scene": 3,
+  "canonical_location": "Practice track",
+  "canonical_previous_location": "Booth",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Registration booth · morning",
+  "canonical_source_sha256": "f8b446495aea6088b3d2480730fced93f386cad2476eeb01ce70fb7eba3f6920",
+  "canonical_source_blob_sha1": "59b2a00b6086682577dd171759cf97ec256a84b4",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E024_S3_B1",
+      "action": "Practice track, boy trips over sandal, Krishna kneels and ties it while Shiva checks race markers.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E024_S3_B2",
+      "action": "Krishna studies the course, notices a little boy struggling to tie his sandal, and kneels to help. A horn signals tomorrow's race.",
+      "camera": "WS child runs ahead; rack to starting banner.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E024_S3_B3",
+      "action": "Krishna tests a few steps quietly, slows to match the child, then puts his hands on hips. He sees a rival watching from a pavilion.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "race marker",
+    "dune / sand"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Running feet, starting horn echo.",
+  "layout_family": "race",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E024_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "race",
+    "title": "Festival race course",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.6,
+        "y": 1.1,
+        "w": 10.8,
+        "h": 5.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Race field"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.2,
+        "y": 1.55,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 1"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.2,
+        "y": 2.9,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 2"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.2,
+        "y": 4.25,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 3"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.2,
+        "w": 0.35,
+        "h": 5.4,
+        "height": 0.1,
+        "material": "cloth",
+        "label": "Start line"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.2,
+        "w": 0.35,
+        "h": 5.4,
+        "height": 0.1,
+        "material": "cloth",
+        "label": "Finish line"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.0,
+        "y": 0.2,
+        "w": 4.0,
+        "h": 0.5,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Spectator strip"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

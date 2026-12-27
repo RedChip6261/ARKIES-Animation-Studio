@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E007_S1",
+  "episode": "E007",
+  "episode_number": 7,
+  "episode_title": "The Narrow Plank",
+  "episode_title_te": "ఒక్క పలక",
+  "scene": 1,
+  "canonical_location": "Pond crossing · afternoon",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Crossing",
+  "canonical_episode_opening_location": "Pond crossing · afternoon",
+  "canonical_source_sha256": "424082ec83b62fe5afb3b45e2ccd5132bc662eda97d4a76c8a46bd7d25e4d769",
+  "canonical_source_blob_sha1": "4db33790f7489e2e957855c95c8ff2d9ee932641",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E007_S1_B1",
+      "action": "WS swollen pond, floating leaves strike bridge posts. Shiva tests the plank with his foot; Krishna takes the bow bag.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E007_S1_B2",
+      "action": "Floodwater has washed away part of a little bridge. Only one plank connects the banks. Shiva tries to lead while carrying his bow bag.",
+      "camera": "Tracking profile; insert bag transfer and foot placement.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E007_S1_B3",
+      "action": "Shiva edges forward sideways, reaches for the far post but plank dips. Krishna braces himself on the near post.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "race marker",
+    "bridge"
+  ],
+  "canonical_time_variant": "afternoon",
+  "canonical_audio_palette": "Water, timber creak, restrained pulse.",
+  "layout_family": "pond_crossing",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E007_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pond_crossing",
+    "title": "Pond causeway / crossing",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.6,
+        "y": 0.85,
+        "w": 10.8,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "water",
+        "label": "Water body"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.25,
+        "w": 2.5,
+        "h": 7.5,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Causeway"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.5,
+        "y": 5.9,
+        "w": 3.2,
+        "h": 0.7,
+        "height": 0.12,
+        "material": "brick",
+        "label": "Near bank step"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.5,
+        "y": 0.5,
+        "w": 3.2,
+        "h": 0.7,
+        "height": 0.12,
+        "material": "brick",
+        "label": "Far bank step"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 1.2,
+        "y": 1.8,
+        "w": 1.4,
+        "h": 2.2,
+        "height": 0.2,
+        "material": "grass",
+        "label": "Reed margin"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 9.5,
+        "y": 5.2,
+        "w": 1.0,
+        "h": 1.5,
+        "height": 0.2,
+        "material": "grass",
+        "label": "Reed margin"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

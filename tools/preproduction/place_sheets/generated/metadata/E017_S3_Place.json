@@ -1,0 +1,161 @@
+{
+  "place_sheet_id": "E017_S3",
+  "episode": "E017",
+  "episode_number": 17,
+  "episode_title": "The Cracked Bell",
+  "episode_title_te": "చీలిన గంట",
+  "scene": 3,
+  "canonical_location": "Altar",
+  "canonical_previous_location": "Courtyard",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Temple courtyard · dusk",
+  "canonical_source_sha256": "c509bae741b6301df155e34b40bdad0f925697ae763c5029144164eaa97147b6",
+  "canonical_source_blob_sha1": "f61f9016b0bf7354f3b18d1e1b7e5dc0880d53d0",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E017_S3_B1",
+      "action": "Low side dolly altar; Tata asks Krishna when he would use a single heartbeat, Krishna thinks of someone falling.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E017_S3_B2",
+      "action": "Tata grips his aching wrist. Krishna brings water, noticing the old man's effort.",
+      "camera": "Two-shot with bell foreground, pause for thought.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E017_S3_B3",
+      "action": "Krishna steadies the bell for Tata instead of taking it. A faint crack line catches the lamplight, foreshadowing its final use.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "temple / altar",
+    "pond / water",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Water, bronze scrape, solemn bell motif.",
+  "layout_family": "temple",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E017_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple",
+    "title": "Temple mandapam / altar",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.9,
+        "w": 9.8,
+        "h": 6.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Mandapam floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.4,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Rear sanctum wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.25,
+        "w": 3.1,
+        "h": 1.8,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Altar plinth"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.4,
+        "y": 1.5,
+        "w": 1.2,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Altar object"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.5,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar east"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.5,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.55,
+        "w": 3.4,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Temple threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

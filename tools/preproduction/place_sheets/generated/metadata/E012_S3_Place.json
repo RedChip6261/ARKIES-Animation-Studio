@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E012_S3",
+  "episode": "E012",
+  "episode_number": 12,
+  "episode_title": "Breath Count",
+  "episode_title_te": "శ్వాసల లెక్క",
+  "scene": 3,
+  "canonical_location": "Temple steps",
+  "canonical_previous_location": "Moonlit altar",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Temple floor · night",
+  "canonical_source_sha256": "447ba2cc22968d86717901c1ac379fa0c94b96c39a2f0993fc836067649787fa",
+  "canonical_source_blob_sha1": "976889e715a6646e719ce9f7cd191d13c9a2f687",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E012_S3_B1",
+      "action": "WS temple steps; Tata hands Krishna water, points toward morning sky, Krishna gets up stiffly and stretches.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E012_S3_B2",
+      "action": "A tiny warmth spreads along Krishna's forearm. Tata warns him not to mistake endurance for mastery.",
+      "camera": "MS forearm under sleeve, then Chinni walking beside him.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E012_S3_B3",
+      "action": "Krishna tests his palm in the cool air; the line fades. He hides it beneath cloth as a distant village bell calls the morning.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "pond / water"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Morning birds, fabric rustle, faint rising tone.",
+  "layout_family": "temple_steps",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E012_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_steps",
+    "title": "Temple entrance and steps",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.5,
+        "y": 0.7,
+        "w": 9.0,
+        "h": 3.3,
+        "height": 0.75,
+        "material": "stone",
+        "label": "Entry platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.6,
+        "w": 4.4,
+        "h": 0.6,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Door frame"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.0,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Step 3"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.7,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Step 2"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.6,
+        "y": 5.4,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.17,
+        "material": "stone",
+        "label": "Step 1"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.5,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.85,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar east"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

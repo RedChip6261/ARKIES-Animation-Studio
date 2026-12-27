@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E017_S1",
+  "episode": "E017",
+  "episode_number": 17,
+  "episode_title": "The Cracked Bell",
+  "episode_title_te": "చీలిన గంట",
+  "scene": 1,
+  "canonical_location": "Temple courtyard · dusk",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Courtyard",
+  "canonical_episode_opening_location": "Temple courtyard · dusk",
+  "canonical_source_sha256": "c509bae741b6301df155e34b40bdad0f925697ae763c5029144164eaa97147b6",
+  "canonical_source_blob_sha1": "f61f9016b0bf7354f3b18d1e1b7e5dc0880d53d0",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E017_S1_B1",
+      "action": "Temple courtyard: Tata picks a dry leaf and raises the bell. Krishna attempts to lift his own hand with unnecessary haste; Tata signals him to wait.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E017_S1_B2",
+      "action": "Tata holds a falling banyan leaf above Krishna's palm and lifts the cracked bell. Chinni watches the leaf.",
+      "camera": "Macro leaf release; slow-motion perception only in the supernatural field.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E017_S1_B3",
+      "action": "After time resumes, Krishna catches the leaf in his palm and looks from the leaf to the still-swinging bell.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "tree / roots"
+  ],
+  "canonical_time_variant": "dusk",
+  "canonical_audio_palette": "Cracked bronze note, brief sound drop, leaf landing.",
+  "layout_family": "temple_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E017_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_court",
+    "title": "Temple courtyard",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.6,
+        "y": 1.3,
+        "w": 8.8,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Courtyard court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.4,
+        "y": 0.5,
+        "w": 7.2,
+        "h": 1.3,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Temple facade"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.6,
+        "y": 0.3,
+        "w": 2.8,
+        "h": 0.45,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Entrance"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.5,
+        "y": 2.5,
+        "w": 1.4,
+        "h": 1.4,
+        "height": 0.55,
+        "material": "bronze",
+        "label": "Stone urn"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 1.6,
+        "y": 1.2,
+        "w": 0.32,
+        "h": 5.6,
+        "height": 1.3,
+        "material": "stone",
+        "label": "Low boundary"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.2,
+        "w": 0.32,
+        "h": 5.6,
+        "height": 1.3,
+        "material": "stone",
+        "label": "Low boundary"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Warm low-angle key, cooler ambient fill; maintain direction across cuts.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

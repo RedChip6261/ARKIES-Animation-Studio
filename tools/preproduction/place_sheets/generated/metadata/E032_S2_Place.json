@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E032_S2",
+  "episode": "E032",
+  "episode_number": 32,
+  "episode_title": "Shiva vs Karthik",
+  "episode_title_te": "ఆఖరి పోటీ",
+  "scene": 2,
+  "canonical_location": "Arena",
+  "canonical_previous_location": "Festival arena · day",
+  "canonical_next_location": "Arena edge",
+  "canonical_episode_opening_location": "Festival arena · day",
+  "canonical_source_sha256": "6ae70c72aaeb5bf23b831ccf1b6cc669e2e9a1517ebcb9ca236c36e1c0e0f35a",
+  "canonical_source_blob_sha1": "82c9f7c0aefc5d720b4dd90dab97468c302e1ebc",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E032_S2_B1",
+      "action": "Karthik closes, Shiva shifts and chooses earth impact in fantasy duel. Dust lifts and both lose balance.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E032_S2_B2",
+      "action": "Karthik closes the distance; Shiva aims his last arrow at the ground instead of his opponent. A controlled spiritual impact lifts dust and unbalances both fighters.",
+      "camera": "Low dust silhouette, reaction knees contact ground.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E032_S2_B3",
+      "action": "Judges raise hands; fighters lower equipment and stand with help. Krishna jumps then protects arm.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "archery target"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Fantasy impact, gong, applause.",
+  "layout_family": "ring",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E032_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ring",
+    "title": "Sparring practice ring",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.3,
+        "y": 1.1,
+        "w": 7.4,
+        "h": 5.8,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Round ring"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 2.75,
+        "y": 1.5,
+        "w": 6.5,
+        "h": 5.0,
+        "height": 0.04,
+        "material": "earth",
+        "label": "Action ground"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Spectator bench"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Marshal edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 6.4,
+        "w": 2.0,
+        "h": 0.6,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Ring steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

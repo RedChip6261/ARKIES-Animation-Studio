@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E086_S2",
+  "episode": "E086",
+  "episode_number": 86,
+  "episode_title": "The Blind Corner",
+  "episode_title_te": "గోడ మలుపు",
+  "scene": 2,
+  "canonical_location": "Corner",
+  "canonical_previous_location": "Fortress bend · night",
+  "canonical_next_location": "Outer stairs",
+  "canonical_episode_opening_location": "Fortress bend · night",
+  "canonical_source_sha256": "92799a4c8bd72047a84033ceb90a89079ee3eb66b8ea2b75f0b65b9a7fc591b8",
+  "canonical_source_blob_sha1": "5b663cfa9d1b5817dad58e5927c3558d6c30317b",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E086_S2_B1",
+      "action": "They cross through open service passage, Karthik carries conch carefully. Vishakha steadies sister; Ila points to exit visible ahead.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E086_S2_B2",
+      "action": "Ila uses the mirror as a normal reflector around the stone bend. They spot guards turning away and cross into a service passage with Karthik.",
+      "camera": "Low tracking through passage, cut to guard shadows receding.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E086_S2_B3",
+      "action": "They reach stairwell unharmed and check sister before leaving. Ila folds mirror, chooses path by actual signs.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "stone",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Stone steps, relief mixed suspense.",
+  "layout_family": "fortress_corridor",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E086_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_corridor",
+    "title": "Fortress corridor / turn",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.0,
+        "y": 0.3,
+        "w": 5.9,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Corridor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.45,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.9,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.0,
+        "y": 2.45,
+        "w": 1.3,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Blind recess"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.6,
+        "y": 5.4,
+        "w": 1.3,
+        "h": 0.45,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Gate recess"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.5,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Arch"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.65,
+        "y": 6.9,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Exit"
+      }
+    ]
+  },
+  "focus_feature_id": "P02",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E021_S3",
+  "episode": "E021",
+  "episode_number": 21,
+  "episode_title": "Shiva Follows",
+  "episode_title_te": "వేర్ల వెనుక",
+  "scene": 3,
+  "canonical_location": "Forest edge · dawn",
+  "canonical_previous_location": "Banyan roots",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village lane · midnight",
+  "canonical_source_sha256": "2a8c81107f65a72777a6f26ac498d6daa1604d02c1022c999d96c57cd6e6fe34",
+  "canonical_source_blob_sha1": "a9334303d1a740fc65150c3325f60eca8502a9e5",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E021_S3_B1",
+      "action": "Dawn shift; Krishna emerges dusty from another route and sees Shiva sitting awake. He stumbles in surprise.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E021_S3_B2",
+      "action": "Shiva waits beside the sandals until Krishna emerges from another path. He does not confront him.",
+      "camera": "Two-shot, Shiva stands, brushes dust off his knee.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E021_S3_B3",
+      "action": "Shiva hands Krishna the sandals without demanding an explanation. Krishna feels guilty and promises to walk home with him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "dune / sand"
+  ],
+  "canonical_time_variant": "dawn",
+  "canonical_audio_palette": "Morning birds, soft shared footsteps, unresolved flute.",
+  "layout_family": "forest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E021_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "forest",
+    "title": "Forest edge / footpath",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.7,
+        "y": 0.0,
+        "w": 2.3,
+        "h": 8.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Forest path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.6,
+        "y": 0.7,
+        "w": 3.5,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 8.1,
+        "y": 0.4,
+        "w": 3.3,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 1.2,
+        "y": 4.8,
+        "w": 3.0,
+        "h": 2.7,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Tree group"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 8.4,
+        "y": 5.1,
+        "w": 3.0,
+        "h": 2.5,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Edge vegetation"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 3.2,
+        "w": 3.8,
+        "h": 1.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open clearing"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E056_S2",
+  "episode": "E056",
+  "episode_number": 56,
+  "episode_title": "News from Home",
+  "episode_title_te": "ఊరి కబురు",
+  "scene": 2,
+  "canonical_location": "Roadside",
+  "canonical_previous_location": "Southern academy road · afternoon",
+  "canonical_next_location": "Academy stairs",
+  "canonical_episode_opening_location": "Southern academy road · afternoon",
+  "canonical_source_sha256": "7a71db12a47fd955e1838a671fc17a24a37896db59c3ddb7eb1632ad4fd45b18",
+  "canonical_source_blob_sha1": "490c81bcc6c65816fbfa58ceaed3bb9064f4bf47",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E056_S2_B1",
+      "action": "Service room, Krishna wraps diya, puts food and water in bag; Shiva takes bow and asks Acharya permission to leave.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E056_S2_B2",
+      "action": "The traveller describes strange silence and villagers losing spiritual strength. Krishna grabs the wrapped diya and packs a small bag.",
+      "camera": "OTS approval, travelling equipment.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E056_S2_B3",
+      "action": "Dronavarma tells them to rescue rather than confront danger alone, dispatches news along road. Boys promise to return.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "pond / water",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Cloth ties, urgent percussion.",
+  "layout_family": "mountain_road",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E056_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_road",
+    "title": "Mountain road / southern path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.2,
+        "w": 3.1,
+        "h": 7.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Mountain road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.2,
+        "y": 0.6,
+        "w": 3.7,
+        "h": 6.8,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Rock face west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.2,
+        "w": 3.3,
+        "h": 5.3,
+        "height": 2.1,
+        "material": "stone",
+        "label": "Rock face east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.1,
+        "y": 5.8,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Rocky edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 2.1,
+        "w": 1.0,
+        "h": 1.1,
+        "height": 1.35,
+        "material": "tree",
+        "label": "Brush"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.05,
+        "y": 4.55,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.2,
+        "material": "tree",
+        "label": "Sparse vegetation"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

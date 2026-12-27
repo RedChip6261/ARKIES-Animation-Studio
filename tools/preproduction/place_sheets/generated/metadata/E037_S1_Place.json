@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E037_S1",
+  "episode": "E037",
+  "episode_number": 37,
+  "episode_title": "The Gates",
+  "episode_title_te": "నీళ్ల ద్వారం",
+  "scene": 1,
+  "canonical_location": "Road to Tejaswi Peetham · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Water stairs",
+  "canonical_episode_opening_location": "Road to Tejaswi Peetham · morning",
+  "canonical_source_sha256": "389316de45b67ab984a5de926d7a7e074858cdc510da192e85beccc380a32807",
+  "canonical_source_blob_sha1": "842c2686b9611065a056ecb3a42d52e9fb63693e",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E037_S1_B1",
+      "action": "WS rising hill academy; Shiva reaches upper gate with scroll, Krishna admires tall sandstone architecture and crowded trainees.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E037_S1_B2",
+      "action": "Krishna and Shiva reach a magnificent hill academy. Shiva shows his scroll at the main gate; monks direct Krishna toward lower service stairs.",
+      "camera": "Tracking between student gate and lower water entrance.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E037_S1_B3",
+      "action": "Krishna points to service sign and turns down steps, waving to Shiva not to worry. A servant hands him empty pots.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "door / gate",
+    "dune / sand"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Gate chatter, footsteps, expansive flute.",
+  "layout_family": "mountain_road",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E037_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_road",
+    "title": "Mountain road / southern path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.2,
+        "w": 3.1,
+        "h": 7.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Mountain road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.2,
+        "y": 0.6,
+        "w": 3.7,
+        "h": 6.8,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Rock face west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.2,
+        "w": 3.3,
+        "h": 5.3,
+        "height": 2.1,
+        "material": "stone",
+        "label": "Rock face east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.1,
+        "y": 5.8,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Rocky edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 2.1,
+        "w": 1.0,
+        "h": 1.1,
+        "height": 1.35,
+        "material": "tree",
+        "label": "Brush"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.05,
+        "y": 4.55,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.2,
+        "material": "tree",
+        "label": "Sparse vegetation"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,132 @@
+{
+  "place_sheet_id": "E090_S1",
+  "episode": "E090",
+  "episode_number": 90,
+  "episode_title": "Pātāla-Dvāra",
+  "episode_title_te": "పాతాళ ద్వారం",
+  "scene": 1,
+  "canonical_location": "Pātāla-Dvāra entrance · dawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Underground passage",
+  "canonical_episode_opening_location": "Pātāla-Dvāra entrance · dawn",
+  "canonical_source_sha256": "23e6703b2cde2829b4c4382d3d2a274e4f50e8ef59acfdda8d338745e974f2d1",
+  "canonical_source_blob_sha1": "fe9903091eb7138da49c6858e291a9da023d5767",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E090_S1_B1",
+      "action": "Stone lotus gate opens under diya glow, stairs spiral into darkness. Krishna tests first step; Shiva loops return rope to stable post in fantasy realm.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E090_S1_B2",
+      "action": "Krishna, Shiva and Chinni descend into a spiral stairway beneath the stone lotus. Their lamp illuminates only a few steps.",
+      "camera": "Wide stair descent, low lamp trail.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E090_S1_B3",
+      "action": "Chinni peeks from pouch, Shiva checks route marks; Krishna calls father only when footsteps stop.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "door / gate",
+    "stone",
+    "registration table",
+    "rope / chain",
+    "lotus",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "dawn",
+  "canonical_audio_palette": "Cavern echo, rope, footsteps.",
+  "layout_family": "patala_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E090_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_gate",
+    "title": "Pātāla-Dvāra entrance and deep gate",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.85,
+        "w": 8.0,
+        "h": 6.2,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Gate terrace"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.6,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "West rock pier"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.4,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "East rock pier"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.6,
+        "y": 1.1,
+        "w": 2.8,
+        "h": 0.55,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Deep gate aperture"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.0,
+        "y": 3.2,
+        "w": 4.0,
+        "h": 2.7,
+        "height": 0.1,
+        "material": "light",
+        "label": "Threshold focal zone"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.85,
+        "w": 3.4,
+        "h": 0.65,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Approach steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P06",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

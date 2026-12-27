@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E008_S1",
+  "episode": "E008",
+  "episode_number": 8,
+  "episode_title": "A Bell in the Night",
+  "episode_title_te": "రాత్రి గంట",
+  "scene": 1,
+  "canonical_location": "Krishna's room · midnight",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Forest edge",
+  "canonical_episode_opening_location": "Krishna's room · midnight",
+  "canonical_source_sha256": "2e6b4db133e54e394e3a9dc9a6c3be7e55666d56ee1650842ffd70b11f641170",
+  "canonical_source_blob_sha1": "8eb1341d1e0a518a1b47a4fb5651919236e3640e",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E008_S1_B1",
+      "action": "Interior night: pan from dark window to sleeping Krishna. The bell jolts him awake; Chinni sits alert by the blanket.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E008_S1_B2",
+      "action": "A single cracked bell note cuts through the crickets. Krishna wakes; Chinni's ears stand upright. The sound stops before he can call Lakshmi.",
+      "camera": "ECU on ears and eyes, then OTS into dark courtyard.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E008_S1_B3",
+      "action": "He checks Lakshmi asleep, gently closes the door, shields his little oil lamp from the breeze. Chinni waits at the threshold.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate"
+  ],
+  "canonical_time_variant": "midnight",
+  "canonical_audio_palette": "Crickets, night air, distinctive bell tail.",
+  "layout_family": "home_room",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E008_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "home_room",
+    "title": "Small village interior",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.9,
+        "w": 8.8,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "brick",
+        "label": "Interior floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.7,
+        "w": 8.8,
+        "h": 0.35,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Back wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.9,
+        "w": 0.35,
+        "h": 5.8,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Side wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 7.1,
+        "y": 1.45,
+        "w": 2.7,
+        "h": 1.55,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Bed or resting mat"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.5,
+        "y": 1.5,
+        "w": 1.5,
+        "h": 1.2,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Low chest"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 7.3,
+        "y": 0.65,
+        "w": 1.8,
+        "h": 0.32,
+        "height": 0.8,
+        "material": "wood",
+        "label": "Window"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.8,
+        "y": 5.6,
+        "w": 1.3,
+        "h": 0.5,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

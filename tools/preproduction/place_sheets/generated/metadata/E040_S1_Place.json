@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E040_S1",
+  "episode": "E040",
+  "episode_number": 40,
+  "episode_title": "Ila's Mirror Fails",
+  "episode_title_te": "అద్దంలో ఖాళీ",
+  "scene": 1,
+  "canonical_location": "Academy water hall · afternoon",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Corridor",
+  "canonical_episode_opening_location": "Academy water hall · afternoon",
+  "canonical_source_sha256": "e4880966d6070c1edadc4a8a3c2f26710d21d2cc738e3873b144a11c4489ba3c",
+  "canonical_source_blob_sha1": "681c34e19b45b1312f0cf95775e05b880454f365",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E040_S1_B1",
+      "action": "Water hall Ila positions mirror on stand, sees trainee spill predicted, moves bowl to catch it. Krishna observes, impressed.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E040_S1_B2",
+      "action": "Ila watches the mirror show a pot tipping three breaths before it happens. Krishna catches the pot without appearing in its reflection.",
+      "camera": "Shot from mirror to real falling pot Krishna catches.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E040_S1_B3",
+      "action": "Ila turns mirror toward his hand; catches no reflected movement. Krishna steadies the pot and continues.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water"
+  ],
+  "canonical_time_variant": "afternoon",
+  "canonical_audio_palette": "Water splash, silver chime.",
+  "layout_family": "water_hall",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E040_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "water_hall",
+    "title": "Academy water hall",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.65,
+        "w": 10.2,
+        "h": 6.7,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Hall floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.15,
+        "w": 6.0,
+        "h": 4.4,
+        "height": 0.08,
+        "material": "water",
+        "label": "Water practice basin"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.0,
+        "w": 0.8,
+        "h": 4.8,
+        "height": 0.2,
+        "material": "stone",
+        "label": "West basin edge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.0,
+        "y": 1.0,
+        "w": 0.8,
+        "h": 4.8,
+        "height": 0.2,
+        "material": "stone",
+        "label": "East basin edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 5.65,
+        "w": 3.0,
+        "h": 0.7,
+        "height": 0.14,
+        "material": "stone",
+        "label": "Training step"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.2,
+        "w": 0.5,
+        "h": 5.5,
+        "height": 2.25,
+        "material": "stone",
+        "label": "Hall pillar line"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

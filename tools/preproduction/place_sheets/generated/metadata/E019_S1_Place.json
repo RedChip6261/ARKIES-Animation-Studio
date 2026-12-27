@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E019_S1",
+  "episode": "E019",
+  "episode_number": 19,
+  "episode_title": "Ammamma Knows",
+  "episode_title_te": "అమ్మమ్మకి తెలుసు",
+  "scene": 1,
+  "canonical_location": "Forest path · predawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Lakshmi's courtyard · dawn",
+  "canonical_episode_opening_location": "Forest path · predawn",
+  "canonical_source_sha256": "3600fd4112c92fad90b656383421f947e6c041b73d94996e2b1caa2935c69782",
+  "canonical_source_blob_sha1": "a54980a718124627204d7a7bdd4d4cacf301bd2b",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E019_S1_B1",
+      "action": "Pre-dawn path; Krishna staggers home, lamp dimming. Chinni sniffs a covered bowl under a branch and scratches at cloth.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E019_S1_B2",
+      "action": "Krishna finds a covered bowl of buttermilk beside a familiar salty chilli. He recognizes the cloth beneath it.",
+      "camera": "CU familiar stitched cloth, tilt to chilled buttermilk.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E019_S1_B3",
+      "action": "He drinks slowly, notices the salty chilli prepared the way Lakshmi makes it. He wraps the bowl, holds it close.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "clay cup",
+    "lamp / diya",
+    "road / path"
+  ],
+  "canonical_time_variant": "predawn",
+  "canonical_audio_palette": "Wind, bowl lid, gentle flute.",
+  "layout_family": "forest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E019_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "forest",
+    "title": "Forest edge / footpath",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.7,
+        "y": 0.0,
+        "w": 2.3,
+        "h": 8.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Forest path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.6,
+        "y": 0.7,
+        "w": 3.5,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 8.1,
+        "y": 0.4,
+        "w": 3.3,
+        "h": 3.5,
+        "height": 3.0,
+        "material": "tree",
+        "label": "Canopy east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 1.2,
+        "y": 4.8,
+        "w": 3.0,
+        "h": 2.7,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Tree group"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 8.4,
+        "y": 5.1,
+        "w": 3.0,
+        "h": 2.5,
+        "height": 2.6,
+        "material": "tree",
+        "label": "Edge vegetation"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 3.2,
+        "w": 3.8,
+        "h": 1.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open clearing"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

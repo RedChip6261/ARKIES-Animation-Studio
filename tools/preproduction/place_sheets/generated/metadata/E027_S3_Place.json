@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E027_S3",
+  "episode": "E027",
+  "episode_number": 27,
+  "episode_title": "Gravity Arrow",
+  "episode_title_te": "గురుత్వ బాణం",
+  "scene": 3,
+  "canonical_location": "Spectator dais",
+  "canonical_previous_location": "Archery line",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Archery ground · afternoon",
+  "canonical_source_sha256": "c36135c98dc24a0d128375891a5a56993f9078b99a0e4216a9646dbc2244ce07",
+  "canonical_source_blob_sha1": "b8f1c491e76bf9680337dba004d5ca5e5a83bb85",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E027_S3_B1",
+      "action": "MS Karthik descends pavilion steps, inspects score banner, then offers a courteous nod. Shiva bows but keeps eye contact.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E027_S3_B2",
+      "action": "Karthik stands, impressed. Krishna cheers openly. Shiva lifts the bow but then looks toward the sparring arena.",
+      "camera": "CU hands: Shiva grips bow, Krishna touches his shoulder.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E027_S3_B3",
+      "action": "They leave toward arena; a rough contestant watches Krishna's name being called. Shiva glances back to him with concern.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "ring / boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Crowd, drums, tense transition.",
+  "layout_family": "archery",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E027_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "archery",
+    "title": "Archery ground",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 10.0,
+        "h": 6.2,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Archery range"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.4,
+        "y": 1.35,
+        "w": 0.35,
+        "h": 5.25,
+        "height": 0.06,
+        "material": "stone",
+        "label": "Shooting line"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 9.3,
+        "y": 1.6,
+        "w": 1.15,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "wood",
+        "label": "Target A"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 9.3,
+        "y": 3.4,
+        "w": 1.15,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "wood",
+        "label": "Target B"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 9.3,
+        "y": 5.2,
+        "w": 1.15,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "wood",
+        "label": "Target C"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 11.0,
+        "y": 0.9,
+        "w": 0.25,
+        "h": 6.2,
+        "height": 1.3,
+        "material": "wood",
+        "label": "Backstop"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 0.65,
+        "y": 6.3,
+        "w": 3.25,
+        "h": 0.7,
+        "height": 0.36,
+        "material": "stone",
+        "label": "Spectator dais"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E075_S1",
+  "episode": "E075",
+  "episode_number": 75,
+  "episode_title": "Vishakha's Sister",
+  "episode_title_te": "విశాఖ చెల్లి",
+  "scene": 1,
+  "canonical_location": "Shunya Durg · hidden chamber",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Prison corridor",
+  "canonical_episode_opening_location": "Shunya Durg · hidden chamber",
+  "canonical_source_sha256": "d4568ca3d6ceb87ee3892566767e66c3f276eedeb5d9ed2fc4196b3a0b9c834c",
+  "canonical_source_blob_sha1": "377976a40fad6727f7b8806e6d7ca3261b40f87a",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E075_S1_B1",
+      "action": "Fortress chamber Vishakha waits for medicine beside empty throne. Kalanemi keeps vial out of reach until she kneels.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E075_S1_B2",
+      "action": "Vishakha kneels before Kalanemi. He holds a vial of mystical medicine, claiming it will keep her weakened younger sister alive if Vishakha obeys.",
+      "camera": "CU vial hovering near his hand then desperate face.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E075_S1_B3",
+      "action": "He frames it as a bargain, not compassion; she takes it with shaking grip, hides anger.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "throne"
+  ],
+  "canonical_time_variant": "hidden chamber",
+  "canonical_audio_palette": "Glass click, void drone.",
+  "layout_family": "fortress_hidden",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E075_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_hidden",
+    "title": "Hidden fortress chamber",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.65,
+        "w": 9.6,
+        "h": 6.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Chamber floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.35,
+        "w": 9.6,
+        "h": 0.5,
+        "height": 2.55,
+        "material": "dark",
+        "label": "Rear rock wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.8,
+        "w": 0.48,
+        "h": 6.55,
+        "height": 2.55,
+        "material": "dark",
+        "label": "West rock wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.3,
+        "y": 0.8,
+        "w": 0.48,
+        "h": 6.55,
+        "height": 2.55,
+        "material": "dark",
+        "label": "East rock wall"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.0,
+        "w": 3.6,
+        "h": 2.0,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Central chamber focal"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.8,
+        "w": 2.4,
+        "h": 0.45,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Hidden exit"
+      },
+      {
+        "id": "P07",
+        "kind": "C",
+        "x": 8.8,
+        "y": 4.6,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 0.2,
+        "material": "light",
+        "label": "Dim source"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

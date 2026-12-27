@@ -1,0 +1,130 @@
+{
+  "place_sheet_id": "E059_S1",
+  "episode": "E059",
+  "episode_number": 59,
+  "episode_title": "Ash Roads",
+  "episode_title_te": "బూడిద వీధులు",
+  "scene": 1,
+  "canonical_location": "Village main street · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Lakshmi's courtyard",
+  "canonical_episode_opening_location": "Village main street · night",
+  "canonical_source_sha256": "7809d5c5dced10995896ab9f392f81f87742e33e49b873d6903ef2f1807fca87",
+  "canonical_source_blob_sha1": "a329100403033fa93fdd121fa0deee4b770e1fa6",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E059_S1_B1",
+      "action": "Slow dolly along open village doors, Krishna recognizes neighbor's dropped water jar; Shiva kneels at a breathing villager.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E059_S1_B2",
+      "action": "Doors hang open. Cooking embers still glow; no voices answer. Shiva kneels beside a collapsed villager and confirms he is breathing.",
+      "camera": "MS assist villager safely, insert aura absent.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E059_S1_B3",
+      "action": "Krishna and Shiva move him to doorway away from road, call for remaining families, no one replies.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "water jars",
+    "door / gate",
+    "pond / water",
+    "road / path",
+    "fire / ember",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Soft footsteps, hollow room tone.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E059_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P05",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

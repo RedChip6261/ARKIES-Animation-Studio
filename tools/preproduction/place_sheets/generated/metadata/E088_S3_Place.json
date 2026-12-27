@@ -1,0 +1,116 @@
+{
+  "place_sheet_id": "E088_S3",
+  "episode": "E088",
+  "episode_number": 88,
+  "episode_title": "The Fall of the Sky",
+  "episode_title_te": "కూలిన నగరం",
+  "scene": 3,
+  "canonical_location": "Ground below · dusk",
+  "canonical_previous_location": "Evacuation ledge",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Akashanagari central tower · continuous",
+  "canonical_source_sha256": "60df36717c1b9513c16e5080a7f293cace2762cad129292428419968e4bbe8b7",
+  "canonical_source_blob_sha1": "ce9af98e8e5fc8f6c9188bccf04d7aa25b8839ee",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E088_S3_B1",
+      "action": "Ground refuge, survivors hold each other, Krishna watches cloud city disappear. Tata opens eyes, reassuring him despite wound.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E088_S3_B2",
+      "action": "The last group watches Akashanagari slide beneath the clouds. Tata survives but cannot stand; Krishna holds the diya close.",
+      "camera": "Wide fallen city and people, CU diya flame turns toward ground.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E088_S3_B3",
+      "action": "Krishna places diya near shrine; flame bends downward, whisper almost audible. He presses ear closer, Chinni alert.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "temple / altar",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "dusk",
+  "canonical_audio_palette": "Wind fades, mysterious low voice.",
+  "layout_family": "ledge",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E088_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledge",
+    "title": "High ledge / lower ground",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 4.9,
+        "height": 0.5,
+        "material": "stone",
+        "label": "Ledge surface"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 0.4,
+        "height": 2.1,
+        "material": "dark",
+        "label": "Rock or wall behind"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.6,
+        "w": 7.8,
+        "h": 0.4,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Edge boundary"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 6.1,
+        "w": 1.15,
+        "h": 1.7,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Access steps"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.4,
+        "y": 2.55,
+        "w": 3.4,
+        "h": 1.0,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Safe waiting zone"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Warm low-angle key, cooler ambient fill; maintain direction across cuts.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

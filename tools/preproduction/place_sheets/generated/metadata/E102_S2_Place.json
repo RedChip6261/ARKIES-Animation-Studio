@@ -1,0 +1,134 @@
+{
+  "place_sheet_id": "E102_S2",
+  "episode": "E102",
+  "episode_number": 102,
+  "episode_title": "The Empty Vial",
+  "episode_title_te": "ఖాళీ సీసా",
+  "scene": 2,
+  "canonical_location": "Chamber",
+  "canonical_previous_location": "Fortress side chamber · continuous",
+  "canonical_next_location": "Gate console",
+  "canonical_episode_opening_location": "Fortress side chamber · continuous",
+  "canonical_source_sha256": "5c5a0cc6e1e7f67777db1fed9a7a771d5b29fec8c0aff8a25bdb97a4b210fbf2",
+  "canonical_source_blob_sha1": "ef30bac12605a24c3703749dfed52db3b8669f9b",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E102_S2_B1",
+      "action": "Guard opens eyes and sees Vishakha, shocked previous enemy helps. Ila wraps her injury; Vishakha asks him to remain safe.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E102_S2_B2",
+      "action": "Vishakha hesitates, then shares the fantastical healing remedy with Ila and the guard. The guard awakens and recognizes the general he once served.",
+      "camera": "MS compassionate exchange, guard lowers threat.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E102_S2_B3",
+      "action": "Vishakha says she knows what it is to be trapped by orders, does not demand allegiance. Guard decides to help.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Room tone, warm motif.",
+  "layout_family": "fortress_hidden",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E102_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_hidden",
+    "title": "Hidden fortress chamber",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.65,
+        "w": 9.6,
+        "h": 6.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Chamber floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.35,
+        "w": 9.6,
+        "h": 0.5,
+        "height": 2.55,
+        "material": "dark",
+        "label": "Rear rock wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.2,
+        "y": 0.8,
+        "w": 0.48,
+        "h": 6.55,
+        "height": 2.55,
+        "material": "dark",
+        "label": "West rock wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.3,
+        "y": 0.8,
+        "w": 0.48,
+        "h": 6.55,
+        "height": 2.55,
+        "material": "dark",
+        "label": "East rock wall"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.0,
+        "w": 3.6,
+        "h": 2.0,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Central chamber focal"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.8,
+        "w": 2.4,
+        "h": 0.45,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Hidden exit"
+      },
+      {
+        "id": "P07",
+        "kind": "C",
+        "x": 8.8,
+        "y": 4.6,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 0.2,
+        "material": "light",
+        "label": "Dim source"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E094_S1",
+  "episode": "E094",
+  "episode_number": 94,
+  "episode_title": "The Climb",
+  "episode_title_te": "ఎదుగుదల",
+  "scene": 1,
+  "canonical_location": "Base of Sahasrāra Śikhara · dawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Lotus stairs",
+  "canonical_episode_opening_location": "Base of Sahasrāra Śikhara · dawn",
+  "canonical_source_sha256": "d539e597a23e811352c195b3c8b03c757583b32f21d7c5f3a2be91395b2dfac8",
+  "canonical_source_blob_sha1": "bc5071397e612475402b906c82cc7f13343a3728",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E094_S1_B1",
+      "action": "Mountain base Devadatta reunites with Ila and checks Tata's care, explains lotus trial cannot be completed in isolation. Krishna asks Shiva to pack shared supplies.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E094_S1_B2",
+      "action": "Devadatta reunites with the party at the mountain base. Tata is left in allied care. Ila joins the ascent; Chinni travels in Krishna's bag.",
+      "camera": "Wide snowless steep mythic mountain, CU hands holding pack.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E094_S1_B3",
+      "action": "Tata from shelter gives blessing, asks Krishna to trust companions. Group begins ascent in a line with Chinni secured.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "shelter / tent",
+    "lotus"
+  ],
+  "canonical_time_variant": "dawn",
+  "canonical_audio_palette": "Mountain wind, hopeful flute.",
+  "layout_family": "mountain_base",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E094_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_base",
+    "title": "Sahasrāra Śikhara base",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.45,
+        "w": 3.2,
+        "h": 7.1,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Mountain ascent"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.65,
+        "w": 3.8,
+        "h": 5.8,
+        "height": 2.8,
+        "material": "stone",
+        "label": "Rock mass west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.7,
+        "y": 0.65,
+        "w": 3.8,
+        "h": 5.8,
+        "height": 2.8,
+        "material": "stone",
+        "label": "Rock mass east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.1,
+        "w": 3.6,
+        "h": 0.55,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Lower stair"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.4,
+        "w": 3.1,
+        "h": 0.6,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Upper stair"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.65,
+        "y": 6.15,
+        "w": 4.7,
+        "h": 1.15,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Assembly terrace"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

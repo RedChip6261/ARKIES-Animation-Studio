@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E044_S3",
+  "episode": "E044",
+  "episode_number": 44,
+  "episode_title": "The Night Library",
+  "episode_title_te": "రాత్రి గ్రంథాలయం",
+  "scene": 3,
+  "canonical_location": "Room doorway",
+  "canonical_previous_location": "Shelves",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Ledger room · midnight",
+  "canonical_source_sha256": "90902af064aefae73ef0d13e0e9013750c54a3883a5ffef2b1e7a5cd1c4eca44",
+  "canonical_source_blob_sha1": "e8930cb89f79e1b23d65e2fff95118398661bd79",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E044_S3_B1",
+      "action": "Doorway shadow slips past; Krishna asks who is there, Chinni chirps toward empty hall. Green stain on sleeve disappears around corner.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E044_S3_B2",
+      "action": "A soft sound cuts off his reading. He hides the page back in place and takes only a mental note. A green stain marks someone's sleeve beyond the door.",
+      "camera": "Tracking to corridor, no chase beyond safe doorway.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E044_S3_B3",
+      "action": "He locks ledger cabinet normally, looks back and sees shadow gone. Cut on green mark near shelf edge.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "ledger / pages",
+    "ledge"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Door creak, soft threat note.",
+  "layout_family": "corridor",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E044_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "corridor",
+    "title": "Academy corridor",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.15,
+        "y": 0.25,
+        "w": 5.7,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Long passage"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.55,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 7.5,
+        "height": 2.4,
+        "material": "plaster",
+        "label": "Wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.85,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 7.5,
+        "height": 2.4,
+        "material": "plaster",
+        "label": "Wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.15,
+        "y": 1.3,
+        "w": 1.12,
+        "h": 1.5,
+        "height": 0.1,
+        "material": "wood",
+        "label": "Door recess"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.7,
+        "y": 4.8,
+        "w": 1.15,
+        "h": 1.4,
+        "height": 0.1,
+        "material": "wood",
+        "label": "Door recess"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 5.0,
+        "y": 6.9,
+        "w": 2.0,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Exit threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P04",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

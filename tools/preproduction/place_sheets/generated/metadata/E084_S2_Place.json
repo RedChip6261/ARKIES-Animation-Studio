@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E084_S2",
+  "episode": "E084",
+  "episode_number": 84,
+  "episode_title": "Raid on Śūnya Durg",
+  "episode_title_te": "శూన్య దుర్గం",
+  "scene": 2,
+  "canonical_location": "Fortress corridor",
+  "canonical_previous_location": "Shunya Durg outer approach · night",
+  "canonical_next_location": "Prison wall",
+  "canonical_episode_opening_location": "Shunya Durg outer approach · night",
+  "canonical_source_sha256": "8df0d43ec017884017f837ebb0cafb5ebf279156eae0964f092a4ed7e745b953",
+  "canonical_source_blob_sha1": "e60c5508f40f6ed3069256c807fd7349eb4be848",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E084_S2_B1",
+      "action": "Inside hallway conch chamber already open. Karthik raises hand to pause, Ila hears prison voice, follows carefully.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E084_S2_B2",
+      "action": "They find the conch chamber's lock already open. A trail of green cloth leads toward the prison wing.",
+      "camera": "OTS chamber empty lock, long lens prison passage.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E084_S2_B3",
+      "action": "Karthik checks conch platform and stays where Ila can signal him, refuses to separate beyond sight.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "prison barrier"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Metal echo, ominous hum.",
+  "layout_family": "fortress_corridor",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E084_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_corridor",
+    "title": "Fortress corridor / turn",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.0,
+        "y": 0.3,
+        "w": 5.9,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Corridor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.45,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.9,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.0,
+        "y": 2.45,
+        "w": 1.3,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Blind recess"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.6,
+        "y": 5.4,
+        "w": 1.3,
+        "h": 0.45,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Gate recess"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.5,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Arch"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.65,
+        "y": 6.9,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Exit"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E036_S3",
+  "episode": "E036",
+  "episode_number": 36,
+  "episode_title": "Tata's Push",
+  "episode_title_te": "తాత ఇచ్చిన దారి",
+  "scene": 3,
+  "canonical_location": "Temple steps",
+  "canonical_previous_location": "Altar",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Marri Mandapam · night",
+  "canonical_source_sha256": "951772bc36285a7ef10866aae2c7ccc2869e8c5bbc6df4ccca23627a011a6ae1",
+  "canonical_source_blob_sha1": "97491219e70cd095cbc424384df22cb9577b4275",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E036_S3_B1",
+      "action": "Altar: Tata wraps ancient diya in cloth; Krishna folds rejection beside rubbing and checks travel bag.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E036_S3_B2",
+      "action": "Tata hands him the unlit diya, wrapped securely in cloth. Krishna bows and chooses to go.",
+      "camera": "Insert lamp handoff, bow at temple steps.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E036_S3_B3",
+      "action": "Tata places hand on shoulder, instructs him not to unwrap diya carelessly. Krishna leaves toward morning with Chinni.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "temple / altar"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Cloth tied, bell resonance, travel motif.",
+  "layout_family": "temple_steps",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E036_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_steps",
+    "title": "Temple entrance and steps",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.5,
+        "y": 0.7,
+        "w": 9.0,
+        "h": 3.3,
+        "height": 0.75,
+        "material": "stone",
+        "label": "Entry platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.6,
+        "w": 4.4,
+        "h": 0.6,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Door frame"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.0,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Step 3"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.7,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Step 2"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.6,
+        "y": 5.4,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.17,
+        "material": "stone",
+        "label": "Step 1"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.5,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.85,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar east"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

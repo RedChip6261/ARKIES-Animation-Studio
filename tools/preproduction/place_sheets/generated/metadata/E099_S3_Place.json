@@ -1,0 +1,136 @@
+{
+  "place_sheet_id": "E099_S3",
+  "episode": "E099",
+  "episode_number": 99,
+  "episode_title": "The Hollow Courtyard",
+  "episode_title_te": "నీడలేని ప్రాంగణం",
+  "scene": 3,
+  "canonical_location": "Inner gate",
+  "canonical_previous_location": "Hollow courtyard",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Shunya Durg gate · night",
+  "canonical_source_sha256": "d437b3448a1e5d467563c1da54ce01d13eaa12b6c20bf2933bbc2c198605ada3",
+  "canonical_source_blob_sha1": "74567882121a8d536a58a99f24efc8ea6191ef1a",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E099_S3_B1",
+      "action": "Inner gate seal begins closing as royal emblem appears. Karthik touches unadorned finger and immediately volunteers to hold way.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E099_S3_B2",
+      "action": "A defensive seal drops behind them. Karthik moves toward the gate mechanism while the others stand at the threshold of the next hall.",
+      "camera": "CU bare finger, gate motion, reverse Krishna.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E099_S3_B3",
+      "action": "He signals others to ready, promises he'll find a way without royal seal. Cut on heavy gate dropping.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Gate rumble, tension.",
+  "layout_family": "inner_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E099_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "inner_gate",
+    "title": "Fortress inner gate / console",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.8,
+        "y": 0.65,
+        "w": 8.4,
+        "h": 6.6,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Inner gate room"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.15,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Gate west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.8,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.15,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Gate east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.25,
+        "y": 1.2,
+        "w": 3.5,
+        "h": 0.45,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Gate aperture"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.55,
+        "y": 4.0,
+        "w": 1.8,
+        "h": 1.45,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Gate console"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.4,
+        "y": 4.5,
+        "w": 3.6,
+        "h": 1.0,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Safe ledge"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.6,
+        "w": 3.0,
+        "h": 0.65,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Entry stairs"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

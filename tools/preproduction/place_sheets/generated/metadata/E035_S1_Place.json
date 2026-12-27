@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E035_S1",
+  "episode": "E035",
+  "episode_number": 35,
+  "episode_title": "Under the Tamarind",
+  "episode_title_te": "చింతచెట్టు కింద",
+  "scene": 1,
+  "canonical_location": "Village tamarind tree · sunset",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Tree roots",
+  "canonical_episode_opening_location": "Village tamarind tree · sunset",
+  "canonical_source_sha256": "d7852a830aa6a87e512523204f13fa3e4b69309ec9d317012e759e69b5e3e230",
+  "canonical_source_blob_sha1": "cb52ff7081262d15bb310e4d1f62157071b67e29",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E035_S1_B1",
+      "action": "Wide tamarind tree; Shiva tosses his packed bow bag down, watches travelers depart. Krishna picks up scroll from ground.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E035_S1_B2",
+      "action": "Shiva sets his bow bag on the ground and refuses to pack. Krishna approaches carrying the accepted scroll.",
+      "camera": "MS side profile argument, then hands on bag.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E035_S1_B3",
+      "action": "Krishna sets the acceptance scroll inside bag, ties its flap and holds it for Shiva instead of arguing louder.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "tree / roots"
+  ],
+  "canonical_time_variant": "sunset",
+  "canonical_audio_palette": "Leaves, bag thud, soft strings.",
+  "layout_family": "tree_rest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E035_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "tree_rest",
+    "title": "Tree shade / roots",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 3.1,
+        "y": 0.8,
+        "w": 4.0,
+        "h": 3.9,
+        "height": 2.7,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.3,
+        "y": 2.0,
+        "w": 1.6,
+        "h": 1.6,
+        "height": 0.22,
+        "material": "earth",
+        "label": "Root base"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.3,
+        "y": 5.2,
+        "w": 4.0,
+        "h": 1.3,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Resting edge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 0.7,
+        "y": 5.2,
+        "w": 10.5,
+        "h": 1.75,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Footpath"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 9.2,
+        "y": 2.2,
+        "w": 1.5,
+        "h": 1.1,
+        "height": 1.1,
+        "material": "tree",
+        "label": "Brush"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Warm low-angle key, cooler ambient fill; maintain direction across cuts.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E018_S2",
+  "episode": "E018",
+  "episode_number": 18,
+  "episode_title": "The Temple Stone",
+  "episode_title_te": "పడిన స్తంభం",
+  "scene": 2,
+  "canonical_location": "Passage",
+  "canonical_previous_location": "Ruined temple passage · night",
+  "canonical_next_location": "Temple entrance",
+  "canonical_episode_opening_location": "Ruined temple passage · night",
+  "canonical_source_sha256": "b0f47a7b743cb972b6b8a20f4e50ce7242815d74b1951954ef78bfb7ea78d0a5",
+  "canonical_source_blob_sha1": "b98906e3ba5254bf0f687421d2c40395cdb3a813",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E018_S2_B1",
+      "action": "Side close, Krishna sets feet, supports the pillar with shoulder; Chinni slips through and darts behind his legs. He lowers it without dropping.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E018_S2_B2",
+      "action": "Krishna presses his shoulder beneath the pillar. The first nadi glows under his wrap; he lifts just enough for the cub to scramble free, then eases the stone down.",
+      "camera": "Tracking low as cub exits, cut to slow stone settling.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E018_S2_B3",
+      "action": "Krishna sits down breathless and checks his shoulder and fingers. He pets Chinni after the danger passes.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pillar",
+    "stone",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Stone grind decreases, dust, relief melody.",
+  "layout_family": "temple_passage",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E018_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_passage",
+    "title": "Ruined temple passage",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.1,
+        "y": 0.4,
+        "w": 5.8,
+        "h": 7.2,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Passage floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.65,
+        "y": 0.4,
+        "w": 0.5,
+        "h": 7.2,
+        "height": 2.4,
+        "material": "dark",
+        "label": "Wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.9,
+        "y": 0.4,
+        "w": 0.5,
+        "h": 7.2,
+        "height": 2.4,
+        "material": "dark",
+        "label": "Wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.1,
+        "y": 1.0,
+        "w": 1.8,
+        "h": 0.38,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Recess A"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.1,
+        "y": 4.8,
+        "w": 1.8,
+        "h": 0.38,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Recess B"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 0.4,
+        "w": 3.8,
+        "h": 0.4,
+        "height": 1.9,
+        "material": "stone",
+        "label": "Arch opening"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 5.0,
+        "y": 5.6,
+        "w": 1.2,
+        "h": 0.75,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Fallen fragment"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

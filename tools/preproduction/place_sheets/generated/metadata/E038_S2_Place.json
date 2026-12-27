@@ -1,0 +1,139 @@
+{
+  "place_sheet_id": "E038_S2",
+  "episode": "E038",
+  "episode_number": 38,
+  "episode_title": "Dronavarma's Rules",
+  "episode_title_te": "ఆచార్యుడి నియమం",
+  "scene": 2,
+  "canonical_location": "Training doorway",
+  "canonical_previous_location": "Academy courtyard · dawn",
+  "canonical_next_location": "Service cell · night",
+  "canonical_episode_opening_location": "Academy courtyard · dawn",
+  "canonical_source_sha256": "6860f2a09181701647a93c5535fbe3c2a2edf98fab32a672a5cab137c128649b",
+  "canonical_source_blob_sha1": "5ceeb81a1d469c6b82fc6e354d4ea48862050e33",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E038_S2_B1",
+      "action": "OTS Krishna pours water for passing trainees, hears lecture about directing inner energy. He stops only long enough to move a jar clear.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E038_S2_B2",
+      "action": "The Acharya opens the door slightly instead of answering. Krishna sets down his pots and listens to a lesson about moving energy between nadis.",
+      "camera": "Pan from lesson gestures to Krishna copying with free hand discreetly.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E038_S2_B3",
+      "action": "Krishna completes every delivery, memorizes movement rather than abandon duty. Acharya glances back at correct but restrained stance.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "water jars",
+    "door / gate",
+    "pond / water",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Lesson murmur, pot resettling.",
+  "layout_family": "academy_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E038_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "academy_gate",
+    "title": "Academy service entrance",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.15,
+        "w": 4.4,
+        "h": 7.45,
+        "height": 0.05,
+        "material": "stone",
+        "label": "Entry passage"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.65,
+        "w": 3.0,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Boundary west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.0,
+        "y": 0.65,
+        "w": 3.0,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Boundary east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.35,
+        "y": 0.7,
+        "w": 0.55,
+        "h": 1.1,
+        "height": 2.9,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.1,
+        "y": 0.7,
+        "w": 0.55,
+        "h": 1.1,
+        "height": 2.9,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.7,
+        "y": 3.1,
+        "w": 2.6,
+        "h": 1.2,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Water/entry stairs"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 1.5,
+        "y": 5.4,
+        "w": 2.0,
+        "h": 1.3,
+        "height": 0.5,
+        "material": "wood",
+        "label": "Service waiting area"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

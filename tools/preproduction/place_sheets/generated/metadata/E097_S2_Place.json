@@ -1,0 +1,106 @@
+{
+  "place_sheet_id": "E097_S2",
+  "episode": "E097",
+  "episode_number": 97,
+  "episode_title": "A World of His Own",
+  "episode_title_te": "తెరిచిన లోకం",
+  "scene": 2,
+  "canonical_location": "Domain",
+  "canonical_previous_location": "Sahasrāra inner gate · luminous dawn",
+  "canonical_next_location": "Summit",
+  "canonical_episode_opening_location": "Sahasrāra inner gate · luminous dawn",
+  "canonical_source_sha256": "164856657a5817d795f76af150e28f5b0e022d4bfca4e6e585490c51e4ddb0e4",
+  "canonical_source_blob_sha1": "bc627d64f446f25e4a1f661112c60e21f890aa89",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E097_S2_B1",
+      "action": "Trial offers only owner can control door; Krishna changes it so guests can open from within or outside. Shiva reaches handle, door responds.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E097_S2_B2",
+      "action": "The trial offers exclusive absolute control, but Krishna chooses a doorway that others can open independently. Shiva steps inside first; the terrain responds to their shared presence.",
+      "camera": "OTS Shiva walks into warm field, shared presence.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E097_S2_B3",
+      "action": "Krishna explains control shouldn't imprison people; Ila and Devadatta enter and see exit remains visible. Chinni runs freely.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "door / gate",
+    "pond / water",
+    "prison barrier"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Door chime, birds, warm music.",
+  "layout_family": "domains",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E097_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "domains",
+    "title": "Intersecting narrative domains",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.25,
+        "y": 1.0,
+        "w": 5.8,
+        "h": 5.8,
+        "height": 0.1,
+        "material": "light",
+        "label": "Domain A visual region"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.95,
+        "y": 1.0,
+        "w": 5.8,
+        "h": 5.8,
+        "height": 0.12,
+        "material": "gold",
+        "label": "Domain B visual region"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 4.55,
+        "y": 2.5,
+        "w": 2.9,
+        "h": 2.9,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Intersection center"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.35,
+        "w": 2.4,
+        "h": 0.75,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Safe approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

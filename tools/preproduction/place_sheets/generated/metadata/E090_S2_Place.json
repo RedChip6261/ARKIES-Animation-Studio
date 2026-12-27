@@ -1,0 +1,117 @@
+{
+  "place_sheet_id": "E090_S2",
+  "episode": "E090",
+  "episode_number": 90,
+  "episode_title": "Pātāla-Dvāra",
+  "episode_title_te": "పాతాళ ద్వారం",
+  "scene": 2,
+  "canonical_location": "Underground passage",
+  "canonical_previous_location": "Pātāla-Dvāra entrance · dawn",
+  "canonical_next_location": "Deep gate",
+  "canonical_episode_opening_location": "Pātāla-Dvāra entrance · dawn",
+  "canonical_source_sha256": "23e6703b2cde2829b4c4382d3d2a274e4f50e8ef59acfdda8d338745e974f2d1",
+  "canonical_source_blob_sha1": "fe9903091eb7138da49c6858e291a9da023d5767",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E090_S2_B1",
+      "action": "Passage voices imitate the group, Krishna hears one calling him from opposite branch. Shiva points to their visible route and refuses illusion.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E090_S2_B2",
+      "action": "Supernatural echoes try to imitate the voices of their companions. Shiva uses the rope and Chinni's signals to keep the group together.",
+      "camera": "Side follow identical shadows, rack real friend's hand.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E090_S2_B3",
+      "action": "They mark branch and continue together, Chinni chirps toward correct light; underworld door glows as diya nears.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate",
+    "rope / chain",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Echo, cub chirp, tense bass.",
+  "layout_family": "patala_passage",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E090_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_passage",
+    "title": "Underground passage",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.0,
+        "y": 0.2,
+        "w": 4.0,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Underground route"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.75,
+        "y": 0.4,
+        "w": 3.25,
+        "h": 7.15,
+        "height": 2.5,
+        "material": "dark",
+        "label": "Rock mass west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.0,
+        "y": 0.4,
+        "w": 3.25,
+        "h": 7.15,
+        "height": 2.5,
+        "material": "dark",
+        "label": "Rock mass east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.55,
+        "y": 2.4,
+        "w": 2.9,
+        "h": 0.45,
+        "height": 0.14,
+        "material": "stone",
+        "label": "Threshold slab"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.8,
+        "y": 5.0,
+        "w": 2.4,
+        "h": 1.3,
+        "height": 0.18,
+        "material": "light",
+        "label": "Dim path glow"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E005_S1",
+  "episode": "E005",
+  "episode_number": 5,
+  "episode_title": "The Golden Caravan",
+  "episode_title_te": "బంగారు బండి",
+  "scene": 1,
+  "canonical_location": "Village road · noon",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Roadside",
+  "canonical_episode_opening_location": "Village road · noon",
+  "canonical_source_sha256": "d94a62c856bda470774e8cca5f08513aee5914a3086402cbed7934c29b51a8f9",
+  "canonical_source_blob_sha1": "fc1d4a31f42c62c7ebe923dae17e94f861ab4589",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E005_S1_B1",
+      "action": "WS golden caravan enters the village, people move aside; a wheel hits a stone and Karthik's signet falls.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E005_S1_B2",
+      "action": "A gold-trimmed caravan stops near the well. Prince Karthik descends; his ring rolls beside Krishna's bare foot.",
+      "camera": "Low insert ring spinning to a stop beside Krishna's toes; tilt to prince.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E005_S1_B3",
+      "action": "Krishna dusts the ring on his cloth, holds it out with open palm. Karthik delays taking it as his attendant whispers.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "well",
+    "stone",
+    "ring / boundary",
+    "caravan"
+  ],
+  "canonical_time_variant": "noon",
+  "canonical_audio_palette": "Cart wheels, horse bells, bright royal percussion.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E005_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

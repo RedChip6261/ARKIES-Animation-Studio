@@ -1,0 +1,133 @@
+{
+  "place_sheet_id": "E097_S1",
+  "episode": "E097",
+  "episode_number": 97,
+  "episode_title": "A World of His Own",
+  "episode_title_te": "తెరిచిన లోకం",
+  "scene": 1,
+  "canonical_location": "Sahasrāra inner gate · luminous dawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Domain",
+  "canonical_episode_opening_location": "Sahasrāra inner gate · luminous dawn",
+  "canonical_source_sha256": "164856657a5817d795f76af150e28f5b0e022d4bfca4e6e585490c51e4ddb0e4",
+  "canonical_source_blob_sha1": "bc627d64f446f25e4a1f661112c60e21f890aa89",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E097_S1_B1",
+      "action": "Inner gate Krishna opens palm, recognizes petals following intent. First trees, stream and path form in magical domain, solitary throne offered.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E097_S1_B2",
+      "action": "Krishna opens his hands. A spiritual field unfolds into a living inner world, with a path, water, trees and an unfinished door.",
+      "camera": "Wide reveal living domain, orbit Krishna.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E097_S1_B3",
+      "action": "He rejects throne at center, creates open path and village-like shelter, thinking of refugees, then notices doorway's lock.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "tree / roots",
+    "pond / water",
+    "road / path",
+    "race marker",
+    "shelter / tent",
+    "throne",
+    "lotus",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "luminous dawn",
+  "canonical_audio_palette": "Water, elemental hum, awe.",
+  "layout_family": "summit",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E097_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "summit",
+    "title": "Sahasrāra summit / inner gate",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 6.0,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Summit platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 0.35,
+        "height": 1.2,
+        "material": "stone",
+        "label": "Far boundary"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.15,
+        "w": 4.0,
+        "h": 1.45,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Inner gate"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 3.85,
+        "y": 3.2,
+        "w": 4.3,
+        "h": 3.1,
+        "height": 0.1,
+        "material": "light",
+        "label": "Domain focal"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.65,
+        "w": 3.0,
+        "h": 0.6,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Stabilized steps"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.4,
+        "y": 1.7,
+        "w": 0.55,
+        "h": 3.9,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Side return"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

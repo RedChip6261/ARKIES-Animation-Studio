@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E005_S3",
+  "episode": "E005",
+  "episode_number": 5,
+  "episode_title": "The Golden Caravan",
+  "episode_title_te": "బంగారు బండి",
+  "scene": 3,
+  "canonical_location": "Departing caravan",
+  "canonical_previous_location": "Roadside",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village road · noon",
+  "canonical_source_sha256": "d94a62c856bda470774e8cca5f08513aee5914a3086402cbed7934c29b51a8f9",
+  "canonical_source_blob_sha1": "fc1d4a31f42c62c7ebe923dae17e94f861ab4589",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E005_S3_B1",
+      "action": "Side dolly caravan restarts. Shiva rubs Krishna's palm to see whether it hurts, then notices the imprint disappearing.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E005_S3_B2",
+      "action": "Karthik takes the ring. Its shape has left a deep impression on Krishna's palm. The mark fades unusually fast as the cart recedes.",
+      "camera": "CU fading ring mark; reverse to prince watching from departing cart.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E005_S3_B3",
+      "action": "Karthik presses the ring onto his own finger, glances back through the curtains. Krishna watches the road long after the wheels disappear.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "ring / boundary",
+    "caravan"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wheel rumble fades into ominous soft gong.",
+  "layout_family": "road_camp",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E005_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "road_camp",
+    "title": "Road camp / caravan stop",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.7,
+        "y": 5.75,
+        "w": 10.7,
+        "h": 1.5,
+        "height": 0.0,
+        "material": "sand",
+        "label": "Travel path"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.5,
+        "y": 1.1,
+        "w": 3.1,
+        "h": 2.25,
+        "height": 0.85,
+        "material": "cloth",
+        "label": "Camp shade west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.0,
+        "y": 1.3,
+        "w": 2.7,
+        "h": 2.2,
+        "height": 0.85,
+        "material": "cloth",
+        "label": "Camp shade east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.25,
+        "y": 2.7,
+        "w": 1.5,
+        "h": 1.5,
+        "height": 0.2,
+        "material": "bronze",
+        "label": "Fire circle"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.8,
+        "y": 4.1,
+        "w": 2.0,
+        "h": 0.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Belongings"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 7.1,
+        "y": 4.1,
+        "w": 2.0,
+        "h": 0.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Water storage"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

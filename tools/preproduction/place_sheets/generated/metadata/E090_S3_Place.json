@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E090_S3",
+  "episode": "E090",
+  "episode_number": 90,
+  "episode_title": "Pātāla-Dvāra",
+  "episode_title_te": "పాతాళ ద్వారం",
+  "scene": 3,
+  "canonical_location": "Deep gate",
+  "canonical_previous_location": "Underground passage",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Pātāla-Dvāra entrance · dawn",
+  "canonical_source_sha256": "23e6703b2cde2829b4c4382d3d2a274e4f50e8ef59acfdda8d338745e974f2d1",
+  "canonical_source_blob_sha1": "fe9903091eb7138da49c6858e291a9da023d5767",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E090_S3_B1",
+      "action": "Deep gate symbol responds, Krishna holds diya steady; Shiva secures final knot and waits. Door opens onto dark chamber.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E090_S3_B2",
+      "action": "Krishna's diya warms a carved lock. A door opens into the fictional Nine Hells. Chinni tightens the final rope knot with her teeth.",
+      "camera": "POV doorway slowly reveals spear silhouette.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E090_S3_B3",
+      "action": "Voice answers from clouded cavern. Shiva takes position beside Krishna, notices a scarred figure coming forward. Cut before face reveal.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate",
+    "pond / water",
+    "rope / chain"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Stone grind, voice, reveal sting.",
+  "layout_family": "patala_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E090_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_gate",
+    "title": "Pātāla-Dvāra entrance and deep gate",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.85,
+        "w": 8.0,
+        "h": 6.2,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Gate terrace"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.6,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "West rock pier"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.4,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "East rock pier"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.6,
+        "y": 1.1,
+        "w": 2.8,
+        "h": 0.55,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Deep gate aperture"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.0,
+        "y": 3.2,
+        "w": 4.0,
+        "h": 2.7,
+        "height": 0.1,
+        "material": "light",
+        "label": "Threshold focal zone"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.85,
+        "w": 3.4,
+        "h": 0.65,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Approach steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

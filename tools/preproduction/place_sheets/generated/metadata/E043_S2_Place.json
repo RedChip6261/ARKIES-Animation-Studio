@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E043_S2",
+  "episode": "E043",
+  "episode_number": 43,
+  "episode_title": "The Full Cup",
+  "episode_title_te": "నిండు గిన్నె",
+  "scene": 2,
+  "canonical_location": "Bench",
+  "canonical_previous_location": "Academy corridor · evening",
+  "canonical_next_location": "Service room · night",
+  "canonical_episode_opening_location": "Academy corridor · evening",
+  "canonical_source_sha256": "ea4ac652e8ae745fc5012bf788029f5b42c2220e6017cbaa08ef470e25fab2bb",
+  "canonical_source_blob_sha1": "6966cba018b950ea65fc7925f597883cca737809",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E043_S2_B1",
+      "action": "Bench: Krishna begins to mention temple, hears student's footsteps and closes his mouth. Shiva looks toward corridor and back.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E043_S2_B2",
+      "action": "Shiva pushes the cup toward him but leaves it untouched when Krishna avoids explaining. The evening bell rings.",
+      "camera": "MS hold with full cup centered.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E043_S2_B3",
+      "action": "Shiva says he won't force him but won't pretend nothing changed; signals cup can wait until honest talk.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "clay cup",
+    "steps",
+    "bench / seat"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footsteps pass, low strings.",
+  "layout_family": "balcony",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E043_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "balcony",
+    "title": "Academy balcony / terrace",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.1,
+        "w": 9.5,
+        "h": 4.8,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Balcony floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.1,
+        "w": 9.5,
+        "h": 0.4,
+        "height": 1.2,
+        "material": "stone",
+        "label": "Parapet"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.5,
+        "w": 0.4,
+        "h": 4.4,
+        "height": 1.1,
+        "material": "stone",
+        "label": "Return"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.35,
+        "y": 1.5,
+        "w": 0.4,
+        "h": 4.4,
+        "height": 1.1,
+        "material": "stone",
+        "label": "Return"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 5.9,
+        "w": 2.0,
+        "h": 1.3,
+        "height": 0.18,
+        "material": "stone",
+        "label": "Stair access"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.35,
+        "y": 2.25,
+        "w": 2.8,
+        "h": 0.65,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Bench"
+      }
+    ]
+  },
+  "focus_feature_id": "P06",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

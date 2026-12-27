@@ -1,0 +1,129 @@
+{
+  "place_sheet_id": "E004_S1",
+  "episode": "E004",
+  "episode_number": 4,
+  "episode_title": "The Test Stone",
+  "episode_title_te": "పరీక్ష రాయి",
+  "scene": 1,
+  "canonical_location": "Village test stone · next morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Testing dais",
+  "canonical_episode_opening_location": "Village test stone · next morning",
+  "canonical_source_sha256": "a4487a8d6f103ec523fc12ac284d41926ea7898c069c75fe228c5cf212d7fdf5",
+  "canonical_source_blob_sha1": "ea797d356793eabd85cd11fd52d2bcde6d6da644",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E004_S1_B1",
+      "action": "WS flags and testing dais; children demonstrate red, blue and gold glows; teacher points to colored marks on a ledger.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E004_S1_B2",
+      "action": "A formal public trial begins. The teacher demonstrates how a glowing stone identifies a cultivator's potential. Children touch it, and families applaud.",
+      "camera": "MS judge and waiting line; push toward Krishna's face as he steps up.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E004_S1_B3",
+      "action": "Krishna withdraws his palm; another child touches the same spot and it lights immediately. He checks his own palm, unable to understand.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "stone",
+    "ledger / pages",
+    "shelter / tent",
+    "ledge",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "next morning",
+  "canonical_audio_palette": "Festival crowd, vibration, low breath; music briefly drops.",
+  "layout_family": "testing",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E004_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "testing",
+    "title": "Village testing courtyard",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 1.0,
+        "w": 8.0,
+        "h": 6.0,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Court paving"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.9,
+        "y": 2.4,
+        "w": 4.2,
+        "h": 2.4,
+        "height": 0.35,
+        "material": "brick",
+        "label": "Testing dais"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 5.25,
+        "y": 2.85,
+        "w": 1.5,
+        "h": 1.5,
+        "height": 0.8,
+        "material": "stone",
+        "label": "Test stone"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.2,
+        "y": 1.0,
+        "w": 1.2,
+        "h": 5.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Witness shade"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 9.9,
+        "y": 1.0,
+        "w": 1.1,
+        "h": 5.8,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Queue side"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.35,
+        "height": 1.2,
+        "material": "plaster",
+        "label": "Boundary wall"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

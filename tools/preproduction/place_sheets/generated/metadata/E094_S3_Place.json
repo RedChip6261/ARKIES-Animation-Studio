@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E094_S3",
+  "episode": "E094",
+  "episode_number": 94,
+  "episode_title": "The Climb",
+  "episode_title_te": "ఎదుగుదల",
+  "scene": 3,
+  "canonical_location": "Summit platform",
+  "canonical_previous_location": "Lotus stairs",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Base of Sahasrāra Śikhara · dawn",
+  "canonical_source_sha256": "d539e597a23e811352c195b3c8b03c757583b32f21d7c5f3a2be91395b2dfac8",
+  "canonical_source_blob_sha1": "bc5071397e612475402b906c82cc7f13343a3728",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E094_S3_B1",
+      "action": "Summit final lotus demands all four stand together; Shiva waits until Devadatta is stable, Krishna holds Ila's wrist gently.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E094_S3_B2",
+      "action": "All four step onto the final petal together. Chinni peeks out as a vast lotus opens above the mountain.",
+      "camera": "Wide overhead lotus opens, close Chinni peeks.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E094_S3_B3",
+      "action": "They step onto platform, hundreds of petals appear, each shows symbol; Krishna looks at unknown vision beyond center.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "registration table",
+    "lotus"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Lotus resonance, awe.",
+  "layout_family": "summit",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E094_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "summit",
+    "title": "Sahasrāra summit / inner gate",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 6.0,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Summit platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 0.35,
+        "height": 1.2,
+        "material": "stone",
+        "label": "Far boundary"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.15,
+        "w": 4.0,
+        "h": 1.45,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Inner gate"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 3.85,
+        "y": 3.2,
+        "w": 4.3,
+        "h": 3.1,
+        "height": 0.1,
+        "material": "light",
+        "label": "Domain focal"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.65,
+        "w": 3.0,
+        "h": 0.6,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Stabilized steps"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.4,
+        "y": 1.7,
+        "w": 0.55,
+        "h": 3.9,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Side return"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E030_S1",
+  "episode": "E030",
+  "episode_number": 30,
+  "episode_title": "Silent Step",
+  "episode_title_te": "నిశ్శబ్ద అడుగు",
+  "scene": 1,
+  "canonical_location": "Village road · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Road crossing",
+  "canonical_episode_opening_location": "Village road · morning",
+  "canonical_source_sha256": "1baa609c497d11384069165dc1fe9410be8167da8041371dc5a1065dbe6d4212",
+  "canonical_source_blob_sha1": "bf3ce366c1c8d109b88ddc134d0f50e16310c12c",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E030_S1_B1",
+      "action": "Morning lane: vendor ties baskets, small child crosses near stationary cart. Chinni notices ox startled by a falling pot.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E030_S1_B2",
+      "action": "A startled ox bolts down a crowded lane. A small child stands frozen near the cart's path. Krishna still wears the right-arm sling.",
+      "camera": "Tracking child's path vs frightened ox; controlled fantasy action.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E030_S1_B3",
+      "action": "Krishna scans surroundings, keeps injured arm close, uses fictional Silent Step and left side to place child safely beyond path.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "road / path",
+    "caravan"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Cart clatter, crowd alarm, magic hush.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E030_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

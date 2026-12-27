@@ -1,0 +1,1797 @@
+{
+  "scene_id": "E002_S3",
+  "source_file": "E002_S3_Opening_Stove_V5_ReviewReady_Candidate.blend",
+  "source_sha256": "6ef2d355441f1bec3e4d00b76d595765620892719c897877d7dbb21565d4db74",
+  "source_native_frame": 1,
+  "scene_name": "E002 / 008",
+  "unit_system": "METRIC",
+  "unit_scale": 1.0,
+  "meters_note": "World axes/coordinate units measured from Blender scenes; values treated as project units, not real-world as-built dimensions.",
+  "objects": [
+    {
+      "name": "Courtyard soil",
+      "type": "MESH",
+      "world_origin": [
+        0.0,
+        0.0,
+        -0.095
+      ],
+      "world_bounds": [
+        [
+          -5.0,
+          -4.5,
+          -0.19
+        ],
+        [
+          5.0,
+          4.5,
+          0.0
+        ]
+      ],
+      "material_names": [
+        "Packed courtyard earth"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Limewash plinth",
+      "type": "MESH",
+      "world_origin": [
+        0.0,
+        0.929,
+        0.23
+      ],
+      "world_bounds": [
+        [
+          -2.96,
+          0.889,
+          0.005
+        ],
+        [
+          2.96,
+          0.969,
+          0.455
+        ]
+      ],
+      "material_names": [
+        "Red sandstone threshold"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Below veranda lower step",
+      "type": "MESH",
+      "world_origin": [
+        1.0,
+        0.11,
+        0.1
+      ],
+      "world_bounds": [
+        [
+          0.55,
+          -0.07,
+          0.0
+        ],
+        [
+          1.45,
+          0.29,
+          0.2
+        ]
+      ],
+      "material_names": [
+        "Red sandstone threshold"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Continuous veranda masonry base",
+      "type": "MESH",
+      "world_origin": [
+        0.0,
+        0.573,
+        0.205
+      ],
+      "world_bounds": [
+        [
+          -1.63,
+          -0.075,
+          0.0
+        ],
+        [
+          1.63,
+          1.221,
+          0.41
+        ]
+      ],
+      "material_names": [
+        "Stone joints ochre mortar"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Courtyard lime wall masonry 0",
+      "type": "MESH",
+      "world_origin": [
+        -2.1575,
+        1.08,
+        1.42
+      ],
+      "world_bounds": [
+        [
+          -2.951331,
+          0.94844,
+          -0.001344
+        ],
+        [
+          -1.363253,
+          1.21166,
+          2.841603
+        ]
+      ],
+      "material_names": [
+        "Weathered lime plaster"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Courtyard lime wall masonry 1",
+      "type": "MESH",
+      "world_origin": [
+        1.1875,
+        1.08,
+        1.42
+      ],
+      "world_bounds": [
+        [
+          -0.576541,
+          0.947905,
+          -0.001455
+        ],
+        [
+          2.951801,
+          1.21188,
+          2.841861
+        ]
+      ],
+      "material_names": [
+        "Weathered lime plaster"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Courtyard lime wall masonry 2",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        1.08,
+        0.13
+      ],
+      "world_bounds": [
+        [
+          -1.36677,
+          0.948301,
+          -0.001192
+        ],
+        [
+          -0.573657,
+          1.211864,
+          0.26144
+        ]
+      ],
+      "material_names": [
+        "Weathered lime plaster"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Courtyard lime wall masonry 3",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        1.08,
+        2.5325
+      ],
+      "world_bounds": [
+        [
+          -1.366891,
+          0.948327,
+          2.223586
+        ],
+        [
+          -0.573719,
+          1.211991,
+          2.841844
+        ]
+      ],
+      "material_names": [
+        "Weathered lime plaster"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Visible inner room floor",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        1.88,
+        0.215
+      ],
+      "world_bounds": [
+        [
+          -1.66,
+          0.98,
+          0.0
+        ],
+        [
+          -0.28,
+          2.78,
+          0.43
+        ]
+      ],
+      "material_names": [
+        "Red sandstone threshold"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recessed cool room back wall",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        2.65,
+        1.52
+      ],
+      "world_bounds": [
+        [
+          -1.76,
+          2.57,
+          0.195
+        ],
+        [
+          -0.18,
+          2.73,
+          2.845
+        ]
+      ],
+      "material_names": [
+        "Interior shadow"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recessed doorway side reveal",
+      "type": "MESH",
+      "world_origin": [
+        -1.73,
+        1.8,
+        1.42
+      ],
+      "world_bounds": [
+        [
+          -1.79,
+          0.975,
+          0.195
+        ],
+        [
+          -1.67,
+          2.625,
+          2.645
+        ]
+      ],
+      "material_names": [
+        "Lime wash base"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recessed doorway side reveal.001",
+      "type": "MESH",
+      "world_origin": [
+        -0.2,
+        1.8,
+        1.42
+      ],
+      "world_bounds": [
+        [
+          -0.26,
+          0.975,
+          0.195
+        ],
+        [
+          -0.14,
+          2.625,
+          2.645
+        ]
+      ],
+      "material_names": [
+        "Lime wash base"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Carved door jamb",
+      "type": "MESH",
+      "world_origin": [
+        -1.39,
+        0.872,
+        1.24
+      ],
+      "world_bounds": [
+        [
+          -1.45,
+          0.797,
+          0.215
+        ],
+        [
+          -1.33,
+          0.947,
+          2.265
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Carved door jamb.001",
+      "type": "MESH",
+      "world_origin": [
+        -0.55,
+        0.872,
+        1.24
+      ],
+      "world_bounds": [
+        [
+          -0.61,
+          0.797,
+          0.215
+        ],
+        [
+          -0.49,
+          0.947,
+          2.265
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Door lintel",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        0.86,
+        2.28
+      ],
+      "world_bounds": [
+        [
+          -1.47,
+          0.79,
+          2.2
+        ],
+        [
+          -0.47,
+          0.93,
+          2.36
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Timber post",
+      "type": "MESH",
+      "world_origin": [
+        -1.45,
+        0.27,
+        1.45
+      ],
+      "world_bounds": [
+        [
+          -1.505,
+          0.215,
+          0.32
+        ],
+        [
+          -1.395,
+          0.325,
+          2.58
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Timber post.001",
+      "type": "MESH",
+      "world_origin": [
+        1.51,
+        0.27,
+        1.45
+      ],
+      "world_bounds": [
+        [
+          1.455,
+          0.215,
+          0.32
+        ],
+        [
+          1.565,
+          0.325,
+          2.58
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "House roof beam",
+      "type": "MESH",
+      "world_origin": [
+        0.0,
+        0.25,
+        2.64
+      ],
+      "world_bounds": [
+        [
+          -1.75,
+          0.135,
+          2.525
+        ],
+        [
+          1.75,
+          0.365,
+          2.755
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recess shutter",
+      "type": "MESH",
+      "world_origin": [
+        -1.9,
+        0.93,
+        1.65
+      ],
+      "world_bounds": [
+        [
+          -2.17,
+          0.9075,
+          1.335
+        ],
+        [
+          -1.63,
+          0.9525,
+          1.965
+        ]
+      ],
+      "material_names": [
+        "Interior shadow"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recess shutter.001",
+      "type": "MESH",
+      "world_origin": [
+        0.65,
+        0.93,
+        1.65
+      ],
+      "world_bounds": [
+        [
+          0.38,
+          0.9075,
+          1.335
+        ],
+        [
+          0.92,
+          0.9525,
+          1.965
+        ]
+      ],
+      "material_names": [
+        "Interior shadow"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Recess shutter.002",
+      "type": "MESH",
+      "world_origin": [
+        1.85,
+        0.93,
+        1.65
+      ],
+      "world_bounds": [
+        [
+          1.58,
+          0.9075,
+          1.335
+        ],
+        [
+          2.12,
+          0.9525,
+          1.965
+        ]
+      ],
+      "material_names": [
+        "Interior shadow"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Door threshold stone",
+      "type": "MESH",
+      "world_origin": [
+        -0.97,
+        0.89,
+        0.452
+      ],
+      "world_bounds": [
+        [
+          -1.41,
+          0.78,
+          0.439
+        ],
+        [
+          -0.53,
+          1.0,
+          0.465
+        ]
+      ],
+      "material_names": [
+        "Red sandstone weathered 3"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Tulsi pot",
+      "type": "MESH",
+      "world_origin": [
+        -1.35,
+        -0.52,
+        0.0
+      ],
+      "world_bounds": [
+        [
+          -1.48,
+          -0.65,
+          0.0
+        ],
+        [
+          -1.22,
+          -0.39,
+          0.19
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Water storage pot",
+      "type": "MESH",
+      "world_origin": [
+        1.24,
+        -0.03,
+        0.43
+      ],
+      "world_bounds": [
+        [
+          1.04,
+          -0.23,
+          0.43
+        ],
+        [
+          1.44,
+          0.17,
+          0.82
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Water pot beside entrance",
+      "type": "MESH",
+      "world_origin": [
+        -1.52,
+        0.56,
+        0.44
+      ],
+      "world_bounds": [
+        [
+          -1.69,
+          0.39,
+          0.44
+        ],
+        [
+          -1.35,
+          0.73,
+          0.73
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Harvest reed basket",
+      "type": "MESH",
+      "world_origin": [
+        1.2,
+        0.62,
+        0.445
+      ],
+      "world_bounds": [
+        [
+          1.04,
+          0.46,
+          0.445
+        ],
+        [
+          1.36,
+          0.78,
+          0.635
+        ]
+      ],
+      "material_names": [
+        "Woven reeds patina"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Courtyard tree angled trunk",
+      "type": "CURVE",
+      "world_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_bounds": [
+        [
+          -1.985319,
+          -0.25,
+          -0.003773
+        ],
+        [
+          -1.664471,
+          -0.07,
+          2.206865
+        ]
+      ],
+      "material_names": [
+        "Banyan weathered bark"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Foreground garden clay planter",
+      "type": "MESH",
+      "world_origin": [
+        -1.32,
+        -0.82,
+        0.09
+      ],
+      "world_bounds": [
+        [
+          -1.445,
+          -0.945,
+          0.09
+        ],
+        [
+          -1.195,
+          -0.695,
+          0.27
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Buttermilk work stool",
+      "type": "MESH",
+      "world_origin": [
+        0.173,
+        -0.61,
+        0.61
+      ],
+      "world_bounds": [
+        [
+          -0.042,
+          -0.75,
+          0.5675
+        ],
+        [
+          0.388,
+          -0.47,
+          0.6525
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": true,
+      "parent": null
+    },
+    {
+      "name": "Buttermilk cup",
+      "type": "MESH",
+      "world_origin": [
+        -0.145,
+        -0.315,
+        0.84
+      ],
+      "world_bounds": [
+        [
+          -0.197,
+          -0.367,
+          0.84
+        ],
+        [
+          -0.093,
+          -0.263,
+          0.936
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": false,
+      "parent": "Krishna actual source native rig"
+    },
+    {
+      "name": "Pouring pitcher",
+      "type": "MESH",
+      "world_origin": [
+        0.237,
+        -0.615,
+        0.652
+      ],
+      "world_bounds": [
+        [
+          0.155,
+          -0.697,
+          0.652
+        ],
+        [
+          0.319,
+          -0.533,
+          0.844
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": true,
+      "parent": null
+    },
+    {
+      "name": "Buttermilk inside cup",
+      "type": "MESH",
+      "world_origin": [
+        -0.145,
+        -0.315,
+        0.84
+      ],
+      "world_bounds": [
+        [
+          -0.187954,
+          -0.357954,
+          0.914835
+        ],
+        [
+          -0.102046,
+          -0.272045,
+          0.914835
+        ]
+      ],
+      "material_names": [
+        "Buttermilk"
+      ],
+      "hidden_render": false,
+      "parent": "Buttermilk cup"
+    },
+    {
+      "name": "Churning low stone support",
+      "type": "MESH",
+      "world_origin": [
+        0.552,
+        -0.579,
+        0.0
+      ],
+      "world_bounds": [
+        [
+          0.46,
+          -0.671,
+          0.0
+        ],
+        [
+          0.644,
+          -0.487,
+          0.49
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Traditional buttermilk churn",
+      "type": "MESH",
+      "world_origin": [
+        0.552,
+        -0.579,
+        0.49
+      ],
+      "world_bounds": [
+        [
+          0.438,
+          -0.693,
+          0.49
+        ],
+        [
+          0.666,
+          -0.465,
+          0.7
+        ]
+      ],
+      "material_names": [
+        "Terracotta pottery"
+      ],
+      "hidden_render": true,
+      "parent": null
+    },
+    {
+      "name": "Churn wooden spindle",
+      "type": "MESH",
+      "world_origin": [
+        0.552,
+        -0.579,
+        0.653761
+      ],
+      "world_bounds": [
+        [
+          0.542,
+          -0.589,
+          0.521261
+        ],
+        [
+          0.562,
+          -0.569,
+          0.786261
+        ]
+      ],
+      "material_names": [
+        "Aged timber"
+      ],
+      "hidden_render": true,
+      "parent": null
+    },
+    {
+      "name": "Scene2 heirloom portrait stand top",
+      "type": "MESH",
+      "world_origin": [
+        0.535,
+        -0.48,
+        0.61
+      ],
+      "world_bounds": [
+        [
+          0.385,
+          -0.625,
+          0.575
+        ],
+        [
+          0.685,
+          -0.335,
+          0.645
+        ]
+      ],
+      "material_names": [
+        "Scene2 shrine old teak"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Scene2 father portrait backing",
+      "type": "MESH",
+      "world_origin": [
+        0.553734,
+        -0.469184,
+        0.821177
+      ],
+      "world_bounds": [
+        [
+          0.450542,
+          -0.612478,
+          0.632062
+        ],
+        [
+          0.656926,
+          -0.32589,
+          1.010291
+        ]
+      ],
+      "material_names": [
+        "Scene2 shrine old teak"
+      ],
+      "hidden_render": false,
+      "parent": "Scene2 father shrine frame pivot"
+    },
+    {
+      "name": "Exact inherited father portrait painting",
+      "type": "MESH",
+      "world_origin": [
+        0.535,
+        -0.48,
+        0.645
+      ],
+      "world_bounds": [
+        [
+          0.455887,
+          -0.600154,
+          0.647072
+        ],
+        [
+          0.622355,
+          -0.355088,
+          0.999426
+        ]
+      ],
+      "material_names": [
+        "Exact father painting matte pigment"
+      ],
+      "hidden_render": false,
+      "parent": "Scene2 father shrine frame pivot"
+    },
+    {
+      "name": "Scene2 small clay diya",
+      "type": "MESH",
+      "world_origin": [
+        0.45,
+        -0.57,
+        0.645
+      ],
+      "world_bounds": [
+        [
+          0.402,
+          -0.618,
+          0.645
+        ],
+        [
+          0.498,
+          -0.522,
+          0.672
+        ]
+      ],
+      "material_names": [
+        "Oil lamp terracotta"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "Scene2 small wick flame",
+      "type": "MESH",
+      "world_origin": [
+        0.45,
+        -0.57,
+        0.67
+      ],
+      "world_bounds": [
+        [
+          0.441,
+          -0.579,
+          0.67
+        ],
+        [
+          0.459,
+          -0.561,
+          0.71
+        ]
+      ],
+      "material_names": [
+        "Scene2 warm wick flame pigment"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 clay stove left wall",
+      "type": "MESH",
+      "world_origin": [
+        -0.065,
+        -0.695,
+        0.59
+      ],
+      "world_bounds": [
+        [
+          -0.125,
+          -0.89,
+          0.5
+        ],
+        [
+          -0.005,
+          -0.5,
+          0.68
+        ]
+      ],
+      "material_names": [
+        "S3 terracotta stove • matte"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 clay stove right wall",
+      "type": "MESH",
+      "world_origin": [
+        0.275,
+        -0.695,
+        0.59
+      ],
+      "world_bounds": [
+        [
+          0.215,
+          -0.89,
+          0.5
+        ],
+        [
+          0.335,
+          -0.5,
+          0.68
+        ]
+      ],
+      "material_names": [
+        "S3 terracotta stove • matte"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 clay stove back wall",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.51,
+        0.59
+      ],
+      "world_bounds": [
+        [
+          -0.065,
+          -0.55,
+          0.5
+        ],
+        [
+          0.275,
+          -0.47,
+          0.68
+        ]
+      ],
+      "material_names": [
+        "S3 terracotta stove • matte"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 soot recess",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.684,
+        0.54
+      ],
+      "world_bounds": [
+        [
+          -0.015,
+          -0.794,
+          0.5225
+        ],
+        [
+          0.225,
+          -0.574,
+          0.5575
+        ]
+      ],
+      "material_names": [
+        "S3 stove soot"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 brass milk vessel",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.695,
+        0.68
+      ],
+      "world_bounds": [
+        [
+          -0.04,
+          -0.84,
+          0.68
+        ],
+        [
+          0.25,
+          -0.55,
+          0.877
+        ]
+      ],
+      "material_names": [
+        "S3 worn brass"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 fitted trembling brass lid",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.695,
+        0.878
+      ],
+      "world_bounds": [
+        [
+          -0.021,
+          -0.821,
+          0.874
+        ],
+        [
+          0.231,
+          -0.569,
+          0.906
+        ]
+      ],
+      "material_names": [
+        "S3 worn brass"
+      ],
+      "hidden_render": false,
+      "parent": null
+    },
+    {
+      "name": "S3 lid turned lifting knob",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.695,
+        0.905
+      ],
+      "world_bounds": [
+        [
+          0.087,
+          -0.713,
+          0.905
+        ],
+        [
+          0.123,
+          -0.677,
+          0.931
+        ]
+      ],
+      "material_names": [
+        "S3 teak ladle"
+      ],
+      "hidden_render": false,
+      "parent": "S3 fitted trembling brass lid"
+    },
+    {
+      "name": "S3 milk surface inside vessel",
+      "type": "MESH",
+      "world_origin": [
+        0.105,
+        -0.695,
+        0.852
+      ],
+      "world_bounds": [
+        [
+          0.0,
+          -0.8,
+          0.852
+        ],
+        [
+          0.21,
+          -0.59,
+          0.853
+        ]
+      ],
+      "material_names": [
+        "S3 milk ivory"
+      ],
+      "hidden_render": false,
+      "parent": null
+    }
+  ],
+  "cameras": [
+    {
+      "name": "Director",
+      "world_origin": [
+        -0.709775,
+        -1.682642,
+        1.29916
+      ],
+      "world_forward": [
+        0.364722,
+        0.911806,
+        -0.188649
+      ],
+      "focal_mm": 33.0,
+      "active": false
+    },
+    {
+      "name": "S3_01 lid tremble insert",
+      "world_origin": [
+        0.37,
+        -1.23,
+        1.13
+      ],
+      "world_forward": [
+        -0.36113,
+        0.727206,
+        -0.583744
+      ],
+      "focal_mm": 49.0,
+      "active": true
+    },
+    {
+      "name": "S3_02 doorway two shot",
+      "world_origin": [
+        -0.63,
+        -2.18,
+        1.4
+      ],
+      "world_forward": [
+        0.247962,
+        0.929859,
+        -0.271805
+      ],
+      "focal_mm": 34.0,
+      "active": false
+    },
+    {
+      "name": "S3_03 Krishna waits without sip",
+      "world_origin": [
+        -0.83,
+        -1.7,
+        1.3
+      ],
+      "world_forward": [
+        0.369284,
+        0.913822,
+        -0.168994
+      ],
+      "focal_mm": 39.0,
+      "active": false
+    },
+    {
+      "name": "S3_04 bubbling lid",
+      "world_origin": [
+        0.45,
+        -1.42,
+        1.39
+      ],
+      "world_forward": [
+        -0.360659,
+        0.757906,
+        -0.543602
+      ],
+      "focal_mm": 54.0,
+      "active": false
+    },
+    {
+      "name": "S3_05 question profile",
+      "world_origin": [
+        -0.83,
+        -1.48,
+        1.3
+      ],
+      "world_forward": [
+        0.357708,
+        0.931391,
+        -0.067492
+      ],
+      "focal_mm": 54.0,
+      "active": false
+    },
+    {
+      "name": "S3_06 Ammamma reply",
+      "world_origin": [
+        0.79,
+        -1.52,
+        1.37
+      ],
+      "world_forward": [
+        -0.502878,
+        0.863047,
+        -0.04757
+      ],
+      "focal_mm": 62.0,
+      "active": false
+    },
+    {
+      "name": "S3_07 turning away two shot",
+      "world_origin": [
+        -0.86,
+        -1.73,
+        1.25
+      ],
+      "world_forward": [
+        0.491486,
+        0.861545,
+        -0.127208
+      ],
+      "focal_mm": 35.0,
+      "active": false
+    },
+    {
+      "name": "S3_08 right wrist thread",
+      "world_origin": [
+        -0.9,
+        -0.97,
+        1.12
+      ],
+      "world_forward": [
+        0.733732,
+        0.636621,
+        -0.237384
+      ],
+      "focal_mm": 68.0,
+      "active": false
+    },
+    {
+      "name": "S3_09 hesitation profile",
+      "world_origin": [
+        0.74,
+        -1.58,
+        1.44
+      ],
+      "world_forward": [
+        -0.46093,
+        0.880583,
+        -0.110073
+      ],
+      "focal_mm": 55.0,
+      "active": false
+    },
+    {
+      "name": "S3_10 hair touch candidate",
+      "world_origin": [
+        -0.68,
+        -1.62,
+        1.44
+      ],
+      "world_forward": [
+        0.35749,
+        0.929473,
+        -0.090997
+      ],
+      "focal_mm": 48.0,
+      "active": false
+    },
+    {
+      "name": "S3_11 hidden tear response",
+      "world_origin": [
+        0.7,
+        -1.55,
+        1.4
+      ],
+      "world_forward": [
+        -0.451736,
+        0.889355,
+        -0.070584
+      ],
+      "focal_mm": 62.0,
+      "active": false
+    },
+    {
+      "name": "S3_12 portrait glance",
+      "world_origin": [
+        0.98,
+        -1.72,
+        1.34
+      ],
+      "world_forward": [
+        -0.512448,
+        0.842693,
+        -0.165122
+      ],
+      "focal_mm": 29.0,
+      "active": false
+    },
+    {
+      "name": "S3_13 warm wrist pulse",
+      "world_origin": [
+        -0.85,
+        -0.98,
+        1.12
+      ],
+      "world_forward": [
+        0.70204,
+        0.668609,
+        -0.245157
+      ],
+      "focal_mm": 67.0,
+      "active": false
+    }
+  ],
+  "lights": [
+    {
+      "name": "Sunlight through courtyard",
+      "world_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "SUN",
+      "power": 1.75,
+      "color": [
+        1.0,
+        0.88,
+        0.72
+      ]
+    },
+    {
+      "name": "Sky bounce",
+      "world_origin": [
+        2.4,
+        -2.6,
+        4.4
+      ],
+      "type": "AREA",
+      "power": 105.0,
+      "color": [
+        0.76,
+        0.87,
+        1.0
+      ]
+    },
+    {
+      "name": "Courtyard plaster low bounce",
+      "world_origin": [
+        0.8,
+        -1.8,
+        1.8
+      ],
+      "type": "AREA",
+      "power": 50.0,
+      "color": [
+        0.92,
+        0.86,
+        0.74
+      ]
+    },
+    {
+      "name": "Warm reflected rim",
+      "world_origin": [
+        -2.0,
+        0.6,
+        3.4
+      ],
+      "type": "AREA",
+      "power": 110.0,
+      "color": [
+        1.0,
+        0.73,
+        0.49
+      ]
+    },
+    {
+      "name": "Conversation face bounce",
+      "world_origin": [
+        -0.3,
+        -1.45,
+        1.78
+      ],
+      "type": "AREA",
+      "power": 28.0,
+      "color": [
+        1.0,
+        0.91,
+        0.8
+      ]
+    },
+    {
+      "name": "Reciprocal acting soft fill",
+      "world_origin": [
+        -0.7,
+        -0.12,
+        1.63
+      ],
+      "type": "AREA",
+      "power": 8.0,
+      "color": [
+        1.0,
+        0.93,
+        0.85
+      ]
+    },
+    {
+      "name": "S3 warm hearth bounce",
+      "world_origin": [
+        0.1,
+        -0.76,
+        0.72
+      ],
+      "type": "AREA",
+      "power": 1.7,
+      "color": [
+        1.0,
+        0.55,
+        0.23
+      ]
+    },
+    {
+      "name": "S3 sealed thread warmth",
+      "world_origin": [
+        -0.204613,
+        -0.406814,
+        0.915505
+      ],
+      "type": "POINT",
+      "power": 0.0,
+      "color": [
+        1.0,
+        0.55,
+        0.12
+      ]
+    },
+    {
+      "name": "Scene2 small warm diya glow",
+      "world_origin": [
+        0.45,
+        -0.57,
+        0.705
+      ],
+      "type": "POINT",
+      "power": 3.0,
+      "color": [
+        1.0,
+        0.42,
+        0.14
+      ]
+    }
+  ],
+  "status": "NATIVE_ENVIRONMENT_REFERENCE_PROVISIONAL_NOT_APPROVED_SOURCE",
+  "diagnostic_camera": {
+    "position": [
+      2.5,
+      -3.8,
+      2.2
+    ],
+    "target": [
+      0.14,
+      -0.08,
+      0.85
+    ],
+    "lens_mm": 36,
+    "not_an_authored_storyboard_camera": true
+  },
+  "hidden_for_environment_inspection": [
+    "E002 / 008 • animated geometry",
+    "Foot contact 01 krishna / NearFoot",
+    "Foot contact 01 krishna / FarFoot",
+    "Foot contact 02 lakshmi / NearFoot",
+    "Foot contact 02 lakshmi / FarFoot",
+    "Seat contact",
+    "Buttermilk cup",
+    "Buttermilk inside cup",
+    "Krishna actual source native rig",
+    "S3 sealed thread warmth",
+    "01 krishna / Pelvis",
+    "01 krishna / Chest",
+    "01 krishna / Head",
+    "01 krishna / Sash",
+    "01 krishna / NearThigh",
+    "01 krishna / NearShin",
+    "01 krishna / NearFoot",
+    "01 krishna / NearUpperArm",
+    "01 krishna / NearForearm",
+    "01 krishna / NearHand",
+    "01 krishna / FarThigh",
+    "01 krishna / FarShin",
+    "01 krishna / FarFoot",
+    "01 krishna / FarUpperArm",
+    "01 krishna / FarForearm",
+    "01 krishna / FarHand",
+    "01 krishna / Neck",
+    "01 krishna / NearDigit0_0",
+    "01 krishna / NearDigit0_1",
+    "01 krishna / NearDigit0_2",
+    "01 krishna / NearDigit1_0",
+    "01 krishna / NearDigit1_1",
+    "01 krishna / NearDigit1_2",
+    "01 krishna / NearDigit2_0",
+    "01 krishna / NearDigit2_1",
+    "01 krishna / NearDigit2_2",
+    "01 krishna / NearDigit3_0",
+    "01 krishna / NearDigit3_1",
+    "01 krishna / NearDigit3_2",
+    "01 krishna / NearDigit4_0",
+    "01 krishna / NearDigit4_1",
+    "01 krishna / NearDigit4_2",
+    "01 krishna / FarDigit0_0",
+    "01 krishna / FarDigit0_1",
+    "01 krishna / FarDigit0_2",
+    "01 krishna / FarDigit1_0",
+    "01 krishna / FarDigit1_1",
+    "01 krishna / FarDigit1_2",
+    "01 krishna / FarDigit2_0",
+    "01 krishna / FarDigit2_1",
+    "01 krishna / FarDigit2_2",
+    "01 krishna / FarDigit3_0",
+    "01 krishna / FarDigit3_1",
+    "01 krishna / FarDigit3_2",
+    "01 krishna / FarDigit4_0",
+    "01 krishna / FarDigit4_1",
+    "01 krishna / FarDigit4_2",
+    "02 lakshmi / Pelvis",
+    "02 lakshmi / Chest",
+    "02 lakshmi / Head",
+    "02 lakshmi / Sash",
+    "02 lakshmi / NearThigh",
+    "02 lakshmi / NearShin",
+    "02 lakshmi / NearFoot",
+    "02 lakshmi / NearUpperArm",
+    "02 lakshmi / NearForearm",
+    "02 lakshmi / NearHand",
+    "02 lakshmi / FarThigh",
+    "02 lakshmi / FarShin",
+    "02 lakshmi / FarFoot",
+    "02 lakshmi / FarUpperArm",
+    "02 lakshmi / FarForearm",
+    "02 lakshmi / FarHand",
+    "02 lakshmi / Neck",
+    "02 lakshmi / NearDigit0_0",
+    "02 lakshmi / NearDigit0_1",
+    "02 lakshmi / NearDigit0_2",
+    "02 lakshmi / NearDigit1_0",
+    "02 lakshmi / NearDigit1_1",
+    "02 lakshmi / NearDigit1_2",
+    "02 lakshmi / NearDigit2_0",
+    "02 lakshmi / NearDigit2_1",
+    "02 lakshmi / NearDigit2_2",
+    "02 lakshmi / NearDigit3_0",
+    "02 lakshmi / NearDigit3_1",
+    "02 lakshmi / NearDigit3_2",
+    "02 lakshmi / NearDigit4_0",
+    "02 lakshmi / NearDigit4_1",
+    "02 lakshmi / NearDigit4_2",
+    "02 lakshmi / FarDigit0_0",
+    "02 lakshmi / FarDigit0_1",
+    "02 lakshmi / FarDigit0_2",
+    "02 lakshmi / FarDigit1_0",
+    "02 lakshmi / FarDigit1_1",
+    "02 lakshmi / FarDigit1_2",
+    "02 lakshmi / FarDigit2_0",
+    "02 lakshmi / FarDigit2_1",
+    "02 lakshmi / FarDigit2_2",
+    "02 lakshmi / FarDigit3_0",
+    "02 lakshmi / FarDigit3_1",
+    "02 lakshmi / FarDigit3_2",
+    "02 lakshmi / FarDigit4_0",
+    "02 lakshmi / FarDigit4_1",
+    "02 lakshmi / FarDigit4_2",
+    "swept silver strand.015",
+    "swept silver strand.014",
+    "swept silver strand.013",
+    "swept silver strand.012",
+    "swept silver strand.011",
+    "swept silver strand.010",
+    "swept silver strand.009",
+    "swept silver strand.008",
+    "swept silver strand.007",
+    "swept silver strand.006",
+    "swept silver strand.005",
+    "swept silver strand.004",
+    "swept silver strand.003",
+    "swept silver strand.002",
+    "swept silver strand.001",
+    "swept silver strand",
+    "soft grey eyebrow.001",
+    "soft grey eyebrow",
+    "smooth swept silver scalp",
+    "sari pleated diagonal pallu",
+    "sari lower wrap - conformed cloth",
+    "r warm iris",
+    "r pupil",
+    "r original eyeball",
+    "r aged brass bangle.001",
+    "r aged brass bangle",
+    "pallu trailing behind left shoulder",
+    "outer eye age crease.003",
+    "outer eye age crease.002",
+    "outer eye age crease.001",
+    "outer eye age crease",
+    "nasolabial age fold.001",
+    "nasolabial age fold",
+    "Lakshmi unique elderly female body",
+    "Lakshmi armature",
+    "l warm iris",
+    "l pupil",
+    "l original eyeball",
+    "l aged brass bangle.001",
+    "l aged brass bangle",
+    "distinct low bun",
+    "blouse",
+    "bindi",
+    "Lakshmi upper lid",
+    "Lakshmi lower lid",
+    "Hand-shaped silver brow",
+    "Fine lower eye crease",
+    "Fine lower eye crease.001",
+    "Soft smile fold",
+    "Lakshmi upper lid.001",
+    "Lakshmi lower lid.001",
+    "Hand-shaped silver brow.001",
+    "Fine lower eye crease.002",
+    "Fine lower eye crease.003",
+    "Soft smile fold.001",
+    "Lakshmi final cheek tearline",
+    "Lakshmi organic swept lock panels",
+    "Lakshmi attached silver strands and wisps",
+    "Lakshmi master collision reference • full unmasked skin",
+    "Lakshmi connected fitted blouse",
+    "Lakshmi continuous waist shoulder pallu",
+    "Lakshmi waist wrap and gravity pleats",
+    "Lakshmi waist-only connected skin guide",
+    "Rear drape wrap midsurface carrier",
+    "Lakshmi continuous woven saree ribbon",
+    "Lakshmi connected fitted blouse | local authored collision corr",
+    "Lakshmi continuous woven saree ribbon | local authored collisio"
+  ]
+}

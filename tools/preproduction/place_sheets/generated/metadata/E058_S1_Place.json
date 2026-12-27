@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E058_S1",
+  "episode": "E058",
+  "episode_number": 58,
+  "episode_title": "Run Home",
+  "episode_title_te": "ఇంటికి పరుగు",
+  "scene": 1,
+  "canonical_location": "Southern road · dusk",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Rocky path",
+  "canonical_episode_opening_location": "Southern road · dusk",
+  "canonical_source_sha256": "4fa1949494d18ab82f83aa08c673ca57828bfe21d9a92538e5f55592811f3826",
+  "canonical_source_blob_sha1": "2bda03dfa46e1130dfcc45f02c02ee3759711b4f",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E058_S1_B1",
+      "action": "Road ridge long shot, ash plume visible, boys sprint with Chinni held securely. Shiva checks Krishna's bag strap.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E058_S1_B2",
+      "action": "Krishna and Shiva sprint toward the village, Chinni perched on Krishna's shoulder. Krishna shields the diya from the wind.",
+      "camera": "Side tracking alternating feet, shielded diya.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E058_S1_B3",
+      "action": "Krishna slows just enough to keep Chinni steady, asks traveller direction, resumes with Shiva.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "road / path"
+  ],
+  "canonical_time_variant": "dusk",
+  "canonical_audio_palette": "Running, tense drums.",
+  "layout_family": "mountain_road",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E058_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_road",
+    "title": "Mountain road / southern path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.2,
+        "w": 3.1,
+        "h": 7.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Mountain road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.2,
+        "y": 0.6,
+        "w": 3.7,
+        "h": 6.8,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Rock face west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.2,
+        "w": 3.3,
+        "h": 5.3,
+        "height": 2.1,
+        "material": "stone",
+        "label": "Rock face east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.1,
+        "y": 5.8,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Rocky edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 2.1,
+        "w": 1.0,
+        "h": 1.1,
+        "height": 1.35,
+        "material": "tree",
+        "label": "Brush"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.05,
+        "y": 4.55,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.2,
+        "material": "tree",
+        "label": "Sparse vegetation"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Warm low-angle key, cooler ambient fill; maintain direction across cuts.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,142 @@
+{
+  "place_sheet_id": "E095_S3",
+  "episode": "E095",
+  "episode_number": 95,
+  "episode_title": "Thousand Petals",
+  "episode_title_te": "వెయ్యి రేకులు",
+  "scene": 3,
+  "canonical_location": "Empty petal",
+  "canonical_previous_location": "Court",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Sahasrāra lotus court · visionary light",
+  "canonical_source_sha256": "f9f94b9f4b49b619318bfd5cf40977beb843cb49d419c75433ef851f8ffdbbd8",
+  "canonical_source_blob_sha1": "4cc86c7c9c5a0979edb1802bdf1dde02b0a282eb",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E095_S3_B1",
+      "action": "Unmarked lotus petal appears; Krishna chooses without guarantee, asks Ila and Shiva to step closer. Doorway begins forming.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E095_S3_B2",
+      "action": "Krishna steps onto an unmarked petal rather than the flattering visions. The lotus responds by opening an unfinished doorway.",
+      "camera": "Low follow foot onto petal, overhead opening doorway.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E095_S3_B3",
+      "action": "Trial shakes as he steps, one slab dislodges beneath path. Shiva sees movement, braces for rescue.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "door / gate",
+    "pond / water",
+    "stone",
+    "road / path",
+    "race marker",
+    "lotus"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Petal crack, tense beat.",
+  "layout_family": "lotus_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E095_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "lotus_court",
+    "title": "Sahasrāra lotus court",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.1,
+        "y": 0.65,
+        "w": 7.8,
+        "h": 6.7,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Lotus court base"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.65,
+        "y": 2.75,
+        "w": 2.7,
+        "h": 2.5,
+        "height": 0.5,
+        "material": "light",
+        "label": "Central focal petal"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 3.0,
+        "y": 1.55,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal NW"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 6.6,
+        "y": 1.55,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal NE"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 4.2,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal SW"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 6.6,
+        "y": 4.2,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal SE"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.7,
+        "w": 2.4,
+        "h": 0.72,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Entry"
+      }
+    ]
+  },
+  "focus_feature_id": "P02",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

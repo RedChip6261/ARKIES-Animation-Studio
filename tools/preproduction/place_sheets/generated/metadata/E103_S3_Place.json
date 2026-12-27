@@ -1,0 +1,119 @@
+{
+  "place_sheet_id": "E103_S3",
+  "episode": "E103",
+  "episode_number": 103,
+  "episode_title": "Tata's Last Bell",
+  "episode_title_te": "తాత చివరి గంట",
+  "scene": 3,
+  "canonical_location": "Safe ledge",
+  "canonical_previous_location": "Entrance",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Final hall entrance · night",
+  "canonical_source_sha256": "a90ef297446ad375da971e08feaf0bed1ed3021e1ccad10396909b129eae692f",
+  "canonical_source_blob_sha1": "a4d82e8fe309f3b9f021e35e1b6be131f1ae7560",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E103_S3_B1",
+      "action": "Safe ledge Tata rests in arms, leaves bell with Krishna, allied healers support him. Krishna bows and promises lesson remembered.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E103_S3_B2",
+      "action": "Tata collapses into Krishna's arms, his final note spent. He leaves the cracked bell in Krishna's hand and rests as allies carry him clear of the doorway.",
+      "camera": "CU bell in hand, close emotional face.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E103_S3_B3",
+      "action": "Krishna wipes tears, carries diya and lets healers take Tata safe; Shiva steps forward to hold next passage as guards approach.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "door / gate",
+    "fire / ember",
+    "ledge",
+    "tear / emotion"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Lament transitions to courageous pulse.",
+  "layout_family": "ledge",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E103_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledge",
+    "title": "High ledge / lower ground",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 4.9,
+        "height": 0.5,
+        "material": "stone",
+        "label": "Ledge surface"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 0.4,
+        "height": 2.1,
+        "material": "dark",
+        "label": "Rock or wall behind"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.6,
+        "w": 7.8,
+        "h": 0.4,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Edge boundary"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 6.1,
+        "w": 1.15,
+        "h": 1.7,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Access steps"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.4,
+        "y": 2.55,
+        "w": 3.4,
+        "h": 1.0,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Safe waiting zone"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

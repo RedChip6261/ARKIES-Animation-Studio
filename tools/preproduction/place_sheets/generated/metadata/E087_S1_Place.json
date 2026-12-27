@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E087_S1",
+  "episode": "E087",
+  "episode_number": 87,
+  "episode_title": "Siege of the Sky City",
+  "episode_title_te": "ఆకాశ ముట్ట డి",
+  "scene": 1,
+  "canonical_location": "Akashanagari · siege dawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "City bridge",
+  "canonical_episode_opening_location": "Akashanagari · siege dawn",
+  "canonical_source_sha256": "76b76c0ae3b89a54d71a0369a24251bd2bd612079192422eb40cb107c237244a",
+  "canonical_source_blob_sha1": "ad84d159f2c9917e4b4f914927922b6f737e3fc8",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E087_S1_B1",
+      "action": "Dawn sky city bells, shadow from cloud line; pillar trembles, people rush bridges. Shiva and allies direct evacuation, Vishakha arrives with warning.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E087_S1_B2",
+      "action": "The alliance sounds warning bells. A cloud-supported pillar fractures under a wave of hollow energy; civilians hurry across bridges.",
+      "camera": "Wide aerial city, intercut bridge crowd and incoming wave.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E087_S1_B3",
+      "action": "Vishakha identifies danger, joins defense instead of giving orders to enemies. Shiva nods and directs her to civilians.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pillar",
+    "bridge",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "siege dawn",
+  "canonical_audio_palette": "Warning bells, wind, drums.",
+  "layout_family": "city_siege",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E087_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "city_siege",
+    "title": "Akashanagari siege approach",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.35,
+        "y": 0.4,
+        "w": 5.3,
+        "h": 7.1,
+        "height": 0.0,
+        "material": "stone",
+        "label": "City route"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.7,
+        "w": 2.8,
+        "h": 3.05,
+        "height": 2.4,
+        "material": "plaster",
+        "label": "City block west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.7,
+        "y": 0.7,
+        "w": 2.8,
+        "h": 3.05,
+        "height": 2.4,
+        "material": "plaster",
+        "label": "City block east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 0.7,
+        "y": 4.4,
+        "w": 2.4,
+        "h": 2.65,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "City block west"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.9,
+        "y": 4.4,
+        "w": 2.4,
+        "h": 2.65,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "City block east"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 5.0,
+        "y": 1.8,
+        "w": 2.0,
+        "h": 1.1,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Route obstruction"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E023_S2",
+  "episode": "E023",
+  "episode_number": 23,
+  "episode_title": "Festival of Fire",
+  "episode_title_te": "అగ్ని ఉత్సవం",
+  "scene": 2,
+  "canonical_location": "Registration table",
+  "canonical_previous_location": "Village square · festival morning",
+  "canonical_next_location": "Stall · evening",
+  "canonical_episode_opening_location": "Village square · festival morning",
+  "canonical_source_sha256": "22a99bffdba9f87c4bc37d2cea5d75cafcf5e705461ab9f4fb22068c43dfa81f",
+  "canonical_source_blob_sha1": "38a50c702d4aad0772509dd417b97c79c4183b14",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E023_S2_B1",
+      "action": "OTS signing names; Krishna stops the pen before marking his own, remembers Tata's warning. Shiva notices tension.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E023_S2_B2",
+      "action": "Shiva writes both names, leaving Krishna's signature empty. Krishna stares at the waiting pen.",
+      "camera": "CU blank signature, reverse Shiva's reassuring face.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E023_S2_B3",
+      "action": "Shiva moves pen away and folds paper, says they can decide tomorrow. Krishna observes competitors practicing at the rope boundary.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "ring / boundary",
+    "rope / chain",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Crowd, paper fold, light tension under music.",
+  "layout_family": "registration",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E023_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "registration",
+    "title": "Festival registration booth",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 10.0,
+        "h": 4.6,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Queue court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.6,
+        "w": 4.0,
+        "h": 1.15,
+        "height": 0.65,
+        "material": "wood",
+        "label": "Registration table"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.4,
+        "w": 5.0,
+        "h": 0.7,
+        "height": 1.5,
+        "material": "cloth",
+        "label": "Booth canopy"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.1,
+        "y": 3.0,
+        "w": 1.1,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Queue entrance"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.9,
+        "y": 2.9,
+        "w": 1.15,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Exit aisle"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 1.8,
+        "w": 1.0,
+        "h": 0.35,
+        "height": 0.12,
+        "material": "bronze",
+        "label": "Ledger station"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

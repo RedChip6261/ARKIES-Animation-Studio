@@ -1,0 +1,119 @@
+{
+  "place_sheet_id": "E073_S2",
+  "episode": "E073",
+  "episode_number": 73,
+  "episode_title": "Voices of the Past",
+  "episode_title_te": "నిన్నటి గొంతులు",
+  "scene": 2,
+  "canonical_location": "Dune ridge",
+  "canonical_previous_location": "Desert dune · twilight",
+  "canonical_next_location": "Camp",
+  "canonical_episode_opening_location": "Desert dune · twilight",
+  "canonical_source_sha256": "0f2ea9ea789926edf9abd74b625418bf1dba5133db47f9ee5c66e575d30870a3",
+  "canonical_source_blob_sha1": "51c62052800827b8ce81ff2e2439874a5e50695b",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E073_S2_B1",
+      "action": "Shiva holds Krishna back gently, sits him on stable rock, offers water. Echo changes to laughter and defeat from testing stone.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E073_S2_B2",
+      "action": "Krishna takes a step toward an unstable slope. Shiva catches his wrist and stands in front of the phantom voice only long enough to bring him back.",
+      "camera": "MCU fingers unclench, Shiva eye contact.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E073_S2_B3",
+      "action": "Krishna remembers Lakshmi's real advice, recognizes illusion manipulates guilt. He stops chasing voice.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "test stone",
+    "steps",
+    "pond / water",
+    "stone",
+    "registration table",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Echo distorts, tension fades.",
+  "layout_family": "desert",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E073_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "desert",
+    "title": "Desert dunes / pass",
+    "ground": "sand",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 0.2,
+        "y": 1.0,
+        "w": 4.8,
+        "h": 5.9,
+        "height": 0.8,
+        "material": "sand",
+        "label": "Dune west"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 7.1,
+        "y": 0.4,
+        "w": 4.8,
+        "h": 5.2,
+        "height": 0.85,
+        "material": "sand",
+        "label": "Dune east"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.2,
+        "w": 2.6,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "sand",
+        "label": "Wind-cut route"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.6,
+        "y": 5.5,
+        "w": 2.9,
+        "h": 2.1,
+        "height": 0.6,
+        "material": "sand",
+        "label": "Ridge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 1.4,
+        "y": 5.8,
+        "w": 2.2,
+        "h": 1.7,
+        "height": 0.4,
+        "material": "sand",
+        "label": "Low drift"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

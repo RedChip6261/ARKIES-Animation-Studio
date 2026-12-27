@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E031_S2",
+  "episode": "E031",
+  "episode_number": 31,
+  "episode_title": "The Hidden Helper",
+  "episode_title_te": "ఎవరి చెయ్యి",
+  "scene": 2,
+  "canonical_location": "Pond bank",
+  "canonical_previous_location": "Village stall · noon",
+  "canonical_next_location": "Pond",
+  "canonical_episode_opening_location": "Village stall · noon",
+  "canonical_source_sha256": "b606084f4a73b124ae683d8493d3fbb13a1cfd1a4c26aec19a4cd5bc343ff991",
+  "canonical_source_blob_sha1": "315866a3d17c6bca3cb91bbe11cf30202b688fd4",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E031_S2_B1",
+      "action": "Pond bank, Krishna watches water; Shiva sits and finds sling edge torn. Krishna notices the thread in Shiva's hand.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E031_S2_B2",
+      "action": "Shiva sits beside Krishna, starts to ask a question, then notices the sling has loosened and adjusts it instead.",
+      "camera": "MS thread juxtaposed with sling; avoid outright reveal.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E031_S2_B3",
+      "action": "Shiva slips thread away without accusing, ties the sling's loose cloth. Krishna's worried expression softens.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Water lapping, cloth rustle.",
+  "layout_family": "pond",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E031_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pond",
+    "title": "Village pond and bank",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 8.9,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "water",
+        "label": "Pond surface"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.5,
+        "y": 3.2,
+        "w": 1.0,
+        "h": 1.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Reed edge west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 5.0,
+        "w": 2.8,
+        "h": 1.4,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Bank ledge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.3,
+        "y": 6.1,
+        "w": 9.0,
+        "h": 1.35,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Bank path"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.3,
+        "w": 0.9,
+        "h": 0.95,
+        "height": 2.0,
+        "material": "tree",
+        "label": "Bank shade"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.2,
+        "w": 1.6,
+        "h": 0.65,
+        "height": 0.1,
+        "material": "grass",
+        "label": "Reed shallows"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

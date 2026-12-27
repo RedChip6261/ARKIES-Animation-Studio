@@ -1,0 +1,139 @@
+{
+  "place_sheet_id": "E016_S3",
+  "episode": "E016",
+  "episode_number": 16,
+  "episode_title": "Chinni's Secret",
+  "episode_title_te": "చిన్ని రహస్యం",
+  "scene": 3,
+  "canonical_location": "Temple steps",
+  "canonical_previous_location": "Altar",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Temple alcove · night",
+  "canonical_source_sha256": "b73fdb2d1ebc36342677b90f00ea6c01983f304952a54085627308f38618e4c9",
+  "canonical_source_blob_sha1": "768a4934664efc328f7f3c8f24ae376d5c995a91",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E016_S3_B1",
+      "action": "WS doorway; Krishna leaves peanuts behind but Chinni hops over them to follow. He kneels to make a pouch in his shawl.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E016_S3_B2",
+      "action": "The cub follows Krishna as he leaves, even when he sets more peanuts near the roots.",
+      "camera": "Low track as Chinni climbs into pouch.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E016_S3_B3",
+      "action": "He secures the cloth comfortably, takes two steps, looks back at Tata. The flame next to her becomes calm once more.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "door / gate",
+    "tree / roots",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Cloth, cub chirp, warm flute.",
+  "layout_family": "temple_steps",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E016_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_steps",
+    "title": "Temple entrance and steps",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.5,
+        "y": 0.7,
+        "w": 9.0,
+        "h": 3.3,
+        "height": 0.75,
+        "material": "stone",
+        "label": "Entry platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.6,
+        "w": 4.4,
+        "h": 0.6,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Door frame"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.0,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Step 3"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.7,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Step 2"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.6,
+        "y": 5.4,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.17,
+        "material": "stone",
+        "label": "Step 1"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.5,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.85,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar east"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

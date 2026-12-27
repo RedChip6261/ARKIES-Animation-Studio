@@ -1,0 +1,160 @@
+{
+  "place_sheet_id": "E022_S1",
+  "episode": "E022",
+  "episode_number": 22,
+  "episode_title": "Seven Nadis",
+  "episode_title_te": "ఏడు నాడులు",
+  "scene": 1,
+  "canonical_location": "Temple altar · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Altar",
+  "canonical_episode_opening_location": "Temple altar · night",
+  "canonical_source_sha256": "a8a7bdaca09922d93be8e347211f0f81826f2d1a4b027aea329cbd8805985f44",
+  "canonical_source_blob_sha1": "50daa2c83f43d32d13db0394be8551f0b71d71af",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E022_S1_B1",
+      "action": "Temple floor: Krishna traces six glowing lines on ash drawing; Tata wipes the seventh position blank deliberately.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E022_S1_B2",
+      "action": "Six golden lines already mark Krishna's arm during a lesson. Tata asks him to release his grip rather than force another line.",
+      "camera": "OTS diagram and open hand; push in as grip releases.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E022_S1_B3",
+      "action": "Krishna stops forcing flame into his arm and remembers rescuing Chinni. Seventh glow spreads softly through the palm.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "race marker",
+    "fire / ember",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Ash swipe, seven soft chimes, ember.",
+  "layout_family": "temple",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E022_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple",
+    "title": "Temple mandapam / altar",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.9,
+        "w": 9.8,
+        "h": 6.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Mandapam floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.4,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Rear sanctum wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.25,
+        "w": 3.1,
+        "h": 1.8,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Altar plinth"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.4,
+        "y": 1.5,
+        "w": 1.2,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Altar object"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.5,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar east"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.5,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.55,
+        "w": 3.4,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Temple threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

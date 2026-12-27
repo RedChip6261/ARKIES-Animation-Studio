@@ -1,0 +1,123 @@
+{
+  "place_sheet_id": "E024_S2",
+  "episode": "E024",
+  "episode_number": 24,
+  "episode_title": "Registration",
+  "episode_title_te": "సంతకం",
+  "scene": 2,
+  "canonical_location": "Booth",
+  "canonical_previous_location": "Registration booth · morning",
+  "canonical_next_location": "Practice track",
+  "canonical_episode_opening_location": "Registration booth · morning",
+  "canonical_source_sha256": "f8b446495aea6088b3d2480730fced93f386cad2476eeb01ce70fb7eba3f6920",
+  "canonical_source_blob_sha1": "59b2a00b6086682577dd171759cf97ec256a84b4",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E024_S2_B1",
+      "action": "MS contestant laughs and points to the failed boy; Krishna rolls up sleeves and signs without looking at him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E024_S2_B2",
+      "action": "A contestant snickers at the empty space beside Krishna's name. Shiva turns to answer but Krishna stops him and signs.",
+      "camera": "Overhead signature completed; crowd reaction.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E024_S2_B3",
+      "action": "Krishna gives form back, looks directly at the contestant, speaks calmly rather than promising victory.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Paper stamp, drum accent, confident flute.",
+  "layout_family": "registration",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E024_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "registration",
+    "title": "Festival registration booth",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 10.0,
+        "h": 4.6,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Queue court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.6,
+        "w": 4.0,
+        "h": 1.15,
+        "height": 0.65,
+        "material": "wood",
+        "label": "Registration table"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.4,
+        "w": 5.0,
+        "h": 0.7,
+        "height": 1.5,
+        "material": "cloth",
+        "label": "Booth canopy"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.1,
+        "y": 3.0,
+        "w": 1.1,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Queue entrance"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.9,
+        "y": 2.9,
+        "w": 1.15,
+        "h": 3.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Exit aisle"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 1.8,
+        "w": 1.0,
+        "h": 0.35,
+        "height": 0.12,
+        "material": "bronze",
+        "label": "Ledger station"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

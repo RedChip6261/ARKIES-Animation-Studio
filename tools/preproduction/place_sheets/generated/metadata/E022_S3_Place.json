@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E022_S3",
+  "episode": "E022",
+  "episode_number": 22,
+  "episode_title": "Seven Nadis",
+  "episode_title_te": "ఏడు నాడులు",
+  "scene": 3,
+  "canonical_location": "Temple exit · dawn",
+  "canonical_previous_location": "Altar",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Temple altar · night",
+  "canonical_source_sha256": "a8a7bdaca09922d93be8e347211f0f81826f2d1a4b027aea329cbd8805985f44",
+  "canonical_source_blob_sha1": "50daa2c83f43d32d13db0394be8551f0b71d71af",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E022_S3_B1",
+      "action": "WS dawn village beyond roots; Krishna pulls sleeve down and tests ordinary stance. Chinni climbs his shoulder.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E022_S3_B2",
+      "action": "Krishna looks toward the village and hides the mark beneath his sleeve. The diya remains unlit.",
+      "camera": "Backlight exit; insert diya remains cold.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E022_S3_B3",
+      "action": "Tata warns him to be careful during the upcoming village festival, where gifted cultivators gather. Krishna heads home as banners rise.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "tree / roots"
+  ],
+  "canonical_time_variant": "dawn",
+  "canonical_audio_palette": "Rooster, festival drum distant; transition.",
+  "layout_family": "temple_steps",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E022_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_steps",
+    "title": "Temple entrance and steps",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.5,
+        "y": 0.7,
+        "w": 9.0,
+        "h": 3.3,
+        "height": 0.75,
+        "material": "stone",
+        "label": "Entry platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.6,
+        "w": 4.4,
+        "h": 0.6,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Door frame"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.0,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.55,
+        "material": "stone",
+        "label": "Step 3"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.6,
+        "y": 4.7,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Step 2"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.6,
+        "y": 5.4,
+        "w": 6.8,
+        "h": 0.7,
+        "height": 0.17,
+        "material": "stone",
+        "label": "Step 1"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 1.5,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.85,
+        "y": 1.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.2,
+        "material": "stone",
+        "label": "Pillar east"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

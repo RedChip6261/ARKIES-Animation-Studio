@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E047_S2",
+  "episode": "E047",
+  "episode_number": 47,
+  "episode_title": "Poison in the Well",
+  "episode_title_te": "బావిలో విషం",
+  "scene": 2,
+  "canonical_location": "Water line",
+  "canonical_previous_location": "Academy well · dawn",
+  "canonical_next_location": "Infirmary entrance",
+  "canonical_episode_opening_location": "Academy well · dawn",
+  "canonical_source_sha256": "2d2e3fc8649e51249cafca9ab3e2c2cdfdcdc455121a3d0725a40bb228819656",
+  "canonical_source_blob_sha1": "a548f96151bb49b6da205b6d2c1bc198e8ae3bd7",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E047_S2_B1",
+      "action": "WS healer and Acharya arrive; students supported to benches. Shiva fetches blankets and assists safely.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E047_S2_B2",
+      "action": "Krishna asks Ila to halt distribution first. They collect the unsafe pots and call for Dronavarma and the healer. Several students have already collapsed.",
+      "camera": "MS Krishna points toward contaminated cups, officials close well.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E047_S2_B3",
+      "action": "Krishna notices fictional dark residue and wonders if his flame can neutralize it. He won't act in front of crowd.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "bench / seat",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Bell, controlled urgency, low strings.",
+  "layout_family": "well",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E047_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "well",
+    "title": "Village well",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 4.2,
+        "y": 2.2,
+        "w": 3.6,
+        "h": 3.6,
+        "height": 0.8,
+        "material": "stone",
+        "label": "Well ring"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.7,
+        "y": 2.7,
+        "w": 2.6,
+        "h": 2.6,
+        "height": -0.2,
+        "material": "water",
+        "label": "Well water"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.3,
+        "y": 1.5,
+        "w": 0.3,
+        "h": 2.0,
+        "height": 2.1,
+        "material": "wood",
+        "label": "Well post"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 7.4,
+        "y": 1.5,
+        "w": 0.3,
+        "h": 2.0,
+        "height": 2.1,
+        "material": "wood",
+        "label": "Well post"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 6.0,
+        "w": 8.0,
+        "h": 1.1,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Path / queue"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.0,
+        "y": 4.9,
+        "w": 1.0,
+        "h": 1.0,
+        "height": 0.6,
+        "material": "earth",
+        "label": "Water jars"
+      },
+      {
+        "id": "P07",
+        "kind": "C",
+        "x": 1.3,
+        "y": 1.4,
+        "w": 1.4,
+        "h": 1.4,
+        "height": 2.0,
+        "material": "tree",
+        "label": "Shade"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

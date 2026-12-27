@@ -1,0 +1,134 @@
+{
+  "place_sheet_id": "E025_S3",
+  "episode": "E025",
+  "episode_number": 25,
+  "episode_title": "The Race",
+  "episode_title_te": "చివరి అడుగు",
+  "scene": 3,
+  "canonical_location": "Finish line",
+  "canonical_previous_location": "Finish approach",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Race course · afternoon",
+  "canonical_source_sha256": "9a4b4f8c869956b952f0d71211b992ff6d30fef37db51c6dfc3af87936a3bbdd",
+  "canonical_source_blob_sha1": "0e8d256e5e8699ce4f7a3d29e61a356ac5441262",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E025_S3_B1",
+      "action": "WS mixed reactions, laughter on one side and Shiva clapping alone; Krishna bows to judge. Child joins Shiva applauding.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E025_S3_B2",
+      "action": "The crowd mocks Krishna's last place. Shiva gives the first clap. Karthik, watching from the shade, notices how cleanly Krishna stopped.",
+      "camera": "CU Krishna smiles then reverse to Karthik near footprints.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E025_S3_B3",
+      "action": "Karthik walks down and points at the track after contestants leave. Krishna senses his gaze, exits with Shiva.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Claps, receding crowd, mystery bass.",
+  "layout_family": "race",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E025_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "race",
+    "title": "Festival race course",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.6,
+        "y": 1.1,
+        "w": 10.8,
+        "h": 5.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Race field"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.2,
+        "y": 1.55,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 1"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.2,
+        "y": 2.9,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 2"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.2,
+        "y": 4.25,
+        "w": 9.5,
+        "h": 0.48,
+        "height": 0.03,
+        "material": "brick",
+        "label": "Lane marker 3"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.2,
+        "w": 0.35,
+        "h": 5.4,
+        "height": 0.1,
+        "material": "cloth",
+        "label": "Start line"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.2,
+        "w": 0.35,
+        "h": 5.4,
+        "height": 0.1,
+        "material": "cloth",
+        "label": "Finish line"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.0,
+        "y": 0.2,
+        "w": 4.0,
+        "h": 0.5,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Spectator strip"
+      }
+    ]
+  },
+  "focus_feature_id": "P02",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,162 @@
+{
+  "place_sheet_id": "E078_S2",
+  "episode": "E078",
+  "episode_number": 78,
+  "episode_title": "Suryavarta",
+  "episode_title_te": "సూర్యావర్తం",
+  "scene": 2,
+  "canonical_location": "Throne steps",
+  "canonical_previous_location": "Suryavarta royal hall · day",
+  "canonical_next_location": "Palace gate",
+  "canonical_episode_opening_location": "Suryavarta royal hall · day",
+  "canonical_source_sha256": "ed204aa926996b41a6ff8a0a5f83b16a628a551dc6c629be87a39540dc036a12",
+  "canonical_source_blob_sha1": "02586686ea2931f10b41d3feb6c716c9a4b91a20",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E078_S2_B1",
+      "action": "Throne steps Karthik removes signet; Krishna remembers ring dropped at village. King notices son willingly giving up mark.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E078_S2_B2",
+      "action": "Karthik removes his signet ring, placing it before the throne. He recounts the road attack and asks for assistance to refugees.",
+      "camera": "Macro ring placed, flash match to earlier imprint.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E078_S2_B3",
+      "action": "Karthik says testimony doesn't require ring; Krishna speaks respectfully, asks aid for survivors, not personal power.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "road / path",
+    "ring / boundary",
+    "fire / ember",
+    "throne"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Metal click, quiet solemn score.",
+  "layout_family": "royal",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E078_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "royal",
+    "title": "Suryavarta royal hall",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.6,
+        "w": 10.0,
+        "h": 6.7,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Audience floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.6,
+        "y": 1.0,
+        "w": 4.8,
+        "h": 1.6,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Royal dais"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.6,
+        "y": 1.2,
+        "w": 2.8,
+        "h": 1.05,
+        "height": 1.05,
+        "material": "wood",
+        "label": "Throne"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.05,
+        "y": 2.6,
+        "w": 3.9,
+        "h": 0.55,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Throne step"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.0,
+        "w": 0.55,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.4,
+        "y": 2.0,
+        "w": 0.55,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.0,
+        "w": 0.55,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.4,
+        "y": 5.0,
+        "w": 0.55,
+        "h": 0.55,
+        "height": 2.7,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.9,
+        "w": 3.4,
+        "h": 0.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Palace threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P04",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

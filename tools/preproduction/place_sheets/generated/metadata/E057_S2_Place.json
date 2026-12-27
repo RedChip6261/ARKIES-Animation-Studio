@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E057_S2",
+  "episode": "E057",
+  "episode_number": 57,
+  "episode_title": "The Silent Conch",
+  "episode_title_te": "మూగ శంఖం",
+  "scene": 2,
+  "canonical_location": "Lane",
+  "canonical_previous_location": "Pallavapadu · late afternoon",
+  "canonical_next_location": "Pond-side houses",
+  "canonical_episode_opening_location": "Pallavapadu · late afternoon",
+  "canonical_source_sha256": "675fb9027b2942f0852c9fff60dfe98127c0721ba0da4499bcac44fe8fe5ce71",
+  "canonical_source_blob_sha1": "e8de897d612f9fdd8025f70f230ca614617d65f8",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E057_S2_B1",
+      "action": "Lane cloak and silent conch appear, Vishakha approaches houses with supernatural green mist. Lakshmi signals villagers quietly.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E057_S2_B2",
+      "action": "A broken Silent Conch turns in the grip of a cloaked Shunya envoy. Vishakha moves down the road, seeking the hidden flame.",
+      "camera": "Over-shoulder Lakshmi protects doorway; children behind.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E057_S2_B3",
+      "action": "Lakshmi denies knowing him, steps away from hut to draw attention. A child sneaks toward safe rear path.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "road / path",
+    "shelter / tent",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Void muffling, faint heartbeat.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E057_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

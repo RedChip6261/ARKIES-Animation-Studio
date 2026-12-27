@@ -1,0 +1,139 @@
+{
+  "place_sheet_id": "E082_S1",
+  "episode": "E082",
+  "episode_number": 82,
+  "episode_title": "The Alliance Council",
+  "episode_title_te": "ఐక్యసభ",
+  "scene": 1,
+  "canonical_location": "Akashanagari council · day",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Council center",
+  "canonical_episode_opening_location": "Akashanagari council · day",
+  "canonical_source_sha256": "520dd02074972dd4695cb0dba16483a8795134eff89155c402bdaa5e3520aa02",
+  "canonical_source_blob_sha1": "faf7bbc00e0b3ee8153bc57492e9966db40b491a",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E082_S1_B1",
+      "action": "Council reassembled: testimony records from each kingdom laid in center, prince without ring and Ila take witness positions; Krishna sets diya.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E082_S1_B2",
+      "action": "The five delegates gather again with testimony from Suryavarta, Jalapura, Vayudurga and Prithvigiri. Krishna places his lamp in the middle of the table.",
+      "camera": "Wide lamp and five delegates, slow orbit.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E082_S1_B3",
+      "action": "Delegates request practical cooperation; allies propose shared warnings, evacuation aid and defense. Krishna doesn't demand control.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "registration table",
+    "ledger / pages",
+    "ring / boundary"
+  ],
+  "canonical_time_variant": "day",
+  "canonical_audio_palette": "Hall murmurs, hopeful strings.",
+  "layout_family": "city_council",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E082_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "city_council",
+    "title": "Akashanagari council hall",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.75,
+        "w": 10.0,
+        "h": 6.6,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Council floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.1,
+        "y": 1.1,
+        "w": 7.8,
+        "h": 1.0,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Rear seat dais"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.1,
+        "y": 2.1,
+        "w": 1.4,
+        "h": 3.8,
+        "height": 0.38,
+        "material": "wood",
+        "label": "West council seating"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.5,
+        "y": 2.1,
+        "w": 1.4,
+        "h": 3.8,
+        "height": 0.38,
+        "material": "wood",
+        "label": "East council seating"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.0,
+        "y": 2.45,
+        "w": 4.0,
+        "h": 3.55,
+        "height": 0.08,
+        "material": "light",
+        "label": "Central speaking zone"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.55,
+        "w": 3.0,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Main entry"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 1.15,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.35,
+        "height": 2.6,
+        "material": "plaster",
+        "label": "Hall back"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

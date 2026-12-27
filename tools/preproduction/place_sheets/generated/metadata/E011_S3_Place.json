@@ -1,0 +1,141 @@
+{
+  "place_sheet_id": "E011_S3",
+  "episode": "E011",
+  "episode_number": 11,
+  "episode_title": "The First Ember",
+  "episode_title_te": "తొలి రవ్వ",
+  "scene": 3,
+  "canonical_location": "Temple passage",
+  "canonical_previous_location": "Altar",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Temple · following night",
+  "canonical_source_sha256": "1e302649f73cab7bd60aff1192f3f49073b1ea3efd99fe35579eace5ef922d93",
+  "canonical_source_blob_sha1": "3034aa923e85fd20a3c3f9030515bf43f96c2617",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E011_S3_B1",
+      "action": "Low follow with an approaching lantern outside; Tata signals silence. Krishna looks toward the entrance and quickly conceals the light.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E011_S3_B2",
+      "action": "Footsteps approach the outer path. Krishna covers his glowing hand with soil; Chinni hides under his shawl. Tata motions him toward a side exit.",
+      "camera": "Handheld-style controlled track to side path, no frantic zoom.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E011_S3_B3",
+      "action": "An unidentified villager passes the outer roots, never sees Krishna. From behind a pillar Krishna opens his hand; the speck returns.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "pillar",
+    "door / gate",
+    "tree / roots",
+    "road / path",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footstep, dirt, heartbeat and ember sting.",
+  "layout_family": "temple_passage",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E011_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple_passage",
+    "title": "Ruined temple passage",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.1,
+        "y": 0.4,
+        "w": 5.8,
+        "h": 7.2,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Passage floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.65,
+        "y": 0.4,
+        "w": 0.5,
+        "h": 7.2,
+        "height": 2.4,
+        "material": "dark",
+        "label": "Wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.9,
+        "y": 0.4,
+        "w": 0.5,
+        "h": 7.2,
+        "height": 2.4,
+        "material": "dark",
+        "label": "Wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.1,
+        "y": 1.0,
+        "w": 1.8,
+        "h": 0.38,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Recess A"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.1,
+        "y": 4.8,
+        "w": 1.8,
+        "h": 0.38,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Recess B"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 0.4,
+        "w": 3.8,
+        "h": 0.4,
+        "height": 1.9,
+        "material": "stone",
+        "label": "Arch opening"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 5.0,
+        "y": 5.6,
+        "w": 1.2,
+        "h": 0.75,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Fallen fragment"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

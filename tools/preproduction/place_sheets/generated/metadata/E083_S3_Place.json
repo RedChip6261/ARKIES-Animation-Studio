@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E083_S3",
+  "episode": "E083",
+  "episode_number": 83,
+  "episode_title": "The Third Eye",
+  "episode_title_te": "మూడో కన్ను",
+  "scene": 3,
+  "canonical_location": "Balcony",
+  "canonical_previous_location": "Observatory",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Akashanagari observatory · night",
+  "canonical_source_sha256": "4c90b8a82f8582b3c1edbfc109ace4b059fe97e742567052e7aae8fac66b1954",
+  "canonical_source_blob_sha1": "f9bc945284cbce9148c46392e1d9b20eb830cf9c",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E083_S3_B1",
+      "action": "Balcony Krishna describes choices that depend on action; Ila looks at mirror and then sets it down. Scouts await decision regarding conch.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E083_S3_B2",
+      "action": "A subtle third-eye mark opens. Krishna sees many paths rather than one fixed destiny; the images clear. He tells Ila to trust her own decisions too.",
+      "camera": "WS night city under clouds, reveal fortress symbol.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E083_S3_B3",
+      "action": "Ila volunteers to lead recovery mission, Karthik joins. Krishna wishes them safe return, plan remains modest and rescue-focused.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "ledge"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wind, mission motif.",
+  "layout_family": "balcony",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E083_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "balcony",
+    "title": "Academy balcony / terrace",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.1,
+        "w": 9.5,
+        "h": 4.8,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Balcony floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.1,
+        "w": 9.5,
+        "h": 0.4,
+        "height": 1.2,
+        "material": "stone",
+        "label": "Parapet"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.25,
+        "y": 1.5,
+        "w": 0.4,
+        "h": 4.4,
+        "height": 1.1,
+        "material": "stone",
+        "label": "Return"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.35,
+        "y": 1.5,
+        "w": 0.4,
+        "h": 4.4,
+        "height": 1.1,
+        "material": "stone",
+        "label": "Return"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 5.9,
+        "w": 2.0,
+        "h": 1.3,
+        "height": 0.18,
+        "material": "stone",
+        "label": "Stair access"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.35,
+        "y": 2.25,
+        "w": 2.8,
+        "h": 0.65,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Bench"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,118 @@
+{
+  "place_sheet_id": "E008_S3",
+  "episode": "E008",
+  "episode_number": 8,
+  "episode_title": "A Bell in the Night",
+  "episode_title_te": "రాత్రి గంట",
+  "scene": 3,
+  "canonical_location": "Banyan approach",
+  "canonical_previous_location": "Forest edge",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Krishna's room · midnight",
+  "canonical_source_sha256": "2e6b4db133e54e394e3a9dc9a6c3be7e55666d56ee1650842ffd70b11f641170",
+  "canonical_source_blob_sha1": "8eb1341d1e0a518a1b47a4fb5651919236e3640e",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E008_S3_B1",
+      "action": "WS huge banyan emerges in moonlight; Krishna looks upward at roots hanging like curtains. He parts vines and pauses at old carving.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E008_S3_B2",
+      "action": "Wind moves the leaves, but the bell remains still. A stone arch appears between enormous hanging roots. Krishna's thread grows warm.",
+      "camera": "Slow dolly toward stone arch; insert wrist and root.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E008_S3_B3",
+      "action": "Chinni squeezes between roots, Krishna crouches to follow. A stone seam catches his lamp's reflection; cut as a cavity opens into darkness.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "tree / roots",
+    "pond / water",
+    "stone",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Roots scrape, single bell vibration, deep mystery.",
+  "layout_family": "tree_rest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E008_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "tree_rest",
+    "title": "Tree shade / roots",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 3.1,
+        "y": 0.8,
+        "w": 4.0,
+        "h": 3.9,
+        "height": 2.7,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.3,
+        "y": 2.0,
+        "w": 1.6,
+        "h": 1.6,
+        "height": 0.22,
+        "material": "earth",
+        "label": "Root base"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.3,
+        "y": 5.2,
+        "w": 4.0,
+        "h": 1.3,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Resting edge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 0.7,
+        "y": 5.2,
+        "w": 10.5,
+        "h": 1.75,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Footpath"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 9.2,
+        "y": 2.2,
+        "w": 1.5,
+        "h": 1.1,
+        "height": 1.1,
+        "material": "tree",
+        "label": "Brush"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

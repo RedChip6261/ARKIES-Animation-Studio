@@ -1,0 +1,125 @@
+{
+  "place_sheet_id": "E035_S3",
+  "episode": "E035",
+  "episode_number": 35,
+  "episode_title": "Under the Tamarind",
+  "episode_title_te": "చింతచెట్టు కింద",
+  "scene": 3,
+  "canonical_location": "Path",
+  "canonical_previous_location": "Tree roots",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village tamarind tree · sunset",
+  "canonical_source_sha256": "d7852a830aa6a87e512523204f13fa3e4b69309ec9d317012e759e69b5e3e230",
+  "canonical_source_blob_sha1": "cb52ff7081262d15bb310e4d1f62157071b67e29",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E035_S3_B1",
+      "action": "Path to forest, fist bump, Chinni runs ahead then returns to wait. Shiva points at next morning's departure time.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E035_S3_B2",
+      "action": "Krishna holds out his fist. Shiva taps it, reassured but uncertain. Krishna looks toward the forest temple.",
+      "camera": "MS fists, then separation toward different doors.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E035_S3_B3",
+      "action": "Krishna waves and heads deeper toward temple. Shiva watches until he disappears, worried but trusting.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footsteps diverge, bell motif.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E035_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

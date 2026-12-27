@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E004_S2",
+  "episode": "E004",
+  "episode_number": 4,
+  "episode_title": "The Test Stone",
+  "episode_title_te": "పరీక్ష రాయి",
+  "scene": 2,
+  "canonical_location": "Testing dais",
+  "canonical_previous_location": "Village test stone · next morning",
+  "canonical_next_location": "Dais steps",
+  "canonical_episode_opening_location": "Village test stone · next morning",
+  "canonical_source_sha256": "a4487a8d6f103ec523fc12ac284d41926ea7898c069c75fe228c5cf212d7fdf5",
+  "canonical_source_blob_sha1": "ea797d356793eabd85cd11fd52d2bcde6d6da644",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E004_S2_B1",
+      "action": "OTS over spectators: a boy predicts Krishna will fail, Shiva shakes his head; Krishna steadies both hands in the center.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E004_S2_B2",
+      "action": "Krishna approaches the larger stone. He feels a faint heat behind his sternum but nothing reaches the surface. He begs for another breath.",
+      "camera": "ECU on cold stone, then teacher's face during the final breath.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E004_S2_B3",
+      "action": "The teacher closes the ledger gently. Krishna bows and steps downward despite the jeers; Shiva's hand waits at the bottom.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "stone",
+    "ledger / pages",
+    "ledge"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Stone hum for others, laughter, distant drum decays.",
+  "layout_family": "test_dais",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E004_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "test_dais",
+    "title": "Testing dais and steps",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.8,
+        "w": 6.0,
+        "h": 3.5,
+        "height": 0.5,
+        "material": "stone",
+        "label": "Raised platform"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 5.0,
+        "y": 2.4,
+        "w": 2.0,
+        "h": 1.7,
+        "height": 0.85,
+        "material": "stone",
+        "label": "Measuring stone"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.9,
+        "y": 5.25,
+        "w": 4.2,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "brick",
+        "label": "Lower step"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.25,
+        "y": 4.95,
+        "w": 3.5,
+        "h": 0.5,
+        "height": 0.25,
+        "material": "brick",
+        "label": "Upper step"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 1.0,
+        "y": 1.0,
+        "w": 1.1,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Waiting line"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.0,
+        "y": 2.0,
+        "w": 1.0,
+        "h": 4.5,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Examiner station"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

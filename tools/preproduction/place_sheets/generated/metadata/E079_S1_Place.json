@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E079_S1",
+  "episode": "E079",
+  "episode_number": 79,
+  "episode_title": "Jalapura",
+  "episode_title_te": "జలపురం",
+  "scene": 1,
+  "canonical_location": "Jalapura canals · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Canal",
+  "canonical_episode_opening_location": "Jalapura canals · morning",
+  "canonical_source_sha256": "a1d3bcc4f121a71b243bc982d0b96d695e005d2d6bea43763f13a8369f9419a4",
+  "canonical_source_blob_sha1": "a0393b1b289945f6b607ab7eca68e188823db155",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E079_S1_B1",
+      "action": "Jalapura reveal canals, boats, silk sails. Ila bows before former master, introduces travelers; master examines mirror and shakes head.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E079_S1_B2",
+      "action": "Ila returns to her water city, where her former master predicts a sail will tear the next day and doubts her unmeasurable account of Krishna.",
+      "camera": "Two-shot bridge and mirror projection of torn sail.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E079_S1_B3",
+      "action": "Ila says future isn't fixed; notices sailboat's actual frayed seam and asks boatman to pause for repair.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "tear / emotion"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Water laps, silver note.",
+  "layout_family": "canal",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E079_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "canal",
+    "title": "Jalapura canals and landing",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.8,
+        "y": 0.0,
+        "w": 4.5,
+        "h": 8.0,
+        "height": 0.0,
+        "material": "water",
+        "label": "Canal"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.65,
+        "y": 0.15,
+        "w": 3.15,
+        "h": 7.6,
+        "height": 0.18,
+        "material": "stone",
+        "label": "West quay"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.3,
+        "y": 0.15,
+        "w": 3.15,
+        "h": 7.6,
+        "height": 0.18,
+        "material": "stone",
+        "label": "East quay"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.6,
+        "y": 3.0,
+        "w": 2.4,
+        "h": 1.6,
+        "height": 0.35,
+        "material": "wood",
+        "label": "Landing deck"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.3,
+        "y": 1.1,
+        "w": 2.7,
+        "h": 2.0,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Canal house"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 0.9,
+        "y": 5.2,
+        "w": 2.6,
+        "h": 2.2,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Canal house"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.1,
+        "y": 5.7,
+        "w": 1.1,
+        "h": 1.75,
+        "height": 0.2,
+        "material": "wood",
+        "label": "Boat position"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

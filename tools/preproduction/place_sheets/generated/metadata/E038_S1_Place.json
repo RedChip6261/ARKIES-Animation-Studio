@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E038_S1",
+  "episode": "E038",
+  "episode_number": 38,
+  "episode_title": "Dronavarma's Rules",
+  "episode_title_te": "ఆచార్యుడి నియమం",
+  "scene": 1,
+  "canonical_location": "Academy courtyard · dawn",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Training doorway",
+  "canonical_episode_opening_location": "Academy courtyard · dawn",
+  "canonical_source_sha256": "6860f2a09181701647a93c5535fbe3c2a2edf98fab32a672a5cab137c128649b",
+  "canonical_source_blob_sha1": "5ceeb81a1d469c6b82fc6e354d4ea48862050e33",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E038_S1_B1",
+      "action": "Dawn service yard; Dronavarma checks clean jars, assigns Krishna water route and sleeping cell. Student mocks his servant belt.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E038_S1_B2",
+      "action": "Dronavarma lists the rules: Krishna may carry water, sweep and assist, but cannot join lessons or tests as a student.",
+      "camera": "OTS rule-giving, Krishna calm posture.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E038_S1_B3",
+      "action": "Krishna asks whether listening while working violates rules. Acharya says do not interrupt students and leaves him one opening.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "water jars",
+    "pond / water",
+    "prison barrier"
+  ],
+  "canonical_time_variant": "dawn",
+  "canonical_audio_palette": "Water splash, footsteps.",
+  "layout_family": "academy_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E038_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "academy_court",
+    "title": "Academy courtyard",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.8,
+        "w": 10.0,
+        "h": 6.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Formal court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.5,
+        "height": 2.8,
+        "material": "plaster",
+        "label": "Rear academy wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.6,
+        "y": 0.4,
+        "w": 2.8,
+        "h": 0.6,
+        "height": 2.0,
+        "material": "stone",
+        "label": "Training doorway"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.0,
+        "y": 1.1,
+        "w": 0.7,
+        "h": 5.5,
+        "height": 0.4,
+        "material": "brick",
+        "label": "West arcade plinth"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 10.3,
+        "y": 1.1,
+        "w": 0.7,
+        "h": 5.5,
+        "height": 0.4,
+        "material": "brick",
+        "label": "East arcade plinth"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.2,
+        "y": 4.1,
+        "w": 3.6,
+        "h": 1.4,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Assembly dais"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

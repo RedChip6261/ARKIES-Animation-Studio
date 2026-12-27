@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E046_S3",
+  "episode": "E046",
+  "episode_number": 46,
+  "episode_title": "The Scout",
+  "episode_title_te": "వలయం నీడ",
+  "scene": 3,
+  "canonical_location": "Water courtyard",
+  "canonical_previous_location": "Service arch",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Academy courtyard · night",
+  "canonical_source_sha256": "ee06d9922018fa0e59ef6fe33cb0124ace667a20ec00ae95fa14734fd2591f66",
+  "canonical_source_blob_sha1": "9e7cd0b1dd584051fcba2f71b923d17d9e975a61",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E046_S3_B1",
+      "action": "Courtyard they check sealed lids and well rim; Krishna sees dark ripple, Ila asks caretaker to halt distribution until Acharya checks.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E046_S3_B2",
+      "action": "Krishna and Ila see the figure vanish into the students' dormitory. They hurry toward the well.",
+      "camera": "WS caretaker raising hand; cut to servant carrying already-filled tray.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E046_S3_B3",
+      "action": "A tray passes through opposite doorway before warning reaches all students. Krishna and Ila hurry to infirmary.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "well",
+    "door / gate"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Pot clink, alarm bell.",
+  "layout_family": "water_hall",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E046_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "water_hall",
+    "title": "Academy water hall",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.65,
+        "w": 10.2,
+        "h": 6.7,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Hall floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.15,
+        "w": 6.0,
+        "h": 4.4,
+        "height": 0.08,
+        "material": "water",
+        "label": "Water practice basin"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.0,
+        "w": 0.8,
+        "h": 4.8,
+        "height": 0.2,
+        "material": "stone",
+        "label": "West basin edge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.0,
+        "y": 1.0,
+        "w": 0.8,
+        "h": 4.8,
+        "height": 0.2,
+        "material": "stone",
+        "label": "East basin edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 5.65,
+        "w": 3.0,
+        "h": 0.7,
+        "height": 0.14,
+        "material": "stone",
+        "label": "Training step"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.2,
+        "w": 0.5,
+        "h": 5.5,
+        "height": 2.25,
+        "material": "stone",
+        "label": "Hall pillar line"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

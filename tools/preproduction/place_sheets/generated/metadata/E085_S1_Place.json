@@ -1,0 +1,149 @@
+{
+  "place_sheet_id": "E085_S1",
+  "episode": "E085",
+  "episode_number": 85,
+  "episode_title": "Vishakha Breaks",
+  "episode_title_te": "తాళం చెవి",
+  "scene": 1,
+  "canonical_location": "Shunya Durg prison · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Prison",
+  "canonical_episode_opening_location": "Shunya Durg prison · night",
+  "canonical_source_sha256": "e22becea11bbbe111dbcfb8265bf1a2ad6a14c77b71a1aacca6af76d87668857",
+  "canonical_source_blob_sha1": "0bc64623d0d464509955182e9d8b189bf67ab5fd",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E085_S1_B1",
+      "action": "Prison sister reaches bars, Vishakha offers fictional medicine while visibly shaken, sees guard's deception.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E085_S1_B2",
+      "action": "Vishakha discovers her sister alive behind the bars, still weak but awake. She slips the mystical medicine through and realizes Kalanemi has been withholding freedom.",
+      "camera": "CU hands through bars, reverse sister's relief.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E085_S1_B3",
+      "action": "Vishakha realizes Kalanemi used her sister's survival as leverage. She grips key ring, looks toward exit.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "ring / boundary",
+    "prison barrier"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Chain, glass, sad strings.",
+  "layout_family": "fortress_prison",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E085_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_prison",
+    "title": "Shunya Durg prison",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.3,
+        "y": 0.8,
+        "w": 9.4,
+        "h": 6.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Prison floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.3,
+        "y": 0.45,
+        "w": 9.4,
+        "h": 0.5,
+        "height": 2.75,
+        "material": "dark",
+        "label": "Rear stone wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.3,
+        "y": 0.9,
+        "w": 0.55,
+        "h": 6.35,
+        "height": 2.75,
+        "material": "dark",
+        "label": "West wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.1,
+        "y": 0.9,
+        "w": 0.55,
+        "h": 6.35,
+        "height": 2.75,
+        "material": "dark",
+        "label": "East wall"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 3.4,
+        "y": 1.2,
+        "w": 5.2,
+        "h": 3.1,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Prisoner area"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.2,
+        "y": 4.9,
+        "w": 5.6,
+        "h": 0.22,
+        "height": 1.8,
+        "material": "wood",
+        "label": "Barrier / grille"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.6,
+        "y": 6.5,
+        "w": 2.75,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Gate threshold"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 7.8,
+        "y": 1.65,
+        "w": 0.9,
+        "h": 1.0,
+        "height": 0.12,
+        "material": "cloth",
+        "label": "Bedding"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

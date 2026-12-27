@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E084_S1",
+  "episode": "E084",
+  "episode_number": 84,
+  "episode_title": "Raid on Śūnya Durg",
+  "episode_title_te": "శూన్య దుర్గం",
+  "scene": 1,
+  "canonical_location": "Shunya Durg outer approach · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Fortress corridor",
+  "canonical_episode_opening_location": "Shunya Durg outer approach · night",
+  "canonical_source_sha256": "8df0d43ec017884017f837ebb0cafb5ebf279156eae0964f092a4ed7e745b953",
+  "canonical_source_blob_sha1": "e60c5508f40f6ed3069256c807fd7349eb4be848",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E084_S1_B1",
+      "action": "Night fortress approach, Ila and Karthik see damaged magical conch chamber on allied sketch, agree focus on recovery and prisoners, no needless fight.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E084_S1_B2",
+      "action": "Ila and Karthik lead a small allied mission to recover the Silent Conch before it can silence an entire city. The fortress walls reflect no moonlight.",
+      "camera": "Wide fortress wall and dark sky, close anxious faces.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E084_S1_B3",
+      "action": "Ila tests mirror; inside field shows nothing. They proceed cautiously, staying together along fantasy corridor.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "prison barrier",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Silence, footsteps.",
+  "layout_family": "fortress_outer",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E084_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_outer",
+    "title": "Shunya Durg outer approach",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.2,
+        "w": 5.0,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Approach road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.45,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.4,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.05,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 1.4,
+        "w": 3.8,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "wood",
+        "label": "Gate opening"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 1.6,
+        "y": 5.7,
+        "w": 1.8,
+        "h": 1.1,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Outer terrace edge"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

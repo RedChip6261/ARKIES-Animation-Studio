@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E055_S2",
+  "episode": "E055",
+  "episode_number": 55,
+  "episode_title": "Brothers",
+  "episode_title_te": "తోబుట్టు వులు",
+  "scene": 2,
+  "canonical_location": "Garden path",
+  "canonical_previous_location": "Garden · night",
+  "canonical_next_location": "Service door",
+  "canonical_episode_opening_location": "Garden · night",
+  "canonical_source_sha256": "15902b088bb33415c7c0b594318fa5698087085a0a6f260be09537043797cc99",
+  "canonical_source_blob_sha1": "0a65222bcd1ee6a7c369b1ffd686833e8556b990",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E055_S2_B1",
+      "action": "Path Karthik reaches puddle, sees amber reflected in water, raises brow; refuses to shout before confirming.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E055_S2_B2",
+      "action": "Karthik walks past and sees the golden reflection on wet paving. He recognizes Krishna's silhouette holding the lamp.",
+      "camera": "Low reflection to silhouette; Karthik halts at hedge.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E055_S2_B3",
+      "action": "He turns away after recognizing flame, takes no hostile action yet. Krishna notices ripples and looks toward dark path.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "pond / water",
+    "road / path",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Water ripple, suspense.",
+  "layout_family": "garden",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E055_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "garden",
+    "title": "Quiet academy garden",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.4,
+        "w": 2.4,
+        "h": 7.2,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Garden path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 3.4,
+        "h": 2.6,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 7.6,
+        "y": 4.3,
+        "w": 3.4,
+        "h": 2.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 0.8,
+        "y": 4.5,
+        "w": 2.7,
+        "h": 2.5,
+        "height": 2.5,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.5,
+        "y": 1.1,
+        "w": 2.9,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Garden bench"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 5.55,
+        "y": 2.75,
+        "w": 0.7,
+        "h": 0.7,
+        "height": 0.4,
+        "material": "bronze",
+        "label": "Diya stand"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

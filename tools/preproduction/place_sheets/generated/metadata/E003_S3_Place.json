@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E003_S3",
+  "episode": "E003",
+  "episode_number": 3,
+  "episode_title": "Peanuts and Promises",
+  "episode_title_te": "పల్లీల పందెం",
+  "scene": 3,
+  "canonical_location": "Pathside",
+  "canonical_previous_location": "Under a tree",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village footpath · afternoon",
+  "canonical_source_sha256": "3c8fed032cc28c29b9b39565d91cf2d8f6c1dee818c98c5501b329212bc7bb32",
+  "canonical_source_blob_sha1": "b31e09fba7ec5bf637d7ba3a59a8c6e15c4dbc4a",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E003_S3_B1",
+      "action": "WS the friends arrange three portions on a flat stone; Chinni sniffs each and nudges the smallest toward Krishna.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E003_S3_B2",
+      "action": "They make a third tiny packet and set it down. Chinni briefly presses her nose to Krishna's black thread, then follows the boys.",
+      "camera": "MS hands share food; low angle Chinni beside sandals.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E003_S3_B3",
+      "action": "Chinni follows the pair, repeatedly returning to sniff Krishna's wrist. She stops when he stops and chirps toward the forest.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "black wrist thread",
+    "stone"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footsteps, cub chirp, playful motif fades into distant metallic resonance.",
+  "layout_family": "village_lane",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E003_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_lane",
+    "title": "Village lane / path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 0.5,
+        "y": 0.5,
+        "w": 11.0,
+        "h": 7.0,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Open lane"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.9,
+        "y": 0.7,
+        "w": 2.7,
+        "h": 2.6,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "House frontage A"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 3.9,
+        "w": 2.9,
+        "h": 3.5,
+        "height": 1.7,
+        "material": "plaster",
+        "label": "House frontage B"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.6,
+        "y": 0.7,
+        "w": 1.4,
+        "h": 2.0,
+        "height": 0.3,
+        "material": "wood",
+        "label": "Veranda"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.0,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.6,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.8,
+        "w": 1.3,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Low threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

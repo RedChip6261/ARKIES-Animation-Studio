@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E099_S2",
+  "episode": "E099",
+  "episode_number": 99,
+  "episode_title": "The Hollow Courtyard",
+  "episode_title_te": "నీడలేని ప్రాంగణం",
+  "scene": 2,
+  "canonical_location": "Hollow courtyard",
+  "canonical_previous_location": "Shunya Durg gate · night",
+  "canonical_next_location": "Inner gate",
+  "canonical_episode_opening_location": "Shunya Durg gate · night",
+  "canonical_source_sha256": "d437b3448a1e5d467563c1da54ce01d13eaa12b6c20bf2933bbc2c198605ada3",
+  "canonical_source_blob_sha1": "74567882121a8d536a58a99f24efc8ea6191ef1a",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E099_S2_B1",
+      "action": "Courtyard distorts perspective, diya stabilizes nearby floor, group moves slowly in circle. Shiva confirms their position aloud.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E099_S2_B2",
+      "action": "Space distorts around the lamp. Krishna keeps the diya at the center as the group walks close enough to recognize each other.",
+      "camera": "OTS lamp-centered formation, close faces responding.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E099_S2_B3",
+      "action": "An empty silhouette imitates a companion, they identify real person by mutual voice and touch, continue toward inner gate.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Echo whisper, steady pulse.",
+  "layout_family": "hollow_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E099_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "hollow_court",
+    "title": "Hollow fortress courtyard",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.15,
+        "y": 0.7,
+        "w": 9.7,
+        "h": 6.6,
+        "height": 0.05,
+        "material": "stone",
+        "label": "Hollow court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.15,
+        "y": 0.4,
+        "w": 9.7,
+        "h": 0.45,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rear wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.15,
+        "y": 0.8,
+        "w": 0.45,
+        "h": 6.45,
+        "height": 2.9,
+        "material": "dark",
+        "label": "West wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.4,
+        "y": 0.8,
+        "w": 0.45,
+        "h": 6.45,
+        "height": 2.9,
+        "material": "dark",
+        "label": "East wall"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.2,
+        "y": 2.3,
+        "w": 3.6,
+        "h": 3.6,
+        "height": 0.05,
+        "material": "light",
+        "label": "Central danger zone"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.2,
+        "y": 1.1,
+        "w": 3.6,
+        "h": 0.65,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Inner gate frame"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.55,
+        "y": 6.75,
+        "w": 2.9,
+        "h": 0.5,
+        "height": 0.18,
+        "material": "stone",
+        "label": "Approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

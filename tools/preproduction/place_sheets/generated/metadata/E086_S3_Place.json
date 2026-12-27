@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E086_S3",
+  "episode": "E086",
+  "episode_number": 86,
+  "episode_title": "The Blind Corner",
+  "episode_title_te": "గోడ మలుపు",
+  "scene": 3,
+  "canonical_location": "Outer stairs",
+  "canonical_previous_location": "Corner",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Fortress bend · night",
+  "canonical_source_sha256": "92799a4c8bd72047a84033ceb90a89079ee3eb66b8ea2b75f0b65b9a7fc591b8",
+  "canonical_source_blob_sha1": "5b663cfa9d1b5817dad58e5927c3558d6c30317b",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E086_S3_B1",
+      "action": "Outer stairs they see clouds darkening toward city, conch contained. Vishakha explains Emperor preparing separate siege.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E086_S3_B2",
+      "action": "Vishakha carries her sister while Karthik secures the conch. The escaping party sees dark clouds gathering toward Akashanagari.",
+      "camera": "Wide storm direction, MS Karthik signaling allied scouts.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E086_S3_B3",
+      "action": "Ila sends urgent magical messenger light; group follows retreat route. Cut to Akashanagari bells.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "steps",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wind, signal chime, alarm build.",
+  "layout_family": "fortress_outer",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E086_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_outer",
+    "title": "Shunya Durg outer approach",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.2,
+        "w": 5.0,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Approach road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.45,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.4,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.05,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 1.4,
+        "w": 3.8,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "wood",
+        "label": "Gate opening"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 1.6,
+        "y": 5.7,
+        "w": 1.8,
+        "h": 1.1,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Outer terrace edge"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

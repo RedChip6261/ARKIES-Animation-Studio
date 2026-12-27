@@ -1,0 +1,116 @@
+{
+  "place_sheet_id": "E098_S2",
+  "episode": "E098",
+  "episode_number": 98,
+  "episode_title": "Kalanemi's Offer",
+  "episode_title_te": "చక్రవర్తి బేరం",
+  "scene": 2,
+  "canonical_location": "Terrace",
+  "canonical_previous_location": "Shunya Durg outer terrace · night",
+  "canonical_next_location": "Allied camp",
+  "canonical_episode_opening_location": "Shunya Durg outer terrace · night",
+  "canonical_source_sha256": "e87b567f30d2be6c3897fa7412139a1fcd2c2157530e6604147f44a517314788",
+  "canonical_source_blob_sha1": "0651dcf94e206b9bf62d14ad6da57647ef0656ab",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E098_S2_B1",
+      "action": "Close offered seat in vision, Krishna notices void in Kalanemi chest, remembers sister hostage and grandmother loss.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E098_S2_B2",
+      "action": "Krishna sees the offered seat in a vision, then notices the same emptiness where Kalanemi's heart should be.",
+      "camera": "ECU emptiness, reverse Krishna expression compassion not fear.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E098_S2_B3",
+      "action": "Krishna identifies greed as hollow hunger rather than leadership; refuses to become another jailer.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "bench / seat",
+    "road / path",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Dark bass, silence.",
+  "layout_family": "ledge",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E098_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledge",
+    "title": "High ledge / lower ground",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 4.9,
+        "height": 0.5,
+        "material": "stone",
+        "label": "Ledge surface"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 0.4,
+        "height": 2.1,
+        "material": "dark",
+        "label": "Rock or wall behind"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.6,
+        "w": 7.8,
+        "h": 0.4,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Edge boundary"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 6.1,
+        "w": 1.15,
+        "h": 1.7,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Access steps"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.4,
+        "y": 2.55,
+        "w": 3.4,
+        "h": 1.0,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Safe waiting zone"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E045_S1",
+  "episode": "E045",
+  "episode_number": 45,
+  "episode_title": "The Missing Page",
+  "episode_title_te": "చిరిగిన పుట",
+  "scene": 1,
+  "canonical_location": "Ledger room · next night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Bookshelves",
+  "canonical_episode_opening_location": "Ledger room · next night",
+  "canonical_source_sha256": "eb754b007ea51d312580040e83e29d6a2a04638b7adddc0d01389108ec4a9962",
+  "canonical_source_blob_sha1": "886f2b2e4dcf0cbb03c6d614c1ac3bdaeed8b3c3",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E045_S1_B1",
+      "action": "Ledger return: Krishna opens earlier ledger, page gap shocks him. Chinni paws torn edge, he stops her from damaging evidence.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E045_S1_B2",
+      "action": "Krishna returns. The last page has been torn away; a green residue marks the edge of the remaining paper.",
+      "camera": "Macro torn fibers, green stain.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E045_S1_B3",
+      "action": "Ila enters carrying mirror, studies stain; Krishna shares story of signature without disclosing all flame details yet.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "ledger / pages",
+    "fire / ember",
+    "ledge"
+  ],
+  "canonical_time_variant": "next night",
+  "canonical_audio_palette": "Paper tear, subdued mystery.",
+  "layout_family": "ledger",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E045_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledger",
+    "title": "Academy ledger room / alcove",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 10.0,
+        "h": 6.7,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Record room floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.45,
+        "w": 10.0,
+        "h": 0.35,
+        "height": 2.45,
+        "material": "plaster",
+        "label": "Back wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.0,
+        "w": 1.35,
+        "h": 5.05,
+        "height": 2.0,
+        "material": "wood",
+        "label": "Ledger shelves west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.3,
+        "y": 1.0,
+        "w": 1.35,
+        "h": 5.05,
+        "height": 2.0,
+        "material": "wood",
+        "label": "Ledger shelves east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.7,
+        "w": 3.6,
+        "h": 1.65,
+        "height": 0.65,
+        "material": "wood",
+        "label": "Ledger worktable"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 5.05,
+        "y": 3.1,
+        "w": 1.2,
+        "h": 0.65,
+        "height": 0.08,
+        "material": "cloth",
+        "label": "Open record"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.65,
+        "w": 2.5,
+        "h": 0.4,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Room doorway"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

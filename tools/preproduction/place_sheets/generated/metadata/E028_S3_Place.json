@@ -1,0 +1,112 @@
+{
+  "place_sheet_id": "E028_S3",
+  "episode": "E028",
+  "episode_number": 28,
+  "episode_title": "The Dirty Match",
+  "episode_title_te": "గంట తర్వాత",
+  "scene": 3,
+  "canonical_location": "Ring exit",
+  "canonical_previous_location": "Ring",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Sparring ring · day",
+  "canonical_source_sha256": "a422128fc65ea30708db1157ff123da406802375ab4b263f125532f67a9eb4ce",
+  "canonical_source_blob_sha1": "b5f40aa0cec0e7c460f1de72795f8f5209586f4b",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E028_S3_B1",
+      "action": "MS Shiva guides Krishna toward shade; Chinni squeaks at dangling sleeve, referee checks student welfare.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E028_S3_B2",
+      "action": "Shiva helps Krishna off the platform while Karthik studies Krishna's deliberate restraint. Chinni follows the dangling arm anxiously.",
+      "camera": "Follow at safe distance; Karthik studies the ring from stands.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E028_S3_B3",
+      "action": "Krishna looks back at staff, ashamed he let secrecy cause hurt. Shiva calls for Lakshmi, supporting uninjured side.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footsteps, crowd fade, plaintive veena.",
+  "layout_family": "ring",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E028_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ring",
+    "title": "Sparring practice ring",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.3,
+        "y": 1.1,
+        "w": 7.4,
+        "h": 5.8,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Round ring"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 2.75,
+        "y": 1.5,
+        "w": 6.5,
+        "h": 5.0,
+        "height": 0.04,
+        "material": "earth",
+        "label": "Action ground"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Spectator bench"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Marshal edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 6.4,
+        "w": 2.0,
+        "h": 0.6,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Ring steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E076_S3",
+  "episode": "E076",
+  "episode_number": 76,
+  "episode_title": "The First Mantra",
+  "episode_title_te": "తొలి మంత్రం",
+  "scene": 3,
+  "canonical_location": "Far side",
+  "canonical_previous_location": "Pass",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Desert pass · morning",
+  "canonical_source_sha256": "250f5acea422f4fb1c5b5fa82924f95a6c9391f7faa8bf51c41bd2af930127d6",
+  "canonical_source_blob_sha1": "a7a53a37d85d3199191e077d650bcc47958d8705",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E076_S3_B1",
+      "action": "Far side Karthik puts challenge token away, says he owes refugees gratitude rather than duel. Krishna accepts his request to join.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E076_S3_B2",
+      "action": "Karthik puts away his royal challenge token and asks to remain as a companion. Krishna offers him a hand up the ridge.",
+      "camera": "Two-shot handshake, group wide.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E076_S3_B3",
+      "action": "Ila points to city in distance; Shiva makes room in formation for prince. Cut on the sky city gates glowing.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Travel theme, city chime.",
+  "layout_family": "desert",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E076_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "desert",
+    "title": "Desert dunes / pass",
+    "ground": "sand",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 0.2,
+        "y": 1.0,
+        "w": 4.8,
+        "h": 5.9,
+        "height": 0.8,
+        "material": "sand",
+        "label": "Dune west"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 7.1,
+        "y": 0.4,
+        "w": 4.8,
+        "h": 5.2,
+        "height": 0.85,
+        "material": "sand",
+        "label": "Dune east"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.2,
+        "w": 2.6,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "sand",
+        "label": "Wind-cut route"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.6,
+        "y": 5.5,
+        "w": 2.9,
+        "h": 2.1,
+        "height": 0.6,
+        "material": "sand",
+        "label": "Ridge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 1.4,
+        "y": 5.8,
+        "w": 2.2,
+        "h": 1.7,
+        "height": 0.4,
+        "material": "sand",
+        "label": "Low drift"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,158 @@
+{
+  "place_sheet_id": "E014_S2",
+  "episode": "E014",
+  "episode_number": 14,
+  "episode_title": "Ash Hands",
+  "episode_title_te": "బూడిద చేతులు",
+  "scene": 2,
+  "canonical_location": "Training floor",
+  "canonical_previous_location": "Temple · night",
+  "canonical_next_location": "Temple exit",
+  "canonical_episode_opening_location": "Temple · night",
+  "canonical_source_sha256": "f8979f644303cb0aaf4f89440493e85349e8ff8b5e6ad70d8471b4f47321ed7d",
+  "canonical_source_blob_sha1": "2e7819b8977f7e00fc143fa5fcfad2f64f7e14ef",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E014_S2_B1",
+      "action": "MS Tata watches Krishna's face while he experiments carefully with the fictional hardened palm under supervision; Krishna stops when sensation dulls.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E014_S2_B2",
+      "action": "Krishna grips the stone and feels the surface blunt against his palm. When he opens his fingers, the skin is unharmed but sensation is dull.",
+      "camera": "ECU unhurt palm, cut to worried mentor.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E014_S2_B3",
+      "action": "Tata takes the shard away, explains there are limits; Krishna checks his fingers one by one, newly cautious.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "stone"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Quiet room, stone set down, tense pulse settles.",
+  "layout_family": "temple",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E014_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple",
+    "title": "Temple mandapam / altar",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.9,
+        "w": 9.8,
+        "h": 6.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Mandapam floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.4,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Rear sanctum wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.25,
+        "w": 3.1,
+        "h": 1.8,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Altar plinth"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.4,
+        "y": 1.5,
+        "w": 1.2,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Altar object"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.5,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar east"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.5,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.55,
+        "w": 3.4,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Temple threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

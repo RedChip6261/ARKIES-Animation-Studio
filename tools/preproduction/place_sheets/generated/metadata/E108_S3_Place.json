@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E108_S3",
+  "episode": "E108",
+  "episode_number": 108,
+  "episode_title": "Adrishya Agni",
+  "episode_title_te": "అదృశ్య అగ్ని",
+  "scene": 3,
+  "canonical_location": "Pond · night",
+  "canonical_previous_location": "Pond path",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Pallavapadu · later, festival dusk",
+  "canonical_source_sha256": "87939d0e96ca764c1bf857ad40f0ff00e9be66ad522aeb54a479596b9de57c6f",
+  "canonical_source_blob_sha1": "52ff4dfe798c5c11a27c7e7c15cfd7b3bce5a16a",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E108_S3_B1",
+      "action": "Night pond ordinary footsteps; Krishna sees a new tiny spark afar and pauses. Shiva stands beside him rather than ahead, Chinni's ears perk.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E108_S3_B2",
+      "action": "The two ordinary shadows walk shoulder to shoulder. Across the water, a tiny unexplained spark appears. Krishna turns, smiles and keeps walking with Shiva.",
+      "camera": "Wide reflection two shadows, rack distant unexplained spark.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E108_S3_B3",
+      "action": "Krishna smiles but chooses to go home for now; distant spark flickers, village lamps fill foreground, fade to title. No promise of recovered power.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "pond / water"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Quiet pond, two footsteps, reprise title motif and final bell.",
+  "layout_family": "pond",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E108_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pond",
+    "title": "Village pond and bank",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 8.9,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "water",
+        "label": "Pond surface"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.5,
+        "y": 3.2,
+        "w": 1.0,
+        "h": 1.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Reed edge west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 5.0,
+        "w": 2.8,
+        "h": 1.4,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Bank ledge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.3,
+        "y": 6.1,
+        "w": 9.0,
+        "h": 1.35,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Bank path"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.3,
+        "w": 0.9,
+        "h": 0.95,
+        "height": 2.0,
+        "material": "tree",
+        "label": "Bank shade"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.2,
+        "w": 1.6,
+        "h": 0.65,
+        "height": 0.1,
+        "material": "grass",
+        "label": "Reed shallows"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

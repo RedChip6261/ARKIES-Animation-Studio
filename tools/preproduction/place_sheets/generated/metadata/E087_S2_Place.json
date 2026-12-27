@@ -1,0 +1,141 @@
+{
+  "place_sheet_id": "E087_S2",
+  "episode": "E087",
+  "episode_number": 87,
+  "episode_title": "Siege of the Sky City",
+  "episode_title_te": "ఆకాశ ముట్ట డి",
+  "scene": 2,
+  "canonical_location": "City bridge",
+  "canonical_previous_location": "Akashanagari · siege dawn",
+  "canonical_next_location": "Central tower",
+  "canonical_episode_opening_location": "Akashanagari · siege dawn",
+  "canonical_source_sha256": "76b76c0ae3b89a54d71a0369a24251bd2bd612079192422eb40cb107c237244a",
+  "canonical_source_blob_sha1": "ad84d159f2c9917e4b4f914927922b6f737e3fc8",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E087_S2_B1",
+      "action": "Bridge Shiva forms partial Mountain Heart shield, diverts fictional shadow energy while civilians cross; Vishakha supports without poisoning crowds.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E087_S2_B2",
+      "action": "Shiva forms a partial stone shield using Mountain Heart. Vishakha protects fleeing civilians with the knowledge of her old guard while allied archers cover them.",
+      "camera": "Tracking bridge, close braced feet and sheltered child.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E087_S2_B3",
+      "action": "Bridge creaks, allied archers fend off fantasy attackers; group moves refugees onto lower route. Krishna hears distress from central tower.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "stone",
+    "archery target",
+    "bridge",
+    "tower",
+    "ledge",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Stone groan, magic clash.",
+  "layout_family": "city_bridge",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E087_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "city_bridge",
+    "title": "Akashanagari city bridge",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.05,
+        "y": 0.15,
+        "w": 3.9,
+        "h": 7.7,
+        "height": 0.3,
+        "material": "stone",
+        "label": "Bridge deck"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 4.05,
+        "y": 0.15,
+        "w": 0.3,
+        "h": 7.7,
+        "height": 1.1,
+        "material": "stone",
+        "label": "West rail"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.65,
+        "y": 0.15,
+        "w": 0.3,
+        "h": 7.7,
+        "height": 1.1,
+        "material": "stone",
+        "label": "East rail"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.2,
+        "y": 0.05,
+        "w": 7.6,
+        "h": 1.1,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Far landing"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.2,
+        "y": 6.85,
+        "w": 7.6,
+        "h": 1.1,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Near landing"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.8,
+        "y": 2.6,
+        "w": 0.55,
+        "h": 2.2,
+        "height": 1.85,
+        "material": "stone",
+        "label": "Bridge pier"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 7.65,
+        "y": 2.6,
+        "w": 0.55,
+        "h": 2.2,
+        "height": 1.85,
+        "material": "stone",
+        "label": "Bridge pier"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,105 @@
+{
+  "place_sheet_id": "E105_S2",
+  "episode": "E105",
+  "episode_number": 105,
+  "episode_title": "Domain vs Hollow",
+  "episode_title_te": "లోకం శూన్యం",
+  "scene": 2,
+  "canonical_location": "Intersecting domains",
+  "canonical_previous_location": "Hollow throne hall · night",
+  "canonical_next_location": "Throne hall",
+  "canonical_episode_opening_location": "Hollow throne hall · night",
+  "canonical_source_sha256": "3b525693ed781db3b6b35c1812b4fe88076d2ddd5edaceba31c6b740e6c759a6",
+  "canonical_source_blob_sha1": "d0a2a0012bb3d0e666991357026218649406bbf0",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E105_S2_B1",
+      "action": "Kalanemi challenges releasing people, promising more force if Krishna holds them. Krishna opens doors one after another, allows victims to exit.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E105_S2_B2",
+      "action": "The Emperor tries to draw trapped spirits and allied cultivators into the clash. Krishna opens every doorway of his own domain, letting everyone leave safely instead of keeping them as power reserves.",
+      "camera": "Tracking door opening, spirits passing through, shrinking domain.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E105_S2_B3",
+      "action": "He lets final frightened child or spirit through before turn; a new gate glows even as he grows weaker. Kalanemi recoils.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "road / path",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Doors chime, hopeful theme.",
+  "layout_family": "domains",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E105_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "domains",
+    "title": "Intersecting narrative domains",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.25,
+        "y": 1.0,
+        "w": 5.8,
+        "h": 5.8,
+        "height": 0.1,
+        "material": "light",
+        "label": "Domain A visual region"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.95,
+        "y": 1.0,
+        "w": 5.8,
+        "h": 5.8,
+        "height": 0.12,
+        "material": "gold",
+        "label": "Domain B visual region"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 4.55,
+        "y": 2.5,
+        "w": 2.9,
+        "h": 2.9,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Intersection center"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.35,
+        "w": 2.4,
+        "h": 0.75,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Safe approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

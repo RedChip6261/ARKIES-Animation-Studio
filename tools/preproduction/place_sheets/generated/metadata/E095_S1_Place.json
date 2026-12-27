@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E095_S1",
+  "episode": "E095",
+  "episode_number": 95,
+  "episode_title": "Thousand Petals",
+  "episode_title_te": "వెయ్యి రేకులు",
+  "scene": 1,
+  "canonical_location": "Sahasrāra lotus court · visionary light",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Court",
+  "canonical_episode_opening_location": "Sahasrāra lotus court · visionary light",
+  "canonical_source_sha256": "f9f94b9f4b49b619318bfd5cf40977beb843cb49d419c75433ef851f8ffdbbd8",
+  "canonical_source_blob_sha1": "4cc86c7c9c5a0979edb1802bdf1dde02b0a282eb",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E095_S1_B1",
+      "action": "Lotus visionary court Krishna sees himself on throne as images shift; Ila stands outside vision, asks him to notice who is missing.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E095_S1_B2",
+      "action": "Each petal projects a possible version of Krishna: king, conqueror, glorious rescuer. He sees each version alone.",
+      "camera": "Wide visions, intercut Krishna scanning empty seats.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E095_S1_B3",
+      "action": "Krishna realizes the royal and rescuer versions are alone; he backs away as petals invite him forward.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "throne",
+    "lotus"
+  ],
+  "canonical_time_variant": "visionary light",
+  "canonical_audio_palette": "Echoing royal chord fades.",
+  "layout_family": "lotus_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E095_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "lotus_court",
+    "title": "Sahasrāra lotus court",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.1,
+        "y": 0.65,
+        "w": 7.8,
+        "h": 6.7,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Lotus court base"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.65,
+        "y": 2.75,
+        "w": 2.7,
+        "h": 2.5,
+        "height": 0.5,
+        "material": "light",
+        "label": "Central focal petal"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 3.0,
+        "y": 1.55,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal NW"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 6.6,
+        "y": 1.55,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal NE"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 4.2,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal SW"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 6.6,
+        "y": 4.2,
+        "w": 2.4,
+        "h": 2.4,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Petal SE"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.7,
+        "w": 2.4,
+        "h": 0.72,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Entry"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Fictional luminous environment; controlled glow with readable silhouettes.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

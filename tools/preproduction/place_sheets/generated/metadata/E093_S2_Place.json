@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E093_S2",
+  "episode": "E093",
+  "episode_number": 93,
+  "episode_title": "The Seal's Truth",
+  "episode_title_te": "కవచం",
+  "scene": 2,
+  "canonical_location": "Chamber",
+  "canonical_previous_location": "Patala chamber · morning-like glow",
+  "canonical_next_location": "Gate",
+  "canonical_episode_opening_location": "Patala chamber · morning-like glow",
+  "canonical_source_sha256": "ddda5c3f98f5d1abd3bbcb8a6f9470598c49b9fa6b197703f20584797f8383ab",
+  "canonical_source_blob_sha1": "397b8c6b10c1d304af64f213e7cc5ea3d2963d91",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E093_S2_B1",
+      "action": "Father points to underground gate wards and explains he stayed to keep hostile influence from tracing seal. Krishna looks at aged scars.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E093_S2_B2",
+      "action": "Devadatta explains he stayed below to hold the hidden gate against the Hollow Emperor's influence and prevent the seal from being traced.",
+      "camera": "Wide chamber loneliness, CU father.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E093_S2_B3",
+      "action": "Devadatta does not demand praise; admits secrecy hurt both of them and held himself apart too long.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "race marker"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Cavern drip, remorse strings.",
+  "layout_family": "patala_chamber",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E093_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_chamber",
+    "title": "Patala subterranean chamber",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.2,
+        "y": 0.65,
+        "w": 9.6,
+        "h": 6.7,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Cavern floor"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 3.5,
+        "y": 1.55,
+        "w": 5.0,
+        "h": 3.5,
+        "height": 0.2,
+        "material": "light",
+        "label": "Chamber focal surface"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.7,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.1,
+        "y": 5.9,
+        "w": 3.8,
+        "h": 0.95,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Stone ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.6,
+        "w": 3.2,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Deep access"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

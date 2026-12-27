@@ -1,0 +1,129 @@
+{
+  "place_sheet_id": "E006_S3",
+  "episode": "E006",
+  "episode_number": 6,
+  "episode_title": "Shiva's Vow",
+  "episode_title_te": "శివ ప్రతిజ్ఞ",
+  "scene": 3,
+  "canonical_location": "Pond reflection",
+  "canonical_previous_location": "Pond bank",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Village pond · sunset",
+  "canonical_source_sha256": "bd1a86bef53fc9cb4c878e670f6ac82df6442cf1afe2de39b7b3062a7e1969d1",
+  "canonical_source_blob_sha1": "d0d8f5f0f8d504d0d503f0dc6d78246fb18af876",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E006_S3_B1",
+      "action": "Insert two fists above pond reflection; Chinni watches from a stone then puts one paw between them.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E006_S3_B2",
+      "action": "The friends put their fists together, then stand shoulder to shoulder. Their shadows merge in the setting sun.",
+      "camera": "Overhead shadows meet; close on fist bump.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E006_S3_B3",
+      "action": "They walk along the shore; Shiva carries both practice sticks until Krishna takes his own. Their path narrows toward the old bridge.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "stone",
+    "road / path",
+    "archery target",
+    "bridge"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Double footstep rhythm, flute resolves; bridge wood creak leads next.",
+  "layout_family": "pond",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E006_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "pond",
+    "title": "Village pond and bank",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.7,
+        "w": 8.9,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "water",
+        "label": "Pond surface"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 0.5,
+        "y": 3.2,
+        "w": 1.0,
+        "h": 1.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Reed edge west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.6,
+        "y": 5.0,
+        "w": 2.8,
+        "h": 1.4,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Bank ledge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.3,
+        "y": 6.1,
+        "w": 9.0,
+        "h": 1.35,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Bank path"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 10.3,
+        "y": 1.3,
+        "w": 0.9,
+        "h": 0.95,
+        "height": 2.0,
+        "material": "tree",
+        "label": "Bank shade"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.2,
+        "w": 1.6,
+        "h": 0.65,
+        "height": 0.1,
+        "material": "grass",
+        "label": "Reed shallows"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

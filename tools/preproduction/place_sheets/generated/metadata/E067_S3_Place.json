@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E067_S3",
+  "episode": "E067",
+  "episode_number": 67,
+  "episode_title": "Funeral Fires",
+  "episode_title_te": "చితి బూడిద",
+  "scene": 3,
+  "canonical_location": "Road",
+  "canonical_previous_location": "Clearing · later",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Southern road clearing · dawn",
+  "canonical_source_sha256": "6b45c57884da2c0be452f2c24031f2ff8a02e486f6cc8240ff988ae12047530b",
+  "canonical_source_blob_sha1": "282fd95e9cf0334e52a6f2e1a9c5e55de550ae3a",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E067_S3_B1",
+      "action": "Road pack up, distant cane tap; Chinni turns, Krishna sees Tata approaching exhausted and grief-stricken.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E067_S3_B2",
+      "action": "The friends pack the diya away. Footsteps approach: Tata Rudrayya appears carrying his cracked bell, grief heavy on his face.",
+      "camera": "Slow reveal mentor with cracked bell.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E067_S3_B3",
+      "action": "Krishna stands, walks toward him with unanswered questions. Tata bows his head before memorial instead of speaking first.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "road / path"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Cane, breeze, solemn note.",
+  "layout_family": "mountain_road",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E067_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_road",
+    "title": "Mountain road / southern path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.2,
+        "w": 3.1,
+        "h": 7.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Mountain road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.2,
+        "y": 0.6,
+        "w": 3.7,
+        "h": 6.8,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Rock face west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.2,
+        "w": 3.3,
+        "h": 5.3,
+        "height": 2.1,
+        "material": "stone",
+        "label": "Rock face east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.1,
+        "y": 5.8,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Rocky edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 2.1,
+        "w": 1.0,
+        "h": 1.1,
+        "height": 1.35,
+        "material": "tree",
+        "label": "Brush"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.05,
+        "y": 4.55,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.2,
+        "material": "tree",
+        "label": "Sparse vegetation"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

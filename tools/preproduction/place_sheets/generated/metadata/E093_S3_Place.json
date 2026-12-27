@@ -1,0 +1,129 @@
+{
+  "place_sheet_id": "E093_S3",
+  "episode": "E093",
+  "episode_number": 93,
+  "episode_title": "The Seal's Truth",
+  "episode_title_te": "కవచం",
+  "scene": 3,
+  "canonical_location": "Gate",
+  "canonical_previous_location": "Chamber",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Patala chamber · morning-like glow",
+  "canonical_source_sha256": "ddda5c3f98f5d1abd3bbcb8a6f9470598c49b9fa6b197703f20584797f8383ab",
+  "canonical_source_blob_sha1": "397b8c6b10c1d304af64f213e7cc5ea3d2963d91",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E093_S3_B1",
+      "action": "Door Krishna unties rope demonstration, takes lamp; Devadatta points to Sahasrāra path above and urges reunion with allies.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E093_S3_B2",
+      "action": "Krishna unties the demonstration rope himself. Devadatta leads them to the stairway, saying the remaining path is Sahasrāra Śikhara.",
+      "camera": "Wide gate opening, tracking party together.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E093_S3_B3",
+      "action": "Father follows Krishna's pace rather than lead alone; they leave return markings, no longer needing his isolation.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "door / gate",
+    "road / path",
+    "rope / chain"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Steps, uplifting theme.",
+  "layout_family": "patala_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E093_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_gate",
+    "title": "Pātāla-Dvāra entrance and deep gate",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.85,
+        "w": 8.0,
+        "h": 6.2,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Gate terrace"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.6,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "West rock pier"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.4,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.3,
+        "height": 2.9,
+        "material": "dark",
+        "label": "East rock pier"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.6,
+        "y": 1.1,
+        "w": 2.8,
+        "h": 0.55,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Deep gate aperture"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 4.0,
+        "y": 3.2,
+        "w": 4.0,
+        "h": 2.7,
+        "height": 0.1,
+        "material": "light",
+        "label": "Threshold focal zone"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.85,
+        "w": 3.4,
+        "h": 0.65,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Approach steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

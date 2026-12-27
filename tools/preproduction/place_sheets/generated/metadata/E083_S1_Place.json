@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E083_S1",
+  "episode": "E083",
+  "episode_number": 83,
+  "episode_title": "The Third Eye",
+  "episode_title_te": "మూడో కన్ను",
+  "scene": 1,
+  "canonical_location": "Akashanagari observatory · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Observatory",
+  "canonical_episode_opening_location": "Akashanagari observatory · night",
+  "canonical_source_sha256": "4c90b8a82f8582b3c1edbfc109ace4b059fe97e742567052e7aae8fac66b1954",
+  "canonical_source_blob_sha1": "f9bc945284cbce9148c46392e1d9b20eb830cf9c",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E083_S1_B1",
+      "action": "Observatory night, stars through skylight, Ila arranges mirror before Ājñā trial pedestal. Krishna sees multiple flame-filled reflections.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E083_S1_B2",
+      "action": "Ila takes Krishna to a spiritual trial of Ājñā. The mirror projects several possible futures, all ending in flames.",
+      "camera": "OTS mirror, distinct visions of throne and lost city.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E083_S1_B3",
+      "action": "He reaches for one projection, sees the cost, pulls hand back. Ila reminds him visions aren't commands.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "fire / ember",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Silver chords, tense drone.",
+  "layout_family": "observatory",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E083_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "observatory",
+    "title": "Akashanagari observatory",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.25,
+        "y": 0.75,
+        "w": 7.5,
+        "h": 6.6,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Circular observation floor"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.25,
+        "y": 2.0,
+        "w": 3.5,
+        "h": 3.55,
+        "height": 0.1,
+        "material": "light",
+        "label": "Observation instrument zone"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 5.6,
+        "y": 1.1,
+        "w": 0.75,
+        "h": 4.5,
+        "height": 0.45,
+        "material": "bronze",
+        "label": "Sight-axis instrument"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.35,
+        "y": 1.4,
+        "w": 1.0,
+        "h": 4.9,
+        "height": 1.2,
+        "material": "stone",
+        "label": "West parapet"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 9.65,
+        "y": 1.4,
+        "w": 1.0,
+        "h": 4.9,
+        "height": 1.2,
+        "material": "stone",
+        "label": "East parapet"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.8,
+        "y": 6.9,
+        "w": 2.4,
+        "h": 0.6,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Access stairs"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E103_S2",
+  "episode": "E103",
+  "episode_number": 103,
+  "episode_title": "Tata's Last Bell",
+  "episode_title_te": "తాత చివరి గంట",
+  "scene": 2,
+  "canonical_location": "Entrance",
+  "canonical_previous_location": "Final hall entrance · night",
+  "canonical_next_location": "Safe ledge",
+  "canonical_episode_opening_location": "Final hall entrance · night",
+  "canonical_source_sha256": "a90ef297446ad375da971e08feaf0bed1ed3021e1ccad10396909b129eae692f",
+  "canonical_source_blob_sha1": "a4d82e8fe309f3b9f021e35e1b6be131f1ae7560",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E103_S2_B1",
+      "action": "Wave builds, Tata rings final note, holds the hollow pulse for a moment. Krishna guides companions through, bell splits further.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E103_S2_B2",
+      "action": "Tata rings once. Dust, shadows and the hollow wave hang for a single heartbeat. Krishna and his companions move through the gap; the bell splits further and falls silent.",
+      "camera": "Fantasy suspended heartbeat, tracking group crossing and Krishna last.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E103_S2_B3",
+      "action": "Time resumes as last ally reaches safety; Tata collapses from exhaustion at ledge, Krishna supports him. Bell falls silent.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "ledge",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Bell resonance fades, heavy silence.",
+  "layout_family": "final_hall",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E103_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "final_hall",
+    "title": "Final hall entrance / safe ledge",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.15,
+        "y": 0.6,
+        "w": 7.7,
+        "h": 6.8,
+        "height": 0.18,
+        "material": "stone",
+        "label": "Entrance landing"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.15,
+        "y": 0.6,
+        "w": 7.7,
+        "h": 0.45,
+        "height": 2.8,
+        "material": "dark",
+        "label": "Hall wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.75,
+        "w": 3.2,
+        "h": 0.65,
+        "height": 1.8,
+        "material": "stone",
+        "label": "Final doorway"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 2.5,
+        "y": 2.15,
+        "w": 1.5,
+        "h": 3.8,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Safe ledge west"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.0,
+        "y": 2.15,
+        "w": 1.5,
+        "h": 3.8,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Safe ledge east"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.6,
+        "y": 6.65,
+        "w": 2.8,
+        "h": 0.55,
+        "height": 0.18,
+        "material": "stone",
+        "label": "Approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

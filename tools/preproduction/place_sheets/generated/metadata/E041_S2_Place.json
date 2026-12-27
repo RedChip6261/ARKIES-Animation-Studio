@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E041_S2",
+  "episode": "E041",
+  "episode_number": 41,
+  "episode_title": "Karthik's Challenge",
+  "episode_title_te": "యువరాజు సవాలు",
+  "scene": 2,
+  "canonical_location": "Ring center",
+  "canonical_previous_location": "Practice ring · afternoon",
+  "canonical_next_location": "Boundary",
+  "canonical_episode_opening_location": "Practice ring · afternoon",
+  "canonical_source_sha256": "3f0b46129f2140d253993e226b051d93c684fbc732eb256a1f72a74e21fdbd0a",
+  "canonical_source_blob_sha1": "a810d77718a4fea9db555b4b74652706efee8488",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E041_S2_B1",
+      "action": "Karthik hands him practice staff; Krishna tests light grip but immediately softens posture. Shiva sees competence flash briefly.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E041_S2_B2",
+      "action": "Karthik places a training staff in Krishna's hands and backs away into stance. Dronavarma agrees only to a controlled practice duel.",
+      "camera": "Close grip, OTS Karthik waiting.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E041_S2_B3",
+      "action": "Krishna chooses stance of a beginner, Karthik recognizes mismatch between grip and posture, challenges first move.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wood scrape, drum pulse.",
+  "layout_family": "ring",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E041_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ring",
+    "title": "Sparring practice ring",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 2.3,
+        "y": 1.1,
+        "w": 7.4,
+        "h": 5.8,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Round ring"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 2.75,
+        "y": 1.5,
+        "w": 6.5,
+        "h": 5.0,
+        "height": 0.04,
+        "material": "earth",
+        "label": "Action ground"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 0.75,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Spectator bench"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 10.1,
+        "y": 1.8,
+        "w": 1.1,
+        "h": 4.5,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Marshal edge"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 5.0,
+        "y": 6.4,
+        "w": 2.0,
+        "h": 0.6,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Ring steps"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

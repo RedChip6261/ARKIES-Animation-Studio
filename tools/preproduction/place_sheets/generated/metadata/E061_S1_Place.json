@@ -1,0 +1,114 @@
+{
+  "place_sheet_id": "E061_S1",
+  "episode": "E061",
+  "episode_number": 61,
+  "episode_title": "Ammamma's Stand",
+  "episode_title_te": "అమ్మమ్మ అబద్ధం",
+  "scene": 1,
+  "canonical_location": "Pond-side hut · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Hut doorway",
+  "canonical_episode_opening_location": "Pond-side hut · night",
+  "canonical_source_sha256": "3605c25102d34606ad648adc15aeb77be383c200d8001d2e5a8594e08c86c4c4",
+  "canonical_source_blob_sha1": "5e386b56b0f7c38188db76474cdb41c067eedd0c",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E061_S1_B1",
+      "action": "Hut exterior Lakshmi calls out before Vishakha approaches children; she lifts pot as decoy and gestures behind back toward safe path.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E061_S1_B2",
+      "action": "Lakshmi emerges from behind a wall carrying an empty cooking pot. Children crouch in the hut behind her.",
+      "camera": "MS pot and hidden children, Vishakha skeptical.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E061_S1_B3",
+      "action": "Krishna catches a glimpse of her; Shiva signals him to wait, moves toward rear opening to help first.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Clay hollow knock, subtle tension.",
+  "layout_family": "village_hut",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E061_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "village_hut",
+    "title": "Pond-side hut",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.4,
+        "y": 1.25,
+        "w": 5.7,
+        "h": 4.25,
+        "height": 1.8,
+        "material": "plaster",
+        "label": "Hut body"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.9,
+        "y": 4.85,
+        "w": 2.05,
+        "h": 0.8,
+        "height": 0.3,
+        "material": "brick",
+        "label": "Doorway"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.25,
+        "y": 5.65,
+        "w": 6.1,
+        "h": 0.65,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Doorstep path"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 7.6,
+        "y": 0.7,
+        "w": 3.7,
+        "h": 5.5,
+        "height": 0.0,
+        "material": "water",
+        "label": "Pond edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 7.3,
+        "y": 5.4,
+        "w": 1.2,
+        "h": 1.3,
+        "height": 1.65,
+        "material": "tree",
+        "label": "Brush"
+      }
+    ]
+  },
+  "focus_feature_id": "P04",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

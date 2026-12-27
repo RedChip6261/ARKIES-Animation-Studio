@@ -1,0 +1,116 @@
+{
+  "place_sheet_id": "E072_S1",
+  "episode": "E072",
+  "episode_number": 72,
+  "episode_title": "The Desert of Echoes",
+  "episode_title_te": "ప్రతిధ్వనుల ఎడారి",
+  "scene": 1,
+  "canonical_location": "Desert of Echoes · morning",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Dune passage",
+  "canonical_episode_opening_location": "Desert of Echoes · morning",
+  "canonical_source_sha256": "9005b09488f08f8fee19f7473c3c5aa073925b5998ec28e7a9ea0d1443614669",
+  "canonical_source_blob_sha1": "2815f24704b87b5adf7699d0bd8f2976f9ffdbd4",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E072_S1_B1",
+      "action": "Desert entrance, wide stone ears, sun over dunes; Tata warns about echo magic and shows hand signal for stop.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E072_S1_B2",
+      "action": "The group enters high dunes where carved stone ears emerge from sand. Tata explains that the desert retains spoken sounds and distorts them.",
+      "camera": "Low sand and stone ears, camera sweeps moving group.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E072_S1_B3",
+      "action": "Shiva laughs at Chinni sliding on slope, echo repeats seconds later. He looks back startled.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "stone",
+    "dune / sand"
+  ],
+  "canonical_time_variant": "morning",
+  "canonical_audio_palette": "Wind, echo, brief playful note.",
+  "layout_family": "desert",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E072_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "desert",
+    "title": "Desert dunes / pass",
+    "ground": "sand",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 0.2,
+        "y": 1.0,
+        "w": 4.8,
+        "h": 5.9,
+        "height": 0.8,
+        "material": "sand",
+        "label": "Dune west"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 7.1,
+        "y": 0.4,
+        "w": 4.8,
+        "h": 5.2,
+        "height": 0.85,
+        "material": "sand",
+        "label": "Dune east"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.2,
+        "w": 2.6,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "sand",
+        "label": "Wind-cut route"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.6,
+        "y": 5.5,
+        "w": 2.9,
+        "h": 2.1,
+        "height": 0.6,
+        "material": "sand",
+        "label": "Ridge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 1.4,
+        "y": 5.8,
+        "w": 2.2,
+        "h": 1.7,
+        "height": 0.4,
+        "material": "sand",
+        "label": "Low drift"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low-angle morning key and cool shadows; weather/season still unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

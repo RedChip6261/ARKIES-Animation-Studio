@@ -1,0 +1,136 @@
+{
+  "place_sheet_id": "E034_S2",
+  "episode": "E034",
+  "episode_number": 34,
+  "episode_title": "The Scroll",
+  "episode_title_te": "రెండు పత్రా లు",
+  "scene": 2,
+  "canonical_location": "Courtyard",
+  "canonical_previous_location": "Lakshmi's courtyard · morning",
+  "canonical_next_location": "Under the veranda",
+  "canonical_episode_opening_location": "Lakshmi's courtyard · morning",
+  "canonical_source_sha256": "b370875e144204d9f60efa6412ae0a9e0b3c8baee3d83943f28d83994e9033ba",
+  "canonical_source_blob_sha1": "d0839b0b8e3906960c473f985ee5dabb27e5efe7",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E034_S2_B1",
+      "action": "Shiva rises, wants to confront the envoy; Krishna holds scrolls side by side so he sees both decisions separately.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E034_S2_B2",
+      "action": "Lakshmi watches Shiva fold his acceptance halfway, as though he might tear it. Krishna holds both scrolls at equal height.",
+      "camera": "Two-shot eye level, Lakshmi watches.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E034_S2_B3",
+      "action": "Krishna hands admission back rather than let Shiva tear it. Shiva accepts it reluctantly.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "tear / emotion"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Footstep stop, warm tense strings.",
+  "layout_family": "home",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E034_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "home",
+    "title": "Village house courtyard",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.1,
+        "w": 9.3,
+        "h": 2.7,
+        "height": 0.45,
+        "material": "brick",
+        "label": "Veranda"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.3,
+        "y": 0.45,
+        "w": 9.3,
+        "h": 0.45,
+        "height": 2.35,
+        "material": "plaster",
+        "label": "Rear wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.6,
+        "w": 1.7,
+        "h": 0.5,
+        "height": 1.3,
+        "material": "wood",
+        "label": "Door"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.0,
+        "y": 3.75,
+        "w": 3.0,
+        "h": 0.65,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Step seat"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.6,
+        "y": 4.6,
+        "w": 1.6,
+        "h": 1.15,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Work stool"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 9.2,
+        "y": 2.8,
+        "w": 1.0,
+        "h": 1.0,
+        "height": 0.8,
+        "material": "earth",
+        "label": "Water pot"
+      },
+      {
+        "id": "P07",
+        "kind": "C",
+        "x": 2.1,
+        "y": 5.3,
+        "w": 0.85,
+        "h": 0.85,
+        "height": 1.5,
+        "material": "tree",
+        "label": "Plant pot"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E096_S1",
+  "episode": "E096",
+  "episode_number": 96,
+  "episode_title": "Mountain Heart",
+  "episode_title_te": "కొండ గుండె",
+  "scene": 1,
+  "canonical_location": "Sahasrāra platform · continuous",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Platform",
+  "canonical_episode_opening_location": "Sahasrāra platform · continuous",
+  "canonical_source_sha256": "1df2ec354c18aec261a4ad4206c127a2f5ad0958dc149c234cfe6c2f7560bcac",
+  "canonical_source_blob_sha1": "d6dd0a77f2b8d19dc1b76b25d86c1ebb3731b06b",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E096_S1_B1",
+      "action": "Lotus slab tilts, Krishna slips toward edge; Shiva jumps to stable foothold and reaches, calls others behind him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E096_S1_B2",
+      "action": "A petal slab breaks under Krishna while the trial shakes the mountain. Shiva rushes forward and reaches under the falling edge.",
+      "camera": "Side shot hand catch, wide unstable platform.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E096_S1_B3",
+      "action": "Shiva positions back beneath slab, Mountain Heart pulse grows; he chooses support instead of striking it apart.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "stone",
+    "registration table",
+    "lotus",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "continuous",
+  "canonical_audio_palette": "Stone rumble, earth heartbeat.",
+  "layout_family": "summit",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E096_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "summit",
+    "title": "Sahasrāra summit / inner gate",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 6.0,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Summit platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.95,
+        "w": 8.0,
+        "h": 0.35,
+        "height": 1.2,
+        "material": "stone",
+        "label": "Far boundary"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.0,
+        "y": 1.15,
+        "w": 4.0,
+        "h": 1.45,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Inner gate"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 3.85,
+        "y": 3.2,
+        "w": 4.3,
+        "h": 3.1,
+        "height": 0.1,
+        "material": "light",
+        "label": "Domain focal"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.65,
+        "w": 3.0,
+        "h": 0.6,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Stabilized steps"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.4,
+        "y": 1.7,
+        "w": 0.55,
+        "h": 3.9,
+        "height": 0.65,
+        "material": "stone",
+        "label": "Side return"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Continue preceding approved light/weather state, not an arbitrary reset.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

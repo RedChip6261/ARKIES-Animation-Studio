@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E046_S1",
+  "episode": "E046",
+  "episode_number": 46,
+  "episode_title": "The Scout",
+  "episode_title_te": "వలయం నీడ",
+  "scene": 1,
+  "canonical_location": "Academy courtyard · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Service arch",
+  "canonical_episode_opening_location": "Academy courtyard · night",
+  "canonical_source_sha256": "ee06d9922018fa0e59ef6fe33cb0124ace667a20ec00ae95fa14734fd2591f66",
+  "canonical_source_blob_sha1": "9e7cd0b1dd584051fcba2f71b923d17d9e975a61",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E046_S1_B1",
+      "action": "Night courtyard unfamiliar student passes lamps; Ila sees empty circle emblem briefly exposed when cloak swings.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E046_S1_B2",
+      "action": "Ila notices an unfamiliar student whose cloak shows the outline of an empty circle. She recognizes a forbidden symbol.",
+      "camera": "OTS cloak then Krishna's concerned look.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E046_S1_B3",
+      "action": "She explains Shunya Sangha seeks drained spiritual energy, urges notifying authority; they follow at a distance long enough to identify threat.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Wind, cloth rustle, low drone.",
+  "layout_family": "academy_court",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E046_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "academy_court",
+    "title": "Academy courtyard",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.8,
+        "w": 10.0,
+        "h": 6.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Formal court"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.5,
+        "height": 2.8,
+        "material": "plaster",
+        "label": "Rear academy wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.6,
+        "y": 0.4,
+        "w": 2.8,
+        "h": 0.6,
+        "height": 2.0,
+        "material": "stone",
+        "label": "Training doorway"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 1.0,
+        "y": 1.1,
+        "w": 0.7,
+        "h": 5.5,
+        "height": 0.4,
+        "material": "brick",
+        "label": "West arcade plinth"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 10.3,
+        "y": 1.1,
+        "w": 0.7,
+        "h": 5.5,
+        "height": 0.4,
+        "material": "brick",
+        "label": "East arcade plinth"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.2,
+        "y": 4.1,
+        "w": 3.6,
+        "h": 1.4,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Assembly dais"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

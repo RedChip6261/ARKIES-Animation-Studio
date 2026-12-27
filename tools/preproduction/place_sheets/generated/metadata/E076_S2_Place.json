@@ -1,0 +1,116 @@
+{
+  "place_sheet_id": "E076_S2",
+  "episode": "E076",
+  "episode_number": 76,
+  "episode_title": "The First Mantra",
+  "episode_title_te": "తొలి మంత్రం",
+  "scene": 2,
+  "canonical_location": "Pass",
+  "canonical_previous_location": "Desert pass · morning",
+  "canonical_next_location": "Far side",
+  "canonical_episode_opening_location": "Desert pass · morning",
+  "canonical_source_sha256": "250f5acea422f4fb1c5b5fa82924f95a6c9391f7faa8bf51c41bd2af930127d6",
+  "canonical_source_blob_sha1": "a7a53a37d85d3199191e077d650bcc47958d8705",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E076_S2_B1",
+      "action": "Krishna voices original magical mantra, golden line travels along ground and opens safe temporary path. Tata gestures group forward.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E076_S2_B2",
+      "action": "Krishna speaks an original fictional mantra, shaping the golden energy into a passage. The sand settles briefly, allowing the party to cross.",
+      "camera": "Wide passage forms; tracking party across.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E076_S2_B3",
+      "action": "They cross one by one, Krishna last, keeping field just long enough. Karthik reaches hand across to help him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "road / path",
+    "dune / sand",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wind softens, magic swell.",
+  "layout_family": "desert",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E076_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "desert",
+    "title": "Desert dunes / pass",
+    "ground": "sand",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 0.2,
+        "y": 1.0,
+        "w": 4.8,
+        "h": 5.9,
+        "height": 0.8,
+        "material": "sand",
+        "label": "Dune west"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 7.1,
+        "y": 0.4,
+        "w": 4.8,
+        "h": 5.2,
+        "height": 0.85,
+        "material": "sand",
+        "label": "Dune east"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.2,
+        "w": 2.6,
+        "h": 7.5,
+        "height": 0.0,
+        "material": "sand",
+        "label": "Wind-cut route"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.6,
+        "y": 5.5,
+        "w": 2.9,
+        "h": 2.1,
+        "height": 0.6,
+        "material": "sand",
+        "label": "Ridge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 1.4,
+        "y": 5.8,
+        "w": 2.2,
+        "h": 1.7,
+        "height": 0.4,
+        "material": "sand",
+        "label": "Low drift"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

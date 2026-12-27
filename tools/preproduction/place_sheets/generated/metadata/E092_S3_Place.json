@@ -1,0 +1,112 @@
+{
+  "place_sheet_id": "E092_S3",
+  "episode": "E092",
+  "episode_number": 92,
+  "episode_title": "Father and Son",
+  "episode_title_te": "తండ్రీ కొడుకు",
+  "scene": 3,
+  "canonical_location": "Ledge",
+  "canonical_previous_location": "Chamber",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Patala chamber · continuous",
+  "canonical_source_sha256": "40c6eb9429ae252f52b648db7295fb1db41998fcbcd47392136e2bbee82601fa",
+  "canonical_source_blob_sha1": "81128a9a6df0dec2c0227451ab188ec6e892ad0e",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E092_S3_B1",
+      "action": "Krishna offers wrist, father takes it but doesn't rebind. He apologizes sincerely, Krishna says every day of pain mattered.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E092_S3_B2",
+      "action": "Krishna gives his father his bare wrist. Devadatta does not retie the seal; he apologizes for the pain of secrecy.",
+      "camera": "Two-shot equal seated, vulnerable expressions.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E092_S3_B3",
+      "action": "Devadatta promises openness and says seal cannot be reinstated without denying choice. Krishna accepts but asks why he remained below.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Warm tone, rope motif.",
+  "layout_family": "ledge",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E092_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ledge",
+    "title": "High ledge / lower ground",
+    "ground": "void",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 4.9,
+        "height": 0.5,
+        "material": "stone",
+        "label": "Ledge surface"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.35,
+        "w": 9.9,
+        "h": 0.4,
+        "height": 2.1,
+        "material": "dark",
+        "label": "Rock or wall behind"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 5.6,
+        "w": 7.8,
+        "h": 0.4,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Edge boundary"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.4,
+        "y": 6.1,
+        "w": 1.15,
+        "h": 1.7,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Access steps"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.4,
+        "y": 2.55,
+        "w": 3.4,
+        "h": 1.0,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Safe waiting zone"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

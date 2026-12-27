@@ -1,0 +1,139 @@
+{
+  "place_sheet_id": "E020_S3",
+  "episode": "E020",
+  "episode_number": 20,
+  "episode_title": "The White Stitch",
+  "episode_title_te": "తెల్ల కుట్టు",
+  "scene": 3,
+  "canonical_location": "Bedroom · night",
+  "canonical_previous_location": "Kitchen step",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Courtyard · evening",
+  "canonical_source_sha256": "47d6d8a89f1c54e2833b6a373ccd109b91d246879df59b1da25582b19a48eab1",
+  "canonical_source_blob_sha1": "a2243dd253bfab8b908941936b67bfd6bce372af",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E020_S3_B1",
+      "action": "Night window shadow; Krishna compares the black knot and the visible white seam, nearly reaches to untie it but recalls Lakshmi stopping him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E020_S3_B2",
+      "action": "Krishna wraps himself in the repaired blanket, looking at the white seam and black knot. Lakshmi watches from the doorway.",
+      "camera": "ECU hand stops; OTS Lakshmi in doorway.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E020_S3_B3",
+      "action": "She covers him with the blanket. Her fingers rest briefly on the seal, then she leaves a lamp glowing outside his room.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "black wrist thread",
+    "lamp / diya",
+    "door / gate",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Night wind, blanket rustle, somber hum.",
+  "layout_family": "home_room",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E020_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "home_room",
+    "title": "Small village interior",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.9,
+        "w": 8.8,
+        "h": 5.8,
+        "height": 0.0,
+        "material": "brick",
+        "label": "Interior floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.7,
+        "w": 8.8,
+        "h": 0.35,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Back wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.6,
+        "y": 0.9,
+        "w": 0.35,
+        "h": 5.8,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Side wall"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 7.1,
+        "y": 1.45,
+        "w": 2.7,
+        "h": 1.55,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Bed or resting mat"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.5,
+        "y": 1.5,
+        "w": 1.5,
+        "h": 1.2,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Low chest"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 7.3,
+        "y": 0.65,
+        "w": 1.8,
+        "h": 0.32,
+        "height": 0.8,
+        "material": "wood",
+        "label": "Window"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.8,
+        "y": 5.6,
+        "w": 1.3,
+        "h": 0.5,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

@@ -1,0 +1,160 @@
+{
+  "place_sheet_id": "E010_S2",
+  "episode": "E010",
+  "episode_number": 10,
+  "episode_title": "Tata Rudrayya",
+  "episode_title_te": "తాత రుద్రయ్య",
+  "scene": 2,
+  "canonical_location": "Pillar",
+  "canonical_previous_location": "Temple doorway · night",
+  "canonical_next_location": "Altar",
+  "canonical_episode_opening_location": "Temple doorway · night",
+  "canonical_source_sha256": "e3b6ce90a4f0cfe8b03839ac9da66df8630eb9ecb9d0ae425ad84488559b2e38",
+  "canonical_source_blob_sha1": "12f8e8fd4a5076eb7e8605beb13320997767e633",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E010_S2_B1",
+      "action": "CU Krishna stretches out his palm; Tata rotates bell near it without touching the wrist thread. The lamp's flame holds still.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E010_S2_B2",
+      "action": "Krishna presses for a straight reply. Tata rings nothing, instead holds the cracked bell beside Krishna's palm. The vibration steadies.",
+      "camera": "Push-in on bell crack, then Tata's knowing eyes.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E010_S2_B3",
+      "action": "Tata notices the wrist knot and gently moves the lamp out of Krishna's reach. He makes no claim about the father yet.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "black wrist thread",
+    "lamp / diya",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Bare feet on stone, faint resonance, short pause.",
+  "layout_family": "temple",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E010_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "temple",
+    "title": "Temple mandapam / altar",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.9,
+        "w": 9.8,
+        "h": 6.2,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Mandapam floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.1,
+        "y": 0.45,
+        "w": 9.8,
+        "h": 0.4,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Rear sanctum wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.45,
+        "y": 1.25,
+        "w": 3.1,
+        "h": 1.8,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Altar plinth"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 5.4,
+        "y": 1.5,
+        "w": 1.2,
+        "h": 1.15,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Altar object"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar west"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.5,
+        "y": 2.1,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Pillar east"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 9.5,
+        "y": 5.25,
+        "w": 0.52,
+        "h": 0.52,
+        "height": 2.65,
+        "material": "stone",
+        "label": "Front pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 4.3,
+        "y": 6.55,
+        "w": 3.4,
+        "h": 0.5,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Temple threshold"
+      }
+    ]
+  },
+  "focus_feature_id": "P05",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

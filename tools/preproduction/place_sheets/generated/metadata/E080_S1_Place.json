@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E080_S1",
+  "episode": "E080",
+  "episode_number": 80,
+  "episode_title": "Vayudurga",
+  "episode_title_te": "వాయుదుర్గం",
+  "scene": 1,
+  "canonical_location": "Vayudurga archery terrace · afternoon",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Terrace",
+  "canonical_episode_opening_location": "Vayudurga archery terrace · afternoon",
+  "canonical_source_sha256": "d0ea1525c0c938b589b7a3fc054e96816a7a933d5e0b6b9239174f399fff3ed7",
+  "canonical_source_blob_sha1": "064bf11ca9bf644c0143ddabed69a6b24a65692c",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E080_S1_B1",
+      "action": "Vayudurga archery terrace over cliffs; wind archers demonstrate arrows drifting. Shiva watches flags instead of rushing to shoot.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E080_S1_B2",
+      "action": "Wind archers challenge Shiva to hit a target across swirling currents. Karthik watches the banners and offers to help.",
+      "camera": "WS terrace, tracking eyes from target to tied banner.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E080_S1_B3",
+      "action": "Shiva asks to examine flag and notices knot prevents true wind direction. Karthik nods not to intervene.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "race marker",
+    "archery target",
+    "ledge"
+  ],
+  "canonical_time_variant": "afternoon",
+  "canonical_audio_palette": "Gusts, fluttering cloth.",
+  "layout_family": "archery_terrace",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E080_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "archery_terrace",
+    "title": "Vayudurga elevated archery terrace",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 1.0,
+        "w": 10.0,
+        "h": 6.0,
+        "height": 0.35,
+        "material": "stone",
+        "label": "Terrace platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 1.0,
+        "w": 10.0,
+        "h": 0.35,
+        "height": 1.4,
+        "material": "stone",
+        "label": "Windward parapet"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.0,
+        "w": 0.38,
+        "h": 4.2,
+        "height": 0.08,
+        "material": "bronze",
+        "label": "Archery line"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 8.9,
+        "y": 2.15,
+        "w": 1.1,
+        "h": 1.1,
+        "height": 0.85,
+        "material": "wood",
+        "label": "Target west"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 8.9,
+        "y": 4.8,
+        "w": 1.1,
+        "h": 1.1,
+        "height": 0.85,
+        "material": "wood",
+        "label": "Target east"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.7,
+        "y": 7.0,
+        "w": 2.4,
+        "h": 0.55,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Access stair"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.8,
+        "y": 1.5,
+        "w": 1.0,
+        "h": 1.2,
+        "height": 2.3,
+        "material": "stone",
+        "label": "Lookout edge"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

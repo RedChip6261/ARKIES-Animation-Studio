@@ -1,0 +1,137 @@
+{
+  "place_sheet_id": "E081_S1",
+  "episode": "E081",
+  "episode_number": 81,
+  "episode_title": "Prithvigiri",
+  "episode_title_te": "పృథ్విగిరి",
+  "scene": 1,
+  "canonical_location": "Prithvigiri ancestral shrine · day",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Shrine floor",
+  "canonical_episode_opening_location": "Prithvigiri ancestral shrine · day",
+  "canonical_source_sha256": "1fdcf86f51b737d2f48cdd4f115c29e931135d6eb187dcad51b42e9a12946eb3",
+  "canonical_source_blob_sha1": "3169bd2c3385ac1f7961f1babe2154b0058b196a",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E081_S1_B1",
+      "action": "Prithvigiri stone shrine, elder greets Shiva, asks to show mountain strength through ancestral stone. Shiva kneels to inspect base.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E081_S1_B2",
+      "action": "Shiva is asked to lift an ancestral boulder. He notices a living root trapped under one side and stops his attempt.",
+      "camera": "Low angle huge stone, insert root trapped underneath.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E081_S1_B3",
+      "action": "He notices struggling root, halts attempt, asks Krishna to help brush soil. Elder watches patiently.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "temple / altar",
+    "stone"
+  ],
+  "canonical_time_variant": "day",
+  "canonical_audio_palette": "Stone grit, earth tone.",
+  "layout_family": "ancestral",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E081_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "ancestral",
+    "title": "Prithvigiri ancestral shrine",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.6,
+        "y": 1.0,
+        "w": 8.8,
+        "h": 6.1,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Shrine terrace"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.5,
+        "y": 1.15,
+        "w": 5.0,
+        "h": 2.6,
+        "height": 0.85,
+        "material": "stone",
+        "label": "Ancestral shrine"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 4.6,
+        "y": 1.45,
+        "w": 2.8,
+        "h": 1.55,
+        "height": 1.35,
+        "material": "stone",
+        "label": "Relief slab"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.9,
+        "y": 3.75,
+        "w": 4.2,
+        "h": 0.65,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Shrine step"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 1.9,
+        "y": 2.0,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.45,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 9.6,
+        "y": 2.0,
+        "w": 0.5,
+        "h": 0.5,
+        "height": 2.45,
+        "material": "stone",
+        "label": "Pillar"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.7,
+        "w": 2.6,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Approach"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

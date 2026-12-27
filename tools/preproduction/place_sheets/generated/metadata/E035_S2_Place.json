@@ -1,0 +1,112 @@
+{
+  "place_sheet_id": "E035_S2",
+  "episode": "E035",
+  "episode_number": 35,
+  "episode_title": "Under the Tamarind",
+  "episode_title_te": "చింతచెట్టు కింద",
+  "scene": 2,
+  "canonical_location": "Tree roots",
+  "canonical_previous_location": "Village tamarind tree · sunset",
+  "canonical_next_location": "Path",
+  "canonical_episode_opening_location": "Village tamarind tree · sunset",
+  "canonical_source_sha256": "d7852a830aa6a87e512523204f13fa3e4b69309ec9d317012e759e69b5e3e230",
+  "canonical_source_blob_sha1": "cb52ff7081262d15bb310e4d1f62157071b67e29",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E035_S2_B1",
+      "action": "CU Shiva turns back, expression torn; Krishna lifts bag with left hand and straps it to Shiva's shoulder.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E035_S2_B2",
+      "action": "Shiva turns away. Krishna lifts the bag with his healthy arm and places the strap across Shiva's shoulder.",
+      "camera": "OTS Krishna facing same road; gentle push.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E035_S2_B3",
+      "action": "Krishna promises to find a way independently; Shiva stops trying to remove bag.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Fabric, wind, quiet resolution.",
+  "layout_family": "tree_rest",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E035_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "tree_rest",
+    "title": "Tree shade / roots",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 3.1,
+        "y": 0.8,
+        "w": 4.0,
+        "h": 3.9,
+        "height": 2.7,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 4.3,
+        "y": 2.0,
+        "w": 1.6,
+        "h": 1.6,
+        "height": 0.22,
+        "material": "earth",
+        "label": "Root base"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.3,
+        "y": 5.2,
+        "w": 4.0,
+        "h": 1.3,
+        "height": 0.22,
+        "material": "stone",
+        "label": "Resting edge"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 0.7,
+        "y": 5.2,
+        "w": 10.5,
+        "h": 1.75,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Footpath"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 9.2,
+        "y": 2.2,
+        "w": 1.5,
+        "h": 1.1,
+        "height": 1.1,
+        "material": "tree",
+        "label": "Brush"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

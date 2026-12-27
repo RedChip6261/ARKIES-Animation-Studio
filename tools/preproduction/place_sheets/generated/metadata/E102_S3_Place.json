@@ -1,0 +1,136 @@
+{
+  "place_sheet_id": "E102_S3",
+  "episode": "E102",
+  "episode_number": 102,
+  "episode_title": "The Empty Vial",
+  "episode_title_te": "ఖాళీ సీసా",
+  "scene": 3,
+  "canonical_location": "Gate console",
+  "canonical_previous_location": "Chamber",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Fortress side chamber · continuous",
+  "canonical_source_sha256": "5c5a0cc6e1e7f67777db1fed9a7a771d5b29fec8c0aff8a25bdb97a4b210fbf2",
+  "canonical_source_blob_sha1": "ef30bac12605a24c3703749dfed52db3b8669f9b",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E102_S3_B1",
+      "action": "Gate guard speaks fictional passphrase and points toward lit door, hands back empty vial. Vishakha stores it as reminder.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E102_S3_B2",
+      "action": "In gratitude, the guard reveals the final magical doorway's passphrase. Vishakha places the empty vial carefully in her bag instead of discarding it.",
+      "camera": "OTS magical doorway and Ila, slow push.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E102_S3_B3",
+      "action": "They call phrase, safe door opens, guard asks them to free others. Vishakha promises if possible.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Fantasy lock chime, forward theme.",
+  "layout_family": "inner_gate",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E102_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "inner_gate",
+    "title": "Fortress inner gate / console",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.8,
+        "y": 0.65,
+        "w": 8.4,
+        "h": 6.6,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Inner gate room"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.15,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Gate west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 7.8,
+        "y": 1.0,
+        "w": 2.0,
+        "h": 2.15,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Gate east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.25,
+        "y": 1.2,
+        "w": 3.5,
+        "h": 0.45,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Gate aperture"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.55,
+        "y": 4.0,
+        "w": 1.8,
+        "h": 1.45,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Gate console"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 3.4,
+        "y": 4.5,
+        "w": 3.6,
+        "h": 1.0,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Safe ledge"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.6,
+        "w": 3.0,
+        "h": 0.65,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Entry stairs"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

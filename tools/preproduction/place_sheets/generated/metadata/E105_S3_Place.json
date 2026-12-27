@@ -1,0 +1,174 @@
+{
+  "place_sheet_id": "E105_S3",
+  "episode": "E105",
+  "episode_number": 105,
+  "episode_title": "Domain vs Hollow",
+  "episode_title_te": "లోకం శూన్యం",
+  "scene": 3,
+  "canonical_location": "Throne hall",
+  "canonical_previous_location": "Intersecting domains",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Hollow throne hall · night",
+  "canonical_source_sha256": "3b525693ed781db3b6b35c1812b4fe88076d2ddd5edaceba31c6b740e6c759a6",
+  "canonical_source_blob_sha1": "d0a2a0012bb3d0e666991357026218649406bbf0",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E105_S3_B1",
+      "action": "Empty domain and hollow throne meet; Moksha gate appears, Kalanemi falters, offers final essence instead of continuing. Krishna stays at safe threshold.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E105_S3_B2",
+      "action": "The domain shrinks after the last person exits, but a new Moksha gate appears at its center. Kalanemi falters and the hollow throne cracks.",
+      "camera": "CU new gate and hollow chest, slow push to Krishna's palm.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E105_S3_B3",
+      "action": "Krishna looks at opportunity, remembers previous trial images. End on uncertain clenched fist beside diya.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "door / gate",
+    "road / path",
+    "fire / ember",
+    "throne",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Heartbeat, deep cliffhanger note.",
+  "layout_family": "throne_hall",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E105_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "throne_hall",
+    "title": "Hollow throne hall",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.65,
+        "w": 10.0,
+        "h": 6.7,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Throne hall floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.45,
+        "height": 3.1,
+        "material": "dark",
+        "label": "Rear wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.55,
+        "y": 1.05,
+        "w": 4.9,
+        "h": 1.8,
+        "height": 0.9,
+        "material": "stone",
+        "label": "Throne dais"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.65,
+        "y": 1.2,
+        "w": 2.7,
+        "h": 1.1,
+        "height": 1.45,
+        "material": "dark",
+        "label": "Hollow throne"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.85,
+        "w": 3.6,
+        "h": 0.65,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Throne steps"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.0,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.35,
+        "y": 2.0,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 9.35,
+        "y": 5.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P10",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.85,
+        "w": 2.6,
+        "h": 0.5,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Entrance"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

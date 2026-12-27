@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E054_S2",
+  "episode": "E054",
+  "episode_number": 54,
+  "episode_title": "The Diya Lights",
+  "episode_title_te": "వెలిగిన దీపం",
+  "scene": 2,
+  "canonical_location": "Garden",
+  "canonical_previous_location": "Quiet academy garden · night",
+  "canonical_next_location": "Diya close",
+  "canonical_episode_opening_location": "Quiet academy garden · night",
+  "canonical_source_sha256": "e37514031c32d71019291e4e18cd129ef027903381f937e28075d66d6fb09d75",
+  "canonical_source_blob_sha1": "fa24b68402c96410b302a4fa9470bf01d8770332",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E054_S2_B1",
+      "action": "Shiva rubs cold arms as wind picks up; Krishna directs gentle fictional warmth toward him instead of lamp.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E054_S2_B2",
+      "action": "Shiva offers his own small lamp for light and takes Krishna's injured wrist gently. Krishna shifts his attention from the wick to easing Shiva's fatigue with a little warmth.",
+      "camera": "MS hands and relieved expression; reveal diya in background.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E054_S2_B3",
+      "action": "Shiva thanks him and clasps his forearm safely; the diya begins luminous response while they pay no attention.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "shelter / tent",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Warm tone swells, breeze.",
+  "layout_family": "garden",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E054_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "garden",
+    "title": "Quiet academy garden",
+    "ground": "grass",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.8,
+        "y": 0.4,
+        "w": 2.4,
+        "h": 7.2,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Garden path"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 1.0,
+        "y": 0.9,
+        "w": 3.4,
+        "h": 2.6,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed west"
+      },
+      {
+        "id": "P03",
+        "kind": "C",
+        "x": 7.6,
+        "y": 4.3,
+        "w": 3.4,
+        "h": 2.5,
+        "height": 0.15,
+        "material": "grass",
+        "label": "Flower bed east"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 0.8,
+        "y": 4.5,
+        "w": 2.7,
+        "h": 2.5,
+        "height": 2.5,
+        "material": "tree",
+        "label": "Shade tree"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.5,
+        "y": 1.1,
+        "w": 2.9,
+        "h": 1.1,
+        "height": 0.4,
+        "material": "stone",
+        "label": "Garden bench"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 5.55,
+        "y": 2.75,
+        "w": 0.7,
+        "h": 0.7,
+        "height": 0.4,
+        "material": "bronze",
+        "label": "Diya stand"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

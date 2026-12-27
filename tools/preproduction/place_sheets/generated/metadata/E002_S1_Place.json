@@ -1,0 +1,147 @@
+{
+  "place_sheet_id": "E002_S1",
+  "episode": "E002",
+  "episode_number": 2,
+  "episode_title": "The Black Thread",
+  "episode_title_te": "నల్ల దారం",
+  "scene": 1,
+  "canonical_location": "Lakshmi's courtyard · midday",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Courtyard",
+  "canonical_episode_opening_location": "Lakshmi's courtyard · midday",
+  "canonical_source_sha256": "66e655a1717cbaa055786a97df7fa55d37d7d1f7dc4bb37b03357d651607432c",
+  "canonical_source_blob_sha1": "d4844e76a9e2915c5d065642dfc53652e1de5fb5",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E002_S1_B1",
+      "action": "WS kitchen courtyard; Lakshmi sets her work aside when Krishna returns dejected. Krishna sits on the step rather than taking his food.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E002_S1_B2",
+      "action": "Ammamma pours buttermilk into a clay cup. She notices a loose knot on Krishna's black wrist thread and gently reties it.",
+      "camera": "OTS from clay bowl to her hands and his wrist.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E002_S1_B3",
+      "action": "CU knot: Lakshmi turns his wrist gently to check the seal; Krishna reaches for a loose end, then obeys her concerned look.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "black wrist thread",
+    "clay cup",
+    "steps"
+  ],
+  "canonical_time_variant": "midday",
+  "canonical_audio_palette": "Butter churn, sparrows, subtle plucked veena; knot creak.",
+  "layout_family": "home",
+  "physical_set_identity_status": "MEASURED_SHARED_COURTYARD_SHELL_REFERENCE; NOT FULL GEOMETRY OR APPROVAL",
+  "occurrence_identity": "E002_S1",
+  "scene_place_status": "NATIVE_ENVIRONMENT_REFERENCE_EDITABLE_UNAPPROVED",
+  "layout": {
+    "family": "home",
+    "title": "Village house courtyard",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.3,
+        "y": 1.1,
+        "w": 9.3,
+        "h": 2.7,
+        "height": 0.45,
+        "material": "brick",
+        "label": "Veranda"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.3,
+        "y": 0.45,
+        "w": 9.3,
+        "h": 0.45,
+        "height": 2.35,
+        "material": "plaster",
+        "label": "Rear wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.0,
+        "y": 0.6,
+        "w": 1.7,
+        "h": 0.5,
+        "height": 1.3,
+        "material": "wood",
+        "label": "Door"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.0,
+        "y": 3.75,
+        "w": 3.0,
+        "h": 0.65,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Step seat"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.6,
+        "y": 4.6,
+        "w": 1.6,
+        "h": 1.15,
+        "height": 0.45,
+        "material": "wood",
+        "label": "Work stool"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 9.2,
+        "y": 2.8,
+        "w": 1.0,
+        "h": 1.0,
+        "height": 0.8,
+        "material": "earth",
+        "label": "Water pot"
+      },
+      {
+        "id": "P07",
+        "kind": "C",
+        "x": 2.1,
+        "y": 5.3,
+        "w": 0.85,
+        "h": 0.85,
+        "height": 1.5,
+        "material": "tree",
+        "label": "Plant pot"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Native evaluated world coordinates (Blender METRIC scale 1.0); not surveyed real-world dimensions.",
+  "light_proposal": "Daylight key, defined contact shadows and soft reflected fill; weather/season unspecified.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false,
+  "native_source": {
+    "source_file": "E002_D01_Coupled_Pallu_Blouse_NativeFold_Candidate.blend",
+    "source_sha256": "bbca7817e31926f24d36e8b524d0f9687edb463f9d6ef4b5cbe30293f986ffba",
+    "native_frame": 10,
+    "unit_system": "METRIC",
+    "unit_scale": 1.0,
+    "world_geometry_file": "native/E002_S1_native_geometry.json",
+    "environment_still": "native/E002_S1_environment.png"
+  }
+}

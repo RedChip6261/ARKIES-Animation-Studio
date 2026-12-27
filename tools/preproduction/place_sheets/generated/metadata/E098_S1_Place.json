@@ -1,0 +1,141 @@
+{
+  "place_sheet_id": "E098_S1",
+  "episode": "E098",
+  "episode_number": 98,
+  "episode_title": "Kalanemi's Offer",
+  "episode_title_te": "చక్రవర్తి బేరం",
+  "scene": 1,
+  "canonical_location": "Shunya Durg outer terrace · night",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Terrace",
+  "canonical_episode_opening_location": "Shunya Durg outer terrace · night",
+  "canonical_source_sha256": "e87b567f30d2be6c3897fa7412139a1fcd2c2157530e6604147f44a517314788",
+  "canonical_source_blob_sha1": "0651dcf94e206b9bf62d14ad6da57647ef0656ab",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E098_S1_B1",
+      "action": "Terrace vision Kalanemi offers truce, projected throne and safe images of companions. Krishna keeps diya between them.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E098_S1_B2",
+      "action": "Kalanemi projects his voice across the allied approach, offering to end the war and spare Krishna's loved ones if he joins the hollow throne.",
+      "camera": "Wide shadow projection, MS Krishna untempted but listening.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E098_S1_B3",
+      "action": "He asks whose freedom would be surrendered; Kalanemi sidesteps, showing kingdoms drained and throne empty beside him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "lamp / diya",
+    "steps",
+    "road / path",
+    "race marker",
+    "throne",
+    "ledge"
+  ],
+  "canonical_time_variant": "night",
+  "canonical_audio_palette": "Void hum, low drum.",
+  "layout_family": "fortress_outer",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E098_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_outer",
+    "title": "Shunya Durg outer approach",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.5,
+        "y": 0.2,
+        "w": 5.0,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Approach road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.45,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.65,
+        "w": 3.05,
+        "h": 4.0,
+        "height": 2.6,
+        "material": "dark",
+        "label": "Outer wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.4,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 8.05,
+        "y": 0.5,
+        "w": 0.55,
+        "h": 1.75,
+        "height": 3.1,
+        "material": "stone",
+        "label": "Gate pier"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.1,
+        "y": 1.4,
+        "w": 3.8,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "wood",
+        "label": "Gate opening"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 1.6,
+        "y": 5.7,
+        "w": 1.8,
+        "h": 1.1,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Outer terrace edge"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

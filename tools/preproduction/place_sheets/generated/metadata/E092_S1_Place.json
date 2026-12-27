@@ -1,0 +1,128 @@
+{
+  "place_sheet_id": "E092_S1",
+  "episode": "E092",
+  "episode_number": 92,
+  "episode_title": "Father and Son",
+  "episode_title_te": "తండ్రీ కొడుకు",
+  "scene": 1,
+  "canonical_location": "Patala chamber · continuous",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Chamber",
+  "canonical_episode_opening_location": "Patala chamber · continuous",
+  "canonical_source_sha256": "40c6eb9429ae252f52b648db7295fb1db41998fcbcd47392136e2bbee82601fa",
+  "canonical_source_blob_sha1": "81128a9a6df0dec2c0227451ab188ec6e892ad0e",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E092_S1_B1",
+      "action": "Seated ledge, Krishna shows memories of village failures in story rather than literal flashback montage; father listens and holds wrist gently.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E092_S1_B2",
+      "action": "Krishna asks whether his father knew he would be considered weak. Devadatta tells him the truth about Kalanemi hunting Pūrṇa-Nādi.",
+      "camera": "Close father shaking head, gold seal line memory.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E092_S1_B3",
+      "action": "Devadatta explains Pūrṇa-Nādi, his son's potential drew Emperor's attention. No shame in inability to show it.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "bench / seat",
+    "road / path",
+    "shelter / tent",
+    "ledge"
+  ],
+  "canonical_time_variant": "continuous",
+  "canonical_audio_palette": "Cavern ambience, reveal tone.",
+  "layout_family": "patala_chamber",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E092_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_chamber",
+    "title": "Patala subterranean chamber",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.2,
+        "y": 0.65,
+        "w": 9.6,
+        "h": 6.7,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Cavern floor"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 3.5,
+        "y": 1.55,
+        "w": 5.0,
+        "h": 3.5,
+        "height": 0.2,
+        "material": "light",
+        "label": "Chamber focal surface"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.7,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.1,
+        "y": 5.9,
+        "w": 3.8,
+        "h": 0.95,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Stone ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.6,
+        "w": 3.2,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Deep access"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Continue preceding approved light/weather state, not an arbitrary reset.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

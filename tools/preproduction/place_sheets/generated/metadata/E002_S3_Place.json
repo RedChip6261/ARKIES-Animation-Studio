@@ -1,0 +1,149 @@
+{
+  "place_sheet_id": "E002_S3",
+  "episode": "E002",
+  "episode_number": 2,
+  "episode_title": "The Black Thread",
+  "episode_title_te": "నల్ల దారం",
+  "scene": 3,
+  "canonical_location": "Kitchen doorway",
+  "canonical_previous_location": "Courtyard",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Lakshmi's courtyard · midday",
+  "canonical_source_sha256": "66e655a1717cbaa055786a97df7fa55d37d7d1f7dc4bb37b03357d651607432c",
+  "canonical_source_blob_sha1": "d4844e76a9e2915c5d065642dfc53652e1de5fb5",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E002_S3_B1",
+      "action": "CU pot lid trembling; Lakshmi busies herself at the stove while Krishna waits behind her without taking a sip.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E002_S3_B2",
+      "action": "The pot begins bubbling. Lakshmi turns away, swallowing her answer. Krishna watches the black thread tighten around his pulse.",
+      "camera": "Profile two-shot, then insert the wrist thread tightening.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E002_S3_B3",
+      "action": "Lakshmi touches Krishna's hair but turns before he sees her tear. Krishna looks between the portrait and the knot; cut on a little warm pulse under it.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "black wrist thread",
+    "portrait",
+    "stove / pot",
+    "energy boundary",
+    "tear / emotion"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Boiling milk, cloth, soft strings stop on pulse.",
+  "layout_family": "kitchen",
+  "physical_set_identity_status": "MEASURED_SHARED_COURTYARD_SHELL_REFERENCE; NOT FULL GEOMETRY OR APPROVAL",
+  "occurrence_identity": "E002_S3",
+  "scene_place_status": "NATIVE_ENVIRONMENT_REFERENCE_EDITABLE_UNAPPROVED",
+  "layout": {
+    "family": "kitchen",
+    "title": "Village kitchen / threshold",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.7,
+        "y": 1.0,
+        "w": 8.5,
+        "h": 5.9,
+        "height": 0.0,
+        "material": "brick",
+        "label": "Kitchen floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.7,
+        "y": 0.55,
+        "w": 8.5,
+        "h": 0.45,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.35,
+        "w": 3.25,
+        "h": 1.8,
+        "height": 0.55,
+        "material": "brick",
+        "label": "Clay hearth counter"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 3.1,
+        "y": 1.6,
+        "w": 1.4,
+        "h": 1.2,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Cooking vessel"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.0,
+        "y": 1.4,
+        "w": 2.3,
+        "h": 1.3,
+        "height": 0.6,
+        "material": "wood",
+        "label": "Vessel ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 7.8,
+        "y": 4.4,
+        "w": 1.4,
+        "h": 1.3,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Work stool"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.5,
+        "y": 5.9,
+        "w": 2.0,
+        "h": 0.45,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Doorway step"
+      }
+    ]
+  },
+  "focus_feature_id": "P07",
+  "scale_status": "Native evaluated world coordinates (Blender METRIC scale 1.0); not surveyed real-world dimensions.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false,
+  "native_source": {
+    "source_file": "E002_S3_Opening_Stove_V5_ReviewReady_Candidate.blend",
+    "source_sha256": "6ef2d355441f1bec3e4d00b76d595765620892719c897877d7dbb21565d4db74",
+    "native_frame": 1,
+    "unit_system": "METRIC",
+    "unit_scale": 1.0,
+    "world_geometry_file": "native/E002_S3_native_geometry.json",
+    "environment_still": "native/E002_S3_environment.png"
+  }
+}

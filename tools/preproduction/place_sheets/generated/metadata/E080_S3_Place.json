@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E080_S3",
+  "episode": "E080",
+  "episode_number": 80,
+  "episode_title": "Vayudurga",
+  "episode_title_te": "వాయుదుర్గం",
+  "scene": 3,
+  "canonical_location": "Watchtower",
+  "canonical_previous_location": "Terrace",
+  "canonical_next_location": null,
+  "canonical_episode_opening_location": "Vayudurga archery terrace · afternoon",
+  "canonical_source_sha256": "d0ea1525c0c938b589b7a3fc054e96816a7a933d5e0b6b9239174f399fff3ed7",
+  "canonical_source_blob_sha1": "064bf11ca9bf644c0143ddabed69a6b24a65692c",
+  "start_frame_24": 2400,
+  "end_frame_24": 3600,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E080_S3_B1",
+      "action": "Watchtower Shiva shares evidence of danger; master sees cloud routes and agrees to alert council. Ila puts map on table.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E080_S3_B2",
+      "action": "Shiva demonstrates one controlled shot, then tells the master how the Shunya attack could reach their towers. The master agrees to send scouts and a delegate.",
+      "camera": "Wide towers with allied scouts departing.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E080_S3_B3",
+      "action": "Master offers cooperation, group heads toward Prithvigiri. Shiva touches bow as earth motif begins.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "registration table",
+    "tower"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Wind, alliance theme.",
+  "layout_family": "watchtower",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E080_S3",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "watchtower",
+    "title": "Watchtower / guard ledge",
+    "ground": "stone",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.0,
+        "w": 6.0,
+        "h": 5.9,
+        "height": 0.6,
+        "material": "stone",
+        "label": "Tower platform"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.0,
+        "w": 6.0,
+        "h": 0.45,
+        "height": 1.4,
+        "material": "stone",
+        "label": "Parapet north"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.0,
+        "y": 1.4,
+        "w": 0.45,
+        "h": 5.5,
+        "height": 1.4,
+        "material": "stone",
+        "label": "Parapet west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.55,
+        "y": 1.4,
+        "w": 0.45,
+        "h": 5.5,
+        "height": 1.4,
+        "material": "stone",
+        "label": "Parapet east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.5,
+        "y": 6.7,
+        "w": 3.0,
+        "h": 0.7,
+        "height": 0.2,
+        "material": "stone",
+        "label": "Access"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 5.3,
+        "y": 2.0,
+        "w": 1.5,
+        "h": 2.45,
+        "height": 0.35,
+        "material": "wood",
+        "label": "Observation point"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

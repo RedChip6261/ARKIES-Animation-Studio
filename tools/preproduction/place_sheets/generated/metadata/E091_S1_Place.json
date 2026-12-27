@@ -1,0 +1,127 @@
+{
+  "place_sheet_id": "E091_S1",
+  "episode": "E091",
+  "episode_number": 91,
+  "episode_title": "Devadatta Returns",
+  "episode_title_te": "దేవదత్త",
+  "scene": 1,
+  "canonical_location": "Patala chamber · twilight-like darkness",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Chamber",
+  "canonical_episode_opening_location": "Patala chamber · twilight-like darkness",
+  "canonical_source_sha256": "425be13a3bf41ebb3ca2a3d724af0c6faf4d186b5608ec11ec264b3d8ed3a19e",
+  "canonical_source_blob_sha1": "2fc6c7271db7ddacc684078b1c30d789c57fda19",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E091_S1_B1",
+      "action": "Patala darkness figure approaches with broken spear; Krishna holds lamp higher and recognizes resemblance to painted portrait.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E091_S1_B2",
+      "action": "A broken spear point appears first, followed by a scarred, bearded man. Krishna raises his lamp and sees the same eyes as his own.",
+      "camera": "Slow reveal Devadatta's face, CU eyes of father and son.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E091_S1_B3",
+      "action": "Devadatta places spear aside and opens hand, names Krishna from infancy. Krishna hesitates then steps forward.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "portrait",
+    "lamp / diya",
+    "steps"
+  ],
+  "canonical_time_variant": "twilight-like darkness",
+  "canonical_audio_palette": "Cavern hush, tender strings.",
+  "layout_family": "patala_chamber",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E091_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "patala_chamber",
+    "title": "Patala subterranean chamber",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "C",
+        "x": 1.2,
+        "y": 0.65,
+        "w": 9.6,
+        "h": 6.7,
+        "height": 0.12,
+        "material": "stone",
+        "label": "Cavern floor"
+      },
+      {
+        "id": "P02",
+        "kind": "C",
+        "x": 3.5,
+        "y": 1.55,
+        "w": 5.0,
+        "h": 3.5,
+        "height": 0.2,
+        "material": "light",
+        "label": "Chamber focal surface"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 1.1,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 9.7,
+        "y": 1.7,
+        "w": 1.2,
+        "h": 4.5,
+        "height": 2.45,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.1,
+        "y": 5.9,
+        "w": 3.8,
+        "h": 0.95,
+        "height": 0.25,
+        "material": "stone",
+        "label": "Stone ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.6,
+        "w": 3.2,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Deep access"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Low controlled fill with warm practical pools, retain depth/legibility; no fake silhouette clipping.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

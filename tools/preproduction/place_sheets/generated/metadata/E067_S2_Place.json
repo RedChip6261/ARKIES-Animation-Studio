@@ -1,0 +1,126 @@
+{
+  "place_sheet_id": "E067_S2",
+  "episode": "E067",
+  "episode_number": 67,
+  "episode_title": "Funeral Fires",
+  "episode_title_te": "చితి బూడిద",
+  "scene": 2,
+  "canonical_location": "Clearing · later",
+  "canonical_previous_location": "Southern road clearing · dawn",
+  "canonical_next_location": "Road",
+  "canonical_episode_opening_location": "Southern road clearing · dawn",
+  "canonical_source_sha256": "6b45c57884da2c0be452f2c24031f2ff8a02e486f6cc8240ff988ae12047530b",
+  "canonical_source_blob_sha1": "282fd95e9cf0334e52a6f2e1a9c5e55de550ae3a",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E067_S2_B1",
+      "action": "Later ash warmth, Krishna rubs ash between fingers; Shiva offers water and asks permission before touching him.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E067_S2_B2",
+      "action": "The memorial fire fades. Krishna holds warm ash in his palm, and Shiva offers water to wash it off.",
+      "camera": "MS two boys and bowl, quiet hold on real acting.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E067_S2_B3",
+      "action": "Krishna nods, keeps hand open to ash, then closes eyes and takes Shiva's offered cloth instead of washing.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "pond / water",
+    "fire / ember"
+  ],
+  "canonical_time_variant": "later",
+  "canonical_audio_palette": "Soft embers, birds, sorrow.",
+  "layout_family": "mountain_road",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E067_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "mountain_road",
+    "title": "Mountain road / southern path",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 4.4,
+        "y": 0.2,
+        "w": 3.1,
+        "h": 7.6,
+        "height": 0.0,
+        "material": "earth",
+        "label": "Mountain road"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 0.2,
+        "y": 0.6,
+        "w": 3.7,
+        "h": 6.8,
+        "height": 2.4,
+        "material": "stone",
+        "label": "Rock face west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.5,
+        "y": 0.2,
+        "w": 3.3,
+        "h": 5.3,
+        "height": 2.1,
+        "material": "stone",
+        "label": "Rock face east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 8.1,
+        "y": 5.8,
+        "w": 3.6,
+        "h": 1.5,
+        "height": 1.0,
+        "material": "stone",
+        "label": "Rocky edge"
+      },
+      {
+        "id": "P05",
+        "kind": "C",
+        "x": 3.0,
+        "y": 2.1,
+        "w": 1.0,
+        "h": 1.1,
+        "height": 1.35,
+        "material": "tree",
+        "label": "Brush"
+      },
+      {
+        "id": "P06",
+        "kind": "C",
+        "x": 8.05,
+        "y": 4.55,
+        "w": 0.9,
+        "h": 0.9,
+        "height": 1.2,
+        "material": "tree",
+        "label": "Sparse vegetation"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Continue preceding approved light/weather state, not an arbitrary reset.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

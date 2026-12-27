@@ -1,0 +1,134 @@
+{
+  "place_sheet_id": "E020_S2",
+  "episode": "E020",
+  "episode_number": 20,
+  "episode_title": "The White Stitch",
+  "episode_title_te": "తెల్ల కుట్టు",
+  "scene": 2,
+  "canonical_location": "Kitchen step",
+  "canonical_previous_location": "Courtyard · evening",
+  "canonical_next_location": "Bedroom · night",
+  "canonical_episode_opening_location": "Courtyard · evening",
+  "canonical_source_sha256": "47d6d8a89f1c54e2833b6a373ccd109b91d246879df59b1da25582b19a48eab1",
+  "canonical_source_blob_sha1": "a2243dd253bfab8b908941936b67bfd6bce372af",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E020_S2_B1",
+      "action": "Insert white stitch against dark fabric; Krishna watches Lakshmi make each stitch, asks whether she knows his father's craft.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E020_S2_B2",
+      "action": "She selects white thread even though it stands out against the fabric. Krishna notices her hand shaking.",
+      "camera": "MCU her eyes, then stitch returns.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E020_S2_B3",
+      "action": "Lakshmi ties the white seam, folds blanket on his lap, smooths it with both hands. She answers only what she can.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Thread pull, sparse veena.",
+  "layout_family": "kitchen",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E020_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "kitchen",
+    "title": "Village kitchen / threshold",
+    "ground": "earth",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.7,
+        "y": 1.0,
+        "w": 8.5,
+        "h": 5.9,
+        "height": 0.0,
+        "material": "brick",
+        "label": "Kitchen floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.7,
+        "y": 0.55,
+        "w": 8.5,
+        "h": 0.45,
+        "height": 2.2,
+        "material": "plaster",
+        "label": "Wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 2.2,
+        "y": 1.35,
+        "w": 3.25,
+        "h": 1.8,
+        "height": 0.55,
+        "material": "brick",
+        "label": "Clay hearth counter"
+      },
+      {
+        "id": "P04",
+        "kind": "C",
+        "x": 3.1,
+        "y": 1.6,
+        "w": 1.4,
+        "h": 1.2,
+        "height": 0.7,
+        "material": "bronze",
+        "label": "Cooking vessel"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.0,
+        "y": 1.4,
+        "w": 2.3,
+        "h": 1.3,
+        "height": 0.6,
+        "material": "wood",
+        "label": "Vessel ledge"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 7.8,
+        "y": 4.4,
+        "w": 1.4,
+        "h": 1.3,
+        "height": 0.4,
+        "material": "wood",
+        "label": "Work stool"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.5,
+        "y": 5.9,
+        "w": 2.0,
+        "h": 0.45,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Doorway step"
+      }
+    ]
+  },
+  "focus_feature_id": "P03",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

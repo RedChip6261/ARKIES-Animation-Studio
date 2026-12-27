@@ -1,0 +1,138 @@
+{
+  "place_sheet_id": "E104_S2",
+  "episode": "E104",
+  "episode_number": 104,
+  "episode_title": "Shiva Alone",
+  "episode_title_te": "ఒంటరిగా శివ",
+  "scene": 2,
+  "canonical_location": "Passage",
+  "canonical_previous_location": "Shunya inner passage · night",
+  "canonical_next_location": "Passage",
+  "canonical_episode_opening_location": "Shunya inner passage · night",
+  "canonical_source_sha256": "ee8da98aee28247b19044064c440f4e605f3ebcc4223321075d47615ec51d7b4",
+  "canonical_source_blob_sha1": "903ea86a9433151160a6ea9622105f7ed69e53c9",
+  "start_frame_24": 1200,
+  "end_frame_24": 2400,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E104_S2_B1",
+      "action": "Fantasy strikes hit defensive shield; Shiva's feet slide slightly, he re-centers, uses earth field to hold structure rather than attack.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E104_S2_B2",
+      "action": "Multiple spiritual strikes hit the stone shield. Shiva braces and maintains the route without chasing the guards. Vishakha signals allied support from the rear.",
+      "camera": "Low angle knees, shield and distant allies moving safely.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E104_S2_B3",
+      "action": "Shiva laughs quietly, explains solitude isn't loneliness when friends are safe; rear reinforcement signal sounds.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "stone",
+    "race marker",
+    "energy boundary"
+  ],
+  "canonical_time_variant": "Not specified in scene label; inherit only after continuity review.",
+  "canonical_audio_palette": "Impact resonances, heroic mridangam.",
+  "layout_family": "fortress_corridor",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E104_S2",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "fortress_corridor",
+    "title": "Fortress corridor / turn",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 3.0,
+        "y": 0.3,
+        "w": 5.9,
+        "h": 7.4,
+        "height": 0.0,
+        "material": "stone",
+        "label": "Corridor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 2.45,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall west"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 8.9,
+        "y": 0.3,
+        "w": 0.55,
+        "h": 7.4,
+        "height": 2.9,
+        "material": "dark",
+        "label": "Rock wall east"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 3.0,
+        "y": 2.45,
+        "w": 1.3,
+        "h": 0.5,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Blind recess"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 7.6,
+        "y": 5.4,
+        "w": 1.3,
+        "h": 0.45,
+        "height": 1.9,
+        "material": "dark",
+        "label": "Gate recess"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 4.65,
+        "y": 0.5,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Arch"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 4.65,
+        "y": 6.9,
+        "w": 2.7,
+        "h": 0.5,
+        "height": 0.15,
+        "material": "stone",
+        "label": "Exit"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Light direction/time is provisional; preserve adjacent scene continuity once established.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}

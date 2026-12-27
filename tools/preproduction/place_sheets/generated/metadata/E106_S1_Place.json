@@ -1,0 +1,171 @@
+{
+  "place_sheet_id": "E106_S1",
+  "episode": "E106",
+  "episode_number": 106,
+  "episode_title": "The Choice",
+  "episode_title_te": "ఎంపిక",
+  "scene": 1,
+  "canonical_location": "Hollow throne · continuous",
+  "canonical_previous_location": null,
+  "canonical_next_location": "Throne steps",
+  "canonical_episode_opening_location": "Hollow throne · continuous",
+  "canonical_source_sha256": "8530ee2e10871be5ab2a2ec07846f2b94cea05a1fbf572436f4dbb7709accb9c",
+  "canonical_source_blob_sha1": "e676bd4d8973c7932673d7db5841b51cea82431a",
+  "start_frame_24": 0,
+  "end_frame_24": 1200,
+  "duration_seconds": 50,
+  "canonical_action_beats": [
+    {
+      "id": "E106_S1_B1",
+      "action": "Hollow throne Kalanemi shows pinnacle rank and empty world in vision; Krishna faces it, asks what collecting everyone's power accomplished.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Opening / setup"
+    },
+    {
+      "id": "E106_S1_B2",
+      "action": "Kalanemi, weakened, offers his own remaining spiritual essence. Krishna's newly opened gate could drain it and elevate him to Brahmā rank.",
+      "camera": "OTS throne vision to hollow chest.",
+      "beat": "Principal action / exchanges"
+    },
+    {
+      "id": "E106_S1_B3",
+      "action": "Emperor avoids question, says Krishna may restore anything with Brahmā rank; Krishna sees cost in trapped images.",
+      "camera": "Camera and framing are specified in the action description. Use the indicated cuts within this continuous beat.",
+      "beat": "Response / transition"
+    }
+  ],
+  "canonical_landmark_and_prop_mentions": [
+    "door / gate",
+    "road / path",
+    "throne"
+  ],
+  "canonical_time_variant": "continuous",
+  "canonical_audio_palette": "Dark choral texture, gold pulse.",
+  "layout_family": "throne_hall",
+  "physical_set_identity_status": "UNRESOLVED_CANONICAL_OCCURRENCE_NO_AUTOMATIC_MERGE",
+  "occurrence_identity": "E106_S1",
+  "scene_place_status": "EDITABLE_PLACE_CONCEPT_UNAPPROVED",
+  "layout": {
+    "family": "throne_hall",
+    "title": "Hollow throne hall",
+    "ground": "dark",
+    "features": [
+      {
+        "id": "P01",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.65,
+        "w": 10.0,
+        "h": 6.7,
+        "height": 0.1,
+        "material": "stone",
+        "label": "Throne hall floor"
+      },
+      {
+        "id": "P02",
+        "kind": "R",
+        "x": 1.0,
+        "y": 0.4,
+        "w": 10.0,
+        "h": 0.45,
+        "height": 3.1,
+        "material": "dark",
+        "label": "Rear wall"
+      },
+      {
+        "id": "P03",
+        "kind": "R",
+        "x": 3.55,
+        "y": 1.05,
+        "w": 4.9,
+        "h": 1.8,
+        "height": 0.9,
+        "material": "stone",
+        "label": "Throne dais"
+      },
+      {
+        "id": "P04",
+        "kind": "R",
+        "x": 4.65,
+        "y": 1.2,
+        "w": 2.7,
+        "h": 1.1,
+        "height": 1.45,
+        "material": "dark",
+        "label": "Hollow throne"
+      },
+      {
+        "id": "P05",
+        "kind": "R",
+        "x": 4.2,
+        "y": 2.85,
+        "w": 3.6,
+        "h": 0.65,
+        "height": 0.45,
+        "material": "stone",
+        "label": "Throne steps"
+      },
+      {
+        "id": "P06",
+        "kind": "R",
+        "x": 2.0,
+        "y": 2.0,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P07",
+        "kind": "R",
+        "x": 9.35,
+        "y": 2.0,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P08",
+        "kind": "R",
+        "x": 2.0,
+        "y": 5.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P09",
+        "kind": "R",
+        "x": 9.35,
+        "y": 5.3,
+        "w": 0.65,
+        "h": 0.65,
+        "height": 2.85,
+        "material": "dark",
+        "label": "Pillar"
+      },
+      {
+        "id": "P10",
+        "kind": "R",
+        "x": 4.7,
+        "y": 6.85,
+        "w": 2.6,
+        "h": 0.5,
+        "height": 0.16,
+        "material": "stone",
+        "label": "Entrance"
+      }
+    ]
+  },
+  "focus_feature_id": "P01",
+  "scale_status": "Relative planning units, not approved map coordinates. Human scale and all paths/prop geometry need actual asset validation.",
+  "light_proposal": "Continue preceding approved light/weather state, not an arbitrary reset.",
+  "camera_axis_proposal": "Plan C1→C2 on one side of action axis; establish geography, maintain eyelines/screen direction and physical support through cuts.",
+  "visual_approval": false,
+  "storyboard_allowed": false
+}
