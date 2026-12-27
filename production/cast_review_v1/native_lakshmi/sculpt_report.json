@@ -1,0 +1,78 @@
+{
+  "source_sha256": "f84706d89056f9a9c29275bffaa08551fcfa07328dab5268160a1837c3bca23a",
+  "candidate_sha256": "c3b7513deef42646ce3a362b6b141daee49c7d7e7f2952ff6f8699c53822c757",
+  "body_connected_topology": [
+    13380,
+    26756,
+    13378
+  ],
+  "all_original_other_mesh_coordinates_unchanged": true,
+  "face_sculpt": {
+    "below_1_348_unchanged": true,
+    "max_m": 0.005563610416809742,
+    "head_vertices_changed": 3620
+  },
+  "shape_keys_preserved": [
+    "Basis",
+    "Measured jaw opening",
+    "Rounded vowel mouth",
+    "Wide vowel mouth",
+    "Natural eyelid blink",
+    "Worried quiet expression",
+    "Protective warning expression",
+    "Warm reassurance expression",
+    "Bilabial lip closure",
+    "Tongue/dental mouth",
+    "D01 anchored differential mouth opening",
+    "Tender listening \u2022 connected brow lip corners",
+    "Connected upper lid aperture \u2022 anatomical rim"
+  ],
+  "new_hair_shell_mesh": [
+    4081
+  ],
+  "new_hair_clumps": 30,
+  "hair_clump_vertices": 8640,
+  "new_bun_vertices": 1856,
+  "eye_iris": [
+    {
+      "side": "r",
+      "original_eyeball_bounds": [
+        [
+          -0.04997454211115837,
+          -0.11271001398563385,
+          1.4139057397842407
+        ],
+        [
+          -0.01144829485565424,
+          -0.08359285444021225,
+          1.4497003555297852
+        ]
+      ],
+      "iris_diameter_mm": [
+        19.6,
+        20.4
+      ]
+    },
+    {
+      "side": "l",
+      "original_eyeball_bounds": [
+        [
+          0.01144829485565424,
+          -0.11271001398563385,
+          1.4139057397842407
+        ],
+        [
+          0.04997454211115837,
+          -0.08359285444021225,
+          1.4497003555297852
+        ]
+      ],
+      "iris_diameter_mm": [
+        19.6,
+        20.4
+      ]
+    }
+  ],
+  "approval": false,
+  "scope": "Native standalone static character stylization review only. Hair/iris newly constructed; no animation-motion validation, source rig and existing garments preserved."
+}
