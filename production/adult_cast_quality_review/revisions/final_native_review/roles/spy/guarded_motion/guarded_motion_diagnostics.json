@@ -1,0 +1,881 @@
+{
+  "source_file": "spy_Native_Review.blend",
+  "scope": "Actual evaluated native body/material and principal cloth geometry at each of 17 eased samples of bounded gesture; the reverse release follows same poses. Added adjacent shoulder compensation, primary joint angles preserved. Not full scene animation/interaction, not production approval.",
+  "poses": [
+    {
+      "pose": "neutral",
+      "original_primary_angles_rad": [],
+      "original_end": {
+        "skin_material_total": 0,
+        "skin_contacts": [],
+        "body_self_approx": 0,
+        "principal_self_approx": 0,
+        "principal_details": [
+          {
+            "object": "One coherent real scalp groom with role-specific integrated wav",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "self_approx": 0
+          },
+          {
+            "object": "Travel hood \u00b7 actual continuous open-face draped cloth",
+            "self_approx": 0
+          }
+        ]
+      },
+      "adjacent_compensation_rad": [],
+      "actual_guarded_eased_samples": [
+        {
+          "step": 0,
+          "ease": 0.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 1,
+          "ease": 0.01123046875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 2,
+          "ease": 0.04296875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 3,
+          "ease": 0.09228515625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 4,
+          "ease": 0.15625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 5,
+          "ease": 0.23193359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 6,
+          "ease": 0.31640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 7,
+          "ease": 0.40673828125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 8,
+          "ease": 0.5,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 9,
+          "ease": 0.59326171875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 10,
+          "ease": 0.68359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 11,
+          "ease": 0.76806640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 12,
+          "ease": 0.84375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 13,
+          "ease": 0.90771484375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 14,
+          "ease": 0.95703125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 15,
+          "ease": 0.98876953125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 16,
+          "ease": 1.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        }
+      ],
+      "candidate_count": 1,
+      "guarded_pass": true,
+      "primary_angles_unchanged": true
+    },
+    {
+      "pose": "right_forearm",
+      "original_primary_angles_rad": [
+        [
+          "r-forearm",
+          0,
+          0.14
+        ]
+      ],
+      "original_end": {
+        "skin_material_total": 32,
+        "skin_contacts": [
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "pairs": 32
+          }
+        ],
+        "body_self_approx": 0,
+        "principal_self_approx": 0,
+        "principal_details": [
+          {
+            "object": "One coherent real scalp groom with role-specific integrated wav",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "self_approx": 0
+          },
+          {
+            "object": "Travel hood \u00b7 actual continuous open-face draped cloth",
+            "self_approx": 0
+          }
+        ]
+      },
+      "adjacent_compensation_rad": [
+        [
+          "r-upperarm",
+          1,
+          0.035
+        ]
+      ],
+      "actual_guarded_eased_samples": [
+        {
+          "step": 0,
+          "ease": 0.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 1,
+          "ease": 0.01123046875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 2,
+          "ease": 0.04296875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 3,
+          "ease": 0.09228515625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 4,
+          "ease": 0.15625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 5,
+          "ease": 0.23193359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 6,
+          "ease": 0.31640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 7,
+          "ease": 0.40673828125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 8,
+          "ease": 0.5,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 9,
+          "ease": 0.59326171875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 10,
+          "ease": 0.68359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 11,
+          "ease": 0.76806640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 12,
+          "ease": 0.84375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 13,
+          "ease": 0.90771484375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 14,
+          "ease": 0.95703125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 15,
+          "ease": 0.98876953125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 16,
+          "ease": 1.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        }
+      ],
+      "candidate_count": 4,
+      "guarded_pass": true,
+      "primary_angles_unchanged": true
+    },
+    {
+      "pose": "left_arm_gentle",
+      "original_primary_angles_rad": [
+        [
+          "l-upperarm",
+          0,
+          0.045
+        ],
+        [
+          "l-forearm",
+          0,
+          0.14
+        ]
+      ],
+      "original_end": {
+        "skin_material_total": 34,
+        "skin_contacts": [
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "pairs": 34
+          }
+        ],
+        "body_self_approx": 0,
+        "principal_self_approx": 0,
+        "principal_details": [
+          {
+            "object": "One coherent real scalp groom with role-specific integrated wav",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "self_approx": 0
+          },
+          {
+            "object": "Travel hood \u00b7 actual continuous open-face draped cloth",
+            "self_approx": 0
+          }
+        ]
+      },
+      "adjacent_compensation_rad": [
+        [
+          "l-upperarm",
+          2,
+          -0.035
+        ]
+      ],
+      "actual_guarded_eased_samples": [
+        {
+          "step": 0,
+          "ease": 0.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 1,
+          "ease": 0.01123046875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 2,
+          "ease": 0.04296875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 3,
+          "ease": 0.09228515625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 4,
+          "ease": 0.15625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 5,
+          "ease": 0.23193359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 6,
+          "ease": 0.31640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 7,
+          "ease": 0.40673828125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 8,
+          "ease": 0.5,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 9,
+          "ease": 0.59326171875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 10,
+          "ease": 0.68359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 11,
+          "ease": 0.76806640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 12,
+          "ease": 0.84375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 13,
+          "ease": 0.90771484375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 14,
+          "ease": 0.95703125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 15,
+          "ease": 0.98876953125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 16,
+          "ease": 1.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        }
+      ],
+      "candidate_count": 3,
+      "guarded_pass": true,
+      "primary_angles_unchanged": true
+    },
+    {
+      "pose": "right_hand_gentle_curl",
+      "original_primary_angles_rad": [
+        [
+          "r-finger-2-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-3-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-4-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-5-1",
+          0,
+          0.13
+        ],
+        [
+          "r-finger-2-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-3-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-4-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-5-2",
+          0,
+          0.1
+        ],
+        [
+          "r-finger-1-1",
+          1,
+          0.09
+        ]
+      ],
+      "original_end": {
+        "skin_material_total": 26,
+        "skin_contacts": [
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "pairs": 26
+          }
+        ],
+        "body_self_approx": 0,
+        "principal_self_approx": 0,
+        "principal_details": [
+          {
+            "object": "One coherent real scalp groom with role-specific integrated wav",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "self_approx": 0
+          },
+          {
+            "object": "Travel hood \u00b7 actual continuous open-face draped cloth",
+            "self_approx": 0
+          }
+        ]
+      },
+      "adjacent_compensation_rad": [
+        [
+          "r-upperarm",
+          2,
+          0.035
+        ]
+      ],
+      "actual_guarded_eased_samples": [
+        {
+          "step": 0,
+          "ease": 0.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 1,
+          "ease": 0.01123046875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 2,
+          "ease": 0.04296875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 3,
+          "ease": 0.09228515625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 4,
+          "ease": 0.15625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 5,
+          "ease": 0.23193359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 6,
+          "ease": 0.31640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 7,
+          "ease": 0.40673828125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 8,
+          "ease": 0.5,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 9,
+          "ease": 0.59326171875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 10,
+          "ease": 0.68359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 11,
+          "ease": 0.76806640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 12,
+          "ease": 0.84375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 13,
+          "ease": 0.90771484375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 14,
+          "ease": 0.95703125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 15,
+          "ease": 0.98876953125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 16,
+          "ease": 1.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        }
+      ],
+      "candidate_count": 6,
+      "guarded_pass": true,
+      "primary_angles_unchanged": true
+    },
+    {
+      "pose": "head_attention",
+      "original_primary_angles_rad": [
+        [
+          "head",
+          2,
+          0.105
+        ],
+        [
+          "neck",
+          2,
+          0.035
+        ]
+      ],
+      "original_end": {
+        "skin_material_total": 0,
+        "skin_contacts": [],
+        "body_self_approx": 0,
+        "principal_self_approx": 0,
+        "principal_details": [
+          {
+            "object": "One coherent real scalp groom with role-specific integrated wav",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+            "self_approx": 0
+          },
+          {
+            "object": "Continuous bifurcating tailored dhoti and waist cloth",
+            "self_approx": 0
+          },
+          {
+            "object": "Travel hood \u00b7 actual continuous open-face draped cloth",
+            "self_approx": 0
+          }
+        ]
+      },
+      "adjacent_compensation_rad": [],
+      "actual_guarded_eased_samples": [
+        {
+          "step": 0,
+          "ease": 0.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 1,
+          "ease": 0.01123046875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 2,
+          "ease": 0.04296875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 3,
+          "ease": 0.09228515625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 4,
+          "ease": 0.15625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 5,
+          "ease": 0.23193359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 6,
+          "ease": 0.31640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 7,
+          "ease": 0.40673828125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 8,
+          "ease": 0.5,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 9,
+          "ease": 0.59326171875,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 10,
+          "ease": 0.68359375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 11,
+          "ease": 0.76806640625,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 12,
+          "ease": 0.84375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 13,
+          "ease": 0.90771484375,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 14,
+          "ease": 0.95703125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 15,
+          "ease": 0.98876953125,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        },
+        {
+          "step": 16,
+          "ease": 1.0,
+          "skin_material_total": 0,
+          "body_self_approx": 0,
+          "principal_self_approx": 0
+        }
+      ],
+      "candidate_count": 1,
+      "guarded_pass": true,
+      "primary_angles_unchanged": true
+    }
+  ],
+  "neutral_restore_m": 0.0,
+  "guarded_pose_count": 5,
+  "total_pose_count": 5
+}

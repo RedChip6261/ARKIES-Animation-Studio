@@ -1,0 +1,23 @@
+{
+  "role": "spy",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 95735,
+  "triangles": 188886,
+  "mesh_sections": 27,
+  "bounds": {
+    "min": [
+      -0.27265533804893494,
+      -0.2050231546163559,
+      0
+    ],
+    "max": [
+      0.27265533804893494,
+      0.12835374474525452,
+      1.7577553987503052
+    ]
+  },
+  "source_sha256": "1f536f6f37370ebad241236f6cfe539c75365bc3758b60b4a87f3c5033f5b971",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

@@ -1,0 +1,607 @@
+{
+  "role": "scribe",
+  "native_vertices": 96248,
+  "native_quad_faces": 94767,
+  "native_triangle_faces": 0,
+  "native_sections": 46,
+  "bones": 49,
+  "render_style": "user approved existing C++ renderer evaluated input matches generated native vertices; no motion approval",
+  "objects": [
+    {
+      "name": "Connected CC0 body, hands and continued neck",
+      "bind": "body",
+      "vertices": 13380,
+      "faces": 13378,
+      "quad": 13378,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe l",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe r",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Role-fitted single swept moustache",
+      "bind": "head",
+      "vertices": 975,
+      "faces": 888,
+      "quad": 888,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "One coherent real scalp groom with role-specific integrated waves",
+      "bind": "head",
+      "vertices": 25760,
+      "faces": 25536,
+      "quad": 25536,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 0",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 1",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 2",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber -1 3",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 0",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 1",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 2",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Short receding temple fiber 1 3",
+      "bind": "head",
+      "vertices": 364,
+      "faces": 357,
+      "quad": 357,
+      "tri": 0
+    },
+    {
+      "name": "Continuous fitted torso and sleeve garment · source quads",
+      "bind": "torso",
+      "vertices": 2176,
+      "faces": 2094,
+      "quad": 2094,
+      "tri": 0
+    },
+    {
+      "name": "Woven continuous sash",
+      "bind": "hips",
+      "vertices": 2048,
+      "faces": 1920,
+      "quad": 1920,
+      "tri": 0
+    },
+    {
+      "name": "Scribe modest cream collar and narrow diagonal placket",
+      "bind": "torso",
+      "vertices": 2380,
+      "faces": 2278,
+      "quad": 2278,
+      "tri": 0
+    },
+    {
+      "name": "Scribe document cord",
+      "bind": "torso",
+      "vertices": 270,
+      "faces": 264,
+      "quad": 264,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border l",
+      "bind": "head",
+      "vertices": 322,
+      "faces": 315,
+      "quad": 315,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border l",
+      "bind": "head",
+      "vertices": 322,
+      "faces": 315,
+      "quad": 315,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border r",
+      "bind": "head",
+      "vertices": 322,
+      "faces": 315,
+      "quad": 315,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border r",
+      "bind": "head",
+      "vertices": 322,
+      "faces": 315,
+      "quad": 315,
+      "tri": 0
+    },
+    {
+      "name": "Continuous bifurcating tailored dhoti and waist cloth",
+      "bind": "lowerbody",
+      "vertices": 16235,
+      "faces": 16080,
+      "quad": 16080,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 0",
+      "bind": "torso",
+      "vertices": 1764,
+      "faces": 1764,
+      "quad": 1764,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 1",
+      "bind": "torso",
+      "vertices": 630,
+      "faces": 630,
+      "quad": 630,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 2",
+      "bind": "torso",
+      "vertices": 2547,
+      "faces": 2547,
+      "quad": 2547,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 3",
+      "bind": "torso",
+      "vertices": 549,
+      "faces": 549,
+      "quad": 549,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 4",
+      "bind": "torso",
+      "vertices": 630,
+      "faces": 630,
+      "quad": 630,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 5",
+      "bind": "torso",
+      "vertices": 549,
+      "faces": 549,
+      "quad": 549,
+      "tri": 0
+    },
+    {
+      "name": "Scribe sewn hanging document pouch · closed rounded box",
+      "bind": "hips",
+      "vertices": 2906,
+      "faces": 2904,
+      "quad": 2904,
+      "tri": 0
+    },
+    {
+      "name": "Scribe real folded satchel flap",
+      "bind": "hips",
+      "vertices": 2013,
+      "faces": 1920,
+      "quad": 1920,
+      "tri": 0
+    },
+    {
+      "name": "Scribe real hanging pouch strap -1",
+      "bind": "hips",
+      "vertices": 455,
+      "faces": 408,
+      "quad": 408,
+      "tri": 0
+    },
+    {
+      "name": "Scribe real hanging pouch strap 1",
+      "bind": "hips",
+      "vertices": 455,
+      "faces": 408,
+      "quad": 408,
+      "tri": 0
+    }
+  ],
+  "weight_qa": {
+    "body_weight_sum_max_error": 2.220446049250313e-16,
+    "body_nonzero_vertices": 13380,
+    "actual_cc0_anatomical_rest_correspondence": 13380,
+    "topology_neighbor_iterations": 7,
+    "rigid_face_vertices": 4082
+  },
+  "native_rest_geom_max_deviation_m": 1.295978113025349e-07,
+  "native_forearm_test": {
+    "angle_rad": 0.15,
+    "max_movement_m": 0.059406140932423177,
+    "moved_vertices": 2188,
+    "visual_motion_not_reviewed": true
+  },
+  "all_30_finger_joint_tests": [
+    {
+      "bone": "l-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.01196977793450632,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.00848151728501628,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.003865050646101414,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.010471809733041985,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.007056324395487026,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.003727539099389942,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.012416016103122375,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.007692825943139563,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.003661343618786233,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 347,
+      "max_movement_m": 0.011703069026004537,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.007549178022738673,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.003925694721314685,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 388,
+      "max_movement_m": 0.00821508550401206,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.0052218871662126475,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.002895951814131104,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.01196977793450632,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.00848151728501628,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.003865050646101414,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.010471809733041985,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.007056324395487026,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.003727539099389942,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.012416016103122375,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.007692825943139563,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.003661343618786233,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 347,
+      "max_movement_m": 0.011703069026004537,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.007549178022738673,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.003925694721314685,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 388,
+      "max_movement_m": 0.00821508550401206,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.0052218871662126475,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.002895951814131104,
+      "unrelated_max_movement_m": 0.0
+    }
+  ],
+  "finger_influence_all_nonzero": true,
+  "neutral_restore_max_error_m": 0.0
+}

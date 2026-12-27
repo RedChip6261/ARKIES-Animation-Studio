@@ -1,0 +1,711 @@
+{
+  "role": "guru",
+  "native_vertices": 114817,
+  "native_quad_faces": 112960,
+  "native_triangle_faces": 0,
+  "native_sections": 58,
+  "bones": 49,
+  "render_style": "user approved existing C++ renderer evaluated input matches generated native vertices; no motion approval",
+  "objects": [
+    {
+      "name": "Connected CC0 body, hands and continued neck",
+      "bind": "body",
+      "vertices": 13380,
+      "faces": 13378,
+      "quad": 13378,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural age lower lid -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Surface-fitted expressive brow 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 444,
+      "quad": 444,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Fine brow groom 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural age lower lid 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural forehead furrow 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Natural forehead furrow 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Separate sculpted nasolabial crease -1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Separate sculpted nasolabial crease 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe l",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Actual convex ocular globe r",
+      "bind": "head",
+      "vertices": 4488,
+      "faces": 4400,
+      "quad": 4400,
+      "tri": 0
+    },
+    {
+      "name": "Role-fitted single swept moustache",
+      "bind": "head",
+      "vertices": 975,
+      "faces": 888,
+      "quad": 888,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 3",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 4",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand -1 5",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 0",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 1",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 2",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 3",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 4",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "Role-specific moustache strand 1 5",
+      "bind": "head",
+      "vertices": 525,
+      "faces": 518,
+      "quad": 518,
+      "tri": 0
+    },
+    {
+      "name": "One coherent real scalp groom with role-specific integrated waves",
+      "bind": "head",
+      "vertices": 25760,
+      "faces": 25536,
+      "quad": 25536,
+      "tri": 0
+    },
+    {
+      "name": "Authentic small teacher hair knot",
+      "bind": "head",
+      "vertices": 1200,
+      "faces": 1152,
+      "quad": 1152,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 0",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 1",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 2",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 3",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 4",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 5",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 6",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 7",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Teacher knot coiled strand 8",
+      "bind": "head",
+      "vertices": 385,
+      "faces": 378,
+      "quad": 378,
+      "tri": 0
+    },
+    {
+      "name": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "bind": "torso",
+      "vertices": 1679,
+      "faces": 1594,
+      "quad": 1594,
+      "tri": 0
+    },
+    {
+      "name": "Woven continuous sash",
+      "bind": "hips",
+      "vertices": 2048,
+      "faces": 1920,
+      "quad": 1920,
+      "tri": 0
+    },
+    {
+      "name": "Shoulder attached flowing cloth panel",
+      "bind": "torso",
+      "vertices": 3690,
+      "faces": 3564,
+      "quad": 3564,
+      "tri": 0
+    },
+    {
+      "name": "Teacher handloom cotton angavastram drape",
+      "bind": "torso",
+      "vertices": 2380,
+      "faces": 2278,
+      "quad": 2278,
+      "tri": 0
+    },
+    {
+      "name": "Teacher modest inner cloth overlap",
+      "bind": "torso",
+      "vertices": 2380,
+      "faces": 2278,
+      "quad": 2278,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border l",
+      "bind": "head",
+      "vertices": 315,
+      "faces": 308,
+      "quad": 308,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border l",
+      "bind": "head",
+      "vertices": 315,
+      "faces": 308,
+      "quad": 308,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived lower eyelid border r",
+      "bind": "head",
+      "vertices": 315,
+      "faces": 308,
+      "quad": 308,
+      "tri": 0
+    },
+    {
+      "name": "True visibility-derived upper eyelid border r",
+      "bind": "head",
+      "vertices": 315,
+      "faces": 308,
+      "quad": 308,
+      "tri": 0
+    },
+    {
+      "name": "Continuous bifurcating tailored dhoti and waist cloth",
+      "bind": "lowerbody",
+      "vertices": 16043,
+      "faces": 15888,
+      "quad": 15888,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 0",
+      "bind": "torso",
+      "vertices": 2016,
+      "faces": 2016,
+      "quad": 2016,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 1",
+      "bind": "torso",
+      "vertices": 1197,
+      "faces": 1197,
+      "quad": 1197,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 2",
+      "bind": "torso",
+      "vertices": 2898,
+      "faces": 2898,
+      "quad": 2898,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 3",
+      "bind": "torso",
+      "vertices": 261,
+      "faces": 261,
+      "quad": 261,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 4",
+      "bind": "torso",
+      "vertices": 1197,
+      "faces": 1197,
+      "quad": 1197,
+      "tri": 0
+    },
+    {
+      "name": "Rebuilt sewn edge from actual corrected boundary 5",
+      "bind": "torso",
+      "vertices": 261,
+      "faces": 261,
+      "quad": 261,
+      "tri": 0
+    },
+    {
+      "name": "Natural gathered front dhoti tuck \u00b7 real cloth fold emerging under sash",
+      "bind": "hips",
+      "vertices": 10101,
+      "faces": 9900,
+      "quad": 9900,
+      "tri": 0
+    }
+  ],
+  "weight_qa": {
+    "body_weight_sum_max_error": 2.220446049250313e-16,
+    "body_nonzero_vertices": 13380,
+    "actual_cc0_anatomical_rest_correspondence": 13380,
+    "topology_neighbor_iterations": 7,
+    "rigid_face_vertices": 4000
+  },
+  "native_rest_geom_max_deviation_m": 1.2489448945403256e-07,
+  "native_forearm_test": {
+    "angle_rad": 0.15,
+    "max_movement_m": 0.06096152674291245,
+    "moved_vertices": 2199,
+    "visual_motion_not_reviewed": true
+  },
+  "all_30_finger_joint_tests": [
+    {
+      "bone": "l-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.0129424000314874,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.00904625230719105,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.004080628867733497,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.010857417786897078,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.0073123333795801085,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 322,
+      "max_movement_m": 0.003860802016834512,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.012697767626123301,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.007861251591385642,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.0037288265789219123,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 346,
+      "max_movement_m": 0.011844991492721875,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.007645088644770972,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.003964771837940045,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 393,
+      "max_movement_m": 0.008273011490920645,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.005267239223691086,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "l-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.00291925826654985,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 315,
+      "max_movement_m": 0.0129424000314874,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.00904625230719105,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-1-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 234,
+      "max_movement_m": 0.004080628867733497,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.010857417786897078,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 323,
+      "max_movement_m": 0.0073123333795801085,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-2-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 322,
+      "max_movement_m": 0.003860802016834512,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.012697767626123301,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.007861251591385642,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-3-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 316,
+      "max_movement_m": 0.0037288265789219123,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 346,
+      "max_movement_m": 0.011844991492721875,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.007645088644770972,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-4-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 317,
+      "max_movement_m": 0.003964771837940045,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-1",
+      "angle_rad": 0.14,
+      "moved_vertices": 393,
+      "max_movement_m": 0.008273011490920645,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-2",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.005267239223691086,
+      "unrelated_max_movement_m": 0.0
+    },
+    {
+      "bone": "r-finger-5-3",
+      "angle_rad": 0.14,
+      "moved_vertices": 329,
+      "max_movement_m": 0.00291925826654985,
+      "unrelated_max_movement_m": 0.0
+    }
+  ],
+  "finger_influence_all_nonzero": true,
+  "neutral_restore_max_error_m": 0.0,
+  "modular_detail_patch": {
+    "removed": [],
+    "created": [
+      "Natural gathered front dhoti tuck \u00b7 real cloth fold emerging under sash"
+    ],
+    "exact_body_weight_sha256": "c0df3e420e2d30abe9f6d4734a7e31946a8e96744860e17182e7924729b6afa2",
+    "body_rig_unchanged": true
+  }
+}

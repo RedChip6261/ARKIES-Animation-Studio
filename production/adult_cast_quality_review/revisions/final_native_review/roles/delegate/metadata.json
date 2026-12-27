@@ -1,0 +1,139 @@
+{
+  "role": "delegate",
+  "design": {
+    "age": 0.62,
+    "muscle": 0.27,
+    "weight": 0.68,
+    "shape": [
+      1.12,
+      0.94,
+      0.91,
+      1.04
+    ],
+    "eye": 0.78,
+    "slant": 0.02,
+    "stare": -0.08,
+    "beard": "moustache",
+    "hair": "turban",
+    "robe": "delegate",
+    "hairline": 0.65,
+    "stance": 0.09,
+    "details": "full dignified face, skeptical lifted brow, wrapped ceremonial turban and wide embroidered lapel"
+  },
+  "bible": {
+    "id": "delegate",
+    "name": "Delegate",
+    "kind": "role",
+    "source": "E077_S1_B2_D2",
+    "speaker": {
+      "labels_te": [
+        "ప్రతినిధి"
+      ],
+      "dialogueLines": 5,
+      "firstLine": "E077_S1_B2_D2",
+      "lastLine": "E082_S3_B2_D1"
+    },
+    "voice": {
+      "id": "te.delegate",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "delegate",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.67,
+      "weightKg": 64.7,
+      "physique": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "skull": {
+        "lengthM": 0.2352112676056338,
+        "widthM": 0.158400676056338,
+        "depthM": 0.19755394366197182,
+        "jawWidthM": 0.1262136586816901,
+        "chinM": 0.05174647887323944,
+        "browRidgeM": 0.006350704225352112,
+        "noseLengthM": 0.06399157746478873,
+        "noseWidthM": 0.03931321126760563,
+        "eyeSpacingM": 0.05357171830985915
+      },
+      "neck": {
+        "lengthM": 0.05409859154929578,
+        "widthM": 0.10173306
+      },
+      "torso": {
+        "shoulderWidthM": 0.391281,
+        "chestDepthM": 0.20941800000000002,
+        "waistWidthM": 0.30128637,
+        "hipWidthM": 0.27267759999999996,
+        "lengthM": 0.49559014084507047,
+        "belly": 0.08,
+        "muscle": 0.5000000000000001
+      },
+      "limbs": {
+        "armLengthM": 0.64963,
+        "upperArmM": 0.28723999999999994,
+        "forearmM": 0.24214999999999998,
+        "handLengthM": 0.16199,
+        "handWidthM": 0.088176,
+        "legLengthM": 0.8851,
+        "thighM": 0.424848,
+        "shinM": 0.398295,
+        "footLengthM": 0.23046,
+        "footWidthM": 0.095524
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "delegate_turban",
+      "costume": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "props": [
+        "seal"
+      ],
+      "castId": "delegate",
+      "hairShape": "turban",
+      "clothStyle": "delegate-robe",
+      "designStyle": "delegate"
+    },
+    "design": {
+      "age": "45–60 (proposal A)",
+      "cm": 167,
+      "heads": 7.1,
+      "width": 1.1,
+      "jaw": 0.83,
+      "eye": 0.78,
+      "nose": 1.22,
+      "skin": "#BD8960",
+      "hair": "delegate_turban",
+      "hairc": "#514039",
+      "style": "delegate",
+      "colors": [
+        "#784A55",
+        "#B59B69",
+        "#D7C7A5"
+      ],
+      "prop": "seal",
+      "cue": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "face": "skeptical"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 46,
+  "verts": 100777,
+  "quad_faces": 99118,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": false,
+  "refine_source_sha256": "571ec0da4256380ff56accd11b8828d0ac5018ff5a1c58cb018d58c7684d2b44",
+  "drape_refine_source_sha256": "141e0b95cedaaff6955ec5c61a3fd139e1230aa910d152e46237c18449b194b2",
+  "collision_source_sha256": "5543209c1bde0a045677e909fff9cb3f525cb81eb9f948a8ff786fd0a487045d",
+  "static_skin_cross_after": 0,
+  "turban_role_specific_actual_cloth": true,
+  "recreated_boundary_loops": 4,
+  "turban_endpoint_degeneracy_corrected": true
+}

@@ -1,0 +1,137 @@
+{
+  "role": "spy",
+  "design": {
+    "age": 0.2,
+    "muscle": 0.12,
+    "weight": -0.29,
+    "shape": [
+      0.89,
+      0.77,
+      0.93,
+      1.26
+    ],
+    "eye": 0.99,
+    "slant": 0.22,
+    "stare": -0.1,
+    "beard": "none",
+    "hair": "hood",
+    "robe": "travel",
+    "hairline": 0.68,
+    "stance": 0.04,
+    "details": "narrow young adult face, asymmetrically alert eyes, dark travel hood and muted coat; nonvillain casting"
+  },
+  "bible": {
+    "id": "spy",
+    "name": "Spy",
+    "kind": "role",
+    "source": "E046_S2_B2_D2",
+    "speaker": {
+      "labels_te": [
+        "గూఢచారి"
+      ],
+      "dialogueLines": 1,
+      "firstLine": "E046_S2_B2_D2",
+      "lastLine": "E046_S2_B2_D2"
+    },
+    "voice": {
+      "id": "te.spy",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "spy",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.74,
+      "weightKg": 50.5,
+      "physique": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "skull": {
+        "lengthM": 0.22894736842105265,
+        "widthM": 0.14634682105263158,
+        "depthM": 0.19105657894736844,
+        "jawWidthM": 0.09132041633684211,
+        "chinM": 0.05036842105263158,
+        "browRidgeM": 0.006181578947368422,
+        "noseLengthM": 0.05616078947368422,
+        "noseWidthM": 0.03450236842105264,
+        "eyeSpacingM": 0.06484705263157894
+      },
+      "neck": {
+        "lengthM": 0.05265789473684211,
+        "widthM": 0.07612534800000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.29278980000000004,
+        "chestDepthM": 0.15670440000000002,
+        "waistWidthM": 0.22544814600000004,
+        "hipWidthM": 0.25023288,
+        "lengthM": 0.5361947368421053,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.67686,
+        "upperArmM": 0.29928,
+        "forearmM": 0.25229999999999997,
+        "handLengthM": 0.16878,
+        "handWidthM": 0.0659808,
+        "legLengthM": 0.9222,
+        "thighM": 0.442656,
+        "shinM": 0.41499,
+        "footLengthM": 0.24012000000000003,
+        "footWidthM": 0.07147919999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "spy_hood",
+      "costume": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "props": [
+        "sealed_letter"
+      ],
+      "castId": "spy",
+      "hairShape": "hood",
+      "clothStyle": "spy-robe",
+      "designStyle": "spy"
+    },
+    "design": {
+      "age": "20–35 (proposal)",
+      "cm": 174,
+      "heads": 7.6,
+      "width": 0.79,
+      "jaw": 0.65,
+      "eye": 0.97,
+      "nose": 1.1,
+      "skin": "#97705C",
+      "hair": "spy_hood",
+      "hairc": "#363433",
+      "style": "spy",
+      "colors": [
+        "#424D49",
+        "#655B4B",
+        "#888070"
+      ],
+      "prop": "sealed_letter",
+      "cue": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "face": "guarded"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 27,
+  "verts": 95735,
+  "quad_faces": 94443,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "37ee5b1b5bc666443964d4eb4b73b77ce2fd9648225fbd985433a489900c5505",
+  "collision_source_sha256": "78f68f748fe28fd4ab6da25d1aa21699702773cfcd78e2723c2934607b1c401e",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 6,
+  "hood_actual_continuous_drape": true
+}

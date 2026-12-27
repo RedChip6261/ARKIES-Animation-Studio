@@ -1,0 +1,55 @@
+{
+  "source_file": "delegate_Native_Review.blend",
+  "measured_outer_layer_pairs": [
+    "Continuous fitted torso and sleeve garment \u00b7 source quads",
+    "Single lower robe circumference \u00b7 continuous pleats",
+    "Woven continuous sash",
+    "Wrapped head cloth with folds",
+    "Real diagonal folded turban overlap attached to wrap"
+  ],
+  "raw_overlap_rows": [
+    {
+      "mesh_a": "Wrapped head cloth with folds",
+      "mesh_b": "Real diagonal folded turban overlap attached to wrap",
+      "raw_intersecting_polygon_pairs": 6,
+      "z_range_m": [
+        1.616899847984314,
+        1.6467242240905762
+      ],
+      "sample_world_face_centers": [
+        [
+          -0.0022413600236177444,
+          -0.14575648307800293,
+          1.642991065979004
+        ],
+        [
+          -0.002223702147603035,
+          -0.14331233501434326,
+          1.6467242240905762
+        ],
+        [
+          -0.00670758169144392,
+          -0.14544840157032013,
+          1.6426076889038086
+        ],
+        [
+          -0.0900835171341896,
+          -0.09772846102714539,
+          1.616899847984314
+        ],
+        [
+          -0.08865557610988617,
+          -0.10228367894887924,
+          1.62119722366333
+        ],
+        [
+          -0.08869311213493347,
+          -0.10232853889465332,
+          1.617274284362793
+        ]
+      ]
+    }
+  ],
+  "raw_total_pairs": 6,
+  "scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim."
+}

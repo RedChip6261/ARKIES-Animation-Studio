@@ -1,0 +1,32 @@
+{
+  "source_file": "spy_Native_Review.blend",
+  "source_sha256": "a608739e82e89a275097fa5fd389caf12c93e399c17b47117f96b5c3c601794d",
+  "actual_guarded_pose_report_sha256": "4138d49c1cf69ac3a944a59ca48c5f94aa2d67ab99e3d55801979be0b53c5acd",
+  "renders": [
+    {
+      "state": "neutral",
+      "view": "front_threequarter",
+      "image": "neutral_front_threequarter.png",
+      "sha256": "c04deed7b2b8cec9712dc5e5d5b827a79d8748b8963bf6fe5b044bb64ed20294"
+    },
+    {
+      "state": "neutral",
+      "view": "outer_side",
+      "image": "neutral_outer_side.png",
+      "sha256": "4468a68245f9d03f89f921bbc423179deed8d3c9e06b12f818f5f54cea1d2daf"
+    },
+    {
+      "state": "guarded_curl",
+      "view": "front_threequarter",
+      "image": "guarded_curl_front_threequarter.png",
+      "sha256": "1ffee51ee090e800465ada1d8d8202af073cac7771cf9eb8b562a8f1bd283d3d"
+    },
+    {
+      "state": "guarded_curl",
+      "view": "outer_side",
+      "image": "guarded_curl_outer_side.png",
+      "sha256": "3c4bf3cdc61720c3c16939fe58e52c4668c2c2347a998b65af65b80f222a3197"
+    }
+  ],
+  "scope": "Actual native two-angle hand close-up snapshots from neutral and guarded curl. Not full acting/contact-object/animation approval."
+}

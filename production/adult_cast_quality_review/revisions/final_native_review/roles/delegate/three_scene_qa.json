@@ -1,0 +1,23 @@
+{
+  "role": "delegate",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 100777,
+  "triangles": 198236,
+  "mesh_sections": 46,
+  "bounds": {
+    "min": [
+      -0.3456352949142456,
+      -0.19123998284339905,
+      0
+    ],
+    "max": [
+      0.3456352949142456,
+      0.13759341835975647,
+      1.6824694871902466
+    ]
+  },
+  "source_sha256": "5543209c1bde0a045677e909fff9cb3f525cb81eb9f948a8ff786fd0a487045d",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

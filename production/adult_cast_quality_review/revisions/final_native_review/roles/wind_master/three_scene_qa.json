@@ -1,0 +1,23 @@
+{
+  "role": "wind_master",
+  "pass": true,
+  "three_revision": "180",
+  "vertices": 127284,
+  "triangles": 249916,
+  "mesh_sections": 60,
+  "bounds": {
+    "min": [
+      -0.3206791579723358,
+      -0.20128068327903748,
+      0
+    ],
+    "max": [
+      0.3206791579723358,
+      0.1306736320257187,
+      1.7724652290344238
+    ]
+  },
+  "source_sha256": "6112bab7d591b8469598a6f502e510ab22b53e8f76e46af8bc01f1a78a25e049",
+  "webgl_render_verified": false,
+  "scope": "Actual Three.js scene/geometry validation, not rendered WebGL screenshot or animation approval."
+}

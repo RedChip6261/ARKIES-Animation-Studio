@@ -1,0 +1,149 @@
+{
+  "role": "guru",
+  "design": {
+    "age": 0.55,
+    "muscle": 0.22,
+    "weight": 0.34,
+    "shape": [
+      0.96,
+      0.96,
+      0.92,
+      1.07
+    ],
+    "eye": 0.89,
+    "slant": -0.1,
+    "stare": 0.16,
+    "beard": "moustache",
+    "hair": "teacher",
+    "robe": "teacher",
+    "hairline": 0.73,
+    "stance": 0.04,
+    "details": "gentle measured brow, rounded jaw and soft middle, modest cotton shawl and dhoti, small topknot and neat moustache"
+  },
+  "bible": {
+    "id": "guru",
+    "name": "Guru",
+    "kind": "role",
+    "source": "E001_S1_B2_D1",
+    "speaker": {
+      "labels_te": [
+        "గురువు"
+      ],
+      "dialogueLines": 19,
+      "firstLine": "E001_S1_B2_D1",
+      "lastLine": "E079_S3_B2_D2"
+    },
+    "voice": {
+      "id": "te.guru",
+      "language": "te",
+      "direction": null,
+      "source": null
+    },
+    "E001": {
+      "sources": [
+        "story/sources/Nirbala_Gemini_Repair.txt §4",
+        "story/original/episode_001.json"
+      ],
+      "direction": "E001 village teacher. Calls the students individually, records Shiva’s success and draws a dash for Krishna. No identification with Dronavarma.",
+      "appearance": "Further design choices remain proposals."
+    }
+  },
+  "source": {
+    "id": "guru",
+    "anatomy": {
+      "basis": "authored: village teacher, middle-aged and soft-framed",
+      "heightM": 1.66,
+      "weightKg": 62,
+      "physique": "middle-aged, soft middle, narrow shoulders",
+      "skull": {
+        "lengthM": 0.222,
+        "widthM": 0.15,
+        "depthM": 0.191,
+        "jawWidthM": 0.114,
+        "chinM": 0.056,
+        "browRidgeM": 0.011,
+        "noseLengthM": 0.054,
+        "noseWidthM": 0.034,
+        "eyeSpacingM": 0.064
+      },
+      "neck": {
+        "lengthM": 0.056,
+        "widthM": 0.098
+      },
+      "torso": {
+        "shoulderWidthM": 0.352,
+        "chestDepthM": 0.212,
+        "waistWidthM": 0.3,
+        "hipWidthM": 0.284,
+        "lengthM": 0.468,
+        "belly": 0.3,
+        "muscle": 0.28
+      },
+      "limbs": {
+        "armLengthM": 0.672,
+        "upperArmM": 0.29,
+        "forearmM": 0.244,
+        "handLengthM": 0.182,
+        "handWidthM": 0.086,
+        "legLengthM": 0.86,
+        "thighM": 0.416,
+        "shinM": 0.38,
+        "footLengthM": 0.246,
+        "footWidthM": 0.094
+      },
+      "ageMarks": {
+        "stoopDeg": 6,
+        "skinSag": 0.2,
+        "greying": true
+      },
+      "hair": "brushed-back greying hair, moustache",
+      "costume": "sand-coloured vest, amber shoulder cloth",
+      "props": [
+        "student register",
+        "pen"
+      ],
+      "realm": null,
+      "castId": "guru",
+      "hairShape": "small-knot",
+      "clothStyle": "plain-teacher",
+      "designStyle": "teacher"
+    },
+    "design": {
+      "age": "45–55 (proposal)",
+      "cm": 172,
+      "heads": 7.1,
+      "width": 1.05,
+      "jaw": 0.92,
+      "eye": 0.85,
+      "nose": 1.18,
+      "skin": "#A66F4C",
+      "hair": "teacher_knot",
+      "hairc": "#35312C",
+      "style": "teacher",
+      "colors": [
+        "#C6B58C",
+        "#6C5041",
+        "#9A7D42"
+      ],
+      "prop": "ledger",
+      "cue": "Village teacher separate from Dronavarma • plain cotton shawl • neat moustache • testing ledger • measured posture",
+      "face": "stern"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 58,
+  "verts": 114817,
+  "quad_faces": 112960,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "878b367feb085012892cfab742e139ab556514d13aa0cef446f57a545922d690",
+  "drape_refine_source_sha256": "70a8c164f857a0a88fe86986a6257a7e1bf01860b767b3dc6bae627e2c7a1217",
+  "collision_source_sha256": "58c101367c8c506a8f1461aa543e67940f942dfd148fe733abf86a5cb0e71826",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 6,
+  "front_dhoti_tuck_concept": "actual fitted drape cloth review not merged topology"
+}

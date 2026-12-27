@@ -1,0 +1,141 @@
+{
+  "role": "wind_master",
+  "design": {
+    "age": 0.72,
+    "muscle": 0.18,
+    "weight": -0.18,
+    "shape": [
+      0.92,
+      0.9,
+      1.04,
+      1.04
+    ],
+    "eye": 0.86,
+    "slant": -0.11,
+    "stare": 0.12,
+    "beard": "short",
+    "hair": "wind",
+    "robe": "wind",
+    "hairline": 0.74,
+    "stance": 0.055,
+    "details": "slender older master, silver temples, contemplative open eyes, long tied wind streamers, pale layered coat"
+  },
+  "bible": {
+    "id": "wind_master",
+    "name": "Wind Master",
+    "kind": "role",
+    "source": "E080_S1_B1_D1",
+    "speaker": {
+      "labels_te": [
+        "వాయు గురువు"
+      ],
+      "dialogueLines": 4,
+      "firstLine": "E080_S1_B1_D1",
+      "lastLine": "E080_S3_B3_D1"
+    },
+    "voice": {
+      "id": "te.wind_master",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "wind_master",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.77,
+      "weightKg": 55.5,
+      "physique": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "skull": {
+        "lengthM": 0.22987012987012986,
+        "widthM": 0.14820554805194802,
+        "depthM": 0.19286103896103896,
+        "jawWidthM": 0.11666740742649347,
+        "chinM": 0.05057142857142857,
+        "browRidgeM": 0.006206493506493506,
+        "noseLengthM": 0.06151324675324675,
+        "noseWidthM": 0.03779064935064935,
+        "eyeSpacingM": 0.054368883116883114
+      },
+      "neck": {
+        "lengthM": 0.05287012987012987,
+        "widthM": 0.082338984
+      },
+      "torso": {
+        "shoulderWidthM": 0.3166884,
+        "chestDepthM": 0.1694952,
+        "waistWidthM": 0.243850068,
+        "hipWidthM": 0.26010504,
+        "lengthM": 0.5491597402597402,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.68853,
+        "upperArmM": 0.30444,
+        "forearmM": 0.25665,
+        "handLengthM": 0.17169,
+        "handWidthM": 0.07136640000000001,
+        "legLengthM": 0.9381,
+        "thighM": 0.450288,
+        "shinM": 0.42214500000000005,
+        "footLengthM": 0.24426000000000003,
+        "footWidthM": 0.0773136
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "wind_wrap",
+      "costume": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "props": [
+        "wind_flag"
+      ],
+      "castId": "wind_master",
+      "hairShape": "longwrap",
+      "clothStyle": "wind-robe",
+      "designStyle": "wind_robe"
+    },
+    "design": {
+      "age": "50s (proposal)",
+      "cm": 177,
+      "heads": 7.7,
+      "width": 0.84,
+      "jaw": 0.82,
+      "eye": 0.81,
+      "nose": 1.2,
+      "skin": "#A77F5E",
+      "hair": "wind_wrap",
+      "hairc": "#777A76",
+      "style": "wind_robe",
+      "colors": [
+        "#C3CFCD",
+        "#688A97",
+        "#60706A"
+      ],
+      "prop": "wind_flag",
+      "cue": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "face": "calm"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 60,
+  "verts": 127284,
+  "quad_faces": 124958,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": false,
+  "refine_source_sha256": "21ab889b35439198f528545a0a6efa36adc031002210a673cc1c02b0f85edfec",
+  "drape_refine_source_sha256": "429fb8842fa7c6377401d3bba6f7aee25e5120251bb134ad213d9888ee53b6c1",
+  "collision_source_sha256": "6112bab7d591b8469598a6f502e510ab22b53e8f76e46af8bc01f1a78a25e049",
+  "static_skin_cross_after": 0,
+  "wind_rest_stance_angle_rad": 0.11,
+  "recreated_boundary_loops": 4,
+  "rear_hair_monotone_ruled_surface": true,
+  "sash_follows_torso_and_lower_robe": true,
+  "wind_hair_actual_shirt_rear_surface_fitted": true
+}

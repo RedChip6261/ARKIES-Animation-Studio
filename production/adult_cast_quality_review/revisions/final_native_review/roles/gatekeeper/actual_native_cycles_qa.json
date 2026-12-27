@@ -1,0 +1,20 @@
+{
+  "role": "gatekeeper",
+  "source_file": "gatekeeper_Native_Review.blend",
+  "source_sha256": "e1aadc63f34380a55bf6ddf2fd55bc79cfb57eb2906e0649b4f99898c1c16723",
+  "raw_geometry_sha": "ec22b9db2eb3124e6067db0328def6160e930814fe5fa5023f3828a73e6fc451",
+  "rendered": [
+    {
+      "view": "body_3quarter",
+      "path": "gatekeeper_body_3quarter.png",
+      "resolution": [
+        400,
+        600
+      ],
+      "sha256": "8bc15462ca5706c42eb6ae99ea3f22651d82db0554495766dc74fe36b517065c"
+    }
+  ],
+  "renderer": "Blender 4.3.2 CPU Cycles Toon/diffuse, AgX, exterior-only native Freestyle; no paid API",
+  "source_preserved": true,
+  "artistic_approval": false
+}

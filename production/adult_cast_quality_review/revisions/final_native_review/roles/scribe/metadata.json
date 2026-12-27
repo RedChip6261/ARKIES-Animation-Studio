@@ -1,0 +1,139 @@
+{
+  "role": "scribe",
+  "design": {
+    "age": 0.36,
+    "muscle": 0.08,
+    "weight": -0.33,
+    "shape": [
+      0.92,
+      0.76,
+      1.05,
+      0.98
+    ],
+    "eye": 0.92,
+    "slant": -0.16,
+    "stare": 0.04,
+    "beard": "thin",
+    "hair": "part",
+    "robe": "scribe",
+    "hairline": 0.68,
+    "stance": 0.03,
+    "details": "slim thoughtful clerk, high forehead, slim lower jaw and precise hair part, simple long sleeves and document pouch"
+  },
+  "bible": {
+    "id": "scribe",
+    "name": "Scribe",
+    "kind": "role",
+    "source": "E024_S1_B1_D1",
+    "speaker": {
+      "labels_te": [
+        "లేఖకుడు"
+      ],
+      "dialogueLines": 4,
+      "firstLine": "E024_S1_B1_D1",
+      "lastLine": "E039_S1_B2_D3"
+    },
+    "voice": {
+      "id": "te.scribe",
+      "language": "te",
+      "direction": null,
+      "source": null
+    }
+  },
+  "source": {
+    "id": "scribe",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.62,
+      "weightKg": 46.0,
+      "physique": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "skull": {
+        "lengthM": 0.225,
+        "widthM": 0.1448172,
+        "depthM": 0.18928124999999998,
+        "jawWidthM": 0.09453666816000002,
+        "chinM": 0.0495,
+        "browRidgeM": 0.006075,
+        "noseLengthM": 0.06271875,
+        "noseWidthM": 0.03853125,
+        "eyeSpacingM": 0.055187999999999994
+      },
+      "neck": {
+        "lengthM": 0.051750000000000004,
+        "widthM": 0.07446394800000002
+      },
+      "torso": {
+        "shoulderWidthM": 0.28639980000000004,
+        "chestDepthM": 0.15328440000000002,
+        "waistWidthM": 0.22052784600000003,
+        "hipWidthM": 0.23704487999999999,
+        "lengthM": 0.4846499999999999,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.6301800000000001,
+        "upperArmM": 0.27864,
+        "forearmM": 0.2349,
+        "handLengthM": 0.15714,
+        "handWidthM": 0.06454080000000001,
+        "legLengthM": 0.8586000000000001,
+        "thighM": 0.41212800000000005,
+        "shinM": 0.38637000000000005,
+        "footLengthM": 0.22356000000000004,
+        "footWidthM": 0.06991919999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "scribe_part",
+      "costume": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "props": [
+        "ledger"
+      ],
+      "castId": "scribe",
+      "hairShape": "part",
+      "clothStyle": "scribe-robe",
+      "designStyle": "scribe"
+    },
+    "design": {
+      "age": "30–45 (proposal)",
+      "cm": 162,
+      "heads": 7.2,
+      "width": 0.83,
+      "jaw": 0.68,
+      "eye": 0.84,
+      "nose": 1.25,
+      "skin": "#A67958",
+      "hair": "scribe_part",
+      "hairc": "#312C26",
+      "style": "scribe",
+      "colors": [
+        "#D5C8AD",
+        "#705D4A",
+        "#82907F"
+      ],
+      "prop": "ledger",
+      "cue": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "face": "focused"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation"
+  },
+  "mesh_count": 46,
+  "verts": 96248,
+  "quad_faces": 94767,
+  "tri_faces": 0,
+  "body_source_sha": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "exact_model_approved": false,
+  "continuous_face_body": true,
+  "continuous_dhoti": true,
+  "refine_source_sha256": "fd3a30ef6a83a692d79a4e443eab9fb904a17c4ca091a632b98f7bf0ada8a097",
+  "collision_source_sha256": "148475e06ac843c18cd66cc33d013083ea0397a399faf0f3ad751b8a6cad09a1",
+  "static_skin_cross_after": 0,
+  "recreated_boundary_loops": 6,
+  "anchored_source_sha256": "9473d4db2d09cb0365326d014f4c4e28dd03ea5e9bc4b98ec3ac4bfd3af31e0c",
+  "local_source_self_cross_correction": true,
+  "scribe_document_satchel": "actual rounded sewn pouch volume and woven hanging straps"
+}

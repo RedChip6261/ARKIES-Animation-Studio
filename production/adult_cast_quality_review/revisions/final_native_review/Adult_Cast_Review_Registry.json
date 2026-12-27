@@ -1,0 +1,1487 @@
+{
+  "title": "ARKIES adult native cast \u2014 selected source review candidates",
+  "scope": "13 role proposals. No Krishna/Shiva/Ammamma source edits. Actual 3D body geometry, wardrobe, advanced native rigs and C++ actual four-view render sheets. These are not user approved, exact artistic match/general motion/expressions/lip sync and production approval pending.",
+  "roles": [
+    {
+      "role": "dronavarma",
+      "production_approved": false,
+      "native_vertices": 131974,
+      "native_quad_faces": 129261,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 14,
+        "principal_total": 14,
+        "detail_pass": 14,
+        "detail_total": 14,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "dronavarma/Dronavarma_Native_Review.blend",
+          "bytes": 4595752,
+          "sha256": "a9173af49bc51cc4710f0ee3b140fe0fcfcb5c6669838b78ad62e802ac44d9e4"
+        },
+        "four_view_review": {
+          "file": "dronavarma/Dronavarma_four_view_review.jpg",
+          "bytes": 429885,
+          "sha256": "438550a6e3021bbc083e47014ea1d561a1477ac42b1c3abc63b3d1d1a374c6a2"
+        },
+        "source_geometry": {
+          "file": "dronavarma/Dronavarma_source_geometry.npz",
+          "bytes": 2867735,
+          "sha256": "c80efe65238748114e4f65c25939b9eea6686ef6b498f7c8ae8970ddf52809f4"
+        },
+        "native_geometry_rig_qa": {
+          "file": "dronavarma/Dronavarma_native_geometry_rig_qa.json",
+          "bytes": 14722,
+          "sha256": "e48217da7ecebf643f73a38d6f7a0e73cc756752b027b7caabb8a2a5447f329d"
+        },
+        "native_static_qa": {
+          "file": "dronavarma/Dronavarma_native_static_qa.json",
+          "bytes": 66871,
+          "sha256": "31aa74ce404fda05db1d976c88b1c3ea134fc48ee1c69d6551a6fce6b216607b"
+        },
+        "source_metadata": {
+          "file": "dronavarma/Dronavarma_source_metadata.json",
+          "bytes": 4207,
+          "sha256": "4382e77111ced893f9c9ab21d0706dca6a324ebac0df82abd146c4c55ef029d1"
+        },
+        "native_blender_render": {
+          "file": "dronavarma/Dronavarma_native_blender_render.png",
+          "bytes": 144505,
+          "sha256": "2b2d9a9c1739b475e7f07f546737b32aee0dc5ddfbaa8f6e1632b33c3dfb6a59"
+        },
+        "native_blender_render_qa": {
+          "file": "dronavarma/Dronavarma_native_blender_render_qa.json",
+          "bytes": 271,
+          "sha256": "007ae626f1f8dc8a0cb6ce729468d045dd62d256d73ccdcb3a8015d2ebbe2abe"
+        },
+        "three_js_scene_qa": {
+          "file": "dronavarma/Dronavarma_three_js_scene_qa.json",
+          "bytes": 568,
+          "sha256": "9470bc1366fd54c463151a873fe7d4cc9d2def91e7d0a8c47af26a19ddb1108d"
+        },
+        "bounded_native_pose_qa": {
+          "file": "dronavarma/Dronavarma_bounded_native_pose_qa.json",
+          "bytes": 20851,
+          "sha256": "0edc6d51deec55c7dc6a738b5e1c3fa40042d8e94d80a1eb4fc310b98240ca13"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "dronavarma/Dronavarma_native_raw_layer_overlap_qa.json",
+          "bytes": 642,
+          "sha256": "d04e15a15902a119d22debd17e06241660e8369dc5bea3a4bcc82358a7451234"
+        },
+        "native_cycles_body_review": {
+          "file": "dronavarma/Dronavarma_native_cycles_body_review.png",
+          "bytes": 309340,
+          "sha256": "fed500dc732beb0ddf43e69d4a2bdcb0c0e8f088046d44194645de56741ee19d"
+        },
+        "native_cycles_review_qa": {
+          "file": "dronavarma/Dronavarma_native_cycles_review_qa.json",
+          "bytes": 666,
+          "sha256": "c7c479a67a8abaf6e87f7f1d90f0d0cca9faf4274c88bf4feae3765b1507faf5"
+        },
+        "portable_role_source": {
+          "file": "dronavarma/Dronavarma_Exact_Source_and_QA.zip",
+          "bytes": 2570043,
+          "sha256": "371b19dc528e58ba28f6971059374019f7d74dc57f765108485bd78041ef96d3"
+        }
+      }
+    },
+    {
+      "role": "devadatta",
+      "production_approved": false,
+      "native_vertices": 136079,
+      "native_quad_faces": 133275,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 13,
+        "principal_total": 13,
+        "detail_pass": 10,
+        "detail_total": 10,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "devadatta/Devadatta_Native_Review.blend",
+          "bytes": 4904151,
+          "sha256": "4e5e7e0839843a25a863cba47e602cc64cb4a1055fbd27733ac8c8af2c39b9ec"
+        },
+        "four_view_review": {
+          "file": "devadatta/Devadatta_four_view_review.jpg",
+          "bytes": 431154,
+          "sha256": "c082790527296ca8e3b1708d75df8fcf8bf107ab6746f57907f946a7c8864933"
+        },
+        "source_geometry": {
+          "file": "devadatta/Devadatta_source_geometry.npz",
+          "bytes": 2817085,
+          "sha256": "386dbe3a5c0eb93c64c48318958c1818a65f4546035c758444d178deb5a2d4c8"
+        },
+        "native_geometry_rig_qa": {
+          "file": "devadatta/Devadatta_native_geometry_rig_qa.json",
+          "bytes": 17371,
+          "sha256": "4bedc62d6295ead82efcadc9a7385d178e52e766fd00b2669c54bd3604102ae6"
+        },
+        "native_static_qa": {
+          "file": "devadatta/Devadatta_native_static_qa.json",
+          "bytes": 53502,
+          "sha256": "44f2707f3e57adbaabcd9f5504bb49115807209e573df638739434859b0fbf7c"
+        },
+        "source_metadata": {
+          "file": "devadatta/Devadatta_source_metadata.json",
+          "bytes": 4354,
+          "sha256": "bb5c3b087c22b2d0952586ff77096326a6e122957900bed5036ce1fdfd51f038"
+        },
+        "native_blender_render": {
+          "file": "devadatta/Devadatta_native_blender_render.png",
+          "bytes": 144091,
+          "sha256": "e50616533fb63733a9d615a90b3d46ddb52f396caef2925d0130500068178c68"
+        },
+        "native_blender_render_qa": {
+          "file": "devadatta/Devadatta_native_blender_render_qa.json",
+          "bytes": 270,
+          "sha256": "23f0cc284d8e66e1b117a5cdd26e7849e908a02e14d64a499a2db38374c5891c"
+        },
+        "three_js_scene_qa": {
+          "file": "devadatta/Devadatta_three_js_scene_qa.json",
+          "bytes": 566,
+          "sha256": "ac2db5a92a05b460ca61add1414204274a174c2ff1e4ca0e365a98425d206004"
+        },
+        "bounded_native_pose_qa": {
+          "file": "devadatta/Devadatta_bounded_native_pose_qa.json",
+          "bytes": 18063,
+          "sha256": "b3ec776d802518034dd0589da29630046ce324bac66528831f462513a6f3c032"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "devadatta/Devadatta_native_raw_layer_overlap_qa.json",
+          "bytes": 565,
+          "sha256": "bf942950f980baf3aa2d295cc27e221b219221257196ee5d5bf05c3f8d3bce89"
+        },
+        "native_cycles_body_review": {
+          "file": "devadatta/Devadatta_native_cycles_body_review.png",
+          "bytes": 295059,
+          "sha256": "6ac52ea033e432b35cf6caba5eb53fc1b3912d8278572a4840846094c8bfe9d5"
+        },
+        "native_cycles_review_qa": {
+          "file": "devadatta/Devadatta_native_cycles_review_qa.json",
+          "bytes": 663,
+          "sha256": "9fa9d8235ce1a8bb7555c40f7472ee6fab7cdbf97497d6e4dc72b95fed8e9738"
+        },
+        "portable_role_source": {
+          "file": "devadatta/Devadatta_Exact_Source_and_QA.zip",
+          "bytes": 2479817,
+          "sha256": "354ac08e028fbc3c78f1423495b0496210ab7359d90f05fa8eaacc522837a09a"
+        }
+      }
+    },
+    {
+      "role": "guru",
+      "production_approved": false,
+      "native_vertices": 114817,
+      "native_quad_faces": 112960,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 5,
+        "principal_total": 5,
+        "detail_pass": 10,
+        "detail_total": 10,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 4,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": {
+        "guarded_passes": 5,
+        "pose_total": 5,
+        "actual_transition_samples": 85,
+        "neutral_restore_m": 0.0,
+        "scope": "Actual evaluated native body/material and principal cloth geometry at each of 17 eased samples of bounded gesture; the reverse release follows same poses. Added adjacent shoulder compensation, primary joint angles preserved. Not full scene animation/interaction, not production approval."
+      },
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "guru/Guru_Native_Review.blend",
+          "bytes": 4078215,
+          "sha256": "13cce9a9a3668e714db64a73abfc723235d77eff94afc853b58ab133c4589f71"
+        },
+        "four_view_review": {
+          "file": "guru/Guru_four_view_review.jpg",
+          "bytes": 421717,
+          "sha256": "c3b0f01660446d385c9a71eced53e64cb6ffe9ba484423a8c22719d95ee75abc"
+        },
+        "source_geometry": {
+          "file": "guru/Guru_source_geometry.npz",
+          "bytes": 2259297,
+          "sha256": "58c101367c8c506a8f1461aa543e67940f942dfd148fe733abf86a5cb0e71826"
+        },
+        "native_geometry_rig_qa": {
+          "file": "guru/Guru_native_geometry_rig_qa.json",
+          "bytes": 16266,
+          "sha256": "642c3d0ec172c0f95338e573b060a91d581a39fcffc242510029970c011c885f"
+        },
+        "native_static_qa": {
+          "file": "guru/Guru_native_static_qa.json",
+          "bytes": 33785,
+          "sha256": "3a0e822a2c006ccae7445b0bf04eb96704d5af9010e546f0eafb57bae528a301"
+        },
+        "source_metadata": {
+          "file": "guru/Guru_source_metadata.json",
+          "bytes": 4141,
+          "sha256": "e1340966ad65f4a6a22f185a2cd5c5cbedb3951bfb97fe7b0d3361a3a05c9c59"
+        },
+        "native_blender_render": {
+          "file": "guru/Guru_native_blender_render.png",
+          "bytes": 137146,
+          "sha256": "65217ba44cb0b5b192e341ab50adeadd6b76792098424510a2d3ae65cf6c389d"
+        },
+        "native_blender_render_qa": {
+          "file": "guru/Guru_native_blender_render_qa.json",
+          "bytes": 265,
+          "sha256": "986fa2d73fd0e2dce6abefec58b5374f8db6d544585eed452b2c3e78931d859e"
+        },
+        "three_js_scene_qa": {
+          "file": "guru/Guru_three_js_scene_qa.json",
+          "bytes": 556,
+          "sha256": "fafc96097de3bc2f2a255fc22119eb68d3685a91b85194e36f529de9adf5dc9c"
+        },
+        "bounded_native_pose_qa": {
+          "file": "guru/Guru_bounded_native_pose_qa.json",
+          "bytes": 13698,
+          "sha256": "235b19423ff4c967da794e32bf9f8695133e31032a57da78da257cc817b5d305"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "guru/Guru_native_raw_layer_overlap_qa.json",
+          "bytes": 560,
+          "sha256": "14e4386451a5ad54fa6c04e39941106834b652fe789ddad3411cc2a83bdd7943"
+        },
+        "actual_guarded_motion_qa": {
+          "file": "guru/Guru_actual_guarded_motion_qa.json",
+          "bytes": 21973,
+          "sha256": "7627d2d16ccc1d40ddeb94331bf86b16447eb040980a5aa677c32d5d6707efaf"
+        },
+        "guarded_hand_visual_proof": {
+          "file": "guru/Guru_guarded_hand_visual_proof.json",
+          "bytes": 1220,
+          "sha256": "7f2068e2a7a634436f15d028d386c08332498d32ed4f40ed11bc8600585ace37"
+        },
+        "guarded_hand_review_sheet": {
+          "file": "guru/Guru_guarded_hand_review_sheet.jpg",
+          "bytes": 60493,
+          "sha256": "445880ef98c28613cca6aa960196180859a8794399abdbffe0c51c4446215789"
+        },
+        "native_cycles_body_review": {
+          "file": "guru/Guru_native_cycles_body_review.png",
+          "bytes": 304905,
+          "sha256": "ee333ad30d3fae940c05e4118950fb6c387a74372c4174cc5e88e61ac6df169f"
+        },
+        "native_cycles_review_qa": {
+          "file": "guru/Guru_native_cycles_review_qa.json",
+          "bytes": 648,
+          "sha256": "df3a9ea2c61e0e98c9f58345bc853c5a422d98e02ed41758900501dcc2b4bba5"
+        },
+        "portable_role_source": {
+          "file": "guru/Guru_Exact_Source_and_QA.zip",
+          "bytes": 2014388,
+          "sha256": "e52afb4b10a24a7730b3face14e775bc6112e18be8e2d3759c257d89e055df5d"
+        }
+      }
+    },
+    {
+      "role": "king",
+      "production_approved": false,
+      "native_vertices": 118008,
+      "native_quad_faces": 115680,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 5,
+        "principal_total": 5,
+        "detail_pass": 8,
+        "detail_total": 8,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "king/King_Native_Review.blend",
+          "bytes": 3812147,
+          "sha256": "cecbdec64a336d6dc12a565459dddef82bcffeeea5ab05a9a624c27ae9969ce5"
+        },
+        "four_view_review": {
+          "file": "king/King_four_view_review.jpg",
+          "bytes": 432984,
+          "sha256": "453ba7b50f8224d62d41754ff8251beecc9dadc1e81cf4d2e07655a10fb2f68d"
+        },
+        "source_geometry": {
+          "file": "king/King_source_geometry.npz",
+          "bytes": 2227232,
+          "sha256": "def77116ebf14415d07b44efe4f008ee9f774f79ce13439b5f23fb900248e7a2"
+        },
+        "native_geometry_rig_qa": {
+          "file": "king/King_native_geometry_rig_qa.json",
+          "bytes": 19277,
+          "sha256": "23bb00d1c72c5137916a4226a39c05067d1ba79cd93096291ed1b5b5a9fe805d"
+        },
+        "native_static_qa": {
+          "file": "king/King_native_static_qa.json",
+          "bytes": 29483,
+          "sha256": "35a7890b31aff374080f039cd89a2d10d5f1f6281a6ae6af5db64c67c8d5b9df"
+        },
+        "source_metadata": {
+          "file": "king/King_source_metadata.json",
+          "bytes": 4046,
+          "sha256": "d1fdc5457ccff4d4007fd06d341a52297e4d6d75fd9cc97bd4123b05dc7d6727"
+        },
+        "native_blender_render": {
+          "file": "king/King_native_blender_render.png",
+          "bytes": 148708,
+          "sha256": "4aa1a9b32928691d12994c30031f29e0d5232138995a2fd236fbf310e8d3797d"
+        },
+        "native_blender_render_qa": {
+          "file": "king/King_native_blender_render_qa.json",
+          "bytes": 265,
+          "sha256": "3d8b25ce685010df8b77dfc4add36475c97b341f462ed88625b8eef85365abf3"
+        },
+        "three_js_scene_qa": {
+          "file": "king/King_three_js_scene_qa.json",
+          "bytes": 561,
+          "sha256": "7c9a208a0d8bfd77b077110282b65f2f0cf55d4fc98ec4512898751120f0d6d6"
+        },
+        "bounded_native_pose_qa": {
+          "file": "king/King_bounded_native_pose_qa.json",
+          "bytes": 12216,
+          "sha256": "9c9aca78e1b9443d93ac41cbff946ad539dcada998886bd534aca5a07b7103ad"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "king/King_native_raw_layer_overlap_qa.json",
+          "bytes": 443,
+          "sha256": "b956e1cf34af8910e95b1bc642f1d3b200e9f66cd19ffcd83d88b97f8f4efb35"
+        },
+        "native_cycles_body_review": {
+          "file": "king/King_native_cycles_body_review.png",
+          "bytes": 310150,
+          "sha256": "56f682dfa27daaf97a0788477da2ec1231913e289a6d2dc5139dca56a1ccbecd"
+        },
+        "native_cycles_review_qa": {
+          "file": "king/King_native_cycles_review_qa.json",
+          "bytes": 648,
+          "sha256": "e27d4c704bc69a5e47dc5e18516d0f483a7e2c6e72aed03185e5086100d32272"
+        },
+        "portable_role_source": {
+          "file": "king/King_Exact_Source_and_QA.zip",
+          "bytes": 1892950,
+          "sha256": "8bf8fe4fc2886e3ce87eb6d293e6bf9509710d09a3a6f410229fa91eb7848968"
+        }
+      }
+    },
+    {
+      "role": "kalanemi",
+      "production_approved": false,
+      "native_vertices": 68793,
+      "native_quad_faces": 67545,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 4,
+        "principal_total": 4,
+        "detail_pass": 9,
+        "detail_total": 9,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "kalanemi/Kalanemi_Native_Review.blend",
+          "bytes": 2268116,
+          "sha256": "6a1dfe5311a9cbafba1341d4752b2ff5618279bcb80371fb479008056eacddac"
+        },
+        "four_view_review": {
+          "file": "kalanemi/Kalanemi_four_view_review.jpg",
+          "bytes": 405435,
+          "sha256": "3e482a2ceec58f0a010ea28c6738bbd865aa659245e128861747dee0169fe5d0"
+        },
+        "source_geometry": {
+          "file": "kalanemi/Kalanemi_source_geometry.npz",
+          "bytes": 1117948,
+          "sha256": "e31ed58fe72e8473c8d1d1e1a736ff4316c57ddfb40148abbf47eec3e7957591"
+        },
+        "native_geometry_rig_qa": {
+          "file": "kalanemi/Kalanemi_native_geometry_rig_qa.json",
+          "bytes": 12519,
+          "sha256": "d20e768151738813dbbb2041cfff4ad6fcfbb8f63fd781e8670cfb3fbd7fe89b"
+        },
+        "native_static_qa": {
+          "file": "kalanemi/Kalanemi_native_static_qa.json",
+          "bytes": 29180,
+          "sha256": "1010d0d0353e9480ac4e39852e28c60fb2e845a9f9004aad15686422d61ec94f"
+        },
+        "source_metadata": {
+          "file": "kalanemi/Kalanemi_source_metadata.json",
+          "bytes": 4662,
+          "sha256": "47f68b91c62b9e72dca8dd853e87ebf8b2c515ee5ddd3296218f8410858648b1"
+        },
+        "native_blender_render": {
+          "file": "kalanemi/Kalanemi_native_blender_render.png",
+          "bytes": 138226,
+          "sha256": "a6977ccae8441ff104a1b0bf724580319f1f63efc96c108180cfe21259bfd0d4"
+        },
+        "native_blender_render_qa": {
+          "file": "kalanemi/Kalanemi_native_blender_render_qa.json",
+          "bytes": 269,
+          "sha256": "da2febb9854ce5a4e33cdb56d9c22bc1d224a6f1779896b3251961223ff05cd3"
+        },
+        "three_js_scene_qa": {
+          "file": "kalanemi/Kalanemi_three_js_scene_qa.json",
+          "bytes": 565,
+          "sha256": "0fb9717b04c3d7d3d20e487473c9759c255371b5601d0687f93dcc05347d1605"
+        },
+        "bounded_native_pose_qa": {
+          "file": "kalanemi/Kalanemi_bounded_native_pose_qa.json",
+          "bytes": 11634,
+          "sha256": "453d484f778cdfa181cc23acf9b7f8ecdcd7d707709d9e4a8614d79816e15c86"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "kalanemi/Kalanemi_native_raw_layer_overlap_qa.json",
+          "bytes": 447,
+          "sha256": "00e1136a9d60e64b3194aad2787b81802c5f63e2b672cf7caa348f2723d95238"
+        },
+        "native_cycles_body_review": {
+          "file": "kalanemi/Kalanemi_native_cycles_body_review.png",
+          "bytes": 290280,
+          "sha256": "8b9cd0a2d0912889164b7d9d8b3f6b3ea9f0740dc2d4efcab18a757d656459f5"
+        },
+        "native_cycles_review_qa": {
+          "file": "kalanemi/Kalanemi_native_cycles_review_qa.json",
+          "bytes": 660,
+          "sha256": "f5eda13cb2c7f7bb1c282a8b3a36f50f453969226d9b3aa33c9b423dbca63090"
+        },
+        "portable_role_source": {
+          "file": "kalanemi/Kalanemi_Exact_Source_and_QA.zip",
+          "bytes": 962446,
+          "sha256": "ad2ff17fc5458c66a73c86a9da0c49d18a78296d1a29a599f0757acf05f48307"
+        }
+      }
+    },
+    {
+      "role": "gatekeeper",
+      "production_approved": false,
+      "native_vertices": 96674,
+      "native_quad_faces": 95302,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 4,
+        "principal_total": 4,
+        "detail_pass": 9,
+        "detail_total": 9,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "gatekeeper/Gatekeeper_Native_Review.blend",
+          "bytes": 3336242,
+          "sha256": "e1aadc63f34380a55bf6ddf2fd55bc79cfb57eb2906e0649b4f99898c1c16723"
+        },
+        "four_view_review": {
+          "file": "gatekeeper/Gatekeeper_four_view_review.jpg",
+          "bytes": 412138,
+          "sha256": "73bac55d5c5cfef40aa04d32066eccacf1fed94dd34a625abe1b204ffa830272"
+        },
+        "source_geometry": {
+          "file": "gatekeeper/Gatekeeper_source_geometry.npz",
+          "bytes": 1874297,
+          "sha256": "ec22b9db2eb3124e6067db0328def6160e930814fe5fa5023f3828a73e6fc451"
+        },
+        "native_geometry_rig_qa": {
+          "file": "gatekeeper/Gatekeeper_native_geometry_rig_qa.json",
+          "bytes": 15855,
+          "sha256": "6378e819029822dee15bafef0d70434f522bc396f6c70331ab227415fab62912"
+        },
+        "native_static_qa": {
+          "file": "gatekeeper/Gatekeeper_native_static_qa.json",
+          "bytes": 29842,
+          "sha256": "9bfe6d2c8c4895161626bb7723a27e7ef0dd3ab19b9d20e2544142a568d9e0fb"
+        },
+        "source_metadata": {
+          "file": "gatekeeper/Gatekeeper_source_metadata.json",
+          "bytes": 4206,
+          "sha256": "e3d591ee209237da9e734aa2c1702fccf5526daa4ee5b5e16b4eeda6e4151fd9"
+        },
+        "native_blender_render": {
+          "file": "gatekeeper/Gatekeeper_native_blender_render.png",
+          "bytes": 138005,
+          "sha256": "13caf14bbd9aa4cfe14b654c30dabc91e35e96a1f1f10bb71902c369815bb6e3"
+        },
+        "native_blender_render_qa": {
+          "file": "gatekeeper/Gatekeeper_native_blender_render_qa.json",
+          "bytes": 271,
+          "sha256": "bf1e06b87fc8436d5f3db1aae3f6543d1bce9e65f6c5c67255b4d8d5cde42373"
+        },
+        "three_js_scene_qa": {
+          "file": "gatekeeper/Gatekeeper_three_js_scene_qa.json",
+          "bytes": 566,
+          "sha256": "0c05a8dde8621197ec91fe72c6b2c3b70f3f3cc53b13f45840f466e60468f9bd"
+        },
+        "bounded_native_pose_qa": {
+          "file": "gatekeeper/Gatekeeper_bounded_native_pose_qa.json",
+          "bytes": 11918,
+          "sha256": "620ddeab2468011026732fd73322652d84579dc3412715c2a8f5dec62314d716"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "gatekeeper/Gatekeeper_native_raw_layer_overlap_qa.json",
+          "bytes": 446,
+          "sha256": "ea899cdbf0c3163e12018086ee5c72542ac71a510bc07375296b3b00c614fe90"
+        },
+        "native_cycles_body_review": {
+          "file": "gatekeeper/Gatekeeper_native_cycles_body_review.png",
+          "bytes": 303525,
+          "sha256": "8bc15462ca5706c42eb6ae99ea3f22651d82db0554495766dc74fe36b517065c"
+        },
+        "native_cycles_review_qa": {
+          "file": "gatekeeper/Gatekeeper_native_cycles_review_qa.json",
+          "bytes": 666,
+          "sha256": "3e60d8f136f50d4f6a21cc09b562144f3aa9581f9d66846aa1cc9e02661c7422"
+        },
+        "portable_role_source": {
+          "file": "gatekeeper/Gatekeeper_Exact_Source_and_QA.zip",
+          "bytes": 1615854,
+          "sha256": "2c49bfa31047af3d134e7f641292b2aa1d2681ab9f121bb0708e914ce00bed8e"
+        }
+      }
+    },
+    {
+      "role": "wind_master",
+      "production_approved": false,
+      "native_vertices": 127284,
+      "native_quad_faces": 124958,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 6,
+        "principal_total": 6,
+        "detail_pass": 9,
+        "detail_total": 9,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 69,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "wind_master/Wind_Master_Native_Review.blend",
+          "bytes": 4229545,
+          "sha256": "9300fb3a383e28fb395829263a8e48ccd6d0ec55defd7928bf0fadcc9e48b12b"
+        },
+        "four_view_review": {
+          "file": "wind_master/Wind_Master_four_view_review.jpg",
+          "bytes": 425188,
+          "sha256": "8dc00a4429cd3fd5df6b1dfa52f39736ef157b5d677ca5d81e64fb0490dc428b"
+        },
+        "source_geometry": {
+          "file": "wind_master/Wind_Master_source_geometry.npz",
+          "bytes": 2523182,
+          "sha256": "6112bab7d591b8469598a6f502e510ab22b53e8f76e46af8bc01f1a78a25e049"
+        },
+        "native_geometry_rig_qa": {
+          "file": "wind_master/Wind_Master_native_geometry_rig_qa.json",
+          "bytes": 16317,
+          "sha256": "73e365177a9d6d9094ad5af4a217a594c527cf7c3c651964aa7deb49129a290e"
+        },
+        "native_static_qa": {
+          "file": "wind_master/Wind_Master_native_static_qa.json",
+          "bytes": 34113,
+          "sha256": "d30c0a63891274d1602d2c9d3e108613c68d51e306210c1b8a5f2938f1660de0"
+        },
+        "source_metadata": {
+          "file": "wind_master/Wind_Master_source_metadata.json",
+          "bytes": 4277,
+          "sha256": "81901625095768a268f7467268d7740c6a8758fd08885237386c123b454b4ede"
+        },
+        "native_blender_render": {
+          "file": "wind_master/Wind_Master_native_blender_render.png",
+          "bytes": 134753,
+          "sha256": "021fcbb2e9b5a313d746c36e888e9af9e2bc58a012a08149d0a82cc7a6a70b77"
+        },
+        "native_blender_render_qa": {
+          "file": "wind_master/Wind_Master_native_blender_render_qa.json",
+          "bytes": 272,
+          "sha256": "373ccb02f44c8989b95f600bcf4a6247802d9e5cd7f7f64eda5b5a5016bb0128"
+        },
+        "three_js_scene_qa": {
+          "file": "wind_master/Wind_Master_three_js_scene_qa.json",
+          "bytes": 567,
+          "sha256": "4be1f7d7d67b2f0c59c522b5224695bb187ea0f10931454e765d5a48d700f079"
+        },
+        "bounded_native_pose_qa": {
+          "file": "wind_master/Wind_Master_bounded_native_pose_qa.json",
+          "bytes": 13472,
+          "sha256": "0794a92087613e495a33056b9f70e6bb924411d9b5af31a156ec3f6df196d44e"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "wind_master/Wind_Master_native_raw_layer_overlap_qa.json",
+          "bytes": 3173,
+          "sha256": "2b779dc6102d18e6a617082656d1c028d2f62f44b6a478620022caea8cb40cc7"
+        },
+        "native_cycles_body_review": {
+          "file": "wind_master/Wind_Master_native_cycles_body_review.png",
+          "bytes": 300574,
+          "sha256": "2dc7782a6e5d0e24d29e4f21426fc19db0d39bbf70ed4991911e4cfa582093bb"
+        },
+        "native_cycles_review_qa": {
+          "file": "wind_master/Wind_Master_native_cycles_review_qa.json",
+          "bytes": 669,
+          "sha256": "dfdb5fd0769c1d7143a009869970fef1a30739768fd2a78558d28ca76d79ac54"
+        },
+        "portable_role_source": {
+          "file": "wind_master/Wind_Master_Exact_Source_and_QA.zip",
+          "bytes": 2181285,
+          "sha256": "298b038f6696f5f0b5d488de66041763aa48790c53eaf7c5d4b91e7049e4111c"
+        }
+      }
+    },
+    {
+      "role": "guard",
+      "production_approved": false,
+      "native_vertices": 96701,
+      "native_quad_faces": 95155,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 5,
+        "principal_total": 5,
+        "detail_pass": 11,
+        "detail_total": 11,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "guard/Guard_Native_Review.blend",
+          "bytes": 3565244,
+          "sha256": "225d538c1402ef9e5c823b25c8b0c201fedf9b74bad6019afc1d9775425e8278"
+        },
+        "four_view_review": {
+          "file": "guard/Guard_four_view_review.jpg",
+          "bytes": 412521,
+          "sha256": "bd88760e040b5c042fdb21f918ee9c0233a8680ae87e4a53af06b06c7e478958"
+        },
+        "source_geometry": {
+          "file": "guard/Guard_source_geometry.npz",
+          "bytes": 1926039,
+          "sha256": "dcbeef914b54ec038a5c6114c15c672ae93c7e1a5322f29fe5f994fd020b8553"
+        },
+        "native_geometry_rig_qa": {
+          "file": "guard/Guard_native_geometry_rig_qa.json",
+          "bytes": 13429,
+          "sha256": "a6cd49b1ac2b3f1c59fb7a24bca32b15e0965db8d1538a72cd6427b353b84a9e"
+        },
+        "native_static_qa": {
+          "file": "guard/Guard_native_static_qa.json",
+          "bytes": 36331,
+          "sha256": "ad2704e9e4ddf660b4ff207cdb82b0e4806908bb3dae2043dcee015fbefba227"
+        },
+        "source_metadata": {
+          "file": "guard/Guard_source_metadata.json",
+          "bytes": 4120,
+          "sha256": "3db19d67f699e48bba6da0fa84b5e13aef6786b5c72eed4c24040213a8e5dc13"
+        },
+        "native_blender_render": {
+          "file": "guard/Guard_native_blender_render.png",
+          "bytes": 141266,
+          "sha256": "af60a5b8c435858ae38c8396aeca6c37f2ac32aaf8a6d7f86183c39d1766eb98"
+        },
+        "native_blender_render_qa": {
+          "file": "guard/Guard_native_blender_render_qa.json",
+          "bytes": 266,
+          "sha256": "6ceec009a453215c28664c18929e7e682cb994d881519accb40cfc311c7cfceb"
+        },
+        "three_js_scene_qa": {
+          "file": "guard/Guard_three_js_scene_qa.json",
+          "bytes": 560,
+          "sha256": "38a8a19bd59ab2d2d9f333e983a1df2aed67ea08d8562c47af69f37ae2a74b06"
+        },
+        "bounded_native_pose_qa": {
+          "file": "guard/Guard_bounded_native_pose_qa.json",
+          "bytes": 13637,
+          "sha256": "aa7a706128967c10ea51f1dfe7ce7242a51dcfef98ce97271c75722c11cba059"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "guard/Guard_native_raw_layer_overlap_qa.json",
+          "bytes": 478,
+          "sha256": "1093536bccffbbfcbbf59b2045a578b4e6077bb23664c863d749ea0187f70c4b"
+        },
+        "native_cycles_body_review": {
+          "file": "guard/Guard_native_cycles_body_review.png",
+          "bytes": 300870,
+          "sha256": "527b4468da28239c34398283d17396550ecfb6ed8beeb75f45f9dd9fa12e1a8c"
+        },
+        "native_cycles_review_qa": {
+          "file": "guard/Guard_native_cycles_review_qa.json",
+          "bytes": 651,
+          "sha256": "89a7d36f6c32044c0bcbdb6727c7c943fcc6fb06f09601a165af80a488dbd564"
+        },
+        "portable_role_source": {
+          "file": "guard/Guard_Exact_Source_and_QA.zip",
+          "bytes": 1689948,
+          "sha256": "1ca187d1db6d274a2a1c5f75264de5192dd997cd444682ebe9099998d9994719"
+        }
+      }
+    },
+    {
+      "role": "spy",
+      "production_approved": false,
+      "native_vertices": 95735,
+      "native_quad_faces": 94443,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 5,
+        "principal_total": 5,
+        "detail_pass": 8,
+        "detail_total": 8,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 2,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": {
+        "guarded_passes": 5,
+        "pose_total": 5,
+        "actual_transition_samples": 85,
+        "neutral_restore_m": 0.0,
+        "scope": "Actual evaluated native body/material and principal cloth geometry at each of 17 eased samples of bounded gesture; the reverse release follows same poses. Added adjacent shoulder compensation, primary joint angles preserved. Not full scene animation/interaction, not production approval."
+      },
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "spy/Spy_Native_Review.blend",
+          "bytes": 3611153,
+          "sha256": "a608739e82e89a275097fa5fd389caf12c93e399c17b47117f96b5c3c601794d"
+        },
+        "four_view_review": {
+          "file": "spy/Spy_four_view_review.jpg",
+          "bytes": 397950,
+          "sha256": "980dc68cf790e2b95d84ed40305990587b4fbbf266ba18cc5164717e2874a799"
+        },
+        "source_geometry": {
+          "file": "spy/Spy_source_geometry.npz",
+          "bytes": 1996071,
+          "sha256": "1f536f6f37370ebad241236f6cfe539c75365bc3758b60b4a87f3c5033f5b971"
+        },
+        "native_geometry_rig_qa": {
+          "file": "spy/Spy_native_geometry_rig_qa.json",
+          "bytes": 12064,
+          "sha256": "6a2a49c4c67c9ca21aefca59ed6d78400694623d6ee56455c070107d4e514c0e"
+        },
+        "native_static_qa": {
+          "file": "spy/Spy_native_static_qa.json",
+          "bytes": 28939,
+          "sha256": "cc476f0056d97f061cd2caa6c00e3fcfe16583a52e4babd74bfb8e03093d437e"
+        },
+        "source_metadata": {
+          "file": "spy/Spy_source_metadata.json",
+          "bytes": 4095,
+          "sha256": "fd99e594fb7ef72935000bd8ae4369b1133fe98f0d0aad284c1e00f024ddd403"
+        },
+        "native_blender_render": {
+          "file": "spy/Spy_native_blender_render.png",
+          "bytes": 131918,
+          "sha256": "c3dbab2c87a57849e83bd1d2d98fce8ec7d8cc5ee2c93ee18d098e3ab5b2e16e"
+        },
+        "native_blender_render_qa": {
+          "file": "spy/Spy_native_blender_render_qa.json",
+          "bytes": 264,
+          "sha256": "9106599b7aeee9ebbc5ec445197125b9f9754d70be261ec1222982c603a094b5"
+        },
+        "three_js_scene_qa": {
+          "file": "spy/Spy_three_js_scene_qa.json",
+          "bytes": 560,
+          "sha256": "440370bbf3c76baaf74fe7efd92acedbb64b7f51768d046c37da8d76ba61fea2"
+        },
+        "bounded_native_pose_qa": {
+          "file": "spy/Spy_bounded_native_pose_qa.json",
+          "bytes": 12764,
+          "sha256": "10803c53203d81e67ca1f10e8ba0fb4b46ac2aacf338b48a5648e188833a8c7e"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "spy/Spy_native_raw_layer_overlap_qa.json",
+          "bytes": 506,
+          "sha256": "ce924d7022624ab92c1a3b3b8589f03c745122d50aa8a8b93fd842396bc28487"
+        },
+        "actual_guarded_motion_qa": {
+          "file": "spy/Spy_actual_guarded_motion_qa.json",
+          "bytes": 22437,
+          "sha256": "4138d49c1cf69ac3a944a59ca48c5f94aa2d67ab99e3d55801979be0b53c5acd"
+        },
+        "guarded_hand_visual_proof": {
+          "file": "spy/Spy_guarded_hand_visual_proof.json",
+          "bytes": 1219,
+          "sha256": "980ccff4dd6b00076069c671237806f7589b7d03e91676be640b9e0af448780b"
+        },
+        "guarded_hand_review_sheet": {
+          "file": "spy/Spy_guarded_hand_review_sheet.jpg",
+          "bytes": 55516,
+          "sha256": "8344b42a9973b9d1380ee0d5efb55640cdd9596ca0906070b17d118932cf7146"
+        },
+        "native_cycles_body_review": {
+          "file": "spy/Spy_native_cycles_body_review.png",
+          "bytes": 286940,
+          "sha256": "37a8bdd809143be5fb4e4ac1490a4a76e953f3687cbec589918a5e9ae251e6a5"
+        },
+        "native_cycles_review_qa": {
+          "file": "spy/Spy_native_cycles_review_qa.json",
+          "bytes": 645,
+          "sha256": "b24c39f5e329d1bb207fa0e30255913d52b4df65047ed5205f63c33f01bcd5c7"
+        },
+        "portable_role_source": {
+          "file": "spy/Spy_Exact_Source_and_QA.zip",
+          "bytes": 1818830,
+          "sha256": "55463588eed4df1189f2dd7a3edc77ce9525edb3ba41beef7773086a22eda619"
+        }
+      }
+    },
+    {
+      "role": "scribe",
+      "production_approved": false,
+      "native_vertices": 96248,
+      "native_quad_faces": 94767,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 4,
+        "principal_total": 4,
+        "detail_pass": 13,
+        "detail_total": 13,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 2,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": {
+        "guarded_passes": 5,
+        "pose_total": 5,
+        "actual_transition_samples": 85,
+        "neutral_restore_m": 0.0,
+        "scope": "Actual evaluated native body/material and principal cloth geometry at each of 17 eased samples of bounded gesture; the reverse release follows same poses. Added adjacent shoulder compensation, primary joint angles preserved. Not full scene animation/interaction, not production approval."
+      },
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "scribe/Scribe_Native_Review.blend",
+          "bytes": 3479231,
+          "sha256": "df079de948dff8aa25f5595159d22682612abc258b4b9bf281363e98662207b4"
+        },
+        "four_view_review": {
+          "file": "scribe/Scribe_four_view_review.jpg",
+          "bytes": 404865,
+          "sha256": "e21483663fc62858155939c59e8fcde3bb5a6a67b19c9285c19568916ee578ca"
+        },
+        "source_geometry": {
+          "file": "scribe/Scribe_source_geometry.npz",
+          "bytes": 1875955,
+          "sha256": "148475e06ac843c18cd66cc33d013083ea0397a399faf0f3ad751b8a6cad09a1"
+        },
+        "native_geometry_rig_qa": {
+          "file": "scribe/Scribe_native_geometry_rig_qa.json",
+          "bytes": 14024,
+          "sha256": "6368e5fc93f9cc2d175b30b2947944cbe1b0814f7f183401d6d15789f40162c7"
+        },
+        "native_static_qa": {
+          "file": "scribe/Scribe_native_static_qa.json",
+          "bytes": 37700,
+          "sha256": "f443fe7baf5505f44b4981e7e75f792b75cd52ff45652d91eb27fd97bd0c965e"
+        },
+        "source_metadata": {
+          "file": "scribe/Scribe_source_metadata.json",
+          "bytes": 4166,
+          "sha256": "105182f21dbf00a31130eb7ba55420ebf179d8bae0b510eb7831cab563e4f9f1"
+        },
+        "native_blender_render": {
+          "file": "scribe/Scribe_native_blender_render.png",
+          "bytes": 135278,
+          "sha256": "af2618ecb6c27edc3e1be3e5f8fade76996727237972d407850f0cd70a7a6212"
+        },
+        "native_blender_render_qa": {
+          "file": "scribe/Scribe_native_blender_render_qa.json",
+          "bytes": 267,
+          "sha256": "43c19a6d739db8ab649aca1d9ff0364e519e6879fef9c4507d5a389b61fd59ff"
+        },
+        "three_js_scene_qa": {
+          "file": "scribe/Scribe_three_js_scene_qa.json",
+          "bytes": 563,
+          "sha256": "178cf9c93060ba34b06661db9552e1e5a190fb293df121718934760caf704642"
+        },
+        "bounded_native_pose_qa": {
+          "file": "scribe/Scribe_bounded_native_pose_qa.json",
+          "bytes": 13979,
+          "sha256": "3781fc952ef077fafde3847307f2b0560cea0552df60b5e94703234b5a501e67"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "scribe/Scribe_native_raw_layer_overlap_qa.json",
+          "bytes": 442,
+          "sha256": "4ab8f6829bd9485981579423fe2ec301924c77f50c02076316568e3437d9668e"
+        },
+        "actual_guarded_motion_qa": {
+          "file": "scribe/Scribe_actual_guarded_motion_qa.json",
+          "bytes": 21748,
+          "sha256": "6ae85562263aaaa9d75b2994df126674693698392515d70bf027e81479427ccb"
+        },
+        "guarded_hand_visual_proof": {
+          "file": "scribe/Scribe_guarded_hand_visual_proof.json",
+          "bytes": 1222,
+          "sha256": "3787eaca9577e2c78f262be63ee55a4f8aa533695c602f68f587283e6573b16a"
+        },
+        "guarded_hand_review_sheet": {
+          "file": "scribe/Scribe_guarded_hand_review_sheet.jpg",
+          "bytes": 59960,
+          "sha256": "050cc1e703c6235ad5e439506899723a73e1c52aa0e76a8cd75b6cc3598c23a0"
+        },
+        "native_cycles_body_review": {
+          "file": "scribe/Scribe_native_cycles_body_review.png",
+          "bytes": 302014,
+          "sha256": "8a761ea4a3b199e31b295f217facda5904dc96cda0dbb1484a91e65ccbdf9092"
+        },
+        "native_cycles_review_qa": {
+          "file": "scribe/Scribe_native_cycles_review_qa.json",
+          "bytes": 654,
+          "sha256": "be12e12c61e23e11d8dec3c9ca4d1febff49ecc21e796615b39bc6bff6e74795"
+        },
+        "portable_role_source": {
+          "file": "scribe/Scribe_Exact_Source_and_QA.zip",
+          "bytes": 1696062,
+          "sha256": "2e8d81533d206d292213e6b379c0ed3a6086973f51baeaf8fa6bd7b516ee5a72"
+        }
+      }
+    },
+    {
+      "role": "delegate",
+      "production_approved": false,
+      "native_vertices": 100777,
+      "native_quad_faces": 99118,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 6,
+        "principal_total": 6,
+        "detail_pass": 7,
+        "detail_total": 7,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 6,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "delegate/Delegate_Native_Review.blend",
+          "bytes": 3463714,
+          "sha256": "4e1c7bc38b914f534080b7abf790c13fcb48f5fe037b5422f3564540e709e3ce"
+        },
+        "four_view_review": {
+          "file": "delegate/Delegate_four_view_review.jpg",
+          "bytes": 416322,
+          "sha256": "b09022272930504f5d5cd762ab38b100acde5c740b9abdfcdf679909fe21cc37"
+        },
+        "source_geometry": {
+          "file": "delegate/Delegate_source_geometry.npz",
+          "bytes": 1988730,
+          "sha256": "5543209c1bde0a045677e909fff9cb3f525cb81eb9f948a8ff786fd0a487045d"
+        },
+        "native_geometry_rig_qa": {
+          "file": "delegate/Delegate_native_geometry_rig_qa.json",
+          "bytes": 13978,
+          "sha256": "d1380e6f367ee061daf7cb09a5bc1cf2530328b163ab0f408ae34b4607d85462"
+        },
+        "native_static_qa": {
+          "file": "delegate/Delegate_native_static_qa.json",
+          "bytes": 29514,
+          "sha256": "984f0652af72f751b28ee6992a98acc4f381879dddc5447a8411ee51a362c83e"
+        },
+        "source_metadata": {
+          "file": "delegate/Delegate_source_metadata.json",
+          "bytes": 4317,
+          "sha256": "26bb9a82dda80971ef40dc72963ebc0f36458e1427e1b64529691e457a9fcdf1"
+        },
+        "native_blender_render": {
+          "file": "delegate/Delegate_native_blender_render.png",
+          "bytes": 144134,
+          "sha256": "3694ef348dd2950865800ea352a1ff9d1ac05b40665a899db84489b3e8e78b90"
+        },
+        "native_blender_render_qa": {
+          "file": "delegate/Delegate_native_blender_render_qa.json",
+          "bytes": 269,
+          "sha256": "b3bba49511c35adcd90d93947e74c0de9b3b4377aa53f4aee7a728fd1439feb5"
+        },
+        "three_js_scene_qa": {
+          "file": "delegate/Delegate_three_js_scene_qa.json",
+          "bytes": 565,
+          "sha256": "057d34887cad3418224c36d4e5f5f7f85a5d32ad8c01f5200bde62e8283489c1"
+        },
+        "bounded_native_pose_qa": {
+          "file": "delegate/Delegate_bounded_native_pose_qa.json",
+          "bytes": 13176,
+          "sha256": "7d3dee8364edc1cab4a92cc471cd1d7f5c164afab447d56e80dcb941672ba322"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "delegate/Delegate_native_raw_layer_overlap_qa.json",
+          "bytes": 1532,
+          "sha256": "34f1a8dceb1f07a0e062d1687eea37f2a6f1dce2bba6685bb7d96b491a816e92"
+        },
+        "native_cycles_body_review": {
+          "file": "delegate/Delegate_native_cycles_body_review.png",
+          "bytes": 310183,
+          "sha256": "b49b83c0e9884c639669a560744da857eb661870971f6b957a45f168aec4e866"
+        },
+        "native_cycles_review_qa": {
+          "file": "delegate/Delegate_native_cycles_review_qa.json",
+          "bytes": 660,
+          "sha256": "c9cf916b326f3e7d932dd6be07f9a3ddb66a31c25517c788a3370c7e42c27192"
+        },
+        "portable_role_source": {
+          "file": "delegate/Delegate_Exact_Source_and_QA.zip",
+          "bytes": 1736122,
+          "sha256": "c1b1e22ff040cc72b0bc84feb961b507c3b9d88578713a25faca9f9046654c7e"
+        }
+      }
+    },
+    {
+      "role": "boatman",
+      "production_approved": false,
+      "native_vertices": 107652,
+      "native_quad_faces": 105794,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 5,
+        "principal_total": 5,
+        "detail_pass": 7,
+        "detail_total": 7,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "boatman/Boatman_Native_Review.blend",
+          "bytes": 3956995,
+          "sha256": "b9f0d1ae1eefb1a76dff37a772a4b4daad8b1125cf369a68fa5d482d7dfa9add"
+        },
+        "four_view_review": {
+          "file": "boatman/Boatman_four_view_review.jpg",
+          "bytes": 423956,
+          "sha256": "9de229da823b3424fc2f1c738218c79716d6575d4700493087a4da7f164bacc5"
+        },
+        "source_geometry": {
+          "file": "boatman/Boatman_source_geometry.npz",
+          "bytes": 2165459,
+          "sha256": "291d4a702148e3de2aa3093c7e157d4a735178121b0f3126df3af90d83be1b0d"
+        },
+        "native_geometry_rig_qa": {
+          "file": "boatman/Boatman_native_geometry_rig_qa.json",
+          "bytes": 13765,
+          "sha256": "0676be7564aaec9d20631805d06bd5b6e223aef4df972f17ecd24f124c163362"
+        },
+        "native_static_qa": {
+          "file": "boatman/Boatman_native_static_qa.json",
+          "bytes": 27229,
+          "sha256": "cc950e63ddba8f5001d16e441e749012fb3a6ebc34729831efed26f4cbf3a1db"
+        },
+        "source_metadata": {
+          "file": "boatman/Boatman_source_metadata.json",
+          "bytes": 3962,
+          "sha256": "6b45a6f8cad22853649b11e0e2415acef1c59f273e9f2999f30ba95b4aaebc3f"
+        },
+        "native_blender_render": {
+          "file": "boatman/Boatman_native_blender_render.png",
+          "bytes": 142734,
+          "sha256": "ace592dcc0c9e7e26ed6e620a776e10e77f1522cb1efdc677e54b3eeb7486be4"
+        },
+        "native_blender_render_qa": {
+          "file": "boatman/Boatman_native_blender_render_qa.json",
+          "bytes": 268,
+          "sha256": "f83dd8b3cb67c33c88db8701ab04bfe660b88d2b790895fe032504374f7bafaa"
+        },
+        "three_js_scene_qa": {
+          "file": "boatman/Boatman_three_js_scene_qa.json",
+          "bytes": 565,
+          "sha256": "d4500bd6d93839aa077e9ca2e49577a602e0ecb283b0cb4a13c54b0ef262615c"
+        },
+        "bounded_native_pose_qa": {
+          "file": "boatman/Boatman_bounded_native_pose_qa.json",
+          "bytes": 11782,
+          "sha256": "9c8d57633cf6d2a00bb08723bff52896e53c76de3adb03b610835e18917de0d6"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "boatman/Boatman_native_raw_layer_overlap_qa.json",
+          "bytes": 480,
+          "sha256": "a696c527f62164e517e56ea8994257e60622cc36bf310d6dd272e04bebb191eb"
+        },
+        "native_cycles_body_review": {
+          "file": "boatman/Boatman_native_cycles_body_review.png",
+          "bytes": 307154,
+          "sha256": "39a5a592dbfebe6e55a6a71f02fb15260d39e2e8b87a946e8ab10e64edf05d37"
+        },
+        "native_cycles_review_qa": {
+          "file": "boatman/Boatman_native_cycles_review_qa.json",
+          "bytes": 657,
+          "sha256": "e7546aa8ad93c92c048f89d174d8209bcbc7928b8240ac22e9b31c4953793e58"
+        },
+        "portable_role_source": {
+          "file": "boatman/Boatman_Exact_Source_and_QA.zip",
+          "bytes": 1892401,
+          "sha256": "a9d1520d8604351ed2c6024a926a9cc15360a570c7fcc6320d10a37e12530b51"
+        }
+      }
+    },
+    {
+      "role": "announcer",
+      "production_approved": false,
+      "native_vertices": 87460,
+      "native_quad_faces": 86234,
+      "native_triangle_faces": 0,
+      "bones": 49,
+      "finger_joint_actual_localized_test_passes": 30,
+      "finger_test_total": 30,
+      "neutral_restore_m": 0.0,
+      "native_rest_static": {
+        "principal_pass": 4,
+        "principal_total": 4,
+        "detail_pass": 6,
+        "detail_total": 6,
+        "skin_material_pairs": 0,
+        "pass": true
+      },
+      "bounded_motion": {
+        "scoped_passes": 5,
+        "pose_total": 5,
+        "neutral_restore_m": 0.0,
+        "scope": "Limited native poses; polygon-BVH self counts approximate, not full animation, not production approval."
+      },
+      "actual_guarded_motion": null,
+      "three_js": {
+        "actual_scene_pass": true,
+        "revision": "180",
+        "source_sha256_matches": true,
+        "webgl_render_verified": false
+      },
+      "actual_native_cycles_body_render": true,
+      "actual_blender_static_render": true,
+      "raw_scoped_rest_layer_pairs": 0,
+      "raw_layers_scope": "Raw rest cloth-layer overlap includes intentional waist tuck and attached seams; this report is not a universal no-clipping claim.",
+      "files": {
+        "native_blender": {
+          "file": "announcer/Announcer_Native_Review.blend",
+          "bytes": 3239476,
+          "sha256": "c8bb993b60bf5cb65bf82f87b872ebabe4c23355a5d806a543c9da1969b79de0"
+        },
+        "four_view_review": {
+          "file": "announcer/Announcer_four_view_review.jpg",
+          "bytes": 431387,
+          "sha256": "8b9cd0e9c9a69affa1e904a7f7a076d19a294d5a9383391426c5a77651797e0d"
+        },
+        "source_geometry": {
+          "file": "announcer/Announcer_source_geometry.npz",
+          "bytes": 1737724,
+          "sha256": "84b50de6a3bcaa9a7dd1cc37238d1cfbbb8841551a847d000050494e2f868a8a"
+        },
+        "native_geometry_rig_qa": {
+          "file": "announcer/Announcer_native_geometry_rig_qa.json",
+          "bytes": 11922,
+          "sha256": "05873ce626acc8ca56c0ccac6581b96ddc3bc9b0881ec24bf4e2ea7b7f7a51ed"
+        },
+        "native_static_qa": {
+          "file": "announcer/Announcer_native_static_qa.json",
+          "bytes": 22619,
+          "sha256": "77f7d4261ab7f902166af595ee587d7542b7d5c0f3b8873071e78f4018114f69"
+        },
+        "source_metadata": {
+          "file": "announcer/Announcer_source_metadata.json",
+          "bytes": 4063,
+          "sha256": "48ed66a6b61ce2e85fd0687ce778948de67c94756ffe3169e719931b0fe9c5ec"
+        },
+        "native_blender_render": {
+          "file": "announcer/Announcer_native_blender_render.png",
+          "bytes": 145932,
+          "sha256": "090721c10a48fc40fbd5b01bb1a02450fe26767b747cdd48765c3225d5f81990"
+        },
+        "native_blender_render_qa": {
+          "file": "announcer/Announcer_native_blender_render_qa.json",
+          "bytes": 270,
+          "sha256": "b92c8fc7e091301c6b924eaf4055f6a4ce05ad3fab88ae7b19a4c29328154b47"
+        },
+        "three_js_scene_qa": {
+          "file": "announcer/Announcer_three_js_scene_qa.json",
+          "bytes": 564,
+          "sha256": "11fc398efd9db8debe0c664c11f8f1d8642e8055a3aff84d4c8b21c89e00b397"
+        },
+        "bounded_native_pose_qa": {
+          "file": "announcer/Announcer_bounded_native_pose_qa.json",
+          "bytes": 10270,
+          "sha256": "2c976d4a2aecad6f83c8f104cf0dc04e84365e6bf57f9a49303d9fb9d7b4d1fc"
+        },
+        "native_raw_layer_overlap_qa": {
+          "file": "announcer/Announcer_native_raw_layer_overlap_qa.json",
+          "bytes": 445,
+          "sha256": "79aeb975eee27e413d9b5efe755e130321b12250a8d826322641ef38624b0394"
+        },
+        "native_cycles_body_review": {
+          "file": "announcer/Announcer_native_cycles_body_review.png",
+          "bytes": 314730,
+          "sha256": "48d2d309bcaf95e12ab02254a0143bd383b5451c22e1bfed33feef1805c303d4"
+        },
+        "native_cycles_review_qa": {
+          "file": "announcer/Announcer_native_cycles_review_qa.json",
+          "bytes": 663,
+          "sha256": "f8311827a8c50ced3b98665ce7b38dfeec78e6de9e66eb241ae0fec7ecc25de5"
+        },
+        "portable_role_source": {
+          "file": "announcer/Announcer_Exact_Source_and_QA.zip",
+          "bytes": 1530119,
+          "sha256": "1d4856b91736d1d95d3ca41ca8db7fb7fb7d2acb8d982cd6a5b9b2cf9aa808d2"
+        }
+      }
+    }
+  ],
+  "verified_counts": {
+    "roles": 13,
+    "native_rest_pass": 13,
+    "localized_finger_tests_pass": 390,
+    "bounded_pose_scope_pass": 58,
+    "bounded_pose_tests": 65,
+    "actual_three_scene_pass": 13,
+    "actual_native_blender_render_count": 13,
+    "actual_native_cycles_body_render_count": 13,
+    "guarded_pose_passes": 15,
+    "guarded_pose_total": 15,
+    "guarded_transition_samples": 255,
+    "user_approved": 0
+  }
+}

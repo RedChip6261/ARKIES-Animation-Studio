@@ -1,0 +1,32 @@
+{
+  "source_file": "guru_Native_Review.blend",
+  "source_sha256": "13cce9a9a3668e714db64a73abfc723235d77eff94afc853b58ab133c4589f71",
+  "actual_guarded_pose_report_sha256": "7627d2d16ccc1d40ddeb94331bf86b16447eb040980a5aa677c32d5d6707efaf",
+  "renders": [
+    {
+      "state": "neutral",
+      "view": "front_threequarter",
+      "image": "neutral_front_threequarter.png",
+      "sha256": "de5f100c3cf723c4bb0002256366e171faf9567cfbcfe1aaced8c177be9318a6"
+    },
+    {
+      "state": "neutral",
+      "view": "outer_side",
+      "image": "neutral_outer_side.png",
+      "sha256": "1321aa1d71d648edbdc04e278fffc3a7a6d9837a9bca2e5b970af4856b09736a"
+    },
+    {
+      "state": "guarded_curl",
+      "view": "front_threequarter",
+      "image": "guarded_curl_front_threequarter.png",
+      "sha256": "3c0d0e4c2391487b8141c9a4695e7fdd385bf402d16b36b44be7fedf22e0ab28"
+    },
+    {
+      "state": "guarded_curl",
+      "view": "outer_side",
+      "image": "guarded_curl_outer_side.png",
+      "sha256": "2b280bd5d71a145b23122462b6cdfbceec55a16d6820671cd0d72b36b768ed70"
+    }
+  ],
+  "scope": "Actual native two-angle hand close-up snapshots from neutral and guarded curl. Not full acting/contact-object/animation approval."
+}

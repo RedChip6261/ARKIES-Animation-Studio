@@ -1,0 +1,32 @@
+{
+  "fresh_tested_toolkit_v2_sha256": "08ed48a8b41407ea808fd8bb0f6d377031075585ab5baecf408a100fa4b14787",
+  "role": "delegate",
+  "exact_geometry_match_selected": true,
+  "advanced_core_modules_unchanged_in_v3": {
+    "native.py": true,
+    "build.py": true,
+    "realhead.py": true,
+    "render_packet.py": true,
+    "render_neutral_review.py": true,
+    "audit_all_details.py": true,
+    "audit_motion_v2.py": true
+  },
+  "native_bones": 49,
+  "actual_30_finger_tests_pass": true,
+  "expanded_static_pass": true,
+  "raw_bounded_poses": 5,
+  "raw_bounded_passes": 5,
+  "three_js_scene_pass": true,
+  "three_js_revision": "180",
+  "native_blender_actual_render": {
+    "actual_native_blender_file": "delegate_Native_Review.blend",
+    "render_engine": "BLENDER_WORKBENCH",
+    "resolution": [
+      320,
+      480
+    ],
+    "actual_image_sha256": "f51703c9eb616183395cfd1788fc2502e2452da0779ae4b83fb44e8bdceb29d5",
+    "static_review_only": true
+  },
+  "v3_guard_optional_scope": "Added independently tested optional actual guarded pose diagnostic and direct native Cycles render recipe; core exact source rebuild modules hash-identical to tested v2."
+}
