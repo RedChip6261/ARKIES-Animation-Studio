@@ -1,0 +1,122 @@
+{
+  "role": "ila",
+  "exact_selected_geometry_sha": "7c120d1f2aac6ecf8ab90d7be3dca381ceef19e3f412709cc4255b295053eb9f",
+  "body_wardrobe_static_raw_self": 0,
+  "body_wardrobe_static_raw_cross": 0,
+  "user_visual_approval": false,
+  "full_dynamic_approval": false,
+  "files": {
+    "expression_QA.json": {
+      "bytes": 674,
+      "sha256": "46a5f06ecaca09ea3c93ddf6338a15c5f4abeeaebda05b1b6739e32d1b706e9f"
+    },
+    "full_static_QA.json": {
+      "bytes": 4438,
+      "sha256": "708ff22254e737cdc90c7b9a3235062f52b018aa5b766112c1f90ca029786b68"
+    },
+    "ila_native_expression_rig.blend": {
+      "bytes": 4366748,
+      "sha256": "a4a7d1618757ed1088db69b727abb2ee34a32f2d73a33c306ac5be0fb8c43dbe"
+    },
+    "native_blender_QA.json": {
+      "bytes": 4766,
+      "sha256": "b1c2bf10e3393084c96575e110441f215eeb23446b71fda5ae6004d95a30b99b"
+    },
+    "native_facial_QA.json": {
+      "bytes": 974,
+      "sha256": "3da70a3e011153c446955b982b7d183e75f5b8fe22d918582a057d98b8a66aac"
+    },
+    "accessory_repair_QA.json": {
+      "bytes": 1594,
+      "sha256": "4de6510dd0091c99389c931076938b625e18eef97e7d375a5d5b71131c259f07"
+    },
+    "acting_portrait.jpg": {
+      "bytes": 178493,
+      "sha256": "6f805a74e10abb318f1df9fc8171ffeb63e69a143b26df82ffcca62941cca94e"
+    },
+    "body_self_contact_QA.json": {
+      "bytes": 547,
+      "sha256": "4ca88ab9c0070318b7b181ae8cbf5e297f46758f8cbd5a4c0095fb1f8df50e61"
+    },
+    "choli_underarm_repair.json": {
+      "bytes": 3078,
+      "sha256": "d2a6159e27c4afe8be7536513f17fd510a588232548a06171fa6226b226450ba"
+    },
+    "expression_sheet.jpg": {
+      "bytes": 277583,
+      "sha256": "0cf7987f59ed13ad254c3c30996ed494e97b3b7a61a540e9f5b619a5c82edb1c"
+    },
+    "expression_targets.npz": {
+      "bytes": 731955,
+      "sha256": "372f3e156059b2fa85d29f08f6bdbe58e3b97ada925d837a0cf4b8fd09d30fc5"
+    },
+    "face_views.jpg": {
+      "bytes": 324525,
+      "sha256": "43d287745ee98bac3b14af671b701c1f4437d5e22ad539f30ba0ef22cd618a5b"
+    },
+    "fitted_choli_self_repair.json": {
+      "bytes": 5579,
+      "sha256": "ed7fe33f71f0f6c1d2ca44b50b003c9e669ccff8e0476e1ddbf8d66c10745624"
+    },
+    "four_view.jpg": {
+      "bytes": 545362,
+      "sha256": "e69a055eea1347b57fe88a125aee5d5a39d3acd8196506416d97fad7501ea573"
+    },
+    "geometry.npz": {
+      "bytes": 2082943,
+      "sha256": "a50355ac6601b02b67e688ea9f9d1efd0d03cb09a1d99668678924129a4a8752"
+    },
+    "hand_detail_sheet.jpg": {
+      "bytes": 240028,
+      "sha256": "51cb21264c1020802b9d34a52e4824b440b7a268c25c96587b6b47a6698fa51f"
+    },
+    "native.json": {
+      "bytes": 5049823,
+      "sha256": "66877020ad587699540036f093f700eb4cd5c9cf6c1dc717206ebde80119c697"
+    },
+    "native_45.png": {
+      "bytes": 300595,
+      "sha256": "d87b22ea9237e2deaafe4059241263f41ec908721a634d4e5f3788cf3d7dfc96"
+    },
+    "ovm_body_final_QA.json": {
+      "bytes": 2489,
+      "sha256": "a41d62a65b0cf45d7aa5b1dca2a46bb3f45fa3aaec8f6773285b692263332ff1"
+    },
+    "pallu_tension_QA.json": {
+      "bytes": 765,
+      "sha256": "45fa9df3685d404085adb135fe85bd6bea0d0c68f39ded9e716b044d17301bc8"
+    },
+    "scroll_strap_QA.json": {
+      "bytes": 764,
+      "sha256": "fade58ed6350719e7060a7758894e05bee4c3aed39a93facbb266b5f0a68469a"
+    },
+    "three_buffer_QA.json": {
+      "bytes": 322,
+      "sha256": "bf89fb3e25479479e6a6c2535216331d355ce3d1261a5cf47d611bd55f630948"
+    },
+    "ila.glb": {
+      "bytes": 5119716,
+      "sha256": "5658d402bfdad68d22768d971d972b55f65b23288db20b2c6ef8a8ce2e3bd624"
+    },
+    "hand_motion_0p22_QA.json": {
+      "bytes": 15904,
+      "sha256": "575b82acca5d67ffa652ba9f3ac51bf0d3cc21bb984dcec90b7c78c874bd909c"
+    },
+    "hand_motion_0p22_contact.jpg": {
+      "bytes": 367415,
+      "sha256": "5f57c85ddaac538d217ab0e96c49a304995bbf84661d6d3b30718e7bb6239fe5"
+    },
+    "hand_motion_0p22_preview.mp4": {
+      "bytes": 74342,
+      "sha256": "1e464c4e61830c18379b5f5e5306dcbf97b5da176e84e83b82b639b38c4e0963"
+    },
+    "hand_motion_encoding_QA.json": {
+      "bytes": 259,
+      "sha256": "a611b99eda42da7bd3ee83d3cd8fab5a848eb9e2d3cb9571a63612e604f48c2b"
+    },
+    "ila_hand_motion_0p22.blend": {
+      "bytes": 3725539,
+      "sha256": "8557830c58f86231c4e41c094b0a67b2bb9bef04c82c15d3a884111c9a7d2aaf"
+    }
+  }
+}

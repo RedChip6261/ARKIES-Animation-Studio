@@ -1,0 +1,78 @@
+{
+  "role": "healer",
+  "exact_selected_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7",
+  "body_wardrobe_static_raw_self": 0,
+  "body_wardrobe_static_raw_cross": 0,
+  "user_visual_approval": false,
+  "full_dynamic_approval": false,
+  "files": {
+    "expression_QA.json": {
+      "bytes": 679,
+      "sha256": "e6d3629d67b7d1cf9da0f6589a6de013a46735e5e91582864cbed38886b9710a"
+    },
+    "full_static_QA.json": {
+      "bytes": 2445,
+      "sha256": "add4ee8453748813fb83f00e07b7e10b9f5cd59a3ba5afb51d307024f3a4ced4"
+    },
+    "healer_native_expression_rig.blend": {
+      "bytes": 4992205,
+      "sha256": "7d5c16892c232fd6fa409580d66335f9c974ddaafcb74ef280b98c80d8982883"
+    },
+    "native_blender_QA.json": {
+      "bytes": 4331,
+      "sha256": "901b99b3fffba573ba96a19c8f8998bcd530acbf708151cffd71ebfdf235c618"
+    },
+    "native_facial_QA.json": {
+      "bytes": 974,
+      "sha256": "7c3627de47650b8bcb7abd79f802cf18519c7f3ebcfc6f77957c7e3ec8611b6a"
+    },
+    "acting_portrait.jpg": {
+      "bytes": 176058,
+      "sha256": "6f372c77fcbe629faef9526a92b41b2ff3005dfcfaa21a4e737c71a16a26c3ee"
+    },
+    "expression_sheet.jpg": {
+      "bytes": 283892,
+      "sha256": "44a787e6cdc4f6d7ed729804d3991a6ad6ff2d6bd809536b8f44a06aae0b7371"
+    },
+    "expression_targets.npz": {
+      "bytes": 1057571,
+      "sha256": "18fad125d1f3355dc3a861cf91c6e3c242b7fd489fe38ef627aa952e14c9b108"
+    },
+    "face_views.jpg": {
+      "bytes": 316699,
+      "sha256": "ae1de0fd7bacbe5dd708ac3a563b7b4c8180f313724e28fe22114a86bc5d8e24"
+    },
+    "four_view.jpg": {
+      "bytes": 529302,
+      "sha256": "068a0c4723d7a8e0d77992691c756ec8cb7d3560168e3e7adc0b7fdcc28efbd3"
+    },
+    "geometry.npz": {
+      "bytes": 2220285,
+      "sha256": "d2815c70ef8634e10e4203d6824fa0aa1014a54e026e86fc438c2158f524cf81"
+    },
+    "hand_detail_sheet.jpg": {
+      "bytes": 219459,
+      "sha256": "8175916fa7503145403e31209c8fcdb93aa61cbbef029e9e3b31b6f229583052"
+    },
+    "native.json": {
+      "bytes": 5458312,
+      "sha256": "554526891e792a361f66cb16870d6d62e9b44ae9f8d26c5d74c72ebbde39674a"
+    },
+    "native_45.png": {
+      "bytes": 297853,
+      "sha256": "97d17061156934c9da8856cdfd0ec14a4f9120dbcf7ae5597ff0021ffb0bbf46"
+    },
+    "ovm_body_final_QA.json": {
+      "bytes": 2563,
+      "sha256": "f8a9b9dea87dcda69ef4dff60a6ff7bcece2ce5ea9868182f7e6949aa7bc5386"
+    },
+    "three_buffer_QA.json": {
+      "bytes": 326,
+      "sha256": "e8ec9818bfcf213363523377aa531167e87b491eff0039bd911efc1cdd43dc6b"
+    },
+    "healer.glb": {
+      "bytes": 5515428,
+      "sha256": "d95f737671b68683fe8e30d19999577ed8ae597cb0c212d6ed2614835e5dff60"
+    }
+  }
+}

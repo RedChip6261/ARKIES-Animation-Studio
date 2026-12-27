@@ -13,7 +13,7 @@ if role=='tata':f.z0-=.021;f.cy-=.064
 active=np.zeros(len(p),bool);eyemask=np.zeros(len(p),bool);eye_visible_surface=np.zeros(len(p),bool);faceinsert=np.zeros(len(p),bool)
 for name,start,n,*_ in rec['sections']:
  if 'integrated CC0 body' in name:active[start:start+n]=True
- elif name.startswith('Face •') and not any(x in name for x in ['ear','hair','stubble','beard','moustache']):
+ elif name.startswith('Face •') and not any(x in name for x in ['ear','hair','stubble','beard']):
   active[start:start+n]=True;faceinsert[start:start+n]=True;eyemask[start:start+n]='eye, lids, brow' in name
   if 'eye, lids, brow' in name:eye_visible_surface[start:start+31*84]=True
 x=p[:,0].astype(float);z=(p[:,2]-f.z0)/f.h;y=p[:,1]

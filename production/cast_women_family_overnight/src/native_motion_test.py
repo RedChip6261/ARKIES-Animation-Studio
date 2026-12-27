@@ -9,7 +9,7 @@ pairs=[]
 for s,r in zip(rec['sections'],QA['section_report']):
  name,start,n,*_=s;ob=bpy.data.objects[r['name']];p=np.array([v.co for v in ob.data.vertices],dtype='f');assert np.max(np.linalg.norm(p-P[start:start+n],axis=1))<1e-6,(role,name)
  ff=[list(f.vertices)for f in ob.data.polygons];pairs.append((name,start,n,ob,ff))
-body=next(x for x in pairs if 'integrated CC0' in x[0] or 'continuous organic remeshed' in x[0]);ward=[x for x in pairs if 'Wardrobe' in x[0] or 'scroll case' in x[0]];bsets=list(map(set,body[-1]))
+body=next(x for x in pairs if 'integrated CC0' in x[0] or 'continuous organic remeshed' in x[0]);ward=[x for x in pairs if 'Wardrobe' in x[0] or 'scroll case' in x[0] or x[0].startswith('Vishakha •')];bsets=list(map(set,body[-1]))
 def bn(n):return arm.data.bones[n]
 def uv(a):return a.normalized()if a.length>1e-8 else Vector((1,0,0))
 side='r';palm=bn(side+'-palm');long=uv(palm.tail_local-palm.head_local);across=uv(bn(side+'-finger-2-1').head_local-bn(side+'-finger-5-1').head_local);normal=uv(long.cross(across));

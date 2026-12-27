@@ -1,0 +1,29 @@
+{
+  "role": "chinni",
+  "base_geometry_sha": "164efcb8dece4dcc5dd1ab3a84ab6605d5ed902bf0da4fe9c4f331d8afa01af7",
+  "rest_max_error_m": 0.0,
+  "native_shape_objects": 4,
+  "checks": {
+    "playful_smile": {
+      "max_native_delta_error_m": 3.3333023452541966e-08,
+      "actual_max_movement_m": 0.005919979885220528,
+      "changed_source_vertices": 14806
+    },
+    "curious_alert": {
+      "max_native_delta_error_m": 3.3333023452541966e-08,
+      "actual_max_movement_m": 0.004446889273822308,
+      "changed_source_vertices": 13917
+    },
+    "concern": {
+      "max_native_delta_error_m": 3.3333023452541966e-08,
+      "actual_max_movement_m": 0.004673057235777378,
+      "changed_source_vertices": 15076
+    },
+    "blink": {
+      "max_native_delta_error_m": 3.3333023452541966e-08,
+      "actual_max_movement_m": 0.031215287744998932,
+      "changed_source_vertices": 11088
+    }
+  },
+  "scope": "Actual shape key application verified; no dynamic or user visual approval"
+}

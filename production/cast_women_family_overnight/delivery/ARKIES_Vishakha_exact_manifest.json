@@ -1,0 +1,90 @@
+{
+  "role": "vishakha",
+  "exact_selected_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136",
+  "body_wardrobe_static_raw_self": 0,
+  "body_wardrobe_static_raw_cross": 0,
+  "user_visual_approval": false,
+  "full_dynamic_approval": false,
+  "files": {
+    "expression_QA.json": {
+      "bytes": 679,
+      "sha256": "4ba0000d6e144fd0ebcc05483618b8f1b15e7f3db3ffb98a81eb62db3fe485a6"
+    },
+    "full_static_QA.json": {
+      "bytes": 3994,
+      "sha256": "8f8aa653abfbf8b37e2716d88c93c786ed0490669904810a026316ae10fa64b0"
+    },
+    "native_blender_QA.json": {
+      "bytes": 4893,
+      "sha256": "5cf92014bfee921816e0e71e4a28446694896c01c64d09315789ad6dbb5bd274"
+    },
+    "native_facial_QA.json": {
+      "bytes": 976,
+      "sha256": "314790c79e224e52601517e1d10c973aabfa1494ffa287608d5465acd2eac4c2"
+    },
+    "vishakha_native_expression_rig.blend": {
+      "bytes": 4027399,
+      "sha256": "1e02d4d949686a26d269f3e0fcbc5666c9cddd1fd1cbf6b4e7a86fd788b62ded"
+    },
+    "acting_portrait.jpg": {
+      "bytes": 179053,
+      "sha256": "2fb5cee8af5db829b439f5c464ae8c525e84b5a4f4c2efbe5da9de0b3e90ae22"
+    },
+    "body_self_contact_QA.json": {
+      "bytes": 558,
+      "sha256": "38d3166ea4352bea93731aeb7b478c0554c39cc02f4114b0b7f82ecba0328664"
+    },
+    "expression_sheet.jpg": {
+      "bytes": 288911,
+      "sha256": "f07efbb089c30cb02720d9f55b05f19695760762413ebde6b61ed8880d139977"
+    },
+    "expression_targets.npz": {
+      "bytes": 732224,
+      "sha256": "14dfd5debee5f8c869fbfc67ebef3468855e73e0796c859a0938ecda1a037e6d"
+    },
+    "face_views.jpg": {
+      "bytes": 327120,
+      "sha256": "71fa1da574bad1db70d6bc7800849a2c9ec64c5839f284b250c25b81e1404be5"
+    },
+    "fitted_choli_self_repair.json": {
+      "bytes": 1619,
+      "sha256": "f1a6c11b827adc7f6614666d6cf128041cd932be64ff32433bfe5931e4cd3236"
+    },
+    "four_view.jpg": {
+      "bytes": 528814,
+      "sha256": "ec432e8b2bfa8a8dacb9e04d14817c82f032aa0613339008099c7c2ccb79c164"
+    },
+    "geometry.npz": {
+      "bytes": 1968574,
+      "sha256": "c5c3dc820a0f074902099e923f4faedd2312e70474954f79866d3653d1ebe073"
+    },
+    "hand_detail_sheet.jpg": {
+      "bytes": 223297,
+      "sha256": "5883e1e7e643c9e499d5363446140c2d43333d09d36260bde356b134bb88aae0"
+    },
+    "modest_lower_leg_cotton_self_repair.json": {
+      "bytes": 2220,
+      "sha256": "03ab694a4092b30d2a2b6445876066c2682fa26f4ea44f655cca249308d97f26"
+    },
+    "native.json": {
+      "bytes": 6404846,
+      "sha256": "f122676933333ffd465005dd747432fae8f08a2dcf2dabe95043698940db00da"
+    },
+    "native_45.png": {
+      "bytes": 290359,
+      "sha256": "1e38a0aab6be92ff1582ec4240a3fe4089111541c743d9656730a9328a1f8a5c"
+    },
+    "ovm_body_final_QA.json": {
+      "bytes": 2494,
+      "sha256": "9954b3abb88a840931e36b2ac862f173a12d06cc6e2e0bbdc3b831c775746ec4"
+    },
+    "three_buffer_QA.json": {
+      "bytes": 331,
+      "sha256": "248676be7d22765c4bd049fb581e1c29f0e9358148ca311025b8e93e4ab04d92"
+    },
+    "vishakha.glb": {
+      "bytes": 4886200,
+      "sha256": "f3c3872f2a133d20bd48021540725e20cf79396f958073b154127e251e31346c"
+    }
+  }
+}
