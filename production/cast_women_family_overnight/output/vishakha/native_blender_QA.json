@@ -1,0 +1,246 @@
+{
+  "role": "vishakha",
+  "source_vertices": 103350,
+  "source_faces": 100353,
+  "actual_objects": 15,
+  "actual_vertices": 103350,
+  "actual_faces": 100353,
+  "actual_quads": 99957,
+  "section_report": [
+    {
+      "weight_check": {
+        "vertex_groups": 49,
+        "min_weight_sum": 0.9999999005171394,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Anatomy \u2022 integrated CC0 body and original head",
+      "verts": 19944,
+      "faces": 20096,
+      "quads": 19768
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow -1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow 1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 sculpt details mouth and nose",
+      "verts": 5772,
+      "faces": 5544,
+      "quads": 5544
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear -1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear 1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Hair \u2022 individual sculpted scalp",
+      "verts": 23876,
+      "faces": 22560,
+      "quads": 22560
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Hair \u2022 three woven braids with tapered tail",
+      "verts": 4928,
+      "faces": 4886,
+      "quads": 4886
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 5,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Vishakha \u2022 traditional swept-back green-black veil",
+      "verts": 12408,
+      "faces": 12183,
+      "quads": 12183
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 12,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "verts": 1620,
+      "faces": 1544,
+      "quads": 1492
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 4,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "verts": 14688,
+      "faces": 14544,
+      "quads": 14544
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 8,
+        "min_weight_sum": 0.9999999999999997,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 modest lower leg cotton",
+      "verts": 1514,
+      "faces": 1470,
+      "quads": 1454
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 4,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 fitted waist edging",
+      "verts": 1728,
+      "faces": 1584,
+      "quads": 1584
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Vishakha \u2022 antidote pendant",
+      "verts": 1848,
+      "faces": 1804,
+      "quads": 1804
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 7,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Vishakha \u2022 antidote cord",
+      "verts": 1700,
+      "faces": 1700,
+      "quads": 1700
+    }
+  ],
+  "static_only": false,
+  "rigging": {
+    "rest_max_deviation_m": 3.674277068954096e-07,
+    "bones": 49,
+    "finger_bones": 30,
+    "candidate_joint_limits": 32,
+    "accessory_binding": "case rigid pelvis, pendant/bundle rigid chest, bangles rigid side forearm, ties remain review deform",
+    "r-forearm": {
+      "angle_rad": 0.16,
+      "vertices_displaced_over_0.1mm": 2057,
+      "max_displacement_m": 0.06540252070405386
+    },
+    "r-finger-2-2": {
+      "angle_rad": 0.28,
+      "vertices_displaced_over_0.1mm": 308,
+      "max_displacement_m": 0.014004981261115771
+    },
+    "anatomical_motion_binding": {
+      "role": "vishakha_anatomical_motion_trial",
+      "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136",
+      "actual_rest_error_m": 3.674277068954096e-07,
+      "body_and_garment_support": {
+        "Anatomy \u2022 integrated CC0 body and original head": {
+          "binding": "native anatomical trunk/leg and distal hand source weights",
+          "changed_vertices": 2102,
+          "groups": 49,
+          "min_sum": 0.9999998807907104,
+          "max_sum": 1.0000001192092896
+        },
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": {
+          "binding": "actual body surface triangle support",
+          "groups": 12,
+          "min_sum": 0.9999998807907104,
+          "max_sum": 1.0000001192092896
+        },
+        "Wardrobe \u2022 modest lower leg cotton": {
+          "binding": "actual body surface triangle support",
+          "groups": 14,
+          "min_sum": 0.9999998807907104,
+          "max_sum": 1.0000001192092896
+        },
+        "Vishakha \u2022 antidote cord": {
+          "binding": "chest attachment matched to rigid pendant",
+          "groups": 1,
+          "min_sum": 1.0,
+          "max_sum": 1.0
+        }
+      }
+    },
+    "hand_support_transfer": {
+      "role": "vishakha_anatomical_motion_trial_hand_neck_support_v2",
+      "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136",
+      "actual_rest_delta_m": 3.674277068954096e-07,
+      "actual_changed_body_vertex_weights": 1588,
+      "sides": {
+        "r": {
+          "affected_native_vertices": 1629,
+          "fully_local_hand_vertices": 1571,
+          "distal_threshold_m": 0.018
+        },
+        "l": {
+          "affected_native_vertices": 1629,
+          "fully_local_hand_vertices": 1571,
+          "distal_threshold_m": 0.018
+        }
+      },
+      "exact_source_positions_unchanged": true
+    }
+  },
+  "dynamic_acceptance": "RED; no complete motion or collision proof"
+}

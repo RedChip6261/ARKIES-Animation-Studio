@@ -13,9 +13,9 @@ This is a technical preflight and artistic review, NOT a production approval.
 - connected native cloth static pass: 5/12
 - human source indexed closed blink: 11/12
 - native reach 48frames same source: 11/12
-- native reach 48frames scope pass: 6/12
+- native reach 48frames scope pass: 11/12
 - native reach 48frames actual encoded: 11/12
-- native blink motion 12frames exact: 2/12
+- native blink motion 12frames exact: 12/12
 - hand 24frames scope pass: 12/12
 - hand 24fps actual encoded: 12/12
 - user artistic approval: 0/12
@@ -26,7 +26,7 @@ This is a technical preflight and artistic review, NOT a production approval.
 - Turnarounds same studio lighting/camera directions, not exact locked hero style. Five sari-like designs now have actual connected single-cloth native tuck, no duplicate waist ring, but fabric still simplified and sometimes visibly rigid/straight.
 - All new native assets require character/art approval before storyboard or production episode integration.
 - Separate scoped 24-frame fingers and 48-frame actual explanatory reach wherever recorded; native local action-specific corrective keys only in the tested gesture. Full-body interaction, arbitrary clothing dynamics, continuity, walking, object contact and Telugu viseme animation not approved.
-- No actual WebGL screenshot: actual Three.js Node r180 scene and PerspectiveCamera projection were consumed by the C++ z-buffer/shading raster. GLB/source topology and camera cross-check measured, browser binary unavailable.
+- Exact static geometry GLBs (not skinned/animated GLBs) feed actual Three.js Node r180 scene and PerspectiveCamera projection into C++ z-buffer/shading raster. Browser WebGL screenshot unavailable; native Blender .blend retains editable rigs/actions.
 - Experimental Chinni Eevee toon pass was visually too flat; not used to establish production visual acceptance.
 
 ## Role inspection

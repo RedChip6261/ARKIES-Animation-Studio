@@ -21,7 +21,7 @@ python src/export_glb.py ila
 node src/validate_three.mjs output/ila/ila.glb
 python src/render_three_cpp_bridge.py ila
 ```
-The actual GLB enters Three.js Scene/BufferGeometry and PerspectiveCamera. The real projected coordinates are consumed by the C++ deterministic raster. No WebGL screenshot or GPU claim. Native Blender scenes/rigs are retained and independently audited.
+The exact static geometry GLB (not a skinned/animated GLB) enters Three.js Scene/BufferGeometry and PerspectiveCamera. Native Blender .blend rigs/actions are the editable animation source. The real projected coordinates are consumed by the C++ deterministic raster. No WebGL screenshot or GPU claim. Native Blender scenes/rigs are retained and independently audited.
 
 ## Native action checks
 

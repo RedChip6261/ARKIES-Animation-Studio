@@ -1,0 +1,251 @@
+[
+  {
+    "role_count": 12,
+    "mode": "hand",
+    "actual_frames": 288,
+    "fps": 24,
+    "duration_s": 12.0,
+    "output": "ARKIES_12_Actual_Native_Hand_Movements.mp4",
+    "bytes": 684908,
+    "source_records": [
+      {
+        "role": "ila",
+        "source_frames": 24,
+        "source_clip_sha256": "d843388c26138d07ce33366ea7b0e0b44509409dec88aa295c4ede00d1cdb9c9",
+        "source_geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca"
+      },
+      {
+        "role": "tata",
+        "source_frames": 24,
+        "source_clip_sha256": "48cb32d9ab70784fe476fe379be2d80073d0188e55ee1d42a9ea4e066efbba70",
+        "source_geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8"
+      },
+      {
+        "role": "elder",
+        "source_frames": 24,
+        "source_clip_sha256": "bbae8270f1f6f57eeef4d6b3046578fb83256540af4fced49ab58e790fbf568d",
+        "source_geometry_sha": "ed0d6320e97653da42987290ba1ff627d61ad877bf339331860e885acbbe5d1e"
+      },
+      {
+        "role": "mother",
+        "source_frames": 24,
+        "source_clip_sha256": "3859c347b115459985904ba4bedd2b91ae08495ccef2af4ace9bdc6de3cff091",
+        "source_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe"
+      },
+      {
+        "role": "sister",
+        "source_frames": 24,
+        "source_clip_sha256": "b9ae21c839470ec5ef9c3f0c3c8af797dcec5ed932624f9d37d0ce74219608a4",
+        "source_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192"
+      },
+      {
+        "role": "vishakha",
+        "source_frames": 24,
+        "source_clip_sha256": "62ab32f2902e98ad96941b6ff8f97ae038800add9ca43649e84a001301cb1398",
+        "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
+      },
+      {
+        "role": "healer",
+        "source_frames": 24,
+        "source_clip_sha256": "1f12f1d775256002a50b4059df714a02787ed885de4a0af63196722c8277041f",
+        "source_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
+      },
+      {
+        "role": "family_a",
+        "source_frames": 24,
+        "source_clip_sha256": "1e2e9e5a9698338f4495f8cb819c8e95da56d1cdbaafcb09fe667d5fb8be5dac",
+        "source_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68"
+      },
+      {
+        "role": "family_b",
+        "source_frames": 24,
+        "source_clip_sha256": "d68a553772ec28280187289a87ca9722fea51822c39023bc8ef97062a3cd7ff3",
+        "source_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
+      },
+      {
+        "role": "family_c",
+        "source_frames": 24,
+        "source_clip_sha256": "e001c9b8fb4d738b02d7fcc1cd1cf4c8031bae6651a1b851e5b0a4a9e7243bd6",
+        "source_geometry_sha": "d8a79ee31cd5f004ceb53cb55be23e69752661982a83b1683251464e3a881d9f"
+      },
+      {
+        "role": "family_d",
+        "source_frames": 24,
+        "source_clip_sha256": "c11ac464da162bd018d5dc493e210f207182335df7e2812f3773f55efece1484",
+        "source_geometry_sha": "a88f9a06b6f8381bb5ad9cceb4218a4118fb03c2765e436a458923352ac8cdca"
+      },
+      {
+        "role": "chinni",
+        "source_frames": 24,
+        "source_clip_sha256": "738a5fc4745b301a2df300abfe1163f91c8e82838ab57a8b0386715356a7ad11",
+        "source_geometry_sha": "164efcb8dece4dcc5dd1ab3a84ab6605d5ed902bf0da4fe9c4f331d8afa01af7"
+      }
+    ],
+    "no_audio": true,
+    "scope": "Concatenated actual native evaluated source diagnostics; no interpolation and no integrated episode animation."
+  },
+  {
+    "role_count": 11,
+    "mode": "reach",
+    "actual_frames": 528,
+    "fps": 24,
+    "duration_s": 22.0,
+    "output": "ARKIES_11_Actual_Native_Coordinated_Reaches.mp4",
+    "bytes": 581427,
+    "source_records": [
+      {
+        "role": "ila",
+        "source_frames": 48,
+        "source_clip_sha256": "b7a60dbe18ae5bca74acc4ca178ae5598b20f0777c0df89a7f701ae81d298c3c",
+        "source_geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca"
+      },
+      {
+        "role": "tata",
+        "source_frames": 48,
+        "source_clip_sha256": "36252810683f86b7b16106c30f06a19b0e4e326c15d8ac83278715cfad97932e",
+        "source_geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8"
+      },
+      {
+        "role": "elder",
+        "source_frames": 48,
+        "source_clip_sha256": "3d7364228bf74e17ba37a752adadc595e9455a28f8d50130f4837f05620e01f5",
+        "source_geometry_sha": "ed0d6320e97653da42987290ba1ff627d61ad877bf339331860e885acbbe5d1e"
+      },
+      {
+        "role": "mother",
+        "source_frames": 48,
+        "source_clip_sha256": "4ce5381801249b19dc0271fb82dcec600f2eabb792447931dd10ffefd6c687af",
+        "source_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe"
+      },
+      {
+        "role": "sister",
+        "source_frames": 48,
+        "source_clip_sha256": "dc75d6cc98c8639b0209ed44be23dbdcd99aa0619ee032f9343f4be5b6fe1fed",
+        "source_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192"
+      },
+      {
+        "role": "vishakha",
+        "source_frames": 48,
+        "source_clip_sha256": "0ca35422252a12cecf5dfd8ecd131d7e11a2a1771dfbb0b9df0ea481d28370a8",
+        "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
+      },
+      {
+        "role": "healer",
+        "source_frames": 48,
+        "source_clip_sha256": "de35b4bc2d78ba053e356e6b0eeae32e5329433ab1b9edbc9a61c76c0a5c367a",
+        "source_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
+      },
+      {
+        "role": "family_a",
+        "source_frames": 48,
+        "source_clip_sha256": "e374395a56a5192987234ce34750dc79ff6cdb0099d390ea4e1fc49cc7b6e1b1",
+        "source_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68"
+      },
+      {
+        "role": "family_b",
+        "source_frames": 48,
+        "source_clip_sha256": "3bcaa4202387254508bebdef71859aaa536fd4e475cce075982010e1dc4936c3",
+        "source_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
+      },
+      {
+        "role": "family_c",
+        "source_frames": 48,
+        "source_clip_sha256": "5ada52b47e95e0ac13aeb07c976ec2e2e8a5012cb05a7c8669ec2342ad68e095",
+        "source_geometry_sha": "d8a79ee31cd5f004ceb53cb55be23e69752661982a83b1683251464e3a881d9f"
+      },
+      {
+        "role": "family_d",
+        "source_frames": 48,
+        "source_clip_sha256": "1f6694fc5712e954faf820e12da70b5af7db362290501728acb436dbd9f96ecc",
+        "source_geometry_sha": "a88f9a06b6f8381bb5ad9cceb4218a4118fb03c2765e436a458923352ac8cdca"
+      }
+    ],
+    "no_audio": true,
+    "scope": "Concatenated actual native evaluated source diagnostics; no interpolation and no integrated episode animation."
+  },
+  {
+    "role_count": 12,
+    "mode": "blink",
+    "actual_frames": 144,
+    "fps": 24,
+    "duration_s": 6.0,
+    "output": "ARKIES_12_Actual_Native_Blinks.mp4",
+    "bytes": 314614,
+    "source_records": [
+      {
+        "role": "ila",
+        "source_frames": 12,
+        "source_clip_sha256": "8c91ddbc1a5f271400756b90cc98597db374cd5bd50edf22fb1caf46520ddd81",
+        "source_geometry_sha": "d055a0cc97322c28cdd07d1f0bdf07f53b798b156092b09f8003010b013eb6ca"
+      },
+      {
+        "role": "tata",
+        "source_frames": 12,
+        "source_clip_sha256": "2313d95284f796cac308bb940ead6501f0b4de23bd818731dff7d186ebdbb732",
+        "source_geometry_sha": "f9ca892acf3b922d9c7d6819568fceb484b73875bac06090263157c80f02d5e8"
+      },
+      {
+        "role": "elder",
+        "source_frames": 12,
+        "source_clip_sha256": "c9645b688a32b08ad9feabca2f6d9b7ff2cd05f28a2e4eb04248fcd85cadb1ba",
+        "source_geometry_sha": "ed0d6320e97653da42987290ba1ff627d61ad877bf339331860e885acbbe5d1e"
+      },
+      {
+        "role": "mother",
+        "source_frames": 12,
+        "source_clip_sha256": "d789a2e59e55029a895633a1bc234da2d1d72c0eb92633e1728d52e16f3f4462",
+        "source_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe"
+      },
+      {
+        "role": "sister",
+        "source_frames": 12,
+        "source_clip_sha256": "4da11cc959c32652c4f8a12a6d4c28c1ead9256324f6f84ec4bcc55a67a43fd4",
+        "source_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192"
+      },
+      {
+        "role": "vishakha",
+        "source_frames": 12,
+        "source_clip_sha256": "83859970522897d00e60bcf4bbb922ce205f8972876694d7391b8b4e9adc360d",
+        "source_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
+      },
+      {
+        "role": "healer",
+        "source_frames": 12,
+        "source_clip_sha256": "15476eaeb29f6413a68d7fb74b643cbd7f66092b063cdd1bf12f20447e59009e",
+        "source_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
+      },
+      {
+        "role": "family_a",
+        "source_frames": 12,
+        "source_clip_sha256": "b95814b08f4f8a0828d92e8fdbf1ba8494d28306fcb1416398000647b32535b7",
+        "source_geometry_sha": "e00b45c9d4c121362920e497cdb9c994237809548b0436f967690bc3ba9ecb68"
+      },
+      {
+        "role": "family_b",
+        "source_frames": 12,
+        "source_clip_sha256": "18753aa074f35fd480749d5301fda285f8b797a3183c68829117c3cc024e19ed",
+        "source_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
+      },
+      {
+        "role": "family_c",
+        "source_frames": 12,
+        "source_clip_sha256": "62064c6f225f4924611cf666f7901daa60abebbd51ba8fcac1816e5ef967726b",
+        "source_geometry_sha": "d8a79ee31cd5f004ceb53cb55be23e69752661982a83b1683251464e3a881d9f"
+      },
+      {
+        "role": "family_d",
+        "source_frames": 12,
+        "source_clip_sha256": "3d520845bce8607891fb67374db77f4966a9eeca32685691317f9779c82061cc",
+        "source_geometry_sha": "a88f9a06b6f8381bb5ad9cceb4218a4118fb03c2765e436a458923352ac8cdca"
+      },
+      {
+        "role": "chinni",
+        "source_frames": 12,
+        "source_clip_sha256": "8249c1261035b999235084acf54e6735ae48587fd5bdd0a5b44a5b29bfa5281d",
+        "source_geometry_sha": "164efcb8dece4dcc5dd1ab3a84ab6605d5ed902bf0da4fe9c4f331d8afa01af7"
+      }
+    ],
+    "no_audio": true,
+    "scope": "Concatenated actual native evaluated source diagnostics; no interpolation and no integrated episode animation."
+  }
+]

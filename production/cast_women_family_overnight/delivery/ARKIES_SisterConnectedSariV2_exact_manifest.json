@@ -1,0 +1,146 @@
+{
+  "role": "sister",
+  "exact_selected_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192",
+  "body_wardrobe_static_raw_self": 0,
+  "body_wardrobe_static_raw_cross": 0,
+  "user_visual_approval": false,
+  "full_dynamic_approval": false,
+  "files": {
+    "expression_QA.json": {
+      "bytes": 677,
+      "sha256": "3f558207c40c9037799d3d05042b2472da2f18281e3279f9a513e0edb09f5b52"
+    },
+    "full_static_QA.json": {
+      "bytes": 1779,
+      "sha256": "a3008ad395056eb69a26d22d69b2dc3a2b14c74b87ab400c1c8edbc449f68969"
+    },
+    "native_blender_QA.json": {
+      "bytes": 7433,
+      "sha256": "1a2208ba239b54556bc70929454f52fcbe5f35e7ba6f6d76dffd316f45ea47ea"
+    },
+    "native_facial_QA.json": {
+      "bytes": 978,
+      "sha256": "4d3f976d565ec7dadcb6ef79d898b4e7b85ae5efa76330616a932ddcc848c11a"
+    },
+    "sister_native_expression_rig.blend": {
+      "bytes": 4082453,
+      "sha256": "6e662bde05a4d1baa6cec6a0c3f1ad53c9be3a284619113b92c4d7e1b5a309c0"
+    },
+    "acting_portrait.jpg": {
+      "bytes": 179763,
+      "sha256": "6df746fa832b02082587502839258943fbdfde98cf66de26f2735810acfdff21"
+    },
+    "blink_anatomical_QA.json": {
+      "bytes": 804,
+      "sha256": "36abc6e17b7627060865cc40fe56c95626623dda5e218975b9d4df50b06ad699"
+    },
+    "connected_sari_native_weights_QA.json": {
+      "bytes": 2635,
+      "sha256": "33b124136879e0ceaa57967128adffc368c0897d5d2719f9eec2a38feae22486"
+    },
+    "connected_wrap_QA.json": {
+      "bytes": 937,
+      "sha256": "3d1ac8afa8396613202848941560eb113fe6eba62812fbf210f1060921a0e873"
+    },
+    "expression_sheet.jpg": {
+      "bytes": 277925,
+      "sha256": "0fcdcb2d5a80d77df45811955797dfa5370daacf17af388a1cfd7f80702879e7"
+    },
+    "expression_targets.npz": {
+      "bytes": 712057,
+      "sha256": "48c4f7e8537952be1a4d5d89bd7b9440ff1751e528d39216de9c83f8e0bd214c"
+    },
+    "face_views.jpg": {
+      "bytes": 321009,
+      "sha256": "65fcde6c3a8726b4cbcae50481cd889ef6389461cf8f8ddf1fe80377bb97a766"
+    },
+    "four_view.jpg": {
+      "bytes": 535299,
+      "sha256": "55ba3adbabad06c10580d4626ec134325704dd667d7869aaf52fbf1ff0631757"
+    },
+    "geometry.npz": {
+      "bytes": 2064808,
+      "sha256": "f0aac2d4f20eab0c0060bc6383eedc0b21a30dcc01e60f7c438b69e88e309e97"
+    },
+    "hand_detail_sheet.jpg": {
+      "bytes": 232679,
+      "sha256": "bee4e09cc8767b05712a8af0d4bc9821695224dff3e6560f4ee01cfda0046342"
+    },
+    "hand_support_QA.json": {
+      "bytes": 535,
+      "sha256": "67595e237b3007afadf1a3d915fe38f3248281796ab861d70bf3c730751074dc"
+    },
+    "native.json": {
+      "bytes": 4864887,
+      "sha256": "036311c9d8c54f19694c04fe1c13905e192d9394d99ec688a188fde2f977afc4"
+    },
+    "native_45.png": {
+      "bytes": 292699,
+      "sha256": "8b4ed86c9560cde9a2a1c6d7e40029ef596254670b9669fd4c1a475d3e929058"
+    },
+    "ovm_body_final_QA.json": {
+      "bytes": 2492,
+      "sha256": "8f7d0368d8128c2d9e4fecc474fb7283d392e6a1d19a942eb732a87ef05d50df"
+    },
+    "ovm_selected_native_QA.json": {
+      "bytes": 2492,
+      "sha256": "8f7d0368d8128c2d9e4fecc474fb7283d392e6a1d19a942eb732a87ef05d50df"
+    },
+    "reach_diagnostic_QA.json": {
+      "bytes": 89684,
+      "sha256": "fd1f365d583b9ffd2a95c0cec1e534b99aeebc8fa6d14d605492d954605eaaff"
+    },
+    "three_buffer_QA.json": {
+      "bytes": 329,
+      "sha256": "1a14c300aedf0814e9d08b7ebd09f5e1826425215726f0d966d4dc757d619723"
+    },
+    "three_cpp_bridge_QA.json": {
+      "bytes": 4431,
+      "sha256": "85101be62fdb61519d19925da8c39b239e11e8c04c1f537b5a798d15cc480c5c"
+    },
+    "three_cpp_bridge_four_view.jpg": {
+      "bytes": 296577,
+      "sha256": "8a4735c5ff9b841babb36f8079ac0a0f4ae82fa38a799707c552b2ba86fe2934"
+    },
+    "sister.glb": {
+      "bytes": 4943416,
+      "sha256": "d5a806cfb0ed9111bf35ad85efd3b4ecc7813e7f4af3eee3c96f340d54b51dd3"
+    },
+    "reach_diagnostic_contact.jpg": {
+      "bytes": 558437,
+      "sha256": "0d2fc3ceb7c735d4db2377abb3c4f1775a15e0e34eb891d84167175e0a30ded3"
+    },
+    "reach_diagnostic_encoding_QA.json": {
+      "bytes": 266,
+      "sha256": "438e5ac2592fcabaa8deb7c93e8504e952750f5692dbc7e8a41a17c48dee5523"
+    },
+    "reach_diagnostic_preview.mp4": {
+      "bytes": 115177,
+      "sha256": "dc75d6cc98c8639b0209ed44be23dbdcd99aa0619ee032f9343f4be5b6fe1fed"
+    },
+    "sister_reach_diagnostic.blend": {
+      "bytes": 3460877,
+      "sha256": "7e284f0b93b43958ec22de40cc60df1f2e2ea2a3dc739112e950390f0dbbd6e2"
+    },
+    "hand_motion_0p22_QA.json": {
+      "bytes": 10702,
+      "sha256": "0ba600a1f68eda82cec083693523ecc8882f1e625cc48733083c242fb77f14ac"
+    },
+    "hand_motion_0p22_contact.jpg": {
+      "bytes": 366025,
+      "sha256": "cef89cf03d09ca35e511240c8dfb2e44ac99582644d571d70877253173d75371"
+    },
+    "hand_motion_0p22_preview.mp4": {
+      "bytes": 73295,
+      "sha256": "b9ae21c839470ec5ef9c3f0c3c8af797dcec5ed932624f9d37d0ce74219608a4"
+    },
+    "hand_motion_encoding_QA.json": {
+      "bytes": 266,
+      "sha256": "33af21fa7951b2f675f252c54db02fda375e6593cc691ba49a3d82bfa8d33764"
+    },
+    "sister_hand_motion_0p22.blend": {
+      "bytes": 3440631,
+      "sha256": "c6da4aad93dcdae9267bac27ff5e5417cc200b616aeb2a07656ccd09b295e23f"
+    }
+  }
+}

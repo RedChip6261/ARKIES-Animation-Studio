@@ -1,11 +1,11 @@
 {
   "role": "sister",
-  "source_vertices": 106257,
-  "source_faces": 103242,
-  "actual_objects": 13,
-  "actual_vertices": 106257,
-  "actual_faces": 103242,
-  "actual_quads": 102860,
+  "source_vertices": 104456,
+  "source_faces": 101674,
+  "actual_objects": 11,
+  "actual_vertices": 104456,
+  "actual_faces": 101674,
+  "actual_quads": 101204,
   "section_report": [
     {
       "weight_check": {
@@ -109,41 +109,20 @@
     {
       "weight_check": {
         "vertex_groups": 4,
-        "min_weight_sum": 0.9999999999999998,
+        "min_weight_sum": 0.9999999999999997,
         "max_weight_sum": 1.0000000000000002
       },
-      "name": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
-      "verts": 14688,
-      "faces": 14544,
-      "quads": 14544
+      "name": "Wardrobe \u2022 connected native woven skirt and continuous pallu",
+      "verts": 33449,
+      "faces": 33064,
+      "quads": 32976
     },
     {
       "weight_check": {
-        "vertex_groups": 4,
-        "min_weight_sum": 0.9999999999999998,
-        "max_weight_sum": 1.0000000000000002
-      },
-      "name": "Wardrobe \u2022 fitted waist edging",
-      "verts": 1728,
-      "faces": 1584,
-      "quads": 1584
-    },
-    {
-      "weight_check": {
-        "vertex_groups": 13,
-        "min_weight_sum": 0.9999999999999998,
-        "max_weight_sum": 1.0000000000000002
-      },
-      "name": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
-      "verts": 18834,
-      "faces": 18504,
-      "quads": 18504
-    },
-    {
-      "weight_check": {
-        "vertex_groups": 4,
-        "min_weight_sum": 0.9999999999999998,
-        "max_weight_sum": 1.0000000000000002
+        "vertex_groups": 2,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0,
+        "rigid_attachment": true
       },
       "name": "Wardrobe \u2022 small fitted wrist bangles",
       "verts": 1152,
@@ -153,18 +132,114 @@
   ],
   "static_only": false,
   "rigging": {
-    "rest_max_deviation_m": 1.7429422684445358e-07,
+    "rest_max_deviation_m": 2.421152116249788e-07,
     "bones": 49,
     "finger_bones": 30,
+    "candidate_joint_limits": 32,
+    "accessory_binding": "case rigid pelvis, pendant/bundle rigid chest, bangles rigid side forearm, ties remain review deform",
     "r-forearm": {
       "angle_rad": 0.16,
       "vertices_displaced_over_0.1mm": 2126,
-      "max_displacement_m": 0.058574340213718795
+      "max_displacement_m": 0.05857430250473457
     },
     "r-finger-2-2": {
       "angle_rad": 0.28,
       "vertices_displaced_over_0.1mm": 299,
-      "max_displacement_m": 0.01264349943073566
+      "max_displacement_m": 0.01264345576668041
+    },
+    "connected_sari_weight_transfer": {
+      "role": "sister",
+      "selected_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192",
+      "source_geometry_sha": "ece12bdf24173bd173876aedc383d53f16e94059f4f3954c1dda1a3eb042cefe",
+      "actual_rest_max_error_m": 2.421152116249788e-07,
+      "support": {
+        "Anatomy \u2022 integrated CC0 body and original head": {
+          "binding": "actual arm-centerline classified trunk support; arm contamination removed with smooth shoulder/waist transitions",
+          "changed_body_weights": 1995,
+          "groups": 49,
+          "min_weight_sum": 0.9999998807907104,
+          "max_weight_sum": 1.0000001192092896
+        },
+        "Face \u2022 eye, lids, brow -1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 eye, lids, brow 1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 sculpt details mouth and nose": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 ear -1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 ear 1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Hair \u2022 individual sculpted scalp": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Hair \u2022 three woven braids with tapered tail": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": {
+          "binding": "barycentric actual native body surface support",
+          "groups": 14,
+          "min_weight_sum": 0.9999998807907104,
+          "max_weight_sum": 1.0000001192092896
+        },
+        "Wardrobe \u2022 connected native woven skirt and continuous pallu": {
+          "binding": "native original skirt topology support; continuous upper pallu pelvis/spine/chest anatomical support; shared native seam",
+          "groups": 5,
+          "min_weight_sum": 0.9999999403953552,
+          "max_weight_sum": 1.0
+        },
+        "Wardrobe \u2022 small fitted wrist bangles": {
+          "binding": "original exact native support",
+          "groups": 4,
+          "min_weight_sum": 0.9999999403953552,
+          "max_weight_sum": 1.0000001192092896
+        }
+      }
+    },
+    "hand_support_transfer": {
+      "role": "sister_hand_support_trial",
+      "source_geometry_sha": "5564c860543cc00e73d3caac2c681f7473bd1f3b936bba539259034e3c9bf192",
+      "actual_rest_delta_m": 2.421152116249788e-07,
+      "actual_changed_body_vertex_weights": 780,
+      "sides": {
+        "r": {
+          "affected_native_vertices": 1631,
+          "fully_local_hand_vertices": 1559,
+          "distal_threshold_m": 0.018
+        },
+        "l": {
+          "affected_native_vertices": 1631,
+          "fully_local_hand_vertices": 1559,
+          "distal_threshold_m": 0.018
+        }
+      },
+      "exact_source_positions_unchanged": true
     }
   },
   "dynamic_acceptance": "RED; no complete motion or collision proof"

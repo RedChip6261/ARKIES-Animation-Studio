@@ -588,14 +588,22 @@
       "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
       "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
       "evidence": "output/vishakha/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
-      "status": "RED_DYNAMIC_RESIDUAL",
-      "before": null,
-      "after": {
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
         "verdict": "RED",
         "frames": 48,
         "failed_frames": 37,
         "max_raw_self": 13,
         "max_raw_cross": 49,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
         "native_pose_corrective_keys": 0,
         "actual_geometry_sha": "a43a805b6aa79de0ac535fed2feb6fa68228af7c335badfe27138553ca559136"
       },
@@ -608,14 +616,22 @@
       "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
       "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
       "evidence": "output/healer/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
-      "status": "RED_DYNAMIC_RESIDUAL",
-      "before": null,
-      "after": {
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
         "verdict": "RED",
         "frames": 48,
         "failed_frames": 32,
         "max_raw_self": 15,
         "max_raw_cross": 10,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
+        "max_raw_cross": 0,
         "native_pose_corrective_keys": 0,
         "actual_geometry_sha": "1572b3b29b6d7eac14e72073104ac1c26aeeabe53d509221785cf1c71e20ffc7"
       },
@@ -628,13 +644,21 @@
       "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
       "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
       "evidence": "output/family_b/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
-      "status": "RED_DYNAMIC_RESIDUAL",
-      "before": null,
-      "after": {
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
+      "before": {
         "verdict": "RED",
         "frames": 48,
         "failed_frames": 28,
         "max_raw_self": 12,
+        "max_raw_cross": 0,
+        "native_pose_corrective_keys": 0,
+        "actual_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
+      },
+      "after": {
+        "verdict": "PASS",
+        "frames": 48,
+        "failed_frames": 0,
+        "max_raw_self": 0,
         "max_raw_cross": 0,
         "native_pose_corrective_keys": 0,
         "actual_geometry_sha": "24fe7e591de9af2f92d610dbf36348fd549817123687a16b2663d4d32805083d"
@@ -648,15 +672,15 @@
       "technical_cause": "Actual pose evaluation exposed unsupported near-arm torso/garment weights or distal thumb influences; some garment creases need local pose correction.",
       "implemented_native_correction": "Actual skin triangle support for blouse, independent axial pallu support, geodesic torso and distal palm/digit support corrections where verified; bounded native pose-space corrective keys for local remaining cloth folds where present.",
       "evidence": "output/family_d/reach_diagnostic_QA.json, actual 48-frame two-angle render and editable native action",
-      "status": "RED_DYNAMIC_RESIDUAL",
+      "status": "RESOLVED_EXACT_48_FRAME_SCOPE_ONLY",
       "before": null,
       "after": {
-        "verdict": "RED",
+        "verdict": "PASS",
         "frames": 48,
-        "failed_frames": 15,
-        "max_raw_self": 1,
+        "failed_frames": 0,
+        "max_raw_self": 0,
         "max_raw_cross": 0,
-        "native_pose_corrective_keys": 0,
+        "native_pose_corrective_keys": 15,
         "actual_geometry_sha": "a88f9a06b6f8381bb5ad9cceb4218a4118fb03c2765e436a458923352ac8cdca"
       },
       "user_artistic_approval": false

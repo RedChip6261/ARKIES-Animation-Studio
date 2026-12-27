@@ -1,0 +1,162 @@
+{
+  "role": "family_b",
+  "source_vertices": 113545,
+  "source_faces": 109446,
+  "actual_objects": 12,
+  "actual_vertices": 113545,
+  "actual_faces": 109446,
+  "actual_quads": 109078,
+  "section_report": [
+    {
+      "weight_check": {
+        "vertex_groups": 49,
+        "min_weight_sum": 0.9999998802693888,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Anatomy \u2022 integrated CC0 body and original head",
+      "verts": 20024,
+      "faces": 20176,
+      "quads": 19848
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow -1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow 1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 sculpt details mouth and nose",
+      "verts": 8268,
+      "faces": 8008,
+      "quads": 8008
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 individual rooted moustache fibers",
+      "verts": 11000,
+      "faces": 9900,
+      "quads": 9900
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear -1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear 1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Hair \u2022 individual sculpted scalp",
+      "verts": 23876,
+      "faces": 22560,
+      "quads": 22560
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 12,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "verts": 1803,
+      "faces": 1732,
+      "quads": 1692
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 4,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "verts": 14688,
+      "faces": 14544,
+      "quads": 14544
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 4,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 fitted waist edging",
+      "verts": 1728,
+      "faces": 1584,
+      "quads": 1584
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 11,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+      "verts": 18834,
+      "faces": 18504,
+      "quads": 18504
+    }
+  ],
+  "static_only": false,
+  "rigging": {
+    "rest_max_deviation_m": 2.1950781140709273e-07,
+    "bones": 49,
+    "finger_bones": 30,
+    "candidate_joint_limits": 32,
+    "accessory_binding": "case rigid pelvis, pendant/bundle rigid chest, bangles rigid side forearm, ties remain review deform",
+    "r-forearm": {
+      "angle_rad": 0.16,
+      "vertices_displaced_over_0.1mm": 2018,
+      "max_displacement_m": 0.06865066919794766
+    },
+    "r-finger-2-2": {
+      "angle_rad": 0.28,
+      "vertices_displaced_over_0.1mm": 307,
+      "max_displacement_m": 0.014555463576587218
+    }
+  },
+  "dynamic_acceptance": "RED; no complete motion or collision proof"
+}

@@ -1,0 +1,82 @@
+{
+  "role": "chinni",
+  "geometry_sha": "164efcb8dece4dcc5dd1ab3a84ab6605d5ed902bf0da4fe9c4f331d8afa01af7",
+  "frames": [
+    {
+      "frame": 1,
+      "native_blink_value": 0.0,
+      "expected_value": 0.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 2,
+      "native_blink_value": 0.0,
+      "expected_value": 0.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 3,
+      "native_blink_value": 0.18000000715255737,
+      "expected_value": 0.18,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 4,
+      "native_blink_value": 0.6499999761581421,
+      "expected_value": 0.65,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 5,
+      "native_blink_value": 1.0,
+      "expected_value": 1.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 6,
+      "native_blink_value": 1.0,
+      "expected_value": 1.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 7,
+      "native_blink_value": 0.7599999904632568,
+      "expected_value": 0.76,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 8,
+      "native_blink_value": 0.3799999952316284,
+      "expected_value": 0.38,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 9,
+      "native_blink_value": 0.07999999821186066,
+      "expected_value": 0.08,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 10,
+      "native_blink_value": 0.0,
+      "expected_value": 0.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 11,
+      "native_blink_value": 0.0,
+      "expected_value": 0.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    },
+    {
+      "frame": 12,
+      "native_blink_value": 0.0,
+      "expected_value": 0.0,
+      "native_target_error_m": 3.3333023452541966e-08
+    }
+  ],
+  "fps": 24,
+  "actual_frames": 12,
+  "max_native_target_error_m": 3.3333023452541966e-08,
+  "scope": "Actual native linked shape animation only; separate visual close/open inspection required."
+}

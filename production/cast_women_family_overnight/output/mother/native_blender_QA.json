@@ -1,0 +1,263 @@
+{
+  "role": "mother",
+  "source_vertices": 104561,
+  "source_faces": 101754,
+  "actual_objects": 12,
+  "actual_vertices": 104561,
+  "actual_faces": 101754,
+  "actual_quads": 101296,
+  "section_report": [
+    {
+      "weight_check": {
+        "vertex_groups": 49,
+        "min_weight_sum": 0.9999999142139497,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Anatomy \u2022 integrated CC0 body and original head",
+      "verts": 19944,
+      "faces": 20096,
+      "quads": 19768
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow -1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 eye, lids, brow 1",
+      "verts": 5796,
+      "faces": 5395,
+      "quads": 5395
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 sculpt details mouth and nose",
+      "verts": 5772,
+      "faces": 5544,
+      "quads": 5544
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear -1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 ear 1",
+      "verts": 866,
+      "faces": 824,
+      "quads": 824
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Hair \u2022 individual sculpted scalp",
+      "verts": 23876,
+      "faces": 22560,
+      "quads": 22560
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Hair \u2022 three woven braids with tapered tail",
+      "verts": 4928,
+      "faces": 4886,
+      "quads": 4886
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 1,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0
+      },
+      "name": "Face \u2022 small traditional kumkum",
+      "verts": 442,
+      "faces": 416,
+      "quads": 416
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 12,
+        "min_weight_sum": 0.9999999999999998,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "verts": 1674,
+      "faces": 1600,
+      "quads": 1556
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 4,
+        "min_weight_sum": 0.9999999999999997,
+        "max_weight_sum": 1.0000000000000002
+      },
+      "name": "Wardrobe \u2022 connected native woven skirt and continuous pallu",
+      "verts": 33449,
+      "faces": 33062,
+      "quads": 32976
+    },
+    {
+      "weight_check": {
+        "vertex_groups": 2,
+        "min_weight_sum": 1.0,
+        "max_weight_sum": 1.0,
+        "rigid_attachment": true
+      },
+      "name": "Wardrobe \u2022 small fitted wrist bangles",
+      "verts": 1152,
+      "faces": 1152,
+      "quads": 1152
+    }
+  ],
+  "static_only": false,
+  "rigging": {
+    "rest_max_deviation_m": 1.9082797281243946e-07,
+    "bones": 49,
+    "finger_bones": 30,
+    "candidate_joint_limits": 32,
+    "accessory_binding": "case rigid pelvis, pendant/bundle rigid chest, bangles rigid side forearm, ties remain review deform",
+    "r-forearm": {
+      "angle_rad": 0.16,
+      "vertices_displaced_over_0.1mm": 2067,
+      "max_displacement_m": 0.06319910107306403
+    },
+    "r-finger-2-2": {
+      "angle_rad": 0.28,
+      "vertices_displaced_over_0.1mm": 315,
+      "max_displacement_m": 0.012808361466748025
+    },
+    "connected_sari_weight_transfer": {
+      "role": "mother",
+      "selected_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe",
+      "source_geometry_sha": "8293a84c8dcf6876f6e3ee0e5c176fb3ec6ecffdd6e7ac3b1fb7a040b840d0fc",
+      "actual_rest_max_error_m": 1.9082797281243946e-07,
+      "support": {
+        "Anatomy \u2022 integrated CC0 body and original head": {
+          "binding": "actual arm-centerline classified trunk support; arm contamination removed with smooth shoulder/waist transitions",
+          "changed_body_weights": 2032,
+          "groups": 49,
+          "min_weight_sum": 0.9999998807907104,
+          "max_weight_sum": 1.0000001192092896
+        },
+        "Face \u2022 eye, lids, brow -1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 eye, lids, brow 1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 sculpt details mouth and nose": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 ear -1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 ear 1": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Hair \u2022 individual sculpted scalp": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Hair \u2022 three woven braids with tapered tail": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Face \u2022 small traditional kumkum": {
+          "binding": "original exact native support",
+          "groups": 1,
+          "min_weight_sum": 1.0,
+          "max_weight_sum": 1.0
+        },
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckline": {
+          "binding": "barycentric actual native body surface support",
+          "groups": 12,
+          "min_weight_sum": 0.9999998807907104,
+          "max_weight_sum": 1.0000001192092896
+        },
+        "Wardrobe \u2022 connected native woven skirt and continuous pallu": {
+          "binding": "native original skirt topology support; continuous upper pallu pelvis/spine/chest anatomical support; shared native seam",
+          "groups": 5,
+          "min_weight_sum": 0.9999999403953552,
+          "max_weight_sum": 1.0
+        },
+        "Wardrobe \u2022 small fitted wrist bangles": {
+          "binding": "original exact native support",
+          "groups": 4,
+          "min_weight_sum": 0.9999999403953552,
+          "max_weight_sum": 1.0000001192092896
+        }
+      }
+    },
+    "hand_support_transfer": {
+      "role": "mother_hand_support_trial",
+      "source_geometry_sha": "42658ccc0f420437703ca0de8474e4c00bfd70a64f573d7cd23f49f6360340fe",
+      "actual_rest_delta_m": 1.9082797281243946e-07,
+      "actual_changed_body_vertex_weights": 814,
+      "sides": {
+        "r": {
+          "affected_native_vertices": 1630,
+          "fully_local_hand_vertices": 1566,
+          "distal_threshold_m": 0.018
+        },
+        "l": {
+          "affected_native_vertices": 1630,
+          "fully_local_hand_vertices": 1566,
+          "distal_threshold_m": 0.018
+        }
+      },
+      "exact_source_positions_unchanged": true
+    }
+  },
+  "dynamic_acceptance": "RED; no complete motion or collision proof"
+}

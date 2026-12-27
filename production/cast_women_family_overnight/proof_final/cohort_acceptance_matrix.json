@@ -25,9 +25,9 @@
     "connected_native_cloth_static_pass": 5,
     "human_source_indexed_closed_blink": 11,
     "native_reach_48frames_same_source": 11,
-    "native_reach_48frames_scope_pass": 6,
+    "native_reach_48frames_scope_pass": 11,
     "native_reach_48frames_actual_encoded": 11,
-    "native_blink_motion_12frames_exact": 2,
+    "native_blink_motion_12frames_exact": 12,
     "hand_24frames_scope_pass": 12,
     "hand_24fps_actual_encoded": 12,
     "user_artistic_approval": 0,
@@ -45,7 +45,7 @@
     "Turnarounds same studio lighting/camera directions, not exact locked hero style. Five sari-like designs now have actual connected single-cloth native tuck, no duplicate waist ring, but fabric still simplified and sometimes visibly rigid/straight.",
     "All new native assets require character/art approval before storyboard or production episode integration.",
     "Separate scoped 24-frame fingers and 48-frame actual explanatory reach wherever recorded; native local action-specific corrective keys only in the tested gesture. Full-body interaction, arbitrary clothing dynamics, continuity, walking, object contact and Telugu viseme animation not approved.",
-    "No actual WebGL screenshot: actual Three.js Node r180 scene and PerspectiveCamera projection were consumed by the C++ z-buffer/shading raster. GLB/source topology and camera cross-check measured, browser binary unavailable.",
+    "Exact static geometry GLBs (not skinned/animated GLBs) feed actual Three.js Node r180 scene and PerspectiveCamera projection into C++ z-buffer/shading raster. Browser WebGL screenshot unavailable; native Blender .blend retains editable rigs/actions.",
     "Experimental Chinni Eevee toon pass was visually too flat; not used to establish production visual acceptance."
   ],
   "rows": [
@@ -98,7 +98,7 @@
       "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "tata",
@@ -205,7 +205,7 @@
       "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "mother",
@@ -257,7 +257,7 @@
       "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "sister",
@@ -308,7 +308,7 @@
       "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 26,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "vishakha",
@@ -354,12 +354,12 @@
       "connected_cloth_shared_native_waist_vertices": null,
       "human_source_indexed_closed_blink": true,
       "native_reach_48frames_same_source": true,
-      "native_reach_48frames_scope_pass": false,
+      "native_reach_48frames_scope_pass": true,
       "native_reach_48frames_actual_encoded": true,
-      "native_reach_max_raw_self": 13,
-      "native_reach_max_raw_cross": 49,
+      "native_reach_max_raw_self": 0,
+      "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "healer",
@@ -406,12 +406,12 @@
       "connected_cloth_shared_native_waist_vertices": null,
       "human_source_indexed_closed_blink": true,
       "native_reach_48frames_same_source": true,
-      "native_reach_48frames_scope_pass": false,
+      "native_reach_48frames_scope_pass": true,
       "native_reach_48frames_actual_encoded": true,
-      "native_reach_max_raw_self": 15,
-      "native_reach_max_raw_cross": 10,
+      "native_reach_max_raw_self": 0,
+      "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "family_a",
@@ -463,7 +463,7 @@
       "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 28,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "family_b",
@@ -509,12 +509,12 @@
       "connected_cloth_shared_native_waist_vertices": null,
       "human_source_indexed_closed_blink": true,
       "native_reach_48frames_same_source": true,
-      "native_reach_48frames_scope_pass": false,
+      "native_reach_48frames_scope_pass": true,
       "native_reach_48frames_actual_encoded": true,
-      "native_reach_max_raw_self": 12,
+      "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "family_c",
@@ -562,12 +562,12 @@
       "connected_cloth_shared_native_waist_vertices": 16,
       "human_source_indexed_closed_blink": true,
       "native_reach_48frames_same_source": true,
-      "native_reach_48frames_scope_pass": false,
+      "native_reach_48frames_scope_pass": true,
       "native_reach_48frames_actual_encoded": true,
-      "native_reach_max_raw_self": 21,
+      "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
-      "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_reach_action_specific_pose_corrective_keys": 13,
+      "native_blink_motion_12frames_exact": true
     },
     {
       "role": "family_d",
@@ -612,11 +612,11 @@
       "connected_cloth_shared_native_waist_vertices": null,
       "human_source_indexed_closed_blink": true,
       "native_reach_48frames_same_source": true,
-      "native_reach_48frames_scope_pass": false,
+      "native_reach_48frames_scope_pass": true,
       "native_reach_48frames_actual_encoded": true,
-      "native_reach_max_raw_self": 1,
+      "native_reach_max_raw_self": 0,
       "native_reach_max_raw_cross": 0,
-      "native_reach_action_specific_pose_corrective_keys": 0,
+      "native_reach_action_specific_pose_corrective_keys": 15,
       "native_blink_motion_12frames_exact": true
     },
     {
@@ -668,7 +668,7 @@
       "native_reach_max_raw_self": null,
       "native_reach_max_raw_cross": null,
       "native_reach_action_specific_pose_corrective_keys": 0,
-      "native_blink_motion_12frames_exact": false
+      "native_blink_motion_12frames_exact": true
     }
   ]
 }
