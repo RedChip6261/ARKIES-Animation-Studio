@@ -1,0 +1,104 @@
+{
+  "body_skin_component_vertex_count": 13380,
+  "cloth_body_bvh_overlap_pairs": 0,
+  "cloth_nonadjacent_self_bvh_overlap_pairs": 1049,
+  "approval": false,
+  "mode": "native static review; not animation ready",
+  "source_sha256": "5e1b9517a85db406014b461552269dbfd49323e0ff758453f989b07f3a927095",
+  "preferred_material_source_sha256": "bbca7817e31926f24d36e8b524d0f9687edb463f9d6ef4b5cbe30293f986ffba",
+  "source_rig_bones": 163,
+  "source_body_evaluated_vertices": 13380,
+  "forearm_shape_key_modified_vertices": 1124,
+  "saree_panel_dimensions": [
+    412,
+    39
+  ],
+  "saree_vertices": 16068,
+  "saree_faces": 15618,
+  "panel_topologically_one_open_connected_rectangle": true,
+  "border_materials": [
+    "Lakshmi matte forest handloom saree",
+    "Lakshmi muted golden ochre border",
+    "Lakshmi fine dark border stripe"
+  ],
+  "source_panel_vertices_negative_signed_distance_0_5mm": 0,
+  "source_panel_minimum_signed_distance_m": 0.007237249577883631,
+  "by_segment": {
+    "tucked_front_pleats": {
+      "vertices": 2496,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.030145135217480856
+    },
+    "shoulder_roll_front": {
+      "vertices": 858,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.01018074739840813
+    },
+    "hanging_pallu_end": {
+      "vertices": 2652,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.011932076362427324
+    },
+    "hip_tuck_to_pallu": {
+      "vertices": 468,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.011981493356870487
+    },
+    "gathered_hip_transition": {
+      "vertices": 1482,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.011908712156582624
+    },
+    "waist_hem_wrap": {
+      "vertices": 4485,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.007237249577883631
+    },
+    "shoulder_roll_back": {
+      "vertices": 858,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.009645248297601938
+    },
+    "cross_chest_pallu": {
+      "vertices": 2769,
+      "below_surface_0_5mm": 0,
+      "minimum_signed_distance_m": 0.010775381844723597
+    }
+  },
+  "hair_cap_nearest_dist_mm": [
+    2.520123263821006,
+    7.395097985863686
+  ],
+  "native_sha256": "a05a52c29e8ae412d4abc888a02ea64f4355a95aaf74d1b29df66e3a02d28c45",
+  "not_validated": [
+    "face style match",
+    "cloth self-intersection and collision in motion",
+    "static cloth overlaps between surfaces",
+    "head/face animation",
+    "hand silhouette approval",
+    "actual render visual quality"
+  ],
+  "self_overlap_locations": {
+    "hanging_pallu_end <-> waist_hem_wrap": 47,
+    "hanging_pallu_end <-> hanging_pallu_end": 164,
+    "tucked_front_pleats <-> tucked_front_pleats": 259,
+    "gathered_hip_transition <-> waist_hem_wrap": 36,
+    "gathered_hip_transition <-> gathered_hip_transition": 79,
+    "cross_chest_pallu <-> waist_hem_wrap": 42,
+    "cross_chest_pallu <-> gathered_hip_transition": 57,
+    "gathered_hip_transition <-> hip_tuck_to_pallu": 110,
+    "cross_chest_pallu <-> hip_tuck_to_pallu": 48,
+    "hip_tuck_to_pallu <-> waist_hem_wrap": 32,
+    "hip_tuck_to_pallu <-> hip_tuck_to_pallu": 22,
+    "shoulder_roll_front <-> shoulder_roll_front": 92,
+    "shoulder_roll_back <-> shoulder_roll_front": 38,
+    "shoulder_roll_back <-> shoulder_roll_back": 23
+  },
+  "visual_QA": {
+    "front": "V2 no pasted gold waist strip; actual old gold pallu and hem edges remain but artificial front pleats, flat face, abrupt tucked geometry and stiff pose.",
+    "threequarter": "Visible waist breaks / excessively compressed folds; cut-off face silhouette and short sparse helmet-like grey hair.",
+    "side": "Back pallu drapes off shoulder and bulges, skirt follows knee contours mechanically; face silhouette unconvincing.",
+    "gate": "RED_REJECTED_NATIVE_STYLE_AND_SELF_OVERLAP",
+    "motion": "Not run; cloth animation not verified."
+  }
+}
