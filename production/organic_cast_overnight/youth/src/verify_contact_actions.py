@@ -1,0 +1,40 @@
+"""Reopen persisted native action library and independently evaluate each
+contact-corrected animation pose at its keyframe, save exact C++ packet."""
+import bpy,sys,math,json,numpy as np
+from pathlib import Path
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+role=sys.argv[sys.argv.index('--')+1];o=Path(__file__).resolve().parents[1]/'output'/role
+R=json.load(open(o/'native.json'));source=np.load(o/'native_eval.npz')
+report=json.load(open(o/'contact_solver.json'))
+arm=next(x for x in bpy.data.objects if x.type=='ARMATURE')
+body=next(x for x in bpy.data.objects if x.type=='MESH' and x.name.startswith('Anatomy'))
+def evalpts(obj):
+ m=obj.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
+ q=np.empty(len(m.vertices)*3,np.float32);m.vertices.foreach_get('co',q)
+ return q.reshape(-1,3)
+bf=[tuple(x.vertices)for x in body.data.polygons];fsets=[set(x)for x in bf]
+proof=[]
+for i,t in enumerate(report['tests']):
+ if not t['pass']:continue
+ act='Contact-safe '+t['primary']+' '+str(t['degrees'])+' deg'
+ if act not in bpy.data.actions:raise RuntimeError('Missing persisted action '+act)
+ arm.animation_data.action=bpy.data.actions[act];bpy.context.scene.frame_set(1);bpy.context.view_layer.update()
+ angle=math.degrees(arm.pose.bones[t['primary']].rotation_euler[t['axis']])
+ assert abs(angle-t['degrees'])<1.e-4,(angle,t['degrees'])
+ P=source['p'].copy()
+ for sec in R['sections']:
+  n,a,b,*_=sec
+  obj=bpy.data.objects[n]
+  P[a:a+b]=evalpts(obj)
+ tree=BVHTree.FromPolygons([Vector(v)for v in evalpts(body)],bf,all_triangles=False,epsilon=0)
+ sp=sum(i<j and not fsets[i].intersection(fsets[j])for i,j in tree.overlap(tree))
+ cloth={}
+ for ob in bpy.data.objects:
+  if ob.type!='MESH' or not ob.name.startswith(('Wardrobe','Royal','Envoy','Athlete')):continue
+  q=evalpts(ob);f=[tuple(v.vertices)for v in ob.data.polygons]
+  cloth[ob.name]=len(tree.overlap(BVHTree.FromPolygons([Vector(v)for v in q],f,all_triangles=False,epsilon=0)))
+ np.savez_compressed(o/f'contact_action_{i}.npz',p=P,tri=source['tri'],c=source['c'])
+ proof.append({'action':act,'primary_angle_deg':angle,'body_self_pairs':int(sp),'body_clothing_pairs':sum(cloth.values()),'by_part':cloth,'packet':f'contact_action_{i}.npz','pass':not(sp+sum(cloth.values()))})
+(o/'contact_action_readback.json').write_text(json.dumps(proof,indent=2))
+print(proof,flush=True)

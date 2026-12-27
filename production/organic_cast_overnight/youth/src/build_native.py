@@ -1,0 +1,239 @@
+"""Editable native Blender assets, quad cages, independent armature and measured
+surface contact. Run headless production-compatible Blender 4.3.2. Rig tests are
+local deformation checks, NOT lip sync or full motion approval."""
+import bpy,numpy as np,math,json,sys,hashlib
+from pathlib import Path
+from collections import Counter,defaultdict
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+from mathutils.kdtree import KDTree
+ROOT=Path(__file__).parent.parent
+role=sys.argv[sys.argv.index('--')+1];o=ROOT/'output'/role
+r=json.load(open(o/'native.json'));z=np.load(o/'geometry.npz');P=z['p'].astype(np.float32);C=z['c'];T=z['tri'];poly=r['polygons']
+bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
+scene=bpy.context.scene;scene.render.engine='BLENDER_WORKBENCH'
+root=bpy.data.collections.new(role+' | organic candidate NOT approved');scene.collection.children.link(root)
+def mat():
+ m=bpy.data.materials.new('ARKIES individual painted surface');m.use_nodes=True;n=m.node_tree.nodes;bs=n.get('Principled BSDF');vc=n.new('ShaderNodeVertexColor');vc.layer_name='ARKIES_tint';m.node_tree.links.new(vc.outputs['Color'],bs.inputs['Base Color']);bs.inputs['Roughness'].default_value=.68
+ return m
+ma=mat();sections={}
+for k,(name,a,n,offset,count,bone) in enumerate(r['sections']):
+ faces=[[i-a for i in f]for f in poly if a<=f[0]<a+n]
+ assert all(0<=x<n for f in faces for x in f)
+ m=bpy.data.meshes.new(name);m.from_pydata(P[a:a+n].tolist(),[],faces);m.update();ob=bpy.data.objects.new(name,m);root.objects.link(ob);m.materials.append(ma)
+ attr=m.color_attributes.new(name='ARKIES_tint',type='FLOAT_COLOR',domain='POINT');rgb=C[a:a+n];linear=np.where(rgb<.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+ attr.data.foreach_set('color',np.column_stack([linear,np.ones(n)]).astype(np.float32).ravel())
+ for f in m.polygons:f.use_smooth=True
+ ob['source_range']=[a,n];ob['approval']='UNAPPROVED native candidate'
+ sections[name]=(ob,a,n,faces)
+bodyname=r['sections'][0][0];body=sections[bodyname][0]
+bodyp=P[:r['sections'][0][2]].copy();bodyf=sections[bodyname][3]
+# anatomical closure and shared face/body mesh
+edges=Counter(tuple(sorted((f[i],f[(i+1)%len(f)])))for f in bodyf for i in range(len(f)))
+skinbvh=BVHTree.FromPolygons([Vector(v)for v in bodyp],bodyf,all_triangles=False,epsilon=0)
+# Body BVH normal is measured actual source. Detect and correct true intersections
+# of authored cloth, keeping displacement at the asset level rather than masking.
+contact={}
+def garment_tree(ob,fs):
+ q=np.array([tuple(v.co)for v in ob.data.vertices],np.float32)
+ return BVHTree.FromPolygons([Vector(v)for v in q],fs,all_triangles=False,epsilon=0)
+for name,(ob,a,n,fs) in sections.items():
+ if not name.startswith(('Wardrobe','Royal','Envoy','Athlete')):continue
+ # decorative trim intentionally embeds in cloth/ornaments but should not go into body.
+ oldq=P[a:a+n].copy();q=oldq.copy()
+ pre=skinbvh.overlap(garment_tree(ob,fs))
+ min0=1.e9;inside0=0;nearest=[]
+ for v in q:
+  loc,nor,i,dist=skinbvh.find_nearest(Vector(v))
+  # signed projection only near exact source surface. Closed manifold skin winding.
+  s=(Vector(v)-loc).dot(nor) if loc is not None else 1
+  min0=min(min0,s)
+  if s<-.0001:inside0+=1
+  nearest.append(s)
+ # local body intersections on offset garment shells can be projected to actual
+ # closed body surface. Exclude signet ornament where natural overlap is intended.
+ if pre and 'signet' not in name:
+  for passn in range(3):
+   for k,v in enumerate(q):
+    loc,no,i,dist=skinbvh.find_nearest(Vector(v));signed=(Vector(v)-loc).dot(no) if loc else 1.
+    if signed<.0026 and signed>-.070:
+     direction=np.array(no);q[k]+=direction*(.0038-signed)
+   # update geometry before actual triangle overlap test
+   ob.data.vertices.foreach_set('co',q.astype(np.float32).ravel());ob.data.update()
+   post=skinbvh.overlap(garment_tree(ob,fs))
+   if not post:break
+  # Source geometry persisted so final C++ images can be regenerated from corrected native mesh.
+  P[a:a+n]=q
+ else:post=pre
+ dist=np.linalg.norm(q-oldq,axis=1)
+ contact[name]={'skin_intersections_before':len(pre),'skin_intersections_after':len(post),'inside_vertices_initial':inside0,'min_signed_initial_m':float(min0),'corrected_vertices':int(sum(dist>1.e-6)),'max_correction_m':float(dist.max(initial=0))}
+# actual independent armature joints sourced from CC0 actor-specific helpers.
+J={k:np.asarray(v,float)for k,v in r['joints'].items()}
+height=r['design']['height'];j=lambda x:Vector(J[x])
+armd=bpy.data.armatures.new(role+' independent skeleton');arm=bpy.data.objects.new(role+' | articulated rig',armd);root.objects.link(arm)
+bpy.context.view_layer.objects.active=arm;arm.select_set(True);bpy.ops.object.mode_set(mode='EDIT')
+B=[]
+def bone(n,a,b,parent=None):
+ a=Vector(a);b=Vector(b)
+ if (b-a).length<.001:return
+ x=armd.edit_bones.new(n);x.head=a;x.tail=b
+ if parent and parent in armd.edit_bones:x.parent=armd.edit_bones[parent]
+ B.append((n,np.array(a),np.array(b)))
+pel=j('joint-pelvis');neck=j('joint-neck');head=j('joint-head')
+s1=pel.lerp(neck,.28);s2=pel.lerp(neck,.61);s3=neck
+bone('Pelvis',pel-Vector((0,0,.045)),s1);bone('Spine',s1,s2,'Pelvis');bone('Chest',s2,s3,'Spine');bone('Neck',neck,head,'Chest');bone('Head',head,Vector((0,head.y,height)),'Neck')
+for side in ['l','r']:
+ pre=side.upper();sh=j('joint-'+side+'-shoulder');el=j('joint-'+side+'-elbow');wr=j('joint-'+side+'-hand');ha=j('joint-'+side+'-hand-2');hi=j('joint-'+side+'-upper-leg');kn=j('joint-'+side+'-knee');an=j('joint-'+side+'-ankle')
+ bone(pre+'Shoulder',neck,sh,'Chest');bone(pre+'UpperArm',sh,el,pre+'Shoulder');bone(pre+'Forearm',el,wr,pre+'UpperArm');bone(pre+'Hand',wr,ha,pre+'Forearm')
+ for digit in range(1,6):
+  for seg in range(1,4):
+   a='joint-'+side+f'-finger-{digit}-{seg}';b='joint-'+side+f'-finger-{digit}-{seg+1}'
+   if a in J and b in J:bone(f'{pre}Finger{digit}_{seg}',j(a),j(b),pre+'Hand' if seg==1 else f'{pre}Finger{digit}_{seg-1}')
+ bone(pre+'Thigh',hi,kn,'Pelvis');bone(pre+'Shin',kn,an,pre+'Thigh')
+ f='joint-'+side+'-foot-2';bone(pre+'Foot',an,j(f) if f in J else an+Vector((0,-.11,-.02)),pre+'Shin')
+bpy.ops.object.mode_set(mode='OBJECT')
+names=[x[0]for x in B];headcut=float(r['neck_plane'])
+def weights_for(q,body=False,restrict=None):
+ q=np.asarray(q,float);dist=[]
+ for name,a,b in B:
+  d=b-a;t=np.clip(((q-a)@d)/np.dot(d,d),0,1);dd=np.linalg.norm(q-(a+t[:,None]*d),axis=1)
+  # regional costs discourage opposite-side influence, torso-to-fingers
+  if name.startswith('L') and name not in ['Leg']:dd+=(q[:,0]<-.012)*.20
+  if name.startswith('R'):dd+=(q[:,0]>.012)*.20
+  if 'Finger' in name:dd+=(q[:,2]>neck.z-.03)*.2
+  dist.append(dd)
+ dist=np.asarray(dist).T
+ if restrict:
+  for i,n in enumerate(names):
+   if not restrict(n):dist[:,i]+=2.
+ nearest=dist.argmin(1);w=np.zeros_like(dist)
+ for i,jj in enumerate(nearest):
+  n=names[jj];d=dist[i].copy()
+  if 'Finger' in n:
+   side=n[0];digit=n.split('_')[0];allow=[k for k,nn in enumerate(names) if nn.startswith(digit+'_') or nn==side+'Hand']
+  elif n.endswith(('Hand','Forearm','UpperArm','Shoulder')):
+   side=n[0];allow=[k for k,nn in enumerate(names) if nn in [side+'Hand',side+'UpperArm',side+'Forearm',side+'Shoulder','Chest'] or (n.endswith('Hand') and nn.startswith(side+'Finger') and nn.endswith('_1'))]
+  elif n.startswith(('L','R')) and n.endswith(('Thigh','Shin','Foot')):
+   side=n[0];allow=[k for k,nn in enumerate(names) if nn in [side+'Thigh',side+'Shin',side+'Foot','Pelvis']]
+  else:allow=[k for k,nn in enumerate(names) if nn in ['Pelvis','Spine','Chest','Neck','Head','LShoulder','RShoulder']]
+  if restrict:allow=[k for k in allow if restrict(names[k])] or [jj]
+  ii=sorted(allow,key=lambda k:d[k])[:4]
+  sigma=.005 if 'Finger' in n else .017
+  val=(d[ii]+sigma)**-4;val/=val.sum();w[i,ii]=val
+  if body and q[i,2]>headcut+.024:
+   # all original face/head forms move rigidly with primary Head bone
+   w[i,:]=0;w[i,names.index('Head')]=1
+  elif body and q[i,2]>headcut-.018:
+   t=np.clip((q[i,2]-(headcut-.018))/.042,0,1)
+   w[i,:]*=(1-t);w[i,names.index('Head')]+=t
+ return w
+W=weights_for(bodyp,True)
+# Smooth actual topological neighbours, never nearest spatial unrelated surfaces.
+# This corrects abrupt weight discontinuity near elbow/wrist/finger creases.
+# Conserve normalized weights and head rigid identity.
+ei=np.array(list(edges),np.int32);src=np.r_[ei[:,0],ei[:,1]];dst=np.r_[ei[:,1],ei[:,0]]
+degree=np.bincount(src,minlength=len(bodyp)).clip(1)
+mask=np.flatnonzero(bodyp[:,2]<headcut+.024)
+originalW=W.copy()
+for itr in range(8):
+ avg=np.zeros_like(W);np.add.at(avg,src,W[dst]);avg/=degree[:,None]
+ W[mask]=.48*W[mask]+.52*avg[mask]
+ # No influence on opposite fingers/limbs; adjacency only affects true joined skin.
+ W[bodyp[:,2]>headcut+.024]=originalW[bodyp[:,2]>headcut+.024]
+ W/=W.sum(1)[:,None]
+
+def attach(ob,w):
+ groups=[ob.vertex_groups.new(name=n)for n in names]
+ for i,row in enumerate(w):
+  for k in np.where(row>1e-6)[0]:groups[k].add([i],float(row[k]),'REPLACE')
+ mod=ob.modifiers.new('Independent normalized skinning','ARMATURE');mod.object=arm;mod.use_deform_preserve_volume=True;ob.parent=arm
+ return groups
+attach(body,W)
+def transfer(q,restrict=None):
+ ww=np.zeros((len(q),len(names)),float);allowed=np.ones(len(names),bool) if restrict is None else np.array([restrict(n)for n in names],bool)
+ for i,x in enumerate(q):
+  loc,no,fi,dist=skinbvh.find_nearest(Vector(x))
+  ids=np.asarray(bodyf[fi],int) if fi is not None else None
+  if ids is not None:
+   ds=np.linalg.norm(bodyp[ids]-np.asarray(loc),axis=1);coef=(ds+.0015)**-2;coef/=coef.sum()
+   row=coef@W[ids];row[~allowed]=0
+   ss=row.sum()
+   if ss>1.e-7:ww[i]=row/ss;continue
+  ww[i]=weights_for(np.asarray([x]),restrict=restrict)[0]
+ return ww
+for name,(ob,a,n,fs) in sections.items():
+ if ob==body:continue
+ q=P[a:a+n]
+ if name.startswith(('Face','Hair')):
+  ww=np.zeros((n,len(names)));ww[:,names.index('Head')]=1
+ elif 'signet' in name and 'RFinger2_1' in names:
+  ww=np.zeros((n,len(names)));ww[:,names.index('RFinger2_1')]=1
+ elif any(x in name for x in ['belt','seal clasp','tied waist sash']):
+  ww=np.zeros((n,len(names)));ww[:,names.index('Pelvis')]=1
+ elif any(x in name for x in ['flared','hem woven','leg fabric']):
+  ww=transfer(q,restrict=lambda n:n in ['Pelvis','Spine','Chest','LThigh','RThigh','LShin','RShin','LFoot','RFoot'])
+ else:ww=transfer(q)
+ attach(ob,ww)
+# editable body/head, independent per-view and per-bone; expression shape keys
+# on the closed mouth are still not a phoneme/lip-sync solution.
+for name,(ob,a,n,fs) in sections.items():
+ if 'Face • eye' in name:
+  ob.shape_key_add(name='Basis',from_mix=False);key=ob.shape_key_add(name='Blink study',from_mix=False)
+  pp=P[a:a+n];eye_z=float(r['neck_plane'])+.532*(height-float(r['neck_plane']))
+  mask=np.abs(pp[:,2]-eye_z)<.014
+  for i in np.where(mask)[0]:
+   key.data[i].co.z=eye_z+.07*(pp[i,2]-eye_z)
+  key.slider_min=0;key.slider_max=1
+# Scene evaluation of original, simple targeted pose and neutral restore.
+def evalpts(obj):
+ dg=bpy.context.evaluated_depsgraph_get();eo=obj.evaluated_get(dg);pp=np.empty(len(eo.data.vertices)*3,dtype=np.float32);eo.data.vertices.foreach_get('co',pp);return pp.reshape(-1,3)
+bpy.context.view_layer.update()
+rest=evalpts(body);resterr=float(np.max(np.abs(rest-bodyp)))
+tests=[]
+pose_packet=None
+def pose_contacts():
+ dp=evalpts(body);B=BVHTree.FromPolygons([Vector(x)for x in dp],bodyf,all_triangles=False,epsilon=0)
+ result={}
+ for name,(ob,a,n,fs) in sections.items():
+  if not name.startswith(('Wardrobe','Royal','Envoy','Athlete')):continue
+  q=evalpts(ob);tree=BVHTree.FromPolygons([Vector(x)for x in q],fs,all_triangles=False,epsilon=0)
+  count=len(B.overlap(tree));result[name]=count
+ return result
+for n,deg,axis in [('RFinger2_2',23,0),('LFinger3_2',22,0),('RForearm',17,0),('LUpperArm',13,2),('RForearm',-12,0)]:
+ if n not in arm.pose.bones:continue
+ pb=arm.pose.bones[n];pb.rotation_mode='XYZ';pb.rotation_euler[axis]=math.radians(deg);bpy.context.view_layer.update()
+ now=evalpts(body);delta=np.linalg.norm(now-rest,axis=1);direct=W[:,names.index(n)]>.20
+ tests.append(dict(bone=n,degrees=deg,affected=int((delta>.0002).sum()),direct_vertices=int(direct.sum()),max_mm=float(delta.max()*1000),direct_max_mm=float(delta[direct].max(initial=0)*1000),opposite_drift_mm=float(delta[(bodyp[:,0]>0.018 if n.startswith('R') else bodyp[:,0]<-.018)].max(initial=0)*1000),body_clothing_contacts=pose_contacts()))
+ if n=='RFinger2_2':
+  pose_packet=P.copy()
+  for name,(ob,a,count,fs) in sections.items():pose_packet[a:a+count]=evalpts(ob)
+ pb.rotation_euler[axis]=0;bpy.context.view_layer.update()
+neutralerr=float(np.max(np.abs(evalpts(body)-rest)))
+# ensure actual final native geometry / C++ render packet match at neutral
+for name,(ob,a,n,fs) in sections.items():
+ p=evalpts(ob)
+ assert p.shape==(n,3)
+ P[a:a+n]=p
+np.savez_compressed(o/'native_eval.npz',p=P.astype(np.float32),tri=T,c=C)
+if pose_packet is not None:np.savez_compressed(o/'finger_pose_eval.npz',p=pose_packet.astype(np.float32),tri=T,c=C)
+# actual Blender camera rig for use, no animation rendered during body sculpt.
+scene.camera=None
+bpy.ops.object.camera_add(location=(2.5,-4,height*.55))
+cam=bpy.context.object;cam.rotation_euler=(Vector((0,0,height*.52))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=height*1.20;scene.camera=cam
+scene.render.resolution_x=800;scene.render.resolution_y=1000;scene.render.resolution_percentage=100;scene.display.shading.light='STUDIO';scene.display.shading.color_type='VERTEX';scene.display.shading.show_shadows=True;scene.display.shading.show_cavity=True
+scene['review']='Character candidate. No user approval. Full dynamic cloth, body acting, facial phonemes unverified.'
+arm.show_in_front=True
+# maintain original main file and preserve separate model assets.
+bpy.ops.object.select_all(action='DESELECT');bpy.context.view_layer.objects.active=body;body.select_set(True)
+bpy.ops.wm.save_as_mainfile(filepath=str(o/(role+'_candidate.blend')),compress=True)
+parent=list(range(len(bodyp)))
+def find(i):
+ while parent[i]!=i:parent[i]=parent[parent[i]];i=parent[i]
+ return i
+for a,b in edges:
+ a=find(a);b=find(b)
+ if a!=b:parent[b]=a
+body_components=len({find(i)for i in range(len(parent))})
+report=dict(role=role,body_connected_components=body_components,integrated_body_vertices=len(bodyp),integrated_body_polygons=len(bodyf),body_boundary_edges=int(sum(v==1 for v in edges.values())),body_nonmanifold_edges=int(sum(v!=2 for v in edges.values())),body_quad_ratio=sum(len(f)==4 for f in bodyf)/len(bodyf),body_geometry='Measured edge graph components; all neck vertices bridged by shared indices.',bone_count=len(names),finger_bones=sum('Finger' in n for n in names),nonzero_weight_vertices=int((W.sum(1)>0).sum()),max_normalization_error=float(np.max(np.abs(W.sum(1)-1))),neutral_rest_error_m=resterr,neutral_restore_error_m=neutralerr,pose_tests=tests,contact=contact,remaining_body_contact_pairs=sum(x['skin_intersections_after']for x in contact.values()),native_eval_SHA=hashlib.sha256(P.tobytes()+T.tobytes()).hexdigest(),limitations=['Native skin/cloth contact at rest and targeted bone deflection only. Actual five targeted arm/finger-pose body contact checks measured; full locomotion/seated cloth/collision and expression visemes remain unverified.','Face blink study is a preliminary shape key, not a full facial rig.','Still aesthetic pending user review.'])
+(o/'native_qa.json').write_text(json.dumps(report,indent=2))
+print('NATIVE',role,report['bone_count'],report['body_boundary_edges'],report['remaining_body_contact_pairs'],report['neutral_restore_error_m'],flush=True)
