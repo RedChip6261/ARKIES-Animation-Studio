@@ -1,0 +1,5570 @@
+[
+  {
+    "id": "tata",
+    "anatomy": {
+      "basis": "bible: stooped, limping, white stubble",
+      "heightM": 1.63,
+      "weightKg": 54,
+      "physique": "thin elderly frame, forward stoop, uneven right leg",
+      "skull": {
+        "lengthM": 0.226,
+        "widthM": 0.151,
+        "depthM": 0.196,
+        "jawWidthM": 0.104,
+        "chinM": 0.052,
+        "browRidgeM": 0.019,
+        "noseLengthM": 0.058,
+        "noseWidthM": 0.036,
+        "eyeSpacingM": 0.066
+      },
+      "neck": {
+        "lengthM": 0.062,
+        "widthM": 0.084
+      },
+      "torso": {
+        "shoulderWidthM": 0.33,
+        "chestDepthM": 0.18,
+        "waistWidthM": 0.25,
+        "hipWidthM": 0.262,
+        "lengthM": 0.455,
+        "belly": 0.08,
+        "muscle": 0.22
+      },
+      "limbs": {
+        "armLengthM": 0.66,
+        "upperArmM": 0.286,
+        "forearmM": 0.242,
+        "handLengthM": 0.184,
+        "handWidthM": 0.08,
+        "legLengthM": 0.845,
+        "thighM": 0.408,
+        "shinM": 0.372,
+        "footLengthM": 0.248,
+        "footWidthM": 0.088
+      },
+      "ageMarks": {
+        "stoopDeg": 14,
+        "skinSag": 0.72,
+        "whiteHair": true,
+        "limp": 0.08
+      },
+      "hair": "white stubble, thin white beard, bound hair",
+      "costume": "worn slate shoulder cloth with ivory edging, patched dhoti",
+      "props": [
+        "cracked brass bell"
+      ],
+      "realm": "Mokṣa-Dvāra (hidden)",
+      "castId": "tata",
+      "hairShape": "elder-crop",
+      "clothStyle": "bare-shoulder-dhoti",
+      "designStyle": "ascetic"
+    },
+    "design": {
+      "age": "70s (canon)",
+      "cm": 158,
+      "heads": 7,
+      "width": 0.9,
+      "jaw": 0.79,
+      "eye": 0.78,
+      "nose": 1.3,
+      "skin": "#9F7354",
+      "hair": "elder_stubble",
+      "hairc": "#D0CBC2",
+      "style": "ascetic",
+      "colors": [
+        "#D5CBB6",
+        "#5D788A",
+        "#796B54"
+      ],
+      "prop": "cracked_bell",
+      "cue": "Stooped slight limp • white stubble (length unapproved) • old burn marks • tied bundle and faded blue shoulder cloth",
+      "face": "wise",
+      "elder": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "tata.f32",
+    "sourceHash": "fnv1a:eef17f49:18990",
+    "bounds": {
+      "min": [
+        -0.2684,
+        0,
+        -0.2705
+      ],
+      "max": [
+        0.2691,
+        1.63,
+        0.2717
+      ],
+      "height": 1.63,
+      "width": 0.5375,
+      "depth": 0.5423
+    },
+    "vertices": 18990,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        55170
+      ],
+      [
+        "shell",
+        55170,
+        56610
+      ],
+      [
+        "ribbon",
+        56610,
+        56826
+      ],
+      [
+        "ribbon",
+        56826,
+        56970
+      ]
+    ]
+  },
+  {
+    "id": "ila",
+    "anatomy": {
+      "basis": "bible: slim, long braid, silver thread",
+      "heightM": 1.66,
+      "weightKg": 50,
+      "physique": "slim, long-limbed, upright carriage",
+      "skull": {
+        "lengthM": 0.208,
+        "widthM": 0.142,
+        "depthM": 0.18,
+        "jawWidthM": 0.104,
+        "chinM": 0.052,
+        "browRidgeM": 0.005,
+        "noseLengthM": 0.047,
+        "noseWidthM": 0.028,
+        "eyeSpacingM": 0.063
+      },
+      "neck": {
+        "lengthM": 0.07,
+        "widthM": 0.08
+      },
+      "torso": {
+        "shoulderWidthM": 0.328,
+        "chestDepthM": 0.18,
+        "waistWidthM": 0.224,
+        "hipWidthM": 0.274,
+        "lengthM": 0.472,
+        "belly": 0.03,
+        "muscle": 0.34
+      },
+      "limbs": {
+        "armLengthM": 0.7,
+        "upperArmM": 0.306,
+        "forearmM": 0.256,
+        "handLengthM": 0.178,
+        "handWidthM": 0.074,
+        "legLengthM": 0.884,
+        "thighM": 0.434,
+        "shinM": 0.396,
+        "footLengthM": 0.234,
+        "footWidthM": 0.082
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0
+      },
+      "hair": "long braid with a silver thread, kohl-lined eyes",
+      "costume": "pale moon-blue wrap cut for movement, scroll case at the hip",
+      "props": [
+        "hand mirror",
+        "scroll case"
+      ],
+      "realm": "Svādhi 3",
+      "castId": "ila",
+      "hairShape": "braid",
+      "clothStyle": "movement-wrap",
+      "designStyle": "movement_sari"
+    },
+    "design": {
+      "age": "16 (canon)",
+      "cm": 165,
+      "heads": 7.6,
+      "width": 0.78,
+      "jaw": 0.72,
+      "eye": 1.13,
+      "nose": 0.83,
+      "skin": "#BC865E",
+      "hair": "braid",
+      "hairc": "#26272E",
+      "style": "movement_sari",
+      "colors": [
+        "#90BCCB",
+        "#254A6A",
+        "#D3DCE1"
+      ],
+      "prop": "mirror",
+      "cue": "Long silver-thread braid • sharp kohl eyes • mobile pale-blue wrap • scroll case and mirror",
+      "face": "focused",
+      "female": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "ila.f32",
+    "sourceHash": "fnv1a:5325e410:21342",
+    "bounds": {
+      "min": [
+        -0.2617,
+        0,
+        -0.1138
+      ],
+      "max": [
+        0.2625,
+        1.66,
+        0.1939
+      ],
+      "height": 1.66,
+      "width": 0.5242,
+      "depth": 0.3077
+    },
+    "vertices": 21342,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 59634,
+    "clothStart": 59634,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        59634,
+        61074
+      ],
+      [
+        "shell",
+        61074,
+        62514
+      ],
+      [
+        "shell",
+        62514,
+        63810
+      ],
+      [
+        "ribbon",
+        63810,
+        64026
+      ]
+    ]
+  },
+  {
+    "id": "karthik",
+    "anatomy": {
+      "basis": "bible: academy rival, proud; authored athletic build",
+      "heightM": 1.82,
+      "weightKg": 76,
+      "physique": "tall athletic adolescent, trained shoulders, long legs",
+      "skull": {
+        "lengthM": 0.236,
+        "widthM": 0.158,
+        "depthM": 0.198,
+        "jawWidthM": 0.132,
+        "chinM": 0.06,
+        "browRidgeM": 0.016,
+        "noseLengthM": 0.058,
+        "noseWidthM": 0.034,
+        "eyeSpacingM": 0.068
+      },
+      "neck": {
+        "lengthM": 0.066,
+        "widthM": 0.104
+      },
+      "torso": {
+        "shoulderWidthM": 0.442,
+        "chestDepthM": 0.228,
+        "waistWidthM": 0.284,
+        "hipWidthM": 0.278,
+        "lengthM": 0.508,
+        "belly": 0.02,
+        "muscle": 0.7
+      },
+      "limbs": {
+        "armLengthM": 0.766,
+        "upperArmM": 0.334,
+        "forearmM": 0.278,
+        "handLengthM": 0.2,
+        "handWidthM": 0.092,
+        "legLengthM": 0.962,
+        "thighM": 0.466,
+        "shinM": 0.428,
+        "footLengthM": 0.268,
+        "footWidthM": 0.098
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0
+      },
+      "hair": "combed high, academy tie",
+      "costume": "academy white and saffron training wrap",
+      "props": [
+        "Suryakiran spear"
+      ],
+      "realm": "Tejas 4",
+      "castId": "karthik",
+      "hairShape": "neat",
+      "clothStyle": "gold-armour-tunic",
+      "designStyle": "royal_armor"
+    },
+    "design": {
+      "age": "17 (canon)",
+      "cm": 183,
+      "heads": 8,
+      "width": 1.13,
+      "jaw": 0.97,
+      "eye": 0.94,
+      "nose": 1.1,
+      "skin": "#C28D61",
+      "hair": "prince",
+      "hairc": "#312722",
+      "style": "royal_armor",
+      "colors": [
+        "#E5DDC8",
+        "#BB913F",
+        "#7C482B"
+      ],
+      "prop": "seal_ring",
+      "cue": "Tall precise posture • immaculate combed hair • lion-clasp white tunic and golden armour • royal seal ring",
+      "face": "stern"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "karthik.f32",
+    "sourceHash": "fnv1a:31fcd740:19974",
+    "bounds": {
+      "min": [
+        -0.34,
+        0,
+        -0.1258
+      ],
+      "max": [
+        0.3409,
+        1.82,
+        0.2224
+      ],
+      "height": 1.82,
+      "width": 0.6809,
+      "depth": 0.3482
+    },
+    "vertices": 19974,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ],
+      [
+        "shell",
+        58770,
+        59346
+      ],
+      [
+        "shell",
+        59346,
+        59922
+      ]
+    ]
+  },
+  {
+    "id": "kalanemi",
+    "anatomy": {
+      "basis": "bible: main villain; authored tall gaunt presence",
+      "heightM": 1.97,
+      "weightKg": 84,
+      "physique": "very tall, gaunt, long neck, broad hands",
+      "skull": {
+        "lengthM": 0.248,
+        "widthM": 0.15,
+        "depthM": 0.212,
+        "jawWidthM": 0.122,
+        "chinM": 0.07,
+        "browRidgeM": 0.024,
+        "noseLengthM": 0.066,
+        "noseWidthM": 0.032,
+        "eyeSpacingM": 0.07
+      },
+      "neck": {
+        "lengthM": 0.086,
+        "widthM": 0.092
+      },
+      "torso": {
+        "shoulderWidthM": 0.448,
+        "chestDepthM": 0.206,
+        "waistWidthM": 0.252,
+        "hipWidthM": 0.256,
+        "lengthM": 0.56,
+        "belly": 0,
+        "muscle": 0.52
+      },
+      "limbs": {
+        "armLengthM": 0.85,
+        "upperArmM": 0.372,
+        "forearmM": 0.308,
+        "handLengthM": 0.216,
+        "handWidthM": 0.098,
+        "legLengthM": 1.01,
+        "thighM": 0.492,
+        "shinM": 0.452,
+        "footLengthM": 0.276,
+        "footWidthM": 0.096
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0.1
+      },
+      "hair": "shaved scalp, dark brow tattoos",
+      "costume": "dark layered armour cloth, void trim",
+      "props": [
+        "Silent Conch"
+      ],
+      "realm": "unknown",
+      "castId": "kalanemi",
+      "hairShape": "crown",
+      "clothStyle": "long-hollow-robe",
+      "designStyle": "hollow_robe"
+    },
+    "design": {
+      "age": "Unknown (canon)",
+      "cm": 199,
+      "heads": 8.5,
+      "width": 0.89,
+      "jaw": 0.7,
+      "eye": 0.75,
+      "nose": 1.24,
+      "skin": "#92796D",
+      "hair": "iron_crown",
+      "hairc": "#2A272D",
+      "style": "hollow_robe",
+      "colors": [
+        "#742F36",
+        "#26252C",
+        "#8D7B72"
+      ],
+      "prop": "broken_conch",
+      "cue": "Gaunt long silhouette • cold ash eyes • black iron crown • dried-red robes • closed dark chest opening motif",
+      "face": "cold",
+      "elder": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "kalanemi.f32",
+    "sourceHash": "fnv1a:6b04f79e:18630",
+    "bounds": {
+      "min": [
+        -0.3481,
+        0,
+        -0.1414
+      ],
+      "max": [
+        0.3489,
+        1.97,
+        0.2259
+      ],
+      "height": 1.97,
+      "width": 0.697,
+      "depth": 0.3673
+    },
+    "vertices": 18630,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53154,
+    "clothStart": 53154,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53154,
+        55674
+      ],
+      [
+        "ribbon",
+        55674,
+        55890
+      ]
+    ]
+  },
+  {
+    "id": "vishakha",
+    "anatomy": {
+      "basis": "bible: general, tragic; authored tall armoured woman",
+      "heightM": 1.74,
+      "weightKg": 66,
+      "physique": "tall, strong-shouldered woman, armoured carriage",
+      "skull": {
+        "lengthM": 0.216,
+        "widthM": 0.146,
+        "depthM": 0.186,
+        "jawWidthM": 0.112,
+        "chinM": 0.054,
+        "browRidgeM": 0.01,
+        "noseLengthM": 0.05,
+        "noseWidthM": 0.03,
+        "eyeSpacingM": 0.064
+      },
+      "neck": {
+        "lengthM": 0.062,
+        "widthM": 0.092
+      },
+      "torso": {
+        "shoulderWidthM": 0.396,
+        "chestDepthM": 0.212,
+        "waistWidthM": 0.262,
+        "hipWidthM": 0.288,
+        "lengthM": 0.492,
+        "belly": 0.03,
+        "muscle": 0.58
+      },
+      "limbs": {
+        "armLengthM": 0.716,
+        "upperArmM": 0.312,
+        "forearmM": 0.262,
+        "handLengthM": 0.186,
+        "handWidthM": 0.084,
+        "legLengthM": 0.916,
+        "thighM": 0.446,
+        "shinM": 0.408,
+        "footLengthM": 0.25,
+        "footWidthM": 0.09
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0.04
+      },
+      "hair": "tight battle braid",
+      "costume": "grey-violet general armour over dark cloth",
+      "props": [
+        "general blade",
+        "signal horn"
+      ],
+      "realm": "Ājñā 5",
+      "castId": "vishakha",
+      "hairShape": "veil",
+      "clothStyle": "scale-armor",
+      "designStyle": "scale_armor"
+    },
+    "design": {
+      "age": "30s (canon)",
+      "cm": 173,
+      "heads": 7.8,
+      "width": 0.88,
+      "jaw": 0.77,
+      "eye": 1.04,
+      "nose": 0.94,
+      "skin": "#AB7657",
+      "hair": "veil",
+      "hairc": "#25282A",
+      "style": "scale_armor",
+      "colors": [
+        "#24463E",
+        "#272C30",
+        "#72916A"
+      ],
+      "prop": "vial",
+      "cue": "Veiled dark braid • tapered athletic torso • green-black layered armour • snake-scale arm tattoo motif • antidote vial",
+      "face": "guarded",
+      "female": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "vishakha.f32",
+    "sourceHash": "fnv1a:132ebb61:19590",
+    "bounds": {
+      "min": [
+        -0.3089,
+        0,
+        -0.1175
+      ],
+      "max": [
+        0.3097,
+        1.74,
+        0.2095
+      ],
+      "height": 1.74,
+      "width": 0.6186,
+      "depth": 0.327
+    },
+    "vertices": 19590,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53442,
+    "clothStart": 53442,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53442,
+        54882
+      ],
+      [
+        "shell",
+        54882,
+        56322
+      ],
+      [
+        "shell",
+        56322,
+        57618
+      ],
+      [
+        "shell",
+        57618,
+        58194
+      ],
+      [
+        "shell",
+        58194,
+        58770
+      ]
+    ]
+  },
+  {
+    "id": "devadatta",
+    "anatomy": {
+      "basis": "bible: mystery figure; authored lean and wrapped",
+      "heightM": 1.76,
+      "weightKg": 62,
+      "physique": "lean, narrow-hipped, hidden gait",
+      "skull": {
+        "lengthM": 0.222,
+        "widthM": 0.144,
+        "depthM": 0.19,
+        "jawWidthM": 0.11,
+        "chinM": 0.056,
+        "browRidgeM": 0.012,
+        "noseLengthM": 0.052,
+        "noseWidthM": 0.03,
+        "eyeSpacingM": 0.065
+      },
+      "neck": {
+        "lengthM": 0.066,
+        "widthM": 0.086
+      },
+      "torso": {
+        "shoulderWidthM": 0.352,
+        "chestDepthM": 0.184,
+        "waistWidthM": 0.242,
+        "hipWidthM": 0.25,
+        "lengthM": 0.492,
+        "belly": 0.02,
+        "muscle": 0.42
+      },
+      "limbs": {
+        "armLengthM": 0.722,
+        "upperArmM": 0.314,
+        "forearmM": 0.264,
+        "handLengthM": 0.188,
+        "handWidthM": 0.082,
+        "legLengthM": 0.93,
+        "thighM": 0.452,
+        "shinM": 0.414,
+        "footLengthM": 0.252,
+        "footWidthM": 0.088
+      },
+      "ageMarks": {
+        "stoopDeg": 3,
+        "skinSag": 0.06
+      },
+      "hair": "wrapped head cloth, no visible fringe",
+      "costume": "travel-worn ochre wrap, deep hood",
+      "props": [
+        "sealed letter"
+      ],
+      "realm": null,
+      "castId": "devadatta",
+      "hairShape": "warrior",
+      "clothStyle": "war-cloak",
+      "designStyle": "war_cloak"
+    },
+    "design": {
+      "age": "Mature adult (proposal)",
+      "cm": 186,
+      "heads": 7.8,
+      "width": 1.24,
+      "jaw": 1.1,
+      "eye": 0.86,
+      "nose": 1.17,
+      "skin": "#9C6245",
+      "hair": "warrior_beard",
+      "hairc": "#24272D",
+      "style": "war_cloak",
+      "colors": [
+        "#243645",
+        "#324E66",
+        "#8A7350"
+      ],
+      "prop": "broken_sword",
+      "cue": "Broad mature warrior • close beard • blue-black heavy war cloak • broken ceremonial sword • preserve family resemblance without hero clone",
+      "face": "solemn"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "devadatta.f32",
+    "sourceHash": "fnv1a:3a0f0938:19110",
+    "bounds": {
+      "min": [
+        -0.2834,
+        0,
+        -0.1556
+      ],
+      "max": [
+        0.2842,
+        1.76,
+        0.1602
+      ],
+      "height": 1.76,
+      "width": 0.5676,
+      "depth": 0.3158
+    },
+    "vertices": 19110,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        57114
+      ],
+      [
+        "ribbon",
+        57114,
+        57330
+      ]
+    ]
+  },
+  {
+    "id": "dronavarma",
+    "anatomy": {
+      "basis": "bible: academy gatekeeper; authored heavy older master",
+      "heightM": 1.71,
+      "weightKg": 78,
+      "physique": "stocky older master, deep chest, short neck",
+      "skull": {
+        "lengthM": 0.228,
+        "widthM": 0.158,
+        "depthM": 0.194,
+        "jawWidthM": 0.128,
+        "chinM": 0.06,
+        "browRidgeM": 0.02,
+        "noseLengthM": 0.056,
+        "noseWidthM": 0.038,
+        "eyeSpacingM": 0.068
+      },
+      "neck": {
+        "lengthM": 0.05,
+        "widthM": 0.114
+      },
+      "torso": {
+        "shoulderWidthM": 0.424,
+        "chestDepthM": 0.238,
+        "waistWidthM": 0.312,
+        "hipWidthM": 0.294,
+        "lengthM": 0.478,
+        "belly": 0.26,
+        "muscle": 0.5
+      },
+      "limbs": {
+        "armLengthM": 0.694,
+        "upperArmM": 0.3,
+        "forearmM": 0.252,
+        "handLengthM": 0.19,
+        "handWidthM": 0.094,
+        "legLengthM": 0.878,
+        "thighM": 0.426,
+        "shinM": 0.388,
+        "footLengthM": 0.252,
+        "footWidthM": 0.098
+      },
+      "ageMarks": {
+        "stoopDeg": 5,
+        "skinSag": 0.34,
+        "greying": true
+      },
+      "hair": "cropped grey, full grey beard",
+      "costume": "academy master saffron sash over white",
+      "props": [
+        "gate staff"
+      ],
+      "realm": "Tejas 6",
+      "castId": "dronavarma",
+      "hairShape": "silver-crop",
+      "clothStyle": "stiff-robe",
+      "designStyle": "grey_robe"
+    },
+    "design": {
+      "age": "Older adult (proposal)",
+      "cm": 173,
+      "heads": 7.3,
+      "width": 1.03,
+      "jaw": 0.82,
+      "eye": 0.72,
+      "nose": 1.23,
+      "skin": "#AD7E5D",
+      "hair": "silver_crop",
+      "hairc": "#CAC8BE",
+      "style": "grey_robe",
+      "colors": [
+        "#777B7E",
+        "#B4AFA0",
+        "#4A413B"
+      ],
+      "prop": "black_staff",
+      "cue": "Silver cropped hair • upright, restrained posture • stiff grey overlap robe • black teak staff",
+      "face": "strict",
+      "elder": true
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "dronavarma.f32",
+    "sourceHash": "fnv1a:a88ce466:18750",
+    "bounds": {
+      "min": [
+        -0.3308,
+        0,
+        -0.2147
+      ],
+      "max": [
+        0.3316,
+        1.71,
+        0.1757
+      ],
+      "height": 1.71,
+      "width": 0.6624,
+      "depth": 0.3904
+    },
+    "vertices": 18750,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        56250
+      ]
+    ]
+  },
+  {
+    "id": "guru",
+    "anatomy": {
+      "basis": "authored: village teacher, middle-aged and soft-framed",
+      "heightM": 1.66,
+      "weightKg": 62,
+      "physique": "middle-aged, soft middle, narrow shoulders",
+      "skull": {
+        "lengthM": 0.222,
+        "widthM": 0.15,
+        "depthM": 0.191,
+        "jawWidthM": 0.114,
+        "chinM": 0.056,
+        "browRidgeM": 0.011,
+        "noseLengthM": 0.054,
+        "noseWidthM": 0.034,
+        "eyeSpacingM": 0.064
+      },
+      "neck": {
+        "lengthM": 0.056,
+        "widthM": 0.098
+      },
+      "torso": {
+        "shoulderWidthM": 0.352,
+        "chestDepthM": 0.212,
+        "waistWidthM": 0.3,
+        "hipWidthM": 0.284,
+        "lengthM": 0.468,
+        "belly": 0.3,
+        "muscle": 0.28
+      },
+      "limbs": {
+        "armLengthM": 0.672,
+        "upperArmM": 0.29,
+        "forearmM": 0.244,
+        "handLengthM": 0.182,
+        "handWidthM": 0.086,
+        "legLengthM": 0.86,
+        "thighM": 0.416,
+        "shinM": 0.38,
+        "footLengthM": 0.246,
+        "footWidthM": 0.094
+      },
+      "ageMarks": {
+        "stoopDeg": 6,
+        "skinSag": 0.2,
+        "greying": true
+      },
+      "hair": "brushed-back greying hair, moustache",
+      "costume": "sand-coloured vest, amber shoulder cloth",
+      "props": [
+        "student register",
+        "pen"
+      ],
+      "realm": null,
+      "castId": "guru",
+      "hairShape": "small-knot",
+      "clothStyle": "plain-teacher",
+      "designStyle": "teacher"
+    },
+    "design": {
+      "age": "45–55 (proposal)",
+      "cm": 172,
+      "heads": 7.1,
+      "width": 1.05,
+      "jaw": 0.92,
+      "eye": 0.85,
+      "nose": 1.18,
+      "skin": "#A66F4C",
+      "hair": "teacher_knot",
+      "hairc": "#35312C",
+      "style": "teacher",
+      "colors": [
+        "#C6B58C",
+        "#6C5041",
+        "#9A7D42"
+      ],
+      "prop": "ledger",
+      "cue": "Village teacher separate from Dronavarma • plain cotton shawl • neat moustache • testing ledger • measured posture",
+      "face": "stern"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "guru.f32",
+    "sourceHash": "fnv1a:3e4e9d03:19524",
+    "bounds": {
+      "min": [
+        -0.2737,
+        0,
+        -0.1515
+      ],
+      "max": [
+        0.2745,
+        1.66,
+        0.1749
+      ],
+      "height": 1.66,
+      "width": 0.5482,
+      "depth": 0.3264
+    },
+    "vertices": 19524,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54396,
+    "clothStart": 54396,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54396,
+        55836
+      ],
+      [
+        "shell",
+        55836,
+        57276
+      ],
+      [
+        "shell",
+        57276,
+        58572
+      ]
+    ]
+  },
+  {
+    "id": "boy",
+    "anatomy": {
+      "basis": "authored: youngest village boy, still growing",
+      "heightM": 1.44,
+      "weightKg": 36,
+      "physique": "child, narrow chest, large head to body ratio",
+      "skull": {
+        "lengthM": 0.2,
+        "widthM": 0.142,
+        "depthM": 0.178,
+        "jawWidthM": 0.1,
+        "chinM": 0.044,
+        "browRidgeM": 0.004,
+        "noseLengthM": 0.04,
+        "noseWidthM": 0.028,
+        "eyeSpacingM": 0.061
+      },
+      "neck": {
+        "lengthM": 0.048,
+        "widthM": 0.074
+      },
+      "torso": {
+        "shoulderWidthM": 0.286,
+        "chestDepthM": 0.156,
+        "waistWidthM": 0.214,
+        "hipWidthM": 0.226,
+        "lengthM": 0.392,
+        "belly": 0.1,
+        "muscle": 0.24
+      },
+      "limbs": {
+        "armLengthM": 0.558,
+        "upperArmM": 0.236,
+        "forearmM": 0.198,
+        "handLengthM": 0.146,
+        "handWidthM": 0.068,
+        "legLengthM": 0.742,
+        "thighM": 0.352,
+        "shinM": 0.32,
+        "footLengthM": 0.206,
+        "footWidthM": 0.08
+      },
+      "ageMarks": {
+        "stoopDeg": 0,
+        "skinSag": 0
+      },
+      "hair": "close crop",
+      "costume": "leaf-green vest, plain village cloth",
+      "props": [
+        "slate"
+      ],
+      "realm": null,
+      "castId": "boy",
+      "hairShape": "tuft",
+      "clothStyle": "short-tunic",
+      "designStyle": "short_tunic"
+    },
+    "design": {
+      "age": "13–15 (proposal A)",
+      "cm": 153,
+      "heads": 6.85,
+      "width": 0.85,
+      "jaw": 0.88,
+      "eye": 1.04,
+      "nose": 0.89,
+      "skin": "#B0754C",
+      "hair": "short_tuft",
+      "hairc": "#272523",
+      "style": "short_tunic",
+      "colors": [
+        "#A87046",
+        "#5F6D57",
+        "#D1B88A"
+      ],
+      "prop": "none",
+      "cue": "Teasing boy A • flat-cropped uneven fringe • open collar • lean and restless • distinct plain local cloth, no hero styling",
+      "face": "smirk"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "boy.f32",
+    "sourceHash": "fnv1a:b7a77f0a:19590",
+    "bounds": {
+      "min": [
+        -0.2307,
+        0,
+        -0.0936
+      ],
+      "max": [
+        0.2314,
+        1.44,
+        0.1767
+      ],
+      "height": 1.44,
+      "width": 0.4621,
+      "depth": 0.2703
+    },
+    "vertices": 19590,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ]
+    ]
+  },
+  {
+    "id": "villager",
+    "anatomy": {
+      "basis": "bible: recurring village extra; authored average adult farmer",
+      "heightM": 1.7,
+      "weightKg": 62,
+      "physique": "average adult farmer, moderate build",
+      "skull": {
+        "lengthM": 0.218,
+        "widthM": 0.15,
+        "depthM": 0.19,
+        "jawWidthM": 0.12,
+        "chinM": 0.058,
+        "browRidgeM": 0.01,
+        "noseLengthM": 0.05,
+        "noseWidthM": 0.033,
+        "eyeSpacingM": 0.063
+      },
+      "neck": {
+        "lengthM": 0.06,
+        "widthM": 0.095
+      },
+      "torso": {
+        "shoulderWidthM": 0.38,
+        "chestDepthM": 0.205,
+        "waistWidthM": 0.275,
+        "hipWidthM": 0.28,
+        "lengthM": 0.48,
+        "belly": 0.1,
+        "muscle": 0.4
+      },
+      "limbs": {
+        "armLengthM": 0.7,
+        "upperArmM": 0.305,
+        "forearmM": 0.255,
+        "handLengthM": 0.182,
+        "handWidthM": 0.084,
+        "legLengthM": 0.9,
+        "thighM": 0.435,
+        "shinM": 0.4,
+        "footLengthM": 0.25,
+        "footWidthM": 0.092
+      },
+      "ageMarks": {
+        "stoopDeg": 3,
+        "skinSag": 0.1
+      },
+      "hair": "short dark hair, simple part",
+      "costume": "plain earth-toned dhoti and shoulder cloth",
+      "props": [],
+      "realm": null,
+      "castId": "villager",
+      "hairShape": "part",
+      "clothStyle": "farmer-dhoti",
+      "designStyle": "farmer"
+    },
+    "design": {
+      "age": "40–50 (proposal A)",
+      "cm": 164,
+      "heads": 7,
+      "width": 1.16,
+      "jaw": 1.06,
+      "eye": 0.82,
+      "nose": 1.16,
+      "skin": "#956445",
+      "hair": "part_moustache",
+      "hairc": "#312B27",
+      "style": "farmer",
+      "colors": [
+        "#BFA983",
+        "#866345",
+        "#4A6655"
+      ],
+      "prop": "basket",
+      "cue": "Weathered village farmer A • sturdy waist • short side part • cotton dhoti and working shoulder cloth • dialogue role, not all villagers identical",
+      "face": "plain"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "villager.f32",
+    "sourceHash": "fnv1a:5d175d11:19662",
+    "bounds": {
+      "min": [
+        -0.2955,
+        0,
+        -0.1141
+      ],
+      "max": [
+        0.2963,
+        1.7,
+        0.1596
+      ],
+      "height": 1.7,
+      "width": 0.5917,
+      "depth": 0.2737
+    },
+    "vertices": 19662,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ],
+      [
+        "ribbon",
+        58770,
+        58986
+      ]
+    ]
+  },
+  {
+    "id": "messenger",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.74,
+      "weightKg": 56.2,
+      "physique": "Mobile academy envoy • tight travel-wrap hood • rolled scroll • diagonal satchel • narrow silhouette",
+      "skull": {
+        "lengthM": 0.22745098039215686,
+        "widthM": 0.1476502588235294,
+        "depthM": 0.18960313725490197,
+        "jawWidthM": 0.10772562883764704,
+        "chinM": 0.05003921568627451,
+        "browRidgeM": 0.006141176470588235,
+        "noseLengthM": 0.054779294117647065,
+        "noseWidthM": 0.03365364705882354,
+        "eyeSpacingM": 0.06176658823529412
+      },
+      "neck": {
+        "lengthM": 0.05231372549019608,
+        "widthM": 0.08479785599999999
+      },
+      "torso": {
+        "shoulderWidthM": 0.3261456,
+        "chestDepthM": 0.1745568,
+        "waistWidthM": 0.25113211199999996,
+        "hipWidthM": 0.26006735999999997,
+        "lengthM": 0.5380352941176471,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.67686,
+        "upperArmM": 0.29928,
+        "forearmM": 0.25229999999999997,
+        "handLengthM": 0.16878,
+        "handWidthM": 0.0734976,
+        "legLengthM": 0.9222,
+        "thighM": 0.442656,
+        "shinM": 0.41499,
+        "footLengthM": 0.24012000000000003,
+        "footWidthM": 0.0796224
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "hood",
+      "costume": "Mobile academy envoy • tight travel-wrap hood • rolled scroll • diagonal satchel • narrow silhouette",
+      "props": [
+        "scroll"
+      ],
+      "castId": "messenger",
+      "hairShape": "hood",
+      "clothStyle": "messenger",
+      "designStyle": "messenger"
+    },
+    "design": {
+      "age": "25–35 (proposal)",
+      "cm": 174,
+      "heads": 7.65,
+      "width": 0.88,
+      "jaw": 0.76,
+      "eye": 0.93,
+      "nose": 1.08,
+      "skin": "#AB7551",
+      "hair": "hood",
+      "hairc": "#312925",
+      "style": "messenger",
+      "colors": [
+        "#996D35",
+        "#513D32",
+        "#CFB878"
+      ],
+      "prop": "scroll",
+      "cue": "Mobile academy envoy • tight travel-wrap hood • rolled scroll • diagonal satchel • narrow silhouette",
+      "face": "focused"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "messenger.f32",
+    "sourceHash": "fnv1a:da536ded:20082",
+    "bounds": {
+      "min": [
+        -0.2529,
+        0,
+        -0.1105
+      ],
+      "max": [
+        0.2536,
+        1.74,
+        0.1632
+      ],
+      "height": 1.74,
+      "width": 0.5064,
+      "depth": 0.2737
+    },
+    "vertices": 20082,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 55854,
+    "clothStart": 55854,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        55854,
+        57294
+      ],
+      [
+        "shell",
+        57294,
+        58734
+      ],
+      [
+        "shell",
+        58734,
+        60030
+      ],
+      [
+        "ribbon",
+        60030,
+        60246
+      ]
+    ]
+  },
+  {
+    "id": "child",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.17,
+      "weightKg": 15.2,
+      "physique": "Small frightened village girl • two low ribbons • circular cheek silhouette • modest mid-calf cotton dress • no adult proportions",
+      "skull": {
+        "lengthM": 0.2127272727272727,
+        "widthM": 0.13409986909090907,
+        "depthM": 0.17417045454545452,
+        "jawWidthM": 0.09140247077236362,
+        "chinM": 0.046799999999999994,
+        "browRidgeM": 0.0038290909090909083,
+        "noseLengthM": 0.03557863636363636,
+        "noseWidthM": 0.02185772727272727,
+        "eyeSpacingM": 0.0770242909090909
+      },
+      "neck": {
+        "lengthM": 0.042545454545454546,
+        "widthM": 0.03945825
+      },
+      "torso": {
+        "shoulderWidthM": 0.157833,
+        "chestDepthM": 0.08556209999999999,
+        "waistWidthM": 0.11048309999999999,
+        "hipWidthM": 0.180999,
+        "lengthM": 0.3414272727272728,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.45513,
+        "upperArmM": 0.20123999999999997,
+        "forearmM": 0.16964999999999997,
+        "handLengthM": 0.11349,
+        "handWidthM": 0.0373815,
+        "legLengthM": 0.5732999999999999,
+        "thighM": 0.27518399999999993,
+        "shinM": 0.25798499999999996,
+        "footLengthM": 0.16146,
+        "footWidthM": 0.04319639999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "child_pigtails",
+      "costume": "Small frightened village girl • two low ribbons • circular cheek silhouette • modest mid-calf cotton dress • no adult proportions",
+      "props": [
+        "none"
+      ],
+      "castId": "child",
+      "hairShape": "pigtails",
+      "clothStyle": "frock",
+      "designStyle": "child_frock"
+    },
+    "design": {
+      "age": "6–8 (proposal, girl from E030)",
+      "cm": 117,
+      "heads": 5.5,
+      "width": 0.71,
+      "jaw": 0.71,
+      "eye": 1.24,
+      "nose": 0.75,
+      "skin": "#B68059",
+      "hair": "child_pigtails",
+      "hairc": "#352B28",
+      "style": "child_frock",
+      "colors": [
+        "#C49A4D",
+        "#8D5135",
+        "#D6CBA0"
+      ],
+      "prop": "none",
+      "cue": "Small frightened village girl • two low ribbons • circular cheek silhouette • modest mid-calf cotton dress • no adult proportions",
+      "face": "shy",
+      "female": true,
+      "child": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "child.f32",
+    "sourceHash": "fnv1a:db0ef71e:21150",
+    "bounds": {
+      "min": [
+        -0.1433,
+        0,
+        -0.0802
+      ],
+      "max": [
+        0.1433,
+        1.17,
+        0.1158
+      ],
+      "height": 1.17,
+      "width": 0.2866,
+      "depth": 0.196
+    },
+    "vertices": 21150,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 60930,
+    "clothStart": 60930,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        60930,
+        63450
+      ]
+    ]
+  },
+  {
+    "id": "guard",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.82,
+      "weightKg": 85.3,
+      "physique": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "skull": {
+        "lengthM": 0.23947368421052634,
+        "widthM": 0.16444370526315788,
+        "depthM": 0.2000563157894737,
+        "jawWidthM": 0.16575925490526314,
+        "chinM": 0.05268421052631579,
+        "browRidgeM": 0.006465789473684211,
+        "noseLengthM": 0.05981094736842107,
+        "noseWidthM": 0.036744842105263166,
+        "eyeSpacingM": 0.05594105263157895
+      },
+      "neck": {
+        "lengthM": 0.05507894736842106,
+        "widthM": 0.12296575200000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.4729452,
+        "chestDepthM": 0.2531256,
+        "waistWidthM": 0.36416780400000004,
+        "hipWidthM": 0.31088512,
+        "lengthM": 0.5608473684210526,
+        "belly": 0.08,
+        "muscle": 0.6799999999999999
+      },
+      "limbs": {
+        "armLengthM": 0.70798,
+        "upperArmM": 0.31304,
+        "forearmM": 0.26389999999999997,
+        "handLengthM": 0.17654,
+        "handWidthM": 0.10657920000000001,
+        "legLengthM": 0.9646000000000001,
+        "thighM": 0.46300800000000003,
+        "shinM": 0.43407000000000007,
+        "footLengthM": 0.25116000000000005,
+        "footWidthM": 0.1154608
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "guard_wrap",
+      "costume": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "props": [
+        "key"
+      ],
+      "castId": "guard",
+      "hairShape": "wrap",
+      "clothStyle": "guard-armour",
+      "designStyle": "guard_armor"
+    },
+    "design": {
+      "age": "30–45 (proposal A)",
+      "cm": 182,
+      "heads": 7.6,
+      "width": 1.22,
+      "jaw": 1.05,
+      "eye": 0.8,
+      "nose": 1.12,
+      "skin": "#925F48",
+      "hair": "guard_wrap",
+      "hairc": "#2D2825",
+      "style": "guard_armor",
+      "colors": [
+        "#727169",
+        "#3C4642",
+        "#AE8A54"
+      ],
+      "prop": "key",
+      "cue": "Prison gate guard A • square broad stance • quilted guard tunic and cloth head wrap • keyed belt • not Kalanemi general",
+      "face": "stern"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "guard.f32",
+    "sourceHash": "fnv1a:7a03fa9d:19638",
+    "bounds": {
+      "min": [
+        -0.3462,
+        0,
+        -0.1246
+      ],
+      "max": [
+        0.347,
+        1.82,
+        0.1701
+      ],
+      "height": 1.82,
+      "width": 0.6932,
+      "depth": 0.2947
+    },
+    "vertices": 19638,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53586,
+    "clothStart": 53586,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53586,
+        55026
+      ],
+      [
+        "shell",
+        55026,
+        56466
+      ],
+      [
+        "shell",
+        56466,
+        57762
+      ],
+      [
+        "shell",
+        57762,
+        58338
+      ],
+      [
+        "shell",
+        58338,
+        58914
+      ]
+    ]
+  },
+  {
+    "id": "delegate",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.67,
+      "weightKg": 64.7,
+      "physique": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "skull": {
+        "lengthM": 0.2352112676056338,
+        "widthM": 0.158400676056338,
+        "depthM": 0.19755394366197182,
+        "jawWidthM": 0.1262136586816901,
+        "chinM": 0.05174647887323944,
+        "browRidgeM": 0.006350704225352112,
+        "noseLengthM": 0.06399157746478873,
+        "noseWidthM": 0.03931321126760563,
+        "eyeSpacingM": 0.05357171830985915
+      },
+      "neck": {
+        "lengthM": 0.05409859154929578,
+        "widthM": 0.10173306
+      },
+      "torso": {
+        "shoulderWidthM": 0.391281,
+        "chestDepthM": 0.20941800000000002,
+        "waistWidthM": 0.30128637,
+        "hipWidthM": 0.27267759999999996,
+        "lengthM": 0.49559014084507047,
+        "belly": 0.08,
+        "muscle": 0.5000000000000001
+      },
+      "limbs": {
+        "armLengthM": 0.64963,
+        "upperArmM": 0.28723999999999994,
+        "forearmM": 0.24214999999999998,
+        "handLengthM": 0.16199,
+        "handWidthM": 0.088176,
+        "legLengthM": 0.8851,
+        "thighM": 0.424848,
+        "shinM": 0.398295,
+        "footLengthM": 0.23046,
+        "footWidthM": 0.095524
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "delegate_turban",
+      "costume": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "props": [
+        "seal"
+      ],
+      "castId": "delegate",
+      "hairShape": "turban",
+      "clothStyle": "delegate-robe",
+      "designStyle": "delegate"
+    },
+    "design": {
+      "age": "45–60 (proposal A)",
+      "cm": 167,
+      "heads": 7.1,
+      "width": 1.1,
+      "jaw": 0.83,
+      "eye": 0.78,
+      "nose": 1.22,
+      "skin": "#BD8960",
+      "hair": "delegate_turban",
+      "hairc": "#514039",
+      "style": "delegate",
+      "colors": [
+        "#784A55",
+        "#B59B69",
+        "#D7C7A5"
+      ],
+      "prop": "seal",
+      "cue": "First representative casting proposal • ornamental folded turban • dignified heavy lapel • raised seal • other four kingdom delegates require independent casting",
+      "face": "skeptical"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "delegate.f32",
+    "sourceHash": "fnv1a:6aab5374:18798",
+    "bounds": {
+      "min": [
+        -0.2908,
+        0,
+        -0.1496
+      ],
+      "max": [
+        0.2915,
+        1.67,
+        0.1572
+      ],
+      "height": 1.67,
+      "width": 0.5823,
+      "depth": 0.3067
+    },
+    "vertices": 18798,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53586,
+    "clothStart": 53586,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53586,
+        56106
+      ],
+      [
+        "ribbon",
+        56106,
+        56250
+      ],
+      [
+        "ribbon",
+        56250,
+        56394
+      ]
+    ]
+  },
+  {
+    "id": "announcer",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.7,
+      "weightKg": 62.8,
+      "physique": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "skull": {
+        "lengthM": 0.24285714285714285,
+        "widthM": 0.1616729142857143,
+        "depthM": 0.20222714285714286,
+        "jawWidthM": 0.14123745792,
+        "chinM": 0.05342857142857143,
+        "browRidgeM": 0.006557142857142857,
+        "noseLengthM": 0.05740657142857143,
+        "noseWidthM": 0.03526771428571429,
+        "eyeSpacingM": 0.07375085714285713
+      },
+      "neck": {
+        "lengthM": 0.05585714285714286,
+        "widthM": 0.09697038
+      },
+      "torso": {
+        "shoulderWidthM": 0.372963,
+        "chestDepthM": 0.199614,
+        "waistWidthM": 0.28718151,
+        "hipWidthM": 0.2701028,
+        "lengthM": 0.5002857142857142,
+        "belly": 0.08,
+        "muscle": 0.395
+      },
+      "limbs": {
+        "armLengthM": 0.6613,
+        "upperArmM": 0.2924,
+        "forearmM": 0.24649999999999997,
+        "handLengthM": 0.1649,
+        "handWidthM": 0.08404800000000001,
+        "legLengthM": 0.901,
+        "thighM": 0.43248,
+        "shinM": 0.40545000000000003,
+        "footLengthM": 0.2346,
+        "footWidthM": 0.091052
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "festival_wave",
+      "costume": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "props": [
+        "festival_bell"
+      ],
+      "castId": "announcer",
+      "hairShape": "wave",
+      "clothStyle": "festival",
+      "designStyle": "festival"
+    },
+    "design": {
+      "age": "35–45 (proposal)",
+      "cm": 170,
+      "heads": 7,
+      "width": 1.03,
+      "jaw": 0.91,
+      "eye": 1.04,
+      "nose": 1.06,
+      "skin": "#C89161",
+      "hair": "festival_wave",
+      "hairc": "#3A2C25",
+      "style": "festival",
+      "colors": [
+        "#D19643",
+        "#A74F3E",
+        "#6C4C35"
+      ],
+      "prop": "festival_bell",
+      "cue": "Festival presenter • high energetic hair wave • warm raised brows • saffron-red festival vest and decorative sash • open broad gesture",
+      "face": "cheerful"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "announcer.f32",
+    "sourceHash": "fnv1a:b69a0eb6:19662",
+    "bounds": {
+      "min": [
+        -0.2804,
+        0,
+        -0.0979
+      ],
+      "max": [
+        0.2811,
+        1.7,
+        0.1597
+      ],
+      "height": 1.7,
+      "width": 0.5615,
+      "depth": 0.2576
+    },
+    "vertices": 19662,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ],
+      [
+        "ribbon",
+        58770,
+        58986
+      ]
+    ]
+  },
+  {
+    "id": "scribe",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.62,
+      "weightKg": 46,
+      "physique": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "skull": {
+        "lengthM": 0.225,
+        "widthM": 0.1448172,
+        "depthM": 0.18928124999999998,
+        "jawWidthM": 0.09453666816000002,
+        "chinM": 0.0495,
+        "browRidgeM": 0.006075,
+        "noseLengthM": 0.06271875,
+        "noseWidthM": 0.03853125,
+        "eyeSpacingM": 0.055187999999999994
+      },
+      "neck": {
+        "lengthM": 0.051750000000000004,
+        "widthM": 0.07446394800000002
+      },
+      "torso": {
+        "shoulderWidthM": 0.28639980000000004,
+        "chestDepthM": 0.15328440000000002,
+        "waistWidthM": 0.22052784600000003,
+        "hipWidthM": 0.23704487999999999,
+        "lengthM": 0.4846499999999999,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.6301800000000001,
+        "upperArmM": 0.27864,
+        "forearmM": 0.2349,
+        "handLengthM": 0.15714,
+        "handWidthM": 0.06454080000000001,
+        "legLengthM": 0.8586000000000001,
+        "thighM": 0.41212800000000005,
+        "shinM": 0.38637000000000005,
+        "footLengthM": 0.22356000000000004,
+        "footWidthM": 0.06991919999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "scribe_part",
+      "costume": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "props": [
+        "ledger"
+      ],
+      "castId": "scribe",
+      "hairShape": "part",
+      "clothStyle": "scribe-robe",
+      "designStyle": "scribe"
+    },
+    "design": {
+      "age": "30–45 (proposal)",
+      "cm": 162,
+      "heads": 7.2,
+      "width": 0.83,
+      "jaw": 0.68,
+      "eye": 0.84,
+      "nose": 1.25,
+      "skin": "#A67958",
+      "hair": "scribe_part",
+      "hairc": "#312C26",
+      "style": "scribe",
+      "colors": [
+        "#D5C8AD",
+        "#705D4A",
+        "#82907F"
+      ],
+      "prop": "ledger",
+      "cue": "Slender clerk • parted close hair • narrow face • plain long cotton sleeves, ink pouch and document ledger",
+      "face": "focused"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "scribe.f32",
+    "sourceHash": "fnv1a:ed3c7129:19134",
+    "bounds": {
+      "min": [
+        -0.2244,
+        0,
+        -0.1107
+      ],
+      "max": [
+        0.2252,
+        1.62,
+        0.1529
+      ],
+      "height": 1.62,
+      "width": 0.4496,
+      "depth": 0.2636
+    },
+    "vertices": 19134,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        57114
+      ],
+      [
+        "ribbon",
+        57114,
+        57258
+      ],
+      [
+        "ribbon",
+        57258,
+        57402
+      ]
+    ]
+  },
+  {
+    "id": "sister",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.58,
+      "weightKg": 35.4,
+      "physique": "Vishakha’s ailing younger sister • soft tired eyes • loose long braid • muted pale wrap and shawl • no exaggerated illness",
+      "skull": {
+        "lengthM": 0.22411347517730498,
+        "widthM": 0.1417723914893617,
+        "depthM": 0.18399716312056738,
+        "jawWidthM": 0.09935409195574467,
+        "chinM": 0.049304964539007096,
+        "browRidgeM": 0.004034042553191489,
+        "noseLengthM": 0.03998184397163121,
+        "noseWidthM": 0.02456283687943263,
+        "eyeSpacingM": 0.07329407092198582
+      },
+      "neck": {
+        "lengthM": 0.05154609929078015,
+        "widthM": 0.0547865
+      },
+      "torso": {
+        "shoulderWidthM": 0.219146,
+        "chestDepthM": 0.1188002,
+        "waistWidthM": 0.1534022,
+        "hipWidthM": 0.24663799999999997,
+        "lengthM": 0.46694042553191484,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.61462,
+        "upperArmM": 0.27176,
+        "forearmM": 0.2291,
+        "handLengthM": 0.15326,
+        "handWidthM": 0.051903,
+        "legLengthM": 0.8374,
+        "thighM": 0.401952,
+        "shinM": 0.37683,
+        "footLengthM": 0.21804000000000004,
+        "footWidthM": 0.0599768
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "loose_long",
+      "costume": "Vishakha’s ailing younger sister • soft tired eyes • loose long braid • muted pale wrap and shawl • no exaggerated illness",
+      "props": [
+        "vial"
+      ],
+      "castId": "sister",
+      "hairShape": "braid",
+      "clothStyle": "patient-robe",
+      "designStyle": "patient"
+    },
+    "design": {
+      "age": "Young adult (proposal)",
+      "cm": 158,
+      "heads": 7.05,
+      "width": 0.73,
+      "jaw": 0.73,
+      "eye": 1.12,
+      "nose": 0.8,
+      "skin": "#B78A72",
+      "hair": "loose_long",
+      "hairc": "#362C2A",
+      "style": "patient",
+      "colors": [
+        "#A9B4A4",
+        "#847E87",
+        "#D6C6B1"
+      ],
+      "prop": "vial",
+      "cue": "Vishakha’s ailing younger sister • soft tired eyes • loose long braid • muted pale wrap and shawl • no exaggerated illness",
+      "face": "tender",
+      "female": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "sister.f32",
+    "sourceHash": "fnv1a:a0a402e0:20790",
+    "bounds": {
+      "min": [
+        -0.1832,
+        0,
+        -0.1043
+      ],
+      "max": [
+        0.1839,
+        1.58,
+        0.1495
+      ],
+      "height": 1.58,
+      "width": 0.3672,
+      "depth": 0.2537
+    },
+    "vertices": 20790,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 59634,
+    "clothStart": 59634,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        59634,
+        62154
+      ],
+      [
+        "ribbon",
+        62154,
+        62370
+      ]
+    ]
+  },
+  {
+    "id": "king",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.8,
+      "weightKg": 80,
+      "physique": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "skull": {
+        "lengthM": 0.23376623376623376,
+        "widthM": 0.1592340779220779,
+        "depthM": 0.19612987012987013,
+        "jawWidthM": 0.15592200910129866,
+        "chinM": 0.05142857142857143,
+        "browRidgeM": 0.006311688311688312,
+        "noseLengthM": 0.06255584415584416,
+        "noseWidthM": 0.03843116883116883,
+        "eyeSpacingM": 0.052559999999999996
+      },
+      "neck": {
+        "lengthM": 0.05376623376623377,
+        "widthM": 0.11663028
+      },
+      "torso": {
+        "shoulderWidthM": 0.448578,
+        "chestDepthM": 0.24008400000000002,
+        "waistWidthM": 0.34540506,
+        "hipWidthM": 0.30181680000000005,
+        "lengthM": 0.5584675324675324,
+        "belly": 0.25,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.7002,
+        "upperArmM": 0.3096,
+        "forearmM": 0.261,
+        "handLengthM": 0.1746,
+        "handWidthM": 0.101088,
+        "legLengthM": 0.9540000000000001,
+        "thighM": 0.45792,
+        "shinM": 0.4293,
+        "footLengthM": 0.24840000000000004,
+        "footWidthM": 0.109512
+      },
+      "ageMarks": {
+        "stoopDeg": 7,
+        "skinSag": 0.35
+      },
+      "hair": "royal_crown",
+      "costume": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "props": [
+        "royal_seal"
+      ],
+      "castId": "king",
+      "hairShape": "crown",
+      "clothStyle": "king-robe",
+      "designStyle": "king_robe"
+    },
+    "design": {
+      "age": "50–60 (proposal)",
+      "cm": 180,
+      "heads": 7.7,
+      "width": 1.17,
+      "jaw": 1.02,
+      "eye": 0.77,
+      "nose": 1.2,
+      "skin": "#AE7851",
+      "hair": "royal_crown",
+      "hairc": "#4B3D33",
+      "style": "king_robe",
+      "colors": [
+        "#7B3C35",
+        "#C49C52",
+        "#E2CFA2"
+      ],
+      "prop": "royal_seal",
+      "cue": "Karthik’s father • distinct broad mature royal face • gilded crown • layered ceremonial robe, lion-house seal motif",
+      "face": "strict",
+      "elder": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "king.f32",
+    "sourceHash": "fnv1a:6b0bf8ac:18726",
+    "bounds": {
+      "min": [
+        -0.3203,
+        0,
+        -0.2356
+      ],
+      "max": [
+        0.321,
+        1.8,
+        0.2076
+      ],
+      "height": 1.8,
+      "width": 0.6413,
+      "depth": 0.4432
+    },
+    "vertices": 18726,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53154,
+    "clothStart": 53154,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53154,
+        55674
+      ],
+      [
+        "ribbon",
+        55674,
+        55818
+      ],
+      [
+        "ribbon",
+        55818,
+        55962
+      ],
+      [
+        "ribbon",
+        55962,
+        56178
+      ]
+    ]
+  },
+  {
+    "id": "wind_master",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.77,
+      "weightKg": 55.5,
+      "physique": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "skull": {
+        "lengthM": 0.22987012987012986,
+        "widthM": 0.14820554805194802,
+        "depthM": 0.19286103896103896,
+        "jawWidthM": 0.11666740742649347,
+        "chinM": 0.05057142857142857,
+        "browRidgeM": 0.006206493506493506,
+        "noseLengthM": 0.06151324675324675,
+        "noseWidthM": 0.03779064935064935,
+        "eyeSpacingM": 0.054368883116883114
+      },
+      "neck": {
+        "lengthM": 0.05287012987012987,
+        "widthM": 0.082338984
+      },
+      "torso": {
+        "shoulderWidthM": 0.3166884,
+        "chestDepthM": 0.1694952,
+        "waistWidthM": 0.243850068,
+        "hipWidthM": 0.26010504,
+        "lengthM": 0.5491597402597402,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.68853,
+        "upperArmM": 0.30444,
+        "forearmM": 0.25665,
+        "handLengthM": 0.17169,
+        "handWidthM": 0.07136640000000001,
+        "legLengthM": 0.9381,
+        "thighM": 0.450288,
+        "shinM": 0.42214500000000005,
+        "footLengthM": 0.24426000000000003,
+        "footWidthM": 0.0773136
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "wind_wrap",
+      "costume": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "props": [
+        "wind_flag"
+      ],
+      "castId": "wind_master",
+      "hairShape": "longwrap",
+      "clothStyle": "wind-robe",
+      "designStyle": "wind_robe"
+    },
+    "design": {
+      "age": "50s (proposal)",
+      "cm": 177,
+      "heads": 7.7,
+      "width": 0.84,
+      "jaw": 0.82,
+      "eye": 0.81,
+      "nose": 1.2,
+      "skin": "#A77F5E",
+      "hair": "wind_wrap",
+      "hairc": "#777A76",
+      "style": "wind_robe",
+      "colors": [
+        "#C3CFCD",
+        "#688A97",
+        "#60706A"
+      ],
+      "prop": "wind_flag",
+      "cue": "Vayudurga archer teacher • long wind-tied cloth streamers • silver temples • elongated movement coat • flag-ribbon motif",
+      "face": "calm"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "wind_master.f32",
+    "sourceHash": "fnv1a:111a78c9:19602",
+    "bounds": {
+      "min": [
+        -0.2481,
+        0,
+        -0.1281
+      ],
+      "max": [
+        0.2488,
+        1.77,
+        0.1658
+      ],
+      "height": 1.77,
+      "width": 0.4969,
+      "depth": 0.2939
+    },
+    "vertices": 19602,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 55854,
+    "clothStart": 55854,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        55854,
+        58374
+      ],
+      [
+        "ribbon",
+        58374,
+        58590
+      ],
+      [
+        "ribbon",
+        58590,
+        58806
+      ]
+    ]
+  },
+  {
+    "id": "attendant",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.67,
+      "weightKg": 53.5,
+      "physique": "Royal household attendant A • short neat hair • simple cream tunic and wine waist ties • deferential posture without prince ornaments",
+      "skull": {
+        "lengthM": 0.2352112676056338,
+        "widthM": 0.15346688450704224,
+        "depthM": 0.1956487323943662,
+        "jawWidthM": 0.12375569566647886,
+        "chinM": 0.05174647887323944,
+        "browRidgeM": 0.006350704225352112,
+        "noseLengthM": 0.054550197183098594,
+        "noseWidthM": 0.0335129014084507,
+        "eyeSpacingM": 0.06181352112676056
+      },
+      "neck": {
+        "lengthM": 0.05409859154929578,
+        "widthM": 0.084160986
+      },
+      "torso": {
+        "shoulderWidthM": 0.3236961,
+        "chestDepthM": 0.1732458,
+        "waistWidthM": 0.249245997,
+        "hipWidthM": 0.25275116,
+        "lengthM": 0.49559014084507047,
+        "belly": 0.08,
+        "muscle": 0.21500000000000002
+      },
+      "limbs": {
+        "armLengthM": 0.64963,
+        "upperArmM": 0.28723999999999994,
+        "forearmM": 0.24214999999999998,
+        "handLengthM": 0.16199,
+        "handWidthM": 0.0729456,
+        "legLengthM": 0.8851,
+        "thighM": 0.424848,
+        "shinM": 0.398295,
+        "footLengthM": 0.23046,
+        "footWidthM": 0.0790244
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "attendant_crop",
+      "costume": "Royal household attendant A • short neat hair • simple cream tunic and wine waist ties • deferential posture without prince ornaments",
+      "props": [
+        "none"
+      ],
+      "castId": "attendant",
+      "hairShape": "crop",
+      "clothStyle": "attendant",
+      "designStyle": "attendant"
+    },
+    "design": {
+      "age": "25–35 (proposal A)",
+      "cm": 167,
+      "heads": 7.1,
+      "width": 0.91,
+      "jaw": 0.84,
+      "eye": 0.9,
+      "nose": 1.04,
+      "skin": "#A2684B",
+      "hair": "attendant_crop",
+      "hairc": "#3A2C24",
+      "style": "attendant",
+      "colors": [
+        "#D2C4A8",
+        "#786548",
+        "#9A4736"
+      ],
+      "prop": "none",
+      "cue": "Royal household attendant A • short neat hair • simple cream tunic and wine waist ties • deferential posture without prince ornaments",
+      "face": "skeptical"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "attendant.f32",
+    "sourceHash": "fnv1a:f5bf827d:19302",
+    "bounds": {
+      "min": [
+        -0.2489,
+        0,
+        -0.0909
+      ],
+      "max": [
+        0.2497,
+        1.67,
+        0.1572
+      ],
+      "height": 1.67,
+      "width": 0.4986,
+      "depth": 0.2481
+    },
+    "vertices": 19302,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        55170
+      ],
+      [
+        "shell",
+        55170,
+        56610
+      ],
+      [
+        "shell",
+        56610,
+        57906
+      ]
+    ]
+  },
+  {
+    "id": "healer",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.68,
+      "weightKg": 57.8,
+      "physique": "Attentive older healer • compact tied bun and silver streak • pale work tunic and herb-colour shawl • instrument-free medicine pouch",
+      "skull": {
+        "lengthM": 0.2333333333333333,
+        "widthM": 0.15378719999999996,
+        "depthM": 0.19324666666666662,
+        "jawWidthM": 0.11072678399999997,
+        "chinM": 0.05133333333333333,
+        "browRidgeM": 0.006299999999999999,
+        "noseLengthM": 0.04995199999999999,
+        "noseWidthM": 0.030687999999999997,
+        "eyeSpacingM": 0.06677066666666666
+      },
+      "neck": {
+        "lengthM": 0.05366666666666666,
+        "widthM": 0.090247248
+      },
+      "torso": {
+        "shoulderWidthM": 0.3471048,
+        "chestDepthM": 0.18577439999999998,
+        "waistWidthM": 0.267270696,
+        "hipWidthM": 0.26059488,
+        "lengthM": 0.5025999999999998,
+        "belly": 0.08,
+        "muscle": 0.30499999999999994
+      },
+      "limbs": {
+        "armLengthM": 0.65352,
+        "upperArmM": 0.28895999999999994,
+        "forearmM": 0.24359999999999998,
+        "handLengthM": 0.16296,
+        "handWidthM": 0.07822080000000001,
+        "legLengthM": 0.8904,
+        "thighM": 0.427392,
+        "shinM": 0.40068,
+        "footLengthM": 0.23184000000000002,
+        "footWidthM": 0.08473919999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "healer_bun",
+      "costume": "Attentive older healer • compact tied bun and silver streak • pale work tunic and herb-colour shawl • instrument-free medicine pouch",
+      "props": [
+        "medical_pouch"
+      ],
+      "castId": "healer",
+      "hairShape": "bun",
+      "clothStyle": "healer-robe",
+      "designStyle": "healer"
+    },
+    "design": {
+      "age": "40–55 (proposal)",
+      "cm": 168,
+      "heads": 7.2,
+      "width": 0.97,
+      "jaw": 0.75,
+      "eye": 0.98,
+      "nose": 0.96,
+      "skin": "#BC835D",
+      "hair": "healer_bun",
+      "hairc": "#604C41",
+      "style": "healer",
+      "colors": [
+        "#D0CBA8",
+        "#587967",
+        "#96734E"
+      ],
+      "prop": "medical_pouch",
+      "cue": "Attentive older healer • compact tied bun and silver streak • pale work tunic and herb-colour shawl • instrument-free medicine pouch",
+      "face": "warm"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "healer.f32",
+    "sourceHash": "fnv1a:180e9146:19068",
+    "bounds": {
+      "min": [
+        -0.2638,
+        0,
+        -0.1359
+      ],
+      "max": [
+        0.2645,
+        1.68,
+        0.158
+      ],
+      "height": 1.68,
+      "width": 0.5283,
+      "depth": 0.294
+    },
+    "vertices": 19068,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54396,
+    "clothStart": 54396,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54396,
+        56916
+      ],
+      [
+        "ribbon",
+        56916,
+        57060
+      ],
+      [
+        "ribbon",
+        57060,
+        57204
+      ]
+    ]
+  },
+  {
+    "id": "elder",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.61,
+      "weightKg": 48.1,
+      "physique": "Prithvigiri lineage elder • bald crown and white side fringe • deep jaw and squared grey beard • mountain cloth and plain walking staff",
+      "skull": {
+        "lengthM": 0.23333333333333334,
+        "widthM": 0.1514688,
+        "depthM": 0.19629166666666667,
+        "jawWidthM": 0.13668544511999997,
+        "chinM": 0.051333333333333335,
+        "browRidgeM": 0.0063,
+        "noseLengthM": 0.06504166666666666,
+        "noseWidthM": 0.03995833333333334,
+        "eyeSpacingM": 0.044967999999999994
+      },
+      "neck": {
+        "lengthM": 0.05366666666666667,
+        "widthM": 0.07846238400000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.3017784,
+        "chestDepthM": 0.1615152,
+        "waistWidthM": 0.23236936800000002,
+        "hipWidthM": 0.24063704,
+        "lengthM": 0.4696999999999999,
+        "belly": 0.25,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.62629,
+        "upperArmM": 0.27692,
+        "forearmM": 0.23345,
+        "handLengthM": 0.15617,
+        "handWidthM": 0.06800640000000001,
+        "legLengthM": 0.8533000000000001,
+        "thighM": 0.409584,
+        "shinM": 0.383985,
+        "footLengthM": 0.22218000000000004,
+        "footWidthM": 0.0736736
+      },
+      "ageMarks": {
+        "stoopDeg": 7,
+        "skinSag": 0.35
+      },
+      "hair": "elder_bald",
+      "costume": "Prithvigiri lineage elder • bald crown and white side fringe • deep jaw and squared grey beard • mountain cloth and plain walking staff",
+      "props": [
+        "walking_staff"
+      ],
+      "castId": "elder",
+      "hairShape": "elder-crop",
+      "clothStyle": "mountain-robe",
+      "designStyle": "mountain_elder"
+    },
+    "design": {
+      "age": "70s (proposal)",
+      "cm": 161,
+      "heads": 6.9,
+      "width": 0.88,
+      "jaw": 0.94,
+      "eye": 0.66,
+      "nose": 1.25,
+      "skin": "#875F46",
+      "hair": "elder_bald",
+      "hairc": "#C1BCAD",
+      "style": "mountain_elder",
+      "colors": [
+        "#A8A08A",
+        "#655648",
+        "#8A7B53"
+      ],
+      "prop": "walking_staff",
+      "cue": "Prithvigiri lineage elder • bald crown and white side fringe • deep jaw and squared grey beard • mountain cloth and plain walking staff",
+      "face": "wise",
+      "elder": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "elder.f32",
+    "sourceHash": "fnv1a:8ea46656:18750",
+    "bounds": {
+      "min": [
+        -0.2328,
+        0,
+        -0.1842
+      ],
+      "max": [
+        0.2336,
+        1.61,
+        0.1911
+      ],
+      "height": 1.61,
+      "width": 0.4664,
+      "depth": 0.3753
+    },
+    "vertices": 18750,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        56250
+      ]
+    ]
+  },
+  {
+    "id": "competitor",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.78,
+      "weightKg": 78.2,
+      "physique": "Athletic contest participant A • cropped asymmetrical hair • square chin • sport wrap with competitor tag • no Shiva copy",
+      "skull": {
+        "lengthM": 0.23421052631578948,
+        "widthM": 0.15953671578947368,
+        "depthM": 0.19492171052631577,
+        "jawWidthM": 0.15774990457263158,
+        "chinM": 0.051526315789473684,
+        "browRidgeM": 0.0063236842105263156,
+        "noseLengthM": 0.05484039473684211,
+        "noseWidthM": 0.033691184210526325,
+        "eyeSpacingM": 0.06360221052631579
+      },
+      "neck": {
+        "lengthM": 0.05386842105263158,
+        "widthM": 0.11533438799999998
+      },
+      "torso": {
+        "shoulderWidthM": 0.4435937999999999,
+        "chestDepthM": 0.2374164,
+        "waistWidthM": 0.34156722599999995,
+        "hipWidthM": 0.29846328,
+        "lengthM": 0.5485210526315789,
+        "belly": 0.08,
+        "muscle": 0.6049999999999999
+      },
+      "limbs": {
+        "armLengthM": 0.69242,
+        "upperArmM": 0.30616,
+        "forearmM": 0.2581,
+        "handLengthM": 0.17266,
+        "handWidthM": 0.09996479999999999,
+        "legLengthM": 0.9434,
+        "thighM": 0.452832,
+        "shinM": 0.42453,
+        "footLengthM": 0.24564000000000002,
+        "footWidthM": 0.1082952
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "competitor_sidecrop",
+      "costume": "Athletic contest participant A • cropped asymmetrical hair • square chin • sport wrap with competitor tag • no Shiva copy",
+      "props": [
+        "registration_tag"
+      ],
+      "castId": "competitor",
+      "hairShape": "crop",
+      "clothStyle": "competitor",
+      "designStyle": "competitor"
+    },
+    "design": {
+      "age": "17–22 (proposal A)",
+      "cm": 178,
+      "heads": 7.6,
+      "width": 1.17,
+      "jaw": 1.03,
+      "eye": 0.93,
+      "nose": 1.05,
+      "skin": "#B47C50",
+      "hair": "competitor_sidecrop",
+      "hairc": "#352B25",
+      "style": "competitor",
+      "colors": [
+        "#627D77",
+        "#C2AC80",
+        "#75543B"
+      ],
+      "prop": "registration_tag",
+      "cue": "Athletic contest participant A • cropped asymmetrical hair • square chin • sport wrap with competitor tag • no Shiva copy",
+      "face": "smirk"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "competitor.f32",
+    "sourceHash": "fnv1a:2fbb04e9:19302",
+    "bounds": {
+      "min": [
+        -0.3268,
+        0,
+        -0.1168
+      ],
+      "max": [
+        0.3275,
+        1.78,
+        0.1666
+      ],
+      "height": 1.78,
+      "width": 0.6543,
+      "depth": 0.2834
+    },
+    "vertices": 19302,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        55170
+      ],
+      [
+        "shell",
+        55170,
+        56610
+      ],
+      [
+        "shell",
+        56610,
+        57906
+      ]
+    ]
+  },
+  {
+    "id": "student",
+    "anatomy": {
+      "basis": "authored: testing student, lanky adolescent",
+      "heightM": 1.58,
+      "weightKg": 46,
+      "physique": "lanky adolescent, thin arms, flat chest",
+      "skull": {
+        "lengthM": 0.214,
+        "widthM": 0.145,
+        "depthM": 0.184,
+        "jawWidthM": 0.108,
+        "chinM": 0.052,
+        "browRidgeM": 0.006,
+        "noseLengthM": 0.048,
+        "noseWidthM": 0.031,
+        "eyeSpacingM": 0.064
+      },
+      "neck": {
+        "lengthM": 0.064,
+        "widthM": 0.082
+      },
+      "torso": {
+        "shoulderWidthM": 0.322,
+        "chestDepthM": 0.172,
+        "waistWidthM": 0.226,
+        "hipWidthM": 0.246,
+        "lengthM": 0.436,
+        "belly": 0.04,
+        "muscle": 0.3
+      },
+      "limbs": {
+        "armLengthM": 0.652,
+        "upperArmM": 0.284,
+        "forearmM": 0.238,
+        "handLengthM": 0.172,
+        "handWidthM": 0.076,
+        "legLengthM": 0.836,
+        "thighM": 0.404,
+        "shinM": 0.372,
+        "footLengthM": 0.236,
+        "footWidthM": 0.084
+      },
+      "ageMarks": {
+        "stoopDeg": 1,
+        "skinSag": 0
+      },
+      "hair": "side-swept fringe",
+      "costume": "clay-red vest, plain village cloth",
+      "props": [
+        "testing slate"
+      ],
+      "realm": null,
+      "castId": "student",
+      "hairShape": "short",
+      "clothStyle": "academy-tunic",
+      "designStyle": "student"
+    },
+    "design": {
+      "age": "15–18 (proposal A)",
+      "cm": 163,
+      "heads": 7.2,
+      "width": 0.88,
+      "jaw": 0.79,
+      "eye": 1.07,
+      "nose": 0.87,
+      "skin": "#C08D66",
+      "hair": "student_flat",
+      "hairc": "#313030",
+      "style": "student",
+      "colors": [
+        "#8A9D86",
+        "#DDD0AD",
+        "#766A50"
+      ],
+      "prop": "water_pot",
+      "cue": "Academy trainee A, distinguish E001 village students by episode wardrobe • straight side fringe • narrow adolescent frame and plain sash",
+      "face": "focused"
+    },
+    "source": "exact prior numeric anatomy",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "student.f32",
+    "sourceHash": "fnv1a:d6f9e48e:19590",
+    "bounds": {
+      "min": [
+        -0.2571,
+        0,
+        -0.0893
+      ],
+      "max": [
+        0.2578,
+        1.58,
+        0.1811
+      ],
+      "height": 1.58,
+      "width": 0.5149,
+      "depth": 0.2704
+    },
+    "vertices": 19590,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ]
+    ]
+  },
+  {
+    "id": "traveller",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.69,
+      "weightKg": 54.8,
+      "physique": "Ash-covered road traveller • loosely wrapped scarf • travel ragged tunic and bundled possessions • anxious drawn cheeks",
+      "skull": {
+        "lengthM": 0.23150684931506849,
+        "widthM": 0.15104988493150684,
+        "depthM": 0.19423424657534244,
+        "jawWidthM": 0.12905702168547942,
+        "chinM": 0.050931506849315064,
+        "browRidgeM": 0.006250684931506849,
+        "noseLengthM": 0.06195123287671232,
+        "noseWidthM": 0.03805972602739726,
+        "eyeSpacingM": 0.052728
+      },
+      "neck": {
+        "lengthM": 0.053246575342465755,
+        "widthM": 0.085168902
+      },
+      "torso": {
+        "shoulderWidthM": 0.3275727,
+        "chestDepthM": 0.1753206,
+        "waistWidthM": 0.252230979,
+        "hipWidthM": 0.25577812,
+        "lengthM": 0.5095465753424656,
+        "belly": 0.08,
+        "muscle": 0.21500000000000002
+      },
+      "limbs": {
+        "armLengthM": 0.65741,
+        "upperArmM": 0.29068,
+        "forearmM": 0.24504999999999996,
+        "handLengthM": 0.16393,
+        "handWidthM": 0.0738192,
+        "legLengthM": 0.8957,
+        "thighM": 0.429936,
+        "shinM": 0.403065,
+        "footLengthM": 0.23322,
+        "footWidthM": 0.07997080000000001
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "traveller_wrap",
+      "costume": "Ash-covered road traveller • loosely wrapped scarf • travel ragged tunic and bundled possessions • anxious drawn cheeks",
+      "props": [
+        "cloth_bundle"
+      ],
+      "castId": "traveller",
+      "hairShape": "wrap",
+      "clothStyle": "traveller-robe",
+      "designStyle": "traveller"
+    },
+    "design": {
+      "age": "35–50 (proposal)",
+      "cm": 169,
+      "heads": 7.3,
+      "width": 0.91,
+      "jaw": 0.89,
+      "eye": 0.78,
+      "nose": 1.2,
+      "skin": "#946846",
+      "hair": "traveller_wrap",
+      "hairc": "#4A3B30",
+      "style": "traveller",
+      "colors": [
+        "#8E7964",
+        "#776955",
+        "#B8AA8D"
+      ],
+      "prop": "cloth_bundle",
+      "cue": "Ash-covered road traveller • loosely wrapped scarf • travel ragged tunic and bundled possessions • anxious drawn cheeks",
+      "face": "worried"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "traveller.f32",
+    "sourceHash": "fnv1a:24542a2d:18846",
+    "bounds": {
+      "min": [
+        -0.252,
+        0,
+        -0.13
+      ],
+      "max": [
+        0.2527,
+        1.69,
+        0.1589
+      ],
+      "height": 1.69,
+      "width": 0.5048,
+      "depth": 0.2889
+    },
+    "vertices": 18846,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53586,
+    "clothStart": 53586,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53586,
+        56106
+      ],
+      [
+        "ribbon",
+        56106,
+        56322
+      ],
+      [
+        "ribbon",
+        56322,
+        56538
+      ]
+    ]
+  },
+  {
+    "id": "boatman",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.71,
+      "weightKg": 73.4,
+      "physique": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "skull": {
+        "lengthM": 0.2375,
+        "widthM": 0.1623018,
+        "depthM": 0.19872812499999998,
+        "jawWidthM": 0.15425163071999998,
+        "chinM": 0.05225,
+        "browRidgeM": 0.0064125,
+        "noseLengthM": 0.06090687499999999,
+        "noseWidthM": 0.037418125,
+        "eyeSpacingM": 0.061028
+      },
+      "neck": {
+        "lengthM": 0.054625,
+        "widthM": 0.112692762
+      },
+      "torso": {
+        "shoulderWidthM": 0.4334337,
+        "chestDepthM": 0.23197859999999998,
+        "waistWidthM": 0.333743949,
+        "hipWidthM": 0.28887372,
+        "lengthM": 0.511575,
+        "belly": 0.08,
+        "muscle": 0.6349999999999999
+      },
+      "limbs": {
+        "armLengthM": 0.6651900000000001,
+        "upperArmM": 0.29412,
+        "forearmM": 0.24794999999999998,
+        "handLengthM": 0.16587,
+        "handWidthM": 0.09767519999999999,
+        "legLengthM": 0.9063,
+        "thighM": 0.43502399999999997,
+        "shinM": 0.407835,
+        "footLengthM": 0.23598000000000002,
+        "footWidthM": 0.1058148
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "boatman_headband",
+      "costume": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "props": [
+        "rope"
+      ],
+      "castId": "boatman",
+      "hairShape": "band",
+      "clothStyle": "boatman-dhoti",
+      "designStyle": "boatman"
+    },
+    "design": {
+      "age": "35–45 (proposal)",
+      "cm": 171,
+      "heads": 7.2,
+      "width": 1.19,
+      "jaw": 0.99,
+      "eye": 0.88,
+      "nose": 1.15,
+      "skin": "#945E40",
+      "hair": "boatman_headband",
+      "hairc": "#302A24",
+      "style": "boatman",
+      "colors": [
+        "#57747C",
+        "#B8AA82",
+        "#765C3F"
+      ],
+      "prop": "rope",
+      "cue": "Jalapura working boatman • muscular forearms • headband • cropped working dhoti • coiled boat rope",
+      "face": "warm"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "boatman.f32",
+    "sourceHash": "fnv1a:ac5a505c:19254",
+    "bounds": {
+      "min": [
+        -0.3182,
+        0,
+        -0.1142
+      ],
+      "max": [
+        0.3189,
+        1.71,
+        0.1606
+      ],
+      "height": 1.71,
+      "width": 0.6371,
+      "depth": 0.2748
+    },
+    "vertices": 19254,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53586,
+    "clothStart": 53586,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53586,
+        55026
+      ],
+      [
+        "shell",
+        55026,
+        56466
+      ],
+      [
+        "shell",
+        56466,
+        57762
+      ]
+    ]
+  },
+  {
+    "id": "karthik_follower",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.73,
+      "weightKg": 61.3,
+      "physique": "E004 royal follower distinct from attendant/competitor • side quiff • decorative shoulder knot only • deferential social swagger",
+      "skull": {
+        "lengthM": 0.23066666666666666,
+        "widthM": 0.152029632,
+        "depthM": 0.19207613333333332,
+        "jawWidthM": 0.1255156641792,
+        "chinM": 0.05074666666666666,
+        "browRidgeM": 0.006228,
+        "noseLengthM": 0.05452498666666667,
+        "noseWidthM": 0.03349741333333334,
+        "eyeSpacingM": 0.06466047999999999
+      },
+      "neck": {
+        "lengthM": 0.053053333333333334,
+        "widthM": 0.09293317799999999
+      },
+      "torso": {
+        "shoulderWidthM": 0.35743529999999996,
+        "chestDepthM": 0.1913034,
+        "waistWidthM": 0.275225181,
+        "hipWidthM": 0.26835068,
+        "lengthM": 0.52938,
+        "belly": 0.08,
+        "muscle": 0.30499999999999994
+      },
+      "limbs": {
+        "armLengthM": 0.6729700000000001,
+        "upperArmM": 0.29756,
+        "forearmM": 0.25084999999999996,
+        "handLengthM": 0.16781000000000001,
+        "handWidthM": 0.0805488,
+        "legLengthM": 0.9169,
+        "thighM": 0.440112,
+        "shinM": 0.41260500000000006,
+        "footLengthM": 0.23874,
+        "footWidthM": 0.0872612
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "follower_quiff",
+      "costume": "E004 royal follower distinct from attendant/competitor • side quiff • decorative shoulder knot only • deferential social swagger",
+      "props": [
+        "none"
+      ],
+      "castId": "karthik_follower",
+      "hairShape": "wave",
+      "clothStyle": "follower",
+      "designStyle": "follower"
+    },
+    "design": {
+      "age": "16–18 (proposal)",
+      "cm": 173,
+      "heads": 7.5,
+      "width": 0.97,
+      "jaw": 0.86,
+      "eye": 0.96,
+      "nose": 1.06,
+      "skin": "#B7835C",
+      "hair": "follower_quiff",
+      "hairc": "#413026",
+      "style": "follower",
+      "colors": [
+        "#BAA477",
+        "#8D6540",
+        "#463D31"
+      ],
+      "prop": "none",
+      "cue": "E004 royal follower distinct from attendant/competitor • side quiff • decorative shoulder knot only • deferential social swagger",
+      "face": "smirk"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "karthik_follower.f32",
+    "sourceHash": "fnv1a:45a6396c:19662",
+    "bounds": {
+      "min": [
+        -0.2718,
+        0,
+        -0.094
+      ],
+      "max": [
+        0.2726,
+        1.73,
+        0.1624
+      ],
+      "height": 1.73,
+      "width": 0.5444,
+      "depth": 0.2564
+    },
+    "vertices": 19662,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ],
+      [
+        "ribbon",
+        58770,
+        58986
+      ]
+    ]
+  },
+  {
+    "id": "mother",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.6,
+      "weightKg": 44.7,
+      "physique": "Child’s E030 mother • dark braid • youthful adult cheek contour • earth-orange sari draped continuously • warm worried gaze",
+      "skull": {
+        "lengthM": 0.22377622377622378,
+        "widthM": 0.1457588811188811,
+        "depthM": 0.18482797202797202,
+        "jawWidthM": 0.10914425018181817,
+        "chinM": 0.04923076923076923,
+        "browRidgeM": 0.004027972027972028,
+        "noseLengthM": 0.04541090909090909,
+        "noseWidthM": 0.027898181818181822,
+        "eyeSpacingM": 0.07057006993006994
+      },
+      "neck": {
+        "lengthM": 0.05146853146853147,
+        "widthM": 0.06840000000000002
+      },
+      "torso": {
+        "shoulderWidthM": 0.27360000000000007,
+        "chestDepthM": 0.14832,
+        "waistWidthM": 0.19152000000000002,
+        "hipWidthM": 0.2688,
+        "lengthM": 0.4767552447552448,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.6224000000000001,
+        "upperArmM": 0.2752,
+        "forearmM": 0.23199999999999998,
+        "handLengthM": 0.1552,
+        "handWidthM": 0.0648,
+        "legLengthM": 0.8480000000000001,
+        "thighM": 0.40704,
+        "shinM": 0.38160000000000005,
+        "footLengthM": 0.22080000000000002,
+        "footWidthM": 0.07488
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "mother_braid",
+      "costume": "Child’s E030 mother • dark braid • youthful adult cheek contour • earth-orange sari draped continuously • warm worried gaze",
+      "props": [
+        "none"
+      ],
+      "castId": "mother",
+      "hairShape": "braid",
+      "clothStyle": "sari",
+      "designStyle": "mother_sari"
+    },
+    "design": {
+      "age": "30s (proposal)",
+      "cm": 160,
+      "heads": 7.15,
+      "width": 0.9,
+      "jaw": 0.78,
+      "eye": 1.08,
+      "nose": 0.91,
+      "skin": "#AF7A53",
+      "hair": "mother_braid",
+      "hairc": "#352A23",
+      "style": "mother_sari",
+      "colors": [
+        "#B47D46",
+        "#854D47",
+        "#E3C185"
+      ],
+      "prop": "none",
+      "cue": "Child’s E030 mother • dark braid • youthful adult cheek contour • earth-orange sari draped continuously • warm worried gaze",
+      "face": "worried",
+      "female": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "mother.f32",
+    "sourceHash": "fnv1a:cf9af305:20862",
+    "bounds": {
+      "min": [
+        -0.2176,
+        0,
+        -0.1136
+      ],
+      "max": [
+        0.2183,
+        1.6,
+        0.1512
+      ],
+      "height": 1.6,
+      "width": 0.4358,
+      "depth": 0.2648
+    },
+    "vertices": 20862,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 59634,
+    "clothStart": 59634,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        59634,
+        62154
+      ],
+      [
+        "ribbon",
+        62154,
+        62442
+      ],
+      [
+        "ribbon",
+        62442,
+        62586
+      ]
+    ]
+  },
+  {
+    "id": "gatekeeper",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.76,
+      "weightKg": 71.9,
+      "physique": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "skull": {
+        "lengthM": 0.23624161073825503,
+        "widthM": 0.15909455033557046,
+        "depthM": 0.19756885906040267,
+        "jawWidthM": 0.15273076832214763,
+        "chinM": 0.051973154362416105,
+        "browRidgeM": 0.006378523489932886,
+        "noseLengthM": 0.06005734228187919,
+        "noseWidthM": 0.036896214765100674,
+        "eyeSpacingM": 0.055186040268456374
+      },
+      "neck": {
+        "lengthM": 0.05433557046979866,
+        "widthM": 0.10721568000000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.412368,
+        "chestDepthM": 0.22070400000000004,
+        "waistWidthM": 0.31752336000000003,
+        "hipWidthM": 0.28737280000000004,
+        "lengthM": 0.5366228187919462,
+        "belly": 0.08,
+        "muscle": 0.5000000000000001
+      },
+      "limbs": {
+        "armLengthM": 0.68464,
+        "upperArmM": 0.30272,
+        "forearmM": 0.2552,
+        "handLengthM": 0.17072,
+        "handWidthM": 0.09292800000000001,
+        "legLengthM": 0.9328000000000001,
+        "thighM": 0.44774400000000003,
+        "shinM": 0.41976,
+        "footLengthM": 0.24288,
+        "footWidthM": 0.100672
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "gate_shave",
+      "costume": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "props": [
+        "gate_staff"
+      ],
+      "castId": "gatekeeper",
+      "hairShape": "elder-crop",
+      "clothStyle": "gatekeeper-robe",
+      "designStyle": "gatekeeper"
+    },
+    "design": {
+      "age": "45–55 (proposal)",
+      "cm": 176,
+      "heads": 7.45,
+      "width": 1.1,
+      "jaw": 1,
+      "eye": 0.8,
+      "nose": 1.14,
+      "skin": "#9C704E",
+      "hair": "gate_shave",
+      "hairc": "#4A4037",
+      "style": "gatekeeper",
+      "colors": [
+        "#A3A195",
+        "#514D45",
+        "#9F7D49"
+      ],
+      "prop": "gate_staff",
+      "cue": "Academy entrance keeper • shaved crown with angled side hair • firm square torso • institutional plain robe and gate staff, not prison guard",
+      "face": "strict"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "gatekeeper.f32",
+    "sourceHash": "fnv1a:702ecb13:18846",
+    "bounds": {
+      "min": [
+        -0.3068,
+        0,
+        -0.1555
+      ],
+      "max": [
+        0.3075,
+        1.76,
+        0.1649
+      ],
+      "height": 1.76,
+      "width": 0.6143,
+      "depth": 0.3204
+    },
+    "vertices": 18846,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 53730,
+    "clothStart": 53730,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        53730,
+        56250
+      ],
+      [
+        "ribbon",
+        56250,
+        56394
+      ],
+      [
+        "ribbon",
+        56394,
+        56538
+      ]
+    ]
+  },
+  {
+    "id": "spy",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.74,
+      "weightKg": 50.5,
+      "physique": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "skull": {
+        "lengthM": 0.22894736842105265,
+        "widthM": 0.14634682105263158,
+        "depthM": 0.19105657894736844,
+        "jawWidthM": 0.09132041633684211,
+        "chinM": 0.05036842105263158,
+        "browRidgeM": 0.006181578947368422,
+        "noseLengthM": 0.05616078947368422,
+        "noseWidthM": 0.03450236842105264,
+        "eyeSpacingM": 0.06484705263157894
+      },
+      "neck": {
+        "lengthM": 0.05265789473684211,
+        "widthM": 0.07612534800000001
+      },
+      "torso": {
+        "shoulderWidthM": 0.29278980000000004,
+        "chestDepthM": 0.15670440000000002,
+        "waistWidthM": 0.22544814600000004,
+        "hipWidthM": 0.25023288,
+        "lengthM": 0.5361947368421053,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.67686,
+        "upperArmM": 0.29928,
+        "forearmM": 0.25229999999999997,
+        "handLengthM": 0.16878,
+        "handWidthM": 0.0659808,
+        "legLengthM": 0.9222,
+        "thighM": 0.442656,
+        "shinM": 0.41499,
+        "footLengthM": 0.24012000000000003,
+        "footWidthM": 0.07147919999999999
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "spy_hood",
+      "costume": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "props": [
+        "sealed_letter"
+      ],
+      "castId": "spy",
+      "hairShape": "hood",
+      "clothStyle": "spy-robe",
+      "designStyle": "spy"
+    },
+    "design": {
+      "age": "20–35 (proposal)",
+      "cm": 174,
+      "heads": 7.6,
+      "width": 0.79,
+      "jaw": 0.65,
+      "eye": 0.97,
+      "nose": 1.1,
+      "skin": "#97705C",
+      "hair": "spy_hood",
+      "hairc": "#363433",
+      "style": "spy",
+      "colors": [
+        "#424D49",
+        "#655B4B",
+        "#888070"
+      ],
+      "prop": "sealed_letter",
+      "cue": "Concealed scout • low dark hood, narrow angular cheeks • matte travel coat • restrained silhouette; identify by cloak seam rather than villain stereotype",
+      "face": "guarded"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "spy.f32",
+    "sourceHash": "fnv1a:a9e7803a:19602",
+    "bounds": {
+      "min": [
+        -0.2324,
+        0,
+        -0.1201
+      ],
+      "max": [
+        0.2332,
+        1.74,
+        0.1632
+      ],
+      "height": 1.74,
+      "width": 0.4656,
+      "depth": 0.2833
+    },
+    "vertices": 19602,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 55854,
+    "clothStart": 55854,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        55854,
+        58374
+      ],
+      [
+        "ribbon",
+        58374,
+        58590
+      ],
+      [
+        "ribbon",
+        58590,
+        58806
+      ]
+    ]
+  },
+  {
+    "id": "family_a",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.58,
+      "weightKg": 48.5,
+      "physique": "Background adult A, cotton wrap",
+      "skull": {
+        "lengthM": 0.22411347517730498,
+        "widthM": 0.1484527659574468,
+        "depthM": 0.1855099290780142,
+        "jawWidthM": 0.11401172425531914,
+        "chinM": 0.049304964539007096,
+        "browRidgeM": 0.004034042553191489,
+        "noseLengthM": 0.047478439716312056,
+        "noseWidthM": 0.029168368794326244,
+        "eyeSpacingM": 0.06413231205673758
+      },
+      "neck": {
+        "lengthM": 0.05154609929078015,
+        "widthM": 0.07505
+      },
+      "torso": {
+        "shoulderWidthM": 0.3002,
+        "chestDepthM": 0.16274,
+        "waistWidthM": 0.21014,
+        "hipWidthM": 0.27649999999999997,
+        "lengthM": 0.46694042553191484,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.61462,
+        "upperArmM": 0.27176,
+        "forearmM": 0.2291,
+        "handLengthM": 0.15326,
+        "handWidthM": 0.0711,
+        "legLengthM": 0.8374,
+        "thighM": 0.401952,
+        "shinM": 0.37683,
+        "footLengthM": 0.21804000000000004,
+        "footWidthM": 0.08216
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "mother_braid",
+      "costume": "Background adult A, cotton wrap",
+      "props": [
+        "none"
+      ],
+      "castId": "family_a",
+      "hairShape": "braid",
+      "clothStyle": "sari",
+      "designStyle": "mother_sari"
+    },
+    "design": {
+      "id": "family_a",
+      "age": "Mature woman (proposal)",
+      "cm": 158,
+      "heads": 7.05,
+      "width": 1,
+      "jaw": 0.8,
+      "eye": 0.98,
+      "nose": 0.95,
+      "skin": "#A97350",
+      "hair": "mother_braid",
+      "hairc": "#322B27",
+      "style": "mother_sari",
+      "colors": [
+        "#847C54",
+        "#806044",
+        "#D0B177"
+      ],
+      "prop": "none",
+      "cue": "Background adult A, cotton wrap",
+      "face": "warm",
+      "female": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "family_a.f32",
+    "sourceHash": "fnv1a:aa77ee71:20862",
+    "bounds": {
+      "min": [
+        -0.2333,
+        0,
+        -0.1217
+      ],
+      "max": [
+        0.234,
+        1.58,
+        0.1495
+      ],
+      "height": 1.58,
+      "width": 0.4673,
+      "depth": 0.2711
+    },
+    "vertices": 20862,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 59634,
+    "clothStart": 59634,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        59634,
+        62154
+      ],
+      [
+        "ribbon",
+        62154,
+        62442
+      ],
+      [
+        "ribbon",
+        62442,
+        62586
+      ]
+    ]
+  },
+  {
+    "id": "family_b",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.71,
+      "weightKg": 67.9,
+      "physique": "Background adult B, work clothes",
+      "skull": {
+        "lengthM": 0.23916083916083913,
+        "widthM": 0.16106047552447547,
+        "depthM": 0.2002254545454545,
+        "jawWidthM": 0.1530718759384615,
+        "chinM": 0.05261538461538461,
+        "browRidgeM": 0.0064573426573426565,
+        "noseLengthM": 0.06186612587412586,
+        "noseWidthM": 0.03800744055944056,
+        "eyeSpacingM": 0.05726467132867131
+      },
+      "neck": {
+        "lengthM": 0.055006993006993,
+        "widthM": 0.10416978000000002
+      },
+      "torso": {
+        "shoulderWidthM": 0.40065300000000004,
+        "chestDepthM": 0.214434,
+        "waistWidthM": 0.30850281,
+        "hipWidthM": 0.2792088,
+        "lengthM": 0.5095321678321679,
+        "belly": 0.08,
+        "muscle": 0.5000000000000001
+      },
+      "limbs": {
+        "armLengthM": 0.6651900000000001,
+        "upperArmM": 0.29412,
+        "forearmM": 0.24794999999999998,
+        "handLengthM": 0.16587,
+        "handWidthM": 0.09028800000000001,
+        "legLengthM": 0.9063,
+        "thighM": 0.43502399999999997,
+        "shinM": 0.407835,
+        "footLengthM": 0.23598000000000002,
+        "footWidthM": 0.09781200000000001
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "part_moustache",
+      "costume": "Background adult B, work clothes",
+      "props": [
+        "basket"
+      ],
+      "castId": "family_b",
+      "hairShape": "part",
+      "clothStyle": "farmer-dhoti",
+      "designStyle": "farmer"
+    },
+    "design": {
+      "id": "family_b",
+      "age": "Mature man (proposal)",
+      "cm": 171,
+      "heads": 7.15,
+      "width": 1.1,
+      "jaw": 0.99,
+      "eye": 0.82,
+      "nose": 1.16,
+      "skin": "#996345",
+      "hair": "part_moustache",
+      "hairc": "#383029",
+      "style": "farmer",
+      "colors": [
+        "#D1BB94",
+        "#715646",
+        "#A38D62"
+      ],
+      "prop": "basket",
+      "cue": "Background adult B, work clothes",
+      "face": "plain"
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "family_b.f32",
+    "sourceHash": "fnv1a:41c9865d:19662",
+    "bounds": {
+      "min": [
+        -0.2979,
+        0,
+        -0.1053
+      ],
+      "max": [
+        0.2986,
+        1.71,
+        0.1606
+      ],
+      "height": 1.71,
+      "width": 0.5965,
+      "depth": 0.2659
+    },
+    "vertices": 19662,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ],
+      [
+        "ribbon",
+        58770,
+        58986
+      ]
+    ]
+  },
+  {
+    "id": "family_c",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.49,
+      "weightKg": 40.5,
+      "physique": "Background elder C, modest drape",
+      "skull": {
+        "lengthM": 0.22575757575757577,
+        "widthM": 0.14804639999999997,
+        "depthM": 0.1875819696969697,
+        "jawWidthM": 0.10943589887999998,
+        "chinM": 0.04966666666666667,
+        "browRidgeM": 0.004063636363636364,
+        "noseLengthM": 0.051350818181818185,
+        "noseWidthM": 0.03154736363636364,
+        "eyeSpacingM": 0.054714606060606054
+      },
+      "neck": {
+        "lengthM": 0.05192424242424243,
+        "widthM": 0.0665285
+      },
+      "torso": {
+        "shoulderWidthM": 0.266114,
+        "chestDepthM": 0.1442618,
+        "waistWidthM": 0.1862798,
+        "hipWidthM": 0.254492,
+        "lengthM": 0.42261818181818156,
+        "belly": 0.25,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.5796100000000001,
+        "upperArmM": 0.25627999999999995,
+        "forearmM": 0.21605,
+        "handLengthM": 0.14453,
+        "handWidthM": 0.063027,
+        "legLengthM": 0.7897000000000001,
+        "thighM": 0.379056,
+        "shinM": 0.35536500000000004,
+        "footLengthM": 0.20562000000000002,
+        "footWidthM": 0.07283119999999998
+      },
+      "ageMarks": {
+        "stoopDeg": 7,
+        "skinSag": 0.35
+      },
+      "hair": "silver_bun",
+      "costume": "Background elder C, modest drape",
+      "props": [
+        "none"
+      ],
+      "castId": "family_c",
+      "hairShape": "bun",
+      "clothStyle": "sari",
+      "designStyle": "sari"
+    },
+    "design": {
+      "id": "family_c",
+      "age": "Older woman (proposal)",
+      "cm": 149,
+      "heads": 6.6,
+      "width": 0.94,
+      "jaw": 0.77,
+      "eye": 0.83,
+      "nose": 1.02,
+      "skin": "#916C50",
+      "hair": "silver_bun",
+      "hairc": "#B7B2A2",
+      "style": "sari",
+      "colors": [
+        "#857A7A",
+        "#54475B",
+        "#C0AD73"
+      ],
+      "prop": "none",
+      "cue": "Background elder C, modest drape",
+      "face": "wise",
+      "female": true,
+      "elder": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "family_c.f32",
+    "sourceHash": "fnv1a:44cc6d67:19116",
+    "bounds": {
+      "min": [
+        -0.2086,
+        0,
+        -0.1701
+      ],
+      "max": [
+        0.2093,
+        1.49,
+        0.1773
+      ],
+      "height": 1.49,
+      "width": 0.4179,
+      "depth": 0.3474
+    },
+    "vertices": 19116,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54396,
+    "clothStart": 54396,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54396,
+        56916
+      ],
+      [
+        "ribbon",
+        56916,
+        57204
+      ],
+      [
+        "ribbon",
+        57204,
+        57348
+      ]
+    ]
+  },
+  {
+    "id": "family_d",
+    "anatomy": {
+      "basis": "Independent provisional targets derived from exact authored WIP concept record, not approved",
+      "heightM": 1.32,
+      "weightKg": 22.2,
+      "physique": "Background child D, plain tunic",
+      "skull": {
+        "lengthM": 0.22184873949579834,
+        "widthM": 0.14082957983193276,
+        "depthM": 0.18233747899159664,
+        "jawWidthM": 0.09734140557983191,
+        "chinM": 0.048806722689075634,
+        "browRidgeM": 0.005989915966386555,
+        "noseLengthM": 0.04056726050420168,
+        "noseWidthM": 0.024922487394957983,
+        "eyeSpacingM": 0.07644020168067225
+      },
+      "neck": {
+        "lengthM": 0.04436974789915967,
+        "widthM": 0.054826200000000005
+      },
+      "torso": {
+        "shoulderWidthM": 0.21087,
+        "chestDepthM": 0.11286,
+        "waistWidthM": 0.1623699,
+        "hipWidthM": 0.18651600000000002,
+        "lengthM": 0.406981512605042,
+        "belly": 0.08,
+        "muscle": 0.2
+      },
+      "limbs": {
+        "armLengthM": 0.51348,
+        "upperArmM": 0.22704,
+        "forearmM": 0.1914,
+        "handLengthM": 0.12804000000000001,
+        "handWidthM": 0.04752,
+        "legLengthM": 0.6468,
+        "thighM": 0.310464,
+        "shinM": 0.29106000000000004,
+        "footLengthM": 0.18216000000000002,
+        "footWidthM": 0.051480000000000005
+      },
+      "ageMarks": {
+        "stoopDeg": 2,
+        "skinSag": 0
+      },
+      "hair": "short_tuft",
+      "costume": "Background child D, plain tunic",
+      "props": [
+        "none"
+      ],
+      "castId": "family_d",
+      "hairShape": "tuft",
+      "clothStyle": "short-tunic",
+      "designStyle": "short_tunic"
+    },
+    "design": {
+      "id": "family_d",
+      "age": "9–11 (proposal)",
+      "cm": 132,
+      "heads": 5.95,
+      "width": 0.75,
+      "jaw": 0.72,
+      "eye": 1.18,
+      "nose": 0.82,
+      "skin": "#B98156",
+      "hair": "short_tuft",
+      "hairc": "#382C26",
+      "style": "short_tunic",
+      "colors": [
+        "#B48B5C",
+        "#707E60",
+        "#D3C29A"
+      ],
+      "prop": "none",
+      "cue": "Background child D, plain tunic",
+      "face": "curious",
+      "child": true
+    },
+    "source": "independent WIP concept-derived numerical draft",
+    "status": "DRAFT ONLY — RED, not approved for animation",
+    "positionsFile": "family_d.f32",
+    "sourceHash": "fnv1a:168ad114:19590",
+    "bounds": {
+      "min": [
+        -0.168,
+        0,
+        -0.0712
+      ],
+      "max": [
+        0.1687,
+        1.32,
+        0.1289
+      ],
+      "height": 1.32,
+      "width": 0.3367,
+      "depth": 0.2001
+    },
+    "vertices": 19590,
+    "headStart": 38772,
+    "hairStart": 50346,
+    "hairEnd": 54594,
+    "clothStart": 54594,
+    "organMarks": [
+      [
+        "eye",
+        44910,
+        45630
+      ],
+      [
+        "lid",
+        45630,
+        46062
+      ],
+      [
+        "brow",
+        46062,
+        46602
+      ],
+      [
+        "eye",
+        46602,
+        47322
+      ],
+      [
+        "lid",
+        47322,
+        47754
+      ],
+      [
+        "brow",
+        47754,
+        48294
+      ],
+      [
+        "lip",
+        48294,
+        49158
+      ],
+      [
+        "lip",
+        49158,
+        50022
+      ]
+    ],
+    "clothMarks": [
+      [
+        "shell",
+        54594,
+        56034
+      ],
+      [
+        "shell",
+        56034,
+        57474
+      ],
+      [
+        "shell",
+        57474,
+        58770
+      ]
+    ]
+  }
+]
