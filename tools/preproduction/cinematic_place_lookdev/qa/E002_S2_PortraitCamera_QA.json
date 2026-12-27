@@ -1,0 +1,32 @@
+{
+  "old_camera_visibility": [
+    0.6857142857142857,
+    1.0,
+    {
+      "Pouring pitcher": 8,
+      "Churn wooden spindle": 2,
+      "Churn grip crossbar": 1
+    }
+  ],
+  "new_panel_visibility": 0.9428571428571428,
+  "new_face_region_visibility": 1.0,
+  "occluding_props": {
+    "Traditional buttermilk churn": 1,
+    "Churn grip crossbar": 1
+  },
+  "candidate_angle_deg": 28,
+  "elevation_deg": 20,
+  "new_pos": [
+    -0.4942218065261841,
+    -2.131314516067505,
+    1.5329906940460205
+  ],
+  "target": [
+    0.5391210317611694,
+    -0.4776207208633423,
+    0.8132487535476685
+  ],
+  "sample_count": 35,
+  "note": "Exact evaluated source prop mesh ray checks; no prop movement, no hidden original environment object, still review not visual approval.",
+  "image_sha256": "9d454829b3b5bab88cf8caa24ebba604de84fdc19f12cf22187a7e51367e0245"
+}

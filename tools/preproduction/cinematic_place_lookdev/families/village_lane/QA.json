@@ -1,0 +1,27 @@
+{
+  "family": "village_lane",
+  "renderer_sha256": "aa78a4c380d640fe6da628682f4226848a274cc7c80f0a2524a68a1f6c20272c",
+  "representative_occurrence": "E003_S1",
+  "canonical_location": "Village footpath \u00b7 afternoon",
+  "source_sha256": "4f9596fc06c72303082d1a4af3ee168adccd7b42d16d52995f9d03769d240ac7",
+  "camera": {
+    "location": [
+      0.1,
+      -8.75,
+      2.01
+    ],
+    "target": [
+      0,
+      0.55,
+      1.1
+    ],
+    "lens": 32
+  },
+  "night_proposal": false,
+  "dusk_proposal": false,
+  "group_count": 42,
+  "vertices": 73255,
+  "actual_render_sha256": "acdefbb65a18eb7905dd7dbdf4948fb613ffb33bd1ad7c3b889ca0122752db3c",
+  "state": "CINEMATIC_FAMILY_CANDIDATE_UNAPPROVED",
+  "render_seconds": 133.09
+}

@@ -1,0 +1,27 @@
+{
+  "family": "forest",
+  "renderer_sha256": "aa78a4c380d640fe6da628682f4226848a274cc7c80f0a2524a68a1f6c20272c",
+  "representative_occurrence": "E019_S1",
+  "canonical_location": "Forest path \u00b7 predawn",
+  "source_sha256": "f8bf4df50cb7dda8558056a768429825261424c0b7e8bc452c85927d5f6cc5ea",
+  "camera": {
+    "location": [
+      2.2,
+      -8.15,
+      2.06
+    ],
+    "target": [
+      0,
+      0.7,
+      1.1
+    ],
+    "lens": 33
+  },
+  "night_proposal": true,
+  "dusk_proposal": false,
+  "group_count": 30,
+  "vertices": 181447,
+  "actual_render_sha256": "c670115ee2fc41d557c4040a781e35f56970d4d50b3498abfa86ea7368eab142",
+  "state": "CINEMATIC_FAMILY_CANDIDATE_UNAPPROVED",
+  "render_seconds": 283.53
+}

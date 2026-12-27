@@ -1,0 +1,27 @@
+{
+  "family": "temple",
+  "renderer_sha256": "aa78a4c380d640fe6da628682f4226848a274cc7c80f0a2524a68a1f6c20272c",
+  "representative_occurrence": "E009_S1",
+  "canonical_location": "Marri Mandapam \u00b7 night",
+  "source_sha256": "729980ea42baaf7fc51367755456436f878ebb5c05007bd394e30b6458ae743a",
+  "camera": {
+    "location": [
+      1.45,
+      -9.4,
+      2.12
+    ],
+    "target": [
+      0,
+      0.95,
+      1.55
+    ],
+    "lens": 31
+  },
+  "night_proposal": true,
+  "dusk_proposal": false,
+  "group_count": 33,
+  "vertices": 25413,
+  "actual_render_sha256": "db79dc5725dc54b9f660ead2163e19a825ff358d32d91c9dc0b3b9534f9a4a35",
+  "state": "CINEMATIC_FAMILY_CANDIDATE_UNAPPROVED",
+  "render_seconds": 206.05
+}
