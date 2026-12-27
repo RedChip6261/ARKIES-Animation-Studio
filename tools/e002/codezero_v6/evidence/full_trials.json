@@ -1,0 +1,100 @@
+[
+  {
+    "scenario": "unchanged",
+    "trial": 1,
+    "original": {
+      "wall_s": 223.34852050099994,
+      "user_s": 1186.113702,
+      "system_s": 122.03259,
+      "cpu_s": 1308.1462920000001,
+      "core_pct": 585.6973169402049,
+      "peak_mib": 586.28125,
+      "rss_samples": 8218,
+      "executed": 3,
+      "reused": 6,
+      "blocks_read": 0,
+      "blocks_written": 16736,
+      "minor_faults": 5609162,
+      "major_faults": 0,
+      "voluntary_cs": 113249,
+      "involuntary_cs": 69852,
+      "output_bytes": 6635871,
+      "rendered": 0,
+      "fps": 2.1491075872062964
+    },
+    "v6": {
+      "wall_s": 0.4189495570001327,
+      "user_s": 0.2951869999999417,
+      "system_s": 0.11520799999999554,
+      "cpu_s": 0.4103949999999372,
+      "core_pct": 97.95809379500244,
+      "peak_mib": 18.84375,
+      "rss_samples": 16,
+      "executed": 0,
+      "reused": 9,
+      "blocks_read": 880,
+      "blocks_written": 0,
+      "minor_faults": 5312,
+      "major_faults": 0,
+      "voluntary_cs": 11,
+      "involuntary_cs": 7,
+      "output_bytes": 6635871,
+      "rendered": 0,
+      "fps": 1145.7226579663097
+    },
+    "proof": {
+      "build/E002_V6_Review.mp4": "11511118d558b8fddf103f17af10d11c04d63ea471cc3ca961d83b2741982b3e",
+      "build/dialogue.wav": "0a2087a4f5d0c8f4e1bc062345d9b2682212b1a69878eedfd3c4676f4de9443e",
+      "build/review.te.srt": "8a58cf0ef93faf690fd119d85527233d46f27ef56618f5e2e8863e821406c300"
+    }
+  },
+  {
+    "scenario": "caption_only",
+    "trial": 1,
+    "v6": {
+      "wall_s": 11.433089327000062,
+      "user_s": 34.047289999999975,
+      "system_s": 2.860320999999999,
+      "cpu_s": 36.907610999999974,
+      "core_pct": 322.8139826813038,
+      "peak_mib": 202.046875,
+      "rss_samples": 401,
+      "executed": 2,
+      "reused": 7,
+      "blocks_read": 0,
+      "blocks_written": 13112,
+      "minor_faults": 69783,
+      "major_faults": 0,
+      "voluntary_cs": 36815,
+      "involuntary_cs": 10751,
+      "output_bytes": 6636674,
+      "rendered": 0,
+      "fps": 41.98340328422393
+    },
+    "original": {
+      "wall_s": 263.976740997,
+      "user_s": 1404.07861,
+      "system_s": 152.737188,
+      "cpu_s": 1556.815798,
+      "core_pct": 589.7549125427278,
+      "peak_mib": 569.30859375,
+      "rss_samples": 9526,
+      "executed": 3,
+      "reused": 6,
+      "blocks_read": 1800,
+      "blocks_written": 16736,
+      "minor_faults": 5850581,
+      "major_faults": 0,
+      "voluntary_cs": 126765,
+      "involuntary_cs": 84445,
+      "output_bytes": 6636674,
+      "rendered": 0,
+      "fps": 1.8183420182668861
+    },
+    "proof": {
+      "build/E002_V6_Review.mp4": "e2134a2200f5b8845c75000b42db52bc757cf427b247285e6bf7472850483b0e",
+      "build/dialogue.wav": "0a2087a4f5d0c8f4e1bc062345d9b2682212b1a69878eedfd3c4676f4de9443e",
+      "build/review.te.srt": "857d9516d8646c59f5021d5b2b3697b4deadb04c499e979ede655626712e33b3"
+    }
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "resume": {
+    "executed": 9,
+    "hits": 0,
+    "hash_reads": 27,
+    "tasks": {
+      "opening": {
+        "status": "executed",
+        "seconds": 24.898671693999972,
+        "peak_rss": 856399872,
+        "rendered": 15,
+        "resumed": 201
+      },
+      "pour_pre": {
+        "status": "executed",
+        "seconds": 0.21885611700002983,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 26
+      },
+      "pour_contact": {
+        "status": "executed",
+        "seconds": 55.020935452,
+        "peak_rss": 825937920,
+        "rendered": 36,
+        "resumed": 0
+      },
+      "pour_post": {
+        "status": "executed",
+        "seconds": 0.183829774000003,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 34
+      },
+      "thread": {
+        "status": "executed",
+        "seconds": 0.5416587019999497,
+        "peak_rss": 0,
+        "rendered": 0,
+        "resumed": 96
+      },
+      "cup": {
+        "status": "executed",
+        "seconds": 118.11003238299998,
+        "peak_rss": 853590016,
+        "rendered": 72,
+        "resumed": 0
+      },
+      "mix": {
+        "status": "executed",
+        "seconds": 0.10778791899997486,
+        "peak_rss": 40960,
+        "rendered": 0,
+        "resumed": 0
+      },
+      "captions": {
+        "status": "executed",
+        "seconds": 0.10993763299995862,
+        "peak_rss": 16384,
+        "rendered": 0,
+        "resumed": 0
+      },
+      "encode": {
+        "status": "executed",
+        "seconds": 6.370399637000105,
+        "peak_rss": 13217792,
+        "rendered": 0,
+        "resumed": 0
+      }
+    },
+    "seconds": 205.637278745,
+    "uncacheable": [],
+    "workers": 1,
+    "auto_cap": 1,
+    "free_ram": 9808556032,
+    "cpus": 9,
+    "learned": true
+  },
+  "warm": {
+    "executed": 0,
+    "hits": 9,
+    "hash_reads": 510,
+    "tasks": {
+      "cup": {
+        "status": "hit",
+        "reused": 72
+      },
+      "pour_contact": {
+        "status": "hit",
+        "reused": 36
+      },
+      "opening": {
+        "status": "hit",
+        "reused": 216
+      },
+      "thread": {
+        "status": "hit",
+        "reused": 96
+      },
+      "pour_pre": {
+        "status": "hit",
+        "reused": 26
+      },
+      "pour_post": {
+        "status": "hit",
+        "reused": 34
+      },
+      "captions": {
+        "status": "hit",
+        "reused": 0
+      },
+      "mix": {
+        "status": "hit",
+        "reused": 0
+      },
+      "encode": {
+        "status": "hit",
+        "reused": 0
+      }
+    },
+    "seconds": 0.40398084200000994,
+    "uncacheable": [],
+    "workers": 1,
+    "auto_cap": 1,
+    "free_ram": 9581797376,
+    "cpus": 9,
+    "learned": false
+  },
+  "delivery": {
+    "executed": 1,
+    "hits": 8,
+    "hash_reads": 510,
+    "tasks": {
+      "cup": {
+        "status": "hit",
+        "reused": 72
+      },
+      "pour_contact": {
+        "status": "hit",
+        "reused": 36
+      },
+      "opening": {
+        "status": "hit",
+        "reused": 216
+      },
+      "thread": {
+        "status": "hit",
+        "reused": 96
+      },
+      "pour_pre": {
+        "status": "hit",
+        "reused": 26
+      },
+      "pour_post": {
+        "status": "hit",
+        "reused": 34
+      },
+      "captions": {
+        "status": "hit",
+        "reused": 0
+      },
+      "mix": {
+        "status": "hit",
+        "reused": 0
+      },
+      "delivery": {
+        "status": "executed",
+        "seconds": 8.917831701000068,
+        "peak_rss": 10256384,
+        "rendered": 0,
+        "resumed": 0
+      }
+    },
+    "seconds": 9.19106983000006,
+    "uncacheable": [],
+    "workers": 1,
+    "auto_cap": 1,
+    "free_ram": 9565003776,
+    "cpus": 9,
+    "learned": false
+  },
+  "delivery_warm": {
+    "executed": 0,
+    "hits": 9,
+    "hash_reads": 511,
+    "tasks": {
+      "cup": {
+        "status": "hit",
+        "reused": 72
+      },
+      "pour_contact": {
+        "status": "hit",
+        "reused": 36
+      },
+      "opening": {
+        "status": "hit",
+        "reused": 216
+      },
+      "thread": {
+        "status": "hit",
+        "reused": 96
+      },
+      "pour_pre": {
+        "status": "hit",
+        "reused": 26
+      },
+      "pour_post": {
+        "status": "hit",
+        "reused": 34
+      },
+      "captions": {
+        "status": "hit",
+        "reused": 0
+      },
+      "mix": {
+        "status": "hit",
+        "reused": 0
+      },
+      "delivery": {
+        "status": "hit",
+        "reused": 0
+      }
+    },
+    "seconds": 0.18301626199991006,
+    "uncacheable": [],
+    "workers": 1,
+    "auto_cap": 1,
+    "free_ram": 9620566016,
+    "cpus": 9,
+    "learned": false
+  },
+  "studio": {
+    "target": "delivery",
+    "beats": [
+      "E002_S1_B1",
+      "E002_S1_B2",
+      "E002_S2_B3"
+    ],
+    "constraints": [
+      "RIGHT wrist. D03 left recording excluded."
+    ],
+    "tasks": [
+      "captions",
+      "cup",
+      "delivery",
+      "mix",
+      "opening",
+      "pour_contact",
+      "pour_post",
+      "pour_pre",
+      "thread"
+    ],
+    "approval": "pending",
+    "run": {
+      "executed": 0,
+      "hits": 9,
+      "hash_reads": 511,
+      "tasks": {
+        "cup": {
+          "status": "hit",
+          "reused": 72
+        },
+        "pour_contact": {
+          "status": "hit",
+          "reused": 36
+        },
+        "opening": {
+          "status": "hit",
+          "reused": 216
+        },
+        "thread": {
+          "status": "hit",
+          "reused": 96
+        },
+        "pour_pre": {
+          "status": "hit",
+          "reused": 26
+        },
+        "pour_post": {
+          "status": "hit",
+          "reused": 34
+        },
+        "captions": {
+          "status": "hit",
+          "reused": 0
+        },
+        "mix": {
+          "status": "hit",
+          "reused": 0
+        },
+        "delivery": {
+          "status": "hit",
+          "reused": 0
+        }
+      },
+      "seconds": 0.30726628799993705,
+      "uncacheable": [],
+      "workers": 1,
+      "auto_cap": 1,
+      "free_ram": 9142059008,
+      "cpus": 9,
+      "learned": false
+    }
+  }
+}

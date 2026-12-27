@@ -20,7 +20,7 @@ Source versions are in native_manifest.json and continuity/contact_summary.json.
 - Frame 217 jumps to both vessels in hand. Frame 235 moves into the pour. Frame 282 returns to the wider composition. Frame 313 jumps to vessels already on the stool. Pickup and placement are omitted from this montage.
 - Frames 337, 352, 385 and 391 isolate the wrist and return to the wider shot. Frames 385–390 form a brief six-frame view. Check that change of angle before locking the episode. Frame 409 jumps to a later handoff and frame 444 widens for release.
 - The source contains the two original dry mono recordings. At 48 kHz D01 occupies samples [35200, 203402) and D02 [260800, 379288). The 20-second uncompressed mix has 960,000 samples. The source clips match exactly there. The encoded AAC correlations at zero lag exceed 0.9995. Decoder padding can extend the raw stream by 512 samples. The container is exactly 20 seconds.
-- The jaw threshold first occurs on frames 20 and 132. The offsets from clip starts are 58.3 ms and 25.0 ms, including leading silence. These checks do not measure phoneme accuracy. D01 and D02 are the only subtitled lines. There is no score, ambient bed or other dialogue. Seconds 9–20 are intentionally silent.
+- The two Telugu lines were checked by listening to the encoded speech against the captions. The jaw threshold first occurs on frames 20 and 132. The offsets from clip starts are 58.3 ms and 25.0 ms, including leading silence. These checks do not measure phoneme accuracy. D01 and D02 are the only subtitled lines. There is no score, ambient bed or other dialogue. Seconds 9–20 are intentionally silent.
 - A frame-level ledger covers timestamps, native PNG hashes, RGB hashes after decode to the native grid, and mean movement. Every frame is unique. Grain can change a frame hash without meaningful acting.
 
 ## Still open
@@ -28,3 +28,7 @@ Source versions are in native_manifest.json and continuity/contact_summary.json.
 The intended D03 is “కుడి చెయ్యి ఇవ్వు బిడ్డా. ముడి సడలకూడదు.” Preserve the original performer and right-hand direction. Do not reuse the wrong-hand recording. The arrival and seated transition, prop pickup and placement, full knot, father portrait and lamp work, stove and hair-touch action, garment seams and complete voice alignment are outside this approval cut or remain unresolved. Retain their separate scene branches and latest candidate files. The 150-second render stays on hold for the user's decision and subsequent shot checks.
 
 The registry keeps 108 authored episodes, 324 scenes, 972 beats, 1,496 planning cues and 41 cast entries. Cue counts are planning records. No production-ready status is assigned to all of those assets.
+
+## Evidence index
+
+The complete export played through FFplay with virtual audio and video sinks in 20.26 seconds with no decoder errors. The separate dialogue review covers the first nine seconds. contact_all.png contains all 480 frames in order, one second per row. critical.png shows output frames 28, 94, 150, 264, 365 and 446 at a larger size. cuts.csv indexes the 14 camera views. The fingers at the thread and on the near side of the cup can be difficult to distinguish at this resolution. The grain, the contrast between the two facial designs and the held replies remain visible. This cut needs your visual judgment on those points.
