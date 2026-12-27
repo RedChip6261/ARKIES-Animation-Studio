@@ -1,0 +1,125 @@
+{
+ "luma_crop": "upper 590 rows, area sampled at 240x295",
+ "compared": [
+  {
+   "sample_frame": 9,
+   "episode_frame": 51,
+   "gray_correlation": 0.999557,
+   "mean_abs_error": 0.853
+  },
+  {
+   "sample_frame": 33,
+   "episode_frame": 75,
+   "gray_correlation": 0.999517,
+   "mean_abs_error": 0.8839
+  },
+  {
+   "sample_frame": 57,
+   "episode_frame": 99,
+   "gray_correlation": 0.999554,
+   "mean_abs_error": 0.8527
+  },
+  {
+   "sample_frame": 81,
+   "episode_frame": 123,
+   "gray_correlation": 0.999373,
+   "mean_abs_error": 0.9509
+  },
+  {
+   "sample_frame": 105,
+   "episode_frame": 147,
+   "gray_correlation": 0.999656,
+   "mean_abs_error": 0.5786
+  },
+  {
+   "sample_frame": 129,
+   "episode_frame": 171,
+   "gray_correlation": 0.999587,
+   "mean_abs_error": 0.4948
+  },
+  {
+   "sample_frame": 153,
+   "episode_frame": 195,
+   "gray_correlation": 0.999556,
+   "mean_abs_error": 0.5472
+  },
+  {
+   "sample_frame": 177,
+   "episode_frame": 219,
+   "gray_correlation": 0.999544,
+   "mean_abs_error": 0.5639
+  },
+  {
+   "sample_frame": 201,
+   "episode_frame": 426,
+   "gray_correlation": 0.99947,
+   "mean_abs_error": 0.8808
+  },
+  {
+   "sample_frame": 225,
+   "episode_frame": 450,
+   "gray_correlation": 0.999551,
+   "mean_abs_error": 0.6719
+  },
+  {
+   "sample_frame": 249,
+   "episode_frame": 474,
+   "gray_correlation": 0.999554,
+   "mean_abs_error": 0.6853
+  },
+  {
+   "sample_frame": 273,
+   "episode_frame": 567,
+   "gray_correlation": 0.99963,
+   "mean_abs_error": 0.5466
+  },
+  {
+   "sample_frame": 297,
+   "episode_frame": 591,
+   "gray_correlation": 0.999564,
+   "mean_abs_error": 0.6057
+  },
+  {
+   "sample_frame": 321,
+   "episode_frame": 615,
+   "gray_correlation": 0.999508,
+   "mean_abs_error": 0.6665
+  },
+  {
+   "sample_frame": 345,
+   "episode_frame": 639,
+   "gray_correlation": 0.999401,
+   "mean_abs_error": 0.7343
+  },
+  {
+   "sample_frame": 369,
+   "episode_frame": 876,
+   "gray_correlation": 0.999717,
+   "mean_abs_error": 0.6156
+  },
+  {
+   "sample_frame": 393,
+   "episode_frame": 900,
+   "gray_correlation": 0.999705,
+   "mean_abs_error": 0.6311
+  },
+  {
+   "sample_frame": 417,
+   "episode_frame": 924,
+   "gray_correlation": 0.999659,
+   "mean_abs_error": 0.6704
+  },
+  {
+   "sample_frame": 441,
+   "episode_frame": 948,
+   "gray_correlation": 0.999794,
+   "mean_abs_error": 0.6744
+  },
+  {
+   "sample_frame": 465,
+   "episode_frame": 972,
+   "gray_correlation": 0.999808,
+   "mean_abs_error": 0.6384
+  }
+ ]
+}

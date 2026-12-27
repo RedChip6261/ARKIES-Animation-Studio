@@ -1,0 +1,2 @@
+#!/bin/bash
+blender -b --disable-autoexec art/Ammamma.blend -t 5 --python-exit-code 1 -P src/evaluate.py -- "$@"
