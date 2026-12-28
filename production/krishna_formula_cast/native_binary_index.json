@@ -43,13 +43,37 @@
       "git_blob": "91ba1ecd434e6388875d4a71b89fe9425f034f54",
       "bytes": 3713903,
       "repo_path": "production/krishna_formula_cast/assets/native_selected/boy.blend"
+    },
+    {
+      "role": "child",
+      "sha256": "ecf72db0cf02f6ebd5cb9386dfc290e3fa9cf643c4e6e155cf8c570cb26f7fdd",
+      "git_blob": "be9d15089c2db794061f74f2aee8fc4cd52d0b79",
+      "bytes": 3760672,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/child.blend"
+    },
+    {
+      "role": "competitor",
+      "sha256": "506cb209b80740cdc4e7e84c6516592dbe4babc7dd95f31cb449811047bab60f",
+      "git_blob": "95576c020ec20903fce904154bdc3c4d89d98a10",
+      "bytes": 3480242,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/competitor.blend"
+    },
+    {
+      "role": "delegate",
+      "sha256": "e24ed7cce76f4411dc41d82f9950a75811c0762641a6faf794a55de8386e67c5",
+      "git_blob": "5c8477a7abe2d55e3d04133610c4626d2659528e",
+      "bytes": 3632976,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/delegate.blend"
+    },
+    {
+      "role": "devadatta",
+      "sha256": "2e1442f2fcbe39be1107e13208dd057302e234f1b4ad4f05f63d9ae010beddd6",
+      "git_blob": "8868045b23ae7a387c97fd2e338285914b6c777f",
+      "bytes": 5037114,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/devadatta.blend"
     }
   ],
   "pending": [
-    "child",
-    "competitor",
-    "delegate",
-    "devadatta",
     "dronavarma",
     "elder",
     "family_b",
