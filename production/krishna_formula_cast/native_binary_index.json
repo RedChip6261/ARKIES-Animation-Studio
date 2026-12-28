@@ -15,13 +15,37 @@
       "git_blob": "cd64a64b59ab352ff9a4e46b9e01bf9106ab517b",
       "bytes": 1196329,
       "repo_path": "production/krishna_formula_cast/assets/native_selected/chinni.blend"
+    },
+    {
+      "role": "announcer",
+      "sha256": "1b59e5cbbb6c21d8e30106a4e65372fb9af81c0ef4674402d6259f7151f13e0a",
+      "git_blob": "0a5c2d4f14424b0c6f7516218a151f17af414aa4",
+      "bytes": 3388347,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/announcer.blend"
+    },
+    {
+      "role": "attendant",
+      "sha256": "3be47b7fc5f427f85fd19aef73e43abed0ed81a3c8ad7c0287fd7c1c32877317",
+      "git_blob": "2a2b1a0f1a31b8e3aae5c3385665cf1d3da88620",
+      "bytes": 3635279,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/attendant.blend"
+    },
+    {
+      "role": "boatman",
+      "sha256": "ff4784f23e229df8f8e18cc56d65116e44a03c0804dfdcf258b03ac1ff6b214e",
+      "git_blob": "3751ef22e673ad01ea4e17a68a5c3cb8e05403bb",
+      "bytes": 4106431,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/boatman.blend"
+    },
+    {
+      "role": "boy",
+      "sha256": "acda050c41b6399a2b331659b38ba7939ae57dffbb3ad1471e2a95dbd4d7f679",
+      "git_blob": "91ba1ecd434e6388875d4a71b89fe9425f034f54",
+      "bytes": 3713903,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/boy.blend"
     }
   ],
   "pending": [
-    "announcer",
-    "attendant",
-    "boatman",
-    "boy",
     "child",
     "competitor",
     "delegate",
@@ -51,5 +75,6 @@
     "villager",
     "vishakha",
     "wind_master"
-  ]
+  ],
+  "failed": []
 }
