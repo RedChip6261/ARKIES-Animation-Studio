@@ -1,0 +1,128 @@
+{
+  "role": "tata",
+  "parent_native_sha256": "55f1b7b2043788bf45f0eebfceff9ff3261018f53fa4415ff09b5f92744a9a1c",
+  "candidate_sha256": "935c9b69dca3897f0b7cb1d3074c03ae1615103cd1c8d97879f50e55982ca519",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 1.0,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "kind": "lower",
+      "proposed_max_mm": 27.000000000000004,
+      "waist_or_drape_sample_count": 1810,
+      "median_body_envelope_gap_before_mm": 54.33228715880816,
+      "median_proposed_gap_after_mm": 35.98593652819397
+    },
+    {
+      "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+      "kind": "drape",
+      "proposed_max_mm": 23.221789717579206,
+      "waist_or_drape_sample_count": 6203,
+      "median_body_envelope_gap_before_mm": 30.60652154417548,
+      "median_proposed_gap_after_mm": 22.036660919609965
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "vertices": 14688,
+      "changed_vertices": 14272,
+      "max_delta_mm": 27.0,
+      "topology_faces": 14544,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+      "vertices": 18834,
+      "changed_vertices": 18680,
+      "max_delta_mm": 23.221790313720703,
+      "topology_faces": 18504,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem SELF": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem SELF": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": 0
+  },
+  "attempts": [],
+  "local_surface_solver": {
+    "iterations": [
+      {
+        "iteration": 0,
+        "new_forbidden_contact_pairs": 74,
+        "localized_vertex_clamps": 233
+      },
+      {
+        "iteration": 1,
+        "new_forbidden_contact_pairs": 30,
+        "localized_vertex_clamps": 107
+      },
+      {
+        "iteration": 2,
+        "new_forbidden_contact_pairs": 4,
+        "localized_vertex_clamps": 32
+      },
+      {
+        "iteration": 3,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 4,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 5,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 6,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 7,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 8,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 9,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 10,
+        "new_forbidden_contact_pairs": 2,
+        "localized_vertex_clamps": 16
+      },
+      {
+        "iteration": 11,
+        "new_forbidden_contact_pairs": 0,
+        "localized_vertex_clamps": 0
+      }
+    ],
+    "accepted": true
+  },
+  "trim_support_QA": {},
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}

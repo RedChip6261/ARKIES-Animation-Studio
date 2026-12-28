@@ -1,0 +1,305 @@
+{
+  "role": "devadatta",
+  "parent_native_sha256": "2e1442f2fcbe39be1107e13208dd057302e234f1b4ad4f05f63d9ae010beddd6",
+  "candidate_sha256": "494b25a216db3abff0dedb51ed4e805f0789212c04ae57ad08bfe29551fc260c",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 0.35,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "kind": "upper",
+      "proposed_max_mm": 7.054147393389111,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "kind": "sash",
+      "proposed_max_mm": 20.503078623402992,
+      "waist_or_drape_sample_count": 1780,
+      "median_body_envelope_gap_before_mm": 31.191377986264243,
+      "median_proposed_gap_after_mm": 20.09568899313212
+    },
+    {
+      "mesh": "Continuous bifurcating tailored dhoti and waist cloth",
+      "kind": "lower",
+      "proposed_max_mm": 26.700284053108728,
+      "waist_or_drape_sample_count": 3648,
+      "median_body_envelope_gap_before_mm": 36.61000981367257,
+      "median_proposed_gap_after_mm": 19.432148892572084
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 0",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1989,
+      "proposed_max_mm": 3.617620313889347e-05
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 639,
+      "proposed_max_mm": 0.003656594082713127
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 2925,
+      "proposed_max_mm": 1.9001322984695435
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 144,
+      "proposed_max_mm": 0.012865825556218624
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 4",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 639,
+      "proposed_max_mm": 0.0031923814676702023
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 5",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 144,
+      "proposed_max_mm": 0.017016898840665817
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "vertices": 2184,
+      "changed_vertices": 1733,
+      "max_delta_mm": 2.4689512252807617,
+      "topology_faces": 2110,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "vertices": 2048,
+      "changed_vertices": 2048,
+      "max_delta_mm": 7.176077842712402,
+      "topology_faces": 1920,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Continuous bifurcating tailored dhoti and waist cloth",
+      "vertices": 16619,
+      "changed_vertices": 16492,
+      "max_delta_mm": 9.345099449157715,
+      "topology_faces": 16464,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "vertices": 639,
+      "changed_vertices": 164,
+      "max_delta_mm": 0.0012798078823834658,
+      "topology_faces": 639,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "vertices": 2925,
+      "changed_vertices": 2925,
+      "max_delta_mm": 0.6650462746620178,
+      "topology_faces": 2925,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "vertices": 144,
+      "changed_vertices": 144,
+      "max_delta_mm": 0.004503038711845875,
+      "topology_faces": 144,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 4",
+      "vertices": 639,
+      "changed_vertices": 177,
+      "max_delta_mm": 0.0011173335369676352,
+      "topology_faces": 639,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 5",
+      "vertices": 144,
+      "changed_vertices": 142,
+      "max_delta_mm": 0.005955914501100779,
+      "topology_faces": 144,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 302,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 123,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 459,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 16,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 129,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 18,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 302,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 123,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 451,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 16,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 129,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 18,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth SELF": 0
+  },
+  "attempts": [
+    {
+      "factor": 1,
+      "core_or_new_contact_increases": {
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": [
+          0,
+          42
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": [
+          0,
+          6
+        ],
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": [
+          0,
+          311
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          44
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": [
+          123,
+          125
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.75,
+      "core_or_new_contact_increases": {
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": [
+          0,
+          3
+        ],
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": [
+          0,
+          54
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          13
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.5,
+      "core_or_new_contact_increases": {
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": [
+          0,
+          1
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          4
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.35,
+      "core_or_new_contact_increases": {},
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": true
+    }
+  ],
+  "trim_support_QA": {
+    "Rebuilt sewn edge from actual corrected boundary 0": {
+      "support_samples": 1989,
+      "p95_offset_change_mm": 1.382431946694851e-06,
+      "max_offset_change_mm": 0.00010762596502900124,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 1": {
+      "support_samples": 639,
+      "p95_offset_change_mm": 0.000726347207091749,
+      "max_offset_change_mm": 0.0012531818356364965,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 2": {
+      "support_samples": 2925,
+      "p95_offset_change_mm": 0.1932452083565294,
+      "max_offset_change_mm": 0.35815162118524313,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 3": {
+      "support_samples": 144,
+      "p95_offset_change_mm": 0.0004613946657627821,
+      "max_offset_change_mm": 0.0006123445928096771,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 4": {
+      "support_samples": 639,
+      "p95_offset_change_mm": 0.000615942553849891,
+      "max_offset_change_mm": 0.0010621733963489532,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 5": {
+      "support_samples": 144,
+      "p95_offset_change_mm": 0.0006791404302930457,
+      "max_offset_change_mm": 0.0008344650268554688,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
