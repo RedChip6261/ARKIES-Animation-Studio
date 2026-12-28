@@ -1,0 +1,159 @@
+{
+  "role": "king",
+  "parent_native_sha256": "21b5c1c0397cd6e1dbbfb943e279b18cd2eeee77c75c66f179abea61fcdf5841",
+  "candidate_sha256": "d626392846209da914a425a2b8d3c459f192e4c8c8fe2a96b66f4e3a7324956b",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 1,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "kind": "upper",
+      "proposed_max_mm": 7.24392462579514,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "kind": "sash",
+      "proposed_max_mm": 20.536767849103224,
+      "waist_or_drape_sample_count": 1777,
+      "median_body_envelope_gap_before_mm": 37.03527859225855,
+      "median_proposed_gap_after_mm": 23.01763929612928
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 0",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 2313,
+      "proposed_max_mm": 8.354514284292236e-05
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 711,
+      "proposed_max_mm": 0.06642789393663406
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 3339,
+      "proposed_max_mm": 1.445898413658142
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 711,
+      "proposed_max_mm": 0.0268853809684515
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "vertices": 2171,
+      "changed_vertices": 1498,
+      "max_delta_mm": 7.243924617767334,
+      "topology_faces": 2106,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "vertices": 2048,
+      "changed_vertices": 2048,
+      "max_delta_mm": 20.536767959594727,
+      "topology_faces": 1920,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "vertices": 711,
+      "changed_vertices": 711,
+      "max_delta_mm": 0.06642789393663406,
+      "topology_faces": 711,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "vertices": 3339,
+      "changed_vertices": 3339,
+      "max_delta_mm": 1.445898413658142,
+      "topology_faces": 3339,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "vertices": 711,
+      "changed_vertices": 711,
+      "max_delta_mm": 0.0268853809684515,
+      "topology_faces": 711,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 351,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 131,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 495,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 137,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 351,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 131,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 488,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 137,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0
+  },
+  "attempts": [
+    {
+      "factor": 1,
+      "core_or_new_contact_increases": {},
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": true
+    }
+  ],
+  "trim_support_QA": {
+    "Rebuilt sewn edge from actual corrected boundary 0": {
+      "support_samples": 2313,
+      "p95_offset_change_mm": 7.974449545145035e-06,
+      "max_offset_change_mm": 9.493669494986534e-05,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 1": {
+      "support_samples": 711,
+      "p95_offset_change_mm": 0.0050773960538208485,
+      "max_offset_change_mm": 0.0095103750936687,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 2": {
+      "support_samples": 3339,
+      "p95_offset_change_mm": 0.3816110838670283,
+      "max_offset_change_mm": 0.9133352432399988,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 3": {
+      "support_samples": 711,
+      "p95_offset_change_mm": 0.0025203480618074536,
+      "max_offset_change_mm": 0.004187750164419413,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
