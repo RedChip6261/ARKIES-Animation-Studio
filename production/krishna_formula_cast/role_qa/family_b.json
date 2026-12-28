@@ -1,0 +1,286 @@
+{
+  "sculpt_qa": {
+    "role": "family_b",
+    "source_sha256": "abaf34dddd781218703d251b8af47acb34d0536e3fd4f54941f372393db49754",
+    "candidate_sha256": "4308ad72dd0253ec74bbd710ad54c2f930e63e454e8d1aa85f3d6aade90e2772",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20024,
+        "max_delta_mm": 2.133551597595215,
+        "changed_vertices": 3924,
+        "topology_count": 20176
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 2.251677989959717,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 2.251677989959717,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 8268,
+        "max_delta_mm": 1.9017939567565918,
+        "changed_vertices": 8268,
+        "topology_count": 8008
+      },
+      {
+        "mesh": "Face \u2022 individual rooted moustache fibers",
+        "vertices": 11000,
+        "max_delta_mm": 1.0049537420272827,
+        "changed_vertices": 11000,
+        "topology_count": 9900
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Hair \u2022 individual sculpted scalp",
+        "vertices": 23876,
+        "max_delta_mm": 0.8123204112052917,
+        "changed_vertices": 23872,
+        "topology_count": 22560
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+        "vertices": 1803,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1732
+      },
+      {
+        "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+        "vertices": 14688,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 14544
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted waist edging",
+        "vertices": 1728,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1584
+      },
+      {
+        "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+        "vertices": 18834,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 18504
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {
+      "facial_warm_smile": 0.006522780749946833,
+      "facial_concern": 0.005246744956821203,
+      "facial_quiet_resolve": 0.004474271554499865,
+      "facial_blink": 0.011650613509118557
+    },
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "family_b",
+    "parent_sha256": "4308ad72dd0253ec74bbd710ad54c2f930e63e454e8d1aa85f3d6aade90e2772",
+    "candidate_sha256": "0e4e5323e782c9249b47cd16fd803286430539b2ecb225a16428e53307e420a8",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799823229419618,
+          0.9300147840285913
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799770181869818,
+          0.9300031451833619
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 11,
+      "planned_locks": 13,
+      "rays_missing": 2,
+      "vertices": 2475,
+      "quads": 2112,
+      "surface_relief_mm": [
+        0.2,
+        2.0
+      ]
+    },
+    "attachment_native_bone": "head",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  },
+  "expression_qa": {
+    "role": "family_b",
+    "source_facial_keys": [
+      "warm_smile",
+      "concern",
+      "quiet_resolve",
+      "blink"
+    ],
+    "checks": {
+      "neutral": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5777035257779062,
+            0.9301282116211951
+          ],
+          "signed_offset_mm": [
+            0.5754384997658235,
+            0.9301274949393701
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5778339691460133,
+            0.9300660458393395
+          ],
+          "signed_offset_mm": [
+            0.5756577438660315,
+            0.9300635829276871
+          ],
+          "inside_vertices": 0
+        }
+      },
+      "warm_smile": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.024610944092273712,
+          "nearest_skin_mm": [
+            0.5776985781267285,
+            0.9305006824433804
+          ],
+          "signed_offset_mm": [
+            0.5754328986995461,
+            0.930494144995464
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.024610944092273712,
+          "nearest_skin_mm": [
+            0.5778158665634692,
+            0.9304195991717279
+          ],
+          "signed_offset_mm": [
+            0.5756405253123376,
+            0.9304132618126459
+          ],
+          "inside_vertices": 0
+        }
+      },
+      "concern": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 5.125366687774658,
+          "nearest_skin_mm": [
+            0.4186549922451377,
+            1.0640207910910249
+          ],
+          "signed_offset_mm": [
+            0.4182180382485967,
+            1.064020662852272
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 5.126367092132568,
+          "nearest_skin_mm": [
+            0.42060387204401195,
+            1.0407717199996114
+          ],
+          "signed_offset_mm": [
+            0.4202213549433509,
+            1.040771642465188
+          ],
+          "inside_vertices": 0
+        }
+      },
+      "quiet_resolve": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 4.376464366912842,
+          "nearest_skin_mm": [
+            0.4526897973846644,
+            1.0723646264523268
+          ],
+          "signed_offset_mm": [
+            0.45217691967991414,
+            1.0723578270699363
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 4.3766865730285645,
+          "nearest_skin_mm": [
+            0.4562315880320966,
+            1.0733496164903045
+          ],
+          "signed_offset_mm": [
+            0.4561767927953042,
+            1.073343872121768
+          ],
+          "inside_vertices": 0
+        }
+      },
+      "blink": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5777035257779062,
+            0.9301282116211951
+          ],
+          "signed_offset_mm": [
+            0.5754384997658235,
+            0.9301274949393701
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5778339691460133,
+            0.9300660458393395
+          ],
+          "signed_offset_mm": [
+            0.5756577438660315,
+            0.9300635829276871
+          ],
+          "inside_vertices": 0
+        }
+      }
+    },
+    "candidate_sha256": "45cb3c2cd99fc21903236f535c2a2e695c39f27f9dd9f9d4b757e0e45d1ecb02",
+    "scope": "Actual neutral & native expression endpoint checks on fitted eyebrow surfaces; not all-motion/whole-cast collision approval."
+  }
+}

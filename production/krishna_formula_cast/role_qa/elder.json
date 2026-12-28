@@ -1,0 +1,154 @@
+{
+  "sculpt_qa": {
+    "role": "elder",
+    "source_sha256": "ed2d7100147d1c2beeb9746b40ad8aee792c1cfbfb58f2d44263a7978aa1434a",
+    "candidate_sha256": "2a1e083969a0f6ff6fb4aef37616c24799b1a6fb60bf986000dec02848734f23",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20068,
+        "max_delta_mm": 1.7242310047149658,
+        "changed_vertices": 4001,
+        "topology_count": 20222
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 1.8230648040771484,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 1.8230648040771484,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 8268,
+        "max_delta_mm": 1.708093523979187,
+        "changed_vertices": 8268,
+        "topology_count": 8008
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 2962,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 3040
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 2962,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 3040
+      },
+      {
+        "mesh": "Hair \u2022 individual sculpted scalp",
+        "vertices": 23750,
+        "max_delta_mm": 0.4778110384941101,
+        "changed_vertices": 23743,
+        "topology_count": 22800
+      },
+      {
+        "mesh": "Face \u2022 shaped elder beard and organic hair fibers",
+        "vertices": 114000,
+        "max_delta_mm": 1.7615289688110352,
+        "changed_vertices": 93958,
+        "topology_count": 102600
+      },
+      {
+        "mesh": "Face \u2022 mature moustache fibers",
+        "vertices": 4500,
+        "max_delta_mm": 1.0578408241271973,
+        "changed_vertices": 4500,
+        "topology_count": 4000
+      },
+      {
+        "mesh": "Face \u2022 age-specific delicate facial lines",
+        "vertices": 2720,
+        "max_delta_mm": 1.4187347888946533,
+        "changed_vertices": 2720,
+        "topology_count": 2664
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+        "vertices": 2060,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1988
+      },
+      {
+        "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+        "vertices": 14688,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 14544
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted waist edging",
+        "vertices": 1728,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1584
+      },
+      {
+        "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+        "vertices": 18834,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 18504
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {
+      "facial_warm_smile": 0.006661029998213053,
+      "facial_concern": 0.0048815240152180195,
+      "facial_quiet_resolve": 0.004396778531372547,
+      "facial_blink": 0.00992617942392826
+    },
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "elder",
+    "parent_sha256": "2a1e083969a0f6ff6fb4aef37616c24799b1a6fb60bf986000dec02848734f23",
+    "candidate_sha256": "2699120cd08dc643afbb1f521a85fb5db900021a9eb654f9db24ce7693ec6dc3",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.579978554181939,
+          0.9300221041926483
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.579981151428365,
+          0.9300232272812138
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 0,
+      "planned_locks": 11,
+      "rays_missing": 11,
+      "vertices": 0,
+      "quads": 0,
+      "surface_relief_mm": []
+    },
+    "attachment_native_bone": "head",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  }
+}

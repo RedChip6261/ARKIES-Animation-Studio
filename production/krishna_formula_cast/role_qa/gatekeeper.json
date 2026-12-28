@@ -1,0 +1,391 @@
+{
+  "sculpt_qa": {
+    "role": "gatekeeper",
+    "source_sha256": "e1aadc63f34380a55bf6ddf2fd55bc79cfb57eb2906e0649b4f99898c1c16723",
+    "candidate_sha256": "caa7d0fef9872efa5c18978d82643ead4d2d8316160b5c40f9f6baf5653b730c",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Connected CC0 body, hands and continued neck",
+        "vertices": 13380,
+        "max_delta_mm": 1.8369659185409546,
+        "changed_vertices": 2901,
+        "topology_count": 13378
+      },
+      {
+        "mesh": "Surface-fitted expressive brow -1",
+        "vertices": 525,
+        "max_delta_mm": 0.8933007121086121,
+        "changed_vertices": 525,
+        "topology_count": 444
+      },
+      {
+        "mesh": "Fine brow groom -1 0",
+        "vertices": 525,
+        "max_delta_mm": 0.6827536821365356,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Fine brow groom -1 1",
+        "vertices": 525,
+        "max_delta_mm": 0.6268309950828552,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Fine brow groom -1 2",
+        "vertices": 525,
+        "max_delta_mm": 0.778816819190979,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Natural age lower lid -1",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Surface-fitted expressive brow 1",
+        "vertices": 525,
+        "max_delta_mm": 0.8933007121086121,
+        "changed_vertices": 525,
+        "topology_count": 444
+      },
+      {
+        "mesh": "Fine brow groom 1 0",
+        "vertices": 525,
+        "max_delta_mm": 0.6827536821365356,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Fine brow groom 1 1",
+        "vertices": 525,
+        "max_delta_mm": 0.6268309950828552,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Fine brow groom 1 2",
+        "vertices": 525,
+        "max_delta_mm": 0.778816819190979,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Natural age lower lid 1",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Natural forehead furrow 0",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Natural forehead furrow 1",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Separate sculpted nasolabial crease -1",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Separate sculpted nasolabial crease 1",
+        "vertices": 525,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Actual convex ocular globe l",
+        "vertices": 4488,
+        "max_delta_mm": 1.8388853073120117,
+        "changed_vertices": 4488,
+        "topology_count": 4400
+      },
+      {
+        "mesh": "Actual convex ocular globe r",
+        "vertices": 4488,
+        "max_delta_mm": 1.8388853073120117,
+        "changed_vertices": 4488,
+        "topology_count": 4400
+      },
+      {
+        "mesh": "Role-fitted single swept moustache",
+        "vertices": 975,
+        "max_delta_mm": 0.7825780510902405,
+        "changed_vertices": 975,
+        "topology_count": 888
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 0",
+        "vertices": 525,
+        "max_delta_mm": 0.7518497705459595,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 1",
+        "vertices": 525,
+        "max_delta_mm": 0.7518079280853271,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 2",
+        "vertices": 525,
+        "max_delta_mm": 0.7518069744110107,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 3",
+        "vertices": 525,
+        "max_delta_mm": 0.7518571019172668,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 4",
+        "vertices": 525,
+        "max_delta_mm": 0.7518808245658875,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand -1 5",
+        "vertices": 525,
+        "max_delta_mm": 0.7519037127494812,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 0",
+        "vertices": 525,
+        "max_delta_mm": 0.7518497705459595,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 1",
+        "vertices": 525,
+        "max_delta_mm": 0.7518079280853271,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 2",
+        "vertices": 525,
+        "max_delta_mm": 0.7518069744110107,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 3",
+        "vertices": 525,
+        "max_delta_mm": 0.7518571019172668,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 4",
+        "vertices": 525,
+        "max_delta_mm": 0.7518808245658875,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "Role-specific moustache strand 1 5",
+        "vertices": 525,
+        "max_delta_mm": 0.7519037127494812,
+        "changed_vertices": 525,
+        "topology_count": 518
+      },
+      {
+        "mesh": "One coherent real scalp groom with role-specific integrated wav",
+        "vertices": 25760,
+        "max_delta_mm": 0.812269389629364,
+        "changed_vertices": 25758,
+        "topology_count": 25536
+      },
+      {
+        "mesh": "Short receding temple fiber -1 0",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber -1 1",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber -1 2",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber -1 3",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber 1 0",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber 1 1",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber 1 2",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Short receding temple fiber 1 3",
+        "vertices": 364,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 357
+      },
+      {
+        "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "vertices": 2172,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2106
+      },
+      {
+        "mesh": "Woven continuous sash",
+        "vertices": 2048,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1920
+      },
+      {
+        "mesh": "Plain institutional woven straight front placket",
+        "vertices": 2380,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2278
+      },
+      {
+        "mesh": "Institutional fastening seam 1.155304434846666",
+        "vertices": 12,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 6
+      },
+      {
+        "mesh": "Institutional fastening seam 1.2553044348466658",
+        "vertices": 12,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 6
+      },
+      {
+        "mesh": "Institutional fastening seam 1.3553044348466659",
+        "vertices": 12,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 6
+      },
+      {
+        "mesh": "True visibility-derived lower eyelid border l",
+        "vertices": 329,
+        "max_delta_mm": 1.253924012184143,
+        "changed_vertices": 329,
+        "topology_count": 322
+      },
+      {
+        "mesh": "True visibility-derived upper eyelid border l",
+        "vertices": 329,
+        "max_delta_mm": 1.783086895942688,
+        "changed_vertices": 329,
+        "topology_count": 322
+      },
+      {
+        "mesh": "True visibility-derived lower eyelid border r",
+        "vertices": 329,
+        "max_delta_mm": 1.253924012184143,
+        "changed_vertices": 329,
+        "topology_count": 322
+      },
+      {
+        "mesh": "True visibility-derived upper eyelid border r",
+        "vertices": 329,
+        "max_delta_mm": 1.783086895942688,
+        "changed_vertices": 329,
+        "topology_count": 322
+      },
+      {
+        "mesh": "Continuous bifurcating tailored dhoti and waist cloth",
+        "vertices": 16427,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 16272
+      },
+      {
+        "mesh": "Rebuilt sewn edge from actual corrected boundary 0",
+        "vertices": 2178,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2178
+      },
+      {
+        "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+        "vertices": 675,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 675
+      },
+      {
+        "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+        "vertices": 3114,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 3114
+      },
+      {
+        "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+        "vertices": 675,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 675
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {},
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  }
+}

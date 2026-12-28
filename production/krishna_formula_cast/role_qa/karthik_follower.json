@@ -1,0 +1,200 @@
+{
+  "sculpt_qa": {
+    "role": "karthik_follower",
+    "source_sha256": "c509075be43cfa5521244f70b4ffb936cae1481e94355001145744f0c3256170",
+    "candidate_sha256": "d1e183f96e54eff29239887cb4094169bdae0a938f3fd22505bfe63a2fe3ccef",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20120,
+        "max_delta_mm": 1.8827831745147705,
+        "changed_vertices": 4250,
+        "topology_count": 20272
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5962549448013306,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5962549448013306,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 5772,
+        "max_delta_mm": 1.3552813529968262,
+        "changed_vertices": 5772,
+        "topology_count": 5544
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Hair \u2022 sculpted scalp and layered locks",
+        "vertices": 12230,
+        "max_delta_mm": 0.8122805953025818,
+        "changed_vertices": 12228,
+        "topology_count": 11628
+      },
+      {
+        "mesh": "Wardrobe \u2022 physically separated leg fabric",
+        "vertices": 1414,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1370
+      },
+      {
+        "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "vertices": 1931,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1861
+      },
+      {
+        "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+        "vertices": 2592,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2496
+      },
+      {
+        "mesh": "Wardrobe \u2022 hem woven border",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted cloth belt",
+        "vertices": 864,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 belt woven edging",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+        "vertices": 800,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 800
+      },
+      {
+        "mesh": "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "vertices": 3072,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2945
+      },
+      {
+        "mesh": "Wardrobe \u2022 woven shoulder tie knot",
+        "vertices": 840,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 774
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {},
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "karthik_follower",
+    "parent_sha256": "d1e183f96e54eff29239887cb4094169bdae0a938f3fd22505bfe63a2fe3ccef",
+    "candidate_sha256": "181c7c77c94256f2eda45de16c249be6c6fe01a59ec469e447fc91751032ba7d",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.579979111610808,
+          0.9300083061367278
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.579979111610808,
+          0.9300083061367278
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 11,
+      "planned_locks": 12,
+      "rays_missing": 1,
+      "vertices": 2475,
+      "quads": 2112,
+      "surface_relief_mm": [
+        0.2,
+        1.4
+      ]
+    },
+    "attachment_native_bone": "Pelvis",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  },
+  "expression_qa": {
+    "role": "karthik_follower",
+    "source_facial_keys": [],
+    "checks": {
+      "neutral": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.00011944189463974908,
+          "nearest_skin_mm": [
+            0.5784437526017427,
+            0.9300804231315851
+          ],
+          "signed_offset_mm": [
+            0.5770028424194606,
+            0.9300671808887273
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.00011944189463974908,
+          "nearest_skin_mm": [
+            0.5784680834040046,
+            0.930086593143642
+          ],
+          "signed_offset_mm": [
+            0.5769793351646513,
+            0.9300721267209155
+          ],
+          "inside_vertices": 0
+        }
+      }
+    },
+    "candidate_sha256": "a7e2927c7c7eed8be1ae1a30d61b465185d8f2cd5aff474ea6dc2fb4ab7589ba",
+    "scope": "Actual neutral & native expression endpoint checks on fitted eyebrow surfaces; not all-motion/whole-cast collision approval."
+  }
+}

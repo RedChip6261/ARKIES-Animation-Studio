@@ -1,0 +1,200 @@
+{
+  "sculpt_qa": {
+    "role": "villager",
+    "source_sha256": "df993122da6f0664d6556bf90e7819e3596fdc7b42c2356de350158ce158dea5",
+    "candidate_sha256": "1c71c40a2d13ee5f88ea12f2d6e3f2c8167ebdba15471f84c5e5a8f275dd6255",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20130,
+        "max_delta_mm": 2.4591782093048096,
+        "changed_vertices": 4158,
+        "topology_count": 20282
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5225520133972168,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5225520133972168,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 13884,
+        "max_delta_mm": 1.5201952457427979,
+        "changed_vertices": 13884,
+        "topology_count": 13398
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Hair \u2022 sculpted scalp and layered locks",
+        "vertices": 11736,
+        "max_delta_mm": 0.7884619235992432,
+        "changed_vertices": 11736,
+        "topology_count": 11184
+      },
+      {
+        "mesh": "Wardrobe \u2022 physically separated leg fabric",
+        "vertices": 1164,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1110
+      },
+      {
+        "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "vertices": 1795,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1726
+      },
+      {
+        "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+        "vertices": 2592,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2496
+      },
+      {
+        "mesh": "Wardrobe \u2022 hem woven border",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted cloth belt",
+        "vertices": 864,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 belt woven edging",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 tied waist sash",
+        "vertices": 858,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+        "vertices": 768,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "vertices": 3072,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2945
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {},
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "villager",
+    "parent_sha256": "1c71c40a2d13ee5f88ea12f2d6e3f2c8167ebdba15471f84c5e5a8f275dd6255",
+    "candidate_sha256": "578940aa84f0015739cfc6d27bebb3912e8547832cfee62dcd764e182538bae2",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799777670424592,
+          0.9300096622670205
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799777670424592,
+          0.9300113297315572
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 10,
+      "planned_locks": 13,
+      "rays_missing": 3,
+      "vertices": 2250,
+      "quads": 1920,
+      "surface_relief_mm": [
+        0.2,
+        1.4
+      ]
+    },
+    "attachment_native_bone": "Pelvis",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  },
+  "expression_qa": {
+    "role": "villager",
+    "source_facial_keys": [],
+    "checks": {
+      "neutral": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5776723846793175,
+            0.9300909005105495
+          ],
+          "signed_offset_mm": [
+            0.5754005651397165,
+            0.9300901764959235
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5772399017587304,
+            0.9300725650973618
+          ],
+          "signed_offset_mm": [
+            0.5664960972353583,
+            0.9300712627009489
+          ],
+          "inside_vertices": 0
+        }
+      }
+    },
+    "candidate_sha256": "15aed7286741fba7568889878325b8b2aff57bce7447a187e340316542ab8e7b",
+    "scope": "Actual neutral & native expression endpoint checks on fitted eyebrow surfaces; not all-motion/whole-cast collision approval."
+  }
+}

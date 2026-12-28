@@ -1,0 +1,235 @@
+{
+  "sculpt_qa": {
+    "role": "karthik",
+    "source_sha256": "86a913d9ea534a251b208350749b6de89e6400816bf79cd283b6e0c66b310331",
+    "candidate_sha256": "9ba1dfe2b9bbd65e15235d1a7b21e6661052ecb10f279db4499be43a0f8077f6",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20118,
+        "max_delta_mm": 1.9614368677139282,
+        "changed_vertices": 4110,
+        "topology_count": 20270
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 1.6183395385742188,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 1.6183395385742188,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 5772,
+        "max_delta_mm": 1.2722944021224976,
+        "changed_vertices": 5772,
+        "topology_count": 5544
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Hair \u2022 sculpted scalp and layered locks",
+        "vertices": 21528,
+        "max_delta_mm": 0.8123266696929932,
+        "changed_vertices": 21527,
+        "topology_count": 20274
+      },
+      {
+        "mesh": "Wardrobe \u2022 physically separated leg fabric",
+        "vertices": 1427,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1382
+      },
+      {
+        "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "vertices": 1832,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1762
+      },
+      {
+        "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+        "vertices": 2592,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2496
+      },
+      {
+        "mesh": "Wardrobe \u2022 hem woven border",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted cloth belt",
+        "vertices": 864,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 belt woven edging",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+        "vertices": 800,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 800
+      },
+      {
+        "mesh": "Royal \u2022 curved shoulder gold plate -1",
+        "vertices": 272,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 228
+      },
+      {
+        "mesh": "Royal \u2022 embossed shoulder edging -1",
+        "vertices": 728,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 728
+      },
+      {
+        "mesh": "Royal \u2022 curved shoulder gold plate 1",
+        "vertices": 271,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 227
+      },
+      {
+        "mesh": "Royal \u2022 embossed shoulder edging 1",
+        "vertices": 728,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 728
+      },
+      {
+        "mesh": "Royal \u2022 embossed chest piping",
+        "vertices": 936,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 918
+      },
+      {
+        "mesh": "Royal \u2022 lion seal clasp",
+        "vertices": 3757,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 3450
+      },
+      {
+        "mesh": "Royal \u2022 right signet ring",
+        "vertices": 880,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 860
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {},
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "karthik",
+    "parent_sha256": "9ba1dfe2b9bbd65e15235d1a7b21e6661052ecb10f279db4499be43a0f8077f6",
+    "candidate_sha256": "e179cf5c8997d72c956d500f164c3e0f335948776f42e22776a854b9cb9a5370",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799858948952828,
+          0.9300128940512395
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799858948952828,
+          0.9300149034055057
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 13,
+      "planned_locks": 13,
+      "rays_missing": 0,
+      "vertices": 2925,
+      "quads": 2496,
+      "surface_relief_mm": [
+        0.2,
+        1.4
+      ]
+    },
+    "attachment_native_bone": "Pelvis",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  },
+  "expression_qa": {
+    "role": "karthik",
+    "source_facial_keys": [],
+    "checks": {
+      "neutral": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.5785671528428793,
+            0.9300585370510817
+          ],
+          "signed_offset_mm": [
+            0.5771281321358401,
+            0.9300585697076258
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.0,
+          "nearest_skin_mm": [
+            0.578516919631511,
+            0.9300921228714287
+          ],
+          "signed_offset_mm": [
+            0.5770158804807579,
+            0.9300872132635973
+          ],
+          "inside_vertices": 0
+        }
+      }
+    },
+    "candidate_sha256": "86c4824354df38bc7df971c7596958d325b9d7d10ab7dbe7e50548f1139e60ec",
+    "scope": "Actual neutral & native expression endpoint checks on fitted eyebrow surfaces; not all-motion/whole-cast collision approval."
+  }
+}

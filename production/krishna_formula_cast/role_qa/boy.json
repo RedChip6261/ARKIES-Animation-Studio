@@ -1,0 +1,193 @@
+{
+  "sculpt_qa": {
+    "role": "boy",
+    "source_sha256": "1a889e269468cfead94b983fbfbb1c0ebea2599229df26ac74130ba5a5763731",
+    "candidate_sha256": "3654528a2a30ef38604f9b117d7cf16b805c52356965b76de67d7b011c881ebc",
+    "native_armature_bones_unchanged": true,
+    "geometry_changes": [
+      {
+        "mesh": "Anatomy \u2022 integrated CC0 body and original head",
+        "vertices": 20118,
+        "max_delta_mm": 2.876089096069336,
+        "changed_vertices": 4554,
+        "topology_count": 20270
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow -1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5968711376190186,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 eye, lids, brow 1",
+        "vertices": 5796,
+        "max_delta_mm": 1.5968711376190186,
+        "changed_vertices": 5796,
+        "topology_count": 5395
+      },
+      {
+        "mesh": "Face \u2022 sculpt details mouth and nose",
+        "vertices": 5772,
+        "max_delta_mm": 1.8405650854110718,
+        "changed_vertices": 5772,
+        "topology_count": 5544
+      },
+      {
+        "mesh": "Face \u2022 ear -1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Face \u2022 ear 1",
+        "vertices": 866,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 824
+      },
+      {
+        "mesh": "Hair \u2022 sculpted scalp and layered locks",
+        "vertices": 12230,
+        "max_delta_mm": 0.8123433589935303,
+        "changed_vertices": 12227,
+        "topology_count": 11628
+      },
+      {
+        "mesh": "Wardrobe \u2022 physically separated leg fabric",
+        "vertices": 1188,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1144
+      },
+      {
+        "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "vertices": 1909,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1834
+      },
+      {
+        "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+        "vertices": 2592,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 2496
+      },
+      {
+        "mesh": "Wardrobe \u2022 hem woven border",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 fitted cloth belt",
+        "vertices": 864,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 belt woven edging",
+        "vertices": 1344,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 1344
+      },
+      {
+        "mesh": "Wardrobe \u2022 tied waist sash",
+        "vertices": 858,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 768
+      },
+      {
+        "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+        "vertices": 864,
+        "max_delta_mm": 0.0,
+        "changed_vertices": 0,
+        "topology_count": 864
+      }
+    ],
+    "garment_checks": [],
+    "shape_target_max_motion_m": {},
+    "scope": "Exact native actor sources, local source-derived face/strand sculpt, original armature, shape targets and faces retained; scoped neutral garment QA only. No artistic approval or full dynamic acceptance."
+  },
+  "surface_fit_qa": {
+    "role": "boy",
+    "parent_sha256": "3654528a2a30ef38604f9b117d7cf16b805c52356965b76de67d7b011c881ebc",
+    "candidate_sha256": "9b841d2e5e3b6ce00bf8ae6ff1f8f1e1700f82c2b02d9f25ce78b82cf6395042",
+    "brows": [
+      {
+        "side": -1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799833719423249,
+          0.9300117900505647
+        ]
+      },
+      {
+        "side": 1,
+        "verts": 294,
+        "quads": 246,
+        "rays_missing": 0,
+        "surface_distance_mm": [
+          0.5799833719423249,
+          0.9300135320025891
+        ]
+      }
+    ],
+    "buried_native_brow_vertices_adjusted": 1512,
+    "scalp": {
+      "accepted_locks": 12,
+      "planned_locks": 12,
+      "rays_missing": 0,
+      "vertices": 2700,
+      "quads": 2304,
+      "surface_relief_mm": [
+        0.2,
+        1.4
+      ]
+    },
+    "attachment_native_bone": "Pelvis",
+    "scope": "Real native surface-fitted geometry, two brow meshes, separately authored scalp locks; exact source station method not Krishna face. Brow static fit measured; full expression/motion validation still pending."
+  },
+  "expression_qa": {
+    "role": "boy",
+    "source_facial_keys": [],
+    "checks": {
+      "neutral": {
+        "Sunforge \u2022 surface fitted brow -1": {
+          "max_motion_mm": 0.00011920928955078125,
+          "nearest_skin_mm": [
+            0.5787406116724014,
+            0.930107431486249
+          ],
+          "signed_offset_mm": [
+            0.5775431327492697,
+            0.9301058291839581
+          ],
+          "inside_vertices": 0
+        },
+        "Sunforge \u2022 surface fitted brow +1": {
+          "max_motion_mm": 0.00011920928955078125,
+          "nearest_skin_mm": [
+            0.5785834509879351,
+            0.9300846140831709
+          ],
+          "signed_offset_mm": [
+            0.5773030025011394,
+            0.9300830871552535
+          ],
+          "inside_vertices": 0
+        }
+      }
+    },
+    "candidate_sha256": "230693b8772e1b9a7863ee5824e0803aa4392ef14a988eff8a558474521f7ada",
+    "scope": "Actual neutral & native expression endpoint checks on fitted eyebrow surfaces; not all-motion/whole-cast collision approval."
+  }
+}
