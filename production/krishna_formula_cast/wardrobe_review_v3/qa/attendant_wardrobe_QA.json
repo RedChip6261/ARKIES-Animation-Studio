@@ -1,0 +1,307 @@
+{
+  "role": "attendant",
+  "parent_native_sha256": "3be47b7fc5f427f85fd19aef73e43abed0ed81a3c8ad7c0287fd7c1c32877317",
+  "candidate_sha256": "266f73ae80a6fb108c34ec9244c4f1cfcbe2c4420b117a251f9adc5872dbe2ac",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 1.0,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Wardrobe \u2022 physically separated leg fabric",
+      "kind": "lower",
+      "proposed_max_mm": 10.62347627911227,
+      "waist_or_drape_sample_count": 193,
+      "median_body_envelope_gap_before_mm": 17.462054960441147,
+      "median_proposed_gap_after_mm": 15.863844101163396
+    },
+    {
+      "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "kind": "upper",
+      "proposed_max_mm": 6.636088579387314,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+      "kind": "lower",
+      "proposed_max_mm": 21.01928552198911,
+      "waist_or_drape_sample_count": 613,
+      "median_body_envelope_gap_before_mm": 31.543535047126745,
+      "median_proposed_gap_after_mm": 19.808962839047183
+    },
+    {
+      "mesh": "Wardrobe \u2022 fitted cloth belt",
+      "kind": "sash",
+      "proposed_max_mm": 13.191172549205785,
+      "waist_or_drape_sample_count": 730,
+      "median_body_envelope_gap_before_mm": 20.102907435150183,
+      "median_proposed_gap_after_mm": 14.551453717575091
+    },
+    {
+      "mesh": "Wardrobe \u2022 tied waist sash",
+      "kind": "sash",
+      "proposed_max_mm": 19.03120906864547,
+      "waist_or_drape_sample_count": 848,
+      "median_body_envelope_gap_before_mm": 29.919400524782688,
+      "median_proposed_gap_after_mm": 19.459700262391344
+    },
+    {
+      "mesh": "Wardrobe \u2022 hem woven border",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1344,
+      "proposed_max_mm": 10.097119331359863
+    },
+    {
+      "mesh": "Wardrobe \u2022 belt woven edging",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1344,
+      "proposed_max_mm": 13.011112213134766
+    },
+    {
+      "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 800,
+      "proposed_max_mm": 5.075769901275635
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Wardrobe \u2022 physically separated leg fabric",
+      "vertices": 1412,
+      "changed_vertices": 1333,
+      "max_delta_mm": 10.623476028442383,
+      "topology_faces": 1368,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 smoothly tailored collar and sleeves",
+      "vertices": 1938,
+      "changed_vertices": 1804,
+      "max_delta_mm": 6.562746047973633,
+      "topology_faces": 1868,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 flared continuous woven tunic",
+      "vertices": 2592,
+      "changed_vertices": 2582,
+      "max_delta_mm": 21.019285202026367,
+      "topology_faces": 2496,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 fitted cloth belt",
+      "vertices": 864,
+      "changed_vertices": 854,
+      "max_delta_mm": 12.537989616394043,
+      "topology_faces": 768,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 tied waist sash",
+      "vertices": 858,
+      "changed_vertices": 770,
+      "max_delta_mm": 17.34458351135254,
+      "topology_faces": 768,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 hem woven border",
+      "vertices": 1344,
+      "changed_vertices": 1344,
+      "max_delta_mm": 10.097119331359863,
+      "topology_faces": 1344,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 belt woven edging",
+      "vertices": 1344,
+      "changed_vertices": 1344,
+      "max_delta_mm": 13.011112213134766,
+      "topology_faces": 1344,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 actual-boundary woven collar and sleeve trim",
+      "vertices": 800,
+      "changed_vertices": 492,
+      "max_delta_mm": 5.075769901275635,
+      "topology_faces": 800,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 8,
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Wardrobe \u2022 tied waist sash": 10,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 tied waist sash": 80,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 tied waist sash": 81,
+    "Wardrobe \u2022 tied waist sash \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 physically separated leg fabric": 22,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 flared continuous woven tunic": 580,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 fitted cloth belt": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 fitted cloth belt": 386,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 tied waist sash": 82,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 285,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 fitted cloth belt": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 physically separated leg fabric SELF": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves SELF": 0,
+    "Wardrobe \u2022 flared continuous woven tunic SELF": 0,
+    "Wardrobe \u2022 fitted cloth belt SELF": 0,
+    "Wardrobe \u2022 tied waist sash SELF": 181
+  },
+  "neutral_contact_counts_after": {
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 8,
+    "Wardrobe \u2022 physically separated leg fabric \u2194 Wardrobe \u2022 tied waist sash": 10,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 flared continuous woven tunic \u2194 Wardrobe \u2022 tied waist sash": 80,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 fitted cloth belt \u2194 Wardrobe \u2022 tied waist sash": 81,
+    "Wardrobe \u2022 tied waist sash \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 physically separated leg fabric": 18,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 flared continuous woven tunic": 589,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 fitted cloth belt": 0,
+    "Wardrobe \u2022 hem woven border \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 fitted cloth belt": 433,
+    "Wardrobe \u2022 belt woven edging \u2194 Wardrobe \u2022 tied waist sash": 54,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 physically separated leg fabric": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 smoothly tailored collar and sleeves": 254,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 flared continuous woven tunic": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 fitted cloth belt": 0,
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim \u2194 Wardrobe \u2022 tied waist sash": 0,
+    "Wardrobe \u2022 physically separated leg fabric SELF": 0,
+    "Wardrobe \u2022 smoothly tailored collar and sleeves SELF": 0,
+    "Wardrobe \u2022 flared continuous woven tunic SELF": 0,
+    "Wardrobe \u2022 fitted cloth belt SELF": 0,
+    "Wardrobe \u2022 tied waist sash SELF": 180
+  },
+  "attempts": [],
+  "local_surface_solver": {
+    "iterations": [
+      {
+        "iteration": 0,
+        "new_forbidden_contact_pairs": 447,
+        "localized_vertex_clamps": 716
+      },
+      {
+        "iteration": 1,
+        "new_forbidden_contact_pairs": 538,
+        "localized_vertex_clamps": 722
+      },
+      {
+        "iteration": 2,
+        "new_forbidden_contact_pairs": 360,
+        "localized_vertex_clamps": 665
+      },
+      {
+        "iteration": 3,
+        "new_forbidden_contact_pairs": 184,
+        "localized_vertex_clamps": 454
+      },
+      {
+        "iteration": 4,
+        "new_forbidden_contact_pairs": 125,
+        "localized_vertex_clamps": 357
+      },
+      {
+        "iteration": 5,
+        "new_forbidden_contact_pairs": 60,
+        "localized_vertex_clamps": 235
+      },
+      {
+        "iteration": 6,
+        "new_forbidden_contact_pairs": 58,
+        "localized_vertex_clamps": 241
+      },
+      {
+        "iteration": 7,
+        "new_forbidden_contact_pairs": 33,
+        "localized_vertex_clamps": 156
+      },
+      {
+        "iteration": 8,
+        "new_forbidden_contact_pairs": 25,
+        "localized_vertex_clamps": 108
+      },
+      {
+        "iteration": 9,
+        "new_forbidden_contact_pairs": 12,
+        "localized_vertex_clamps": 78
+      },
+      {
+        "iteration": 10,
+        "new_forbidden_contact_pairs": 14,
+        "localized_vertex_clamps": 76
+      },
+      {
+        "iteration": 11,
+        "new_forbidden_contact_pairs": 5,
+        "localized_vertex_clamps": 18
+      },
+      {
+        "iteration": 12,
+        "new_forbidden_contact_pairs": 4,
+        "localized_vertex_clamps": 19
+      },
+      {
+        "iteration": 13,
+        "new_forbidden_contact_pairs": 0,
+        "localized_vertex_clamps": 0
+      }
+    ],
+    "accepted": true
+  },
+  "trim_support_QA": {
+    "Wardrobe \u2022 hem woven border": {
+      "support_samples": 1344,
+      "p95_offset_change_mm": 0.2934029384050517,
+      "max_offset_change_mm": 0.7143288385123014,
+      "passed": true
+    },
+    "Wardrobe \u2022 belt woven edging": {
+      "support_samples": 1344,
+      "p95_offset_change_mm": 1.1778918240452132,
+      "max_offset_change_mm": 4.24478662898764,
+      "passed": true
+    },
+    "Wardrobe \u2022 actual-boundary woven collar and sleeve trim": {
+      "support_samples": 800,
+      "p95_offset_change_mm": 0.4306342289055453,
+      "max_offset_change_mm": 2.322738990187645,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
