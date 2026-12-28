@@ -1,0 +1,375 @@
+{
+  "role": "guru",
+  "parent_native_sha256": "a326e4906e8ed97e5a83d74974e8f1c362e34ed14e011e5f30fb0099d8d059ff",
+  "candidate_sha256": "1062b3f1da6f47d0150a8c1dd38812c1659747c6e15e3b9c96626e5419d6794e",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 0.2,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "kind": "upper",
+      "proposed_max_mm": 6.8035912294072105,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "kind": "sash",
+      "proposed_max_mm": 20.35157550652432,
+      "waist_or_drape_sample_count": 1840,
+      "median_body_envelope_gap_before_mm": 27.669484558820027,
+      "median_proposed_gap_after_mm": 18.334742279410012
+    },
+    {
+      "mesh": "Teacher handloom cotton angavastram drape",
+      "kind": "drape",
+      "proposed_max_mm": 14.605508510085524,
+      "waist_or_drape_sample_count": 104,
+      "median_body_envelope_gap_before_mm": 22.20217691967491,
+      "median_proposed_gap_after_mm": 17.690979613853706
+    },
+    {
+      "mesh": "Continuous bifurcating tailored dhoti and waist cloth",
+      "kind": "lower",
+      "proposed_max_mm": 26.15013109031024,
+      "waist_or_drape_sample_count": 3218,
+      "median_body_envelope_gap_before_mm": 34.1758378895189,
+      "median_proposed_gap_after_mm": 18.494405676898083
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 0",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 2016,
+      "proposed_max_mm": 6.659796054009348e-05
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1197,
+      "proposed_max_mm": 3.979426383972168
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 2898,
+      "proposed_max_mm": 2.0709903240203857
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 261,
+      "proposed_max_mm": 0.04371952638030052
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 4",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1197,
+      "proposed_max_mm": 3.4707984924316406
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 5",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 261,
+      "proposed_max_mm": 0.018970375880599022
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Continuous fitted torso and sleeve garment \u00b7 source quads",
+      "vertices": 1679,
+      "changed_vertices": 1449,
+      "max_delta_mm": 1.3607182502746582,
+      "topology_faces": 1594,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Woven continuous sash",
+      "vertices": 2048,
+      "changed_vertices": 2048,
+      "max_delta_mm": 4.070314884185791,
+      "topology_faces": 1920,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Teacher handloom cotton angavastram drape",
+      "vertices": 2380,
+      "changed_vertices": 2374,
+      "max_delta_mm": 2.9211018085479736,
+      "topology_faces": 2278,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Continuous bifurcating tailored dhoti and waist cloth",
+      "vertices": 16043,
+      "changed_vertices": 15886,
+      "max_delta_mm": 5.2300262451171875,
+      "topology_faces": 15888,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 1",
+      "vertices": 1197,
+      "changed_vertices": 1197,
+      "max_delta_mm": 0.7958852648735046,
+      "topology_faces": 1197,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 2",
+      "vertices": 2898,
+      "changed_vertices": 2898,
+      "max_delta_mm": 0.414198100566864,
+      "topology_faces": 2898,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 3",
+      "vertices": 261,
+      "changed_vertices": 252,
+      "max_delta_mm": 0.00874390546232462,
+      "topology_faces": 261,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 4",
+      "vertices": 1197,
+      "changed_vertices": 1197,
+      "max_delta_mm": 0.6941596865653992,
+      "topology_faces": 1197,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Rebuilt sewn edge from actual corrected boundary 5",
+      "vertices": 261,
+      "changed_vertices": 240,
+      "max_delta_mm": 0.003794075222685933,
+      "topology_faces": 261,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Teacher handloom cotton angavastram drape \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Teacher handloom cotton angavastram drape \u2194 Woven continuous sash": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 304,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 201,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 434,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 25,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 202,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 27,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0,
+    "Teacher handloom cotton angavastram drape SELF": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Woven continuous sash": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Woven continuous sash \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Teacher handloom cotton angavastram drape \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Teacher handloom cotton angavastram drape \u2194 Woven continuous sash": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Connected CC0 body, hands and continued neck": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Woven continuous sash": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 304,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 0 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 198,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 1 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 440,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 25,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 3 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 198,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 4 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": 27,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Woven continuous sash": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Teacher handloom cotton angavastram drape": 0,
+    "Rebuilt sewn edge from actual corrected boundary 5 \u2194 Continuous bifurcating tailored dhoti and waist cloth": 0,
+    "Continuous fitted torso and sleeve garment \u00b7 source quads SELF": 0,
+    "Woven continuous sash SELF": 0,
+    "Teacher handloom cotton angavastram drape SELF": 0,
+    "Continuous bifurcating tailored dhoti and waist cloth SELF": 0
+  },
+  "attempts": [
+    {
+      "factor": 1,
+      "core_or_new_contact_increases": {
+        "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          53
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Connected CC0 body, hands and continued neck": [
+          0,
+          10
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": [
+          0,
+          27
+        ],
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": [
+          0,
+          247
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          43
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.75,
+      "core_or_new_contact_increases": {
+        "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          30
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          20
+        ],
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous bifurcating tailored dhoti and waist cloth": [
+          0,
+          8
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          19
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.5,
+      "core_or_new_contact_increases": {
+        "Continuous fitted torso and sleeve garment \u00b7 source quads \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          3
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          6
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          9
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.35,
+      "core_or_new_contact_increases": {
+        "Continuous bifurcating tailored dhoti and waist cloth \u2194 Teacher handloom cotton angavastram drape": [
+          0,
+          9
+        ],
+        "Continuous bifurcating tailored dhoti and waist cloth SELF": [
+          0,
+          4
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": [
+          434,
+          439
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.2,
+      "core_or_new_contact_increases": {},
+      "existing_intentional_trim_contact_variations": {
+        "Rebuilt sewn edge from actual corrected boundary 2 \u2194 Continuous fitted torso and sleeve garment \u00b7 source quads": [
+          434,
+          440
+        ]
+      },
+      "trim_support_pass": true
+    }
+  ],
+  "trim_support_QA": {
+    "Rebuilt sewn edge from actual corrected boundary 0": {
+      "support_samples": 2016,
+      "p95_offset_change_mm": 2.9976945370435715e-06,
+      "max_offset_change_mm": 3.832974471151829e-05,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 1": {
+      "support_samples": 1197,
+      "p95_offset_change_mm": 0.07705649477429698,
+      "max_offset_change_mm": 0.14259351883083582,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 2": {
+      "support_samples": 2898,
+      "p95_offset_change_mm": 0.12043964234180748,
+      "max_offset_change_mm": 0.2308764960616827,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 3": {
+      "support_samples": 261,
+      "p95_offset_change_mm": 0.0005612382665276527,
+      "max_offset_change_mm": 0.0007501803338527679,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 4": {
+      "support_samples": 1197,
+      "p95_offset_change_mm": 0.048521294957026846,
+      "max_offset_change_mm": 0.10401342296972871,
+      "passed": true
+    },
+    "Rebuilt sewn edge from actual corrected boundary 5": {
+      "support_samples": 261,
+      "p95_offset_change_mm": 0.0004958128556609154,
+      "max_offset_change_mm": 0.0005860347300767899,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
