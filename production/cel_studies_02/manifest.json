@@ -480,10 +480,14 @@
       "models": [
         "lakshmi"
       ],
-      "modelSource": null,
-      "rig": "pending verification",
-      "render": null,
-      "qa": "pending"
+      "modelSource": "https://chatgpt.com/library?file_id=libfile_7f71b659198481919b0d260946dd7d57&account_id=personal",
+      "rig": "51 controls, source pose 136",
+      "render": "r2/lakshmi.jpg",
+      "qa": "technical review only",
+      "archive_sha256": "2a61afd566ff9fe61cad5745f35dfc27a15e52c771565d3108fbf0d5fcf86536",
+      "original_sha256": "73aec46e89420c90d7060e8f76bd67d47686d803126b0dd39520c590614239c3",
+      "glb": "Lakshmi archive:r2/lakshmi.glb",
+      "issue": "Check hanging pallu clearance and fingers against hip in motion."
     },
     {
       "id": "ila",
