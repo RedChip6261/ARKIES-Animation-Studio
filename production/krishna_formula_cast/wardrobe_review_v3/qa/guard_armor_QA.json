@@ -1,0 +1,73 @@
+{
+  "role": "guard",
+  "source_sha256": "7dd8f8bc103d52d2f2843a1e609a3362f80801a16cced1ccbbdc56153ef5e22c",
+  "candidate_sha256": "6f0c8dd8d66cb4f81f9a026984f86db98c2c59eaa248d607f269055d9e1cfadf",
+  "original_sheet": "production/cast_review_v1/sheets/guard.svg",
+  "original_sheet_sha256": "314da4fbd8e340e0d981b1e4559c0c15d63f32fa240755081b155599e8a63b8c",
+  "exact_palette": [
+    "#727169",
+    "#3C4642",
+    "#AE8A54"
+  ],
+  "old_wrong_placket_retained_hidden": [
+    "Guard woven protective placket",
+    "Guard quilted chevron stitch 0",
+    "Guard quilted chevron stitch 1",
+    "Guard quilted chevron stitch 2",
+    "Guard quilted chevron stitch 3",
+    "Guard quilted chevron stitch 4"
+  ],
+  "actual_fitted_meshes": [
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted gold chest band 1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        0.75,
+        1.4
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted gold chest band 2",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        0.75,
+        1.4
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted gold chest band 3",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        0.75,
+        1.4
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet fitted gold shoulder piece -1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        0.75,
+        1.4
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet fitted gold shoulder piece +1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        0.75,
+        1.4
+      ]
+    }
+  ],
+  "scope": "Original design three actual curved gold chest bands and two shoulder pieces fitted on the actual native torso, true support geometry and own armature weights. Neutral native body and self clearance only; no artistic/global motion approval."
+}

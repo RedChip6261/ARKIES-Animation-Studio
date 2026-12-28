@@ -1,0 +1,56 @@
+{
+  "role": "family_d",
+  "accepted": true,
+  "parent_sha256": "f04aabd68dfbfb0dcc251f4df4a53623dcb3225cadbfa153bf3c8e5a1216a4c1",
+  "candidate_sha256": "f97bd68b7f84e2d9b50cf7799989a403c457b351bba8a4ea37db1d1b06f3422b",
+  "actual_original_sheet_palette": [
+    "#B48B5C",
+    "#707E60",
+    "#D3C29A"
+  ],
+  "native_trouser_vertices": 1435,
+  "native_trouser_faces": 1392,
+  "boundary_loops": [
+    48,
+    20,
+    20
+  ],
+  "old_wrong_skirt_sections_retained_hidden": [
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+    "Wardrobe \u2022 modest lower leg cotton",
+    "Wardrobe \u2022 fitted waist edging"
+  ],
+  "body_cross": 0,
+  "nonadjacent_self": 0,
+  "trials": [
+    {
+      "ease_mm": 18.0,
+      "iteration": 0,
+      "body_cross": 32,
+      "self": 62,
+      "local_clamp_vertices": 75
+    },
+    {
+      "ease_mm": 18.0,
+      "iteration": 1,
+      "body_cross": 6,
+      "self": 35,
+      "local_clamp_vertices": 49
+    },
+    {
+      "ease_mm": 18.0,
+      "iteration": 2,
+      "body_cross": 0,
+      "self": 23,
+      "local_clamp_vertices": 34
+    },
+    {
+      "ease_mm": 18.0,
+      "iteration": 3,
+      "body_cross": 0,
+      "self": 0,
+      "local_clamp_vertices": 0
+    }
+  ],
+  "scope": "Source-fold shell on own native body topology, exact own source vertex weights. Actual neutral skin/self clearance. Global motion and artistic approval pending."
+}

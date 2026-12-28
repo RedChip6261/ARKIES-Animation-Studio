@@ -1,0 +1,72 @@
+{
+  "role": "family_b",
+  "selected": false,
+  "source_sha256": "a51dc46521ea92215e790ae11abcbd14def7d28e0b967c50092f3e50508f5c04",
+  "trials": [
+    {
+      "ease_mm": 12.0,
+      "crotch_extra_mm": 18.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 68,
+      "nonadjacent_self": 175
+    },
+    {
+      "ease_mm": 12.0,
+      "crotch_extra_mm": 35.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 68,
+      "nonadjacent_self": 200
+    },
+    {
+      "ease_mm": 19.0,
+      "crotch_extra_mm": 18.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 28,
+      "nonadjacent_self": 166
+    },
+    {
+      "ease_mm": 19.0,
+      "crotch_extra_mm": 35.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 28,
+      "nonadjacent_self": 182
+    },
+    {
+      "ease_mm": 26.0,
+      "crotch_extra_mm": 18.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 0,
+      "nonadjacent_self": 214
+    },
+    {
+      "ease_mm": 26.0,
+      "crotch_extra_mm": 35.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 0,
+      "nonadjacent_self": 237
+    },
+    {
+      "ease_mm": 34.0,
+      "crotch_extra_mm": 18.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 3,
+      "nonadjacent_self": 189
+    },
+    {
+      "ease_mm": 34.0,
+      "crotch_extra_mm": 35.0,
+      "verts": 5071,
+      "faces": 4992,
+      "body_cross": 3,
+      "nonadjacent_self": 258
+    }
+  ],
+  "scope": "Rejected all actual trouser geometry variants for body/self contact; preserve prior native candidate."
+}
