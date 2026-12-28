@@ -1,0 +1,1464 @@
+{
+  "announcer": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.012164115905762,
+        "closed_mm": 0.11462165415287018,
+        "closure_pct": 98.9591359795727,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.013443946838379,
+        "closed_mm": 0.11460044980049133,
+        "closure_pct": 98.95944946600115,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.227060357086119,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.3330340796400593,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.227233548424355,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.3329799243614386,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "1b59e5cbbb6c21d8e30106a4e65372fb9af81c0ef4674402d6259f7151f13e0a"
+  },
+  "attendant": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 12.283071517944336,
+        "closed_mm": 0.14121225476264954,
+        "closure_pct": 98.85035062641822,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 12.282814979553223,
+        "closed_mm": 0.14124949276447296,
+        "closure_pct": 98.85002344332625,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 12.218039667551436,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.7477462642199666,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 12.218057823160212,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.731359582676126,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "3be47b7fc5f427f85fd19aef73e43abed0ed81a3c8ad7c0287fd7c1c32877317"
+  },
+  "boatman": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.787412643432617,
+        "closed_mm": 0.12185743451118469,
+        "closure_pct": 98.96620710415972,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.78841495513916,
+        "closed_mm": 0.12186217308044434,
+        "closure_pct": 98.96625480572078,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.938732149966226,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.7614793380154226,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.939062940979305,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.7615887832795254,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "ff4784f23e229df8f8e18cc56d65116e44a03c0804dfdcf258b03ac1ff6b214e"
+  },
+  "boy": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 15.219040870666504,
+        "closed_mm": 0.17319698631763458,
+        "closure_pct": 98.86197173797294,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 15.21857738494873,
+        "closed_mm": 0.17320679128170013,
+        "closure_pct": 98.86187265142796,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 15.538435040691997,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.8933880786636648,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 15.538317194992509,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.8967890674883314,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "acda050c41b6399a2b331659b38ba7939ae57dffbb3ad1471e2a95dbd4d7f679"
+  },
+  "child": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 17.516080856323242,
+        "closed_mm": 0.20424990355968475,
+        "closure_pct": 98.83392920348417,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 17.515905380249023,
+        "closed_mm": 0.20530731976032257,
+        "closure_pct": 98.82788063018525,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 17.72802068671155,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.2641816061951974,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 17.728058857055427,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.270753843234467,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "ecf72db0cf02f6ebd5cb9386dfc290e3fa9cf643c4e6e155cf8c570cb26f7fdd"
+  },
+  "competitor": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.110886573791504,
+        "closed_mm": 0.1539001166820526,
+        "closure_pct": 98.90935189736487,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.110823631286621,
+        "closed_mm": 0.1538993865251541,
+        "closure_pct": 98.90935220688375,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 13.976584076159092,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 4.103498237217914,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 13.976873047477527,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 4.096603080095391,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "506cb209b80740cdc4e7e84c6516592dbe4babc7dd95f31cb449811047bab60f"
+  },
+  "delegate": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.158236503601074,
+        "closed_mm": 0.1149170771241188,
+        "closure_pct": 98.97011434479784,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.159082412719727,
+        "closed_mm": 0.1149110347032547,
+        "closure_pct": 98.9702465628153,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.246126519674268,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.6586537612623589,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.246255835653626,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.6587082306180878,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "e24ed7cce76f4411dc41d82f9950a75811c0762641a6faf794a55de8386e67c5"
+  },
+  "devadatta": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.356766700744629,
+        "closed_mm": 0.11673975735902786,
+        "closure_pct": 98.9720687195998,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.356881141662598,
+        "closed_mm": 0.11680875718593597,
+        "closure_pct": 98.97147151820208,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.41779945105959,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.8618801081238776,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.418209342831023,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.8619911046907902,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "2e1442f2fcbe39be1107e13208dd057302e234f1b4ad4f05f63d9ae010beddd6"
+  },
+  "dronavarma": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 10.38557243347168,
+        "closed_mm": 0.10822943598031998,
+        "closure_pct": 98.95788665792261,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 10.387080192565918,
+        "closed_mm": 0.10822393000125885,
+        "closure_pct": 98.9580909360966,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 10.399443323201227,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.9221686126141233,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 10.399817188724235,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.9221686126141233,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "9871f77540e52bed5e4c952618cce9b467beab4601c58b98ee03e931088b08f1"
+  },
+  "elder": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 8.77301025390625,
+        "closed_mm": 0.10098837316036224,
+        "closure_pct": 98.8488743289067,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 8.774090766906738,
+        "closed_mm": 0.10097139328718185,
+        "closure_pct": 98.84920961077796,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 9.031116240766478,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.786654381141861,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 9.031490239147708,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.776677750778817,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "01c8fd2920dce03445da5e87d67355bf7887acf0225eb33267e6668150ddfcf0"
+  },
+  "family_a": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.197341918945312,
+        "closed_mm": 0.15529608726501465,
+        "closure_pct": 98.90616082819147,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.197400093078613,
+        "closed_mm": 0.1553332358598709,
+        "closure_pct": 98.90590365248919,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 15.437912464722132,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.561290562333183,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 15.437851329871775,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.56114516297062,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "9499c566ecbb027c7552d27c320c7ee51f3507daeb5f85e6be7a844b86c95391"
+  },
+  "family_b": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 12.83911418914795,
+        "closed_mm": 0.132127583026886,
+        "closure_pct": 98.97089798345617,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 12.83882999420166,
+        "closed_mm": 0.13211621344089508,
+        "closure_pct": 98.97096375993326,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 13.419795510560128,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.08972435626069,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 13.419675636144138,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.0827890529077866,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "a51dc46521ea92215e790ae11abcbd14def7d28e0b967c50092f3e50508f5c04"
+  },
+  "family_c": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 10.726317405700684,
+        "closed_mm": 0.10854750126600266,
+        "closure_pct": 98.98802639190676,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 10.726317405700684,
+        "closed_mm": 0.1085539311170578,
+        "closure_pct": 98.98796644727886,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 10.654839432160172,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.106003715464746,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 10.65486590916248,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.0964649704561658,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "3a2c10b1b53f4558302c5004e068c9eb9795b70b3544735602f58424bd9834d2"
+  },
+  "family_d": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 15.6279296875,
+        "closed_mm": 0.17737537622451782,
+        "closure_pct": 98.86501040271257,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 15.627944946289062,
+        "closed_mm": 0.17750392854213715,
+        "closure_pct": 98.86418893109624,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 16.080204858965033,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.739522165362527,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 16.080401629940326,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.7393359451241495,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "f04aabd68dfbfb0dcc251f4df4a53623dcb3225cadbfa153bf3c8e5a1216a4c1"
+  },
+  "gatekeeper": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.607677459716797,
+        "closed_mm": 0.11909236758947372,
+        "closure_pct": 98.97402070308405,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.608504295349121,
+        "closed_mm": 0.11909891664981842,
+        "closure_pct": 98.97403736416297,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.719303603018275,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.670016834301759,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.719568726421688,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.670016834301759,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "7e2e7a8189da8e724491e7f6118911c665fc56b7bb7053a1f503de2349623c47"
+  },
+  "guard": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 13.436657905578613,
+        "closed_mm": 0.13815045356750488,
+        "closure_pct": 98.97183916909765,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 13.437211036682129,
+        "closed_mm": 0.1383093297481537,
+        "closure_pct": 98.97069913265048,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 13.496020996211945,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.5733478862010715,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 13.496381285393516,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.5732413789455932,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "04dbedd8789d8e6c70355dd76144c90453d54af13eb26db36c6e0c9c50b6d0d3"
+  },
+  "guru": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 9.445576667785645,
+        "closed_mm": 0.09615586698055267,
+        "closure_pct": 98.98200109572458,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 9.445600509643555,
+        "closed_mm": 0.09613039344549179,
+        "closure_pct": 98.98227335205054,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 9.429891980403342,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.0300684047507,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 9.42994429729783,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.030354092830579,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "a326e4906e8ed97e5a83d74974e8f1c362e34ed14e011e5f30fb0099d8d059ff"
+  },
+  "healer": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 13.617271423339844,
+        "closed_mm": 0.14059007167816162,
+        "closure_pct": 98.96756062718121,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 13.616978645324707,
+        "closed_mm": 0.14061826467514038,
+        "closure_pct": 98.96733138578124,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 14.338002239696443,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.7335632711031703,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 14.338002239696443,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.7599860352312158,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "5c68277f03cd50a6302cc37f15f89a7e0dd4d4bb315a8e6ce3e815fa5ade9645"
+  },
+  "ila": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.85278034210205,
+        "closed_mm": 0.16209927201271057,
+        "closure_pct": 98.90862674678343,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.852941513061523,
+        "closed_mm": 0.16225610673427582,
+        "closure_pct": 98.90758267248552,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 15.768754773034175,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.5868142391332976,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 15.768247416728363,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.5865704125400404,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "3c351b97e38561e998195ae261f076e368248406941d7403afcf6fa92b5e2e51"
+  },
+  "kalanemi": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 11.837368965148926,
+        "closed_mm": 0.1232161745429039,
+        "closure_pct": 98.9590915438585,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 11.83761215209961,
+        "closed_mm": 0.1231113001704216,
+        "closure_pct": 98.9599988698009,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 11.746488827033188,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.8305224097301012,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 11.746513206967279,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.8306289770295627,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "2afae1a1ff33a4e34569091ce9642604d2c4da9940c13dcd1ba75210af0016ae"
+  },
+  "karthik_follower": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 13.511575698852539,
+        "closed_mm": 0.15351828932762146,
+        "closure_pct": 98.86380173009238,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 13.511295318603516,
+        "closed_mm": 0.15364274382591248,
+        "closure_pct": 98.86285703773817,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 13.59944993365855,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.6513946217997963,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 13.60439272373375,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.641023192223039,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "d241cc2052e844fa25dc824de7080cc2702447a777ef49d293cdd9895f3f6219"
+  },
+  "karthik": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.78302001953125,
+        "closed_mm": 0.1682286411523819,
+        "closure_pct": 98.86201438589599,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.782818794250488,
+        "closed_mm": 0.16822762787342072,
+        "closure_pct": 98.86200574995311,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 14.927615939823218,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.809693905834777,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 14.926646728335994,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.8140697354249657,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "62827d87330738f5da0986ce436e4879d1acac26b73735ee6f2e8fc6fb39134d"
+  },
+  "king": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 12.111947059631348,
+        "closed_mm": 0.12460998445749283,
+        "closure_pct": 98.9711812325137,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 12.112968444824219,
+        "closed_mm": 0.12475751340389252,
+        "closure_pct": 98.97005004205059,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 12.048363553505679,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.7174464762470762,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 12.048699518562513,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.7174978192222627,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "21b5c1c0397cd6e1dbbfb943e279b18cd2eeee77c75c66f179abea61fcdf5841"
+  },
+  "messenger": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 13.30844497680664,
+        "closed_mm": 0.15139879286289215,
+        "closure_pct": 98.8623855519804,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 13.308292388916016,
+        "closed_mm": 0.1513984352350235,
+        "closure_pct": 98.86237519577554,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 13.491764539167558,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.6808947191135895,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 13.492260781732755,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.6494150006486223,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "fa951bc8906a1b0ffbbaa44c0121bafce571b447c4eae3f84f88b3b0944834cc"
+  },
+  "mother": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 15.082098960876465,
+        "closed_mm": 0.1641169637441635,
+        "closure_pct": 98.91184268071778,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 15.082059860229492,
+        "closed_mm": 0.16419357061386108,
+        "closure_pct": 98.91133192590735,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 15.313235357966644,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.5209380328790396,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 15.313356478616203,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.5199561037936,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "5363a60cf8b23dcaf6c19ca9e40cd0db24c6275e5a1ac67ce986307308b757b9"
+  },
+  "scribe": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 8.042350769042969,
+        "closed_mm": 0.08214013278484344,
+        "closure_pct": 98.97865518249935,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 8.042539596557617,
+        "closed_mm": 0.0821310430765152,
+        "closure_pct": 98.97879218261271,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 8.184072883759443,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 1.9546305502316295,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 8.184237089472248,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 1.9546305502316295,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "0cfecc7a513c7806ae94e7679faa868ff04e513d4d328813f55b6502226c17d5"
+  },
+  "sister": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.647051811218262,
+        "closed_mm": 0.1587252914905548,
+        "closure_pct": 98.9163328324613,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.646951675415039,
+        "closed_mm": 0.15871018171310425,
+        "closure_pct": 98.9164285837066,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 14.735130658358,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.000169389555884,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 14.735274600353813,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.9863907244882943,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "9b5db6740e56d86354f45efc49c0b6037cf07185f4c7e0227f9b6622da46c189"
+  },
+  "spy": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 8.734650611877441,
+        "closed_mm": 0.0906759649515152,
+        "closure_pct": 98.96188217502126,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 8.734758377075195,
+        "closed_mm": 0.09070434421300888,
+        "closure_pct": 98.9615700824528,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 8.848902555619937,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.0116867840257275,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 8.848927376074144,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.0118611346732287,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "967979327b186072048a69cf7eb480dd91aeb4d1aaa5397b236fe88792a7bb99"
+  },
+  "student": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 15.599309921264648,
+        "closed_mm": 0.18461613357067108,
+        "closure_pct": 98.81651089373507,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 15.599181175231934,
+        "closed_mm": 0.18461613357067108,
+        "closure_pct": 98.816501125945,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 16.080159465551226,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.5076533093108857,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 16.079842695192543,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.5070224154353378,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "753d85c72173ddc93d417bde55706f2bed6a59e1b611063dfe834b1a99597501"
+  },
+  "tata": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 8.580411911010742,
+        "closed_mm": 0.09630024433135986,
+        "closure_pct": 98.87767341090253,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 8.580347061157227,
+        "closed_mm": 0.09631028026342392,
+        "closure_pct": 98.87754796423776,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 8.962438957834818,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.783587562704943,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 8.962519585892013,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.760377240177008,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "55f1b7b2043788bf45f0eebfceff9ff3261018f53fa4415ff09b5f92744a9a1c"
+  },
+  "traveller": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 10.127798080444336,
+        "closed_mm": 0.11381411552429199,
+        "closure_pct": 98.87622053065954,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 10.127721786499023,
+        "closed_mm": 0.1137419044971466,
+        "closure_pct": 98.87692506868846,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 10.208502863033125,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.7810416323266374,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 10.208502863033125,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.7797962190120256,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "7b448c5d80c3dd4fd20b310dbc63cffbbc98d9c03831211c51e000d2f424394f"
+  },
+  "villager": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 12.17252254486084,
+        "closed_mm": 0.14281880855560303,
+        "closure_pct": 98.82671148868893,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 12.178958892822266,
+        "closed_mm": 0.1428784430027008,
+        "closure_pct": 98.82684189789896,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 12.758402999800012,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 4.216476136755135,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 12.75823625324801,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 4.209413225610416,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "aa131d76317999410d9c794a8d6f524158eeef42693a28e42f237845cde6582d"
+  },
+  "vishakha": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 14.277059555053711,
+        "closed_mm": 0.14543987810611725,
+        "closure_pct": 98.98130369530723,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 14.27713394165039,
+        "closed_mm": 0.14538495242595673,
+        "closure_pct": 98.9816937137374,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 14.860700853342765,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 3.284091098995498,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 14.861316450098519,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 3.283925390308563,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "e920c21326c130aaffc845b4433b65e7a74896e6b9445bf27f3414dfafcc764a"
+  },
+  "wind_master": {
+    "status": "PASS",
+    "eye": [
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint +1",
+        "open_mm": 9.725788116455078,
+        "closed_mm": 0.09850503504276276,
+        "closure_pct": 98.98717683478934,
+        "finite": true
+      },
+      {
+        "eye": "Sunforge \u2022 source fitted eye paint -1",
+        "open_mm": 9.725866317749023,
+        "closed_mm": 0.09846855700016022,
+        "closure_pct": 98.98756004058515,
+        "finite": true
+      }
+    ],
+    "lids": [
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint +1",
+        "max_motion_mm": 9.646197467473977,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint +1",
+        "max_motion_mm": 2.6507074808080278,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted upper lash paint -1",
+        "max_motion_mm": 9.646119977345757,
+        "finite": true
+      },
+      {
+        "lid": "Sunforge \u2022 source fitted lower lid paint -1",
+        "max_motion_mm": 2.6516274884175264,
+        "finite": true
+      }
+    ],
+    "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+    "sha256": "665654c3daa56a3879478b9b920dbc973862235b76d594975e502322f01c8c8c"
+  }
+}
