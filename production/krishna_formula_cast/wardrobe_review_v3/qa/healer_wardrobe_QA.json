@@ -1,0 +1,189 @@
+{
+  "role": "healer",
+  "parent_native_sha256": "5c68277f03cd50a6302cc37f15f89a7e0dd4d4bb315a8e6ce3e815fa5ade9645",
+  "candidate_sha256": "dc03df644d66e95126372fb57f7fb9a5301357f55a8eb51a8701a5ff05d040f3",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "costume.js legs phase/diag/cf/slope/F; vest compression ridges; sash panel; drape.js thickness/fold; actual body envelope and trim follow",
+  "native_factor": 0.2,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "kind": "upper",
+      "proposed_max_mm": 6.265564408308683,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "kind": "lower",
+      "proposed_max_mm": 27.000000000000004,
+      "waist_or_drape_sample_count": 1921,
+      "median_body_envelope_gap_before_mm": 51.8295547911207,
+      "median_proposed_gap_after_mm": 34.907608118155785
+    },
+    {
+      "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+      "kind": "drape",
+      "proposed_max_mm": 20.670300213811245,
+      "waist_or_drape_sample_count": 3168,
+      "median_body_envelope_gap_before_mm": 26.57204685918933,
+      "median_proposed_gap_after_mm": 21.463886825106158
+    },
+    {
+      "mesh": "Wardrobe \u2022 fitted waist edging",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 1728,
+      "proposed_max_mm": 26.999786376953125
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "vertices": 2015,
+      "changed_vertices": 1656,
+      "max_delta_mm": 1.2531129121780396,
+      "topology_faces": 1942,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+      "vertices": 14688,
+      "changed_vertices": 14318,
+      "max_delta_mm": 5.40000057220459,
+      "topology_faces": 14544,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 single continuous shoulder-to-back drape with wove",
+      "vertices": 18834,
+      "changed_vertices": 18685,
+      "max_delta_mm": 4.134059906005859,
+      "topology_faces": 18504,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "Wardrobe \u2022 fitted waist edging",
+      "vertices": 1728,
+      "changed_vertices": 1054,
+      "max_delta_mm": 5.399957180023193,
+      "topology_faces": 1584,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli SELF": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem SELF": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": 0,
+    "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli SELF": 0,
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem SELF": 0,
+    "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": 0
+  },
+  "attempts": [
+    {
+      "factor": 1,
+      "core_or_new_contact_increases": {
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": [
+          0,
+          51
+        ],
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": [
+          0,
+          9
+        ],
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": [
+          0,
+          146
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.75,
+      "core_or_new_contact_increases": {
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": [
+          0,
+          54
+        ],
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 single continuous shoulder-to-back drape with wove": [
+          0,
+          4
+        ],
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": [
+          0,
+          47
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.5,
+      "core_or_new_contact_increases": {
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": [
+          0,
+          46
+        ],
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": [
+          0,
+          11
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.35,
+      "core_or_new_contact_increases": {
+        "Wardrobe \u2022 fitted waist edging \u2194 Wardrobe \u2022 continuous axial quad skirt, woven hem": [
+          0,
+          37
+        ],
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove SELF": [
+          0,
+          1
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.2,
+      "core_or_new_contact_increases": {},
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": true
+    }
+  ],
+  "trim_support_QA": {
+    "Wardrobe \u2022 fitted waist edging": {
+      "support_samples": 1728,
+      "p95_offset_change_mm": 0.040300877299159724,
+      "max_offset_change_mm": 2.0130511838942766,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
