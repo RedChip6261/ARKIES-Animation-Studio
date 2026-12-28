@@ -1,0 +1,16 @@
+<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><title>ARKIES | Geometry review</title>
+<style>body{margin:0;background:#1e2531;color:#ead6ac;font:16px system-ui}header{position:absolute;padding:12px}select{padding:6px}</style>
+<header>ARKIES · Rig review <select></select><div id="msg"></div></header>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script type=module>
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const select=document.querySelector('select'),msg=document.querySelector('#msg'),s=new T.Scene(),r=new T.WebGLRenderer({alpha:true,antialias:true}),c=new T.PerspectiveCamera(32,1,.01,60),ctrl=new OrbitControls(c,r.domElement);
+document.body.append(r.domElement);r.setPixelRatio(Math.min(2,devicePixelRatio));
+window.onresize=()=>{r.setSize(innerWidth,innerHeight);c.aspect=innerWidth/innerHeight;c.updateProjectionMatrix()};window.onresize();
+const sun=new T.DirectionalLight(0xffebd8,2);sun.position.set(-4,5,4);s.add(sun,new T.HemisphereLight(0xfffaff,0x997889,1.35));let obj,seq=0;
+for(const id of Object.keys(await (await fetch('checks.json')).json()))select.add(new Option(id,id));
+select.onchange=async()=>{const stamp=++seq;msg.textContent='Loading';try{const g=await new GLTFLoader().loadAsync('r2/'+select.value+'.glb');if(seq!==stamp)return;
+if(obj){s.remove(obj);obj.traverse(o=>{o.geometry?.dispose();o.material?.dispose?.()})}
+obj=g.scene;s.add(obj);let box=new T.Box3().setFromObject(obj,true),p=box.getCenter(new T.Vector3()),h=box.max.y-box.min.y;ctrl.target.copy(p);c.position.copy(p).add(new T.Vector3(.4,0,2.35).multiplyScalar(h));ctrl.update();msg.textContent='Drag to orbit · pinch to zoom'}catch(e){msg.textContent=String(e)}};
+select.onchange();r.setAnimationLoop(()=>r.render(s,c))
+</script>
