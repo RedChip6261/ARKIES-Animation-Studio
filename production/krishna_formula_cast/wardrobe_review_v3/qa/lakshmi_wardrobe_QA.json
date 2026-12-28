@@ -1,0 +1,308 @@
+{
+  "role": "lakshmi",
+  "parent_native_sha256": "9a43bc5dd4bfdb7907a31d5d61775deffe03f041fad583f764867ba1ab458ecf",
+  "candidate_sha256": "44ea02cc1bf151a7cde8b78f4a5769ce25587bf215371d2b4663902d1e908550",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "exact own skirt region or pleat mesh fitted back pallu free end with original material and native shared skirt seam; actual BVH trim follow",
+  "native_factor": 0.1,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "02 \u2022 Choli",
+      "kind": "upper",
+      "proposed_max_mm": 0.0,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "031 \u2022 Pallu",
+      "kind": "drape",
+      "proposed_max_mm": 59.99938740626076,
+      "waist_or_drape_sample_count": 7539,
+      "median_body_envelope_gap_before_mm": 44.97980874558943,
+      "median_proposed_gap_after_mm": 15.259517026986014
+    },
+    {
+      "mesh": "032 \u2022 Wrapped pleats",
+      "kind": "lower",
+      "proposed_max_mm": 0.0,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "033 \u2022 Mango weave",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 3924,
+      "proposed_max_mm": 58.868865966796875
+    },
+    {
+      "mesh": "034 \u2022 Hem weave",
+      "kind": "dependent exact surface-following trim",
+      "support_vertices": 2580,
+      "proposed_max_mm": 0.0
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "031 \u2022 Pallu",
+      "vertices": 30401,
+      "changed_vertices": 8393,
+      "max_delta_mm": 5.99993896484375,
+      "topology_faces": 30000,
+      "weights_preserved": true
+    },
+    {
+      "mesh": "033 \u2022 Mango weave",
+      "vertices": 3924,
+      "changed_vertices": 2890,
+      "max_delta_mm": 5.8868865966796875,
+      "topology_faces": 5770,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "02 \u2022 Choli \u2194 01 \u2022 Body and hands": 91,
+    "02 \u2022 Choli \u2194 031 \u2022 Pallu": 0,
+    "02 \u2022 Choli \u2194 032 \u2022 Wrapped pleats": 0,
+    "031 \u2022 Pallu \u2194 01 \u2022 Body and hands": 0,
+    "031 \u2022 Pallu \u2194 032 \u2022 Wrapped pleats": 0,
+    "032 \u2022 Wrapped pleats \u2194 01 \u2022 Body and hands": 0,
+    "033 \u2022 Mango weave \u2194 02 \u2022 Choli": 0,
+    "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": 78,
+    "033 \u2022 Mango weave \u2194 032 \u2022 Wrapped pleats": 0,
+    "034 \u2022 Hem weave \u2194 02 \u2022 Choli": 0,
+    "034 \u2022 Hem weave \u2194 031 \u2022 Pallu": 0,
+    "034 \u2022 Hem weave \u2194 032 \u2022 Wrapped pleats": 705,
+    "02 \u2022 Choli SELF": 437,
+    "031 \u2022 Pallu SELF": 0,
+    "032 \u2022 Wrapped pleats SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "02 \u2022 Choli \u2194 01 \u2022 Body and hands": 91,
+    "02 \u2022 Choli \u2194 031 \u2022 Pallu": 0,
+    "02 \u2022 Choli \u2194 032 \u2022 Wrapped pleats": 0,
+    "031 \u2022 Pallu \u2194 01 \u2022 Body and hands": 0,
+    "031 \u2022 Pallu \u2194 032 \u2022 Wrapped pleats": 0,
+    "032 \u2022 Wrapped pleats \u2194 01 \u2022 Body and hands": 0,
+    "033 \u2022 Mango weave \u2194 02 \u2022 Choli": 0,
+    "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": 79,
+    "033 \u2022 Mango weave \u2194 032 \u2022 Wrapped pleats": 0,
+    "034 \u2022 Hem weave \u2194 02 \u2022 Choli": 0,
+    "034 \u2022 Hem weave \u2194 031 \u2022 Pallu": 0,
+    "034 \u2022 Hem weave \u2194 032 \u2022 Wrapped pleats": 705,
+    "02 \u2022 Choli SELF": 437,
+    "031 \u2022 Pallu SELF": 0,
+    "032 \u2022 Wrapped pleats SELF": 0
+  },
+  "attempts": [
+    {
+      "factor": 1,
+      "core_or_new_contact_increases": {
+        "02 \u2022 Choli \u2194 031 \u2022 Pallu": [
+          0,
+          194
+        ],
+        "031 \u2022 Pallu \u2194 01 \u2022 Body and hands": [
+          0,
+          79
+        ],
+        "031 \u2022 Pallu \u2194 032 \u2022 Wrapped pleats": [
+          0,
+          163
+        ],
+        "031 \u2022 Pallu SELF": [
+          0,
+          1
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": [
+          78,
+          107
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.75,
+      "core_or_new_contact_increases": {
+        "02 \u2022 Choli \u2194 031 \u2022 Pallu": [
+          0,
+          47
+        ],
+        "031 \u2022 Pallu \u2194 032 \u2022 Wrapped pleats": [
+          0,
+          54
+        ],
+        "031 \u2022 Pallu SELF": [
+          0,
+          1
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": [
+          78,
+          94
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.5,
+      "core_or_new_contact_increases": {
+        "031 \u2022 Pallu SELF": [
+          0,
+          1
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": [
+          78,
+          82
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.35,
+      "core_or_new_contact_increases": {
+        "031 \u2022 Pallu SELF": [
+          0,
+          3
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {
+        "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": [
+          78,
+          79
+        ]
+      },
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.2,
+      "core_or_new_contact_increases": {
+        "031 \u2022 Pallu SELF": [
+          0,
+          1
+        ]
+      },
+      "existing_intentional_trim_contact_variations": {},
+      "trim_support_pass": false
+    },
+    {
+      "factor": 0.1,
+      "core_or_new_contact_increases": {},
+      "existing_intentional_trim_contact_variations": {
+        "033 \u2022 Mango weave \u2194 031 \u2022 Pallu": [
+          78,
+          79
+        ]
+      },
+      "trim_support_pass": true
+    }
+  ],
+  "local_surface_solver": {
+    "iterations": [
+      {
+        "iteration": 0,
+        "new_forbidden_contact_pairs": 437,
+        "localized_vertex_clamps": 211
+      },
+      {
+        "iteration": 1,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 2,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 3,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 4,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 5,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 6,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 7,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 8,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 9,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 10,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 11,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 12,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 13,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 14,
+        "new_forbidden_contact_pairs": 1,
+        "localized_vertex_clamps": 8
+      },
+      {
+        "iteration": 15,
+        "new_forbidden_contact_pairs": 0,
+        "localized_vertex_clamps": 0
+      }
+    ],
+    "accepted": false
+  },
+  "trim_support_QA": {
+    "033 \u2022 Mango weave": {
+      "support_samples": 3924,
+      "p95_offset_change_mm": 0.013840373139828435,
+      "max_offset_change_mm": 0.1040138304233551,
+      "passed": true
+    },
+    "034 \u2022 Hem weave": {
+      "support_samples": 2580,
+      "p95_offset_change_mm": 0.0,
+      "max_offset_change_mm": 0.0,
+      "passed": true
+    }
+  },
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
