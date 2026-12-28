@@ -1,0 +1,2393 @@
+{
+  "checkpoint": "SOURCE-FORMULA NATIVE CAST REVIEW, 2026-12-28",
+  "parent_locked_commit": "798fec595477b7e438fbec94ff16e94a34adb4d7",
+  "native_reference_index": "58c4737429fc9efc7a8855538773f78287c37ec5",
+  "original_source_technique": "Weave fixed topology procedural loft/ring/lock, Gaussian sculpt face and source fit eye/brow, folded cloth, actual pose driver, original look.js GLSL",
+  "no_krishna_shiva_modification": true,
+  "visual_entries_count": 38,
+  "approval_status": "User reviewed and rejected the new character candidates as final. Native source-eye/garment/body candidates are review checkpoints only. Wardrobe seam/drape and overall natural anatomy/style revisions are next; locked Krishna/Shiva unchanged.",
+  "roles": {
+    "chinni": {
+      "source_sha256": "ea6861bd0579519ab075c5c5cc48ff313e82f331ca8e5508dfd1313b8d7751fb",
+      "source_bytes": 1127473,
+      "source_file": "chinni_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "chinni_formula_refined.blend",
+      "candidate_sha256": "de9bf1c56b6200707cfcef24fe8cdb5dd1c8f4b2df6d7b8d4af76c033dc08eb1",
+      "candidate_bytes": 1196329,
+      "candidate_status": "native source-derived review candidate; not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "fe153855bc86060488636ff76f1203ba5f0f83b57268ef1b106af727b1cbb642",
+      "detailed_QA": "role_qa/chinni.json",
+      "review_packet_sheet_sha256": "fe153855bc86060488636ff76f1203ba5f0f83b57268ef1b106af727b1cbb642",
+      "exact_input_archive_name": "ARKIES_Chinni_V5_Native.zip",
+      "candidate_git_blob": "cd64a64b59ab352ff9a4e46b9e01bf9106ab517b",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/chinni.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/chinni.jpg",
+      "review_sheet_git_blob": "1ee4673467c24d05d83c2b5d0939bbd21c37e6ed"
+    },
+    "lakshmi": {
+      "source_sha256": "ecc8331ee76ef1e028904204c0c9cbeba55686d50def53715351f2c4b89ca650",
+      "source_bytes": 14876456,
+      "source_file": "lakshmi_native_expression_rig.blend",
+      "source_reference": "Ammamma_V4_HandRefined_Separated.blend (authorized exact existing Library source; V4 independent hand and garment checks retained, no redesign).",
+      "candidate_status": "Exact existing design preserved, re-light review only",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "9443b79fb5fd35d514fc847e9fe19b365e516d33d0b4ad5596f74225a0b32342",
+      "review_packet_sheet_sha256": "9443b79fb5fd35d514fc847e9fe19b365e516d33d0b4ad5596f74225a0b32342",
+      "exact_input_archive_name": "Ammamma_V4_HandRefined_Separated.blend (unchanged source)",
+      "preserved_native_git_blob": "c894f329751c1899ac7876cbc8c067d02677614c",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/lakshmi_preserved.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/lakshmi.jpg",
+      "review_sheet_git_blob": "e44ad9217b1048050297d85b4adb0b754afae7c8"
+    },
+    "elder": {
+      "source_sha256": "ed2d7100147d1c2beeb9746b40ad8aee792c1cfbfb58f2d44263a7978aa1434a",
+      "source_bytes": 14158164,
+      "source_file": "elder_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "elder_formula_final.blend",
+      "candidate_sha256": "01c8fd2920dce03445da5e87d67355bf7887acf0225eb33267e6668150ddfcf0",
+      "candidate_bytes": 14861204,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "93e45eedbd9fe858a4c0ab43cc14b2db3fd8a4a463ca77c5e48a7b26c65f4f90",
+      "detailed_QA": "role_qa/elder.json",
+      "review_packet_sheet_sha256": "93e45eedbd9fe858a4c0ab43cc14b2db3fd8a4a463ca77c5e48a7b26c65f4f90",
+      "exact_input_archive_name": "ARKIES_ElderRootedBlinkV3_Native_Expression_Rig_Part01.zip through Part04.zip; original split restored",
+      "prior_sculpt_candidate_sha256": "2699120cd08dc643afbb1f521a85fb5db900021a9eb654f9db24ce7693ec6dc3",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 8.77301025390625,
+            "closed_mm": 0.10098837316036224,
+            "closure_pct": 98.8488743289067,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 8.774090766906738,
+            "closed_mm": 0.10097139328718185,
+            "closure_pct": 98.84920961077796,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 9.031116240766478,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.786654381141861,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 9.031490239147708,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.776677750778817,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "01c8fd2920dce03445da5e87d67355bf7887acf0225eb33267e6668150ddfcf0"
+      },
+      "candidate_git_blob": "159d72fc80d902a964c9c1a4bd2aa4788e582730",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/elder.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/elder.jpg",
+      "review_sheet_git_blob": "0fa59c8620ee1ab7fa8e20c3c4ee9d90d646b367"
+    },
+    "ila": {
+      "source_sha256": "e296c327bcc744349e5bda1df456a31d8b8502a1b900d8ab6592513228702495",
+      "source_bytes": 4098977,
+      "source_file": "ila_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "ila_formula_final.blend",
+      "candidate_sha256": "3c351b97e38561e998195ae261f076e368248406941d7403afcf6fa92b5e2e51",
+      "candidate_bytes": 5081339,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "2ac300b426e559bf1040392333d7bdf83e193f7dd675ca0f3e326e458561fc21",
+      "detailed_QA": "role_qa/ila.json",
+      "review_packet_sheet_sha256": "2ac300b426e559bf1040392333d7bdf83e193f7dd675ca0f3e326e458561fc21",
+      "exact_input_archive_name": "ARKIES_IlaConnectedWrapV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "f5f00ad0d201f8892e4fbfddd1098fa2e256ffdf94b0d10105c2e68e06ec7aee",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.85278034210205,
+            "closed_mm": 0.16209927201271057,
+            "closure_pct": 98.90862674678343,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.852941513061523,
+            "closed_mm": 0.16225610673427582,
+            "closure_pct": 98.90758267248552,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 15.768754773034175,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.5868142391332976,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 15.768247416728363,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.5865704125400404,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "3c351b97e38561e998195ae261f076e368248406941d7403afcf6fa92b5e2e51"
+      },
+      "candidate_git_blob": "64d39946da94f3acd1ce601c3459227eb07d895a",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/ila.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/ila.jpg",
+      "review_sheet_git_blob": "c534768d55f75cdc8c72c759a903dda6802db4e2"
+    },
+    "vishakha": {
+      "source_sha256": "b158d172c08cd0f1fb180770d0c5dfd6010dd6fa7493f5d72004b99c48c09eaf",
+      "source_bytes": 4032523,
+      "source_file": "vishakha_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "vishakha_formula_final.blend",
+      "candidate_sha256": "e920c21326c130aaffc845b4433b65e7a74896e6b9445bf27f3414dfafcc764a",
+      "candidate_bytes": 4926453,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "ffb4ffe0aa9294ea81f6a97938c084ba0fca7c8e88e7252784521007ad90a548",
+      "detailed_QA": "role_qa/vishakha.json",
+      "review_packet_sheet_sha256": "ffb4ffe0aa9294ea81f6a97938c084ba0fca7c8e88e7252784521007ad90a548",
+      "exact_input_archive_name": "ARKIES_VishakhaMotionV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "c74c383d44c6f4e4cdf204b96b3b6046d66699be945be4c21f0bff03c0535e0e",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.277059555053711,
+            "closed_mm": 0.14543987810611725,
+            "closure_pct": 98.98130369530723,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.27713394165039,
+            "closed_mm": 0.14538495242595673,
+            "closure_pct": 98.9816937137374,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 14.860700853342765,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.284091098995498,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 14.861316450098519,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.283925390308563,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "e920c21326c130aaffc845b4433b65e7a74896e6b9445bf27f3414dfafcc764a"
+      },
+      "candidate_git_blob": "1f71c1f125c9a5b5f552db6d0fc684ec3a00cbb7",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/vishakha.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/vishakha.jpg",
+      "review_sheet_git_blob": "2c7f0bedd9a919ab9f38972a685b163843a38ab2"
+    },
+    "tata": {
+      "source_sha256": "25a42d201f09e306f8aa05b60079c483dd1777a829421e879486cc0af8ba2ad4",
+      "source_bytes": 4952411,
+      "source_file": "tata_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "tata_formula_final.blend",
+      "candidate_sha256": "55f1b7b2043788bf45f0eebfceff9ff3261018f53fa4415ff09b5f92744a9a1c",
+      "candidate_bytes": 5713983,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "2546fe482e130e5f8334e6d84e49527b7c2c5c2cd948f8f6c3b8531389b3eff7",
+      "detailed_QA": "role_qa/tata.json",
+      "review_packet_sheet_sha256": "2546fe482e130e5f8334e6d84e49527b7c2c5c2cd948f8f6c3b8531389b3eff7",
+      "exact_input_archive_name": "ARKIES_Tata_Native_Expression_Rig.zip (earlier native source; not later split TataPinnaBlinkV3 study)",
+      "prior_sculpt_candidate_sha256": "5374e31818350ec0a0c60a9a5a508634b9265bffa4829b7f116f638e715176bf",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 8.580411911010742,
+            "closed_mm": 0.09630024433135986,
+            "closure_pct": 98.87767341090253,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 8.580347061157227,
+            "closed_mm": 0.09631028026342392,
+            "closure_pct": 98.87754796423776,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 8.962438957834818,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.783587562704943,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 8.962519585892013,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.760377240177008,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "55f1b7b2043788bf45f0eebfceff9ff3261018f53fa4415ff09b5f92744a9a1c"
+      },
+      "candidate_git_blob": "ae4702e89a553c75ca1a23b9c2218e2337459c95",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/tata.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/tata.jpg",
+      "review_sheet_git_blob": "d3932e2020cdbfee64b19324ddd6d3fd20878508"
+    },
+    "mother": {
+      "source_sha256": "788f559ce0fec48ea51ea6c81c131aa249eedc0534960c73ced5efde9c784ab8",
+      "source_bytes": 4067787,
+      "source_file": "mother_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "mother_formula_final.blend",
+      "candidate_sha256": "5363a60cf8b23dcaf6c19ca9e40cd0db24c6275e5a1ac67ce986307308b757b9",
+      "candidate_bytes": 4974437,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "9ab55ffab07b59dcb85d11bb03cc1f8bd5c590e22424e80d7dc8cf6acf478579",
+      "detailed_QA": "role_qa/mother.json",
+      "review_packet_sheet_sha256": "9ab55ffab07b59dcb85d11bb03cc1f8bd5c590e22424e80d7dc8cf6acf478579",
+      "exact_input_archive_name": "ARKIES_MotherConnectedSariV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "88f30846737ecbfec99bbbded4eb9db8b115b10119545242d1fd702b95b5ae1d",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 15.082098960876465,
+            "closed_mm": 0.1641169637441635,
+            "closure_pct": 98.91184268071778,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 15.082059860229492,
+            "closed_mm": 0.16419357061386108,
+            "closure_pct": 98.91133192590735,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 15.313235357966644,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.5209380328790396,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 15.313356478616203,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.5199561037936,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "5363a60cf8b23dcaf6c19ca9e40cd0db24c6275e5a1ac67ce986307308b757b9"
+      },
+      "candidate_git_blob": "0f3b578f8b81dfe18d6f83a6f97d2fa618da6926",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/mother.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/mother.jpg",
+      "review_sheet_git_blob": "c657d4fa03755af0d6e21db975cb25888ec0582b"
+    },
+    "sister": {
+      "source_sha256": "6e662bde05a4d1baa6cec6a0c3f1ad53c9be3a284619113b92c4d7e1b5a309c0",
+      "source_bytes": 4082453,
+      "source_file": "sister_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "sister_formula_final.blend",
+      "candidate_sha256": "9b5db6740e56d86354f45efc49c0b6037cf07185f4c7e0227f9b6622da46c189",
+      "candidate_bytes": 4991176,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "e9db83ba95f26dbd6b629401021a654af0273c9895ef450a07b17cdf1999b5f6",
+      "detailed_QA": "role_qa/sister.json",
+      "review_packet_sheet_sha256": "e9db83ba95f26dbd6b629401021a654af0273c9895ef450a07b17cdf1999b5f6",
+      "exact_input_archive_name": "ARKIES_SisterConnectedSariV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "19c117a2ff5aa8918aede2d8f701f3904ec3eac16a3e47ade6aaaa817a945298",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.647051811218262,
+            "closed_mm": 0.1587252914905548,
+            "closure_pct": 98.9163328324613,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.646951675415039,
+            "closed_mm": 0.15871018171310425,
+            "closure_pct": 98.9164285837066,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 14.735130658358,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.000169389555884,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 14.735274600353813,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.9863907244882943,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "9b5db6740e56d86354f45efc49c0b6037cf07185f4c7e0227f9b6622da46c189"
+      },
+      "candidate_git_blob": "4920c0f63881f57ae922915c19a1128a6619c7a4",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/sister.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/sister.jpg",
+      "review_sheet_git_blob": "a40f2647fa2894bf67d4d19ffbf922fd8df2ffcc"
+    },
+    "healer": {
+      "source_sha256": "99e3e62b25de73aac5c749ea9f270c8e640ba1662f0e897961c2184326293c4c",
+      "source_bytes": 4843704,
+      "source_file": "healer_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "healer_formula_final.blend",
+      "candidate_sha256": "5c68277f03cd50a6302cc37f15f89a7e0dd4d4bb315a8e6ce3e815fa5ade9645",
+      "candidate_bytes": 5720671,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "be974ea7a98cc61f688f4059721fbdc91c4d95e75253bbbea2d997412ea56e34",
+      "detailed_QA": "role_qa/healer.json",
+      "review_packet_sheet_sha256": "be974ea7a98cc61f688f4059721fbdc91c4d95e75253bbbea2d997412ea56e34",
+      "exact_input_archive_name": "ARKIES_HealerMotionV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "f212d6a78c457ff3f66faa51f19061500bf04dcde7d932f85edef0d266564089",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 13.617271423339844,
+            "closed_mm": 0.14059007167816162,
+            "closure_pct": 98.96756062718121,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 13.616978645324707,
+            "closed_mm": 0.14061826467514038,
+            "closure_pct": 98.96733138578124,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 14.338002239696443,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.7335632711031703,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 14.338002239696443,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.7599860352312158,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "5c68277f03cd50a6302cc37f15f89a7e0dd4d4bb315a8e6ce3e815fa5ade9645"
+      },
+      "candidate_git_blob": "562ad3b5b5625d86f7ee265ee43b50825266c7d6",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/healer.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/healer.jpg",
+      "review_sheet_git_blob": "d2e8c1d26be958416e46873888a80d5365f3c441"
+    },
+    "messenger": {
+      "source_sha256": "e8ae87cccfa5a2fb12813cebcb910b0f8516a56e118e079602159aa7b4770375",
+      "source_bytes": 3622225,
+      "source_file": "messenger_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/messenger/messenger_studio_review.blend",
+      "candidate_file": "messenger_formula_final.blend",
+      "candidate_sha256": "fa951bc8906a1b0ffbbaa44c0121bafce571b447c4eae3f84f88b3b0944834cc",
+      "candidate_bytes": 4222391,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "2afbab6f0b62e281dc44a68b36ee6322fb269f48ee645fb16d33368a0a0686ba",
+      "detailed_QA": "role_qa/messenger.json",
+      "review_packet_sheet_sha256": "2afbab6f0b62e281dc44a68b36ee6322fb269f48ee645fb16d33368a0a0686ba",
+      "prior_sculpt_candidate_sha256": "902e7da39839d0c9922aac5c201416276e5e49bc428117398083a362d30fd13a",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 13.30844497680664,
+            "closed_mm": 0.15139879286289215,
+            "closure_pct": 98.8623855519804,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 13.308292388916016,
+            "closed_mm": 0.1513984352350235,
+            "closure_pct": 98.86237519577554,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 13.491764539167558,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.6808947191135895,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 13.492260781732755,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.6494150006486223,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "fa951bc8906a1b0ffbbaa44c0121bafce571b447c4eae3f84f88b3b0944834cc"
+      },
+      "candidate_git_blob": "95612ae2ff74db9c2c58e194fd719ed9eec29c69",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/messenger.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/messenger.jpg",
+      "review_sheet_git_blob": "276ca76fa4b4a5221c438ad956206cebf054af8a"
+    },
+    "attendant": {
+      "source_sha256": "f22a3a614a1e8494fbc11b0a389dd8c62e7856ef0a86439e81ca1f6308650b4a",
+      "source_bytes": 3107295,
+      "source_file": "attendant_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/attendant/attendant_studio_review.blend",
+      "candidate_file": "attendant_formula_final.blend",
+      "candidate_sha256": "3be47b7fc5f427f85fd19aef73e43abed0ed81a3c8ad7c0287fd7c1c32877317",
+      "candidate_bytes": 3635279,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "4b56234732e77ce6fe38e8deb0d9346ede14c5f4785e839e00401085cb837531",
+      "detailed_QA": "role_qa/attendant.json",
+      "review_packet_sheet_sha256": "4b56234732e77ce6fe38e8deb0d9346ede14c5f4785e839e00401085cb837531",
+      "prior_sculpt_candidate_sha256": "bd68df9e8e5ef184c2008c7f240a418164c43274dac50afd76fcebb077049499",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 12.283071517944336,
+            "closed_mm": 0.14121225476264954,
+            "closure_pct": 98.85035062641822,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 12.282814979553223,
+            "closed_mm": 0.14124949276447296,
+            "closure_pct": 98.85002344332625,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 12.218039667551436,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.7477462642199666,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 12.218057823160212,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.731359582676126,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "3be47b7fc5f427f85fd19aef73e43abed0ed81a3c8ad7c0287fd7c1c32877317"
+      },
+      "candidate_git_blob": "2a2b1a0f1a31b8e3aae5c3385665cf1d3da88620",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/attendant.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/attendant.jpg",
+      "review_sheet_git_blob": "e661a972f687c831a8ced697ed67d530894f1066"
+    },
+    "child": {
+      "source_sha256": "c3394c807368c9a7cd39dfeffa6efcb2d6cdf88cef4337872f76dc74e3a74104",
+      "source_bytes": 3204703,
+      "source_file": "child_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/child_bodice_v15/assets/child/child_studio_review.blend",
+      "candidate_file": "child_formula_final.blend",
+      "candidate_sha256": "ecf72db0cf02f6ebd5cb9386dfc290e3fa9cf643c4e6e155cf8c570cb26f7fdd",
+      "candidate_bytes": 3760672,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "61390ab4c961f9d4f2fdaa0f37c9d4d07bebb814b2ac9b43310960a065a05061",
+      "detailed_QA": "role_qa/child.json",
+      "review_packet_sheet_sha256": "61390ab4c961f9d4f2fdaa0f37c9d4d07bebb814b2ac9b43310960a065a05061",
+      "prior_sculpt_candidate_sha256": "ff09c2ccb117289bba67fc6bb4e8d0c76ef02ad3bd452e315b5ae443a6c614b3",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 17.516080856323242,
+            "closed_mm": 0.20424990355968475,
+            "closure_pct": 98.83392920348417,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 17.515905380249023,
+            "closed_mm": 0.20530731976032257,
+            "closure_pct": 98.82788063018525,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 17.72802068671155,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.2641816061951974,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 17.728058857055427,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.270753843234467,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "ecf72db0cf02f6ebd5cb9386dfc290e3fa9cf643c4e6e155cf8c570cb26f7fdd"
+      },
+      "candidate_git_blob": "be9d15089c2db794061f74f2aee8fc4cd52d0b79",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/child.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/child.jpg",
+      "review_sheet_git_blob": "31a2f1fb234cfaf2f23cc1e5b0e278308a6d10f9"
+    },
+    "traveller": {
+      "source_sha256": "419f316c509b08843040258e6189ba45fdf1419d36e61014ed2fac56edc04cc5",
+      "source_bytes": 3956010,
+      "source_file": "traveller_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/traveller/traveller_studio_review.blend",
+      "candidate_file": "traveller_formula_final.blend",
+      "candidate_sha256": "7b448c5d80c3dd4fd20b310dbc63cffbbc98d9c03831211c51e000d2f424394f",
+      "candidate_bytes": 4649300,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "eb3ae6a424fdbe89068a053fc9ac914747685f318a4d4025891320e759e0b121",
+      "detailed_QA": "role_qa/traveller.json",
+      "review_packet_sheet_sha256": "eb3ae6a424fdbe89068a053fc9ac914747685f318a4d4025891320e759e0b121",
+      "prior_sculpt_candidate_sha256": "de636f898ac6173213a2993c0b578e4a94015b040043ce42951b2e86460e1057",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 10.127798080444336,
+            "closed_mm": 0.11381411552429199,
+            "closure_pct": 98.87622053065954,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 10.127721786499023,
+            "closed_mm": 0.1137419044971466,
+            "closure_pct": 98.87692506868846,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 10.208502863033125,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.7810416323266374,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 10.208502863033125,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.7797962190120256,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "7b448c5d80c3dd4fd20b310dbc63cffbbc98d9c03831211c51e000d2f424394f"
+      },
+      "candidate_git_blob": "b339aba3666cdb266380babba2b16ea1ef2718ea",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/traveller.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/traveller.jpg",
+      "review_sheet_git_blob": "0c444d3cf9e5f83e2ee5b3a94f4214560e160618"
+    },
+    "villager": {
+      "source_sha256": "df993122da6f0664d6556bf90e7819e3596fdc7b42c2356de350158ce158dea5",
+      "source_bytes": 3769393,
+      "source_file": "villager_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/villager/villager_studio_review.blend",
+      "candidate_file": "villager_formula_final.blend",
+      "candidate_sha256": "aa131d76317999410d9c794a8d6f524158eeef42693a28e42f237845cde6582d",
+      "candidate_bytes": 4424491,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "f124ffe276d4a7e576821c4dd2404053ff1ea6b8f0c123a2d00f2c5d3a02e7c6",
+      "detailed_QA": "role_qa/villager.json",
+      "review_packet_sheet_sha256": "f124ffe276d4a7e576821c4dd2404053ff1ea6b8f0c123a2d00f2c5d3a02e7c6",
+      "prior_sculpt_candidate_sha256": "15aed7286741fba7568889878325b8b2aff57bce7447a187e340316542ab8e7b",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 12.17252254486084,
+            "closed_mm": 0.14281880855560303,
+            "closure_pct": 98.82671148868893,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 12.178958892822266,
+            "closed_mm": 0.1428784430027008,
+            "closure_pct": 98.82684189789896,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 12.758402999800012,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 4.216476136755135,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 12.75823625324801,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 4.209413225610416,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "aa131d76317999410d9c794a8d6f524158eeef42693a28e42f237845cde6582d"
+      },
+      "candidate_git_blob": "10c718035cf4f520de4ee9aefff8d0ccfe0042d2",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/villager.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/villager.jpg",
+      "review_sheet_git_blob": "52ea6cf5ffdcb434f0641bd638e6269eec74a772"
+    },
+    "boy": {
+      "source_sha256": "1a889e269468cfead94b983fbfbb1c0ebea2599229df26ac74130ba5a5763731",
+      "source_bytes": 3180904,
+      "source_file": "boy_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/boy/boy_studio_review.blend",
+      "candidate_file": "boy_formula_final.blend",
+      "candidate_sha256": "acda050c41b6399a2b331659b38ba7939ae57dffbb3ad1471e2a95dbd4d7f679",
+      "candidate_bytes": 3713903,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "a6cdb1ffacc699705383b47d65c6841ee03118b37e921145ef217f7f810a7819",
+      "detailed_QA": "role_qa/boy.json",
+      "review_packet_sheet_sha256": "a6cdb1ffacc699705383b47d65c6841ee03118b37e921145ef217f7f810a7819",
+      "prior_sculpt_candidate_sha256": "230693b8772e1b9a7863ee5824e0803aa4392ef14a988eff8a558474521f7ada",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 15.219040870666504,
+            "closed_mm": 0.17319698631763458,
+            "closure_pct": 98.86197173797294,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 15.21857738494873,
+            "closed_mm": 0.17320679128170013,
+            "closure_pct": 98.86187265142796,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 15.538435040691997,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.8933880786636648,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 15.538317194992509,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.8967890674883314,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "acda050c41b6399a2b331659b38ba7939ae57dffbb3ad1471e2a95dbd4d7f679"
+      },
+      "candidate_git_blob": "91ba1ecd434e6388875d4a71b89fe9425f034f54",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/boy.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/boy.jpg",
+      "review_sheet_git_blob": "99d853552adb499e5e0102fcd92751514ba569dc"
+    },
+    "student": {
+      "source_sha256": "39c66d5cb9e0dc78b6c80a5d7c971dccf15905e38b3ae4f9fa92cee5dd847829",
+      "source_bytes": 3206667,
+      "source_file": "student_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/student/student_studio_review.blend",
+      "candidate_file": "student_formula_final.blend",
+      "candidate_sha256": "753d85c72173ddc93d417bde55706f2bed6a59e1b611063dfe834b1a99597501",
+      "candidate_bytes": 3720149,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "e3fd026e2de807354bd79e9ae25f60f51579cba2b3b5593113130097e5908a6b",
+      "detailed_QA": "role_qa/student.json",
+      "review_packet_sheet_sha256": "e3fd026e2de807354bd79e9ae25f60f51579cba2b3b5593113130097e5908a6b",
+      "prior_sculpt_candidate_sha256": "8ca3f64b0da6355390ebe6255d0f1fafa04a475f49d7ac490228c63ed1763e0a",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 15.599309921264648,
+            "closed_mm": 0.18461613357067108,
+            "closure_pct": 98.81651089373507,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 15.599181175231934,
+            "closed_mm": 0.18461613357067108,
+            "closure_pct": 98.816501125945,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 16.080159465551226,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.5076533093108857,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 16.079842695192543,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.5070224154353378,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "753d85c72173ddc93d417bde55706f2bed6a59e1b611063dfe834b1a99597501"
+      },
+      "candidate_git_blob": "3043c4903c3e634af4fd7ecb5bed8795136e91f4",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/student.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/student.jpg",
+      "review_sheet_git_blob": "0bfcf02a8377f893e2e762a44cb2d1b39f502271"
+    },
+    "karthik_follower": {
+      "source_sha256": "c509075be43cfa5521244f70b4ffb936cae1481e94355001145744f0c3256170",
+      "source_bytes": 3400480,
+      "source_file": "karthik_follower_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/karthik_follower/karthik_follower_studio_review.blend",
+      "candidate_file": "karthik_follower_formula_final.blend",
+      "candidate_sha256": "d241cc2052e844fa25dc824de7080cc2702447a777ef49d293cdd9895f3f6219",
+      "candidate_bytes": 3923336,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "092b6ee12bcdfb5fbde68c3f32fe2fa192f1190fad14b4e095da848833dcd6e7",
+      "detailed_QA": "role_qa/karthik_follower.json",
+      "review_packet_sheet_sha256": "092b6ee12bcdfb5fbde68c3f32fe2fa192f1190fad14b4e095da848833dcd6e7",
+      "prior_sculpt_candidate_sha256": "a7e2927c7c7eed8be1ae1a30d61b465185d8f2cd5aff474ea6dc2fb4ab7589ba",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 13.511575698852539,
+            "closed_mm": 0.15351828932762146,
+            "closure_pct": 98.86380173009238,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 13.511295318603516,
+            "closed_mm": 0.15364274382591248,
+            "closure_pct": 98.86285703773817,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 13.59944993365855,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.6513946217997963,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 13.60439272373375,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.641023192223039,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "d241cc2052e844fa25dc824de7080cc2702447a777ef49d293cdd9895f3f6219"
+      },
+      "candidate_git_blob": "af5750774ed10d67eded6674ed41f406564cb1b5",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/karthik_follower.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/karthik_follower.jpg",
+      "review_sheet_git_blob": "9852823e355af00a0f3ca5e92e3264b902736ad0"
+    },
+    "competitor": {
+      "source_sha256": "4622b831df9483dcb3d0a7ca6a00f823f365b5320ebc34586add07c610fffa4d",
+      "source_bytes": 3024066,
+      "source_file": "competitor_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/natural_v14/assets/competitor/competitor_studio_review.blend",
+      "candidate_file": "competitor_formula_final.blend",
+      "candidate_sha256": "506cb209b80740cdc4e7e84c6516592dbe4babc7dd95f31cb449811047bab60f",
+      "candidate_bytes": 3480242,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "9651a18888d5c86ec19a0953e66696c38297a316b4dd70a7b90cfdaae7e6ecf9",
+      "detailed_QA": "role_qa/competitor.json",
+      "review_packet_sheet_sha256": "9651a18888d5c86ec19a0953e66696c38297a316b4dd70a7b90cfdaae7e6ecf9",
+      "prior_sculpt_candidate_sha256": "c0549bcdd3bb90a638661834ff60b69423bcc8d670b9d840db28da1ed6801ae5",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.110886573791504,
+            "closed_mm": 0.1539001166820526,
+            "closure_pct": 98.90935189736487,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.110823631286621,
+            "closed_mm": 0.1538993865251541,
+            "closure_pct": 98.90935220688375,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 13.976584076159092,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 4.103498237217914,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 13.976873047477527,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 4.096603080095391,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "506cb209b80740cdc4e7e84c6516592dbe4babc7dd95f31cb449811047bab60f"
+      },
+      "candidate_git_blob": "95576c020ec20903fce904154bdc3c4d89d98a10",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/competitor.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/competitor.jpg",
+      "review_sheet_git_blob": "85134d6a29bf72a06cd1215558889a6338ca4e82"
+    },
+    "karthik": {
+      "source_sha256": "86a913d9ea534a251b208350749b6de89e6400816bf79cd283b6e0c66b310331",
+      "source_bytes": 3694570,
+      "source_file": "karthik_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/4308f306451303ff36d910b9dd3ed5ba87af0cbe/production/organic_cast_overnight/youth/versions/royal_waist_v14/assets/karthik/karthik_studio_review.blend",
+      "candidate_file": "karthik_formula_final.blend",
+      "candidate_sha256": "62827d87330738f5da0986ce436e4879d1acac26b73735ee6f2e8fc6fb39134d",
+      "candidate_bytes": 4336497,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "80568115505a74a64672c6ab16d9434c22d3af4292651913ba03742d44bfe9b8",
+      "detailed_QA": "role_qa/karthik.json",
+      "review_packet_sheet_sha256": "80568115505a74a64672c6ab16d9434c22d3af4292651913ba03742d44bfe9b8",
+      "prior_sculpt_candidate_sha256": "86c4824354df38bc7df971c7596958d325b9d7d10ab7dbe7e50548f1139e60ec",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.78302001953125,
+            "closed_mm": 0.1682286411523819,
+            "closure_pct": 98.86201438589599,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.782818794250488,
+            "closed_mm": 0.16822762787342072,
+            "closure_pct": 98.86200574995311,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 14.927615939823218,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.809693905834777,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 14.926646728335994,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.8140697354249657,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "62827d87330738f5da0986ce436e4879d1acac26b73735ee6f2e8fc6fb39134d"
+      },
+      "candidate_git_blob": "fcfd657eeadd95cb7b52322adc34c8fb560dbe84",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/karthik.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/karthik.jpg",
+      "review_sheet_git_blob": "bc3b7f43cc7fc00846441ca6f35b71b799c394da"
+    },
+    "wind_master": {
+      "source_sha256": "9300fb3a383e28fb395829263a8e48ccd6d0ec55defd7928bf0fadcc9e48b12b",
+      "source_bytes": 4229545,
+      "source_file": "wind_master_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/wind_master/wind_master_Native_Review.blend",
+      "candidate_file": "wind_master_formula_final.blend",
+      "candidate_sha256": "665654c3daa56a3879478b9b920dbc973862235b76d594975e502322f01c8c8c",
+      "candidate_bytes": 4384732,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "88f9000b0250ce653ee95d10ad18c3b90375baee1c52b796bf15793c4aadbf89",
+      "detailed_QA": "role_qa/wind_master.json",
+      "review_packet_sheet_sha256": "88f9000b0250ce653ee95d10ad18c3b90375baee1c52b796bf15793c4aadbf89",
+      "prior_sculpt_candidate_sha256": "fd14344ecca6655a4eedcd67540454cc11af2b2b703574adef48ccb6403cad5e",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 9.725788116455078,
+            "closed_mm": 0.09850503504276276,
+            "closure_pct": 98.98717683478934,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 9.725866317749023,
+            "closed_mm": 0.09846855700016022,
+            "closure_pct": 98.98756004058515,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 9.646197467473977,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.6507074808080278,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 9.646119977345757,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.6516274884175264,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "665654c3daa56a3879478b9b920dbc973862235b76d594975e502322f01c8c8c"
+      },
+      "candidate_git_blob": "c47d6879119c363447dda8969f3e24632157b2ec",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/wind_master.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/wind_master.jpg",
+      "review_sheet_git_blob": "8cdb290e0a5545db46aab8f10727a09df3f401a7"
+    },
+    "spy": {
+      "source_sha256": "a608739e82e89a275097fa5fd389caf12c93e399c17b47117f96b5c3c601794d",
+      "source_bytes": 3611153,
+      "source_file": "spy_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/spy/spy_Native_Review.blend",
+      "candidate_file": "spy_formula_final.blend",
+      "candidate_sha256": "967979327b186072048a69cf7eb480dd91aeb4d1aaa5397b236fe88792a7bb99",
+      "candidate_bytes": 3738414,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "710fc71d0fe9a681ad1a35a5640bf451810b97be67d98fd6cf06e81c74455887",
+      "detailed_QA": "role_qa/spy.json",
+      "review_packet_sheet_sha256": "710fc71d0fe9a681ad1a35a5640bf451810b97be67d98fd6cf06e81c74455887",
+      "prior_sculpt_candidate_sha256": "f420ac5a6ba0b31969d1417921ae285013eea469236ee4f5907c0a7647348d6f",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 8.734650611877441,
+            "closed_mm": 0.0906759649515152,
+            "closure_pct": 98.96188217502126,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 8.734758377075195,
+            "closed_mm": 0.09070434421300888,
+            "closure_pct": 98.9615700824528,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 8.848902555619937,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.0116867840257275,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 8.848927376074144,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.0118611346732287,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "967979327b186072048a69cf7eb480dd91aeb4d1aaa5397b236fe88792a7bb99"
+      },
+      "candidate_git_blob": "f73eddfae4b8f86e2d4f77eb899afe440b0a9016",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/spy.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/spy.jpg",
+      "review_sheet_git_blob": "28f82ef3f7742ddd8820c7e18dba01ca2e47e6a0"
+    },
+    "scribe": {
+      "source_sha256": "df079de948dff8aa25f5595159d22682612abc258b4b9bf281363e98662207b4",
+      "source_bytes": 3479231,
+      "source_file": "scribe_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/scribe/scribe_Native_Review.blend",
+      "candidate_file": "scribe_formula_final.blend",
+      "candidate_sha256": "0cfecc7a513c7806ae94e7679faa868ff04e513d4d328813f55b6502226c17d5",
+      "candidate_bytes": 3610766,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "a6881310dfe850e5aa808812f84ed803100e0756c6390955cc161e5953af0159",
+      "detailed_QA": "role_qa/scribe.json",
+      "review_packet_sheet_sha256": "a6881310dfe850e5aa808812f84ed803100e0756c6390955cc161e5953af0159",
+      "prior_sculpt_candidate_sha256": "4a66d145c8b0266cf62e354594482b4eb0dc51fd09462031fff7802a38dafc28",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 8.042350769042969,
+            "closed_mm": 0.08214013278484344,
+            "closure_pct": 98.97865518249935,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 8.042539596557617,
+            "closed_mm": 0.0821310430765152,
+            "closure_pct": 98.97879218261271,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 8.184072883759443,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.9546305502316295,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 8.184237089472248,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.9546305502316295,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "0cfecc7a513c7806ae94e7679faa868ff04e513d4d328813f55b6502226c17d5"
+      },
+      "candidate_git_blob": "aa58288e82de734713e3a8d8117583aafc6a11ac",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/scribe.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/scribe.jpg",
+      "review_sheet_git_blob": "fd8dc5d3a4d67d94324652201dca0a9fd9be1ac3"
+    },
+    "kalanemi": {
+      "source_sha256": "6a1dfe5311a9cbafba1341d4752b2ff5618279bcb80371fb479008056eacddac",
+      "source_bytes": 2268116,
+      "source_file": "kalanemi_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/kalanemi/kalanemi_Native_Review.blend",
+      "candidate_file": "kalanemi_formula_final.blend",
+      "candidate_sha256": "2afae1a1ff33a4e34569091ce9642604d2c4da9940c13dcd1ba75210af0016ae",
+      "candidate_bytes": 2414897,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "c68f1f5305429c078b0f9bb581deb603f236c8df00770c39bc370b6b4fe88bcd",
+      "detailed_QA": "role_qa/kalanemi.json",
+      "review_packet_sheet_sha256": "c68f1f5305429c078b0f9bb581deb603f236c8df00770c39bc370b6b4fe88bcd",
+      "prior_sculpt_candidate_sha256": "3d2dca604c2005384bb6229808d48747c849861df6ae3b5ac597ed1c38830bd8",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.837368965148926,
+            "closed_mm": 0.1232161745429039,
+            "closure_pct": 98.9590915438585,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.83761215209961,
+            "closed_mm": 0.1231113001704216,
+            "closure_pct": 98.9599988698009,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.746488827033188,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.8305224097301012,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.746513206967279,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.8306289770295627,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "2afae1a1ff33a4e34569091ce9642604d2c4da9940c13dcd1ba75210af0016ae"
+      },
+      "candidate_git_blob": "bdff71c857f82b1f9252542dbb3232dd620822dd",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/kalanemi.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/kalanemi.jpg",
+      "review_sheet_git_blob": "d3fbd1a8bad1f9698e0ee4d871321647027aad19"
+    },
+    "guru": {
+      "source_sha256": "13cce9a9a3668e714db64a73abfc723235d77eff94afc853b58ab133c4589f71",
+      "source_bytes": 4078215,
+      "source_file": "guru_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/guru/guru_Native_Review.blend",
+      "candidate_file": "guru_formula_final.blend",
+      "candidate_sha256": "a326e4906e8ed97e5a83d74974e8f1c362e34ed14e011e5f30fb0099d8d059ff",
+      "candidate_bytes": 4221938,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "4585bd2e375a5d55d492a10c869fd9df724b191ff5091c53f562fe77bbc95379",
+      "detailed_QA": "role_qa/guru.json",
+      "review_packet_sheet_sha256": "4585bd2e375a5d55d492a10c869fd9df724b191ff5091c53f562fe77bbc95379",
+      "prior_sculpt_candidate_sha256": "07d0c4f4ecdc19c6063cba0e3d14686710ead015faf662102cd55ea678434e74",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 9.445576667785645,
+            "closed_mm": 0.09615586698055267,
+            "closure_pct": 98.98200109572458,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 9.445600509643555,
+            "closed_mm": 0.09613039344549179,
+            "closure_pct": 98.98227335205054,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 9.429891980403342,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.0300684047507,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 9.42994429729783,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.030354092830579,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "a326e4906e8ed97e5a83d74974e8f1c362e34ed14e011e5f30fb0099d8d059ff"
+      },
+      "candidate_git_blob": "0fff23ad52daab3253b60ad38cc28ecc12034be9",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/guru.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/guru.jpg",
+      "review_sheet_git_blob": "4b5cc2b1a5399a50f20ca3515976639a6abe5ff7"
+    },
+    "king": {
+      "source_sha256": "cecbdec64a336d6dc12a565459dddef82bcffeeea5ab05a9a624c27ae9969ce5",
+      "source_bytes": 3812147,
+      "source_file": "king_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/king/king_Native_Review.blend",
+      "candidate_file": "king_formula_final.blend",
+      "candidate_sha256": "21b5c1c0397cd6e1dbbfb943e279b18cd2eeee77c75c66f179abea61fcdf5841",
+      "candidate_bytes": 3973606,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "1c019ca56ab3e6e745f1b4d421435e5f470161a34e512ba186031f28b8229d97",
+      "detailed_QA": "role_qa/king.json",
+      "review_packet_sheet_sha256": "1c019ca56ab3e6e745f1b4d421435e5f470161a34e512ba186031f28b8229d97",
+      "prior_sculpt_candidate_sha256": "a5e241e8ebeff1dddd3d78c6c650ac64c6dd5a25bfbc8d85073a843a0ff9b7ce",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 12.111947059631348,
+            "closed_mm": 0.12460998445749283,
+            "closure_pct": 98.9711812325137,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 12.112968444824219,
+            "closed_mm": 0.12475751340389252,
+            "closure_pct": 98.97005004205059,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 12.048363553505679,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.7174464762470762,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 12.048699518562513,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.7174978192222627,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "21b5c1c0397cd6e1dbbfb943e279b18cd2eeee77c75c66f179abea61fcdf5841"
+      },
+      "candidate_git_blob": "f544f7ef4e25944ac84a43060307f36817c66ae4",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/king.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/king.jpg",
+      "review_sheet_git_blob": "2b3a50cfc947b82e0b65ede332c30aca6660716d"
+    },
+    "guard": {
+      "source_sha256": "225d538c1402ef9e5c823b25c8b0c201fedf9b74bad6019afc1d9775425e8278",
+      "source_bytes": 3565244,
+      "source_file": "guard_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/guard/guard_Native_Review.blend",
+      "candidate_file": "guard_formula_final.blend",
+      "candidate_sha256": "04dbedd8789d8e6c70355dd76144c90453d54af13eb26db36c6e0c9c50b6d0d3",
+      "candidate_bytes": 3698144,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "85e5136d9efd147f82a3dbcab9ca59ac9c4eeeab9827a156d4e2b42cdc26f013",
+      "detailed_QA": "role_qa/guard.json",
+      "review_packet_sheet_sha256": "85e5136d9efd147f82a3dbcab9ca59ac9c4eeeab9827a156d4e2b42cdc26f013",
+      "prior_sculpt_candidate_sha256": "09749911636cbaa74d34295144b61e10c8f0c39f2da70a5a6c3c4f8ae6e92baf",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 13.436657905578613,
+            "closed_mm": 0.13815045356750488,
+            "closure_pct": 98.97183916909765,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 13.437211036682129,
+            "closed_mm": 0.1383093297481537,
+            "closure_pct": 98.97069913265048,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 13.496020996211945,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.5733478862010715,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 13.496381285393516,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.5732413789455932,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "04dbedd8789d8e6c70355dd76144c90453d54af13eb26db36c6e0c9c50b6d0d3"
+      },
+      "candidate_git_blob": "0d8c76a5e03941640c13b8a080584cb27e6a209e",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/guard.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/guard.jpg",
+      "review_sheet_git_blob": "d261ab5ae54b114c1762bfdd56e87fb7044baeb3"
+    },
+    "dronavarma": {
+      "source_sha256": "a9173af49bc51cc4710f0ee3b140fe0fcfcb5c6669838b78ad62e802ac44d9e4",
+      "source_bytes": 4595752,
+      "source_file": "dronavarma_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/dronavarma/dronavarma_Native_Review.blend",
+      "candidate_file": "dronavarma_formula_final.blend",
+      "candidate_sha256": "9871f77540e52bed5e4c952618cce9b467beab4601c58b98ee03e931088b08f1",
+      "candidate_bytes": 4746775,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "bf613e3cd5765c3e778e5e68d933f8c6d48463b32e0dc14d44cf6b1c042d48f4",
+      "detailed_QA": "role_qa/dronavarma.json",
+      "review_packet_sheet_sha256": "bf613e3cd5765c3e778e5e68d933f8c6d48463b32e0dc14d44cf6b1c042d48f4",
+      "prior_sculpt_candidate_sha256": "2c2df17c100159ece1d90bf02f519e944a0733f4fe8d99d8d4600d27694e2db5",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 10.38557243347168,
+            "closed_mm": 0.10822943598031998,
+            "closure_pct": 98.95788665792261,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 10.387080192565918,
+            "closed_mm": 0.10822393000125885,
+            "closure_pct": 98.9580909360966,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 10.399443323201227,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.9221686126141233,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 10.399817188724235,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.9221686126141233,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "9871f77540e52bed5e4c952618cce9b467beab4601c58b98ee03e931088b08f1"
+      },
+      "candidate_git_blob": "4274b0f42ad382b08e586d0be552e91775d4b3b7",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/dronavarma.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/dronavarma.jpg",
+      "review_sheet_git_blob": "6b4a13c26ad3bc3422723053a13f6eafc846e780"
+    },
+    "gatekeeper": {
+      "source_sha256": "e1aadc63f34380a55bf6ddf2fd55bc79cfb57eb2906e0649b4f99898c1c16723",
+      "source_bytes": 3336242,
+      "source_file": "gatekeeper_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/gatekeeper/gatekeeper_Native_Review.blend",
+      "candidate_file": "gatekeeper_formula_final.blend",
+      "candidate_sha256": "7e2e7a8189da8e724491e7f6118911c665fc56b7bb7053a1f503de2349623c47",
+      "candidate_bytes": 3476206,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "0b4bfcf9212f1ac7aa24ebf3a218e0586494a85fbaa8d951e6a4f8a4d0d42f79",
+      "detailed_QA": "role_qa/gatekeeper.json",
+      "review_packet_sheet_sha256": "0b4bfcf9212f1ac7aa24ebf3a218e0586494a85fbaa8d951e6a4f8a4d0d42f79",
+      "prior_sculpt_candidate_sha256": "caa7d0fef9872efa5c18978d82643ead4d2d8316160b5c40f9f6baf5653b730c",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.607677459716797,
+            "closed_mm": 0.11909236758947372,
+            "closure_pct": 98.97402070308405,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.608504295349121,
+            "closed_mm": 0.11909891664981842,
+            "closure_pct": 98.97403736416297,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.719303603018275,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.670016834301759,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.719568726421688,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.670016834301759,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "7e2e7a8189da8e724491e7f6118911c665fc56b7bb7053a1f503de2349623c47"
+      },
+      "candidate_git_blob": "97de13f4478ce5f19cd3307bc486fb1dc62ef5a3",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/gatekeeper.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/gatekeeper.jpg",
+      "review_sheet_git_blob": "89795d0eabcb8a05cc5417b2d465d6bb05f755f0"
+    },
+    "boatman": {
+      "source_sha256": "b9f0d1ae1eefb1a76dff37a772a4b4daad8b1125cf369a68fa5d482d7dfa9add",
+      "source_bytes": 3956995,
+      "source_file": "boatman_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/boatman/boatman_Native_Review.blend",
+      "candidate_file": "boatman_formula_final.blend",
+      "candidate_sha256": "ff4784f23e229df8f8e18cc56d65116e44a03c0804dfdcf258b03ac1ff6b214e",
+      "candidate_bytes": 4106431,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "3b81aa8ffca09fa56be1ade77be5c4321ecfa88579e053b9f00e43fcce8e0ce3",
+      "detailed_QA": "role_qa/boatman.json",
+      "review_packet_sheet_sha256": "3b81aa8ffca09fa56be1ade77be5c4321ecfa88579e053b9f00e43fcce8e0ce3",
+      "prior_sculpt_candidate_sha256": "05a3d399c398f0ae483c90eee27c3eff7ce6c015c1ba1a4e944923821938cae6",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.787412643432617,
+            "closed_mm": 0.12185743451118469,
+            "closure_pct": 98.96620710415972,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.78841495513916,
+            "closed_mm": 0.12186217308044434,
+            "closure_pct": 98.96625480572078,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.938732149966226,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.7614793380154226,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.939062940979305,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.7615887832795254,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "ff4784f23e229df8f8e18cc56d65116e44a03c0804dfdcf258b03ac1ff6b214e"
+      },
+      "candidate_git_blob": "3751ef22e673ad01ea4e17a68a5c3cb8e05403bb",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/boatman.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/boatman.jpg",
+      "review_sheet_git_blob": "44a0149abd0e8353b7ec087984e9eaf9339b1239"
+    },
+    "devadatta": {
+      "source_sha256": "4e5e7e0839843a25a863cba47e602cc64cb4a1055fbd27733ac8c8af2c39b9ec",
+      "source_bytes": 4904151,
+      "source_file": "devadatta_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/devadatta/devadatta_Native_Review.blend",
+      "candidate_file": "devadatta_formula_final.blend",
+      "candidate_sha256": "2e1442f2fcbe39be1107e13208dd057302e234f1b4ad4f05f63d9ae010beddd6",
+      "candidate_bytes": 5037114,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "a3cfe4fa206aca0b31a6e7043bfba8210dccb7abf7cadb75c6def454f2e7af56",
+      "detailed_QA": "role_qa/devadatta.json",
+      "review_packet_sheet_sha256": "a3cfe4fa206aca0b31a6e7043bfba8210dccb7abf7cadb75c6def454f2e7af56",
+      "prior_sculpt_candidate_sha256": "3fe40f027a819102ae41c8eb942f32dbce0db57e05ec4bfdade2140c2bf0f1cf",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.356766700744629,
+            "closed_mm": 0.11673975735902786,
+            "closure_pct": 98.9720687195998,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.356881141662598,
+            "closed_mm": 0.11680875718593597,
+            "closure_pct": 98.97147151820208,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.41779945105959,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.8618801081238776,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.418209342831023,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.8619911046907902,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "2e1442f2fcbe39be1107e13208dd057302e234f1b4ad4f05f63d9ae010beddd6"
+      },
+      "candidate_git_blob": "8868045b23ae7a387c97fd2e338285914b6c777f",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/devadatta.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/devadatta.jpg",
+      "review_sheet_git_blob": "d8e78d826b48adb251966a78fdf67652597585f3"
+    },
+    "announcer": {
+      "source_sha256": "c8bb993b60bf5cb65bf82f87b872ebabe4c23355a5d806a543c9da1969b79de0",
+      "source_bytes": 3239476,
+      "source_file": "announcer_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/announcer/announcer_Native_Review.blend",
+      "candidate_file": "announcer_formula_final.blend",
+      "candidate_sha256": "1b59e5cbbb6c21d8e30106a4e65372fb9af81c0ef4674402d6259f7151f13e0a",
+      "candidate_bytes": 3388347,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "4069384925df32c204ed633cb3edd74811f59cbbc520719c7577a554ffb42ef2",
+      "detailed_QA": "role_qa/announcer.json",
+      "review_packet_sheet_sha256": "4069384925df32c204ed633cb3edd74811f59cbbc520719c7577a554ffb42ef2",
+      "prior_sculpt_candidate_sha256": "ef00613cf122e1f718f77433475dda7ff5f5ea7b0d112e7411cc39835ca685ec",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.012164115905762,
+            "closed_mm": 0.11462165415287018,
+            "closure_pct": 98.9591359795727,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.013443946838379,
+            "closed_mm": 0.11460044980049133,
+            "closure_pct": 98.95944946600115,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.227060357086119,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.3330340796400593,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.227233548424355,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.3329799243614386,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "1b59e5cbbb6c21d8e30106a4e65372fb9af81c0ef4674402d6259f7151f13e0a"
+      },
+      "candidate_git_blob": "0a5c2d4f14424b0c6f7516218a151f17af414aa4",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/announcer.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/announcer.jpg",
+      "review_sheet_git_blob": "09573963a4e66498ee30c37238498e3f6b92f4c0"
+    },
+    "delegate": {
+      "source_sha256": "4e1c7bc38b914f534080b7abf790c13fcb48f5fe037b5422f3564540e709e3ce",
+      "source_bytes": 3463714,
+      "source_file": "delegate_native_expression_rig.blend",
+      "source_reference": "https://github.com/RedChip6261/ARKIES-Animation-Studio/blob/710c5f3983339e165929224629a0bc715e928fcb/production/adult_cast_quality_review/revisions/final_native_review/roles/delegate/delegate_Native_Review.blend",
+      "candidate_file": "delegate_formula_final.blend",
+      "candidate_sha256": "e24ed7cce76f4411dc41d82f9950a75811c0762641a6faf794a55de8386e67c5",
+      "candidate_bytes": 3632976,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "b556e1b882fbd1e7205ef08093d71bc130f46d74ed5ed900d3e5d75d8263aecb",
+      "detailed_QA": "role_qa/delegate.json",
+      "review_packet_sheet_sha256": "b556e1b882fbd1e7205ef08093d71bc130f46d74ed5ed900d3e5d75d8263aecb",
+      "prior_sculpt_candidate_sha256": "7796ddfc24214076f093255da159c42af59c4e7313a47fe99c52252e101678a8",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 11.158236503601074,
+            "closed_mm": 0.1149170771241188,
+            "closure_pct": 98.97011434479784,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 11.159082412719727,
+            "closed_mm": 0.1149110347032547,
+            "closure_pct": 98.9702465628153,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 11.246126519674268,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.6586537612623589,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 11.246255835653626,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.6587082306180878,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "e24ed7cce76f4411dc41d82f9950a75811c0762641a6faf794a55de8386e67c5"
+      },
+      "candidate_git_blob": "5c8477a7abe2d55e3d04133610c4626d2659528e",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/delegate.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/delegate.jpg",
+      "review_sheet_git_blob": "9c162704e77c555187298bcac291b8537e390512"
+    },
+    "family_d": {
+      "source_sha256": "7ef5a8c70c9f9433e8cc7db5fc29394596fe55f8c6a6447d168f5de5a2dfcf29",
+      "source_bytes": 3788172,
+      "source_file": "family_d_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "family_d_formula_final.blend",
+      "candidate_sha256": "f04aabd68dfbfb0dcc251f4df4a53623dcb3225cadbfa153bf3c8e5a1216a4c1",
+      "candidate_bytes": 4504901,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "642b7e664cd42e0aa4bcb6ce0067d5af7828cc8e50729405a546af23a3614c29",
+      "detailed_QA": "role_qa/family_d.json",
+      "review_packet_sheet_sha256": "642b7e664cd42e0aa4bcb6ce0067d5af7828cc8e50729405a546af23a3614c29",
+      "exact_input_archive_name": "ARKIES_FamilyDReachBlinkV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "6a00b2d95dd4c51c7257805650f33efb394acc64631397a334c9c9d72e992d17",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 15.6279296875,
+            "closed_mm": 0.17737537622451782,
+            "closure_pct": 98.86501040271257,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 15.627944946289062,
+            "closed_mm": 0.17750392854213715,
+            "closure_pct": 98.86418893109624,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 16.080204858965033,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 1.739522165362527,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 16.080401629940326,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 1.7393359451241495,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "f04aabd68dfbfb0dcc251f4df4a53623dcb3225cadbfa153bf3c8e5a1216a4c1"
+      },
+      "candidate_git_blob": "5fdfcefd348354b2fdc88721b50cc669a5a619df",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/family_d.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/family_d.jpg",
+      "review_sheet_git_blob": "de354d36aba72281e5a9ce5da905a76486deba85"
+    },
+    "family_c": {
+      "source_sha256": "f07faab9705ad403365f53f0b815cfa78209d67ccbc4dfa50c2d13d71ba2ffa5",
+      "source_bytes": 4492066,
+      "source_file": "family_c_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "family_c_formula_final.blend",
+      "candidate_sha256": "3a2c10b1b53f4558302c5004e068c9eb9795b70b3544735602f58424bd9834d2",
+      "candidate_bytes": 5225281,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "488fff58a3286c7b1a532c053ba9832b6c3e6d0d73559d78683a686aa4e989d9",
+      "detailed_QA": "role_qa/family_c.json",
+      "review_packet_sheet_sha256": "488fff58a3286c7b1a532c053ba9832b6c3e6d0d73559d78683a686aa4e989d9",
+      "exact_input_archive_name": "ARKIES_FamilyCConnectedSariV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "b5efa3f4c24caf0b0fc511cfc6cb2cbc14bf07c9ad66dea45d7e1b3072a94379",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 10.726317405700684,
+            "closed_mm": 0.10854750126600266,
+            "closure_pct": 98.98802639190676,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 10.726317405700684,
+            "closed_mm": 0.1085539311170578,
+            "closure_pct": 98.98796644727886,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 10.654839432160172,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.106003715464746,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 10.65486590916248,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.0964649704561658,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "3a2c10b1b53f4558302c5004e068c9eb9795b70b3544735602f58424bd9834d2"
+      },
+      "candidate_git_blob": "7255023c48ff1760bba9ef7c939b900ee996373f",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/family_c.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/family_c.jpg",
+      "review_sheet_git_blob": "24fb60e6c32553bcc6442e8d1e9330cf055ccda3"
+    },
+    "family_b": {
+      "source_sha256": "abaf34dddd781218703d251b8af47acb34d0536e3fd4f54941f372393db49754",
+      "source_bytes": 4927606,
+      "source_file": "family_b_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "family_b_formula_final.blend",
+      "candidate_sha256": "a51dc46521ea92215e790ae11abcbd14def7d28e0b967c50092f3e50508f5c04",
+      "candidate_bytes": 5624704,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "f056a65bc170b2aeafaae54ff9969204ad6acdd6d9a0a3b59163e54934af6a0c",
+      "detailed_QA": "role_qa/family_b.json",
+      "review_packet_sheet_sha256": "f056a65bc170b2aeafaae54ff9969204ad6acdd6d9a0a3b59163e54934af6a0c",
+      "exact_input_archive_name": "ARKIES_FamilyBMotionV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "45cb3c2cd99fc21903236f535c2a2e695c39f27f9dd9f9d4b757e0e45d1ecb02",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 12.83911418914795,
+            "closed_mm": 0.132127583026886,
+            "closure_pct": 98.97089798345617,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 12.83882999420166,
+            "closed_mm": 0.13211621344089508,
+            "closure_pct": 98.97096375993326,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 13.419795510560128,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 3.08972435626069,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 13.419675636144138,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 3.0827890529077866,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "a51dc46521ea92215e790ae11abcbd14def7d28e0b967c50092f3e50508f5c04"
+      },
+      "candidate_git_blob": "1eb758d18486831058c5b5ef5e7b933b34f02329",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/family_b.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/family_b.jpg",
+      "review_sheet_git_blob": "13af2dad6a571fb11490a08138e80c5d1fe67e22"
+    },
+    "family_a": {
+      "source_sha256": "fc2c0fee0371be104155f8b732f77cee2357b64bad1de488f4ecffb451db5fbb",
+      "source_bytes": 4051273,
+      "source_file": "family_a_native_expression_rig.blend",
+      "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
+      "candidate_file": "family_a_formula_final.blend",
+      "candidate_sha256": "9499c566ecbb027c7552d27c320c7ee51f3507daeb5f85e6be7a844b86c95391",
+      "candidate_bytes": 5017526,
+      "candidate_status": "Native source-eye improved review candidate, not user-approved",
+      "actual_six_view_render": true,
+      "review_sheet_sha256": "4ce8b9cea619dc2d3013f9f116603eec43004ba32b862a861fad5b5d9f56dce0",
+      "detailed_QA": "role_qa/family_a.json",
+      "review_packet_sheet_sha256": "4ce8b9cea619dc2d3013f9f116603eec43004ba32b862a861fad5b5d9f56dce0",
+      "exact_input_archive_name": "ARKIES_FamilyAConnectedSariV2_Native_Expression_Rig.zip",
+      "prior_sculpt_candidate_sha256": "97f634dcde4b8bdf3cfa126ff6fcd80f81161b40a2fc84694d9c652bc36070ee",
+      "source_eye_blink_QA": {
+        "status": "PASS",
+        "eye": [
+          {
+            "eye": "Sunforge • source fitted eye paint -1",
+            "open_mm": 14.197341918945312,
+            "closed_mm": 0.15529608726501465,
+            "closure_pct": 98.90616082819147,
+            "finite": true
+          },
+          {
+            "eye": "Sunforge • source fitted eye paint +1",
+            "open_mm": 14.197400093078613,
+            "closed_mm": 0.1553332358598709,
+            "closure_pct": 98.90590365248919,
+            "finite": true
+          }
+        ],
+        "lids": [
+          {
+            "lid": "Sunforge • source fitted upper lash paint -1",
+            "max_motion_mm": 15.437912464722132,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint -1",
+            "max_motion_mm": 2.561290562333183,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted upper lash paint +1",
+            "max_motion_mm": 15.437851329871775,
+            "finite": true
+          },
+          {
+            "lid": "Sunforge • source fitted lower lid paint +1",
+            "max_motion_mm": 2.56114516297062,
+            "finite": true
+          }
+        ],
+        "scope": "Actual native evaluated open / half / closed blink driver geometry and fixed topology only; no full facial action/lip sync/body motion approval",
+        "sha256": "9499c566ecbb027c7552d27c320c7ee51f3507daeb5f85e6be7a844b86c95391"
+      },
+      "candidate_git_blob": "5e984a01bca0bbfaef52a451a119781b72b45a5d",
+      "native_git_path": "production/krishna_formula_cast/assets/native_selected/family_a.blend",
+      "review_sheet_git_path": "production/krishna_formula_cast/review_sheets_v2/family_a.jpg",
+      "review_sheet_git_blob": "24d34283205d8a0aa625d3ec7f963ff47a95ed15"
+    },
+    "krishna": {
+      "status": "EXACT APPROVED LOCKED",
+      "source_reference": "samples/Krishna_F001.glb",
+      "source_git_blob": "d22691603b67d821eef552411b666459cd30a14e",
+      "source_sha256": "32467bc07d2171dbfdd488f030a499b6e9a505c724570debcb6bf535e721ff6c",
+      "original_sheet_blob": "a54375fc1795c7ca4c7c6943010593c8fb29c309",
+      "source_geometry_reproduction": {
+        "positions": 45915,
+        "sections": [
+          19576,
+          2285,
+          7288,
+          16766
+        ],
+        "max_abs_delta_POSITION_NORMAL_COLOR_0_all_meshes": 0
+      },
+      "source_shader_proof": true,
+      "review_packet_sheet_sha256": "999668af4afb57c4c82f7100a51eba0802a32fe56de677c6d7ae98b6bcd203ea",
+      "review_sheet_git_path": "qa/cast/krishna.jpg"
+    },
+    "shiva": {
+      "status": "EXACT APPROVED LOCKED",
+      "original_sheet_blob": "96499e0eff43059644d5b42403e59ddf28b3f7f6",
+      "source_reference": "qa/cast/shiva.jpg",
+      "no_redesign": true,
+      "review_packet_sheet_sha256": "3e83feb5f9ae151c2cac4052da4a83fc5839d0780b652de517c1dedaf74cd786",
+      "review_sheet_git_path": "qa/cast/shiva.jpg"
+    }
+  },
+  "visual_review_packet": {
+    "entries": 38,
+    "locked_sources": [
+      "krishna",
+      "shiva"
+    ],
+    "actual_native_candidate_sheets": 36,
+    "nonblank_full_body_check": {
+      "krishna": {
+        "foreground_fraction": 0.20832142857142857,
+        "actual_full_body_file": "krishna_0_body.jpg",
+        "nonblank": true
+      },
+      "lakshmi": {
+        "foreground_fraction": 0.25566666666666665,
+        "actual_full_body_file": "lakshmi_0_body.jpg",
+        "nonblank": true
+      },
+      "tata": {
+        "foreground_fraction": 0.1910297619047619,
+        "actual_full_body_file": "tata_0_body.jpg",
+        "nonblank": true
+      },
+      "ila": {
+        "foreground_fraction": 0.23693452380952382,
+        "actual_full_body_file": "ila_0_body.jpg",
+        "nonblank": true
+      },
+      "guru": {
+        "foreground_fraction": 0.19463988095238094,
+        "actual_full_body_file": "guru_0_body.jpg",
+        "nonblank": true
+      },
+      "boy": {
+        "foreground_fraction": 0.19385416666666666,
+        "actual_full_body_file": "boy_0_body.jpg",
+        "nonblank": true
+      },
+      "student": {
+        "foreground_fraction": 0.16039583333333332,
+        "actual_full_body_file": "student_0_body.jpg",
+        "nonblank": true
+      },
+      "karthik": {
+        "foreground_fraction": 0.18900892857142856,
+        "actual_full_body_file": "karthik_0_body.jpg",
+        "nonblank": true
+      },
+      "kalanemi": {
+        "foreground_fraction": 0.23803869047619047,
+        "actual_full_body_file": "kalanemi_0_body.jpg",
+        "nonblank": true
+      },
+      "vishakha": {
+        "foreground_fraction": 0.21124107142857143,
+        "actual_full_body_file": "vishakha_0_body.jpg",
+        "nonblank": true
+      },
+      "devadatta": {
+        "foreground_fraction": 0.22710416666666666,
+        "actual_full_body_file": "devadatta_0_body.jpg",
+        "nonblank": true
+      },
+      "dronavarma": {
+        "foreground_fraction": 0.25132738095238094,
+        "actual_full_body_file": "dronavarma_0_body.jpg",
+        "nonblank": true
+      },
+      "chinni": {
+        "foreground_fraction": 0.3790982142857143,
+        "actual_full_body_file": "chinni_0_body.jpg",
+        "nonblank": true
+      },
+      "villager": {
+        "foreground_fraction": 0.21850892857142856,
+        "actual_full_body_file": "villager_0_body.jpg",
+        "nonblank": true
+      },
+      "child": {
+        "foreground_fraction": 0.24840178571428573,
+        "actual_full_body_file": "child_0_body.jpg",
+        "nonblank": true
+      },
+      "messenger": {
+        "foreground_fraction": 0.20376785714285714,
+        "actual_full_body_file": "messenger_0_body.jpg",
+        "nonblank": true
+      },
+      "guard": {
+        "foreground_fraction": 0.23485119047619046,
+        "actual_full_body_file": "guard_0_body.jpg",
+        "nonblank": true
+      },
+      "delegate": {
+        "foreground_fraction": 0.2521517857142857,
+        "actual_full_body_file": "delegate_0_body.jpg",
+        "nonblank": true
+      },
+      "announcer": {
+        "foreground_fraction": 0.22169940476190475,
+        "actual_full_body_file": "announcer_0_body.jpg",
+        "nonblank": true
+      },
+      "scribe": {
+        "foreground_fraction": 0.1586547619047619,
+        "actual_full_body_file": "scribe_0_body.jpg",
+        "nonblank": true
+      },
+      "sister": {
+        "foreground_fraction": 0.23458928571428572,
+        "actual_full_body_file": "sister_0_body.jpg",
+        "nonblank": true
+      },
+      "king": {
+        "foreground_fraction": 0.25902380952380955,
+        "actual_full_body_file": "king_0_body.jpg",
+        "nonblank": true
+      },
+      "wind_master": {
+        "foreground_fraction": 0.20454464285714286,
+        "actual_full_body_file": "wind_master_0_body.jpg",
+        "nonblank": true
+      },
+      "attendant": {
+        "foreground_fraction": 0.11411309523809524,
+        "actual_full_body_file": "attendant_0_body.jpg",
+        "nonblank": true
+      },
+      "healer": {
+        "foreground_fraction": 0.23037202380952382,
+        "actual_full_body_file": "healer_0_body.jpg",
+        "nonblank": true
+      },
+      "elder": {
+        "foreground_fraction": 0.23807440476190475,
+        "actual_full_body_file": "elder_0_body.jpg",
+        "nonblank": true
+      },
+      "competitor": {
+        "foreground_fraction": 0.16441666666666666,
+        "actual_full_body_file": "competitor_0_body.jpg",
+        "nonblank": true
+      },
+      "traveller": {
+        "foreground_fraction": 0.2225238095238095,
+        "actual_full_body_file": "traveller_0_body.jpg",
+        "nonblank": true
+      },
+      "boatman": {
+        "foreground_fraction": 0.22217559523809524,
+        "actual_full_body_file": "boatman_0_body.jpg",
+        "nonblank": true
+      },
+      "karthik_follower": {
+        "foreground_fraction": 0.19379761904761905,
+        "actual_full_body_file": "karthik_follower_0_body.jpg",
+        "nonblank": true
+      },
+      "mother": {
+        "foreground_fraction": 0.25539285714285714,
+        "actual_full_body_file": "mother_0_body.jpg",
+        "nonblank": true
+      },
+      "gatekeeper": {
+        "foreground_fraction": 0.22714285714285715,
+        "actual_full_body_file": "gatekeeper_0_body.jpg",
+        "nonblank": true
+      },
+      "spy": {
+        "foreground_fraction": 0.19471130952380952,
+        "actual_full_body_file": "spy_0_body.jpg",
+        "nonblank": true
+      },
+      "family_a": {
+        "foreground_fraction": 0.2708392857142857,
+        "actual_full_body_file": "family_a_0_body.jpg",
+        "nonblank": true
+      },
+      "family_b": {
+        "foreground_fraction": 0.21191369047619046,
+        "actual_full_body_file": "family_b_0_body.jpg",
+        "nonblank": true
+      },
+      "family_c": {
+        "foreground_fraction": 0.25173809523809526,
+        "actual_full_body_file": "family_c_0_body.jpg",
+        "nonblank": true
+      },
+      "family_d": {
+        "foreground_fraction": 0.18882738095238094,
+        "actual_full_body_file": "family_d_0_body.jpg",
+        "nonblank": true
+      }
+    },
+    "source_eye_selected_review": "34 human role native original source-eye method, front and 3/4 actual visual reviewed, open/half/closed native blink 34/34; not final approval."
+  },
+  "git_native_assets": {
+    "candidate_count": 35,
+    "preserved_native_count": 1,
+    "actual_git_blob_verified": true
+  }
+}

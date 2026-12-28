@@ -1,8 +1,7 @@
-import os
 import bpy,numpy as np,sys,os,math,json
 from mathutils import Vector
 from pathlib import Path
-base=Path(sys.argv[sys.argv.index('--')+1]) if '--' in sys.argv else Path(os.environ.get('ARKIES_NATIVE_INPUT',str(Path.cwd()/'native_inputs')));out=Path(os.environ.get('ARKIES_FORMULA_WORKDIR',str(Path.cwd())))/'results';out.mkdir(exist_ok=True)
+base=Path(sys.argv[sys.argv.index('--')+1]) if '--' in sys.argv else Path(os.environ.get('ARKIES_NATIVE_INPUT',str(Path.cwd()/'native_inputs')));out=Path(os.environ.get('ARKIES_RENDER_OUTPUT','/tmp/cast_quality/fast/results'));out.mkdir(exist_ok=True)
 for path in sorted(base.glob('*.blend')):
  if not (path.name.endswith('_native_expression_rig.blend') or path.name.endswith('_formula_final.blend') or path.name.endswith('_formula_refined.blend')):continue
  if '--' in sys.argv and len(sys.argv)>sys.argv.index('--')+2 and not any(path.name.startswith(r+'_') for r in sys.argv[sys.argv.index('--')+2:]):continue

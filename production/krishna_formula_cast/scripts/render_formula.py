@@ -27,6 +27,11 @@ def render(role,data,angle,head=False,W=480,H=700):
  allp=np.concatenate([a[:,:3] for a,b in data]);lo=allp.min(0);hi=allp.max(0);height=hi[1]-lo[1];
  if head:target=(lo+hi)/2;target[1]=hi[1]-height*(.24 if role=='chinni' else .114);frame_height=height*(.56 if role=='chinni' else .26)
  else:target=(lo+hi)/2;target[2]=target[2] if role=='chinni' else 0;frame_height=height*1.15
+ if head and role=='tata':
+  # Head framing uses actual source eye section centers, not global body center (important for stooped elders).
+  meta0=json.load(open(R/f'{role}_meta.json'));eyepts=[v[:,:3] for (v,inds),m in zip(data,meta0) if any(x in m['name'].lower() for x in ['source fitted eye paint','eye, lids','actual convex ocular globe','gaze','huge glossy eye'])]
+  if eyepts:
+   eye_center=np.concatenate(eyepts).mean(0);target[0]=eye_center[0];target[2]=eye_center[2]-height*.07;target[1]=eye_center[1]-height*.012
  a=math.radians(angle);e=math.radians(3 if head else 5);distance=frame_height/2/math.tan(math.radians(33)/2);eye=target+distance*np.array([math.sin(a)*math.cos(e),math.sin(e),math.cos(a)*math.cos(e)]);V=view(eye,target);P=proj(33,W/H)
  if not head:
   # Full-character framing from actual evaluated geodesic bounds, including broad limbs/tails.
