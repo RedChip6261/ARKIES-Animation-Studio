@@ -3,7 +3,7 @@ import os,sys,math,re,pathlib,json
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import moderngl
-D=pathlib.Path(os.environ.get('ARKIES_FORMULA_WORKDIR',str(pathlib.Path.cwd()))); R=D/'results'; source=(D/'src/look.js').read_text();vs=re.search(r'export const vertexShader = `(.+?)`;',source,re.S).group(1);fs=re.search(r'export const fragmentShader = `(.+?)`;',source,re.S).group(1)
+D=pathlib.Path(os.environ.get('ARKIES_FORMULA_WORKDIR',str(pathlib.Path.cwd())));R=D/'results'; source=(D/'src/look.js').read_text();vs=re.search(r'export const vertexShader = `(.+?)`;',source,re.S).group(1);fs=re.search(r'export const fragmentShader = `(.+?)`;',source,re.S).group(1)
 vs=vs.replace('attribute ','in ').replace('varying ','out ');fs=fs.replace('precision highp float;','').replace('varying ','in ').replace('gl_FragColor','fragColor')
 vs='#version 330\nuniform mat4 modelMatrix,projectionMatrix,viewMatrix;\nin vec3 position,normal;\n'+vs
 fs='#version 330\nout vec4 fragColor; uniform vec3 cameraPosition;\n'+fs
@@ -25,9 +25,16 @@ def background(w,h):
  t=np.linspace(0,1,h)[:,None,None];a=np.array([241,221,184]);b=np.array([181,148,111]);im=np.repeat((a*(1-t)+b*t).astype('uint8'),w,axis=1);return Image.fromarray(im,'RGB').convert('RGBA')
 def render(role,data,angle,head=False,W=480,H=700):
  allp=np.concatenate([a[:,:3] for a,b in data]);lo=allp.min(0);hi=allp.max(0);height=hi[1]-lo[1];
- if head:target=(lo+hi)/2;target[1]=hi[1]-height*.114; frame_height=height*.26
- else:target=(lo+hi)/2;target[2]=0;frame_height=height*1.15
+ if head:target=(lo+hi)/2;target[1]=hi[1]-height*(.24 if role=='chinni' else .114);frame_height=height*(.56 if role=='chinni' else .26)
+ else:target=(lo+hi)/2;target[2]=target[2] if role=='chinni' else 0;frame_height=height*1.15
  a=math.radians(angle);e=math.radians(3 if head else 5);distance=frame_height/2/math.tan(math.radians(33)/2);eye=target+distance*np.array([math.sin(a)*math.cos(e),math.sin(e),math.cos(a)*math.cos(e)]);V=view(eye,target);P=proj(33,W/H)
+ if not head:
+  # Full-character framing from actual evaluated geodesic bounds, including broad limbs/tails.
+  vec=np.column_stack([allp,np.ones(len(allp))]);radial=(eye-target)/distance
+  for _ in range(4):
+   clip=vec@(P@V).T;extent=np.max(np.abs(clip[:,:2]/clip[:,3,None]));
+   if extent<=.91:break
+   distance*=max(1.05,extent/.86);eye=target+distance*radial;V=view(eye,target)
  color=ctx.texture((W,H),4);depth=ctx.depth_renderbuffer((W,H));fb=ctx.framebuffer([color],depth);fb.use();fb.clear(0,0,0,0,depth=1);ctx.viewport=(0,0,W,H)
  meta=json.load(open(R/f'{role}_meta.json')) if role!='krishna' else []
  # Draw the actual original back-side ink hull and front-side fill. Native role masks are explicit adapters.

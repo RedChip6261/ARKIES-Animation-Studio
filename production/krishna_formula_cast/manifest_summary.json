@@ -13,12 +13,13 @@
       "source_file": "chinni_native_expression_rig.blend",
       "source_reference": "Exact selected native role archive indexed at https://github.com/RedChip6261/ARKIES-Animation-Studio/tree/6d26bb7e2a6b95525791b9b25c66dce0566e8c4d/production/cast_women_family_overnight/delivery; recovered Library source (SHA256 above).",
       "candidate_file": "chinni_formula_refined.blend",
-      "candidate_sha256": "39ea3db2b6c52fb5b1986db14405757e989641528c02de921a6ddb94ddae8bbc",
-      "candidate_bytes": 1198035,
+      "candidate_sha256": "de9bf1c56b6200707cfcef24fe8cdb5dd1c8f4b2df6d7b8d4af76c033dc08eb1",
+      "candidate_bytes": 1196329,
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
-      "review_sheet_sha256": "db0f6aff980a12f5de1e45db01d36a648a47a6ad6402a3a44d4f8bd5a36499ff",
-      "detailed_QA": "role_qa/chinni.json"
+      "review_sheet_sha256": "fe153855bc86060488636ff76f1203ba5f0f83b57268ef1b106af727b1cbb642",
+      "detailed_QA": "role_qa/chinni.json",
+      "review_packet_sheet_sha256": "fe153855bc86060488636ff76f1203ba5f0f83b57268ef1b106af727b1cbb642"
     },
     "lakshmi": {
       "source_sha256": "ecc8331ee76ef1e028904204c0c9cbeba55686d50def53715351f2c4b89ca650",
@@ -27,7 +28,8 @@
       "source_reference": "Ammamma_V4_HandRefined_Separated.blend (authorized exact existing Library source; V4 independent hand and garment checks retained, no redesign).",
       "candidate_status": "Exact existing design preserved, re-light review only",
       "actual_six_view_render": true,
-      "review_sheet_sha256": "9443b79fb5fd35d514fc847e9fe19b365e516d33d0b4ad5596f74225a0b32342"
+      "review_sheet_sha256": "9443b79fb5fd35d514fc847e9fe19b365e516d33d0b4ad5596f74225a0b32342",
+      "review_packet_sheet_sha256": "9443b79fb5fd35d514fc847e9fe19b365e516d33d0b4ad5596f74225a0b32342"
     },
     "elder": {
       "source_sha256": "ed2d7100147d1c2beeb9746b40ad8aee792c1cfbfb58f2d44263a7978aa1434a",
@@ -40,7 +42,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "44dae650f2a0d36e3ff6a2af94d0f046df0dd01337879cfbd4a85fd6162245bc",
-      "detailed_QA": "role_qa/elder.json"
+      "detailed_QA": "role_qa/elder.json",
+      "review_packet_sheet_sha256": "44dae650f2a0d36e3ff6a2af94d0f046df0dd01337879cfbd4a85fd6162245bc"
     },
     "ila": {
       "source_sha256": "e296c327bcc744349e5bda1df456a31d8b8502a1b900d8ab6592513228702495",
@@ -53,7 +56,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "50721434def00ae762aad79012748fe59bcac0f79f4c97a5c36e7da59df45ae0",
-      "detailed_QA": "role_qa/ila.json"
+      "detailed_QA": "role_qa/ila.json",
+      "review_packet_sheet_sha256": "50721434def00ae762aad79012748fe59bcac0f79f4c97a5c36e7da59df45ae0"
     },
     "vishakha": {
       "source_sha256": "b158d172c08cd0f1fb180770d0c5dfd6010dd6fa7493f5d72004b99c48c09eaf",
@@ -66,7 +70,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "609e4db192ade99aa528bd4eac5cded4ee85087925bc30a201c32dc7281da123",
-      "detailed_QA": "role_qa/vishakha.json"
+      "detailed_QA": "role_qa/vishakha.json",
+      "review_packet_sheet_sha256": "609e4db192ade99aa528bd4eac5cded4ee85087925bc30a201c32dc7281da123"
     },
     "tata": {
       "source_sha256": "25a42d201f09e306f8aa05b60079c483dd1777a829421e879486cc0af8ba2ad4",
@@ -79,7 +84,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "58ff3ed6d4defc0002eddb717cba1f7a47f6e027cdf2a6351c2bee76b940c6e1",
-      "detailed_QA": "role_qa/tata.json"
+      "detailed_QA": "role_qa/tata.json",
+      "review_packet_sheet_sha256": "58ff3ed6d4defc0002eddb717cba1f7a47f6e027cdf2a6351c2bee76b940c6e1"
     },
     "mother": {
       "source_sha256": "788f559ce0fec48ea51ea6c81c131aa249eedc0534960c73ced5efde9c784ab8",
@@ -92,7 +98,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "f8dc2abc98ded0c1c953950e77e39b787d614b3a97313324cb00e980b5a79acc",
-      "detailed_QA": "role_qa/mother.json"
+      "detailed_QA": "role_qa/mother.json",
+      "review_packet_sheet_sha256": "f8dc2abc98ded0c1c953950e77e39b787d614b3a97313324cb00e980b5a79acc"
     },
     "sister": {
       "source_sha256": "6e662bde05a4d1baa6cec6a0c3f1ad53c9be3a284619113b92c4d7e1b5a309c0",
@@ -105,7 +112,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "5ac25990f661d2b44bd64c30f52686f1929faf516e06a20ee182f6fa77ad7b92",
-      "detailed_QA": "role_qa/sister.json"
+      "detailed_QA": "role_qa/sister.json",
+      "review_packet_sheet_sha256": "5ac25990f661d2b44bd64c30f52686f1929faf516e06a20ee182f6fa77ad7b92"
     },
     "healer": {
       "source_sha256": "99e3e62b25de73aac5c749ea9f270c8e640ba1662f0e897961c2184326293c4c",
@@ -118,7 +126,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "9b4a5597c5e2178c88e93812eee15b641e35177fa81170932a8ddaf1cee561bf",
-      "detailed_QA": "role_qa/healer.json"
+      "detailed_QA": "role_qa/healer.json",
+      "review_packet_sheet_sha256": "9b4a5597c5e2178c88e93812eee15b641e35177fa81170932a8ddaf1cee561bf"
     },
     "messenger": {
       "source_sha256": "e8ae87cccfa5a2fb12813cebcb910b0f8516a56e118e079602159aa7b4770375",
@@ -131,7 +140,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "fffe31d87d194fac3903c7fddce748a25485ba2d4f348ae3d6316649f34e40b9",
-      "detailed_QA": "role_qa/messenger.json"
+      "detailed_QA": "role_qa/messenger.json",
+      "review_packet_sheet_sha256": "fffe31d87d194fac3903c7fddce748a25485ba2d4f348ae3d6316649f34e40b9"
     },
     "attendant": {
       "source_sha256": "f22a3a614a1e8494fbc11b0a389dd8c62e7856ef0a86439e81ca1f6308650b4a",
@@ -144,7 +154,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "c2114157b413f820e0d24ff5a4c10488b0c4820dfa564abd3baa14f051336cf8",
-      "detailed_QA": "role_qa/attendant.json"
+      "detailed_QA": "role_qa/attendant.json",
+      "review_packet_sheet_sha256": "c2114157b413f820e0d24ff5a4c10488b0c4820dfa564abd3baa14f051336cf8"
     },
     "child": {
       "source_sha256": "c3394c807368c9a7cd39dfeffa6efcb2d6cdf88cef4337872f76dc74e3a74104",
@@ -157,7 +168,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "a5d8e8a5ea5411781cfacb788ea034e6259ce8f730039816c2219e2821502879",
-      "detailed_QA": "role_qa/child.json"
+      "detailed_QA": "role_qa/child.json",
+      "review_packet_sheet_sha256": "a5d8e8a5ea5411781cfacb788ea034e6259ce8f730039816c2219e2821502879"
     },
     "traveller": {
       "source_sha256": "419f316c509b08843040258e6189ba45fdf1419d36e61014ed2fac56edc04cc5",
@@ -170,7 +182,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "a489c7b9a3949ab912447e86f8105cb5108cead858f36d50240c32cbe4136b3e",
-      "detailed_QA": "role_qa/traveller.json"
+      "detailed_QA": "role_qa/traveller.json",
+      "review_packet_sheet_sha256": "a489c7b9a3949ab912447e86f8105cb5108cead858f36d50240c32cbe4136b3e"
     },
     "villager": {
       "source_sha256": "df993122da6f0664d6556bf90e7819e3596fdc7b42c2356de350158ce158dea5",
@@ -183,7 +196,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "8bdd49efc3a349dfd2486aa22f27cd15c022d6f82d4d2c33378554d366fdb5f5",
-      "detailed_QA": "role_qa/villager.json"
+      "detailed_QA": "role_qa/villager.json",
+      "review_packet_sheet_sha256": "8bdd49efc3a349dfd2486aa22f27cd15c022d6f82d4d2c33378554d366fdb5f5"
     },
     "boy": {
       "source_sha256": "1a889e269468cfead94b983fbfbb1c0ebea2599229df26ac74130ba5a5763731",
@@ -196,7 +210,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "dfb64d12c5ecb03b951fd40c36b19479c758807647dc5fc8b8495486093f07dd",
-      "detailed_QA": "role_qa/boy.json"
+      "detailed_QA": "role_qa/boy.json",
+      "review_packet_sheet_sha256": "dfb64d12c5ecb03b951fd40c36b19479c758807647dc5fc8b8495486093f07dd"
     },
     "student": {
       "source_sha256": "39c66d5cb9e0dc78b6c80a5d7c971dccf15905e38b3ae4f9fa92cee5dd847829",
@@ -209,7 +224,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "acd48cea589d7a7c09b1d80320c2102e4b3306c296aba2806a2adc7cdb5f9ac5",
-      "detailed_QA": "role_qa/student.json"
+      "detailed_QA": "role_qa/student.json",
+      "review_packet_sheet_sha256": "acd48cea589d7a7c09b1d80320c2102e4b3306c296aba2806a2adc7cdb5f9ac5"
     },
     "karthik_follower": {
       "source_sha256": "c509075be43cfa5521244f70b4ffb936cae1481e94355001145744f0c3256170",
@@ -222,7 +238,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "f52f4922bca6eda3b87f3f413bf2bf1498ca2102e21480fe9b578c86316a6cab",
-      "detailed_QA": "role_qa/karthik_follower.json"
+      "detailed_QA": "role_qa/karthik_follower.json",
+      "review_packet_sheet_sha256": "f52f4922bca6eda3b87f3f413bf2bf1498ca2102e21480fe9b578c86316a6cab"
     },
     "competitor": {
       "source_sha256": "4622b831df9483dcb3d0a7ca6a00f823f365b5320ebc34586add07c610fffa4d",
@@ -235,7 +252,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "5d01c3035dfb36339ec99fba2c6e453e4699f08e92586e789f44bc6c44b8090d",
-      "detailed_QA": "role_qa/competitor.json"
+      "detailed_QA": "role_qa/competitor.json",
+      "review_packet_sheet_sha256": "5d01c3035dfb36339ec99fba2c6e453e4699f08e92586e789f44bc6c44b8090d"
     },
     "karthik": {
       "source_sha256": "86a913d9ea534a251b208350749b6de89e6400816bf79cd283b6e0c66b310331",
@@ -248,7 +266,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "524662ad23ef3ea8af076920726868625a4259449db12f24b6aafb953bc84ee9",
-      "detailed_QA": "role_qa/karthik.json"
+      "detailed_QA": "role_qa/karthik.json",
+      "review_packet_sheet_sha256": "524662ad23ef3ea8af076920726868625a4259449db12f24b6aafb953bc84ee9"
     },
     "wind_master": {
       "source_sha256": "9300fb3a383e28fb395829263a8e48ccd6d0ec55defd7928bf0fadcc9e48b12b",
@@ -261,7 +280,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "1fdf9c9404ec1cc024bff8c7c489024b0a9f65a82ad5572e429ebc2b37968968",
-      "detailed_QA": "role_qa/wind_master.json"
+      "detailed_QA": "role_qa/wind_master.json",
+      "review_packet_sheet_sha256": "1fdf9c9404ec1cc024bff8c7c489024b0a9f65a82ad5572e429ebc2b37968968"
     },
     "spy": {
       "source_sha256": "a608739e82e89a275097fa5fd389caf12c93e399c17b47117f96b5c3c601794d",
@@ -274,7 +294,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "c2e8fdfb590320de43fa5c8f07a4c2845b7a9a977488174ad2eefd1ea76b3ee9",
-      "detailed_QA": "role_qa/spy.json"
+      "detailed_QA": "role_qa/spy.json",
+      "review_packet_sheet_sha256": "c2e8fdfb590320de43fa5c8f07a4c2845b7a9a977488174ad2eefd1ea76b3ee9"
     },
     "scribe": {
       "source_sha256": "df079de948dff8aa25f5595159d22682612abc258b4b9bf281363e98662207b4",
@@ -287,7 +308,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "3ef97bc482676f84dae49a67303cedfb3c2fc3eaa66adaa554ed92ca02483709",
-      "detailed_QA": "role_qa/scribe.json"
+      "detailed_QA": "role_qa/scribe.json",
+      "review_packet_sheet_sha256": "3ef97bc482676f84dae49a67303cedfb3c2fc3eaa66adaa554ed92ca02483709"
     },
     "kalanemi": {
       "source_sha256": "6a1dfe5311a9cbafba1341d4752b2ff5618279bcb80371fb479008056eacddac",
@@ -300,7 +322,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "7fe78d5bc9ab91e75e36da73a3310e030b164b9d2e7b4e5cf870a590e41429de",
-      "detailed_QA": "role_qa/kalanemi.json"
+      "detailed_QA": "role_qa/kalanemi.json",
+      "review_packet_sheet_sha256": "7fe78d5bc9ab91e75e36da73a3310e030b164b9d2e7b4e5cf870a590e41429de"
     },
     "guru": {
       "source_sha256": "13cce9a9a3668e714db64a73abfc723235d77eff94afc853b58ab133c4589f71",
@@ -313,7 +336,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "e6601151e9121aa8f865dbad36e8048c53e2df18445d04b5cc2f235641c77531",
-      "detailed_QA": "role_qa/guru.json"
+      "detailed_QA": "role_qa/guru.json",
+      "review_packet_sheet_sha256": "e6601151e9121aa8f865dbad36e8048c53e2df18445d04b5cc2f235641c77531"
     },
     "king": {
       "source_sha256": "cecbdec64a336d6dc12a565459dddef82bcffeeea5ab05a9a624c27ae9969ce5",
@@ -326,7 +350,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "1133ba494d49c0454a533f3f143a6b57d223cda187822576f1b3c6a0d76079bd",
-      "detailed_QA": "role_qa/king.json"
+      "detailed_QA": "role_qa/king.json",
+      "review_packet_sheet_sha256": "1133ba494d49c0454a533f3f143a6b57d223cda187822576f1b3c6a0d76079bd"
     },
     "guard": {
       "source_sha256": "225d538c1402ef9e5c823b25c8b0c201fedf9b74bad6019afc1d9775425e8278",
@@ -339,7 +364,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "e119df6f93e12a972af43fd1f6653dd5eba81c0086bf0b0e05c4a2d2fc72138d",
-      "detailed_QA": "role_qa/guard.json"
+      "detailed_QA": "role_qa/guard.json",
+      "review_packet_sheet_sha256": "e119df6f93e12a972af43fd1f6653dd5eba81c0086bf0b0e05c4a2d2fc72138d"
     },
     "dronavarma": {
       "source_sha256": "a9173af49bc51cc4710f0ee3b140fe0fcfcb5c6669838b78ad62e802ac44d9e4",
@@ -352,7 +378,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "9c9b9a1804d4fff77ae9326f5883d5d49ded782fcdfdf000395e6016d4089cfa",
-      "detailed_QA": "role_qa/dronavarma.json"
+      "detailed_QA": "role_qa/dronavarma.json",
+      "review_packet_sheet_sha256": "9c9b9a1804d4fff77ae9326f5883d5d49ded782fcdfdf000395e6016d4089cfa"
     },
     "gatekeeper": {
       "source_sha256": "e1aadc63f34380a55bf6ddf2fd55bc79cfb57eb2906e0649b4f99898c1c16723",
@@ -365,7 +392,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "f45d8fe2a83f26a6c1a302463e58445a855f4f85ca04053cd05b7b2893101e6c",
-      "detailed_QA": "role_qa/gatekeeper.json"
+      "detailed_QA": "role_qa/gatekeeper.json",
+      "review_packet_sheet_sha256": "f45d8fe2a83f26a6c1a302463e58445a855f4f85ca04053cd05b7b2893101e6c"
     },
     "boatman": {
       "source_sha256": "b9f0d1ae1eefb1a76dff37a772a4b4daad8b1125cf369a68fa5d482d7dfa9add",
@@ -378,7 +406,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "2404eb403c9a5fec5a2aa28dd5c518e6f668ba1d0cd151ba411f64cd17e693ba",
-      "detailed_QA": "role_qa/boatman.json"
+      "detailed_QA": "role_qa/boatman.json",
+      "review_packet_sheet_sha256": "2404eb403c9a5fec5a2aa28dd5c518e6f668ba1d0cd151ba411f64cd17e693ba"
     },
     "devadatta": {
       "source_sha256": "4e5e7e0839843a25a863cba47e602cc64cb4a1055fbd27733ac8c8af2c39b9ec",
@@ -391,7 +420,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "95d5d6ae2ae89936daa98799375c68a2c3bd4fe9bbad7b9841f6682c541c6ea1",
-      "detailed_QA": "role_qa/devadatta.json"
+      "detailed_QA": "role_qa/devadatta.json",
+      "review_packet_sheet_sha256": "95d5d6ae2ae89936daa98799375c68a2c3bd4fe9bbad7b9841f6682c541c6ea1"
     },
     "announcer": {
       "source_sha256": "c8bb993b60bf5cb65bf82f87b872ebabe4c23355a5d806a543c9da1969b79de0",
@@ -404,7 +434,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "46f5fdfa42d65764f16f9d4c938fb2b1e24b0e8af99a9881a527356680af31a1",
-      "detailed_QA": "role_qa/announcer.json"
+      "detailed_QA": "role_qa/announcer.json",
+      "review_packet_sheet_sha256": "46f5fdfa42d65764f16f9d4c938fb2b1e24b0e8af99a9881a527356680af31a1"
     },
     "delegate": {
       "source_sha256": "4e1c7bc38b914f534080b7abf790c13fcb48f5fe037b5422f3564540e709e3ce",
@@ -417,7 +448,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "779763849d7f94c3be839958395b9072602797c61edaff9de099635aa57d1477",
-      "detailed_QA": "role_qa/delegate.json"
+      "detailed_QA": "role_qa/delegate.json",
+      "review_packet_sheet_sha256": "779763849d7f94c3be839958395b9072602797c61edaff9de099635aa57d1477"
     },
     "family_d": {
       "source_sha256": "7ef5a8c70c9f9433e8cc7db5fc29394596fe55f8c6a6447d168f5de5a2dfcf29",
@@ -430,7 +462,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "378f060b740a5534648d9617eecebab578ef7e05752e81d6215487c4deebb0db",
-      "detailed_QA": "role_qa/family_d.json"
+      "detailed_QA": "role_qa/family_d.json",
+      "review_packet_sheet_sha256": "378f060b740a5534648d9617eecebab578ef7e05752e81d6215487c4deebb0db"
     },
     "family_c": {
       "source_sha256": "f07faab9705ad403365f53f0b815cfa78209d67ccbc4dfa50c2d13d71ba2ffa5",
@@ -443,7 +476,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "72c3b7af5e293ee33039c05557dcd065990143b1c3fb4055f667617c2e72ac05",
-      "detailed_QA": "role_qa/family_c.json"
+      "detailed_QA": "role_qa/family_c.json",
+      "review_packet_sheet_sha256": "72c3b7af5e293ee33039c05557dcd065990143b1c3fb4055f667617c2e72ac05"
     },
     "family_b": {
       "source_sha256": "abaf34dddd781218703d251b8af47acb34d0536e3fd4f54941f372393db49754",
@@ -456,7 +490,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "1aa6ab3ef9660237f7e02b1730d9fa41a816a4da6c1a44c1d96e3bf0029b88ec",
-      "detailed_QA": "role_qa/family_b.json"
+      "detailed_QA": "role_qa/family_b.json",
+      "review_packet_sheet_sha256": "1aa6ab3ef9660237f7e02b1730d9fa41a816a4da6c1a44c1d96e3bf0029b88ec"
     },
     "family_a": {
       "source_sha256": "fc2c0fee0371be104155f8b732f77cee2357b64bad1de488f4ecffb451db5fbb",
@@ -469,7 +504,8 @@
       "candidate_status": "native source-derived review candidate; not user-approved",
       "actual_six_view_render": true,
       "review_sheet_sha256": "d1cd839a047e94b3bca1843347a154b3b2d5808135f657fba16b7629069b1b3c",
-      "detailed_QA": "role_qa/family_a.json"
+      "detailed_QA": "role_qa/family_a.json",
+      "review_packet_sheet_sha256": "d1cd839a047e94b3bca1843347a154b3b2d5808135f657fba16b7629069b1b3c"
     },
     "krishna": {
       "status": "EXACT APPROVED LOCKED",
@@ -487,13 +523,211 @@
         ],
         "max_abs_delta_POSITION_NORMAL_COLOR_0_all_meshes": 0.0
       },
-      "source_shader_proof": true
+      "source_shader_proof": true,
+      "review_packet_sheet_sha256": "999668af4afb57c4c82f7100a51eba0802a32fe56de677c6d7ae98b6bcd203ea"
     },
     "shiva": {
       "status": "EXACT APPROVED LOCKED",
       "original_sheet_blob": "96499e0eff43059644d5b42403e59ddf28b3f7f6",
       "source_reference": "qa/cast/shiva.jpg",
-      "no_redesign": true
+      "no_redesign": true,
+      "review_packet_sheet_sha256": "3e83feb5f9ae151c2cac4052da4a83fc5839d0780b652de517c1dedaf74cd786"
     }
+  },
+  "visual_review_packet": {
+    "entries": 38,
+    "locked_sources": [
+      "krishna",
+      "shiva"
+    ],
+    "actual_native_candidate_sheets": 36,
+    "nonblank_full_body_check": {
+      "krishna": {
+        "foreground_fraction": 0.20832142857142857,
+        "actual_full_body_file": "krishna_0_body.jpg",
+        "nonblank": true
+      },
+      "lakshmi": {
+        "foreground_fraction": 0.25566666666666665,
+        "actual_full_body_file": "lakshmi_0_body.jpg",
+        "nonblank": true
+      },
+      "tata": {
+        "foreground_fraction": 0.21539880952380952,
+        "actual_full_body_file": "tata_0_body.jpg",
+        "nonblank": true
+      },
+      "ila": {
+        "foreground_fraction": 0.26788690476190474,
+        "actual_full_body_file": "ila_0_body.jpg",
+        "nonblank": true
+      },
+      "guru": {
+        "foreground_fraction": 0.21802380952380954,
+        "actual_full_body_file": "guru_0_body.jpg",
+        "nonblank": true
+      },
+      "boy": {
+        "foreground_fraction": 0.21679166666666666,
+        "actual_full_body_file": "boy_0_body.jpg",
+        "nonblank": true
+      },
+      "student": {
+        "foreground_fraction": 0.18044642857142856,
+        "actual_full_body_file": "student_0_body.jpg",
+        "nonblank": true
+      },
+      "karthik": {
+        "foreground_fraction": 0.20982738095238096,
+        "actual_full_body_file": "karthik_0_body.jpg",
+        "nonblank": true
+      },
+      "kalanemi": {
+        "foreground_fraction": 0.2654642857142857,
+        "actual_full_body_file": "kalanemi_0_body.jpg",
+        "nonblank": true
+      },
+      "vishakha": {
+        "foreground_fraction": 0.23841666666666667,
+        "actual_full_body_file": "vishakha_0_body.jpg",
+        "nonblank": true
+      },
+      "devadatta": {
+        "foreground_fraction": 0.25432440476190477,
+        "actual_full_body_file": "devadatta_0_body.jpg",
+        "nonblank": true
+      },
+      "dronavarma": {
+        "foreground_fraction": 0.28080357142857143,
+        "actual_full_body_file": "dronavarma_0_body.jpg",
+        "nonblank": true
+      },
+      "chinni": {
+        "foreground_fraction": 0.3790982142857143,
+        "actual_full_body_file": "chinni_0_body.jpg",
+        "nonblank": true
+      },
+      "villager": {
+        "foreground_fraction": 0.24425595238095238,
+        "actual_full_body_file": "villager_0_body.jpg",
+        "nonblank": true
+      },
+      "child": {
+        "foreground_fraction": 0.24824107142857144,
+        "actual_full_body_file": "child_0_body.jpg",
+        "nonblank": true
+      },
+      "messenger": {
+        "foreground_fraction": 0.2274672619047619,
+        "actual_full_body_file": "messenger_0_body.jpg",
+        "nonblank": true
+      },
+      "guard": {
+        "foreground_fraction": 0.2640416666666667,
+        "actual_full_body_file": "guard_0_body.jpg",
+        "nonblank": true
+      },
+      "delegate": {
+        "foreground_fraction": 0.2820267857142857,
+        "actual_full_body_file": "delegate_0_body.jpg",
+        "nonblank": true
+      },
+      "announcer": {
+        "foreground_fraction": 0.2483482142857143,
+        "actual_full_body_file": "announcer_0_body.jpg",
+        "nonblank": true
+      },
+      "scribe": {
+        "foreground_fraction": 0.17816071428571428,
+        "actual_full_body_file": "scribe_0_body.jpg",
+        "nonblank": true
+      },
+      "sister": {
+        "foreground_fraction": 0.2648125,
+        "actual_full_body_file": "sister_0_body.jpg",
+        "nonblank": true
+      },
+      "king": {
+        "foreground_fraction": 0.2894672619047619,
+        "actual_full_body_file": "king_0_body.jpg",
+        "nonblank": true
+      },
+      "wind_master": {
+        "foreground_fraction": 0.22810714285714287,
+        "actual_full_body_file": "wind_master_0_body.jpg",
+        "nonblank": true
+      },
+      "attendant": {
+        "foreground_fraction": 0.12767559523809524,
+        "actual_full_body_file": "attendant_0_body.jpg",
+        "nonblank": true
+      },
+      "healer": {
+        "foreground_fraction": 0.2582738095238095,
+        "actual_full_body_file": "healer_0_body.jpg",
+        "nonblank": true
+      },
+      "elder": {
+        "foreground_fraction": 0.2636517857142857,
+        "actual_full_body_file": "elder_0_body.jpg",
+        "nonblank": true
+      },
+      "competitor": {
+        "foreground_fraction": 0.18430059523809525,
+        "actual_full_body_file": "competitor_0_body.jpg",
+        "nonblank": true
+      },
+      "traveller": {
+        "foreground_fraction": 0.24875,
+        "actual_full_body_file": "traveller_0_body.jpg",
+        "nonblank": true
+      },
+      "boatman": {
+        "foreground_fraction": 0.24902380952380954,
+        "actual_full_body_file": "boatman_0_body.jpg",
+        "nonblank": true
+      },
+      "karthik_follower": {
+        "foreground_fraction": 0.2162797619047619,
+        "actual_full_body_file": "karthik_follower_0_body.jpg",
+        "nonblank": true
+      },
+      "mother": {
+        "foreground_fraction": 0.2897410714285714,
+        "actual_full_body_file": "mother_0_body.jpg",
+        "nonblank": true
+      },
+      "gatekeeper": {
+        "foreground_fraction": 0.25404166666666667,
+        "actual_full_body_file": "gatekeeper_0_body.jpg",
+        "nonblank": true
+      },
+      "spy": {
+        "foreground_fraction": 0.21800595238095238,
+        "actual_full_body_file": "spy_0_body.jpg",
+        "nonblank": true
+      },
+      "family_a": {
+        "foreground_fraction": 0.3069345238095238,
+        "actual_full_body_file": "family_a_0_body.jpg",
+        "nonblank": true
+      },
+      "family_b": {
+        "foreground_fraction": 0.23755059523809524,
+        "actual_full_body_file": "family_b_0_body.jpg",
+        "nonblank": true
+      },
+      "family_c": {
+        "foreground_fraction": 0.28402083333333333,
+        "actual_full_body_file": "family_c_0_body.jpg",
+        "nonblank": true
+      },
+      "family_d": {
+        "foreground_fraction": 0.21074702380952381,
+        "actual_full_body_file": "family_d_0_body.jpg",
+        "nonblank": true
+      }
+    },
+    "source_eye_trials": "separate exploratory candidate images; not represented as final quality."
   }
 }

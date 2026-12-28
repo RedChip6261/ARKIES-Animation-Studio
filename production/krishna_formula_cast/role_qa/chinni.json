@@ -2,21 +2,26 @@
   "sculpt_qa": {
     "role": "chinni",
     "source_sha256": "ea6861bd0579519ab075c5c5cc48ff313e82f331ca8e5508dfd1313b8d7751fb",
-    "candidate_sha256": "39ea3db2b6c52fb5b1986db14405757e989641528c02de921a6ddb94ddae8bbc",
+    "candidate_sha256": "de9bf1c56b6200707cfcef24fe8cdb5dd1c8f4b2df6d7b8d4af76c033dc08eb1",
     "fur_changes": [
       {
         "mesh": "Chinni \u2022 swept ember fur tufts",
         "verts": 3360,
-        "max_delta_mm": NaN,
+        "max_delta_mm": 0.23991243541240692,
         "topology_faces_unchanged": 3042
       },
       {
         "mesh": "Chinni \u2022 cheek fur tufts",
         "verts": 2304,
-        "max_delta_mm": NaN,
+        "max_delta_mm": 0.23992018401622772,
         "topology_faces_unchanged": 2046
       }
     ],
     "scope": "Native existing creature, bounded swept fur relief and pigment only; no humanoid face or armature change. Motion approval pending."
+  },
+  "render_QA": {
+    "nonfinite_vertex_buffer_check": "pass",
+    "nonblank_full_body": true,
+    "camera_fit": "full evaluated vertex bounds in projection; corrected creature camera"
   }
 }
