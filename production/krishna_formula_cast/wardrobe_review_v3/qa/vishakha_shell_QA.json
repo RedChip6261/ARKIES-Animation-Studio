@@ -1,0 +1,49 @@
+{
+  "role": "vishakha",
+  "accepted": true,
+  "parent_sha256": "e920c21326c130aaffc845b4433b65e7a74896e6b9445bf27f3414dfafcc764a",
+  "candidate_sha256": "10850182434b05ca7aeddff4f1739e98212068c5e513690f3645fbb0f717a714",
+  "actual_original_sheet_palette": [
+    "#24463E",
+    "#272C30",
+    "#72916A"
+  ],
+  "native_trouser_vertices": 1384,
+  "native_trouser_faces": 1342,
+  "boundary_loops": [
+    46,
+    20,
+    20
+  ],
+  "old_wrong_skirt_sections_retained_hidden": [
+    "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+    "Wardrobe \u2022 modest lower leg cotton",
+    "Wardrobe \u2022 fitted waist edging"
+  ],
+  "body_cross": 0,
+  "nonadjacent_self": 0,
+  "trials": [
+    {
+      "ease_mm": 18.0,
+      "iteration": 0,
+      "body_cross": 16,
+      "self": 31,
+      "local_clamp_vertices": 63
+    },
+    {
+      "ease_mm": 18.0,
+      "iteration": 1,
+      "body_cross": 0,
+      "self": 15,
+      "local_clamp_vertices": 41
+    },
+    {
+      "ease_mm": 18.0,
+      "iteration": 2,
+      "body_cross": 0,
+      "self": 0,
+      "local_clamp_vertices": 0
+    }
+  ],
+  "scope": "Source-fold shell on own native body topology, exact own source vertex weights. Actual neutral skin/self clearance. Global motion and artistic approval pending."
+}

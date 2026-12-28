@@ -1,0 +1,66 @@
+{
+  "role": "vishakha",
+  "source_sha256": "365aeef2b97087b600d19ab3c1e0376484ba3029c8db44ae9a6b62c3bc5cb936",
+  "candidate_sha256": "365aeef2b97087b600d19ab3c1e0376484ba3029c8db44ae9a6b62c3bc5cb936",
+  "original_sheet": "production/cast_review_v1/sheets/vishakha.svg",
+  "original_sheet_sha256": "a95bbe8d40a30ca8075c3029a95b326ff5aa05a2426bf9545973ff02dc73b277",
+  "exact_palette": [
+    "#24463E",
+    "#272C30",
+    "#72916A"
+  ],
+  "old_wrong_placket_retained_hidden": [],
+  "actual_fitted_meshes": [
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted green chest band 1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        2.5,
+        3.15
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted green chest band 2",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        2.5,
+        3.15
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet curved quilted green chest band 3",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        2.5,
+        3.15
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet fitted green shoulder piece -1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        2.5,
+        3.15
+      ]
+    },
+    {
+      "mesh": "Wardrobe \u2022 exact-sheet fitted green shoulder piece +1",
+      "vertices": 333,
+      "actual_body_cross": 0,
+      "self": 0,
+      "support_mm": [
+        2.5,
+        3.15
+      ]
+    }
+  ],
+  "scope": "Original design three actual curved green chest bands and two shoulder pieces fitted on the actual native torso, true support geometry and own armature weights. Neutral native body and self clearance only; no artistic/global motion approval."
+}
