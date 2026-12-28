@@ -1,0 +1,65 @@
+{
+  "role": "family_c",
+  "parent_native_sha256": "6579a5422bd2b518c744790710c90047b995cc8a81ac0b87bff2d5c3994e2225",
+  "candidate_sha256": "f5c0d943a6fd2e191e4134fb34ecd7ca18b43193f04dc234d25d0b86317f92c7",
+  "body_face_hair_and_unaffected_geometry_bit_exact": true,
+  "armature_unchanged": true,
+  "source_fold_terms": "exact own skirt region or pleat mesh fitted back pallu free end with original material and native shared skirt seam; actual BVH trim follow",
+  "native_factor": 1.0,
+  "accepted_geometry": true,
+  "proposed_geometry_measures": [
+    {
+      "mesh": "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+      "kind": "upper",
+      "proposed_max_mm": 0.0,
+      "waist_or_drape_sample_count": 0,
+      "median_body_envelope_gap_before_mm": null,
+      "median_proposed_gap_after_mm": null
+    },
+    {
+      "mesh": "Wardrobe \u2022 connected native woven skirt and continuous pallu",
+      "kind": "mixed",
+      "proposed_max_mm": 59.999306136956584,
+      "waist_or_drape_sample_count": 3691,
+      "median_body_envelope_gap_before_mm": 47.03713609354493,
+      "median_proposed_gap_after_mm": 15.039602019517256
+    }
+  ],
+  "changed": [
+    {
+      "mesh": "Wardrobe \u2022 connected native woven skirt and continuous pallu",
+      "vertices": 33449,
+      "changed_vertices": 4015,
+      "max_delta_mm": 59.99930953979492,
+      "topology_faces": 33063,
+      "weights_preserved": true
+    }
+  ],
+  "neutral_contact_counts_before": {
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli SELF": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu SELF": 0
+  },
+  "neutral_contact_counts_after": {
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu \u2194 Anatomy \u2022 integrated CC0 body and original head": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu \u2194 Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli": 0,
+    "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli SELF": 0,
+    "Wardrobe \u2022 connected native woven skirt and continuous pallu SELF": 0
+  },
+  "attempts": [],
+  "local_surface_solver": {
+    "iterations": [
+      {
+        "iteration": 0,
+        "new_forbidden_contact_pairs": 0,
+        "localized_vertex_clamps": 0
+      }
+    ],
+    "accepted": true
+  },
+  "trim_support_QA": {},
+  "scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+}
