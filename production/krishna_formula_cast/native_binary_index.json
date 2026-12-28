@@ -127,13 +127,37 @@
       "git_blob": "0fff23ad52daab3253b60ad38cc28ecc12034be9",
       "bytes": 4221938,
       "repo_path": "production/krishna_formula_cast/assets/native_selected/guru.blend"
+    },
+    {
+      "role": "healer",
+      "sha256": "5c68277f03cd50a6302cc37f15f89a7e0dd4d4bb315a8e6ce3e815fa5ade9645",
+      "git_blob": "562ad3b5b5625d86f7ee265ee43b50825266c7d6",
+      "bytes": 5720671,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/healer.blend"
+    },
+    {
+      "role": "ila",
+      "sha256": "3c351b97e38561e998195ae261f076e368248406941d7403afcf6fa92b5e2e51",
+      "git_blob": "64d39946da94f3acd1ce601c3459227eb07d895a",
+      "bytes": 5081339,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/ila.blend"
+    },
+    {
+      "role": "kalanemi",
+      "sha256": "2afae1a1ff33a4e34569091ce9642604d2c4da9940c13dcd1ba75210af0016ae",
+      "git_blob": "bdff71c857f82b1f9252542dbb3232dd620822dd",
+      "bytes": 2414897,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/kalanemi.blend"
+    },
+    {
+      "role": "karthik_follower",
+      "sha256": "d241cc2052e844fa25dc824de7080cc2702447a777ef49d293cdd9895f3f6219",
+      "git_blob": "af5750774ed10d67eded6674ed41f406564cb1b5",
+      "bytes": 3923336,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/karthik_follower.blend"
     }
   ],
   "pending": [
-    "healer",
-    "ila",
-    "kalanemi",
-    "karthik_follower",
     "karthik",
     "king",
     "messenger",
