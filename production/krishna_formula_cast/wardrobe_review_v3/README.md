@@ -1,0 +1,3 @@
+# Wardrobe revision V3
+
+All 35 human candidates and the individual Chinni stature candidate are review-only. Original V2 immutable files preserved; Krishna and Shiva exact untouched. Manifest indexes all local native files and scoped source-sheet evidence, which does not mean all binaries are present remotely. Actual corrected back drape/waist geometry, exact original reference hashes, candidate binary hashes, and contact scope recorded per role. No artistic or animation approval. Ammamma original separate; experimental cloth candidate retains face/hair/border/body; rear gap remains. All remaining attached waist/hip contours, posture, clothing dynamics, faces and hands need specific artistic work.

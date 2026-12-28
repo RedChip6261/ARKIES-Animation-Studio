@@ -1,0 +1,1761 @@
+{
+  "title": "ARKIES wardrobe revision V3 - exact original character sheets, real native models",
+  "immutable_parent_v2_commit": "4a8cc25867c878b707826ece86ddbbc3cedb1bdf",
+  "locked_Krishna_and_Shiva": "untouched original sheets/GLB; exact verified Git objects in V2",
+  "native_role_count": 36,
+  "human_wardrobe_candidates": 35,
+  "animal_stature_candidate": 1,
+  "source_sheet_reference_count": 33,
+  "artist_approval": false,
+  "scope": "All candidates remain unapproved. Original concept sheets are WIP, not user-approved 3D designs. Native principal neutral overlap gates and existing trim offsets tested per QA; actual animation/clothing dynamics not cleared. Krishna formula reused only where structurally applicable. No generic head/costume copying. Full artistic parity not reached: waist transition, hip contour, garment fall, hair and anatomical styling still need artist refinement on multiple roles. Lakshmi native original preserved separately; experimental sari candidate not canon. Vishakha and B/D exact garment-class corrections and fitted source armor explicit; independent role source colors retained or realigned to source sheets.",
+  "roles": [
+    {
+      "role": "announcer",
+      "native_file": "native/announcer_formula_final.blend",
+      "native_bytes": 3412830,
+      "native_sha256": "68e838acadbf5aee3f811da069a6294bff1d2f63fb6bd10bad12b199b4114a5d",
+      "native_git_blob": "35a976a4ace7929162aa0c86938153ede4f1e784",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/announcer.svg",
+        "reference_sha256": "23d67d0ae609a975f05fb92bda7a1eb01a8e4adbcf8a60d1f71a529bf715d984",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "35\u201345 (proposal)",
+        "target_height_cm": 170,
+        "native_measured_height_cm": 170.00000593324825,
+        "height_delta_cm": 5.93324824649244e-06,
+        "target_head_ratio": 7.0,
+        "source_authored_skull_length_m": 0.24285714285714285,
+        "source_authored_head_ratio_not_measured": 7.0,
+        "hair_exact_design": "festival_wave",
+        "attire_exact_design": "festival",
+        "exact_palette": [
+          "#D19643",
+          "#A74F3E",
+          "#6C4C35"
+        ],
+        "identity_cue": "Festival presenter \u2022 high energetic hair wave \u2022 warm raised brows \u2022 saffron-red festival vest and decorative sash \u2022 open broad gesture",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "announcer_wardrobe_QA.json",
+          "sha256": "1353b9bcdd518e89c02aea1728727977d951dcd11764230d16efa72a786bf53f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "attendant",
+      "native_file": "native/attendant_formula_final.blend",
+      "native_bytes": 3657026,
+      "native_sha256": "266f73ae80a6fb108c34ec9244c4f1cfcbe2c4420b117a251f9adc5872dbe2ac",
+      "native_git_blob": "ce9cee386cbccf385268bf5bb6c7596a103c55f2",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/attendant.svg",
+        "reference_sha256": "32f5ac6367237a7a1070ae5c35708aa5d0f03b8fec49d1b632aa97bc4accb083",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "25\u201335 (proposal A)",
+        "target_height_cm": 167,
+        "native_measured_height_cm": 166.9999882925516,
+        "height_delta_cm": -1.1707448408060372e-05,
+        "target_head_ratio": 7.1,
+        "source_authored_skull_length_m": 0.2352112676056338,
+        "source_authored_head_ratio_not_measured": 7.1,
+        "hair_exact_design": "attendant_crop",
+        "attire_exact_design": "attendant",
+        "exact_palette": [
+          "#D2C4A8",
+          "#786548",
+          "#9A4736"
+        ],
+        "identity_cue": "Royal household attendant A \u2022 short neat hair \u2022 simple cream tunic and wine waist ties \u2022 deferential posture without prince ornaments",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "attendant_wardrobe_QA.json",
+          "sha256": "6da55651fe0402e6e746bd6d64a96d4b759cc90776a4f63c3fc5d95aaa43ece3",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "boatman",
+      "native_file": "native/boatman_formula_final.blend",
+      "native_bytes": 4128476,
+      "native_sha256": "edc2a638ad0fdd0ec3fe22e4f80cf8d886eda740abf30c93eeaad6a5871d7287",
+      "native_git_blob": "213143e690c84fcc516966e75d0d82f585a578dc",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/boatman.svg",
+        "reference_sha256": "6a6e24d9dc166c309845ca9cd11d13a6a1e17d86346f80661fa7c49951739b1a",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "35\u201345 (proposal)",
+        "target_height_cm": 171,
+        "native_measured_height_cm": 170.99998128813033,
+        "height_delta_cm": -1.8711869671506065e-05,
+        "target_head_ratio": 7.2,
+        "source_authored_skull_length_m": 0.2375,
+        "source_authored_head_ratio_not_measured": 7.2,
+        "hair_exact_design": "boatman_headband",
+        "attire_exact_design": "boatman",
+        "exact_palette": [
+          "#57747C",
+          "#B8AA82",
+          "#765C3F"
+        ],
+        "identity_cue": "Jalapura working boatman \u2022 muscular forearms \u2022 headband \u2022 cropped working dhoti \u2022 coiled boat rope",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "boatman_wardrobe_QA.json",
+          "sha256": "5f835adec8db2784af5ccb2fb9b126a0b8139a8dfabb129925b347b558d57d98",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "boy",
+      "native_file": "native/boy_formula_final.blend",
+      "native_bytes": 3712207,
+      "native_sha256": "f465a25e09ca4a24ac2e8a4c0b1b8ac116109f6e475ed717acb9ba47316bf858",
+      "native_git_blob": "2dda042af0484869f7ee42929f1d4bdfaeef5644",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/boy.svg",
+        "reference_sha256": "ff1dc7a02b5d158bec391170840bce971685e7195284c5c3ca91925960694f6c",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "13\u201315 (proposal A)",
+        "target_height_cm": 153,
+        "native_measured_height_cm": 152.99999988563494,
+        "height_delta_cm": -1.1436506497375376e-07,
+        "target_head_ratio": 6.85,
+        "source_authored_skull_length_m": 0.2,
+        "source_authored_head_ratio_not_measured": 7.199999999999999,
+        "hair_exact_design": "short_tuft",
+        "attire_exact_design": "short_tunic",
+        "exact_palette": [
+          "#A87046",
+          "#5F6D57",
+          "#D1B88A"
+        ],
+        "identity_cue": "Teasing boy A \u2022 flat-cropped uneven fringe \u2022 open collar \u2022 lean and restless \u2022 distinct plain local cloth, no hero styling",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "boy_wardrobe_QA.json",
+          "sha256": "73a18ff42df20ab92527ed5daeaceaa8bce455305ad2a14f7ef89b92ef24a410",
+          "accepted_geometry": false,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_tunic_isolation",
+          "report": "boy_wardrobe_QA.json",
+          "sha256": "057300d460671bc80ef8936ce7dc932c1b3dd19a94ef6d878c484d72b1772f3c",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "child",
+      "native_file": "native/child_formula_final.blend",
+      "native_bytes": 3780710,
+      "native_sha256": "9713f67489b27e0af97b513ff9e31fa29f6479d65bc62f172c9555209ec42fcf",
+      "native_git_blob": "da17088c2331b4d21041734d8a7acf3e305ea057",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/child.svg",
+        "reference_sha256": "701586bb47e18e0a20fd56cd092b2d5a154795cce353332461a87d60bc28c106",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "6\u20138 (proposal, girl from E030)",
+        "target_height_cm": 117,
+        "native_measured_height_cm": 116.9999902204082,
+        "height_delta_cm": -9.77959180659127e-06,
+        "target_head_ratio": 5.5,
+        "source_authored_skull_length_m": 0.2127272727272727,
+        "source_authored_head_ratio_not_measured": 5.5,
+        "hair_exact_design": "child_pigtails",
+        "attire_exact_design": "child_frock",
+        "exact_palette": [
+          "#C49A4D",
+          "#8D5135",
+          "#D6CBA0"
+        ],
+        "identity_cue": "Small frightened village girl \u2022 two low ribbons \u2022 circular cheek silhouette \u2022 modest mid-calf cotton dress \u2022 no adult proportions",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "child_wardrobe_QA.json",
+          "sha256": "565a1f31a15171818f62fae154635657e7807842d372971d0960baaaea5f9091",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "chinni",
+      "native_file": "native/chinni_formula_final.blend",
+      "native_bytes": 1194255,
+      "native_sha256": "11d2b3eca0a3a9b798303171946d2e9e55f56c528db66af45920f2ea8563dd16",
+      "native_git_blob": "60c7cb9102f53ab062bc9283bbc51b4696519248",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/chinni.svg",
+        "reference_sha256": "290cfaba7f794cb46d5ac7e72b8f2dfb131cacb1a0a270ba69b09d86af47bef4",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "Spirit cub (canon)",
+        "target_height_cm": 42,
+        "native_measured_height_cm": 36.8564849962829,
+        "height_delta_cm": -5.1435150037170985,
+        "target_head_ratio": 3.3,
+        "source_authored_skull_length_m": null,
+        "source_authored_head_ratio_not_measured": null,
+        "hair_exact_design": "creature",
+        "attire_exact_design": "spirit",
+        "exact_palette": [
+          "#E47C32",
+          "#F3C389",
+          "#914B26"
+        ],
+        "identity_cue": "Tiny ember-orange spirit monkey \u2022 round muzzle \u2022 cream chest \u2022 unique curled tail \u2022 four-limb animal anatomy, never human child",
+        "observations": "Original tiny spirit cub with curled tail, ember fur and cream chest. Current creature has oversized toy-like limbs/face; natural creature anatomy not approved.",
+        "user_artist_approval": false
+      },
+      "revision_class": "own model stature calibration only; animal",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_height_final",
+          "report": "chinni_stature_QA.json",
+          "sha256": "e46bd1530367b3c11f1f92e1ea494846f61348766bc5dd77fa81486665c6ae80",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "competitor",
+      "native_file": "native/competitor_formula_final.blend",
+      "native_bytes": 3481298,
+      "native_sha256": "bdb545ff7b7c0bf91dc7343008a819a2e78772961902fd9c49c8ac71e37cb6f9",
+      "native_git_blob": "9659f64dd0444cdf54065f6c2980d36f6801f1e0",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/competitor.svg",
+        "reference_sha256": "5a9ef0a3fb4a7d628ff18c38fb42a405815948a56d1cba93e71f4a4c3a1c1a5a",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "17\u201322 (proposal A)",
+        "target_height_cm": 178,
+        "native_measured_height_cm": 177.99999446512277,
+        "height_delta_cm": -5.534877232094004e-06,
+        "target_head_ratio": 7.6,
+        "source_authored_skull_length_m": 0.23421052631578948,
+        "source_authored_head_ratio_not_measured": 7.6,
+        "hair_exact_design": "competitor_sidecrop",
+        "attire_exact_design": "competitor",
+        "exact_palette": [
+          "#627D77",
+          "#C2AC80",
+          "#75543B"
+        ],
+        "identity_cue": "Athletic contest participant A \u2022 cropped asymmetrical hair \u2022 square chin \u2022 sport wrap with competitor tag \u2022 no Shiva copy",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "competitor_wardrobe_QA.json",
+          "sha256": "ed928c98d4f8fe92afc248117d8359c4f41bd856bfe1cdd912fa752bb960294a",
+          "accepted_geometry": false,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_tunic_isolation",
+          "report": "competitor_wardrobe_QA.json",
+          "sha256": "ce46ecc0437503a292e552247d5718d1cd05c3f941ba280043d758ec054077e7",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "delegate",
+      "native_file": "native/delegate_formula_final.blend",
+      "native_bytes": 3642502,
+      "native_sha256": "f34bfe5e4db2f9f925909c650b12983ebfd1a1baa539612ceffcc2c6c0c15e78",
+      "native_git_blob": "c798bfbb0e51db2d5feeb791037bdf8401b82a22",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/delegate.svg",
+        "reference_sha256": "a85d9e2f33b633e9c8ee1434d383b629c2fc60b571b22c260d9caebb1e10d31e",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "45\u201360 (proposal A)",
+        "target_height_cm": 167,
+        "native_measured_height_cm": 166.99998851295166,
+        "height_delta_cm": -1.1487048340086403e-05,
+        "target_head_ratio": 7.1,
+        "source_authored_skull_length_m": 0.2352112676056338,
+        "source_authored_head_ratio_not_measured": 7.1,
+        "hair_exact_design": "delegate_turban",
+        "attire_exact_design": "delegate",
+        "exact_palette": [
+          "#784A55",
+          "#B59B69",
+          "#D7C7A5"
+        ],
+        "identity_cue": "First representative casting proposal \u2022 ornamental folded turban \u2022 dignified heavy lapel \u2022 raised seal \u2022 other four kingdom delegates require independent casting",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "delegate_wardrobe_QA.json",
+          "sha256": "81a6aed52d489940b39cf35e6ec0a2d4e7d4fe640a63b3b532404d511c1d7ee0",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "devadatta",
+      "native_file": "native/devadatta_formula_final.blend",
+      "native_bytes": 5044409,
+      "native_sha256": "fa8bda1f886b4b9b633f69207d13d299075947ccdbee030107eac4d8d423c5f7",
+      "native_git_blob": "12fda5ca96cab7b9e1fb83413f9c3b9146fc861a",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/devadatta.svg",
+        "reference_sha256": "b9b9beedcfc38c32d965af34787a4dc481c2b613ab34ac689c50cd6c90022a5c",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "Mature adult (proposal)",
+        "target_height_cm": 186,
+        "native_measured_height_cm": 176.00000666952997,
+        "height_delta_cm": -9.999993330470033,
+        "target_head_ratio": 7.8,
+        "source_authored_skull_length_m": 0.222,
+        "source_authored_head_ratio_not_measured": 7.927927927927928,
+        "hair_exact_design": "warrior_beard",
+        "attire_exact_design": "war_cloak",
+        "exact_palette": [
+          "#243645",
+          "#324E66",
+          "#8A7350"
+        ],
+        "identity_cue": "Broad mature warrior \u2022 close beard \u2022 blue-black heavy war cloak \u2022 broken ceremonial sword \u2022 preserve family resemblance without hero clone",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "devadatta_wardrobe_QA.json",
+          "sha256": "acd52e8fed7f94201721b9fec6192cf1346b5c559944191d2e5c03b2a74a61ca",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "devadatta_stature_QA.json",
+          "sha256": "992393e8dfa1eb24569ae9d61f07e0cff5bf4926e394dc33bb9fcebf5af3e3c6",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "dronavarma",
+      "native_file": "native/dronavarma_formula_final.blend",
+      "native_bytes": 4751910,
+      "native_sha256": "b9d767fa60c67860d545646ae367c1e283ca8c4a7d1e899200d33f4f0f04ccae",
+      "native_git_blob": "5eeb4a0fd9838bfc9dcafc7b2ff0959276f134a2",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/dronavarma.svg",
+        "reference_sha256": "f95a4a36de1ebb97cdea4894b465b5515f0d8b284c610c5459ef500a0e2f9d21",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "Older adult (proposal)",
+        "target_height_cm": 173,
+        "native_measured_height_cm": 170.9999996317181,
+        "height_delta_cm": -2.0000003682818885,
+        "target_head_ratio": 7.3,
+        "source_authored_skull_length_m": 0.228,
+        "source_authored_head_ratio_not_measured": 7.5,
+        "hair_exact_design": "silver_crop",
+        "attire_exact_design": "grey_robe",
+        "exact_palette": [
+          "#777B7E",
+          "#B4AFA0",
+          "#4A413B"
+        ],
+        "identity_cue": "Silver cropped hair \u2022 upright, restrained posture \u2022 stiff grey overlap robe \u2022 black teak staff",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "dronavarma_wardrobe_QA.json",
+          "sha256": "c97fccc82abfcf95a815cbce5654d3baab94f48e480799dc6cea791ed45f3aa6",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "dronavarma_stature_QA.json",
+          "sha256": "2e1a2f4bf38eaec91a3639b6c6a16b6a0f5951a4bf3cee81f0298f20a6d5cda9",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "elder",
+      "native_file": "native/elder_formula_final.blend",
+      "native_bytes": 14908287,
+      "native_sha256": "fc36394898c768487fcc45275dec10340778ad281b1543b3913c0494062abbbc",
+      "native_git_blob": "5d871949f6620253f5859978183f7adc0a753daf",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/elder.svg",
+        "reference_sha256": "ae3c9cb0a0ea70565f9611ffd90c1b05b2691d9a80333ba2df8acfab23c32a06",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "70s (proposal)",
+        "target_height_cm": 161,
+        "native_measured_height_cm": 161.00000651161352,
+        "height_delta_cm": 6.511613520387982e-06,
+        "target_head_ratio": 6.9,
+        "source_authored_skull_length_m": 0.23333333333333334,
+        "source_authored_head_ratio_not_measured": 6.9,
+        "hair_exact_design": "elder_bald",
+        "attire_exact_design": "mountain_elder",
+        "exact_palette": [
+          "#A8A08A",
+          "#655648",
+          "#8A7B53"
+        ],
+        "identity_cue": "Prithvigiri lineage elder \u2022 bald crown and white side fringe \u2022 deep jaw and squared grey beard \u2022 mountain cloth and plain walking staff",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "elder_wardrobe_QA.json",
+          "sha256": "1a872e23e430630d60c9bf7ab573868b5fb5841ad1d9e697391abb70e30e9c31",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "family_a",
+      "native_file": "native/family_a_formula_final.blend",
+      "native_bytes": 5062384,
+      "native_sha256": "a0c618fcd21c5c352fd282e5fde65d684ffb1463cafaa21bdec26944e6bc7992",
+      "native_git_blob": "5c93b7352569570b7a7a4a7eb0dd0302c87e8302",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/families.svg",
+        "reference_sha256": "6c2ae72baff24a8ae75938294dd0a2c390d07e22cf6e3289af3ed4201e622da5",
+        "reference_status": "ORIGINAL_BACKGROUND_CAST_CONCEPT_UNAPPROVED",
+        "age": "Mature woman (proposal)",
+        "target_height_cm": 158,
+        "native_measured_height_cm": 158.00000703235108,
+        "height_delta_cm": 7.032351078350985e-06,
+        "target_head_ratio": 7.05,
+        "source_authored_skull_length_m": 0.22411347517730498,
+        "source_authored_head_ratio_not_measured": 7.05,
+        "hair_exact_design": "mother_braid",
+        "attire_exact_design": "mother_sari",
+        "exact_palette": [
+          "#847C54",
+          "#806044",
+          "#D0B177"
+        ],
+        "identity_cue": "Background adult A, cotton wrap",
+        "observations": "Original sheet brown blouse + long olive sari, waist and pallu close to body. V2 pallu/skirt join looks pasted and upper skirt too rigid; reference hairstyle label and vector rear are not fully consistent.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "family_a_wardrobe_QA.json",
+          "sha256": "dd49e493969c0e4314f612d3ae5298e809f5eeb5aa38c6dcc1af2f0ce941dfb2",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "family_a_wardrobe_QA.json",
+          "sha256": "0f64c347c44e20cd21feb15af2edee1e5413b31510d95315ad5da4d528cf1d21",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "family_a_wardrobe_QA.json",
+          "sha256": "9aff24990326481ae101c924efce58c32b24e256fcc08c6f9ba0100f7e271761",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "family_a_wardrobe_QA.json",
+          "sha256": "db5fcce72200fcbea33a81f913470d3eed690074b9389e4467b1c1081e58e934",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "family_a_wardrobe_QA.json",
+          "sha256": "b4232ad4b85c98636156751bc6832acda208dd4af84654ef18864ab89ad3835b",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "family_b",
+      "native_file": "native/family_b_formula_final.blend",
+      "native_bytes": 5705659,
+      "native_sha256": "db9f5a47b365be2b953c01b594f7873419a665f1235df55a838b56b03c3a62c8",
+      "native_git_blob": "49254fcc6f93e3bddbd6e141a002d9cd8b2c4bc7",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/families.svg",
+        "reference_sha256": "6c2ae72baff24a8ae75938294dd0a2c390d07e22cf6e3289af3ed4201e622da5",
+        "reference_status": "ORIGINAL_BACKGROUND_CAST_CONCEPT_UNAPPROVED",
+        "age": "Mature man (proposal)",
+        "target_height_cm": 171,
+        "native_measured_height_cm": 171.0000003279704,
+        "height_delta_cm": 3.279704117176152e-07,
+        "target_head_ratio": 7.15,
+        "source_authored_skull_length_m": 0.23916083916083913,
+        "source_authored_head_ratio_not_measured": 7.15,
+        "hair_exact_design": "part_moustache",
+        "attire_exact_design": "farmer",
+        "exact_palette": [
+          "#D1BB94",
+          "#715646",
+          "#A38D62"
+        ],
+        "identity_cue": "Background adult B, work clothes",
+        "observations": "Original sheet shows cream bifurcated dhoti/trousers and dark brown top. Native V2 was a brown skirt/light top: clear silhouette and palette mismatch.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "family_b_wardrobe_QA.json",
+          "sha256": "e1184a912e33e69836ec813c104e84e445b1331223b0c52f9c5d554c8fa551ae",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "family_b_shell_QA.json",
+          "sha256": "cc4634af2d208d1aa463ee70ef178989d1a882eb699266991d2857a648484d1c",
+          "accepted_geometry": true,
+          "selected_scope": "Source-fold shell on own native body topology, exact own source vertex weights. Actual neutral skin/self clearance. Global motion and artistic approval pending."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "family_b_trouser_QA.json",
+          "sha256": "e5411e935c97fa5c5f703734f114087bd5353588cba8a35957a3bc23194a8a99",
+          "accepted_geometry": true,
+          "selected_scope": "Rejected all actual trouser geometry variants for body/self contact; preserve prior native candidate."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "family_c",
+      "native_file": "native/family_c_formula_final.blend",
+      "native_bytes": 5265234,
+      "native_sha256": "f5c0d943a6fd2e191e4134fb34ecd7ca18b43193f04dc234d25d0b86317f92c7",
+      "native_git_blob": "a8818a60495be9b59b6bf69ccaccdb17ecbde6b2",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/families.svg",
+        "reference_sha256": "6c2ae72baff24a8ae75938294dd0a2c390d07e22cf6e3289af3ed4201e622da5",
+        "reference_status": "ORIGINAL_BACKGROUND_CAST_CONCEPT_UNAPPROVED",
+        "age": "Older woman (proposal)",
+        "target_height_cm": 149,
+        "native_measured_height_cm": 148.99998629014604,
+        "height_delta_cm": -1.3709853959653628e-05,
+        "target_head_ratio": 6.6,
+        "source_authored_skull_length_m": 0.22575757575757577,
+        "source_authored_head_ratio_not_measured": 6.6,
+        "hair_exact_design": "silver_bun",
+        "attire_exact_design": "sari",
+        "exact_palette": [
+          "#857A7A",
+          "#54475B",
+          "#C0AD73"
+        ],
+        "identity_cue": "Background elder C, modest drape",
+        "observations": "Original elderly silhouette and silver bun + muted grey/lilac sari. V2 overly rigid waist and skirt, source local drape fix pending visual acceptance.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "family_c_wardrobe_QA.json",
+          "sha256": "d7419cb1dccbe1d2856fb4a417151c6a74b8ffcbeaa04f708ec4323f60ac5fdc",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "family_c_wardrobe_QA.json",
+          "sha256": "30e8a4def2a9d1e1c640485555fa5e0beec12d3c3350b229064f10411078cb9b",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "family_c_wardrobe_QA.json",
+          "sha256": "22fe4c23b214a6a8b5a69e510f79ba166929d4a6bb8d7df06ef89fe67efe7f53",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "family_c_wardrobe_QA.json",
+          "sha256": "bcd9141af32e6ab313be1ad09feef81685475120c50e968ca25351cddc294a35",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "family_c_wardrobe_QA.json",
+          "sha256": "d8c95c8462c50ca6ec87bf5864db33ef2be4f764fab00601dd49cc4cc247ff63",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "family_d",
+      "native_file": "native/family_d_formula_final.blend",
+      "native_bytes": 4589477,
+      "native_sha256": "f97bd68b7f84e2d9b50cf7799989a403c457b351bba8a4ea37db1d1b06f3422b",
+      "native_git_blob": "a74f0f92043d23878959c2dc918274e51cb7c464",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/families.svg",
+        "reference_sha256": "6c2ae72baff24a8ae75938294dd0a2c390d07e22cf6e3289af3ed4201e622da5",
+        "reference_status": "ORIGINAL_BACKGROUND_CAST_CONCEPT_UNAPPROVED",
+        "age": "9\u201311 (proposal)",
+        "target_height_cm": 132,
+        "native_measured_height_cm": 132.00000045384365,
+        "height_delta_cm": 4.53843654213415e-07,
+        "target_head_ratio": 5.95,
+        "source_authored_skull_length_m": 0.22184873949579834,
+        "source_authored_head_ratio_not_measured": 5.95,
+        "hair_exact_design": "short_tuft",
+        "attire_exact_design": "short_tunic",
+        "exact_palette": [
+          "#B48B5C",
+          "#707E60",
+          "#D3C29A"
+        ],
+        "identity_cue": "Background child D, plain tunic",
+        "observations": "Original sheet shows green short sleeveless tunic with tan trousers. Native V2 has tan top, short skirt, green leggings: clear identity/costume mismatch.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "family_d_wardrobe_QA.json",
+          "sha256": "24570d04a21ce193d08e62ca357dcc81f2ebaaaabcacf872bd087d6ab238a3f4",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "family_d_shell_QA.json",
+          "sha256": "43d81eaa2f8d6e3551f59c52bd3dc39b0044ec8f15bce7fb91ca1ecac1bd2f10",
+          "accepted_geometry": true,
+          "selected_scope": "Source-fold shell on own native body topology, exact own source vertex weights. Actual neutral skin/self clearance. Global motion and artistic approval pending."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "family_d_trouser_QA.json",
+          "sha256": "6365a70ef75c357c74bdc941fc9201c6d40992225aeaf9708ff20ce6bc750443",
+          "accepted_geometry": true,
+          "selected_scope": "Rejected all actual trouser geometry variants for body/self contact; preserve prior native candidate."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "gatekeeper",
+      "native_file": "native/gatekeeper_formula_final.blend",
+      "native_bytes": 3495943,
+      "native_sha256": "2f0e2fb9ad5e99c45158d042e5b4328d1a36a4e5dc8518ac26f210d3ae6b326d",
+      "native_git_blob": "5b99c32b0e329bfd8960150bd8769f950a808af6",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/gatekeeper.svg",
+        "reference_sha256": "20a493a76f0a4f81ed551ea4a70ae5f4bb793957d9eb31bf1cb4d64822aae1f1",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "45\u201355 (proposal)",
+        "target_height_cm": 176,
+        "native_measured_height_cm": 176.00000668217717,
+        "height_delta_cm": 6.682177172478987e-06,
+        "target_head_ratio": 7.45,
+        "source_authored_skull_length_m": 0.23624161073825503,
+        "source_authored_head_ratio_not_measured": 7.45,
+        "hair_exact_design": "gate_shave",
+        "attire_exact_design": "gatekeeper",
+        "exact_palette": [
+          "#A3A195",
+          "#514D45",
+          "#9F7D49"
+        ],
+        "identity_cue": "Academy entrance keeper \u2022 shaved crown with angled side hair \u2022 firm square torso \u2022 institutional plain robe and gate staff, not prison guard",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "gatekeeper_wardrobe_QA.json",
+          "sha256": "5f6fcbb789f0df969509e01e2ed11a14395e6a3cc9b3867bfa496dca6ec1a2c1",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "guard",
+      "native_file": "native/guard_formula_final.blend",
+      "native_bytes": 3805820,
+      "native_sha256": "6f0c8dd8d66cb4f81f9a026984f86db98c2c59eaa248d607f269055d9e1cfadf",
+      "native_git_blob": "a5e7511cfcd71925eafcd80a4d9ccefee8ec5178",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/guard.svg",
+        "reference_sha256": "314da4fbd8e340e0d981b1e4559c0c15d63f32fa240755081b155599e8a63b8c",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "30\u201345 (proposal A)",
+        "target_height_cm": 182,
+        "native_measured_height_cm": 182.00000645561207,
+        "height_delta_cm": 6.45561206624734e-06,
+        "target_head_ratio": 7.6,
+        "source_authored_skull_length_m": 0.23947368421052634,
+        "source_authored_head_ratio_not_measured": 7.6,
+        "hair_exact_design": "guard_wrap",
+        "attire_exact_design": "guard_armor",
+        "exact_palette": [
+          "#727169",
+          "#3C4642",
+          "#AE8A54"
+        ],
+        "identity_cue": "Prison gate guard A \u2022 square broad stance \u2022 quilted guard tunic and cloth head wrap \u2022 keyed belt \u2022 not Kalanemi general",
+        "observations": "Original sheet actual gold armor shoulder strips and three quilted chest bands; V2 plain dark rectangular placket is visibly not the same armor design.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "guard_wardrobe_QA.json",
+          "sha256": "3a628369282a3ca04067f734300f06d9109a52c77405830f328245190cd1d03f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal garment self, body, principal-principal and trim pair overlaps not increased; intended source contacts may already exist. No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "guard_armor_QA.json",
+          "sha256": "8f7d2a3b67cc6fc5bcecace31e09fac04bef852753b2aa788e88021b3e57abc6",
+          "accepted_geometry": true,
+          "selected_scope": "Original design three actual curved gold chest bands and two shoulder pieces fitted on the actual native torso, true support geometry and own armature weights. Neutral native body and self clearance only; no artistic/global motion approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "guru",
+      "native_file": "native/guru_formula_final.blend",
+      "native_bytes": 4247054,
+      "native_sha256": "f54956185a801d84c029a44587c243e083389d010db4e752a3971f10d31b9574",
+      "native_git_blob": "a995b6b8be4bbed9336db92582bbf40b20fc15a9",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/guru.svg",
+        "reference_sha256": "02ce3f63167516d4d0d08276d29c36a55d3d97f17cadc0e7e407bfbdc492ebdb",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "45\u201355 (proposal)",
+        "target_height_cm": 172,
+        "native_measured_height_cm": 166.00001195181827,
+        "height_delta_cm": -5.999988048181734,
+        "target_head_ratio": 7.1,
+        "source_authored_skull_length_m": 0.222,
+        "source_authored_head_ratio_not_measured": 7.477477477477477,
+        "hair_exact_design": "teacher_knot",
+        "attire_exact_design": "teacher",
+        "exact_palette": [
+          "#C6B58C",
+          "#6C5041",
+          "#9A7D42"
+        ],
+        "identity_cue": "Village teacher separate from Dronavarma \u2022 plain cotton shawl \u2022 neat moustache \u2022 testing ledger \u2022 measured posture",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "guru_wardrobe_QA.json",
+          "sha256": "1a4f4959a6d91cff7592327623ecad1e6a9b0251dd6e95207fed52095a174cfa",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "guru_stature_QA.json",
+          "sha256": "701972bd8bd44050070f11f622927aec53b688002fac1f9600635fa4ab9d942c",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "healer",
+      "native_file": "native/healer_formula_final.blend",
+      "native_bytes": 5770661,
+      "native_sha256": "dc03df644d66e95126372fb57f7fb9a5301357f55a8eb51a8701a5ff05d040f3",
+      "native_git_blob": "b604dd27eb0c377f6c10861d76674ac390080796",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/healer.svg",
+        "reference_sha256": "d635e847529717125c1a47c7c1e81d7fbc016a0e87ffd8c55d9b90767c3c858a",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "40\u201355 (proposal)",
+        "target_height_cm": 168,
+        "native_measured_height_cm": 168.00000055794044,
+        "height_delta_cm": 5.579404387390241e-07,
+        "target_head_ratio": 7.2,
+        "source_authored_skull_length_m": 0.2333333333333333,
+        "source_authored_head_ratio_not_measured": 7.2,
+        "hair_exact_design": "healer_bun",
+        "attire_exact_design": "healer",
+        "exact_palette": [
+          "#D0CBA8",
+          "#587967",
+          "#96734E"
+        ],
+        "identity_cue": "Attentive older healer \u2022 compact tied bun and silver streak \u2022 pale work tunic and herb-colour shawl \u2022 instrument-free medicine pouch",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "healer_wardrobe_QA.json",
+          "sha256": "7f61f36e9a5108099d7707ed95de21a8ac0f3ec6c24c7ab53991bbbd3cf663b6",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "ila",
+      "native_file": "native/ila_formula_final.blend",
+      "native_bytes": 5123760,
+      "native_sha256": "1fed70bb0b61f8a779bad3a2b81d8c3c7253d4bc039922fceccf1bde3f1f88e2",
+      "native_git_blob": "3dea6ccf7fc4ad9c6e0a9fe749914af21cda3a4f",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/ila.svg",
+        "reference_sha256": "8583d4bb292d542d52338d8f2aab4f4b156cd81584987036503bfa7d032ac0ba",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "16 (canon)",
+        "target_height_cm": 165,
+        "native_measured_height_cm": 165.9999935191249,
+        "height_delta_cm": 0.9999935191248994,
+        "target_head_ratio": 7.6,
+        "source_authored_skull_length_m": 0.208,
+        "source_authored_head_ratio_not_measured": 7.980769230769231,
+        "hair_exact_design": "braid",
+        "attire_exact_design": "movement_sari",
+        "exact_palette": [
+          "#90BCCB",
+          "#254A6A",
+          "#D3DCE1"
+        ],
+        "identity_cue": "Long silver-thread braid \u2022 sharp kohl eyes \u2022 mobile pale-blue wrap \u2022 scroll case and mirror",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "ila_wardrobe_QA.json",
+          "sha256": "006c0ef6e7e5701bd5ff0b232ee31466c594abd760d1a3c32730cc2cf7415d99",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "ila_wardrobe_QA.json",
+          "sha256": "102939048f714e9fe00af0c8285ddd85a207231dec46f9d5e58f75d9e9ee8c5b",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "ila_wardrobe_QA.json",
+          "sha256": "1bed2d017d546af84aada60ab1015311995c5418a34a1e0c96097b17e90df1c9",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "ila_wardrobe_QA.json",
+          "sha256": "2cc4873ce32f9c3d10abe643d9273c033f12de201607b8fc3c8f976980af7d08",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "ila_wardrobe_QA.json",
+          "sha256": "346e93fa6bc6c019fa79b3f1bad4844740bbc5c6ff99d9f89e24ba79ff41acd8",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "ila_stature_QA.json",
+          "sha256": "301c8e4eaf19ec925b3f901131bfa001a73435a5cd52c15237e58fff26329e1c",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "kalanemi",
+      "native_file": "native/kalanemi_formula_final.blend",
+      "native_bytes": 2429769,
+      "native_sha256": "11714a0907cba5a1955a8d1104b6fcb02a4584b6efbe96bf6d701c867c3f419e",
+      "native_git_blob": "0ed8bdfd0b00b8c191bc928976ece312c4e8dfb9",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/kalanemi.svg",
+        "reference_sha256": "c1d175b7c7e54bd20bcbe9090b883df997ddefee13883b4562b1018cdde0c0e1",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "Unknown (canon)",
+        "target_height_cm": 199,
+        "native_measured_height_cm": 197.00000534037233,
+        "height_delta_cm": -1.9999946596276743,
+        "target_head_ratio": 8.5,
+        "source_authored_skull_length_m": 0.248,
+        "source_authored_head_ratio_not_measured": 7.943548387096774,
+        "hair_exact_design": "iron_crown",
+        "attire_exact_design": "hollow_robe",
+        "exact_palette": [
+          "#742F36",
+          "#26252C",
+          "#8D7B72"
+        ],
+        "identity_cue": "Gaunt long silhouette \u2022 cold ash eyes \u2022 black iron crown \u2022 dried-red robes \u2022 closed dark chest opening motif",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "kalanemi_wardrobe_QA.json",
+          "sha256": "a8a0128ae1da9ef1278faeaf8868efb4695694266506de7638b1e950a283128c",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "kalanemi_stature_QA.json",
+          "sha256": "2d2b4c443a136cde24738f47c905cb406b998b10124884c379016cc4e867d623",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "karthik_follower",
+      "native_file": "native/karthik_follower_formula_final.blend",
+      "native_bytes": 3937415,
+      "native_sha256": "94e99032a85d39744edd960f92ff40cc1ec968280872b1fe8ac23a19175e8e67",
+      "native_git_blob": "998ec527c35151ec70620a8ae65eb4f4787bb244",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/karthik_follower.svg",
+        "reference_sha256": "b9488065c8ef6abb503b3e1c8c893f0d4f4dca9560a827f7c3ea42b55050bcd5",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "16\u201318 (proposal)",
+        "target_height_cm": 173,
+        "native_measured_height_cm": 173.00000613692114,
+        "height_delta_cm": 6.136921143706786e-06,
+        "target_head_ratio": 7.5,
+        "source_authored_skull_length_m": 0.23066666666666666,
+        "source_authored_head_ratio_not_measured": 7.5,
+        "hair_exact_design": "follower_quiff",
+        "attire_exact_design": "follower",
+        "exact_palette": [
+          "#BAA477",
+          "#8D6540",
+          "#463D31"
+        ],
+        "identity_cue": "E004 royal follower distinct from attendant/competitor \u2022 side quiff \u2022 decorative shoulder knot only \u2022 deferential social swagger",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "karthik_follower_wardrobe_QA.json",
+          "sha256": "933285b4692c5ab6171557480f007de7ea374f1b3937e868cfa0fda60bb60456",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "karthik",
+      "native_file": "native/karthik_formula_final.blend",
+      "native_bytes": 4347591,
+      "native_sha256": "9063649c4a5ad2d544ead67fe0af784822a11ed01bc3184d8cd77a9446700168",
+      "native_git_blob": "409a201bc3c68fd5d3bc2758ee29e1fbbadb3c48",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/karthik.svg",
+        "reference_sha256": "8a864a531a9a8f8a3553d315543d488be830fac9c1959fbab262b92736d55413",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "17 (canon)",
+        "target_height_cm": 183,
+        "native_measured_height_cm": 183.00000059754313,
+        "height_delta_cm": 5.975431349725113e-07,
+        "target_head_ratio": 8.0,
+        "source_authored_skull_length_m": 0.236,
+        "source_authored_head_ratio_not_measured": 7.711864406779662,
+        "hair_exact_design": "prince",
+        "attire_exact_design": "royal_armor",
+        "exact_palette": [
+          "#E5DDC8",
+          "#BB913F",
+          "#7C482B"
+        ],
+        "identity_cue": "Tall precise posture \u2022 immaculate combed hair \u2022 lion-clasp white tunic and golden armour \u2022 royal seal ring",
+        "observations": "Tall precise combed hair, white tunic with gold lion-clasp armor. V2 armor motif simplified, body stance stiff.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "karthik_follower_wardrobe_QA.json",
+          "sha256": "933285b4692c5ab6171557480f007de7ea374f1b3937e868cfa0fda60bb60456",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v3",
+          "report": "karthik_wardrobe_QA.json",
+          "sha256": "787e0138f0c85dcd7165321822a8f5995fdd900435a9c38d627ec3ce2e626b5b",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "king",
+      "native_file": "native/king_formula_final.blend",
+      "native_bytes": 3988397,
+      "native_sha256": "d626392846209da914a425a2b8d3c459f192e4c8c8fe2a96b66f4e3a7324956b",
+      "native_git_blob": "eaa600fe10ae04f89940758769a937020fadb9b6",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/king.svg",
+        "reference_sha256": "0019961925e8512be21e0aba13935b09f1da1a211aa000e388bba73f34bdcc2f",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "50\u201360 (proposal)",
+        "target_height_cm": 180,
+        "native_measured_height_cm": 179.9999998651843,
+        "height_delta_cm": -1.3481570704243495e-07,
+        "target_head_ratio": 7.7,
+        "source_authored_skull_length_m": 0.23376623376623376,
+        "source_authored_head_ratio_not_measured": 7.7,
+        "hair_exact_design": "royal_crown",
+        "attire_exact_design": "king_robe",
+        "exact_palette": [
+          "#7B3C35",
+          "#C49C52",
+          "#E2CFA2"
+        ],
+        "identity_cue": "Karthik\u2019s father \u2022 distinct broad mature royal face \u2022 gilded crown \u2022 layered ceremonial robe, lion-house seal motif",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "king_wardrobe_QA.json",
+          "sha256": "883163326f27f6c80af0b0e88ff13f38901b676125be3406f632d13e287dae3d",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "lakshmi",
+      "native_file": "native/lakshmi_formula_final.blend",
+      "native_bytes": 14882750,
+      "native_sha256": "44ea02cc1bf151a7cde8b78f4a5769ce25587bf215371d2b4663902d1e908550",
+      "native_git_blob": "87ce2b48621f7ed72cf47c63472013e0738aa851",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/lakshmi.svg",
+        "reference_sha256": "5ead6857ebd98b70cfa046e923ae6d178597aa68641ff30618822e0f7b6740f0",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "60s (canon)",
+        "target_height_cm": 151,
+        "native_measured_height_cm": 155.88545694351197,
+        "height_delta_cm": 4.885456943511969,
+        "target_head_ratio": 6.65,
+        "source_authored_skull_length_m": null,
+        "source_authored_head_ratio_not_measured": null,
+        "hair_exact_design": "silver_bun",
+        "attire_exact_design": "sari",
+        "exact_palette": [
+          "#356A4F",
+          "#6D333A",
+          "#C39648"
+        ],
+        "identity_cue": "Soft oval cheeks \u2022 gentle crow\u2019s feet \u2022 silver center-part low bun \u2022 rough hands \u2022 green cotton sari, continuous gold-edged pallu",
+        "observations": "Original vector concept 151cm. Later held V4 native user-reviewed face/hair/border retained; only garment drape is being separately corrected.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "lakshmi_wardrobe_QA.json",
+          "sha256": "87bb205c098bc708451045540fdbfbf64fa3b366ff34e531612762767a8f86e4",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "lakshmi_wardrobe_QA.json",
+          "sha256": "ddfce1e903e9a0f2900f829eaa86082854b086cf9ebb87c27b782ce0e4e9a717",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "lakshmi_wardrobe_QA.json",
+          "sha256": "3cd3adfd8282ada4ffbfa26c821ac8d3971fee37cd2a28576faa498db76f4495",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "lakshmi_wardrobe_QA.json",
+          "sha256": "07874a1fd621c62ed611c15c5cbdf3799ee83e3acf985a46435b044982a73737",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "lakshmi_wardrobe_QA.json",
+          "sha256": "1c958d339f2c948881220827a7f83bbcbc504502ec131cb5d4811f25e3573572",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "messenger",
+      "native_file": "native/messenger_formula_final.blend",
+      "native_bytes": 4220799,
+      "native_sha256": "33db81fabad15c78fa87b70bf393014d75a09b7d514b4d8b8aca0bb39ea229f1",
+      "native_git_blob": "701e770b082376125e970bc85b65dc9173acf101",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/messenger.svg",
+        "reference_sha256": "ec47f062c6c9f0827d31dc040e69054664c53a35e666c03eb163b70aab44c425",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "25\u201335 (proposal)",
+        "target_height_cm": 174,
+        "native_measured_height_cm": 174.00000110032866,
+        "height_delta_cm": 1.1003286601862783e-06,
+        "target_head_ratio": 7.65,
+        "source_authored_skull_length_m": 0.22745098039215686,
+        "source_authored_head_ratio_not_measured": 7.65,
+        "hair_exact_design": "hood",
+        "attire_exact_design": "messenger",
+        "exact_palette": [
+          "#996D35",
+          "#513D32",
+          "#CFB878"
+        ],
+        "identity_cue": "Mobile academy envoy \u2022 tight travel-wrap hood \u2022 rolled scroll \u2022 diagonal satchel \u2022 narrow silhouette",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "messenger_wardrobe_QA.json",
+          "sha256": "8ce4424c47beb636a99d815809a62d73ff1355b263c2dbf2d15f56f3507df04a",
+          "accepted_geometry": false,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_tunic_isolation",
+          "report": "messenger_wardrobe_QA.json",
+          "sha256": "d359f9b06a81c1fcf20d13ecfe587edc8e44b3e9e5aaaf976f54047f956ae963",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "mother",
+      "native_file": "native/mother_formula_final.blend",
+      "native_bytes": 5018585,
+      "native_sha256": "28672e8c01941faf0986d1b4d9fb75b4b1ed424dba980f1831cc0681b93c77f4",
+      "native_git_blob": "00cb85491850d71f81af21b4341334028f5baa88",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/mother.svg",
+        "reference_sha256": "c3105c70fed34f8e6a62a200be2111bc381526944ed243e846f297c43c41a885",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "30s (proposal)",
+        "target_height_cm": 160,
+        "native_measured_height_cm": 159.99999352424257,
+        "height_delta_cm": -6.47575743073503e-06,
+        "target_head_ratio": 7.15,
+        "source_authored_skull_length_m": 0.22377622377622378,
+        "source_authored_head_ratio_not_measured": 7.15,
+        "hair_exact_design": "mother_braid",
+        "attire_exact_design": "mother_sari",
+        "exact_palette": [
+          "#B47D46",
+          "#854D47",
+          "#E3C185"
+        ],
+        "identity_cue": "Child\u2019s E030 mother \u2022 dark braid \u2022 youthful adult cheek contour \u2022 earth-orange sari draped continuously \u2022 warm worried gaze",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "mother_wardrobe_QA.json",
+          "sha256": "bf022f6402c720d6dd22a0dbf2bfb05740438c9aca4a114cb6a3e61dd5026230",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "mother_wardrobe_QA.json",
+          "sha256": "146ace5d28f57924d96c0529d7724b03d67be0b91e32d1d1ad60a98ae620207f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "mother_wardrobe_QA.json",
+          "sha256": "62be041e09c0b94ae2c4a92c71f4a4323ec3aeb012450e19a300c53174ef8d7b",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "mother_wardrobe_QA.json",
+          "sha256": "62bb83862435abba28d4d0d36ee2bb1ec5faa5187372fe79d4f2517709d656e5",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "mother_wardrobe_QA.json",
+          "sha256": "b92694611004356e88ec1f98e60ece7aeafc803eb846d5ffa850d767f80210ae",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "scribe",
+      "native_file": "native/scribe_formula_final.blend",
+      "native_bytes": 3636329,
+      "native_sha256": "ba2756f20785989509b064c59d32bfeeef2e2fe2e113be0b22215c5b97408b40",
+      "native_git_blob": "6e12d093b6701e0f2caa26c411bed600603ad221",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/scribe.svg",
+        "reference_sha256": "798e7c3e6874e224199e08e7eabc2156e270707debea4aad23d12aab0df70f7c",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "30\u201345 (proposal)",
+        "target_height_cm": 162,
+        "native_measured_height_cm": 162.0000004585813,
+        "height_delta_cm": 4.5858129738007847e-07,
+        "target_head_ratio": 7.2,
+        "source_authored_skull_length_m": 0.225,
+        "source_authored_head_ratio_not_measured": 7.2,
+        "hair_exact_design": "scribe_part",
+        "attire_exact_design": "scribe",
+        "exact_palette": [
+          "#D5C8AD",
+          "#705D4A",
+          "#82907F"
+        ],
+        "identity_cue": "Slender clerk \u2022 parted close hair \u2022 narrow face \u2022 plain long cotton sleeves, ink pouch and document ledger",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "scribe_wardrobe_QA.json",
+          "sha256": "fd98c97170ae75aa58e053fa827bbe578611368d26e7690b2e4bb478e3839dc4",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "sister",
+      "native_file": "native/sister_formula_final.blend",
+      "native_bytes": 5032707,
+      "native_sha256": "701d4525d0a5642b2bb4e6a26f6ed28b6e0d501ccf4a3113ade20180694a4f79",
+      "native_git_blob": "a0185a019a9f1e4ee18b01f5aa5caab004b38fde",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/sister.svg",
+        "reference_sha256": "b4e6e3625e02af808307694ae64d6c4cbe7e5ee8953079dbc274601965a6dd16",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "Young adult (proposal)",
+        "target_height_cm": 158,
+        "native_measured_height_cm": 158.0000073983243,
+        "height_delta_cm": 7.39832429985654e-06,
+        "target_head_ratio": 7.05,
+        "source_authored_skull_length_m": 0.22411347517730498,
+        "source_authored_head_ratio_not_measured": 7.05,
+        "hair_exact_design": "loose_long",
+        "attire_exact_design": "patient",
+        "exact_palette": [
+          "#A9B4A4",
+          "#847E87",
+          "#D6C6B1"
+        ],
+        "identity_cue": "Vishakha\u2019s ailing younger sister \u2022 soft tired eyes \u2022 loose long braid \u2022 muted pale wrap and shawl \u2022 no exaggerated illness",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "sister_wardrobe_QA.json",
+          "sha256": "cc74812c4586cd45ef19b349ec88e96889e6b488d2a49c556ab020cc4938f47f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v4_sari",
+          "report": "sister_wardrobe_QA.json",
+          "sha256": "50e8766d96651c036364dcab869e9bc136ae8a5c06e066f62737761cfcc39cbf",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v5_tuck",
+          "report": "sister_wardrobe_QA.json",
+          "sha256": "25273d4a219d3ad3fec3756114ee0143344633e212d6e28737921f870a67a021",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v6_hip",
+          "report": "sister_wardrobe_QA.json",
+          "sha256": "45a9fabc94c1a7931ba5ee03a93689335226482f42067e6c4227a5d862ca4b6c",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_v7_back",
+          "report": "sister_wardrobe_QA.json",
+          "sha256": "d3cacc69d4a66e3ad8eed472d66300894e5c051d17e6ae93342e8a8e29459524",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "spy",
+      "native_file": "native/spy_formula_final.blend",
+      "native_bytes": 3757315,
+      "native_sha256": "fb8df28f8e3c297bae353709732b43b34ade1f2aa11d5327b4b377a8db419f78",
+      "native_git_blob": "ffe2ef0fd0e810ea10257d3810e5eaa1575ea830",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/spy.svg",
+        "reference_sha256": "2f6a021cc52022878e48fb1b294a761df7858b25402a53f2c7f1d29132367685",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "20\u201335 (proposal)",
+        "target_height_cm": 174,
+        "native_measured_height_cm": 174.0000000685646,
+        "height_delta_cm": 6.856458867332549e-08,
+        "target_head_ratio": 7.6,
+        "source_authored_skull_length_m": 0.22894736842105265,
+        "source_authored_head_ratio_not_measured": 7.6,
+        "hair_exact_design": "spy_hood",
+        "attire_exact_design": "spy",
+        "exact_palette": [
+          "#424D49",
+          "#655B4B",
+          "#888070"
+        ],
+        "identity_cue": "Concealed scout \u2022 low dark hood, narrow angular cheeks \u2022 matte travel coat \u2022 restrained silhouette; identify by cloak seam rather than villain stereotype",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "spy_wardrobe_QA.json",
+          "sha256": "e57e998543634d95999b88ffafeaa73489b90c65aa32d1fb2598dd4c112b298f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "student",
+      "native_file": "native/student_formula_final.blend",
+      "native_bytes": 3723226,
+      "native_sha256": "3f3f75eed5e6591763c7eb2ea0a1d26eb7b417916533a25d6959e1f476a86b9d",
+      "native_git_blob": "dd631f979556e6c181ee5a77a802bb3e2d2b3118",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/student.svg",
+        "reference_sha256": "e91c89cd79bca5d4d70a93e84fbc84630ff2c6172a9fa97cdcecd97e5a4542f0",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "15\u201318 (proposal A)",
+        "target_height_cm": 163,
+        "native_measured_height_cm": 162.99999414114228,
+        "height_delta_cm": -5.858857718976651e-06,
+        "target_head_ratio": 7.2,
+        "source_authored_skull_length_m": 0.214,
+        "source_authored_head_ratio_not_measured": 7.3831775700934585,
+        "hair_exact_design": "student_flat",
+        "attire_exact_design": "student",
+        "exact_palette": [
+          "#8A9D86",
+          "#DDD0AD",
+          "#766A50"
+        ],
+        "identity_cue": "Academy trainee A, distinguish E001 village students by episode wardrobe \u2022 straight side fringe \u2022 narrow adolescent frame and plain sash",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "student_wardrobe_QA.json",
+          "sha256": "767ab02e375e195c553cdeb7936eec6a90d277d147364cbb7ea347a480f94271",
+          "accepted_geometry": false,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_tunic_isolation",
+          "report": "student_wardrobe_QA.json",
+          "sha256": "7ad7691e1946386918921bcb71e4b188c97017ac96fbc3ce717a69650963a916",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "tata",
+      "native_file": "native/tata_formula_final.blend",
+      "native_bytes": 5757293,
+      "native_sha256": "76d9a112c4657fcae23717b96502ebc3dc30aa234ef8a40504a66ab9cd14bb8c",
+      "native_git_blob": "c22681c72cb730137250cd2f4db903cc68c41d05",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/tata.svg",
+        "reference_sha256": "9f9128c3d1b0472d229f361520581e6f34d36587cda42da4f99ee7cd69fe81ab",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "70s (canon)",
+        "target_height_cm": 158,
+        "native_measured_height_cm": 160.89999441888702,
+        "height_delta_cm": 2.899994418887019,
+        "target_head_ratio": 7.0,
+        "source_authored_skull_length_m": 0.226,
+        "source_authored_head_ratio_not_measured": 7.212389380530973,
+        "hair_exact_design": "elder_stubble",
+        "attire_exact_design": "ascetic",
+        "exact_palette": [
+          "#D5CBB6",
+          "#5D788A",
+          "#796B54"
+        ],
+        "identity_cue": "Stooped slight limp \u2022 white stubble (length unapproved) \u2022 old burn marks \u2022 tied bundle and faded blue shoulder cloth",
+        "observations": "Original vector elder has stooped/limping posture and short white stubble. Earlier native source beard and rigid upright pose do not fully match.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "tata_wardrobe_QA.json",
+          "sha256": "5c46b49e08ee96ec06a50e18aadb64c8851437fc6838b7a04635c2d3676dc515",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "tata_stature_QA.json",
+          "sha256": "fe312142f1fc078bf33b8989e7ac753a58441e6d1ab1972944c6ccede69414e4",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "traveller",
+      "native_file": "native/traveller_formula_final.blend",
+      "native_bytes": 4663062,
+      "native_sha256": "088ac349c1aa8274aa8c3e5f4642bd75a55ed1dcae3c755864e2ae7aa886a6a8",
+      "native_git_blob": "f90f7e156783ce7cdc4b9c1c892a91c26ee9ad36",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/traveller.svg",
+        "reference_sha256": "965ecaebd4f11837d69d399ffe24150c1f485347f8d01a52177db3a47ff3da0d",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "35\u201350 (proposal)",
+        "target_height_cm": 169,
+        "native_measured_height_cm": 169.00001233818605,
+        "height_delta_cm": 1.2338186053284517e-05,
+        "target_head_ratio": 7.3,
+        "source_authored_skull_length_m": 0.23150684931506849,
+        "source_authored_head_ratio_not_measured": 7.3,
+        "hair_exact_design": "traveller_wrap",
+        "attire_exact_design": "traveller",
+        "exact_palette": [
+          "#8E7964",
+          "#776955",
+          "#B8AA8D"
+        ],
+        "identity_cue": "Ash-covered road traveller \u2022 loosely wrapped scarf \u2022 travel ragged tunic and bundled possessions \u2022 anxious drawn cheeks",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "traveller_wardrobe_QA.json",
+          "sha256": "400c6038e273220304f63d25ef0b8eb07216686ca8c446dd926b99983504e472",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "villager",
+      "native_file": "native/villager_formula_final.blend",
+      "native_bytes": 4426931,
+      "native_sha256": "806b3fc3a80c33c6aa8c468e5a70fc5dac472bd2d2b9ab256b078a2b89c21958",
+      "native_git_blob": "a1f585ad30abdc4e7eaaf386de6a8e7fef742189",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/villager.svg",
+        "reference_sha256": "2aaee37a5d83f13bf6f87c1dd0493ada1a7445eca0a0badfc95d7087a070e7f5",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "40\u201350 (proposal A)",
+        "target_height_cm": 164,
+        "native_measured_height_cm": 164.00000659590285,
+        "height_delta_cm": 6.59590284612932e-06,
+        "target_head_ratio": 7.0,
+        "source_authored_skull_length_m": 0.218,
+        "source_authored_head_ratio_not_measured": 7.798165137614679,
+        "hair_exact_design": "part_moustache",
+        "attire_exact_design": "farmer",
+        "exact_palette": [
+          "#BFA983",
+          "#866345",
+          "#4A6655"
+        ],
+        "identity_cue": "Weathered village farmer A \u2022 sturdy waist \u2022 short side part \u2022 cotton dhoti and working shoulder cloth \u2022 dialogue role, not all villagers identical",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "villager_wardrobe_QA.json",
+          "sha256": "00539961961c744b66a4b26f565b62157167173a5b752cb7647950d1ce02082d",
+          "accepted_geometry": false,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "wardrobe_tunic_isolation",
+          "report": "villager_wardrobe_QA.json",
+          "sha256": "eb0f419edde10f0e142e8c797f2efbb8cee9a050f41bf6186e58ea6e26eb9cf4",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "vishakha",
+      "native_file": "native/vishakha_formula_final.blend",
+      "native_bytes": 5136941,
+      "native_sha256": "e8eeaad0c33c4266fbd8791a67599b7661e7fe37eb925a3ddbf28c48eac7b0ea",
+      "native_git_blob": "9b2a4c960cabb247d835194f78dca50ece09e35d",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/vishakha.svg",
+        "reference_sha256": "a95bbe8d40a30ca8075c3029a95b326ff5aa05a2426bf9545973ff02dc73b277",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "30s (canon)",
+        "target_height_cm": 173,
+        "native_measured_height_cm": 173.99998239376956,
+        "height_delta_cm": 0.9999823937695567,
+        "target_head_ratio": 7.8,
+        "source_authored_skull_length_m": 0.216,
+        "source_authored_head_ratio_not_measured": 8.055555555555555,
+        "hair_exact_design": "veil",
+        "attire_exact_design": "scale_armor",
+        "exact_palette": [
+          "#24463E",
+          "#272C30",
+          "#72916A"
+        ],
+        "identity_cue": "Veiled dark braid \u2022 tapered athletic torso \u2022 green-black layered armour \u2022 snake-scale arm tattoo motif \u2022 antidote vial",
+        "observations": "Original green-black scale armor, veil and snake motif. Native shape and panel motif need verified visual refinement.",
+        "user_artist_approval": false
+      },
+      "revision_class": "female source-sheet garment and rear drape candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "vishakha_wardrobe_QA.json",
+          "sha256": "8639991d70dd1dc8176e98f725cfbb7a1f446eae25bdc8345a035e3036e177f1",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "vishakha_armor_QA.json",
+          "sha256": "93c0b37dbe409e295684467d24d21c925e0fd3d78bc024cb9403faffe5e62cba",
+          "accepted_geometry": true,
+          "selected_scope": "Original design three actual curved green chest bands and two shoulder pieces fitted on the actual native torso, true support geometry and own armature weights. Neutral native body and self clearance only; no artistic/global motion approval."
+        },
+        {
+          "stage": "reference_wardrobe",
+          "report": "vishakha_shell_QA.json",
+          "sha256": "2bddac615448be1a92dafeb871abb0985207c99e4da089b6b5567c8ce542a396",
+          "accepted_geometry": true,
+          "selected_scope": "Source-fold shell on own native body topology, exact own source vertex weights. Actual neutral skin/self clearance. Global motion and artistic approval pending."
+        },
+        {
+          "stage": "wardrobe_height_final",
+          "report": "vishakha_stature_QA.json",
+          "sha256": "ab49009605c837be09e12930380d59a428598a107e09ef9a07e6e8bdb3a1056f",
+          "accepted_geometry": true,
+          "selected_scope": "Actual stature matches original WIP sheet target; does not assert correct head/face/physique proportions or user approval."
+        }
+      ],
+      "visual_approval": false
+    },
+    {
+      "role": "wind_master",
+      "native_file": "native/wind_master_formula_final.blend",
+      "native_bytes": 4393601,
+      "native_sha256": "36c4a90091309b78937b1fcb426885cc3ef2f35ce2c18fad078f799907f571d3",
+      "native_git_blob": "c6ccf2181d5d530921d8c8920b80110c5339ccac",
+      "reference": {
+        "reference_path": "production/cast_review_v1/sheets/wind_master.svg",
+        "reference_sha256": "9172f00a1ec7a6b7fbbb1dfb1b8894092f677823fdf62c3137fd3e91b432c26b",
+        "reference_status": "ORIGINAL_VECTOR_CONCEPT_UNAPPROVED_NOT_RIGGED",
+        "age": "50s (proposal)",
+        "target_height_cm": 177,
+        "native_measured_height_cm": 177.0000007202464,
+        "height_delta_cm": 7.202463905287004e-07,
+        "target_head_ratio": 7.7,
+        "source_authored_skull_length_m": 0.22987012987012986,
+        "source_authored_head_ratio_not_measured": 7.7,
+        "hair_exact_design": "wind_wrap",
+        "attire_exact_design": "wind_robe",
+        "exact_palette": [
+          "#C3CFCD",
+          "#688A97",
+          "#60706A"
+        ],
+        "identity_cue": "Vayudurga archer teacher \u2022 long wind-tied cloth streamers \u2022 silver temples \u2022 elongated movement coat \u2022 flag-ribbon motif",
+        "observations": "Source proposal is exact visual reference; current native costume/face/head/hair requires direct art refinement. User rejected V2 as final; no blanket similarity asserted.",
+        "user_artist_approval": false
+      },
+      "revision_class": "independent source wardrobe candidate",
+      "qa_chain": [
+        {
+          "stage": "wardrobe_v3",
+          "report": "wind_master_wardrobe_QA.json",
+          "sha256": "b34945b60d8cda27756fb628cffe87b4368a89caa3f8d8237324330320ac675e",
+          "accepted_geometry": true,
+          "selected_scope": "Actual neutral principal self, body and principal-principal raw overlaps nonincreasing; no zero-baseline trim pair can gain contact. Intended existing decoration intersections monitored separately with measured support-distance stability (95th percentile <=1.5mm, maximum <=6.5mm). No global arbitrary animation or visual approval; all old colors/material borders and mesh topology/rig retained."
+        }
+      ],
+      "visual_approval": false
+    }
+  ]
+}
