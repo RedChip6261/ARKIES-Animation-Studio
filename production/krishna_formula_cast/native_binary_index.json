@@ -99,13 +99,37 @@
       "git_blob": "7255023c48ff1760bba9ef7c939b900ee996373f",
       "bytes": 5225281,
       "repo_path": "production/krishna_formula_cast/assets/native_selected/family_c.blend"
+    },
+    {
+      "role": "family_d",
+      "sha256": "f04aabd68dfbfb0dcc251f4df4a53623dcb3225cadbfa153bf3c8e5a1216a4c1",
+      "git_blob": "5fdfcefd348354b2fdc88721b50cc669a5a619df",
+      "bytes": 4504901,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/family_d.blend"
+    },
+    {
+      "role": "gatekeeper",
+      "sha256": "7e2e7a8189da8e724491e7f6118911c665fc56b7bb7053a1f503de2349623c47",
+      "git_blob": "97de13f4478ce5f19cd3307bc486fb1dc62ef5a3",
+      "bytes": 3476206,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/gatekeeper.blend"
+    },
+    {
+      "role": "guard",
+      "sha256": "04dbedd8789d8e6c70355dd76144c90453d54af13eb26db36c6e0c9c50b6d0d3",
+      "git_blob": "0d8c76a5e03941640c13b8a080584cb27e6a209e",
+      "bytes": 3698144,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/guard.blend"
+    },
+    {
+      "role": "guru",
+      "sha256": "a326e4906e8ed97e5a83d74974e8f1c362e34ed14e011e5f30fb0099d8d059ff",
+      "git_blob": "0fff23ad52daab3253b60ad38cc28ecc12034be9",
+      "bytes": 4221938,
+      "repo_path": "production/krishna_formula_cast/assets/native_selected/guru.blend"
     }
   ],
   "pending": [
-    "family_d",
-    "gatekeeper",
-    "guard",
-    "guru",
     "healer",
     "ila",
     "kalanemi",
