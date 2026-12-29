@@ -1,0 +1,76 @@
+name: Cinematic walk native visual gate
+on:
+  push:
+    branches: [codezero/cinematic-walk-remake]
+    paths: ['production/cinematic_walk/**', '.github/workflows/cinematic-walk-gate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52571125787
+          name: native-wardrobe-details
+          path: native-source
+      - name: Official CPU Blender
+        run: |
+          curl --retry 3 --fail --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Reconstruct anatomy, timing, environment and reopen QA
+        run: |
+          mkdir -p scene
+          test -f native-source/karthik/karthik_waist.blend
+          blender -b native-source/karthik/karthik_waist.blend -t 4 -P production/cinematic_walk/build_cinematic.py -- scene/base.blend
+          blender -b scene/base.blend -t 4 -P production/cinematic_walk/refine_environment.py -- scene/scene.blend
+          blender -b scene/scene.blend -t 4 -P production/cinematic_walk/qa_cinematic.py -- scene/base.json scene/qa.json
+          test -f scene/qa.json
+          rm scene/base.blend
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-native-scene
+          path: scene/
+          retention-days: 30
+  visual:
+    needs: native
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: establish-walk
+            frames: '1,24,40,64,92,116'
+          - label: run
+            frames: '137,156,174,198,218'
+          - label: settle
+            frames: '236,258,272,288'
+          - label: transition-motion
+            frames: '125,126,127,128,129,130,131,132,133,134,135,136'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: cinematic-native-scene
+          path: scene
+      - name: Official CPU Blender
+        run: |
+          curl --retry 3 --fail --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native render
+        run: |
+          blender -b scene/scene.blend -t 4 -P production/cinematic_walk/render_frames.py -- frames '${{ matrix.frames }}' 40 16 oidn
+          test "$(find frames -name '*.png' | wc -l)" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-test-${{ matrix.label }}
+          path: frames/
+          retention-days: 30
