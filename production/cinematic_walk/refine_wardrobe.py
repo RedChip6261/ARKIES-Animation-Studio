@@ -77,5 +77,11 @@ for v in pants.data.vertices:
  w=sm((z-.99)/.065)
  d=Vector((x,y+.025,0))
  if w>0 and d.length>1e-8:v.co+=d.normalized()*.003*w
+# Hip flex compresses the original tight trouser front. Give its upper
+# thigh panel genuine longitudinal ease below the free waistband.
+for v in pants.data.vertices:
+ x,y,z=v.co
+ w=sm((z-.83)/.115)*(1-sm((z-1.025)/.030))*sm((-.025-y)/.055)
+ if w>0:v.co.y-=.018*w
 pants.data.update()
 target=sys.argv[sys.argv.index('--')+1];bpy.ops.wm.save_as_mainfile(filepath=target,copy=True,compress=True)
