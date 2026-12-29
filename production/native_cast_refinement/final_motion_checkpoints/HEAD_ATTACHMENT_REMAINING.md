@@ -1,0 +1,7 @@
+# Complete remaining native head-attachment audit
+15 additional actual native sources inspected (Student, Boy, Ammamma, four sari roles, four axial roles, Dronavarma, Elder, Healer, Ila). Student and Boy each had 9 facial/hair overlays incorrectly bound to Pelvis; changed only vertex-group name to Head using the existing corrected builder rule. Remaining 12 sources with Sunforge overlays were correctly attached; Ammamma exact source has none, unchanged. Prior 20 native roles already checked, for a total of 35 scoped native candidates. Ten roles total required the binding repair; the two approved leads remain untouched.
+- Student: 49-frame head-local maximum 4.547→0.000685 mm; isolated ±25° tilt 67.527→0.000534 mm.
+- Boy: 49-frame 4.483→0.000480 mm; isolated ±25° tilt 67.055→0.000292 mm.
+- Reopened six poses, preserved six actual blink shapes and verified their movement at explicit 0 and 1 (eye/lash 15–16mm; lower lid 3–4mm).
+- Actual rendered portraits before/after show missing eye and floating hair corrected. Faces still need art refinement; this does not approve the design or the whole wardrobe.
+- Combined native archive `ARKIES_Student_Boy_FacialRig_Native49.zip` 12,695,032 B, SHA256 b92289360f99a35f50c33d89e3b019bd743303e7fe67ee27beb7580664a808be. Library ID libfile_c8a9c8bac3b081918ee119af46f509de. Exact head-local results and source names in head_attachment_remaining_summary.json.
