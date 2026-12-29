@@ -182,8 +182,11 @@ for frame in range(1,N+1):
  for b in arm.pose.bones:b.matrix_basis=basis[b.name]
  root=arm.pose.bones['Pelvis'];m=R['Pelvis'].copy();m.translation+=Vector((.016*sin(phi)*phase,-path(t),root_heights[frame-1]))
  root.matrix=m
- for name,rot in {'Spine':(-3.0*phase-7.0*run,0,1.8*sin(phi)*phase),'Chest':(-2.5*phase-5*run,2.8*sin(phi)*phase,2.4*sin(phi+.2)*phase),'Head':(2.5*phase+3.5*run,-1.2*sin(phi)*phase,-.7*sin(phi)*phase)}.items():
-  b=arm.pose.bones[name];b.matrix_basis=basis[name]@Euler(tuple(math.radians(x)for x in rot),'XYZ').to_matrix().to_4x4()
+ # Use armature-world X, not bone-local Euler X (which leaned backward).
+ # Forward -Y locomotion requires positive X tilt of the upright Z axis.
+ for name,angle,twist in [('Spine',2.0*phase+5.0*run,1.2*sin(phi)*phase),('Chest',1.0*phase+4.0*run,2.4*sin(phi+.2)*phase),('Head',-2.5*phase-5.0*run,-.7*sin(phi)*phase)]:
+  b=arm.pose.bones[name];bpy.context.view_layer.update()
+  m=b.matrix.copy();q=Matrix.Rotation(math.radians(angle),4,'X')@Matrix.Rotation(math.radians(twist),4,'Z')@m;q.translation=m.translation;b.matrix=q
  bpy.context.view_layer.update()
  rec={'frame':frame,'t':t,'speed':v,'feet':{}}
  for s,sgn in [('L',1),('R',-1)]:
@@ -204,7 +207,7 @@ for frame in range(1,N+1):
   u=Vector((sgn*(.22+.27*run),-swing*(.36+.14*run),-1.)).normalized();el=h+u*b.length
   b.matrix=orient(R[s+'UpperArm'],h,el);bpy.context.view_layer.update()
   # The forearm points forward in the run, with natural delayed swing.
-  uy=-(.10+.92*run)-sgn*.22*phase*cos(phi+.28)
+  uy=-(.10+.78*run)-sgn*.38*phase*cos(phi+.28)
   lower=Vector((sgn*(.13+.16*run),uy,-(1-.78*run))).normalized();wr=el+lower*fore.length
   fore.matrix=orient(R[s+'Forearm'],el,wr);bpy.context.view_layer.update()
   hh=fore.matrix.to_quaternion()@R[s+'Forearm'].to_quaternion().inverted()@R[s+'Hand'].to_quaternion()

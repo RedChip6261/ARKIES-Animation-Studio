@@ -1,0 +1,66 @@
+name: Cinematic walk final native CPU render
+on:
+  push:
+    branches: [codezero/cinematic-walk-remake]
+    paths: ['.github/workflows/cinematic-walk-final.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  render:
+    timeout-minutes: 100
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: REPLACE_VERIFIED_GATE_RUN_ID
+          name: cinematic-native-scene
+          path: scene
+      - name: Official CPU Blender
+        run: |
+          curl --retry 3 --fail --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Full native final frames
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          start=$((SHARD*18+1)); end=$((start+17))
+          frames=$(seq -s, "$start" "$end")
+          blender -b scene/scene.blend -t 4 -P production/cinematic_walk/render_frames.py -- frames "$frames" 100 24 oidn
+          test "$(find frames -name '*.png' | wc -l)" -eq 18
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-final-shard-${{ matrix.shard }}
+          path: frames/
+          retention-days: 14
+  encode:
+    needs: render
+    timeout-minutes: 30
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cinematic-final-shard-*
+          path: frames
+          merge-multiple: true
+      - name: Verify 288 unique frame paths and encode silent native master
+        run: |
+          test "$(find frames -name '*.png' | wc -l)" -eq 288
+          for i in $(seq 1 288); do test -f "frames/$(printf f%04d.png "$i")"; done
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p encoded
+          ffmpeg -hide_banner -loglevel error -framerate 24 -i frames/f%04d.png -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -movflags +faststart -an encoded/cinematic_native_silent.mp4
+          ffprobe -v error -show_streams -show_format -of json encoded/cinematic_native_silent.mp4 > encoded/probe.json
+          sha256sum encoded/cinematic_native_silent.mp4 > encoded/sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-final-encoded
+          path: encoded/
+          retention-days: 30

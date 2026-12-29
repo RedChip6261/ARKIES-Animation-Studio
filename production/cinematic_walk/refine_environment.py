@@ -119,6 +119,11 @@ dot=n.new('ShaderNodeVectorMath');dot.operation='DOT_PRODUCT';l.new(tc.outputs['
 sunmask=n.new('ShaderNodeMath');sunmask.operation='GREATER_THAN';sunmask.inputs[1].default_value=.9992;l.new(dot.outputs['Value'],sunmask.inputs[0]);add=n.new('ShaderNodeMixRGB');add.blend_type='MIX';l.new(sunmask.outputs[0],add.inputs[0]);l.new(ram.outputs['Color'],add.inputs[1]);add.inputs[2].default_value=(3.9,2.5,1.15,1)
 cam_bg=n.new('ShaderNodeBackground');cam_bg.inputs['Strength'].default_value=.9;l.new(add.outputs[0],cam_bg.inputs['Color']);lp=n.new('ShaderNodeLightPath');mx=n.new('ShaderNodeMixShader');l.new(lp.outputs['Is Camera Ray'],mx.inputs[0]);l.new(bg.outputs[0],mx.inputs[1]);l.new(cam_bg.outputs[0],mx.inputs[2]);out=n.new('ShaderNodeOutputWorld');l.new(mx.outputs[0],out.inputs['Surface']);s.world=world
 bpy.ops.object.light_add(type='SUN',location=(8,-4,6));sun=bpy.context.object;sun.name='Warm low-angle sunlight';sun.data.energy=2.15;sun.data.angle=math.radians(4);sun.data.color=(1,.79,.53);sun.rotation_euler=(Vector((0,0,0))-sun.location).to_track_quat('-Z','Y').to_euler()
+# Visible distant sunset disk as actual scene geometry; non-lighting because
+# directional sun and physical sky already supply illumination.
+bpy.ops.mesh.primitive_uv_sphere_add(segments=48,ring_count=24,radius=2.25,location=(84,-7,14.2))
+disc=bpy.context.object;disc.name='Distant golden sun disk';dm=bpy.data.materials.new('Warm solar disk emission');dm.use_nodes=True;nn=dm.node_tree.nodes;nn.clear();ee=nn.new('ShaderNodeEmission');ee.inputs['Color'].default_value=(1.0,.57,.19,1);ee.inputs['Strength'].default_value=4.0;oo=nn.new('ShaderNodeOutputMaterial');dm.node_tree.links.new(ee.outputs[0],oo.inputs['Surface']);disc.data.materials.append(dm)
+disc.visible_diffuse=False;disc.visible_glossy=False;disc.visible_shadow=False;disc.visible_transmission=False;disc.visible_volume_scatter=False
 # Large area fill rides the camera/actor path, representing indirect daylight.
 bpy.ops.object.light_add(type='AREA',location=(-4,-3,4));fill=bpy.context.object;fill.name='Soft sky bounce | tracking';fill.data.energy=330;fill.data.size=7;fill.data.color=(.72,.82,1);fill.rotation_mode='QUATERNION'
 for f in range(1,289,4):
