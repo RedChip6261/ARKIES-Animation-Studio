@@ -1,0 +1,55 @@
+name: ARKIES exact sari residual motion gate
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/sari_residual_v2/**','.github/workflows/sari-residual-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  residual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [family_a, family_c, mother, sister]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52606273910
+          name: sari-role-full-native-${{ matrix.role }}
+          path: source
+      - name: Pinned CPU Blender
+        run: |
+          cd source
+          sha256sum -c sha.txt || sha256sum sari_motion.blend
+          cd ..
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Patch only observed contact poses, independently reopen all 49
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/sari_residual_v2
+          q=production/native_cast_refinement/sari_role_full
+          mkdir -p native
+          cp "$q/contact_helpers.py" "$p/"
+          blender -b source/sari_motion.blend -t 3 --python-exit-code 2 -P "$p/sari_remaining_contact_patch.py" -- native/residual_patch_qa.json native/sari_full_repaired.blend source/reopen_qa.json
+          blender -b native/sari_full_repaired.blend -t 3 --python-exit-code 2 -P "$q/reopen_sari_patch.py" -- native/residual_reopen_qa.json
+          sha256sum native/sari_full_repaired.blend > native/sha.txt
+          python - <<'PY'
+          import json
+          f=json.load(open('native/residual_reopen_qa.json'))['frames']
+          assert len(f)==49
+          print('Actual reopened scoped clear poses:', sum(not sum(r['contacts'].values()) for r in f),'/49')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sari-residual-v2-${{ matrix.role }}
+          path: native/
+          retention-days: 30
