@@ -1,0 +1,66 @@
+name: ARKIES remaining native cast motion audit
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/broad_motion/**', '.github/workflows/broad-native-motion.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  motion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: baseline0
+            run: 52568798006
+            artifact: native-wardrobe-shard-0
+          - group: latest-detail
+            run: 52571125787
+            artifact: native-wardrobe-details
+          - group: baseline2
+            run: 52568798006
+            artifact: native-wardrobe-shard-2
+          - group: latest-accessory
+            run: 52573894389
+            artifact: native-motion-and-accessory-qa
+          - group: baseline3
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+          - group: retry1
+            run: 52569202703
+            artifact: native-wardrobe-shard-1
+          - group: baseline1
+            run: 52568798006
+            artifact: native-wardrobe-shard-1
+          - group: retry0
+            run: 52569202703
+            artifact: native-wardrobe-shard-0
+          - group: retry2
+            run: 52569202703
+            artifact: native-wardrobe-shard-2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: CPU Blender
+        run: |
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual independent native gait for all roles in group
+        run: python production/native_cast_refinement/broad_motion/run_role_motion_group.py '${{ matrix.group }}' source role-results "$(which blender)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-gait-audit-${{ matrix.group }}
+          path: |
+            role-results/**/*.json
+            role-results/**/*.log
+            role-results/**/*.txt
+          retention-days: 30
