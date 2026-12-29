@@ -1,0 +1,62 @@
+name: ARKIES elderly axial garment motion repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/lower_motion/**', '.github/workflows/axial-lower-motion.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: elder
+            artifact: native-wardrobe-shard-2
+            sha: 35d8936b5e4b0a057a4e4ddee9f2468086e17bd1a290ca9025d267fee4baa739
+          - role: healer
+            artifact: native-wardrobe-shard-2
+            sha: 7e112c30000fa86f68e9e6c8d200a8ba29d2750ef2206a2734e014f12bdbabbf
+          - role: tata
+            artifact: native-wardrobe-shard-3
+            sha: 6eb1859c4b8a5b66e97b8fcefa8f23e498076bbc999eefa95f8c8163f84ded91
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52568798006
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: CPU Blender and exact source
+        env:
+          ROLE: ${{ matrix.role }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          echo "$SHA  source/$ROLE/${ROLE}_wardrobe_refined.blend" | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Independent native gait and coherent lower cloth tests
+        env:
+          ROLE: ${{ matrix.role }}
+        run: |
+          p=production/native_cast_refinement/lower_motion
+          mkdir -p result
+          blender -b "source/$ROLE/${ROLE}_wardrobe_refined.blend" -t 4 -P "$p/generic_native_ik_walk.py" -- result/walk.blend
+          test -s result/walk.blend
+          blender -b result/walk.blend -t 4 -P "$p/coherent_lower_skirt.py" -- result/lower_qa.json
+          test -s result/lower_qa.json
+          python - <<'PY'
+          import json
+          q=json.load(open('result/lower_qa.json'));assert len(q['frames'])==9
+          print('Lower-body contact-clear poses',sum(x['after'][0]==0 for x in q['frames']),'of 9')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axial-native-lower-${{ matrix.role }}
+          path: result/
+          retention-days: 30
