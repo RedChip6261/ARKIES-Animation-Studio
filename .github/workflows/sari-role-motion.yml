@@ -1,0 +1,75 @@
+name: ARKIES independent sari-role motion validation
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/role_motion/**', '.github/workflows/sari-role-motion.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: family_a
+            artifact: native-wardrobe-shard-3
+            sha: 52305be549a93384c2a3f11bf157e225de7b5e79df8b303a3e65b4dcdd205d08
+          - role: family_c
+            artifact: native-wardrobe-shard-1
+            sha: 20a2cc4bc09add9b064590ff73d61149bc27309128a06d104b1dbc9dd983fe08
+          - role: mother
+            artifact: native-wardrobe-shard-2
+            sha: 79fb9ef9e343f4ff6214b6d652ea80214330e838b0ffe070ecc018b7887a8d33
+          - role: sister
+            artifact: native-wardrobe-shard-0
+            sha: 5ddd5531e071f52c2fc58e9bb5d6d2f98a593ebb8ef297bc83d0bf72256bff54
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52568798006
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: Verify exact native role and install pinned Blender
+        env:
+          ROLE: ${{ matrix.role }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          echo "$SHA  source/$ROLE/${ROLE}_wardrobe_refined.blend" | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Each role has its own actual rig gait and C++ cloth drive
+        env:
+          ROLE: ${{ matrix.role }}
+        run: |
+          p=production/native_cast_refinement/role_motion
+          mkdir -p role
+          blender -b "source/$ROLE/${ROLE}_wardrobe_refined.blend" -t 4 -P "$p/actual_ik_walk.py" -- role/walk.blend
+          test -s role/walk.blend
+          python "$p/prepare_drive.py" role/walk.json role/drive.txt
+          g++ -O3 -std=c++17 "$p/native_modal.cpp" -o modal
+          ./modal role/drive.txt role/modal.bin > role/modal_qa.json
+          blender -b role/walk.blend -t 4 -P "$p/role_coherent_membrane.py" -- role/modal.bin role/pose_qa.json
+          test -s role/pose_qa.json
+          python - <<'PY'
+          import json
+          q=json.load(open('role/pose_qa.json'))
+          assert q['tested']==9
+          print('Actual role clear poses',q['passed'],'of',q['tested'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sari-role-motion-${{ matrix.role }}
+          path: |
+            role/walk.blend
+            role/walk.json
+            role/modal.bin
+            role/modal_qa.json
+            role/pose_qa.json
+            role/*.npz
+          retention-days: 30
