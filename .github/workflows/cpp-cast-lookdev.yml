@@ -1,0 +1,47 @@
+name: ARKIES native cast C++ look development
+on:
+  push:
+    branches: ['codezero/cpp-cast-lookdev-20261229']
+  workflow_dispatch:
+    inputs:
+      roles:
+        description: 'Comma-separated roles or all'
+        default: 'all'
+        required: false
+permissions:
+  contents: read
+jobs:
+  native-look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/krishna_formula_cast/wardrobe_review_v3
+            production/cpp_cast_lookdev
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow
+      - name: Install pinned Blender 4.3.2
+        run: |
+          mkdir -p "$RUNNER_TEMP/arkies-blender"
+          curl --retry 3 -fsSL https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o "$RUNNER_TEMP/arkies-blender.tar.xz"
+          sha256sum "$RUNNER_TEMP/arkies-blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/arkies-blender.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/arkies-blender"
+          "$RUNNER_TEMP/arkies-blender/blender" --version
+      - name: Render actual native characters
+        env:
+          REQUEST_ROLES: ${{ inputs.roles || 'lakshmi,ila,devadatta' }}
+        run: python production/cpp_cast_lookdev/run_lookdev.py --blender "$RUNNER_TEMP/arkies-blender/blender" --roles "$REQUEST_ROLES" --workers 2
+      - name: Archive actual rendered review and QA
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cpp-cast-look-review
+          path: |
+            cpp-cast-review/**/*.jpg
+            cpp-cast-review/**/*.json
+            cpp-cast-review/**/*.log
+          if-no-files-found: error
