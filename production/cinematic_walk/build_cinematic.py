@@ -207,11 +207,11 @@ for frame in range(1,N+1):
   # Opposing swing advances the front elbow and retracts the back elbow;
   # elbow flex is applied relative to the humerus, not a fixed world-forward wrist.
   shoulder_angle=math.radians((24+27*run)*swing)
-  u=Vector((sgn*(.20+.10*run),-math.sin(shoulder_angle),-math.cos(shoulder_angle))).normalized();el=h+u*b.length
+  u=Vector((sgn*(.24+.30*run),-math.sin(shoulder_angle),-math.cos(shoulder_angle))).normalized();el=h+u*b.length
   b.matrix=orient(R[s+'UpperArm'],h,el);bpy.context.view_layer.update()
   flex=math.radians(8*phase+78*run+7*phase*cos(phi+.28)*sgn)
   lower=Matrix.Rotation(-flex,3,'X')@u
-  lower.x=sgn*(.09+.03*run);lower.normalize();wr=el+lower*fore.length
+  lower.x=sgn*(.16+.18*run);lower.normalize();wr=el+lower*fore.length
   fore.matrix=orient(R[s+'Forearm'],el,wr);bpy.context.view_layer.update()
   hh=fore.matrix.to_quaternion()@R[s+'Forearm'].to_quaternion().inverted()@R[s+'Hand'].to_quaternion()
   M=hh.to_matrix().to_4x4();M.translation=wr;hand.matrix=M
