@@ -59,6 +59,18 @@ def core_skin(o):
   changed+=1
  print('Core axial skin binding',o.name,changed,flush=True)
 core_skin(body);core_skin(shirt);core_skin(pants)
+# Two residual rib/side contacts only occurred during running. Animate
+# a small fabric-ease shape so standing and walking geometry stay unchanged.
+if not shirt.data.shape_keys:shirt.shape_key_add(name='Basis')
+ease=shirt.shape_key_add(name='Run rib fabric ease')
+for v in shirt.data.vertices:
+ x,y,z=v.co
+ w=sm((abs(x)-.085)/.045)*(1-sm((abs(x)-.158)/.055))*sm((z-1.22)/.075)*(1-sm((z-1.36)/.075))
+ d=Vector((x,y+.025,0))
+ if w>0 and d.length>1e-8:ease.data[v.index].co+=d.normalized()*.006*w
+for f,v in [(1,0.),(118,0.),(135,1.),(219,1.),(236,0.),(288,0.)]:
+ ease.value=v;ease.keyframe_insert(data_path='value',frame=f)
+shirt.data.update()
 # Free upper trouser waistband from skin during hip flex, keeping lower legs unchanged.
 for v in pants.data.vertices:
  x,y,z=v.co

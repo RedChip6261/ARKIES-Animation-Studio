@@ -31,7 +31,7 @@ jobs:
           blender -b native-source/karthik/karthik_waist.blend -t 4 -P production/cinematic_walk/build_cinematic.py -- scene/base.blend
           blender -b scene/base.blend -t 4 -P production/cinematic_walk/refine_environment.py -- scene/env.blend
           blender -b scene/env.blend -t 4 -P production/cinematic_walk/refine_wardrobe.py -- scene/scene.blend
-          blender -b scene/scene.blend -t 4 -P production/cinematic_walk/qa_cinematic.py -- scene/base.json scene/qa.json
+          blender -b scene/scene.blend -t 4 -P production/cinematic_walk/qa_cinematic.py -- scene/base.json scene/qa.json --all
           test -f scene/qa.json
           rm scene/base.blend scene/env.blend
       - uses: actions/upload-artifact@v4
