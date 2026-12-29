@@ -1,0 +1,701 @@
+{
+  "summary": "Internal checkpoint: all 35 human garments changed and zero new neutral principal intersection pairs; not production approved, existing overlap and motion issues remain. Locked Krishna/Shiva unchanged, Chinni garment N/A.",
+  "native_phase_1_artifacts": [
+    18166230368,
+    18165835606,
+    18165292047,
+    18164407094,
+    18164314439,
+    18164174515,
+    18162919752
+  ],
+  "moved_vertices": 779836,
+  "roles": [
+    {
+      "role": "announcer",
+      "source_sha256": "68e838acadbf5aee3f811da069a6294bff1d2f63fb6bd10bad12b199b4114a5d",
+      "derived_sha256": "ab228ffc865a9f69271ef65c223b2f28a82eb13ae29565115f61ff0d5b9548cd",
+      "native_reopen_sha256": "ab228ffc865a9f69271ef65c223b2f28a82eb13ae29565115f61ff0d5b9548cd",
+      "moved_vertices": 29119,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "attendant",
+      "source_sha256": "266f73ae80a6fb108c34ec9244c4f1cfcbe2c4420b117a251f9adc5872dbe2ac",
+      "derived_sha256": "5523f6a63d9076c248af9d4f6c3018027130dde4ddf81413b4c46be84632f002",
+      "native_reopen_sha256": "5523f6a63d9076c248af9d4f6c3018027130dde4ddf81413b4c46be84632f002",
+      "moved_vertices": 4133,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "boatman",
+      "source_sha256": "edc2a638ad0fdd0ec3fe22e4f80cf8d886eda740abf30c93eeaad6a5871d7287",
+      "derived_sha256": "419a75c1db26e43b69b16da344e48568c8acda9f4b99d14c45c2d7409c708f15",
+      "native_reopen_sha256": "419a75c1db26e43b69b16da344e48568c8acda9f4b99d14c45c2d7409c708f15",
+      "moved_vertices": 31532,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "boy",
+      "source_sha256": "f465a25e09ca4a24ac2e8a4c0b1b8ac116109f6e475ed717acb9ba47316bf858",
+      "derived_sha256": "022b459ee12eaf6c48248ee29ce2988eb86a183d04871b291d58937b6ae28f2b",
+      "native_reopen_sha256": "022b459ee12eaf6c48248ee29ce2988eb86a183d04871b291d58937b6ae28f2b",
+      "moved_vertices": 3951,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "child",
+      "source_sha256": "9713f67489b27e0af97b513ff9e31fa29f6479d65bc62f172c9555209ec42fcf",
+      "derived_sha256": "ed8883abbaf5d5c40dd60e13933fb1ea0dfafb0051c3c6e27a320c9291ef483b",
+      "native_reopen_sha256": "ed8883abbaf5d5c40dd60e13933fb1ea0dfafb0051c3c6e27a320c9291ef483b",
+      "moved_vertices": 12658,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "chinni",
+      "source_sha256": "11d2b3eca0a3a9b798303171946d2e9e55f56c528db66af45920f2ea8563dd16",
+      "derived_sha256": null,
+      "native_reopen_sha256": "11d2b3eca0a3a9b798303171946d2e9e55f56c528db66af45920f2ea8563dd16",
+      "moved_vertices": 0,
+      "new_neutral_intersection_pairs": null
+    },
+    {
+      "role": "competitor",
+      "source_sha256": "bdb545ff7b7c0bf91dc7343008a819a2e78772961902fd9c49c8ac71e37cb6f9",
+      "derived_sha256": "f8dd649dd2f0d87467b0b61d700d661938148aed602374e9a376ad351ae4c28d",
+      "native_reopen_sha256": "f8dd649dd2f0d87467b0b61d700d661938148aed602374e9a376ad351ae4c28d",
+      "moved_vertices": 7578,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "delegate",
+      "source_sha256": "f34bfe5e4db2f9f925909c650b12983ebfd1a1baa539612ceffcc2c6c0c15e78",
+      "derived_sha256": "2a2ae81c7a7a9246e09887196af3ba70ad5ec7ec6dc3de5931cf0c9bdd420d42",
+      "native_reopen_sha256": "2a2ae81c7a7a9246e09887196af3ba70ad5ec7ec6dc3de5931cf0c9bdd420d42",
+      "moved_vertices": 29029,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "devadatta",
+      "source_sha256": "fa8bda1f886b4b9b633f69207d13d299075947ccdbee030107eac4d8d423c5f7",
+      "derived_sha256": "145b20fc7b35b761358322246b32d938eea63f550cdcb339b7c7e91e1a0cb59f",
+      "native_reopen_sha256": "145b20fc7b35b761358322246b32d938eea63f550cdcb339b7c7e91e1a0cb59f",
+      "moved_vertices": 34865,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "dronavarma",
+      "source_sha256": "b9d767fa60c67860d545646ae367c1e283ca8c4a7d1e899200d33f4f0f04ccae",
+      "derived_sha256": "1b69b77d905348d0f1d697f3f5518cf0c897a9074861aa77901ceb21ecad2040",
+      "native_reopen_sha256": "1b69b77d905348d0f1d697f3f5518cf0c897a9074861aa77901ceb21ecad2040",
+      "moved_vertices": 35331,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "elder",
+      "source_sha256": "fc36394898c768487fcc45275dec10340778ad281b1543b3913c0494062abbbc",
+      "derived_sha256": "35d8936b5e4b0a057a4e4ddee9f2468086e17bd1a290ca9025d267fee4baa739",
+      "native_reopen_sha256": "35d8936b5e4b0a057a4e4ddee9f2468086e17bd1a290ca9025d267fee4baa739",
+      "moved_vertices": 34171,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "family_a",
+      "source_sha256": "a0c618fcd21c5c352fd282e5fde65d684ffb1463cafaa21bdec26944e6bc7992",
+      "derived_sha256": "52305be549a93384c2a3f11bf157e225de7b5e79df8b303a3e65b4dcdd205d08",
+      "native_reopen_sha256": "52305be549a93384c2a3f11bf157e225de7b5e79df8b303a3e65b4dcdd205d08",
+      "moved_vertices": 32880,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "family_b",
+      "source_sha256": "db9f5a47b365be2b953c01b594f7873419a665f1235df55a838b56b03c3a62c8",
+      "derived_sha256": "561d35583930d42410c0e892f17db5857be718d87dea5e79a84f18f1961dccc8",
+      "native_reopen_sha256": "561d35583930d42410c0e892f17db5857be718d87dea5e79a84f18f1961dccc8",
+      "moved_vertices": 18946,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "family_c",
+      "source_sha256": "f5c0d943a6fd2e191e4134fb34ecd7ca18b43193f04dc234d25d0b86317f92c7",
+      "derived_sha256": "20a2cc4bc09add9b064590ff73d61149bc27309128a06d104b1dbc9dd983fe08",
+      "native_reopen_sha256": "20a2cc4bc09add9b064590ff73d61149bc27309128a06d104b1dbc9dd983fe08",
+      "moved_vertices": 32982,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "family_d",
+      "source_sha256": "f97bd68b7f84e2d9b50cf7799989a403c457b351bba8a4ea37db1d1b06f3422b",
+      "derived_sha256": "bf6b55089f19ac12c96e95eec844f472d246ecc67b55f190724c576517c739d1",
+      "native_reopen_sha256": "bf6b55089f19ac12c96e95eec844f472d246ecc67b55f190724c576517c739d1",
+      "moved_vertices": 3166,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "gatekeeper",
+      "source_sha256": "2f0e2fb9ad5e99c45158d042e5b4328d1a36a4e5dc8518ac26f210d3ae6b326d",
+      "derived_sha256": "8ac651ca40dd7740c88bc01968ee19ce58efa701b21f97cc0a3e7b63ca499690",
+      "native_reopen_sha256": "8ac651ca40dd7740c88bc01968ee19ce58efa701b21f97cc0a3e7b63ca499690",
+      "moved_vertices": 18339,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "guard",
+      "source_sha256": "6f0c8dd8d66cb4f81f9a026984f86db98c2c59eaa248d607f269055d9e1cfadf",
+      "derived_sha256": "abb8eb9d0ec55e57493ab2b3bab9ca0ecc8640b02aa2d9859168882b50cbbf21",
+      "native_reopen_sha256": "abb8eb9d0ec55e57493ab2b3bab9ca0ecc8640b02aa2d9859168882b50cbbf21",
+      "moved_vertices": 18777,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "guru",
+      "source_sha256": "f54956185a801d84c029a44587c243e083389d010db4e752a3971f10d31b9574",
+      "derived_sha256": "3eceffc37bb9a98dd8df396180667c39fe4bfe315586eccfc7bac7d7d93c2c34",
+      "native_reopen_sha256": "3eceffc37bb9a98dd8df396180667c39fe4bfe315586eccfc7bac7d7d93c2c34",
+      "moved_vertices": 33191,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "healer",
+      "source_sha256": "dc03df644d66e95126372fb57f7fb9a5301357f55a8eb51a8701a5ff05d040f3",
+      "derived_sha256": "7e112c30000fa86f68e9e6c8d200a8ba29d2750ef2206a2734e014f12bdbabbf",
+      "native_reopen_sha256": "7e112c30000fa86f68e9e6c8d200a8ba29d2750ef2206a2734e014f12bdbabbf",
+      "moved_vertices": 34221,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "ila",
+      "source_sha256": "1fed70bb0b61f8a779bad3a2b81d8c3c7253d4bc039922fceccf1bde3f1f88e2",
+      "derived_sha256": "ed01ceac2a8ad4933c5e151041382af692db3775ada212ca4f1d73c38a84f5af",
+      "native_reopen_sha256": "ed01ceac2a8ad4933c5e151041382af692db3775ada212ca4f1d73c38a84f5af",
+      "moved_vertices": 32889,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "kalanemi",
+      "source_sha256": "11714a0907cba5a1955a8d1104b6fcb02a4584b6efbe96bf6d701c867c3f419e",
+      "derived_sha256": "beb9b2c5fba393cf9531a7dca61a5db6a08c51dac00a7321c36ece85c0d3a9a5",
+      "native_reopen_sha256": "beb9b2c5fba393cf9531a7dca61a5db6a08c51dac00a7321c36ece85c0d3a9a5",
+      "moved_vertices": 16621,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "karthik",
+      "source_sha256": "9063649c4a5ad2d544ead67fe0af784822a11ed01bc3184d8cd77a9446700168",
+      "derived_sha256": "2ac72b3376859596838ad8f40727d738e1f02bc232670342181a033b9fe222ee",
+      "native_reopen_sha256": "2ac72b3376859596838ad8f40727d738e1f02bc232670342181a033b9fe222ee",
+      "moved_vertices": 10155,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "karthik_follower",
+      "source_sha256": "94e99032a85d39744edd960f92ff40cc1ec968280872b1fe8ac23a19175e8e67",
+      "derived_sha256": "13d52e4e313df5af85931609a371567221a66c0342a0378e9bbdf69df4a07f49",
+      "native_reopen_sha256": "13d52e4e313df5af85931609a371567221a66c0342a0378e9bbdf69df4a07f49",
+      "moved_vertices": 3676,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "king",
+      "source_sha256": "d626392846209da914a425a2b8d3c459f192e4c8c8fe2a96b66f4e3a7324956b",
+      "derived_sha256": "c01dab3c77e0ad5a98a555668b4d96431ae79e7006e3028b52d78d22733a42e9",
+      "native_reopen_sha256": "c01dab3c77e0ad5a98a555668b4d96431ae79e7006e3028b52d78d22733a42e9",
+      "moved_vertices": 21153,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "lakshmi",
+      "source_sha256": "44ea02cc1bf151a7cde8b78f4a5769ce25587bf215371d2b4663902d1e908550",
+      "derived_sha256": "ce08964d7113208fe874437f7a2ebbcc57c568dbf61a81932a5f284b3ceef3f2",
+      "native_reopen_sha256": "ce08964d7113208fe874437f7a2ebbcc57c568dbf61a81932a5f284b3ceef3f2",
+      "moved_vertices": 66975,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "messenger",
+      "source_sha256": "33db81fabad15c78fa87b70bf393014d75a09b7d514b4d8b8aca0bb39ea229f1",
+      "derived_sha256": "38b53e8b48de5074caa9fef7d28588124a0d26279c88ff11b6f9a3f876f11e2f",
+      "native_reopen_sha256": "38b53e8b48de5074caa9fef7d28588124a0d26279c88ff11b6f9a3f876f11e2f",
+      "moved_vertices": 12844,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "mother",
+      "source_sha256": "28672e8c01941faf0986d1b4d9fb75b4b1ed424dba980f1831cc0681b93c77f4",
+      "derived_sha256": "79fb9ef9e343f4ff6214b6d652ea80214330e838b0ffe070ecc018b7887a8d33",
+      "native_reopen_sha256": "79fb9ef9e343f4ff6214b6d652ea80214330e838b0ffe070ecc018b7887a8d33",
+      "moved_vertices": 32884,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "scribe",
+      "source_sha256": "ba2756f20785989509b064c59d32bfeeef2e2fe2e113be0b22215c5b97408b40",
+      "derived_sha256": "02705e60e02318e7b3750f853c6c9d963a112a098dcfdfabd2341a1bd6bb42e1",
+      "native_reopen_sha256": "02705e60e02318e7b3750f853c6c9d963a112a098dcfdfabd2341a1bd6bb42e1",
+      "moved_vertices": 29351,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "sister",
+      "source_sha256": "701d4525d0a5642b2bb4e6a26f6ed28b6e0d501ccf4a3113ade20180694a4f79",
+      "derived_sha256": "5ddd5531e071f52c2fc58e9bb5d6d2f98a593ebb8ef297bc83d0bf72256bff54",
+      "native_reopen_sha256": "5ddd5531e071f52c2fc58e9bb5d6d2f98a593ebb8ef297bc83d0bf72256bff54",
+      "moved_vertices": 32881,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "spy",
+      "source_sha256": "fb8df28f8e3c297bae353709732b43b34ade1f2aa11d5327b4b377a8db419f78",
+      "derived_sha256": "573a8ffb6ff3488d830c7f641425760e8ff1806bd7a4d9a176d13d11dc2a79ed",
+      "native_reopen_sha256": "573a8ffb6ff3488d830c7f641425760e8ff1806bd7a4d9a176d13d11dc2a79ed",
+      "moved_vertices": 27926,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "student",
+      "source_sha256": "3f3f75eed5e6591763c7eb2ea0a1d26eb7b417916533a25d6959e1f476a86b9d",
+      "derived_sha256": "34cef7a8f32758498e8f92ff0ff224df68a8fbba1d4e5c4554daa874aa060e7b",
+      "native_reopen_sha256": "34cef7a8f32758498e8f92ff0ff224df68a8fbba1d4e5c4554daa874aa060e7b",
+      "moved_vertices": 2757,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "tata",
+      "source_sha256": "76d9a112c4657fcae23717b96502ebc3dc30aa234ef8a40504a66ab9cd14bb8c",
+      "derived_sha256": "6eb1859c4b8a5b66e97b8fcefa8f23e498076bbc999eefa95f8c8163f84ded91",
+      "native_reopen_sha256": "6eb1859c4b8a5b66e97b8fcefa8f23e498076bbc999eefa95f8c8163f84ded91",
+      "moved_vertices": 32068,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "traveller",
+      "source_sha256": "088ac349c1aa8274aa8c3e5f4642bd75a55ed1dcae3c755864e2ae7aa886a6a8",
+      "derived_sha256": "6a6f5a119c0929306d4e7c0464a44b0ca9bafb07943a1cb4dd7dfbb7f13fb76b",
+      "native_reopen_sha256": "6a6f5a119c0929306d4e7c0464a44b0ca9bafb07943a1cb4dd7dfbb7f13fb76b",
+      "moved_vertices": 5584,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "villager",
+      "source_sha256": "806b3fc3a80c33c6aa8c468e5a70fc5dac472bd2d2b9ab256b078a2b89c21958",
+      "derived_sha256": "6c4bc44b448630a9323837f31db80a3012189f780379a134cc8a1f0ba356f1b8",
+      "native_reopen_sha256": "6c4bc44b448630a9323837f31db80a3012189f780379a134cc8a1f0ba356f1b8",
+      "moved_vertices": 4900,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "vishakha",
+      "source_sha256": "e8eeaad0c33c4266fbd8791a67599b7661e7fe37eb925a3ddbf28c48eac7b0ea",
+      "derived_sha256": "23d27fc3f453967b02a6105e17125c5aeabfdd711f5fde1c193310b745053b46",
+      "native_reopen_sha256": "23d27fc3f453967b02a6105e17125c5aeabfdd711f5fde1c193310b745053b46",
+      "moved_vertices": 2327,
+      "new_neutral_intersection_pairs": 0
+    },
+    {
+      "role": "wind_master",
+      "source_sha256": "36c4a90091309b78937b1fcb426885cc3ef2f35ce2c18fad078f799907f571d3",
+      "derived_sha256": "7c564ce64c923f9924b59a097b5846a8cf855838e124f82d85819db73a930d49",
+      "native_reopen_sha256": "7c564ce64c923f9924b59a097b5846a8cf855838e124f82d85819db73a930d49",
+      "moved_vertices": 29976,
+      "new_neutral_intersection_pairs": 0
+    }
+  ],
+  "waist_refit_results": [
+    {
+      "role": "attendant",
+      "source_sha256": "5523f6a63d9076c248af9d4f6c3018027130dde4ddf81413b4c46be84632f002",
+      "derived_sha256": "a7ef00f856410cdc7b0be3f551ec86c12f063b605f37a2db03467fc4636b2180",
+      "fit_fraction": 0.65,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 31.58655128979576,
+        "Wardrobe \u2022 fitted cloth belt": 10.885862850508476,
+        "Wardrobe \u2022 hem woven border": 23.462980690197327,
+        "Wardrobe \u2022 belt woven edging": 10.562956791712176,
+        "Wardrobe \u2022 tied waist sash": 6.498192683986345
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        11.74667773909157,
+        7.828047465588697
+      ]
+    },
+    {
+      "role": "boy",
+      "source_sha256": "022b459ee12eaf6c48248ee29ce2988eb86a183d04871b291d58937b6ae28f2b",
+      "derived_sha256": "6237960c0fdd63b192bc0c9ecbc88a7a2ae04812267b3ad93d66f3c74cce7a2d",
+      "fit_fraction": 0.8,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 41.39460328022181,
+        "Wardrobe \u2022 fitted cloth belt": 22.22671993622883,
+        "Wardrobe \u2022 hem woven border": 39.10386546739955,
+        "Wardrobe \u2022 belt woven edging": 16.197750975485125,
+        "Wardrobe \u2022 tied waist sash": 11.445585786090634
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        13.05666471186298,
+        7.123385888947453
+      ]
+    },
+    {
+      "role": "child",
+      "source_sha256": "ed8883abbaf5d5c40dd60e13933fb1ea0dfafb0051c3c6e27a320c9291ef483b",
+      "derived_sha256": "9c4b66f1eca755d0e0c10fa8b69e0db14f76d9e3ed8855bbf1ccb3aa13f234b1",
+      "fit_fraction": 0.35,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 16.26469386127966,
+        "Wardrobe \u2022 fitted cloth belt": 10.513401179979308,
+        "Wardrobe \u2022 hem woven border": 7.42443563463537,
+        "Wardrobe \u2022 belt woven edging": 10.220833300130261
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        22.54345490499004,
+        17.238853973515955
+      ]
+    },
+    {
+      "role": "competitor",
+      "source_sha256": "f8dd649dd2f0d87467b0b61d700d661938148aed602374e9a376ad351ae4c28d",
+      "derived_sha256": "5651101537fd772a6cad665561934124cd7c7f7d468d7b58f749a2efed83e6ae",
+      "fit_fraction": 0.8,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 26.82801388199416,
+        "Wardrobe \u2022 fitted cloth belt": 27.789317219108653,
+        "Wardrobe \u2022 hem woven border": 26.776423442876087,
+        "Wardrobe \u2022 belt woven edging": 20.75997620476034,
+        "Wardrobe \u2022 tied waist sash": 21.60675652192684
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        24.397887885628673,
+        9.741151092307893
+      ]
+    },
+    {
+      "role": "karthik_follower",
+      "source_sha256": "13d52e4e313df5af85931609a371567221a66c0342a0378e9bbdf69df4a07f49",
+      "derived_sha256": "e0dc855e368e4a4e9de0e4976da6805c274fe584f3e222bf1225374a64900789",
+      "fit_fraction": 0.1,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 5.06673988604589,
+        "Wardrobe \u2022 fitted cloth belt": 1.7062904583749943,
+        "Wardrobe \u2022 hem woven border": 4.150034649146214,
+        "Wardrobe \u2022 belt woven edging": 1.6452207240463401
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        11.289910752999802,
+        10.718908369471688
+      ]
+    },
+    {
+      "role": "karthik",
+      "source_sha256": "2ac72b3376859596838ad8f40727d738e1f02bc232670342181a033b9fe222ee",
+      "derived_sha256": "8f490883bd99fb746b0afac8d1d4772844e0a493ba3af8de2fb2ffb4307d1c6f",
+      "fit_fraction": 0.65,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 31.666729236761025,
+        "Wardrobe \u2022 fitted cloth belt": 10.518148214336271,
+        "Wardrobe \u2022 hem woven border": 18.750877833195,
+        "Wardrobe \u2022 belt woven edging": 10.150067376574503
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        14.104402688381985,
+        8.876213581357325
+      ]
+    },
+    {
+      "role": "messenger",
+      "source_sha256": "38b53e8b48de5074caa9fef7d28588124a0d26279c88ff11b6f9a3f876f11e2f",
+      "derived_sha256": "7ea52f38368b1d233fa8d7c2d9f57413dae47a136f9d900168a85322b8f0feea",
+      "fit_fraction": 0.1,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 5.144711736075958,
+        "Wardrobe \u2022 fitted cloth belt": 1.7272389317901882,
+        "Wardrobe \u2022 hem woven border": 4.334438567286273,
+        "Wardrobe \u2022 belt woven edging": 1.6450137766202295
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        15.475477975188605,
+        14.526810383377866
+      ]
+    },
+    {
+      "role": "student",
+      "source_sha256": "34cef7a8f32758498e8f92ff0ff224df68a8fbba1d4e5c4554daa874aa060e7b",
+      "derived_sha256": "ce20d0d28c141d194d4c0c30e6ade88312722e6bc2dced44831bbfe26b689939",
+      "fit_fraction": 0.35,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 18.151948429890215,
+        "Wardrobe \u2022 fitted cloth belt": 9.990762490745869,
+        "Wardrobe \u2022 hem woven border": 12.564966216118485,
+        "Wardrobe \u2022 belt woven edging": 7.9591302382669795,
+        "Wardrobe \u2022 tied waist sash": 5.2720945217344815
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        15.219021222764376,
+        5.976805864363367
+      ]
+    },
+    {
+      "role": "traveller",
+      "source_sha256": "6a6f5a119c0929306d4e7c0464a44b0ca9bafb07943a1cb4dd7dfbb7f13fb76b",
+      "derived_sha256": "6c587f1f055422def246f3a22db4b9a0f3806c2fe8a34649b2fbb9458fe81f5b",
+      "fit_fraction": 1.0,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 45.83228761427797,
+        "Wardrobe \u2022 fitted cloth belt": 17.00682026809322,
+        "Wardrobe \u2022 hem woven border": 44.03206163447409,
+        "Wardrobe \u2022 belt woven edging": 15.515700653221948
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        11.264205100830122,
+        5.123600499976622
+      ]
+    },
+    {
+      "role": "villager",
+      "source_sha256": "6c4bc44b448630a9323837f31db80a3012189f780379a134cc8a1f0ba356f1b8",
+      "derived_sha256": "08a6bc76d743e132bab34be12a698b2de2ebbc44f2a7609722bd9631e06b2859",
+      "fit_fraction": 1.0,
+      "new_intersection_pairs": 0,
+      "core_before": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "core_after": {
+        "Wardrobe \u2022 flared continuous woven tunic | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Anatomy \u2022 integrated CC0 body and original head": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 smoothly tailored collar and sleeves": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 physically separated leg fabric": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 flared continuous woven tunic | Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt | Wardrobe \u2022 fitted cloth belt": 0
+      },
+      "max_movement_mm": {
+        "Wardrobe \u2022 flared continuous woven tunic": 56.41418423023348,
+        "Wardrobe \u2022 fitted cloth belt": 25.540683970774374,
+        "Wardrobe \u2022 hem woven border": 56.1765512967587,
+        "Wardrobe \u2022 belt woven edging": 23.16473503995573,
+        "Wardrobe \u2022 tied waist sash": 20.67529894506456
+      },
+      "actual_belt_median_gap_before_after_mm": [
+        15.943991115563202,
+        5.737823704162932
+      ]
+    }
+  ],
+  "motion_solver": "See local and checked-in report. Prototype applied to actual evaluated Ili mesh, no claim of finished animation."
+}

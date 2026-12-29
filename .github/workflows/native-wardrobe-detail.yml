@@ -1,0 +1,55 @@
+name: ARKIES native wardrobe detail refinement
+on:
+  push:
+    branches: ['codezero/native-cast-wardrobe-refinement']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  waist-detail:
+    if: ${{ contains(github.event.head_commit.message, '[detail]') || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/cpp_cast_lookdev
+            production/native_cast_refinement
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52568798006
+          pattern: native-wardrobe-shard-*
+          path: phase1
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52569202703
+          pattern: native-wardrobe-shard-*
+          path: phase1_retry
+      - name: Install pinned Blender
+        run: |
+          mkdir -p "$RUNNER_TEMP/arkies-blender"
+          curl --retry 3 -fsSL https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o "$RUNNER_TEMP/arkies-blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/arkies-blender.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/arkies-blender"
+      - name: Refit actual waist ring and trim from verified derived native files
+        run: |
+          mkdir -p sources
+          mv phase1 phase1_retry sources/
+          python production/native_cast_refinement/run_detail.py sources detailed-cast "$RUNNER_TEMP/arkies-blender/blender"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-wardrobe-details
+          path: |
+            detailed-cast/**/*.jpg
+            detailed-cast/**/*.blend
+            detailed-cast/**/*.json
+            detailed-cast/**/*.log
+          if-no-files-found: error
