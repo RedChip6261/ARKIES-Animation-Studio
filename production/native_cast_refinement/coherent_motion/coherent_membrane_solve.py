@@ -114,7 +114,7 @@ for i in indices:
   if cs:U=selfrelax(U,UF,UE,cs,G)
  no,strain,U1,Q1,result=best
  rec={'frame':i+scene.frame_start,'baseline':scores(base),'coherent_modal_envelope':scores(raw),'solved':result,'passed':sum(result)==0,'edge_strain_score':strain,'iters':hist,'max_native_sari_delta_mm':float(np.linalg.norm(Q1-S,axis=1).max()*1000),'max_choli_delta_mm':float(np.linalg.norm(U1-C0,axis=1).max()*1000)}
- C,CF,CE=geom(case);A,AF,AE=geom(strap);C1,A1,ar=fit_case(C,CF,A,AF,Q1,SF)
+ CV,CF,CE=geom(case);AV,AF,AE=geom(strap);C1,A1,ar=fit_case(CV,CF,AV,AF,Q1,SF)
  ct=tree(C1,CF);at=tree(A1,AF);ut=tree(U1,UF)
  ar.update({'case_body_pairs':len(ct.overlap(bt)),'strap_body_pairs':len(at.overlap(bt)),'case_choli_pairs':len(ct.overlap(ut)),'strap_choli_pairs':len(at.overlap(ut))})
  rec['accessory']=ar
