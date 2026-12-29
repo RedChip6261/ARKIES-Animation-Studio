@@ -1,0 +1,306 @@
+{
+  "source_sha256": "4bf8bb11e9d098ba8ac48de8b7151ccc53f3bbc3b7c13d298634c1a8d1bd8695",
+  "scope": "actual representative native gait, overlap counts include intentional layered garment contacts; no artistic approval",
+  "core_names": [
+    "02 \u2022 Choli",
+    "031 \u2022 Pallu",
+    "033 \u2022 Mango weave",
+    "032 \u2022 Wrapped pleats",
+    "034 \u2022 Hem weave"
+  ],
+  "primary_cloth_names": [
+    "02 \u2022 Choli",
+    "031 \u2022 Pallu",
+    "032 \u2022 Wrapped pleats"
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "body": {
+        "02 \u2022 Choli": 85,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 239,
+        "034 \u2022 Hem weave": 31
+      },
+      "self": {
+        "02 \u2022 Choli": 463,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1029,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 46,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 324,
+      "primary_self_pairs": 463,
+      "primary_between_pairs": 46
+    },
+    {
+      "frame": 7,
+      "body": {
+        "02 \u2022 Choli": 77,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 622,
+        "034 \u2022 Hem weave": 45
+      },
+      "self": {
+        "02 \u2022 Choli": 451,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1030,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 699,
+      "primary_self_pairs": 451,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 13,
+      "body": {
+        "02 \u2022 Choli": 87,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 70,
+        "034 \u2022 Hem weave": 7
+      },
+      "self": {
+        "02 \u2022 Choli": 455,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1029,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 157,
+      "primary_self_pairs": 455,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 19,
+      "body": {
+        "02 \u2022 Choli": 79,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 510,
+        "034 \u2022 Hem weave": 0
+      },
+      "self": {
+        "02 \u2022 Choli": 460,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1030,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 589,
+      "primary_self_pairs": 460,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 25,
+      "body": {
+        "02 \u2022 Choli": 85,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 239,
+        "034 \u2022 Hem weave": 31
+      },
+      "self": {
+        "02 \u2022 Choli": 464,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1031,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 46,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 324,
+      "primary_self_pairs": 464,
+      "primary_between_pairs": 46
+    },
+    {
+      "frame": 31,
+      "body": {
+        "02 \u2022 Choli": 77,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 622,
+        "034 \u2022 Hem weave": 45
+      },
+      "self": {
+        "02 \u2022 Choli": 454,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1031,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 699,
+      "primary_self_pairs": 454,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 37,
+      "body": {
+        "02 \u2022 Choli": 87,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 70,
+        "034 \u2022 Hem weave": 7
+      },
+      "self": {
+        "02 \u2022 Choli": 455,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1030,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 157,
+      "primary_self_pairs": 455,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 43,
+      "body": {
+        "02 \u2022 Choli": 79,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 510,
+        "034 \u2022 Hem weave": 0
+      },
+      "self": {
+        "02 \u2022 Choli": 461,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1031,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 0,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 589,
+      "primary_self_pairs": 461,
+      "primary_between_pairs": 0
+    },
+    {
+      "frame": 49,
+      "body": {
+        "02 \u2022 Choli": 85,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats": 239,
+        "034 \u2022 Hem weave": 31
+      },
+      "self": {
+        "02 \u2022 Choli": 463,
+        "031 \u2022 Pallu": 0,
+        "033 \u2022 Mango weave": 1030,
+        "032 \u2022 Wrapped pleats": 0,
+        "034 \u2022 Hem weave": 44
+      },
+      "between": {
+        "02 \u2022 Choli | 031 \u2022 Pallu": 46,
+        "02 \u2022 Choli | 032 \u2022 Wrapped pleats": 0,
+        "02 \u2022 Choli | 033 \u2022 Mango weave": 0,
+        "02 \u2022 Choli | 034 \u2022 Hem weave": 0,
+        "031 \u2022 Pallu | 032 \u2022 Wrapped pleats": 0,
+        "031 \u2022 Pallu | 033 \u2022 Mango weave": 70,
+        "031 \u2022 Pallu | 034 \u2022 Hem weave": 0,
+        "032 \u2022 Wrapped pleats | 033 \u2022 Mango weave": 0,
+        "032 \u2022 Wrapped pleats | 034 \u2022 Hem weave": 691,
+        "033 \u2022 Mango weave | 034 \u2022 Hem weave": 0
+      },
+      "primary_body_pairs": 324,
+      "primary_self_pairs": 463,
+      "primary_between_pairs": 46
+    }
+  ]
+}
