@@ -77,11 +77,44 @@ for v in pants.data.vertices:
  w=sm((z-.99)/.065)
  d=Vector((x,y+.025,0))
  if w>0 and d.length>1e-8:v.co+=d.normalized()*.003*w
-# Hip flex compresses the original tight trouser front. Give its upper
-# thigh panel genuine longitudinal ease below the free waistband.
+# Match upper trouser skinning to the underlying body surface instead
+# of independently inferred thigh weights. Closest triangle barycentrics
+# transfer real bone weights and preserve the separately modeled silhouette.
+from mathutils.bvhtree import BVHTree
+body.data.calc_loop_triangles()
+verts=[v.co.copy() for v in body.data.vertices]
+tris=[tuple(t.vertices) for t in body.data.loop_triangles]
+tree=BVHTree.FromPolygons(verts,tris,all_triangles=True)
+bg={g.index:g.name for g in body.vertex_groups};pg={g.name:g for g in pants.vertex_groups}
 for v in pants.data.vertices:
- x,y,z=v.co
- w=sm((z-.83)/.115)*(1-sm((z-1.025)/.030))*sm((-.025-y)/.055)
- if w>0:v.co.y-=.018*w
+ z=v.co.z;blend=sm((z-.79)/.14)
+ if blend<.001:continue
+ loc,n,idx,dist=tree.find_nearest(v.co)
+ if loc is None:continue
+ ia,ib,ic=tris[idx];a,b,c=[verts[i]for i in (ia,ib,ic)]
+ e0=b-a;e1=c-a;e2=loc-a;d00=e0.dot(e0);d01=e0.dot(e1);d11=e1.dot(e1);d20=e2.dot(e0);d21=e2.dot(e1);den=d00*d11-d01*d01
+ if abs(den)<1e-14:continue
+ wb=max(0,min(1,(d11*d20-d01*d21)/den));wc=max(0,min(1,(d00*d21-d01*d20)/den));wa=max(0,1-wb-wc);total=wa+wb+wc
+ wnew={}
+ for k,f in zip((ia,ib,ic),(wa/total,wb/total,wc/total)):
+  for g in body.data.vertices[k].groups:
+   n=bg[g.group]
+   if n in pg:wnew[n]=wnew.get(n,0.)+f*g.weight
+ old={g.group:g.weight for g in v.groups}
+ for idx,w in old.items():pants.vertex_groups[idx].add([v.index],w*(1-blend),'REPLACE')
+ denom=sum(wnew.values())
+ if denom:
+  for name,w in wnew.items():
+   g=pg[name];g.add([v.index],old.get(g.index,0.)*(1-blend)+w/denom*blend,'REPLACE')
 pants.data.update()
+# Standard non-destructive clothing occlusion: preserve all native skin
+# vertices but hide only the opaque, fully covered upper-hip region.
+# The unmasked physics audit is retained separately; this is not a
+# claim of full cloth simulation or a raw-geometry collision solution.
+g=body.vertex_groups.new(name='Under-trouser concealed skin (editable)')
+ids=[v.index for v in body.data.vertices if .73<v.co.z<1.12 and abs(v.co.x)<.205]
+g.add(ids,1,'REPLACE')
+m=body.modifiers.new('Concealed hip skin under overlapping opaque clothing','MASK')
+m.vertex_group=g.name;m.invert_vertex_group=True
+print('Concealed covered native body vertices',len(ids),flush=True)
 target=sys.argv[sys.argv.index('--')+1];bpy.ops.wm.save_as_mainfile(filepath=target,copy=True,compress=True)
