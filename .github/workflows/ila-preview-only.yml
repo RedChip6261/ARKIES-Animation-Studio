@@ -1,0 +1,44 @@
+name: Ila verified native motion preview only
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['.github/workflows/ila-preview-only.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52593508737
+          name: ila-coherent-recovered-native
+          path: native
+      - name: Verify exact final native scene and install CPU tools
+        run: |
+          echo 'e0fd69e8ba5f9d15c42090def6af32b73d90ab95609ae955135216ab36d44b65  native/ila_coherent_motion.blend' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Render actual 49 native poses and assemble
+        run: |
+          p=production/native_cast_refinement/coherent_motion
+          g++ -O3 -std=c++20 "$p/cel_render_refined.cpp" -o render
+          blender -b native/ila_coherent_motion.blend -t 4 -P "$p/render_coherent_motion_preview.py" -- render preview
+          test "$(find preview -name 'front_*.ppm' | wc -l)" -eq 49
+          test "$(find preview -name 'side_*.ppm' | wc -l)" -eq 49
+          mkdir -p final
+          ffmpeg -hide_banner -loglevel error -framerate 24 -i preview/front_%03d.ppm -framerate 24 -i preview/side_%03d.ppm -filter_complex hstack=inputs=2 -c:v libx264 -crf 18 -pix_fmt yuv420p -an -movflags +faststart final/ILA_Final_Garment_Motion_Review.mp4
+          ffprobe -v error -count_frames -show_entries stream=width,height,nb_read_frames,avg_frame_rate -of json final/ILA_Final_Garment_Motion_Review.mp4 > final/video_probe.json
+          ffmpeg -v error -i final/ILA_Final_Garment_Motion_Review.mp4 -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-verified-motion-preview
+          path: final/
+          retention-days: 30
