@@ -204,11 +204,14 @@ for frame in range(1,N+1):
   # Upper arm and elbow swing independently; forearm flex increases with speed.
   b=arm.pose.bones[s+'UpperArm'];fore=arm.pose.bones[s+'Forearm'];hand=arm.pose.bones[s+'Hand']
   h=b.head.copy();swing=sgn*cos(phi)*phase
-  u=Vector((sgn*(.22+.27*run),-swing*(.36+.14*run),-1.)).normalized();el=h+u*b.length
+  # Opposing swing advances the front elbow and retracts the back elbow;
+  # elbow flex is applied relative to the humerus, not a fixed world-forward wrist.
+  shoulder_angle=math.radians((24+27*run)*swing)
+  u=Vector((sgn*(.20+.10*run),-math.sin(shoulder_angle),-math.cos(shoulder_angle))).normalized();el=h+u*b.length
   b.matrix=orient(R[s+'UpperArm'],h,el);bpy.context.view_layer.update()
-  # The forearm points forward in the run, with natural delayed swing.
-  uy=-(.10+.78*run)-sgn*.38*phase*cos(phi+.28)
-  lower=Vector((sgn*(.13+.16*run),uy,-(1-.78*run))).normalized();wr=el+lower*fore.length
+  flex=math.radians(8*phase+78*run+7*phase*cos(phi+.28)*sgn)
+  lower=Matrix.Rotation(-flex,3,'X')@u
+  lower.x=sgn*(.09+.03*run);lower.normalize();wr=el+lower*fore.length
   fore.matrix=orient(R[s+'Forearm'],el,wr);bpy.context.view_layer.update()
   hh=fore.matrix.to_quaternion()@R[s+'Forearm'].to_quaternion().inverted()@R[s+'Hand'].to_quaternion()
   M=hh.to_matrix().to_4x4();M.translation=wr;hand.matrix=M
@@ -216,7 +219,7 @@ for frame in range(1,N+1):
   for digit in range(2,6):
    for n in range(1,4):
     f1=arm.pose.bones.get(f'{s}Finger{digit}_{n}')
-    if f1:f1.matrix_basis=basis[f1.name]@Euler((math.radians((9+17*run)*phase),0,0),'XYZ').to_matrix().to_4x4()
+    if f1:f1.matrix_basis=basis[f1.name]@Euler((0,0,math.radians(sgn*(5+22*run)*phase)),'XYZ').to_matrix().to_4x4()
  bpy.context.view_layer.update()
  for b in arm.pose.bones:
   b.keyframe_insert('location',frame=frame);b.keyframe_insert('rotation_quaternion',frame=frame);b.keyframe_insert('scale',frame=frame)
