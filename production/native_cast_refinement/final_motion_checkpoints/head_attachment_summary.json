@@ -1,0 +1,74 @@
+{
+  "karthik": {
+    "native_sha256": "e64e6b69a9ca57372df345de150dc72b68a3b859870982235931eddbdfc25b8a",
+    "overlays": 9,
+    "gait_drift_old_mm": 5.34454034244461,
+    "gait_drift_new_mm": 0.00040699129461657766,
+    "head_turn_drift_old_mm": 81.55572573631575,
+    "head_turn_drift_new_mm": 0.00042080119254549544,
+    "shape_keys_preserved": true
+  },
+  "villager": {
+    "native_sha256": "c60f698715b12755c96915435d466b2355cccb0d8a75e73ff919170dfb1c038d",
+    "overlays": 9,
+    "gait_drift_old_mm": 4.565603845507244,
+    "gait_drift_new_mm": 0.000571614503296281,
+    "head_turn_drift_old_mm": 68.70054210675642,
+    "head_turn_drift_new_mm": 0.0004266424096079304,
+    "shape_keys_preserved": true
+  },
+  "traveller": {
+    "native_sha256": "12f402f5964666afa4e0c67286d986305da73c59750d53a1f7b100996be07a11",
+    "overlays": 9,
+    "gait_drift_old_mm": 4.63551616149944,
+    "gait_drift_new_mm": 0.000461255162199304,
+    "head_turn_drift_old_mm": 70.52161998281572,
+    "head_turn_drift_new_mm": 0.0003143460568606676,
+    "shape_keys_preserved": true
+  },
+  "karthik_follower": {
+    "native_sha256": "40a877b7d9cbfeb3a66f7e50fe8231382955c1e90c82c3d366c3cae0cccae3dc",
+    "overlays": 9,
+    "gait_drift_old_mm": 5.149614602037797,
+    "gait_drift_new_mm": 0.0006113700751228216,
+    "head_turn_drift_old_mm": 78.68346292626475,
+    "head_turn_drift_new_mm": 0.00036087191063759465,
+    "shape_keys_preserved": true
+  },
+  "child": {
+    "native_sha256": "73a0dcad74b15fa403f37f5528c2857174b8ea0b204c6bfcf5e92df32bd3763d",
+    "overlays": 9,
+    "gait_drift_old_mm": 3.938062122850067,
+    "gait_drift_new_mm": 0.0004969419424275354,
+    "head_turn_drift_old_mm": 55.85739859058225,
+    "head_turn_drift_new_mm": 0.0004084173966599712,
+    "shape_keys_preserved": true
+  },
+  "competitor": {
+    "native_sha256": "a732a62560091a6239e3bfb5bd7fcf8ab34c95830622fd131b4e254b8b580a90",
+    "overlays": 9,
+    "gait_drift_old_mm": 4.812740435331506,
+    "gait_drift_new_mm": 0.0004372892512322554,
+    "head_turn_drift_old_mm": 72.9794220207023,
+    "head_turn_drift_new_mm": 0.00045815033703025407,
+    "shape_keys_preserved": true
+  },
+  "messenger": {
+    "native_sha256": "8ed8a20a812683616b2db3950a28e7292d1eb522cdacdff3f4cea687e3c45877",
+    "overlays": 9,
+    "gait_drift_old_mm": 4.901043288057667,
+    "gait_drift_new_mm": 0.00039407154160985225,
+    "head_turn_drift_old_mm": 72.86676902405307,
+    "head_turn_drift_new_mm": 0.00047027614352762825,
+    "shape_keys_preserved": true
+  },
+  "attendant": {
+    "native_sha256": "a710551586b1664b36d569c9d936deac32870e6d95f485da2613b9df7e92b71c",
+    "overlays": 9,
+    "gait_drift_old_mm": 4.606340791184566,
+    "gait_drift_new_mm": 0.0004234862385301749,
+    "head_turn_drift_old_mm": 68.90074701177501,
+    "head_turn_drift_new_mm": 0.0003807736855850347,
+    "shape_keys_preserved": true
+  }
+}
