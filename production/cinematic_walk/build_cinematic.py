@@ -201,11 +201,11 @@ for frame in range(1,N+1):
   # Upper arm and elbow swing independently; forearm flex increases with speed.
   b=arm.pose.bones[s+'UpperArm'];fore=arm.pose.bones[s+'Forearm'];hand=arm.pose.bones[s+'Hand']
   h=b.head.copy();swing=sgn*cos(phi)*phase
-  u=Vector((sgn*(.22+.055*run),-swing*(.36+.14*run),-1.)).normalized();el=h+u*b.length
+  u=Vector((sgn*(.22+.27*run),-swing*(.36+.14*run),-1.)).normalized();el=h+u*b.length
   b.matrix=orient(R[s+'UpperArm'],h,el);bpy.context.view_layer.update()
   # The forearm points forward in the run, with natural delayed swing.
   uy=-(.10+.92*run)-sgn*.22*phase*cos(phi+.28)
-  lower=Vector((sgn*(.13+.02*run),uy,-(1-.78*run))).normalized();wr=el+lower*fore.length
+  lower=Vector((sgn*(.13+.16*run),uy,-(1-.78*run))).normalized();wr=el+lower*fore.length
   fore.matrix=orient(R[s+'Forearm'],el,wr);bpy.context.view_layer.update()
   hh=fore.matrix.to_quaternion()@R[s+'Forearm'].to_quaternion().inverted()@R[s+'Hand'].to_quaternion()
   M=hh.to_matrix().to_4x4();M.translation=wr;hand.matrix=M
@@ -286,12 +286,12 @@ bpy.ops.object.light_add(type='AREA',location=(-4,-3,4));fill=bpy.context.object
 bpy.ops.object.camera_add();cam=bpy.context.object;scene.camera=cam;cam.name='Cinematic tracking camera';cam.data.sensor_fit='VERTICAL';cam.data.sensor_height=24;cam.data.dof.use_dof=True;cam.data.dof.aperture_fstop=5.6;cam.rotation_mode='QUATERNION'
 for f in range(1,N+1):
  t=(f-1)/FPS;run=sm((speed(t)-1)/1.23);approach=sm((t-.4)/2.2);finish=sm((t-9.2)/2.1)
- side=6.25-1.75*approach-.37*run+.66*finish
- ypos=-path(t)-.82- .17*run + .30*finish
+ side=6.7-.85*approach+.20*run+.38*finish
+ ypos=-path(t)-.65-.14*run+.25*finish
  z=1.55-.28*run+.16*finish
  cam.location=(-side,ypos,z)
- target=Vector((0,-path(t)-.21-.20*run,1.00+.06*run));cam.rotation_quaternion=(target-cam.location).to_track_quat('-Z','Y')
- cam.data.lens=40+3.5*approach-2.0*run-1.5*finish;cam.data.dof.focus_distance=(target-cam.location).length
+ target=Vector((0,-path(t)-.06-.03*run,.98+.04*run));cam.rotation_quaternion=(target-cam.location).to_track_quat('-Z','Y')
+ cam.data.lens=40+2.0*approach-2.0*run-1.5*finish;cam.data.dof.focus_distance=(target-cam.location).length
  cam.keyframe_insert('location',frame=f);cam.keyframe_insert('rotation_quaternion',frame=f);cam.data.keyframe_insert('lens',frame=f);cam.data.dof.keyframe_insert('focus_distance',frame=f)
 # Render test with real scene, Cycles CPU, sample before committing full render.
 scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=16;scene.cycles.use_denoising=True;scene.cycles.max_bounces=6;scene.cycles.diffuse_bounces=2;scene.cycles.glossy_bounces=2
