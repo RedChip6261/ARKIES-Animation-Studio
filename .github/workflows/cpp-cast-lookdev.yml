@@ -12,6 +12,7 @@ permissions:
   contents: read
 jobs:
   native-look:
+    if: ${{ !contains(github.event.head_commit.message, '[source-probe]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -45,3 +46,19 @@ jobs:
             cpp-cast-review/**/*.json
             cpp-cast-review/**/*.log
           if-no-files-found: error
+
+  source-probe:
+    if: ${{ contains(github.event.head_commit.message, '[source-probe]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/krishna_formula_cast/wardrobe_review_v3/native
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-probe-sources
+          path: |
+            production/krishna_formula_cast/wardrobe_review_v3/native/lakshmi_formula_final.blend
+            production/krishna_formula_cast/wardrobe_review_v3/native/ila_formula_final.blend
+            production/krishna_formula_cast/wardrobe_review_v3/native/devadatta_formula_final.blend
