@@ -1,0 +1,95 @@
+{
+  "frames": [
+    {
+      "frame": 1,
+      "before": [
+        0,
+        46,
+        0,
+        0
+      ],
+      "support_fit": [
+        0,
+        46,
+        61,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "order": [
+        "pallu/body",
+        "pallu/choli",
+        "pallu/lower",
+        "pallu/self"
+      ],
+      "max_movement_mm": 75.00000000000001,
+      "measured_back_gap_before_mm": 32.90238976478577,
+      "mean_rear_pull_mm": 21.949410398352697
+    },
+    {
+      "frame": 7,
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "support_fit": [
+        0,
+        0,
+        61,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "order": [
+        "pallu/body",
+        "pallu/choli",
+        "pallu/lower",
+        "pallu/self"
+      ],
+      "max_movement_mm": 75.00000000000001,
+      "measured_back_gap_before_mm": 32.93503820896149,
+      "mean_rear_pull_mm": 21.947955605531224
+    },
+    {
+      "frame": 21,
+      "before": [
+        0,
+        22,
+        0,
+        0
+      ],
+      "support_fit": [
+        0,
+        22,
+        61,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "order": [
+        "pallu/body",
+        "pallu/choli",
+        "pallu/lower",
+        "pallu/self"
+      ],
+      "max_movement_mm": 75.00000000000001,
+      "measured_back_gap_before_mm": 32.96646475791931,
+      "mean_rear_pull_mm": 21.949012038340413
+    }
+  ],
+  "scope": "separate motion candidate, front/shoulder support visual and all cross-contact gates required"
+}

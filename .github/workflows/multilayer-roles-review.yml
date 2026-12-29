@@ -1,0 +1,92 @@
+name: ARKIES native multi-layer garment targeted repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/multilayer_roles_review/**', '.github/workflows/multilayer-roles-review.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: scribe
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+            sha: 02705e60e02318e7b3750f853c6c9d963a112a098dcfdfabd2341a1bd6bb42e1
+            file: scribe_wardrobe_refined.blend
+          - role: spy
+            run: 52568798006
+            artifact: native-wardrobe-shard-1
+            sha: 573a8ffb6ff3488d830c7f641425760e8ff1806bd7a4d9a176d13d11dc2a79ed
+            file: spy_wardrobe_refined.blend
+          - role: guru
+            run: 52568798006
+            artifact: native-wardrobe-shard-1
+            sha: 3eceffc37bb9a98dd8df396180667c39fe4bfe315586eccfc7bac7d7d93c2c34
+            file: guru_wardrobe_refined.blend
+          - role: boy
+            run: 52571125787
+            artifact: native-wardrobe-details
+            sha: bc490c59e9858c250d48c6234d4329ad44345dd7fef2c7edc90b20633357b899
+            file: boy_waist.blend
+          - role: student
+            run: 52571125787
+            artifact: native-wardrobe-details
+            sha: c0c842c5d56dd44426b374de0f8e93ab24f518a63ed1d1d16be9b94f6dc1ebc2
+            file: student_waist.blend
+          - role: attendant
+            run: 52571125787
+            artifact: native-wardrobe-details
+            sha: 17875595b97c92895c17fb12b98c7024e4d9650d1431d3ca0440e35202470423
+            file: attendant_waist.blend
+          - role: dronavarma
+            run: 52569202703
+            artifact: native-wardrobe-shard-1
+            sha: 1b69b77d905348d0f1d697f3f5518cf0c897a9074861aa77901ceb21ecad2040
+            file: dronavarma_wardrobe_refined.blend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: Exact native source and CPU Blender
+        env:
+          SHA: ${{ matrix.sha }}
+          SOURCE_FILE: ${{ matrix.file }}
+          ROLE: ${{ matrix.role }}
+        run: |
+          echo "$SHA  source/$ROLE/$SOURCE_FILE" | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native gait and actual 9 sampled robe poses
+        env:
+          ROLE: ${{ matrix.role }}
+          SOURCE_FILE: ${{ matrix.file }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/multilayer_roles_review
+          mkdir -p native
+          blender -b "source/$ROLE/$SOURCE_FILE" -t 4 -P "$p/generic_native_ik_walk.py" -- native/walk.blend
+          test -s native/walk.blend
+          blender -b native/walk.blend -t 4 -P "$p/native_multilayer_lower.py" -- native/layer_qa.json
+          test -s native/layer_qa.json
+          python - <<'PY'
+          import json
+          for n in ('layer_qa',):
+              d=json.load(open('native/'+n+'.json'));assert len(d['frames'])==9
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: multilayer-robe-review-${{ matrix.role }}
+          path: native/
+          retention-days: 30
