@@ -19,3 +19,5 @@ prove clearance, motion, garment fit or exact parity.
 runs the representative cohort; `--roles all` runs all 36 independent native
 candidates. Examine front, 3/4, side, back and portrait views and actual QA before
 promoting any role. No external models or paid API.
+
+Palette correction: source inspection found actual linked Pigment (Lakshmi), ARKIES_sRGB (Ila), and ARKIESTint (Devadatta) float point colors. The C++ triangle format ARC2 now exports and interpolates the actual authored RGB per corner, not the default gray material. All 2,832,945 corners in the three local representative source renders carried linked pigment; geometric sources unchanged. Bias and 5×5 shadow visibility sampling reduce false self-shadow stripes. Geometry defects in the archived clothes and anatomical styling have not been fixed merely by this rendering change.

@@ -14,7 +14,7 @@ using namespace std;
 struct V{float x=0,y=0,z=0;V operator+(V b)const{return{x+b.x,y+b.y,z+b.z};}V operator-(V b)const{return{x-b.x,y-b.y,z-b.z};}V operator*(float s)const{return{x*s,y*s,z*s};}V operator/(float s)const{return *this*(1.f/s);}};
 float dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;} V cross(V a,V b){return{a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};} V norm(V a){return a/(sqrtf(dot(a,a))+1e-12f);}
 float sat(float x){return clamp(x,0.f,1.f);} float sm(float a,float b,float x){float t=sat((x-a)/(b-a));return t*t*(3-2*t);} V mix(V a,V b,float t){return a*(1-t)+b*t;} V mult(V a,V b){return{a.x*b.x,a.y*b.y,a.z*b.z};}
-struct Tri{V p[3],n[3],col;float metal;uint32_t oid;};
+struct Tri{V p[3],n[3],col[3];float metal;uint32_t oid;};
 struct Proj{float x,y,d;};
 struct Camera{V center,right,up,view;float scale;int w,h;Proj project(V p)const{V q=p-center;return{w*.5f+dot(q,right)*scale,h*.5f-dot(q,up)*scale,dot(q,view)};}};
 float edge(Proj a,Proj b,float x,float y){return (x-a.x)*(b.y-a.y)-(y-a.y)*(b.x-a.x);}
@@ -32,12 +32,12 @@ int main(int argc,char**argv){
     try{
         if(argc!=5)throw runtime_error("cel_render mesh.bin angle output.ppm full|portrait");
         ifstream f(argv[1],ios::binary);char magic[4];uint32_t count=0;f.read(magic,4);f.read((char*)&count,4);
-        if(string(magic,4)!="ARCM"||count<1||count>5000000)throw runtime_error("invalid mesh");
+        if(string(magic,4)!="ARC2"||count<1||count>5000000)throw runtime_error("invalid mesh");
         vector<Tri> tris;tris.reserve(count);V lo{1e20f,1e20f,1e20f},hi{-1e20f,-1e20f,-1e20f};
         for(uint32_t i=0;i<count;i++){
-            float v[22];uint32_t oid;f.read((char*)v,sizeof(v));f.read((char*)&oid,4);if(!f)throw runtime_error("truncated mesh");Tri t;
-            for(int k=0;k<3;k++){t.p[k]={v[6*k],v[6*k+1],v[6*k+2]};t.n[k]=norm({v[6*k+3],v[6*k+4],v[6*k+5]});V p=t.p[k];lo={min(lo.x,p.x),min(lo.y,p.y),min(lo.z,p.z)};hi={max(hi.x,p.x),max(hi.y,p.y),max(hi.z,p.z)};}
-            t.col={v[18],v[19],v[20]};t.metal=v[21];t.oid=oid;tris.push_back(t);
+            float v[28];uint32_t oid;f.read((char*)v,sizeof(v));f.read((char*)&oid,4);if(!f)throw runtime_error("truncated mesh");Tri t;
+            for(int k=0;k<3;k++){t.p[k]={v[9*k],v[9*k+1],v[9*k+2]};t.n[k]=norm({v[9*k+3],v[9*k+4],v[9*k+5]});t.col[k]={v[9*k+6],v[9*k+7],v[9*k+8]};V p=t.p[k];lo={min(lo.x,p.x),min(lo.y,p.y),min(lo.z,p.z)};hi={max(hi.x,p.x),max(hi.y,p.y),max(hi.z,p.z)};}
+            t.metal=v[27];t.oid=oid;tris.push_back(t);
         }
         V center=(lo+hi)*.5f;const float height=hi.z-lo.z;float span=max({hi.x-lo.x,hi.y-lo.y,height});if(span<=0)throw runtime_error("empty bounds");
         float a=stof(argv[2])*3.14159265f/180;V view{sin(a),-cos(a),0},right=norm(cross(V{0,0,1},view)),up{0,0,1};
@@ -50,13 +50,14 @@ int main(int argc,char**argv){
         vector<float> depth(W*H,NEG);vector<V> colors(W*H),normals(W*H);vector<uint32_t> ids(W*H);
         for(auto&t:tris)raster(c,t,[&](int i,float u,float v,float w,float d){
             if(d<=depth[i])return;V p=t.p[0]*u+t.p[1]*v+t.p[2]*w,n=norm(t.n[0]*u+t.n[1]*v+t.n[2]*w);
-            float nd=max(0.f,dot(n,light)), vis=1;Proj sp=lc.project(p);int sx=int(sp.x),sy=int(sp.y);float lit=0,total=0;float bias=span*.0021f;
-            for(int yy=-1;yy<=1;yy++)for(int xx=-1;xx<=1;xx++){int x=sx+xx,y=sy+yy;if(x>=0&&x<lc.w&&y>=0&&y<lc.h){lit+=shadow[y*lc.w+x]<=sp.d+bias;total++;}}
-            if(total>0)vis=lit/total;float diffuse=nd*(.24f+.76f*vis);
+            float nd=max(0.f,dot(n,light)), vis=1;Proj sp=lc.project(p);int sx=int(sp.x),sy=int(sp.y);float lit=0,total=0;float bias=span*(.0055f+.008f*(1-nd));
+            for(int yy=-2;yy<=2;yy++)for(int xx=-2;xx<=2;xx++){int x=sx+xx,y=sy+yy;if(x>=0&&x<lc.w&&y>=0&&y<lc.h){lit+=shadow[y*lc.w+x]<=sp.d+bias;total++;}}
+            if(total>0)vis=lit/total;float diffuse=nd*(.48f+.52f*vis);
             // Recipe #136: visibility before stepped light bands at .184/.689; soften tiny edges to prevent shimmer.
-            float l=.442f*sm(.168f,.20f,diffuse)+.558f*sm(.671f,.707f,diffuse);
-            V shade=mult(t.col,V{.57f,.60f,.74f})+V{.035f,.026f,.042f};
-            V lighttone=mult(t.col,V{1.07f,1.02f,.94f})+V{.015f,.012f,.006f};
+            float l=.442f*sm(.155f,.213f,diffuse)+.558f*sm(.654f,.724f,diffuse);
+            V authored=t.col[0]*u+t.col[1]*v+t.col[2]*w;
+            V shade=mult(authored,V{.65f,.62f,.75f})+V{.024f,.018f,.03f};
+            V lighttone=mult(authored,V{1.05f,1.02f,.96f})+V{.008f,.006f,.003f};
             V col=mix(shade,lighttone,l);float rim=powf(1-sat(dot(n,view)),3)*max(0.f,dot(n,light))*.11f;
             col=col+V{.7f,.67f,.59f}*rim;
             if(t.metal>.5f){V half=norm(light+view);float h=powf(sat(dot(n,half)),18);col=mix(col,V{1,.94f,.79f},.72f*sm(.56f,.62f,h)*vis);}

@@ -44,10 +44,10 @@ def render(row):
     for i,(label,im) in enumerate(images):
         sheet.paste(im,(i*420,86));draw.text((i*420+12,729),label.replace("_"," ").title(),font=font(20,True),fill=(246,241,232))
     sheet.save(d/(role+"_cpp_sheet.jpg"),quality=92,subsampling=0)
-    facts.update({"role":role,"view_pixel_hashes":hashes,"image_count":5,"render_technique":"C++20 actual mesh, three-step cel lighting + shadow visibility, depth ink, 2x AA","design_approval":False})
+    facts.update({"role":role,"view_pixel_hashes":hashes,"image_count":5,"render_technique":"C++20 actual mesh, three-step cel lighting + shadow visibility, depth ink, 2x AA","design_approval":False,"palette_source":"Linked original point/corner color attribute or material constant"})
     meta.write_text(json.dumps(facts,indent=2)); mesh.unlink()
     print("PASS",role,"triangles",facts["triangles"],flush=True)
-    return {"role":role,"native_sha256":facts["source_sha256"],"triangles":facts["triangles"],"objects":len(facts["objects"]),"views":hashes,"sheet":str((d/(role+"_cpp_sheet.jpg")).relative_to(out)),"status":"LOOK_REVIEW_ONLY"}
+    return {"role":role,"native_sha256":facts["source_sha256"],"triangles":facts["triangles"],"objects":len(facts["objects"]),"linked_pigment_corners":facts["linked_pigment_corners"],"constant_corners":facts["constant_corners"],"source_color_attributes":facts["source_color_attributes"],"views":hashes,"sheet":str((d/(role+"_cpp_sheet.jpg")).relative_to(out)),"status":"LOOK_REVIEW_ONLY"}
 results=[];failed=[]
 with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
     futures={ex.submit(render,r):r["role"] for r in roles}
