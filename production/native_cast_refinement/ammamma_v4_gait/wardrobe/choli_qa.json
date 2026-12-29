@@ -1,0 +1,62 @@
+{
+  "frames": [
+    {
+      "frame": 1,
+      "before": [
+        85,
+        46,
+        463
+      ],
+      "after": [
+        0,
+        46,
+        331
+      ],
+      "max_move_mm": 6.364233125500182,
+      "pairs": [
+        "body",
+        "pallu",
+        "self"
+      ]
+    },
+    {
+      "frame": 7,
+      "before": [
+        77,
+        0,
+        451
+      ],
+      "after": [
+        0,
+        0,
+        318
+      ],
+      "max_move_mm": 6.362971248894558,
+      "pairs": [
+        "body",
+        "pallu",
+        "self"
+      ]
+    },
+    {
+      "frame": 31,
+      "before": [
+        77,
+        0,
+        454
+      ],
+      "after": [
+        0,
+        0,
+        318
+      ],
+      "max_move_mm": 6.362971226081876,
+      "pairs": [
+        "body",
+        "pallu",
+        "self"
+      ]
+    }
+  ],
+  "scope": "native upper fit; rejects rather than hides residual intersections"
+}
