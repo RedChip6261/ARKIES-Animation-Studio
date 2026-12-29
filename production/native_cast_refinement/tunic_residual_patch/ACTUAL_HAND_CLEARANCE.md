@@ -1,0 +1,3 @@
+Actual native gait body contact was fingers, not torso: boy right thumb, student right ring/little finger. Preserve lower skin/cloth, adjust actual native wrist/thumb articulation with smooth localized phase. Reopened 49/49 for each, seven scoped pants/tunic/hem body/interlayer/self categories clear. Visual sample checked, artistic level and belt/sleeves pending.
+Student native SHA d63a5d7f8edd5e616f80ccc2f9b521992218718ce686cd6fecaad6296db0edcf, archive libfile_d3c5e2d35c648191a38ed51b1f8c04c2 SHA cb2906a838f9acf270e11ce4b2842d50e1e67584da35f84109f05b4e212983a3.
+Boy native SHA 6955a143b0913a78122c2a21dd75565d8ec0af5cc8d32cc59640b1a1ea1dc51a, archive libfile_05d6a080e6188191a8d63380a29dd81f SHA 3bf8db5af3302cd221818626c5246bdbe125ae2c047828d4305830dbb0e8103e.
