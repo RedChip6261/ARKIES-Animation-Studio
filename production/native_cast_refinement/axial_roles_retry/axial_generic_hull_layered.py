@@ -61,7 +61,7 @@ def radial_envelope(Q,B,BE):
  for _ in range(5):
   sm0=.56*d+.22*np.roll(d,1,1)+.22*np.roll(d,-1,1);sm0[1:-1]=.60*sm0[1:-1]+.20*sm0[:-2]+.20*sm0[2:];d=np.maximum(D,sm0)
  # Keep waist support; directly adjust horizontal vectors only.
- d=np.maximum(D,d*(1-.9*sm((np.arange(NR)-.87*(NR-1))/(.13*(NR-1)))[:,None])
+ d=np.maximum(D,d*(1-.9*sm((np.arange(NR)-.87*(NR-1))/(.13*(NR-1))))[:,None])
  for i in range(NR):
   V=R[i,:,:2]-R[i,:,:2].mean(0);V/=np.maximum(np.linalg.norm(V,axis=1)[:,None],1e-10)
   q.reshape(NR,NC,3)[i,:,:2]+=V*d[i,:,None]
