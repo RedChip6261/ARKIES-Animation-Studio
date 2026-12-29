@@ -1,0 +1,104 @@
+name: ARKIES native coherent motion recovery
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/coherent_recovery/**', '.github/workflows/ila-coherent-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  ila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52573894389
+          name: native-motion-and-accessory-qa
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52591165994
+          pattern: ila-coherent-shard-*
+          path: solved
+          merge-multiple: true
+      - name: CPU Blender
+        run: |
+          echo '4d914a8de21f32b4a6861b458b0b222d3576b0b0782338b3db06dd0dc8c4a55a  source/ila_ik_walk.blend' | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Re-seat supported strap without re-solving the verified 49 garments
+        run: |
+          p=production/native_cast_refinement/coherent_recovery
+          mkdir -p recovered native
+          test "$(find solved -name '*.npz' | wc -l)" -eq 49
+          blender -b source/ila_ik_walk.blend -t 4 -P "$p/fit_strap_outer_support.py" -- solved recovered
+          test "$(find recovered -name '*.npz' | wc -l)" -eq 49
+          blender -b source/ila_ik_walk.blend -t 4 -P "$p/assemble_ila_motion.py" -- recovered native/ila_coherent_motion.blend
+          test -s native/ila_coherent_motion.blend
+          blender -b native/ila_coherent_motion.blend -t 4 -P "$p/reopen_coherent_motion.py" -- recovered native/reopened_qa.json
+          test -s native/reopened_qa.json
+          cp recovered/strap_support.json native/
+          python - <<'PY'
+          import json,glob
+          rows=[r for p in glob.glob('solved/*.json') for r in json.load(open(p))['frames']]
+          assert sorted(r['frame'] for r in rows)==list(range(1,50))
+          assert all(r['passed'] for r in rows)
+          json.dump({'frames':sorted(rows,key=lambda x:x['frame'])},open('native/original_solver_qa.json','w'),indent=2)
+          q=json.load(open('native/reopened_qa.json'))['frames'];assert len(q)==49
+          assert max(max(r['exact_reopen_error_mm'].values())for r in q)<.001
+          print({k:sum(r[k]for r in q)for k in ['choli_body','sari_body','sari_choli','sari_self','choli_self','case_sari','strap_sari','case_body','strap_body','case_choli','strap_choli']})
+          PY
+          sha256sum native/ila_coherent_motion.blend > native/sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-coherent-recovered-native
+          path: native/
+          retention-days: 30
+      - name: Actual 49 native frames from two viewing angles
+        run: |
+          p=production/native_cast_refinement/coherent_motion
+          g++ -O3 -std=c++20 "$p/cel_render_refined.cpp" -o render
+          blender -b native/ila_coherent_motion.blend -t 4 -P "$p/render_coherent_motion_preview.py" -- render preview
+          test "$(find preview -name 'front_*.ppm' | wc -l)" -eq 49
+          test "$(find preview -name 'side_*.ppm' | wc -l)" -eq 49
+          ffmpeg -hide_banner -loglevel error -framerate 24 -i preview/front_%03d.ppm -framerate 24 -i preview/side_%03d.ppm -filter_complex hstack=inputs=2 -c:v libx264 -crf 18 -pix_fmt yuv420p -an -movflags +faststart native/ila_coherent_motion_review.mp4
+          ffprobe -v error -count_frames -show_entries stream=width,height,nb_read_frames,avg_frame_rate -of json native/ila_coherent_motion_review.mp4 > native/video_probe.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-coherent-recovered-video
+          path: |
+            native/ila_coherent_motion_review.mp4
+            native/video_probe.json
+          retention-days: 30
+  family_c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52591320605
+          name: sari-role-motion-family_c
+          path: role
+      - name: CPU Blender and single measured seam fix
+        run: |
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          mkdir -p result
+          ./blender-4.3.2-linux-x64/blender -b role/walk.blend -t 4 -P production/native_cast_refinement/coherent_recovery/repair_single_seam.py -- role/pose_qa_f031.npz result/pose_qa_f031_corrected.npz 31
+          test -s result/pose_qa_f031_corrected.json
+          python - <<'PY'
+          import json
+          d=json.load(open('result/pose_qa_f031_corrected.json'));assert d['after']==[0,0,0] and d['max_move_mm']<=3
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: family-c-single-seam-repair
+          path: result/
+          retention-days: 30
