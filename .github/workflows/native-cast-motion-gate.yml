@@ -1,0 +1,82 @@
+name: ARKIES native motion and accessory gate
+on:
+  push:
+    branches: ['codezero/native-cast-wardrobe-refinement']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-motion:
+    if: ${{ contains(github.event.head_commit.message, '[native-motion]') || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/native_cast_refinement
+            production/cpp_cast_lookdev
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52568798006
+          name: native-wardrobe-shard-3
+          path: native-source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52571125787
+          name: native-wardrobe-details
+          path: details
+      - name: Install pinned Blender
+        run: |
+          mkdir -p "$RUNNER_TEMP/blender"
+          curl --retry 3 -fsSL https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o "$RUNNER_TEMP/blender.tar.xz"
+          tar -xJf "$RUNNER_TEMP/blender.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/blender"
+      - name: Native waist accessories
+        run: |
+          mkdir -p results
+          S=production/native_cast_refinement/native_motion
+          B="$RUNNER_TEMP/blender/blender"
+          for role in child karthik messenger; do
+            src=$(python -c "import json; print('details/$role/'+json.load(open('details/$role/detail_qa.json'))['actual_native_file'])")
+            "$B" -b "$src" -t 1 -P "$S/reattach_waist_accessories.py" -- "results/${role}_accessories.blend" "$role" > "results/${role}_accessories.log" 2>&1
+            test -f "results/${role}_accessories.json"
+          done
+      - name: Actual IK and modal simulation
+        run: |
+          S=production/native_cast_refinement/native_motion
+          B="$RUNNER_TEMP/blender/blender"
+          "$B" -b native-source/ila/ila_wardrobe_refined.blend -t 1 -P "$S/actual_ik_walk.py" -- results/ila_ik_walk.blend > results/ik.log 2>&1
+          test -f results/ila_ik_walk.json
+          "$B" -b results/ila_ik_walk.blend -t 1 -P "$S/reopen_ik.py" -- results/ila_ik_walk.json > results/reopen.log 2>&1
+          python "$S/prepare_drive.py" results/ila_ik_walk.json results/drive.txt
+          g++ -std=c++20 -O2 "$S/native_modal.cpp" -o results/modal
+          results/modal results/drive.txt results/modal.bin > results/modal_QA.json
+          results/modal results/drive.txt results/modal_repeat.bin >/dev/null
+          cmp results/modal.bin results/modal_repeat.bin
+      - name: Actual modal and contact audit
+        run: |
+          S=production/native_cast_refinement/native_motion
+          B="$RUNNER_TEMP/blender/blender"
+          "$B" -b results/ila_ik_walk.blend -t 1 -P "$S/modal_native_audit.py" -- results/modal.bin results/raw_audit.json > results/raw_audit.log 2>&1
+          test -f results/raw_audit.json
+          "$B" -b results/ila_ik_walk.blend -t 1 -P "$S/modal_native_solve.py" -- results/modal.bin results/solved_audit.json > results/solved_audit.log 2>&1
+          test -f results/solved_audit.json
+          python - <<'PY'
+          import json
+          q=json.load(open('results/solved_audit.json'))
+          print('native sampled clearance passes:',q['passed'],'/',q['tested'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-motion-and-accessory-qa
+          path: |
+            results/**/*.blend
+            results/**/*.json
+            results/**/*.npz
+            results/**/*.bin
+            results/**/*.log
+          if-no-files-found: error

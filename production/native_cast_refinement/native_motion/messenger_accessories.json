@@ -1,0 +1,44 @@
+{
+  "role": "messenger",
+  "source_sha256": "0d34bc68c778b3e6e160386a2a0ff6b4aef927ea3327466c039a0ee2efec3ad2",
+  "derived_sha256": "b70ddf6c096658d6c8d6d871f4c9292b4e633ffa5f371fe80b8f131d7db1e2ae",
+  "accessories": [
+    {
+      "accessory": "Envoy \u2022 rolled academy scroll in waist cradle",
+      "groups": [
+        {
+          "before_closest_clearance_mm": 6.194978952407837,
+          "median_gap_mm": 32.624609768390656,
+          "moved_max_mm": 4.794978952407824
+        }
+      ],
+      "accepted_fraction": 1,
+      "max_actual_move_mm": 4.794978952407824,
+      "new_garment_intersections": 0,
+      "existing_garment_contacts": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      }
+    },
+    {
+      "accessory": "Envoy \u2022 travel satchel",
+      "groups": [
+        {
+          "before_closest_clearance_mm": -15.971750020980835,
+          "median_gap_mm": 37.72713243961334,
+          "moved_max_mm": 17.371750020980848
+        }
+      ],
+      "accepted_fraction": 1,
+      "max_actual_move_mm": 17.371750020980848,
+      "new_garment_intersections": 0,
+      "existing_garment_contacts": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      }
+    }
+  ],
+  "status": "actual attachment candidate; not artistic approval"
+}

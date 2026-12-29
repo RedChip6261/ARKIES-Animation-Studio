@@ -1,0 +1,46 @@
+{
+  "role": "child",
+  "source_sha256": "43ae385199b393b4f2890206b53625eceebf4b0a58504ef662666e155ca4e7cb",
+  "derived_sha256": "da888ae55db428e2bfa77682fd1ac94173fdaec661e2e76a5c92a11e2921e880",
+  "accessories": [
+    {
+      "accessory": "Wardrobe \u2022 hand-sewn flower decorations",
+      "groups": [
+        {
+          "before_closest_clearance_mm": 11.018708348274231,
+          "median_gap_mm": 13.796061277389526,
+          "moved_max_mm": 11.68337328433991
+        },
+        {
+          "before_closest_clearance_mm": 22.242262959480286,
+          "median_gap_mm": 24.46897327899933,
+          "moved_max_mm": 22.744654250144965
+        },
+        {
+          "before_closest_clearance_mm": 12.462139129638672,
+          "median_gap_mm": 17.44924485683441,
+          "moved_max_mm": 16.77840812206269
+        },
+        {
+          "before_closest_clearance_mm": 4.983335733413696,
+          "median_gap_mm": 9.733796119689941,
+          "moved_max_mm": 7.3860572099685715
+        },
+        {
+          "before_closest_clearance_mm": 3.559201955795288,
+          "median_gap_mm": 5.8259740471839905,
+          "moved_max_mm": 3.486393523216252
+        }
+      ],
+      "accepted_fraction": 1,
+      "max_actual_move_mm": 22.744654250144965,
+      "new_garment_intersections": 0,
+      "existing_garment_contacts": {
+        "Wardrobe \u2022 flared continuous woven tunic": 0,
+        "Wardrobe \u2022 fitted cloth belt": 0,
+        "Wardrobe \u2022 smoothly tailored collar and sleeves": 0
+      }
+    }
+  ],
+  "status": "actual attachment candidate; not artistic approval"
+}
