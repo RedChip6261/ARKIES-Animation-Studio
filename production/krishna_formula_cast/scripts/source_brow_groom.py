@@ -11,6 +11,13 @@ BROW=np.array([[4.3,27.4,.17],[6.2,28.18,1.2],[12.3,30.05,1.73],[18.3,31.42,1.31
 # Family-specific artist settings from their independent authored design profiles.
 STYLE={'family_a':(.78,.92,0.0,12,1.55,.00135),'family_b':(1.03,.86,-.9,13,1.58,.0018),'family_c':(.76,.72,-.5,12,1.57,.00115),'family_d':(.74,.78,.4,11,1.32,.0019),
  'ila':(.86,.94,.2,14,1.5,.0016),'mother':(.82,.9,0.,12,1.56,.00135),'sister':(.76,.91,.2,13,1.5,.00145),'healer':(.83,.84,-.15,12,1.5,.00135),'elder':(.83,.65,-.65,11,1.6,.0010),'tata':(.92,.66,-.6,11,1.6,.00105),'vishakha':(.93,.9,-.2,13,1.5,.0015)}
+def resolve_head_bone(arm):
+ # Vertex-group order is not anatomy: some source rigs list Pelvis first even
+ # though the actual source eyes have Head weights. Never fall back to group 0.
+ if arm is None: raise RuntimeError("Native armature missing for facial attachment")
+ matches=[b.name for b in arm.data.bones if b.name.casefold()=="head"]
+ if len(matches)!=1: raise RuntimeError(f"Expected exactly one native Head bone, got {matches}")
+ return matches[0]
 def tree(o):return BVHTree.FromPolygons([v.co[:] for v in o.data.vertices],[tuple(f.vertices) for f in o.data.polygons],all_triangles=False,epsilon=0)
 def arr(o):return np.array([v.co[:] for v in o.data.vertices],dtype='f')
 def interp(t,points):
@@ -25,7 +32,7 @@ def make(name,verts,faces,colors,arm,bone,mat):
  return o
 
 def process(role):
- p=O/(role+'_formula_refined.blend');bpy.ops.wm.open_mainfile(filepath=str(p));scene=bpy.context.scene;objs=[o for o in scene.objects if o.type=='MESH'];skin=next(o for o in objs if 'integrated' in o.name.lower() and 'body' in o.name.lower());eyes=[o for o in objs if 'eye, lids' in o.name.lower()];cap=next((o for o in objs if 'hair' in o.name.lower() and ('scalp' in o.name.lower() or 'cap' in o.name.lower())),None);arm=next((o for o in scene.objects if o.type=='ARMATURE'),None);bone=eyes[0].vertex_groups[0].name if eyes and len(eyes[0].vertex_groups) else None;mat=skin.data.materials[0];
+ p=O/(role+'_formula_refined.blend');bpy.ops.wm.open_mainfile(filepath=str(p));scene=bpy.context.scene;objs=[o for o in scene.objects if o.type=='MESH'];skin=next(o for o in objs if 'integrated' in o.name.lower() and 'body' in o.name.lower());eyes=[o for o in objs if 'eye, lids' in o.name.lower()];cap=next((o for o in objs if 'hair' in o.name.lower() and ('scalp' in o.name.lower() or 'cap' in o.name.lower())),None);arm=next((o for o in scene.objects if o.type=='ARMATURE'),None);bone=resolve_head_bone(arm);mat=skin.data.materials[0];
  e=[arr(o) for o in eyes];ec=np.array([(q.min(0)+q.max(0))/2 for q in e]);ea=float(np.mean(abs(ec[:,0])));ey=float(np.mean(ec[:,1]));ez=float(np.mean(ec[:,2]));body=arr(skin);top=float(body[:,2].max());zs=max(.002,min(.0035,(top-ez)/(62-22.3)));xs=ea/13.35
  profile=next((z for z in json.load(open(D/'independent_profiles.json')) if z['id']==role),None);des=profile['design'] if profile else {};an=profile['anatomy'] if profile else {};age=an.get('ageMarks',{}).get('skinSag',0);default=(float(np.clip(.78+.25*(des.get('width',1)-.75),.72,1.12)),.84-.12*age,(-.6 if des.get('face') in ('stern','strict','cold') else .2 if des.get('child') else 0),int(10+3*des.get('width',1)),1.47-.10*int(des.get('child',False)),.0012+.0004*int(des.get('child',False)));width,lift,bias,count,end,relief=STYLE.get(role,default);isold=role in ('family_c','elder','tata') or age>.5;bcol=np.array([.46,.43,.42] if isold else [.16,.102,.145]);sk=tree(skin);brows=[];original_brow_suppression=0
  def hit(x,z):

@@ -10,6 +10,13 @@ def sm(a,b,x):u=max(0,min(1,(x-a)/(b-a)));return u*u*(3-2*u)
 def ga(x,c,w):return math.exp(-((x-c)/w)**2)
 def rgb(c):return np.array([(c>>16&255)/255,(c>>8&255)/255,(c&255)/255])
 def mix(a,b,t):return a*(1-t)+b*t
+def resolve_head_bone(arm):
+ # Vertex-group order is not anatomy: some source rigs list Pelvis first even
+ # though the actual source eyes have Head weights. Never fall back to group 0.
+ if arm is None: raise RuntimeError("Native armature missing for facial attachment")
+ matches=[b.name for b in arm.data.bones if b.name.casefold()=="head"]
+ if len(matches)!=1: raise RuntimeError(f"Expected exactly one native Head bone, got {matches}")
+ return matches[0]
 def tree(o):return BVHTree.FromPolygons([v.co[:] for v in o.data.vertices],[tuple(f.vertices) for f in o.data.polygons],all_triangles=False,epsilon=0)
 def main(role):
  p=D/'refined'/(role+'_formula_refined.blend');youth=False
@@ -34,7 +41,7 @@ def main(role):
       if j not in seen:seen.add(j);stack.append(j)
     cc.append(comp)
    Q=Q[max(cc,key=len)]
-  c=(Q.max(0)+Q.min(0))*.5;side=1 if c[0]>0 else -1;et=tree(eye_obj);width=float(Q[:,0].max()-Q[:,0].min())*(.98-.07*age if youth else .95-.07*age);zs=width/18.1;xs=width/18.1;opening=max(.87,min(1.13,1+.24*(eye_factor-.90)-.19*age));tilt=.30 if des.get('face') in ('stern','strict','cold') else .03;bone=eye_obj.vertex_groups[0].name if len(eye_obj.vertex_groups) else None
+  c=(Q.max(0)+Q.min(0))*.5;side=1 if c[0]>0 else -1;et=tree(eye_obj);width=float(Q[:,0].max()-Q[:,0].min())*(.98-.07*age if youth else .95-.07*age);zs=width/18.1;xs=width/18.1;opening=max(.87,min(1.13,1+.24*(eye_factor-.90)-.19*age));tilt=.30 if des.get('face') in ('stern','strict','cold') else .03;bone=resolve_head_bone(arm)
   def eye(u,shut=0):
    w=max(.00012,math.sin(math.pi*u))**.76;center=21.25+1.55*u+tilt*(u-.44);a=3.65*w*(1.12-.22*u);b=2.57*w;bottom=center-b+.65*shut*w;upper=bottom+(a+b)*(1-.989*shut)*opening;return 5.65+18.1*u,bottom,upper
   def point(x,y,depth):
