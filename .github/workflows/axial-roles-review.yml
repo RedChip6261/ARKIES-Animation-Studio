@@ -1,0 +1,73 @@
+name: ARKIES native axial robe targeted repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/axial_roles_review/**', '.github/workflows/axial-roles-review.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: delegate
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+            sha: 2a2ae81c7a7a9246e09887196af3ba70ad5ec7ec6dc3de5931cf0c9bdd420d42
+          - role: king
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+            sha: c01dab3c77e0ad5a98a555668b4d96431ae79e7006e3028b52d78d22733a42e9
+          - role: wind_master
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+            sha: 7c564ce64c923f9924b59a097b5846a8cf855838e124f82d85819db73a930d49
+          - role: kalanemi
+            run: 52569202703
+            artifact: native-wardrobe-shard-0
+            sha: beb9b2c5fba393cf9531a7dca61a5db6a08c51dac00a7321c36ece85c0d3a9a5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: Exact native source and CPU Blender
+        env:
+          SHA: ${{ matrix.sha }}
+          ROLE: ${{ matrix.role }}
+        run: |
+          echo "$SHA  source/$ROLE/${ROLE}_wardrobe_refined.blend" | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native gait and actual 9 sampled robe poses
+        env:
+          ROLE: ${{ matrix.role }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/axial_roles_review
+          mkdir -p native
+          blender -b "source/$ROLE/${ROLE}_wardrobe_refined.blend" -t 4 -P "$p/generic_native_ik_walk.py" -- native/walk.blend
+          test -s native/walk.blend
+          blender -b native/walk.blend -t 4 -P "$p/axial_generic_hull.py" -- native/hull_qa.json
+          test -s native/hull_qa.json
+          blender -b native/walk.blend -t 4 -P "$p/axial_overlayer.py" -- native/overlay_qa.json
+          test -s native/overlay_qa.json
+          python - <<'PY'
+          import json
+          for n in ('hull_qa','overlay_qa'):
+              d=json.load(open('native/'+n+'.json'));assert len(d['frames'])==9
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: axial-robe-review-${{ matrix.role }}
+          path: native/
+          retention-days: 30
