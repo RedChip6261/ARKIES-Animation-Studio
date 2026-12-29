@@ -1,0 +1,62 @@
+name: ARKIES remaining native tunic and dhoti repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/final_motion_checkpoints/tunic_remainder/**','.github/workflows/cast-remainder-motion-repair.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {role: child, group: latest-accessory, kind: tunic}
+          - {role: karthik, group: latest-accessory, kind: tunic}
+          - {role: competitor, group: latest-detail, kind: tunic}
+          - {role: karthik_follower, group: latest-detail, kind: tunic}
+          - {role: traveller, group: latest-detail, kind: tunic}
+          - {role: villager, group: latest-detail, kind: tunic}
+          - {role: guard, group: baseline0, kind: dhoti}
+          - {role: announcer, group: baseline0, kind: dhoti}
+          - {role: devadatta, group: baseline0, kind: dhoti}
+          - {role: boatman, group: baseline2, kind: dhoti}
+          - {role: gatekeeper, group: baseline3, kind: dhoti}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52622364676
+          name: remaining-native-49-${{ matrix.group }}
+          path: source
+      - name: CPU Blender
+        run: |
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native selected layers and independent 49 frame reopen
+        env:
+          ROLE: ${{ matrix.role }}
+          KIND: ${{ matrix.kind }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p="$PWD/production/native_cast_refinement/final_motion_checkpoints/tunic_remainder"
+          base="$PWD/source/$ROLE/walk.blend"
+          test -s "$base"
+          if [ "$KIND" = tunic ]; then bash "$p/run.sh" "$base" "$PWD/result" "$p"; else bash "$p/run_dhoti.sh" "$base" "$PWD/result" "$p" "$ROLE"; fi
+          test -s result/final.blend
+          sha256sum result/final.blend > result/sha.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-repair-${{ matrix.role }}
+          path: |
+            result/final.blend
+            result/baseline.blend
+            result/*.json
+            result/sha.txt
+          retention-days: 30
