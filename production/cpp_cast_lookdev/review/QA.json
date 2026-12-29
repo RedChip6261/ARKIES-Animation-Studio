@@ -1,0 +1,678 @@
+{
+  "locked_originals": [
+    {
+      "role": "krishna",
+      "git_blob_sha": "a54375fc1795c7ca4c7c6943010593c8fb29c309",
+      "sha256": "999668af4afb57c4c82f7100a51eba0802a32fe56de677c6d7ae98b6bcd203ea",
+      "status": "LOCKED"
+    },
+    {
+      "role": "shiva",
+      "git_blob_sha": "96499e0eff43059644d5b42403e59ddf28b3f7f6",
+      "sha256": "3e83feb5f9ae151c2cac4052da4a83fc5839d0780b652de517c1dedaf74cd786",
+      "status": "LOCKED"
+    }
+  ],
+  "native_candidate_count": 36,
+  "new_view_count": 180,
+  "unique_view_pixel_hashes": 180,
+  "material_repaired_native_count": 10,
+  "repaired_material_objects": 60,
+  "geometry_changes": 0,
+  "production_approval": false,
+  "source_render_runs": [
+    52561264397,
+    52563133636
+  ],
+  "roles": [
+    {
+      "role": "announcer",
+      "source_sha256": "68e838acadbf5aee3f811da069a6294bff1d2f63fb6bd10bad12b199b4114a5d",
+      "triangle_count": 148804,
+      "views": {
+        "front": "0957d2f1706026f379a9ca5a06003840573704e7853f0e9e52b9dc80fcb57217",
+        "three_quarter": "7c07703d0589440f25ce9426f45961549df53bf2125004cdcd2df5cd4068a72c",
+        "side": "f0b2ea656cfb080542a76302e7390d3c14aa66a383d85af4fd063bad1d90ae7a",
+        "back": "aa9b16e6c48faf9d19335449b5cd9dc42b9a7f7f154b70843bf5d7a15ff6f91b",
+        "portrait": "be5d7f2a5fe32ce73fe17c124a4e037b5f063a3b6854ccd986aef89d153be2a5"
+      },
+      "linked_pigment_corners": 446412,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "attendant",
+      "source_sha256": "266f73ae80a6fb108c34ec9244c4f1cfcbe2c4420b117a251f9adc5872dbe2ac",
+      "triangle_count": 107224,
+      "views": {
+        "front": "652ff96e29970e8fcf8b420e22d6a1cf140a571852951c6754e2d7c0218cc2ac",
+        "three_quarter": "fde5e425ace538db8b65b12703b85d279e4044779dc91238b6b550be60a01620",
+        "side": "edf37de1268c5196f7040180aef6b65d8adba6504401a46c60f2bca892359d72",
+        "back": "b7102cd0608bf61cfec9582794304575dd630a2c26ecb7b6657c44dc4eb60e54",
+        "portrait": "cf1e094b9a98779f3345b167871dfa7518958c56d6f300ca9976d0daad4a6ef9"
+      },
+      "linked_pigment_corners": 321672,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "0b657d4c0bf95df27554ec47cd4c488243e817dea71cc93b0c9b736380e94e19",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "boatman",
+      "source_sha256": "edc2a638ad0fdd0ec3fe22e4f80cf8d886eda740abf30c93eeaad6a5871d7287",
+      "triangle_count": 187980,
+      "views": {
+        "front": "8cc51efb925e00e11f863323d5511362ee67da9578047b432cf9b4ac915c5fa1",
+        "three_quarter": "617315bfae33f8ffbd0c5e6452553d5f9c982f837397e70f7427d093baea8e02",
+        "side": "5fb22b2ccf79df9bcc5b835edf4dc6b5d725a4d9a90d3572b22030385bd1e374",
+        "back": "86ffaa63fbb344bcd05c5dbbd5e3ea787de9496561dec8cbbf4d76d7991d2364",
+        "portrait": "4c2a6526ed831705f4045f60450c1e383611d2b2f78a119b5725f52bf9215efa"
+      },
+      "linked_pigment_corners": 563940,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "boy",
+      "source_sha256": "f465a25e09ca4a24ac2e8a4c0b1b8ac116109f6e475ed717acb9ba47316bf858",
+      "triangle_count": 108108,
+      "views": {
+        "front": "cb38d90fb3e54fdf2da98585a041202c9e6f1061dfbb9d7ebb73068d7c82f9ff",
+        "three_quarter": "538dc80a8404be9ec9e48db072a464fe9f0042cd335a876f00080cf58d7bc3fe",
+        "side": "0a8f6f1043aacf4be60824400381048532d0b80f9dcaed520a73e23e09b702e3",
+        "back": "d3446afb13d592890468047b3b442b4ad6bbaf19e63a14d55f10a3eaa1b03f26",
+        "portrait": "e3f998e56738456fb5c2cd8421f08b4553dd2e7f01e2d9e047f61df99f8cbb8b"
+      },
+      "linked_pigment_corners": 324324,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "496b585c90964b4211ae8837fc379f00cb377fd3d09fba8de8072a5d971617e3",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "child",
+      "source_sha256": "9713f67489b27e0af97b513ff9e31fa29f6479d65bc62f172c9555209ec42fcf",
+      "triangle_count": 114912,
+      "views": {
+        "front": "1f2042ceeb33d7d53e24db9594657426da0e7f24ca1fd323101a8ae0eabf35ef",
+        "three_quarter": "87f7721f6747f47028de28cab4d0ff78081dcdcd4aedf0896161ea3186aa2b2b",
+        "side": "82f251c49c3eaa1dbeddef1b5c646c2c2b86f78dd1a61dd91fa4fe664d975184",
+        "back": "5c90ed0c185876b72fc53561f7f6c2e5f1b81230a6acbf7c7c754922c10dfa99",
+        "portrait": "16a13c6f2fe46183dd22a170ecf2396985a39268a0d6ce39d783898b8cddf81b"
+      },
+      "linked_pigment_corners": 344736,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "d563537ad187e10f1d771d351b48070bb9c78814cdaaeb144fb30d9b963e4f22",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "chinni",
+      "source_sha256": "11d2b3eca0a3a9b798303171946d2e9e55f56c528db66af45920f2ea8563dd16",
+      "triangle_count": 64892,
+      "views": {
+        "front": "0acc800741243a1fe2921e8d9ed86eeabe733fd93c5d54fe314b0c838e6671cb",
+        "three_quarter": "28bc40ff2cb4a18d927edbd9a0d49e13340569ad978d83cddb8eebfee6d802c9",
+        "side": "4d6b30fde63b325bc72a42e6b393942414a569a68dd6dee0b74d359c7ed0c9e9",
+        "back": "aa5c0fc1937178e7400ec41446f9c771ad01c5195367ed5a6f81e9e20ceebfc1",
+        "portrait": "aa7b073165d703c700b1c535137fc8d360a088f4607dd5db07cea2b247327ce4"
+      },
+      "linked_pigment_corners": 194676,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "competitor",
+      "source_sha256": "bdb545ff7b7c0bf91dc7343008a819a2e78772961902fd9c49c8ac71e37cb6f9",
+      "triangle_count": 102902,
+      "views": {
+        "front": "23734fd664996e0ef740b803f256f8976dcc71a2bc7402fb069c58ab7c5e23fb",
+        "three_quarter": "d1503d80ab62e1aeadf7f204c05c73f53db2f25a15c0b62f20e63e53d858e216",
+        "side": "2ded9f8d4d57bf009b32fc1141bfbf1144cc2822c6af2f237f882737e7453aad",
+        "back": "aaafb7001b64241ab19af63b06086e2b1e4c4aa79ac31e2dbd5137634a473d7b",
+        "portrait": "22139fa0450825920d131f5a5684e52751ed5e09543c07ec27d077139cda6328"
+      },
+      "linked_pigment_corners": 308706,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "3049d610ff4d7cf5d0ab8200a78441de680438708a43a4ed68c2ab96f132e110",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "delegate",
+      "source_sha256": "f34bfe5e4db2f9f925909c650b12983ebfd1a1baa539612ceffcc2c6c0c15e78",
+      "triangle_count": 174572,
+      "views": {
+        "front": "71f9fc6773d5cffce17017a462e95e11b3293f8e80ae9b385824e138015ca6dd",
+        "three_quarter": "4d884aca933833a598f06115dd83e7ef24ce52917aa234e2bd336211da943887",
+        "side": "28190a49d09353db3c96d5307f6d1a0ac63a7297a43a911690de298e4ce6fa22",
+        "back": "df6e3318ab905076a91d59fa4c9c5afa97519792e1fc541ac48d57918ed78887",
+        "portrait": "8e2feb2b981a09bde7fb86831eae1f2361e9f73bc8d03a2a7462d1ca568d69b3"
+      },
+      "linked_pigment_corners": 523716,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "devadatta",
+      "source_sha256": "fa8bda1f886b4b9b633f69207d13d299075947ccdbee030107eac4d8d423c5f7",
+      "triangle_count": 245462,
+      "views": {
+        "front": "cbedfc5359f9c83a747e2d1c07247049d90e020cb8a2be90e643e94debc9aaac",
+        "three_quarter": "72f80477edfdb0c2826f0161ca39c96309af2af7fe1d96034cae4c190ab259f3",
+        "side": "3574721aa2185cdbf0cbce4ca4d0389a1397a3d042c60d23f35d62dd1693466a",
+        "back": "d68ffefde2ce377ec60203d2734cb2749fbb7bbd464a53c9b29b76b5fe37ed04",
+        "portrait": "788e55af751a9cd24a360213de1a95a18bdc5d2867500a6434010addb745be45"
+      },
+      "linked_pigment_corners": 736386,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "dronavarma",
+      "source_sha256": "b9d767fa60c67860d545646ae367c1e283ca8c4a7d1e899200d33f4f0f04ccae",
+      "triangle_count": 234914,
+      "views": {
+        "front": "5a34fa4f0474cdf5a6aef21e874ed5fc8326a164a629d4e75b44d0338e1bbccc",
+        "three_quarter": "d160180c4738ca072c41937c6768a1bc614b54985a5cbb9ec2dae6f41ee653b5",
+        "side": "3e4a66230d65b63f2178388b7f5ea502233acfa54da490c731475f7d7d9c0ab9",
+        "back": "9a1cee7de479695da476cd7463075022ccedd50bc02e673e5d6b80d265e92906",
+        "portrait": "66d6cb8bb43a40b0f11d41635e6448c7dbbb692ad2fd2851e0cbfe1b70034ab4"
+      },
+      "linked_pigment_corners": 704742,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "elder",
+      "source_sha256": "fc36394898c768487fcc45275dec10340778ad281b1543b3913c0494062abbbc",
+      "triangle_count": 409860,
+      "views": {
+        "front": "d84c07df6cb59cc3bf8cb03ca8c9b1b3aa8994f1dbc959c6de3e132aba6ae624",
+        "three_quarter": "9988752790931da5d0d88715fe37c1a1b1f536a13939f779a8b88f5a73df47d6",
+        "side": "8cb55dd86cdb5e1b4dd62bfceb728f27804f2980a1f078c39349a64f35a9268b",
+        "back": "1f1320b772f9dd52847bc25d28050dec239cde3ec84ca42eeb6b3c074d58a2b5",
+        "portrait": "3b77f280409b62f55c0c157a5ff05615a1d6f1d3de29c3d78971fa36868422ce"
+      },
+      "linked_pigment_corners": 1229580,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "family_a",
+      "source_sha256": "a0c618fcd21c5c352fd282e5fde65d684ffb1463cafaa21bdec26944e6bc7992",
+      "triangle_count": 192161,
+      "views": {
+        "front": "6c3881c1c334387ff849867e7aa54dd4024deeba1d4e2ecf59d830c68051305c",
+        "three_quarter": "136f89600860315b7aea2a195ee1c066ed276e8139b33f1bcd8c52fa6826d3e1",
+        "side": "fc6e6a0b651946eb5f7739b93dad93675cee04f243294a4b7a47c2affa923068",
+        "back": "c9769af6cba060b4cfe651262346f06ee86de319cf1940eeeb37680dc172ea70",
+        "portrait": "5b44639aee1e96cf1b231507b6efbdbb8c19c5790c447a42b8fd3d89b2dcfdde"
+      },
+      "linked_pigment_corners": 576483,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "family_b",
+      "source_sha256": "db9f5a47b365be2b953c01b594f7873419a665f1235df55a838b56b03c3a62c8",
+      "triangle_count": 176136,
+      "views": {
+        "front": "402c70cc08b6def220cc14b83a80620866ad105d65a7f34fb85476316af6fbd6",
+        "three_quarter": "73a432b3d22f27e1cc3181acb3c1ed8c076d3053e69db4344217eb053b04d715",
+        "side": "ad030027a7d8987cc94f88567a15811e7504b92ac0fa28b5d46bd21a8cb260ca",
+        "back": "a0a051714d98ee66d78f2a45b86dd1951520459d84205d0613072f21b1d6adb8",
+        "portrait": "ccf930fff5337d0796f2bbdcd7aa5f92afcfa1baf76e41f91af547bf5dad8a9c"
+      },
+      "linked_pigment_corners": 528408,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "family_c",
+      "source_sha256": "f5c0d943a6fd2e191e4134fb34ecd7ca18b43193f04dc234d25d0b86317f92c7",
+      "triangle_count": 202475,
+      "views": {
+        "front": "d4fee5500834fe57a843366becb7eee050e5c71e88d307a12e7e87380c902b10",
+        "three_quarter": "f3283eaabec9b265b22a132433c003ad33cd61a704d632c5d9c96ff6e848d10d",
+        "side": "b5b71968c5260367f95ffe9946a267bfa923ca464395cceb8ab5aa5a071dff0a",
+        "back": "afcd9e92733d2f6623a447ed6df8b1206e128cb9d61bb7e731dac921fbef4d53",
+        "portrait": "cbb113f39e8191958f22c43cd6ad4289a0c0d551feb0766669fef50cbfc89aac"
+      },
+      "linked_pigment_corners": 607425,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "family_d",
+      "source_sha256": "f97bd68b7f84e2d9b50cf7799989a403c457b351bba8a4ea37db1d1b06f3422b",
+      "triangle_count": 113588,
+      "views": {
+        "front": "3ee02acf9b35e6f7f91da26813a40171fafb90eee92f1736d4980008743752fb",
+        "three_quarter": "70b3a43ebb9e53dcbeb8ec912e7f5d5ce9f639fb99b2036f1c04bcc4109cbfd0",
+        "side": "271334693eb79163068a001847c8da8ae5a4d56e3abeb04488da84ee9f74f65f",
+        "back": "2d9beae40b7ed182887a9c2b450d872f6f11f6d4ac098cfb7024a8aa18c0785d",
+        "portrait": "22e0ec30ba897d1ee256747c0e9be8386c5df8b4b5f4f8fc2faef2df664a452e"
+      },
+      "linked_pigment_corners": 340764,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "gatekeeper",
+      "source_sha256": "2f0e2fb9ad5e99c45158d042e5b4328d1a36a4e5dc8518ac26f210d3ae6b326d",
+      "triangle_count": 166940,
+      "views": {
+        "front": "71f1a8577a9c8989bdefd315e3c4df457e6f8ff1d6f1f1c27b0839a2aa317c70",
+        "three_quarter": "b3dca5478fa743d82dd66565cd20ae57ee5a51eb971bc2efa7928832221f90b4",
+        "side": "167592d5c4e18b39887d525ff478221bd69c263a225033cb9e48803d6220fee6",
+        "back": "07cd9d71dcaf6bfd4b055c2ed94ef5e70f43db16716828f2de1647895c9c84bb",
+        "portrait": "0d49882c4c6b80f186a0e158f96da681f23f1e90e695c45bf40efa6957df689f"
+      },
+      "linked_pigment_corners": 500820,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "guard",
+      "source_sha256": "6f0c8dd8d66cb4f81f9a026984f86db98c2c59eaa248d607f269055d9e1cfadf",
+      "triangle_count": 162270,
+      "views": {
+        "front": "3e79a92ada209b7978db9601bfe9ca07c2b43b63901ece61bad4e89b3a43d7d2",
+        "three_quarter": "127a59c3d8225936319a1437a8c6ad4820c1ff804f5f8259aa09c8f3c973ea34",
+        "side": "fe9032e33c3dec969979df38a2e6053ab5c8f763f09871b34afc987d45840a63",
+        "back": "35c139dd70f6065f9ed344204028d743ca3ffa322df43d20385be3f793dc6fb8",
+        "portrait": "66df9a1b2618d72bc7ba765e0fd87f15317dd97a57a610b2f2a5b8fa90d44676"
+      },
+      "linked_pigment_corners": 486810,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "guru",
+      "source_sha256": "f54956185a801d84c029a44587c243e083389d010db4e752a3971f10d31b9574",
+      "triangle_count": 202368,
+      "views": {
+        "front": "595c81d6bc43fafcac24a2805b41641f56c6d3be9658ff2128552522d7dbc550",
+        "three_quarter": "ae20e9be555cfff6fe7fb17fa0cbf3ee5262b0071068f0b9d84f75af052369a2",
+        "side": "1d3db0cb0927fedb7ca772ad3f13753c37daed6eed8040bde4cf4c1bf182b874",
+        "back": "189787b9b435df13bf95eb83795ae40171156f4b3739a1dcbd7acb27a6901a4b",
+        "portrait": "32cbd7c4e21d9a19f113b8e075b56766c4b133b41323454836e0e7ce8864ca15"
+      },
+      "linked_pigment_corners": 607104,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "healer",
+      "source_sha256": "dc03df644d66e95126372fb57f7fb9a5301357f55a8eb51a8701a5ff05d040f3",
+      "triangle_count": 212448,
+      "views": {
+        "front": "054006e38bf8dc6e02db7437b59c5ad639baa8076041942acaed179312bb6b61",
+        "three_quarter": "44ca2d5cabd6045db7a24dd13dc0ca373c9ba8c721dde8e7d705a6de28c42a73",
+        "side": "a2d16517dac4a96e1d609cfcb0ea4a0398c22307f860d983039ae7a061f1c0ed",
+        "back": "868245c87e25c59b05bd92d474fe45960ddf79c3a5397a1d42db1d780ffd6a3c",
+        "portrait": "a662380e71d8ad51193c91b2d64b63d75d901b22f7f5f3ad8bf7110655a826b9"
+      },
+      "linked_pigment_corners": 637344,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "ila",
+      "source_sha256": "1fed70bb0b61f8a779bad3a2b81d8c3c7253d4bc039922fceccf1bde3f1f88e2",
+      "triangle_count": 194357,
+      "views": {
+        "front": "e1d63074cab24366a7e229db5c2e3d6acde7cab47063812e86c54c7965948bc5",
+        "three_quarter": "f686dc550004b9c47fd0f83e2021c017c4e8450e467a89c17efb7fa3c9129a1f",
+        "side": "c1a02efac9e90ffd8be8fd02963b2c1c437ca8a69c9145768845e6b0d6857eb4",
+        "back": "d5d81de3efac230e4e02d47aecf481402597c89afe56a477be0fcc6dde4dc1b3",
+        "portrait": "69c9dbe4262717a73041c279f456936746ecdb158d2d83ff0b9c346adc8d6ec3"
+      },
+      "linked_pigment_corners": 583071,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "kalanemi",
+      "source_sha256": "11714a0907cba5a1955a8d1104b6fcb02a4584b6efbe96bf6d701c867c3f419e",
+      "triangle_count": 111314,
+      "views": {
+        "front": "8f3afd6f43d629909fd70b1d8b013fcc6284b042cd06a0a9e708735fc963985a",
+        "three_quarter": "2d753c88df6fcad54a87affbd7e0e704c258e53e470a2b48ffd26167934d2dc7",
+        "side": "2c7e0a162b0d66b111db38a3c30170efa0cf5ed0ea1d4e25129f6f45cf2fd4b8",
+        "back": "81ca7b26529151aa102f79170d482fbd9839e8dac7c7609e5e7dc232a94f7531",
+        "portrait": "55f104fae06549abc486c4ffafa446f197e2168f66782d3fb3fd33eea7f4e4a3"
+      },
+      "linked_pigment_corners": 333942,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "karthik_follower",
+      "source_sha256": "94e99032a85d39744edd960f92ff40cc1ec968280872b1fe8ac23a19175e8e67",
+      "triangle_count": 114008,
+      "views": {
+        "front": "088491c15f64498864affdd03a469b0aedec8904412a53dea8b979971cfd8582",
+        "three_quarter": "922cdde8b060e40098a80bc85df34ccb112a6ee14576a1df4f8703e41cd6746d",
+        "side": "b4d7c793083098fca6fdfab4d2356bc143d9c506276fe53843a90438d3a1e9de",
+        "back": "9534862674b331fa3598e8acde7d7a83a69b06d2d85157021a87d33f0c4b94e1",
+        "portrait": "10723b81dbb2dad17fb4a5bf792f22ac569c7243a0b9d96f297573d0be56554b"
+      },
+      "linked_pigment_corners": 342024,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "06915f841d6fd3e09f0694528367fa3d38489b6bc49bd7fbc691ccb3f83afd18",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "karthik",
+      "source_sha256": "9063649c4a5ad2d544ead67fe0af784822a11ed01bc3184d8cd77a9446700168",
+      "triangle_count": 138724,
+      "views": {
+        "front": "65f9ecb2e143f145faa50c5ae1518bcd63ca8795f86a4f35ee9209f4b4297ecc",
+        "three_quarter": "d1ac7744c5fa3fde0b0aa265f0e6a792c3fbcbf3cbfae29d8b4fbef2afad3c28",
+        "side": "95ad4b5ab3e7c93c7cd7f64b593240a13c7110f068a5e9d5c241de9ccd488d44",
+        "back": "b4d661992c51da441a3680fa9fc18c10a25ef3dfcfee3f9118aa6ba89d58b776",
+        "portrait": "61db59dfd84e6c3afa9412e5ea45404a7110e9a828e694942d1e3e6bd62d6d41"
+      },
+      "linked_pigment_corners": 416172,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "08dcfbeb16637e731583fdf49174aac86e06b322e9fd80b1674e7d193045fc75",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "king",
+      "source_sha256": "d626392846209da914a425a2b8d3c459f192e4c8c8fe2a96b66f4e3a7324956b",
+      "triangle_count": 207696,
+      "views": {
+        "front": "ecb0d0cd8c08ca711714d87b1a3333e6344cfd6c24d2c24abab8067804bd6884",
+        "three_quarter": "3879e61407e72dc5c2f3d3a4b34ee5c9d8653e5dad54a5b662007538916c3ba7",
+        "side": "c9a7a4c5bb1807a6618190b671c1ad9722633c0c06c5536ac76315245157a88c",
+        "back": "ae8d9debe66580e9ee6efbffb054a53fa9b4186b4706d19209d234d66c64b843",
+        "portrait": "0d1fb33a40936b9fb8431bcadc353771818bc0db071ac1c16b4cfa8590a8b05b"
+      },
+      "linked_pigment_corners": 623088,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "lakshmi",
+      "source_sha256": "44ea02cc1bf151a7cde8b78f4a5769ce25587bf215371d2b4663902d1e908550",
+      "triangle_count": 504496,
+      "views": {
+        "front": "5e8e1493556f6dbb9f3fb20642ee78c31b452e56155ac3d37d59cb6c710487cc",
+        "three_quarter": "7f71aea4c1bd4bfe133d678f19540f0ea60486c882dede182cfb2edec0d3ed13",
+        "side": "779d772940b86a9e14484d39a97aac446feec23ca4aadd38aa6a79ee311a280f",
+        "back": "d62312a50c4a2bde9a73c6e891b1df30903a9906807e80121e0c533b41317a6e",
+        "portrait": "18caae551f1323b25332385a87e27af786621a666102ef1a4c504d3c3327f979"
+      },
+      "linked_pigment_corners": 1513488,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "messenger",
+      "source_sha256": "33db81fabad15c78fa87b70bf393014d75a09b7d514b4d8b8aca0bb39ea229f1",
+      "triangle_count": 129078,
+      "views": {
+        "front": "211fde68c1d1886f3d4d5003d117108bd34d5bda38f468cf521ab983fed7ea60",
+        "three_quarter": "4f626676961e2b612f03882723320170af70846dbdd26e532c8ceb5b22527ef5",
+        "side": "2735aace36ede6d6ae9cd0565d380ca9ae218d97ea1a34b0ec1c1fda152326fc",
+        "back": "e7196bb512730b26593a0b7e66a8c3658646bf43de7bbecdc86215904113ea60",
+        "portrait": "f0fb21590ac890d31781a6431a9ce803a2f0f1e3c8d708dab6963289884243b0"
+      },
+      "linked_pigment_corners": 387234,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "617dc0b43f2cbbfbe2b01254af07e93d28a5a94ceae83a09714243b68da4370c",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "mother",
+      "source_sha256": "28672e8c01941faf0986d1b4d9fb75b4b1ed424dba980f1831cc0681b93c77f4",
+      "triangle_count": 189878,
+      "views": {
+        "front": "e4090595a1e01be3ad83043b69c5ba58c3c378a6eef41417170f4af7d9577b68",
+        "three_quarter": "38b78c879d700872f75415cc62a6aeeacff26c570a456e163a925f33f5eaec87",
+        "side": "4311c6b1352e168eaae01cbd1927e3df806a131f3c35bdd1b27118043b1163f4",
+        "back": "288caeef4f4353ec0cad0e272a9f901da26827b2095e18fac959d0b6c2ad986e",
+        "portrait": "7fb89eaf36c54cae1beb4011bbea7755ffde3e8b45093541073b52649c4ac9d9"
+      },
+      "linked_pigment_corners": 569634,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "scribe",
+      "source_sha256": "ba2756f20785989509b064c59d32bfeeef2e2fe2e113be0b22215c5b97408b40",
+      "triangle_count": 165926,
+      "views": {
+        "front": "2bd896b02ac9fb9a3be795524103a75c3b0c4cb66d5c0a4423b4c3a526127935",
+        "three_quarter": "9c1128159f0bd0d79d96e234728055d76751843e8fa03734716e8e5113a18947",
+        "side": "985541700c83d0e34345c2fe595616ea9e5e2a42659bdc2133b48a7151cd017f",
+        "back": "68579a9052beda3971cc30c8bca6bd9c95c33b5e685c55c566d59641174e23d9",
+        "portrait": "b386206195a6faa2afc4ecc07939ab27dc1d0094a5e1d52e693ebc614fe80743"
+      },
+      "linked_pigment_corners": 497778,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "sister",
+      "source_sha256": "701d4525d0a5642b2bb4e6a26f6ed28b6e0d501ccf4a3113ade20180694a4f79",
+      "triangle_count": 190102,
+      "views": {
+        "front": "7af195895ec8dafc4dcc2d6085a8c7bb13cc9dcc803f9755dbfa7f7889a889fe",
+        "three_quarter": "6955a364f51eb81c8c106d13ac33ce0b36b2586088ac5bf5950bec1cc2545898",
+        "side": "3e5d0c528421ac2f331fadc29b0c2d568c5f7f2124f00b6d2743570129daf84a",
+        "back": "4290a3b2a8d3d9ba5e6fe599fb3cfce4267b3c44dc7ce62e3257cb02f0dcf2bd",
+        "portrait": "6f896bade49efb7a327d3f7ae87fffe44851326811db550eced39985b10a6fa7"
+      },
+      "linked_pigment_corners": 570306,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "spy",
+      "source_sha256": "fb8df28f8e3c297bae353709732b43b34ade1f2aa11d5327b4b377a8db419f78",
+      "triangle_count": 165334,
+      "views": {
+        "front": "da7960f96c1e89fa2420ad67dbf95737b64ffa0e39932a5b818ffa3b81c7c379",
+        "three_quarter": "8feb234713cd282ef977b2faf604ccb4f4bd4836cb23a76faecadd79d9e404bf",
+        "side": "25981ca2febf272945fa2495324e88f2fb9e15e7ed0326eb93992b901d4e2201",
+        "back": "cbbac2a42109ffea6d3f7b2b7ad971a324858429a8d4b26b39ddb18372d75dd7",
+        "portrait": "067bc8be3817d5788bab3febd82dcb4748ee74dd492443fc471e25451ab70319"
+      },
+      "linked_pigment_corners": 496002,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "student",
+      "source_sha256": "3f3f75eed5e6591763c7eb2ea0a1d26eb7b417916533a25d6959e1f476a86b9d",
+      "triangle_count": 109784,
+      "views": {
+        "front": "85d1fc1d8eb21b6905e75e99cba4bc7b540ab84950b9611f9285e2dc37fc8c6a",
+        "three_quarter": "dcbc0532ead5ca649b806c1b322330f2ac85eae1da3e16710f98c8a7b09f4274",
+        "side": "f47a6bc85ea2cfbc08411479120b6ce2f27fa95191c1600ac4101c2eed230403",
+        "back": "e5c1c564041b48ed594cae3f9fcbc2be7bb44eee6cb1568ae4e3102cce54efe2",
+        "portrait": "4e3c6a1f027932cbf3c80de5edf4b7e970975f4ce5e6c011dfa27691d834f99e"
+      },
+      "linked_pigment_corners": 329352,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "d603da633eefa87927f50034774a74d1f7b5602420b66cef2b8b0fc6903ab714",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "tata",
+      "source_sha256": "76d9a112c4657fcae23717b96502ebc3dc30aa234ef8a40504a66ab9cd14bb8c",
+      "triangle_count": 223448,
+      "views": {
+        "front": "e5ba45e98d7db017f73fb8cb0cd914ec68f2335e16d2d85eedcb4d269bd71d8d",
+        "three_quarter": "6967155ea0c63b46f18f0a521b99b9ec6144e6a8882bc512ee168cdd7a28af4a",
+        "side": "2f2bb1fd9188d33f5b69d0ffc575f9fec32e06517b346f85789778ab090d40a7",
+        "back": "877333c6fa7cc9d1faf9976840236bb4d535b5cdb6365819504c896fbea14bce",
+        "portrait": "5f722e1e3d4b87245e7c372ec2f3ff448c6329dcbf0b5fc31c20236ee4b6d908"
+      },
+      "linked_pigment_corners": 670344,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "traveller",
+      "source_sha256": "088ac349c1aa8274aa8c3e5f4642bd75a55ed1dcae3c755864e2ae7aa886a6a8",
+      "triangle_count": 138518,
+      "views": {
+        "front": "a83a213c3720192f157f6455c5cfe17e92538ccf42360d976b8c901f2eb90e94",
+        "three_quarter": "78461b168ca46878815364efe101d0c62469ba82886df9664b016105005a7e56",
+        "side": "c7283cfb50411691e1a5ebb5fb1f6a405de0203ddd55a7102e946d053ac49099",
+        "back": "13b710d08562c0fb96561f5b4ef8fa173c6373485412987eee858c86cd59b2ce",
+        "portrait": "b87f5ede460f00f5b6adec302efcea833e131666007c4678d0f187f6cfc0ae31"
+      },
+      "linked_pigment_corners": 415554,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "5c1a8fe632fdb35d5f357c80d1127873e98f4103ff95eefa9526e8fd7f8a2c09",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "villager",
+      "source_sha256": "806b3fc3a80c33c6aa8c468e5a70fc5dac472bd2d2b9ab256b078a2b89c21958",
+      "triangle_count": 127598,
+      "views": {
+        "front": "e8097d01239e7505d9f4eaa0cae58fdb919460dee698b1cc59f9e94c458ac795",
+        "three_quarter": "06b59ed462e466d202416b7861221e0c97eb9156d7dcafbd5e55f13f74e8525c",
+        "side": "d079eae37ddf56478957b0bab16862e4416e5494e281d2841cbdc27164346e88",
+        "back": "34ba71da3890f2d8c982bae579c94163833d06088e0478a4cf3e30ae9c52d85f",
+        "portrait": "590b61864764ab7b6c5ca5102fbc00aea8a9e0013f08398afeb58cfa9130f915"
+      },
+      "linked_pigment_corners": 382794,
+      "constant_corners": 0,
+      "material_repairs": 6,
+      "derived_native_sha256": "c42c18ff4ab653f5da1b10e4e6ac93761a10935799f559631baf656c12a89f03",
+      "reopened_identical": true,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "vishakha",
+      "source_sha256": "e8eeaad0c33c4266fbd8791a67599b7661e7fe37eb925a3ddbf28c48eac7b0ea",
+      "triangle_count": 157914,
+      "views": {
+        "front": "beceb9340f77841981084447b6f3730430869d3d47ab532f941388bffa3c5925",
+        "three_quarter": "3b8e8e9e055493b99fc6fa601de1634e85de3588868cf927012ebb152202f70b",
+        "side": "fc95c66c5148d5bdcf16123a846ff4325f623965825ad9efe37c9619605af16d",
+        "back": "e0f0a8e61badca837c90ca0de09992476248b9aff811578ffc03716dd214956e",
+        "portrait": "be7032b6e37a0bb9ff23fb77abb23a25d5fcf41e41de296dd2f312da014b3894"
+      },
+      "linked_pigment_corners": 473742,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    },
+    {
+      "role": "wind_master",
+      "source_sha256": "36c4a90091309b78937b1fcb426885cc3ef2f35ce2c18fad078f799907f571d3",
+      "triangle_count": 226476,
+      "views": {
+        "front": "7b0322932345041be776eea14fb967d754084ee1b8018b98fea8176354b5661c",
+        "three_quarter": "e936496534e072cb9bd4651d9ff659fbb60726ce877c58136dad10cb25ff6345",
+        "side": "a0c2f5e73211f1bb64cb2dc09040bd62671c3ffc03abb76c2fb229e05f158caa",
+        "back": "238d29679e86f4b5330e88721c6ee1040073fe60e4853117dcc835348c35caa9",
+        "portrait": "eedbe370696793426d746df38bfd5d0d4ae3eddd7b759c667352658f800a8996"
+      },
+      "linked_pigment_corners": 679428,
+      "constant_corners": 0,
+      "material_repairs": 0,
+      "derived_native_sha256": null,
+      "reopened_identical": null,
+      "status": "REVIEW_ONLY"
+    }
+  ],
+  "remaining_artistic_issues": "Sari drape and waist seams, hands, face and hairstyle refinement; cloth and movement require further testing. Original leads locked. No animation rendered."
+}
