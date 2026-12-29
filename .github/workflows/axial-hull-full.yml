@@ -1,0 +1,58 @@
+name: ARKIES Elder and Healer full native axial gown
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/axial_hull_full/**', '.github/workflows/axial-hull-full.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: elder
+            sha: d7b7efea422ed741d0efb9cc6eb408d639de3a17e371788dd2117f237d37bac
+          - role: healer
+            sha: 9ec1ab47a8fe6f5e707f8f90e95d0d35d9c488e416e02db1d71f482678132763
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52596214065
+          name: axial-native-lower-${{ matrix.role }}
+          path: source
+      - name: Exact actual gait and CPU Blender
+        env:
+          SHA: ${{ matrix.sha }}
+        run: |
+          echo "$SHA  source/walk.blend" | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: All 49 lower cloth poses and actual reopened editable cache
+        run: |
+          p=production/native_cast_refinement/axial_hull_full
+          mkdir -p solved native
+          blender -b source/walk.blend -t 4 -P "$p/axial_envelope_solve.py" -- solved/hull.json "$(seq -s, 1 49)"
+          test "$(find solved -name '*.npz' | wc -l)" -eq 49
+          blender -b source/walk.blend -t 4 -P "$p/assemble_axial_cache.py" -- solved native/axial_motion.blend
+          test -s native/axial_motion.blend
+          blender -b native/axial_motion.blend -t 4 -P "$p/reopen_axial_cache.py" -- solved native/reopened_qa.json
+          test -s native/reopened_qa.json
+          cp solved/hull.json native/
+          sha256sum native/axial_motion.blend > native/sha.txt
+          python - <<'PY'
+          import json
+          d=json.load(open('native/reopened_qa.json'))['frames'];assert len(d)==49
+          print('contact clear lower poses',sum(sum(r['contacts'].values())==0 for r in d),'of 49')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axial-coherent-full-${{ matrix.role }}
+          path: native/
+          retention-days: 30

@@ -1,0 +1,766 @@
+{
+  "roles": [
+    {
+      "role": "child",
+      "source_path": "child_accessories.blend",
+      "source_sha256": "00023aa6ddc63a99de49a65191e1d08001be56787f85cdb2a2031343180a3165",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 6.006850114687196e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 6.828569911354542e-05,
+        "thigh_length_error_mm": 0.0016486384256664266,
+        "shin_length_error_mm": 0.0016681367679960424
+      },
+      "poses": 9,
+      "body_clear_poses": 2,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 8,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 4,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves"
+      ]
+    },
+    {
+      "role": "karthik",
+      "source_path": "karthik_accessories.blend",
+      "source_sha256": "42ccb34cde0b28567ea9830059a539b2af4f1f29d6fd43b03479a1fff49b5b13",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00014675941767984784,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00015359765386647212,
+        "thigh_length_error_mm": 0.0006909649044595234,
+        "shin_length_error_mm": 0.0007655244683713036
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 7,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 2,
+      "max_primary_layer_pairs": 138,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves"
+      ]
+    },
+    {
+      "role": "messenger",
+      "source_path": "messenger_accessories.blend",
+      "source_sha256": "2651b545684b31be476954cf20d762e0dcee8a388e3f35a61f7780695195b478",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001497548166084422,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00020336127376491102,
+        "thigh_length_error_mm": 0.0014256091981357244,
+        "shin_length_error_mm": 0.0015874714590080607
+      },
+      "poses": 9,
+      "body_clear_poses": 3,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 92,
+      "max_primary_self_pairs": 406,
+      "max_primary_layer_pairs": 152,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves"
+      ]
+    },
+    {
+      "role": "vishakha",
+      "source_path": "vishakha/vishakha_wardrobe_refined.blend",
+      "source_sha256": "23d27fc3f453967b02a6105e17125c5aeabfdd711f5fde1c193310b745053b46",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.453726962543666e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00018189185285171421,
+        "thigh_length_error_mm": 0.0005330414681314899,
+        "shin_length_error_mm": 0.0005031854303227945
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 101,
+      "primary_meshes": [
+        "Wardrobe \u2022 exact-sheet curved quilted green chest band 1",
+        "Wardrobe \u2022 exact-sheet curved quilted green chest band 2",
+        "Wardrobe \u2022 exact-sheet curved quilted green chest band 3",
+        "Wardrobe \u2022 exact-sheet fitted green shoulder piece +1",
+        "Wardrobe \u2022 exact-sheet fitted green shoulder piece -1",
+        "Wardrobe \u2022 exact-sheet independent bifurcating trousers",
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli"
+      ]
+    },
+    {
+      "role": "competitor",
+      "source_path": "competitor/competitor_badge.blend",
+      "source_sha256": "e701f50aae0f805049f090370a95e5877bb6bfde762de0cb87d7c2e655973e44",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00011920928955078125,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00013818768405162848,
+        "thigh_length_error_mm": 0.001864086097813633,
+        "shin_length_error_mm": 0.0018966966219835513
+      },
+      "poses": 9,
+      "body_clear_poses": 5,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 12,
+      "max_primary_self_pairs": 181,
+      "max_primary_layer_pairs": 328,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 tied waist sash"
+      ]
+    },
+    {
+      "role": "karthik_follower",
+      "source_path": "karthik_follower/karthik_follower_trim.blend",
+      "source_sha256": "a4fbbd27c13afdd91914c5daf9851f6feebef4d751b439ad72b8c668fc935f42",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00013328003749250113,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001999200562387517,
+        "thigh_length_error_mm": 0.002230857066021219,
+        "shin_length_error_mm": 0.0022821723386634574
+      },
+      "poses": 9,
+      "body_clear_poses": 5,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 38,
+      "max_primary_self_pairs": 438,
+      "max_primary_layer_pairs": 480,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 woven shoulder tie knot"
+      ]
+    },
+    {
+      "role": "traveller",
+      "source_path": "traveller/traveller_trim.blend",
+      "source_sha256": "1fb2b64aa438712a035c039b6012d7fc86e06a96bf486e5b9ef52717c0d3d9ba",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001367744784853296,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001543187735766767,
+        "thigh_length_error_mm": 0.0035460690102628867,
+        "shin_length_error_mm": 0.0035902250870578634
+      },
+      "poses": 9,
+      "body_clear_poses": 7,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 30,
+      "max_primary_self_pairs": 403,
+      "max_primary_layer_pairs": 386,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves"
+      ]
+    },
+    {
+      "role": "villager",
+      "source_path": "villager/villager_trim.blend",
+      "source_sha256": "3c938c9ead476f035755e679a6745a74eafc4a67390e145a4b83a9b4ddd9c4da",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001497548166084422,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00018685961073613841,
+        "thigh_length_error_mm": 0.000965717933287813,
+        "shin_length_error_mm": 0.0009661964155416314
+      },
+      "poses": 9,
+      "body_clear_poses": 7,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 4,
+      "max_primary_self_pairs": 579,
+      "max_primary_layer_pairs": 785,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous shoulder and rear fabric",
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 tied waist sash"
+      ]
+    },
+    {
+      "role": "elder",
+      "source_path": "elder/elder_wardrobe_refined.blend",
+      "source_sha256": "35d8936b5e4b0a057a4e4ddee9f2468086e17bd1a290ca9025d267fee4baa739",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.453726962543666e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00011151007970493857,
+        "thigh_length_error_mm": 0.000568361572084175,
+        "shin_length_error_mm": 0.000589923010385629
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 189,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 0,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove"
+      ]
+    },
+    {
+      "role": "family_d",
+      "source_path": "family_d/family_d_wardrobe_refined.blend",
+      "source_sha256": "bf6b55089f19ac12c96e95eec844f472d246ecc67b55f190724c576517c739d1",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001156641147752108,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00013033193114799188,
+        "thigh_length_error_mm": 0.0002472947049914076,
+        "shin_length_error_mm": 0.0002517344142582978
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 24,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 6,
+      "primary_meshes": [
+        "Wardrobe \u2022 exact-sheet independent bifurcating trousers",
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli"
+      ]
+    },
+    {
+      "role": "healer",
+      "source_path": "healer/healer_wardrobe_refined.blend",
+      "source_sha256": "7e112c30000fa86f68e9e6c8d200a8ba29d2750ef2206a2734e014f12bdbabbf",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.685754776000977e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00013818768405162848,
+        "thigh_length_error_mm": 0.0005388628159797015,
+        "shin_length_error_mm": 0.0005059058780787495
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 160,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 0,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove"
+      ]
+    },
+    {
+      "role": "family_b",
+      "source_path": "family_b/family_b_wardrobe_refined.blend",
+      "source_sha256": "561d35583930d42410c0e892f17db5857be718d87dea5e79a84f18f1961dccc8",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.215859231988327e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00013096925490533522,
+        "thigh_length_error_mm": 0.0006062189532030082,
+        "shin_length_error_mm": 0.0006274123513505536
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 5,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 3,
+      "max_primary_layer_pairs": 0,
+      "primary_meshes": [
+        "Wardrobe \u2022 exact-sheet independent bifurcating trousers",
+        "Wardrobe \u2022 fitted choli/tunic with real clipped sleeve neckli",
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove"
+      ]
+    },
+    {
+      "role": "tata",
+      "source_path": "tata/tata_wardrobe_refined.blend",
+      "source_sha256": "6eb1859c4b8a5b66e97b8fcefa8f23e498076bbc999eefa95f8c8163f84ded91",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00013858881024821307,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001043081283569336,
+        "thigh_length_error_mm": 0.0006760102420622083,
+        "shin_length_error_mm": 0.0007811201049867655
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 157,
+      "max_primary_self_pairs": 168,
+      "max_primary_layer_pairs": 26,
+      "primary_meshes": [
+        "Wardrobe \u2022 continuous axial quad skirt, woven hem",
+        "Wardrobe \u2022 single continuous shoulder-to-back drape with wove"
+      ]
+    },
+    {
+      "role": "delegate",
+      "source_path": "delegate/delegate_wardrobe_refined.blend",
+      "source_sha256": "2a2ae81c7a7a9246e09887196af3ba70ad5ec7ec6dc3de5931cf0c9bdd420d42",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00011920928955078125,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001257802770743827,
+        "thigh_length_error_mm": 0.0010339110098622761,
+        "shin_length_error_mm": 0.0011289259374547278
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 190,
+      "max_primary_self_pairs": 41,
+      "max_primary_layer_pairs": 503,
+      "primary_meshes": [
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Delegate ceremonial handloom broad lapel",
+        "Delegate secondary folded collar",
+        "Single lower robe circumference \u00b7 continuous pleats",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "gatekeeper",
+      "source_path": "gatekeeper/gatekeeper_wardrobe_refined.blend",
+      "source_sha256": "8ac651ca40dd7740c88bc01968ee19ce58efa701b21f97cc0a3e7b63ca499690",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00010457388198091238,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00017136335372924805,
+        "thigh_length_error_mm": 0.0010380358061445882,
+        "shin_length_error_mm": 0.001003034145852233
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 9,
+      "max_primary_self_pairs": 278,
+      "max_primary_layer_pairs": 60,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "king",
+      "source_path": "king/king_wardrobe_refined.blend",
+      "source_sha256": "c01dab3c77e0ad5a98a555668b4d96431ae79e7006e3028b52d78d22733a42e9",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00012489448945403258,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001968420269135074,
+        "thigh_length_error_mm": 0.0007747487200115977,
+        "shin_length_error_mm": 0.0007826436522195834
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 183,
+      "max_primary_self_pairs": 501,
+      "max_primary_layer_pairs": 341,
+      "primary_meshes": [
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Royal broad embroidered court lapel",
+        "Royal under collar lapel",
+        "Single lower robe circumference \u00b7 continuous pleats",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "scribe",
+      "source_path": "scribe/scribe_wardrobe_refined.blend",
+      "source_sha256": "02705e60e02318e7b3750f853c6c9d963a112a098dcfdfabd2341a1bd6bb42e1",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00010848209096909342,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001156641147752108,
+        "thigh_length_error_mm": 0.0010716098048924039,
+        "shin_length_error_mm": 0.0010166771095554417
+      },
+      "poses": 9,
+      "body_clear_poses": 3,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 339,
+      "max_primary_self_pairs": 45,
+      "max_primary_layer_pairs": 26,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "wind_master",
+      "source_path": "wind_master/wind_master_wardrobe_refined.blend",
+      "source_sha256": "7c564ce64c923f9924b59a097b5846a8cf855838e124f82d85819db73a930d49",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00013697725766040558,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00018431718463976653,
+        "thigh_length_error_mm": 0.0013224594466731965,
+        "shin_length_error_mm": 0.0013979898155769277
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 9,
+      "max_primary_body_pairs": 180,
+      "max_primary_self_pairs": 0,
+      "max_primary_layer_pairs": 340,
+      "primary_meshes": [
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Single lower robe circumference \u00b7 continuous pleats",
+        "Wind master flowing pale scarf fold",
+        "Wind master returning scarf layer",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "kalanemi",
+      "source_path": "kalanemi/kalanemi_wardrobe_refined.blend",
+      "source_sha256": "beb9b2c5fba393cf9531a7dca61a5db6a08c51dac00a7321c36ece85c0d3a9a5",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.094592642585711e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00013328003749250113,
+        "thigh_length_error_mm": 0.0014479026816949236,
+        "shin_length_error_mm": 0.0015227848939591837
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 2,
+      "max_primary_body_pairs": 356,
+      "max_primary_self_pairs": 20,
+      "max_primary_layer_pairs": 577,
+      "primary_meshes": [
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Single lower robe circumference \u00b7 continuous pleats",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "announcer",
+      "source_path": "announcer/announcer_wardrobe_refined.blend",
+      "source_sha256": "ab228ffc865a9f69271ef65c223b2f28a82eb13ae29565115f61ff0d5b9548cd",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001383883924857282,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001375838019894018,
+        "thigh_length_error_mm": 0.000643992157101092,
+        "shin_length_error_mm": 0.0006340613427635589
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 274,
+      "max_primary_layer_pairs": 48,
+      "primary_meshes": [
+        "Announcer bright ceremonial shoulder-to-waist cotton sash",
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "devadatta",
+      "source_path": "devadatta/devadatta_wardrobe_refined.blend",
+      "source_sha256": "145b20fc7b35b761358322246b32d938eea63f550cdcb339b7c7e91e1a0cb59f",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00012377834115800374,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001399837004248495,
+        "thigh_length_error_mm": 0.002272534069924781,
+        "shin_length_error_mm": 0.002314669468872488
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 82,
+      "max_primary_layer_pairs": 208,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Shoulder attached flowing cloth panel",
+        "Warrior broad diagonal blue-black cloak closure",
+        "Warrior inner asymmetric vest opening",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "guard",
+      "source_path": "guard/guard_wardrobe_refined.blend",
+      "source_sha256": "abb8eb9d0ec55e57493ab2b3bab9ca0ecc8640b02aa2d9859168882b50cbbf21",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00011175870895385742,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00018143349382111312,
+        "thigh_length_error_mm": 0.0005072507396342019,
+        "shin_length_error_mm": 0.0005232334421290119
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 11,
+      "max_primary_self_pairs": 187,
+      "max_primary_layer_pairs": 84,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "lakshmi",
+      "source_path": "lakshmi/lakshmi_wardrobe_refined.blend",
+      "source_sha256": "ce08964d7113208fe874437f7a2ebbcc57c568dbf61a81932a5f284b3ceef3f2",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 9.799708752308716e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001463806830673553,
+        "thigh_length_error_mm": 0.0006528684083351166,
+        "shin_length_error_mm": 0.0006470132178915122
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 738,
+      "max_primary_self_pairs": 471,
+      "max_primary_layer_pairs": 375,
+      "primary_meshes": [
+        "02 \u2022 Choli",
+        "031 \u2022 Pallu",
+        "032 \u2022 Wrapped pleats"
+      ]
+    },
+    {
+      "role": "attendant",
+      "source_path": "attendant/attendant_waist.blend",
+      "source_sha256": "17875595b97c92895c17fb12b98c7024e4d9650d1431d3ca0440e35202470423",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00013096925490533522,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00020047462056687042,
+        "thigh_length_error_mm": 0.0005106867391746484,
+        "shin_length_error_mm": 0.0005860676833835399
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 94,
+      "max_primary_self_pairs": 184,
+      "max_primary_layer_pairs": 205,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 tied waist sash"
+      ]
+    },
+    {
+      "role": "boy",
+      "source_path": "boy/boy_waist.blend",
+      "source_sha256": "bc490c59e9858c250d48c6234d4329ad44345dd7fef2c7edc90b20633357b899",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001210576058124894,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001497548166084422,
+        "thigh_length_error_mm": 0.0005307077087235434,
+        "shin_length_error_mm": 0.000544526127688183
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 98,
+      "max_primary_self_pairs": 184,
+      "max_primary_layer_pairs": 277,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 tied waist sash"
+      ]
+    },
+    {
+      "role": "student",
+      "source_path": "student/student_waist.blend",
+      "source_sha256": "c0c842c5d56dd44426b374de0f8e93ab24f518a63ed1d1d16be9b94f6dc1ebc2",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00011944189326376765,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00019097336557472193,
+        "thigh_length_error_mm": 0.001204956802947077,
+        "shin_length_error_mm": 0.0012252696594550194
+      },
+      "poses": 9,
+      "body_clear_poses": 2,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 166,
+      "max_primary_self_pairs": 182,
+      "max_primary_layer_pairs": 270,
+      "primary_meshes": [
+        "Wardrobe \u2022 fitted cloth belt",
+        "Wardrobe \u2022 flared continuous woven tunic",
+        "Wardrobe \u2022 physically separated leg fabric",
+        "Wardrobe \u2022 smoothly tailored collar and sleeves",
+        "Wardrobe \u2022 tied waist sash"
+      ]
+    },
+    {
+      "role": "dronavarma",
+      "source_path": "dronavarma/dronavarma_wardrobe_refined.blend",
+      "source_sha256": "1b69b77d905348d0f1d697f3f5518cf0c897a9074861aa77901ceb21ecad2040",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 8.195638656616211e-05,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.0001228781230931777,
+        "thigh_length_error_mm": 0.0006254201976307883,
+        "shin_length_error_mm": 0.0006694952217056738
+      },
+      "poses": 9,
+      "body_clear_poses": 0,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 184,
+      "max_primary_self_pairs": 667,
+      "max_primary_layer_pairs": 1138,
+      "primary_meshes": [
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Gathered lower dhoti fabric cuff -1",
+        "Gathered lower dhoti fabric cuff 1",
+        "Open single outer robe wrap with real overlap and irregular hem",
+        "Short woven tied sash tail anchored to waist",
+        "Tailored overlapping folded cloth collar -1",
+        "Tailored overlapping folded cloth collar 1",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "guru",
+      "source_path": "guru/guru_wardrobe_refined.blend",
+      "source_sha256": "3eceffc37bb9a98dd8df396180667c39fe4bfe315586eccfc7bac7d7d93c2c34",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.0001228781230931777,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00014542953145461632,
+        "thigh_length_error_mm": 0.0008415185385191037,
+        "shin_length_error_mm": 0.000796806861103061
+      },
+      "poses": 9,
+      "body_clear_poses": 7,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 150,
+      "max_primary_self_pairs": 319,
+      "max_primary_layer_pairs": 65,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Natural gathered front dhoti tuck \u00b7 real cloth fold emerging u",
+        "Shoulder attached flowing cloth panel",
+        "Teacher handloom cotton angavastram drape",
+        "Teacher modest inner cloth overlap",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "spy",
+      "source_path": "spy/spy_wardrobe_refined.blend",
+      "source_sha256": "573a8ffb6ff3488d830c7f641425760e8ff1806bd7a4d9a176d13d11dc2a79ed",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00010771179418862582,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00011944189326376765,
+        "thigh_length_error_mm": 0.0019169299498855707,
+        "shin_length_error_mm": 0.001886657263916458
+      },
+      "poses": 9,
+      "body_clear_poses": 5,
+      "self_clear_poses": 3,
+      "max_primary_body_pairs": 213,
+      "max_primary_self_pairs": 48,
+      "max_primary_layer_pairs": 2,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    },
+    {
+      "role": "boatman",
+      "source_path": "boatman/boatman_wardrobe_refined.blend",
+      "source_sha256": "419a75c1db26e43b69b16da344e48568c8acda9f4b99d14c45c2d7409c708f15",
+      "status": "measured",
+      "gait": {
+        "target_error_mm": 0.00014919776018337003,
+        "reach_guard_mm": 0.0,
+        "planted_drift_mm": 0.00011200678630451045,
+        "thigh_length_error_mm": 0.0008203083393665267,
+        "shin_length_error_mm": 0.0009006231811437004
+      },
+      "poses": 9,
+      "body_clear_poses": 9,
+      "self_clear_poses": 0,
+      "max_primary_body_pairs": 0,
+      "max_primary_self_pairs": 319,
+      "max_primary_layer_pairs": 75,
+      "primary_meshes": [
+        "Continuous bifurcating tailored dhoti and waist cloth",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash"
+      ]
+    }
+  ],
+  "scope": "30 actual independent rig gait sample audit, not visual approval"
+}

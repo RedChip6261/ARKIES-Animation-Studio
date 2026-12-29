@@ -1,0 +1,61 @@
+{
+  "frames": [
+    {
+      "frame": 7,
+      "before": [
+        176,
+        0,
+        576,
+        0
+      ],
+      "envelope": [
+        0,
+        0,
+        573,
+        274
+      ],
+      "after": [
+        0,
+        0,
+        43,
+        99
+      ],
+      "against": [
+        "body",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash",
+        "self"
+      ],
+      "max_raw_shift_mm": 381.1884618970755
+    },
+    {
+      "frame": 19,
+      "before": [
+        337,
+        0,
+        520,
+        0
+      ],
+      "envelope": [
+        95,
+        0,
+        505,
+        268
+      ],
+      "after": [
+        58,
+        0,
+        37,
+        131
+      ],
+      "against": [
+        "body",
+        "Continuous fitted torso and sleeve garment \u00b7 source quads",
+        "Woven continuous sash",
+        "self"
+      ],
+      "max_raw_shift_mm": 437.1807700726264
+    }
+  ],
+  "scope": "coherent native body hull; no skin masking; lower garment sample only"
+}
