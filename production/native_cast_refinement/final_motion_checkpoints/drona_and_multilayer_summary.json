@@ -1,0 +1,1522 @@
+{
+  "dronavarma": {
+    "native_sha256": "597e07dac6472009d2073318bd2aea434c1e08e7a16859c3675ca717106b1f03",
+    "library_id": "libfile_38d7a2f778648191a61723939e27f502",
+    "archive_sha256": "f9c4911afa859f45a7bb824ffcfc2f97e66f56e00d750a89d78d9dbf0cb8bc8d",
+    "archive_bytes": 22382107,
+    "edge_final": {
+      "patch": [
+        {
+          "frame": 8,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 8.560529939035105
+        },
+        {
+          "frame": 9,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            28,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 3.5586508666820604
+        },
+        {
+          "frame": 10,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            24,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 4.253467215774454
+        },
+        {
+          "frame": 14,
+          "edge": "edge_0",
+          "before": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 0.9999999999999916
+        },
+        {
+          "frame": 32,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 8.768775730348722
+        },
+        {
+          "frame": 33,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            28,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 3.5587075326149162
+        },
+        {
+          "frame": 34,
+          "edge": "edge_1",
+          "before": [
+            0,
+            0,
+            0,
+            24,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 4.253489090435169
+        },
+        {
+          "frame": 38,
+          "edge": "edge_0",
+          "before": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_shift_mm": 1.0000000000000384
+        }
+      ],
+      "reopened": [
+        {
+          "frame": 1,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2645321663865572,
+            "edge_1": 1.2311057006848507
+          }
+        },
+        {
+          "frame": 2,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2662509911660047,
+            "edge_1": 1.2311875458107797
+          }
+        },
+        {
+          "frame": 3,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.266456086593612,
+            "edge_1": 1.4999856569732537
+          }
+        },
+        {
+          "frame": 4,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2664182490891411,
+            "edge_1": 1.4999913070760187
+          }
+        },
+        {
+          "frame": 5,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2661311640604593,
+            "edge_1": 1.4999974231194089
+          }
+        },
+        {
+          "frame": 6,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2677021483021114,
+            "edge_1": 1.5000023909693105
+          }
+        },
+        {
+          "frame": 7,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.4999970897360007,
+            "edge_1": 1.5000103308369155
+          }
+        },
+        {
+          "frame": 8,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5651419763762626,
+            "edge_1": 7.057217331782458
+          }
+        },
+        {
+          "frame": 9,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5000031509233582,
+            "edge_1": 2.2397305720069007
+          }
+        },
+        {
+          "frame": 10,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5000083578722037,
+            "edge_1": 4.8169732229795805
+          }
+        },
+        {
+          "frame": 11,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2743064925195875,
+            "edge_1": 1.2413630552865547
+          }
+        },
+        {
+          "frame": 12,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2672705552630306,
+            "edge_1": 1.2475721718423458
+          }
+        },
+        {
+          "frame": 13,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2675225418690588,
+            "edge_1": 1.2461577030359612
+          }
+        },
+        {
+          "frame": 14,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5686215102133036,
+            "edge_1": 1.500004393176917
+          }
+        },
+        {
+          "frame": 15,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2696996994746752,
+            "edge_1": 1.4999953207763803
+          }
+        },
+        {
+          "frame": 16,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2693001546011882,
+            "edge_1": 1.2462770489676358
+          }
+        },
+        {
+          "frame": 17,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.268449169093665,
+            "edge_1": 1.2500655985966593
+          }
+        },
+        {
+          "frame": 18,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2674942277715961,
+            "edge_1": 1.4877815203716729
+          }
+        },
+        {
+          "frame": 19,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2669144674849826,
+            "edge_1": 1.499999106447503
+          }
+        },
+        {
+          "frame": 20,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2671688348961558,
+            "edge_1": 1.5000146218106138
+          }
+        },
+        {
+          "frame": 21,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.26770035349951,
+            "edge_1": 1.4999978625134909
+          }
+        },
+        {
+          "frame": 22,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.267879268814695,
+            "edge_1": 1.5000082057197115
+          }
+        },
+        {
+          "frame": 23,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2654257318708906,
+            "edge_1": 1.2472867564789523
+          }
+        },
+        {
+          "frame": 24,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2640722991631947,
+            "edge_1": 1.247536991886563
+          }
+        },
+        {
+          "frame": 25,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2645156840069107,
+            "edge_1": 1.1968133037753317
+          }
+        },
+        {
+          "frame": 26,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2662618373518368,
+            "edge_1": 1.2311965117995862
+          }
+        },
+        {
+          "frame": 27,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.26647209677307,
+            "edge_1": 1.4999877586572932
+          }
+        },
+        {
+          "frame": 28,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2663971142453299,
+            "edge_1": 1.4999940344387823
+          }
+        },
+        {
+          "frame": 29,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2660951938847218,
+            "edge_1": 1.4999941894479705
+          }
+        },
+        {
+          "frame": 30,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2677100785196982,
+            "edge_1": 1.4999953948836138
+          }
+        },
+        {
+          "frame": 31,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.4999910014272382,
+            "edge_1": 1.5000001952461453
+          }
+        },
+        {
+          "frame": 32,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5651442682550814,
+            "edge_1": 7.245069382014511
+          }
+        },
+        {
+          "frame": 33,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5000110666357191,
+            "edge_1": 2.239676378255763
+          }
+        },
+        {
+          "frame": 34,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5000132968910591,
+            "edge_1": 4.816956337461673
+          }
+        },
+        {
+          "frame": 35,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2743066844352011,
+            "edge_1": 1.2413799640160705
+          }
+        },
+        {
+          "frame": 36,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.267265066386348,
+            "edge_1": 1.2475764340399007
+          }
+        },
+        {
+          "frame": 37,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.267485839272851,
+            "edge_1": 1.229677579604485
+          }
+        },
+        {
+          "frame": 38,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.5686049654884624,
+            "edge_1": 1.4999961954718481
+          }
+        },
+        {
+          "frame": 39,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2696674172295443,
+            "edge_1": 1.500012039238294
+          }
+        },
+        {
+          "frame": 40,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2692657315363738,
+            "edge_1": 1.2463068381732745
+          }
+        },
+        {
+          "frame": 41,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.268457142552862,
+            "edge_1": 1.2500528177208823
+          }
+        },
+        {
+          "frame": 42,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2674572658088228,
+            "edge_1": 1.4877826480660623
+          }
+        },
+        {
+          "frame": 43,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2670001343793529,
+            "edge_1": 1.5000031087233061
+          }
+        },
+        {
+          "frame": 44,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2671057736234788,
+            "edge_1": 1.5000215446792158
+          }
+        },
+        {
+          "frame": 45,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.267729807223492,
+            "edge_1": 1.5000042853455267
+          }
+        },
+        {
+          "frame": 46,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.267837240513984,
+            "edge_1": 1.500010965631909
+          }
+        },
+        {
+          "frame": 47,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.265409479666316,
+            "edge_1": 1.2472952703821447
+          }
+        },
+        {
+          "frame": 48,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2640726030047127,
+            "edge_1": 1.247592324701343
+          }
+        },
+        {
+          "frame": 49,
+          "contacts": {
+            "layer_0/body": 0,
+            "layer_0/self": 0,
+            "layer_0/edge_0": 0,
+            "layer_0/edge_1": 0,
+            "layer_1/body": 0,
+            "layer_1/self": 0,
+            "layer_1/layer_0": 0,
+            "layer_1/edge_0": 0,
+            "layer_1/edge_1": 0,
+            "layer_2/body": 0,
+            "layer_2/self": 0,
+            "layer_2/layer_0": 0,
+            "layer_2/layer_1": 0,
+            "edge_0/body": 0,
+            "edge_0/self": 0,
+            "edge_1/body": 0,
+            "edge_1/self": 0,
+            "edge_1/edge_0": 0
+          },
+          "seam_max_gap_mm": {
+            "edge_0": 1.2644805902785623,
+            "edge_1": 1.2311376158909069
+          }
+        }
+      ],
+      "scope": "actual native reopened gown and sewn edge contacts, excluding intentional edge-parent contact"
+    }
+  },
+  "multilayer_phase_reuse": {
+    "scribe": {
+      "reused_count": 20,
+      "missing_count": 0,
+      "max_source_equivalence_mm": 0.0016500546656913633,
+      "clear_before_other_corrections": 7
+    },
+    "spy": {
+      "reused_count": 20,
+      "missing_count": 0,
+      "max_source_equivalence_mm": 0.0015646602084189822,
+      "clear_before_other_corrections": 9
+    },
+    "guru": {
+      "reused_count": 20,
+      "missing_count": 0,
+      "max_source_equivalence_mm": 0.003478918396104795,
+      "clear_before_other_corrections": 6
+    },
+    "attendant": {
+      "reused_count": 20,
+      "missing_count": 0,
+      "max_source_equivalence_mm": 0.0006716657628632946,
+      "clear_before_other_corrections": 0
+    },
+    "dronavarma": {
+      "reused_count": 20,
+      "missing_count": 0,
+      "max_source_equivalence_mm": 0.0011434754907480318,
+      "clear_before_other_corrections": 49
+    }
+  }
+}

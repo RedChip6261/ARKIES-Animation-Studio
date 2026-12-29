@@ -1,0 +1,38 @@
+[
+  {
+    "role": "king",
+    "native_sha256": "fbb14a5cecfb2b4a538c5104159aaabc7da135d7d504fe043ca8ddb09ad31359",
+    "old_max_p99_mm": 78.57681241780148,
+    "new_max_p99_mm": 39.71899266047337,
+    "old_mean_p99_mm": 38.29308566527438,
+    "new_mean_p99_mm": 24.614577069187263,
+    "clear_frames": 49
+  },
+  {
+    "role": "delegate",
+    "native_sha256": "64e53dfce30f78e608374251ec7192692963807d72d8f86f1d49568885d762fb",
+    "old_max_p99_mm": 87.3079191250767,
+    "new_max_p99_mm": 60.40387879235635,
+    "old_mean_p99_mm": 40.73736399870881,
+    "new_mean_p99_mm": 28.83975739924521,
+    "clear_frames": 49
+  },
+  {
+    "role": "wind_master",
+    "native_sha256": "c618699cb82e2200c7e6a6fd05ec63173b35a56578c2be4768deea7e2530666b",
+    "old_max_p99_mm": 129.67309725787388,
+    "new_max_p99_mm": 68.38150271942378,
+    "old_mean_p99_mm": 56.20660891547754,
+    "new_mean_p99_mm": 25.887121634404256,
+    "clear_frames": 49
+  },
+  {
+    "role": "kalanemi",
+    "native_sha256": "73d34c87fbb79bd285cdbaf83330933ac7ac4671c21b38b5cc958c95007d5c40",
+    "old_max_p99_mm": 106.62542259503581,
+    "new_max_p99_mm": 58.33197014591619,
+    "old_mean_p99_mm": 53.01223116142364,
+    "new_mean_p99_mm": 32.981650767214255,
+    "clear_frames": 49
+  }
+]
