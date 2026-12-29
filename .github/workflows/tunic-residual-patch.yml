@@ -1,0 +1,57 @@
+name: ARKIES native tunic residual native repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/tunic_residual_patch/**', '.github/workflows/tunic-residual-patch.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: boy
+          - role: student
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52603784582
+          name: tunic-full-native-${{ matrix.role }}
+          path: source
+      - name: Exact native source and CPU Blender
+        env:
+          ROLE: ${{ matrix.role }}
+        run: |
+          test -s source/tunic_motion.blend
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Patch failing native poses, reopen all 49
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/tunic_residual_patch
+          mkdir -p native
+          blender -b source/tunic_motion.blend -t 4 -P "$p/native_tunic_residual_patch.py" -- native/patch_qa.json native/tunic_motion.blend
+          test -s native/tunic_motion.blend
+          blender -b native/tunic_motion.blend -t 4 -P "$p/reopen_tunic_patch.py" -- native/reopen_qa.json
+          test -s native/reopen_qa.json
+          sha256sum native/tunic_motion.blend > native/sha.txt
+          python - <<'PYQA'
+          import json
+          d=json.load(open('native/reopen_qa.json'))['frames']
+          assert len(d)==49
+          print('Reopened scoped contact-clear poses',sum(not sum(x['contacts'].values()) for x in d),'of 49')
+          PYQA
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tunic-native-residual-${{ matrix.role }}
+          path: native/
+          retention-days: 30
