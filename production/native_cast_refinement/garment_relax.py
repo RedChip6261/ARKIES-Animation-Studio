@@ -121,7 +121,9 @@ for it in range(18):
   fac[n][list(s)]*=.35
   if it>=8:fac[n][list(s)]=0
   if near-s:fac[n][list(near-s)]*=.8
-else:raise RuntimeError('new contact cannot be resolved')
+else:
+ # Let the unaffected cloth panels proceed; local conservative fallback below.
+ work={n:P[n].copy() for n in D};tt=dict(T);cur=base
 # Transport trim with local interpolated movement; prevent new contact when initially clean.
 for o in trim:
  n=o.name;delta=np.zeros_like(P[n]);maxerr=0
@@ -156,6 +158,38 @@ for o in trim:
  q=P[n]+delta; nt=tree(o,q)
  if any(not T[n].overlap(T[b.name]) and nt.overlap(tt[b.name]) for b in main):q=P[n].copy()
  work[n]=q
+# If broad relaxation had to be reverted, do a localized interior-only
+# recovery. Protect all actual attachment regions (including existing layer
+# contacts), not arbitrary whole garments, and positively require geometry changes.
+if not any(np.max(np.linalg.norm(work[o.name]-P[o.name],axis=1))>.0008 for o in main):
+ work={o.name:P[o.name].copy() for o in main+trim}
+ protected={n:set() for n in D}
+ for on,rows in support.items():
+  for _,n,inds,_,_ in rows:protected[n].update(map(int,inds))
+ for (a,b),pair in base.items():
+  for i,j in pair:
+   if a in protected:protected[a].update(f[a][i])
+   if b in protected:protected[b].update(f[b][j])
+ for n in protected:protected[n].update(boundary[n])
+ for o in main:
+  n=o.name;mask=np.ones(len(P[n]));front=set(protected[n]);seen=set(front);mask[list(front)]=0
+  for i in range(1,7):
+   new=set().union(*(A[n][v]for v in front))-seen if front else set()
+   if not new:break
+   mask[list(new)]=float(sm(0,7,i));seen|=new;front=new
+  # Apply one component at a time with an actual contact test and conservative
+  # backtracking; never transfer error elsewhere.
+  proposed=D[n]*mask[:,None]
+  for amp in (1.,.65,.4,.2,.1):
+   candidate=P[n]+proposed*amp
+   if np.max(np.linalg.norm(candidate-P[n],axis=1))<.0008:continue
+   tmp={**T,**{b.name:tree(b,work[b.name])for b in main}}
+   tmp[n]=tree(o,candidate); new=audit(tmp)
+   if any(new[k]-base[k]for k in base):continue
+   if any(not T[t.name].overlap(T[n]) and T[t.name].overlap(tmp[n])for t in trim):continue
+   work[n]=candidate;break
+ tt={**T,**{o.name:tree(o,work[o.name])for o in main}};cur=audit(tt)
+ assert not any(cur[k]-base[k]for k in base)
 # Convert render geometry only, preserving all other bytes of source scene data in memory.
 changes=[]
 for o in main+trim:

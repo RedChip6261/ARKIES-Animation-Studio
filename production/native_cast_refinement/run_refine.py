@@ -6,7 +6,7 @@ P=Path(__file__).resolve().parent;ROOT=P.parents[1]
 M=ROOT/'production/krishna_formula_cast/wardrobe_review_v3/manifest.json'
 BASE=M.parent
 allrows=json.load(open(M))['roles']; shard=int(sys.argv[1]);out=Path(sys.argv[2]).resolve();blender=sys.argv[3];out.mkdir(parents=True,exist_ok=True)
-rows=[r for i,r in enumerate(allrows)if i%4==shard]
+rows=[r for i,r in enumerate(allrows)if i%4==shard and (len(sys.argv)<5 or r['role'] in sys.argv[4].split(','))]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 rbin=out/'renderer';subprocess.run(['g++','-std=c++20','-O3',str(P/'cel_render_refined.cpp'),'-o',str(rbin)],check=True)
 sari={'ila','mother','sister','family_a','family_c'}

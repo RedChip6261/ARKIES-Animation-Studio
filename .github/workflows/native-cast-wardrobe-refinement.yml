@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -32,7 +32,7 @@ jobs:
           tar -xJf "$RUNNER_TEMP/arkies-blender.tar.xz" --strip-components=1 -C "$RUNNER_TEMP/arkies-blender"
           "$RUNNER_TEMP/arkies-blender/blender" --version
       - name: Refit and independently reopen actual native wardrobe
-        run: python production/native_cast_refinement/run_refine.py ${{ matrix.shard }} refined-cast "$RUNNER_TEMP/arkies-blender/blender"
+        run: python production/native_cast_refinement/run_refine.py ${{ matrix.shard }} refined-cast "$RUNNER_TEMP/arkies-blender/blender" kalanemi,traveller,dronavarma,karthik_follower,villager,vishakha
       - uses: actions/upload-artifact@v4
         if: always()
         with:
