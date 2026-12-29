@@ -1,0 +1,1345 @@
+{
+  "archive": "libfile_9fb09de55704819198651c2a454f5891",
+  "archive_sha256": "fba82800e6c58263ffc59c3d81e62627f01aa8ce7cf4841eef5289f38cbc14fa",
+  "roles": {
+    "king": {
+      "lower": {
+        "frames": [
+          {
+            "frame": 1,
+            "before": [
+              0,
+              116
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 74.32075813545643,
+            "mean_shift_mm": 22.402536294275578
+          },
+          {
+            "frame": 7,
+            "before": [
+              0,
+              196
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 72.13163450976063,
+            "mean_shift_mm": 24.69551928465609
+          },
+          {
+            "frame": 13,
+            "before": [
+              0,
+              140
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 79.99490143332258,
+            "mean_shift_mm": 22.639647759722326
+          },
+          {
+            "frame": 19,
+            "before": [
+              0,
+              149
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 83.13151840787066,
+            "mean_shift_mm": 24.35109543031338
+          },
+          {
+            "frame": 25,
+            "before": [
+              0,
+              116
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 74.32077732749795,
+            "mean_shift_mm": 22.40252147380578
+          },
+          {
+            "frame": 31,
+            "before": [
+              0,
+              196
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 72.13162218817386,
+            "mean_shift_mm": 24.695516278546915
+          },
+          {
+            "frame": 37,
+            "before": [
+              0,
+              140
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 79.99487861443401,
+            "mean_shift_mm": 22.639647224825698
+          },
+          {
+            "frame": 43,
+            "before": [
+              0,
+              149
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 83.13148995072373,
+            "mean_shift_mm": 24.351095533610337
+          },
+          {
+            "frame": 49,
+            "before": [
+              0,
+              116
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 74.32077693165807,
+            "mean_shift_mm": 22.402482666630952
+          }
+        ],
+        "scope": "lower body and self only; visual review and layered sash rerun required"
+      },
+      "sash_supported": {
+        "frames": [
+          {
+            "frame": 1,
+            "before": [
+              0,
+              149,
+              5
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 45.0988991955579
+          },
+          {
+            "frame": 7,
+            "before": [
+              0,
+              119,
+              8
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 51.9230702583122
+          },
+          {
+            "frame": 13,
+            "before": [
+              0,
+              109,
+              3
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 46.4882800668185
+          },
+          {
+            "frame": 19,
+            "before": [
+              0,
+              149,
+              19
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 55.13381347695917
+          },
+          {
+            "frame": 25,
+            "before": [
+              0,
+              149,
+              5
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 45.098786389294695
+          },
+          {
+            "frame": 31,
+            "before": [
+              0,
+              119,
+              8
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 51.923091356752856
+          },
+          {
+            "frame": 37,
+            "before": [
+              0,
+              109,
+              3
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 46.48831805834994
+          },
+          {
+            "frame": 43,
+            "before": [
+              0,
+              149,
+              19
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 55.13382025766356
+          },
+          {
+            "frame": 49,
+            "before": [
+              0,
+              149,
+              5
+            ],
+            "after": [
+              0,
+              0,
+              0
+            ],
+            "max_shift_mm": 45.09886850067696
+          }
+        ],
+        "scope": "actual woven sash against lower/body/self; not other garment layers"
+      }
+    },
+    "delegate": {
+      "lower": {
+        "frames": [
+          {
+            "frame": 1,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 7,
+            "before": [
+              0,
+              48
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 71.5882717080911,
+            "mean_shift_mm": 23.757576545087307
+          },
+          {
+            "frame": 13,
+            "before": [
+              0,
+              39
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 80.01821905181771,
+            "mean_shift_mm": 22.1104825813068
+          },
+          {
+            "frame": 19,
+            "before": [
+              0,
+              125
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 77.06073937213182,
+            "mean_shift_mm": 24.390853189645984
+          },
+          {
+            "frame": 25,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 31,
+            "before": [
+              0,
+              48
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 71.58830163421764,
+            "mean_shift_mm": 23.757576934377305
+          },
+          {
+            "frame": 37,
+            "before": [
+              0,
+              39
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 80.01826949007794,
+            "mean_shift_mm": 22.110483947782505
+          },
+          {
+            "frame": 43,
+            "before": [
+              0,
+              125
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 77.06335580651327,
+            "mean_shift_mm": 24.390691607384532
+          },
+          {
+            "frame": 49,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          }
+        ],
+        "scope": "lower body and self only; visual review and layered sash rerun required"
+      },
+      "overlay": {
+        "frames": [
+          {
+            "frame": 1,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  348,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 24.47739306688311
+              }
+            }
+          },
+          {
+            "frame": 7,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  370,
+                  22
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 29.514193706445738
+              }
+            }
+          },
+          {
+            "frame": 13,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  381,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 29.992512101173773
+              }
+            }
+          },
+          {
+            "frame": 19,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  392,
+                  37
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 32.70916887299096
+              }
+            }
+          },
+          {
+            "frame": 25,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  349,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 24.47739001839094
+              }
+            }
+          },
+          {
+            "frame": 31,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  370,
+                  22
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 29.514206709771745
+              }
+            }
+          },
+          {
+            "frame": 37,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  381,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 29.99249372566706
+              }
+            }
+          },
+          {
+            "frame": 43,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  392,
+                  37
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 32.70912898648175
+              }
+            }
+          },
+          {
+            "frame": 49,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  349,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 24.477375644104093
+              }
+            }
+          }
+        ],
+        "outer_names": [
+          "Woven continuous sash"
+        ],
+        "scope": "scoped 9 native poses; no final appearance approval"
+      }
+    },
+    "wind_master": {
+      "lower": {
+        "frames": [
+          {
+            "frame": 1,
+            "before": [
+              31,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              1
+            ],
+            "max_shift_mm": 155.5099293046027,
+            "mean_shift_mm": 47.12850682164955
+          },
+          {
+            "frame": 7,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 13,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 19,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 25,
+            "before": [
+              31,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              1
+            ],
+            "max_shift_mm": 155.54388058103368,
+            "mean_shift_mm": 47.12868407732872
+          },
+          {
+            "frame": 31,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 37,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 43,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 49,
+            "before": [
+              31,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              1
+            ],
+            "max_shift_mm": 155.4909806996196,
+            "mean_shift_mm": 47.12859425924362
+          }
+        ],
+        "scope": "lower body and self only; visual review and layered sash rerun required"
+      },
+      "overlay": {
+        "frames": [
+          {
+            "frame": 1,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  382,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 20.9452437489388
+              }
+            }
+          },
+          {
+            "frame": 7,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  263,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.70531394008469
+              }
+            }
+          },
+          {
+            "frame": 13,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  279,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.708966069596634
+              }
+            }
+          },
+          {
+            "frame": 19,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  257,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.706888895151856
+              }
+            }
+          },
+          {
+            "frame": 25,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  382,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 20.9452303671538
+              }
+            }
+          },
+          {
+            "frame": 31,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  263,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.70533007603934
+              }
+            }
+          },
+          {
+            "frame": 37,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  279,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.70895738929437
+              }
+            }
+          },
+          {
+            "frame": 43,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  257,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 19.70692299639114
+              }
+            }
+          },
+          {
+            "frame": 49,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": {
+                "before": [
+                  0,
+                  382,
+                  0
+                ],
+                "after": [
+                  0,
+                  0,
+                  0
+                ],
+                "order": [
+                  "body",
+                  "lower",
+                  "self"
+                ],
+                "max_shift_mm": 20.945299925678732
+              }
+            }
+          }
+        ],
+        "outer_names": [
+          "Woven continuous sash"
+        ],
+        "scope": "scoped 9 native poses; no final appearance approval"
+      }
+    },
+    "kalanemi": {
+      "lower": {
+        "frames": [
+          {
+            "frame": 1,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 7,
+            "before": [
+              0,
+              79
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 106.03992885107634,
+            "mean_shift_mm": 31.220229472537582
+          },
+          {
+            "frame": 13,
+            "before": [
+              0,
+              109
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              1
+            ],
+            "max_shift_mm": 145.82785740903088,
+            "mean_shift_mm": 28.868634112586953
+          },
+          {
+            "frame": 19,
+            "before": [
+              56,
+              129
+            ],
+            "after": [
+              44,
+              0
+            ],
+            "params": [
+              0.65,
+              1.0,
+              8
+            ],
+            "max_shift_mm": 121.03393104908754,
+            "mean_shift_mm": 32.57619037768642
+          },
+          {
+            "frame": 25,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          },
+          {
+            "frame": 31,
+            "before": [
+              0,
+              79
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              0
+            ],
+            "max_shift_mm": 106.03987073426912,
+            "mean_shift_mm": 31.220229881552626
+          },
+          {
+            "frame": 37,
+            "before": [
+              0,
+              109
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": [
+              0.25,
+              1.0,
+              1
+            ],
+            "max_shift_mm": 145.8261202098724,
+            "mean_shift_mm": 28.86860355143096
+          },
+          {
+            "frame": 43,
+            "before": [
+              56,
+              131
+            ],
+            "after": [
+              44,
+              0
+            ],
+            "params": [
+              0.65,
+              1.0,
+              8
+            ],
+            "max_shift_mm": 122.66495600648871,
+            "mean_shift_mm": 32.64491591136264
+          },
+          {
+            "frame": 49,
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              0,
+              0
+            ],
+            "params": null,
+            "max_shift_mm": 0.0,
+            "mean_shift_mm": 0.0
+          }
+        ],
+        "scope": "lower body and self only; visual review and layered sash rerun required"
+      },
+      "native_reopened": {
+        "frames": [
+          {
+            "frame": 1,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 7,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 13,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 19,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 25,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 31,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 37,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 43,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "frame": 49,
+            "lower_body": 0,
+            "lower_self": 0,
+            "outer": {
+              "Woven continuous sash": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "max_foot_matrix_delta_all49": 0,
+        "scope": "Nine actual lower and outer scoped caches, native palm and finger key patch reopened; full49 garment caches pending"
+      }
+    }
+  }
+}
