@@ -22,13 +22,13 @@ def material_color(mat):
     return tuple(srgb(x) for x in c)
 skip=("floor","ground","backdrop","reference plane","render backdrop","shadow plane","stage platform","world plane","guide plane","reference ruler")
 bounds=[[float("inf")]*3,[-float("inf")]*3]
-objects=[]; triangles=0; points=0; eyes=[]; attribute_corners=0; constant_corners=0; transparent_triangles=0; used_attributes=set()
+objects=[]; triangles=0; points=0; eyes=[]; attribute_corners=0; constant_corners=0; transparent_triangles=0; used_attributes=set(); repaired_material_bindings=[]
 with out.open("wb") as f:
     f.write(b"ARC2"+struct.pack("<I",0))
     for obj in sorted(scene.objects,key=lambda x:x.name):
         name=obj.name.lower()
         if obj.type!="MESH" or obj.hide_render or any(s in name for s in skip):continue
-        ev=obj.evaluated_get(dg); mesh=ev.to_mesh()
+        ev=obj.evaluated_get(dg); mesh=ev.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
         try:
             mesh.calc_loop_triangles()
             if not mesh.loop_triangles:continue
@@ -43,7 +43,18 @@ with out.open("wb") as f:
                 named=[n for n in named if n]
                 attr=next((mesh.color_attributes.get(n) for n in named if mesh.color_attributes.get(n)),None)
                 transp=any(n.type=="BSDF_TRANSPARENT" for n in nodes) and not any(n.type in ("BSDF_PRINCIPLED","BSDF_DIFFUSE","EMISSION") for n in nodes)
-                if named and attr is None and not transp:raise RuntimeError("Missing linked pigment "+str(named)+" on "+obj.name)
+                if named and attr is None and not transp:
+                    # Ten source-fitted eye meshes contain duplicate authored
+                    # pigment layers, but their shared material names an absent
+                    # legacy spelling. Only repair this exact verified case.
+                    a=mesh.color_attributes.get("ARKIESTint")
+                    b=mesh.color_attributes.get("ARKIES_sRGB")
+                    if (named==["ARKIES_tint"] and "source fitted" in name and "paint" in name
+                        and a and b and a.domain==b.domain and len(a.data)==len(b.data)
+                        and all(max(abs(x-y) for x,y in zip(v.color,w.color))<1e-7 for v,w in zip(a.data,b.data))):
+                        attr=a
+                        repaired_material_bindings.append({"object":obj.name,"material":m.name,"missing":named[0],"authored_duplicate":b.name,"used":a.name,"equal_values":len(a.data)})
+                    else:raise RuntimeError("Missing linked pigment "+str(named)+" on "+obj.name+"; actual="+str([(x.name,x.domain) for x in mesh.color_attributes]))
                 if attr and attr.domain not in ("POINT","CORNER"):raise RuntimeError("Unsupported source color attribute domain "+attr.domain)
                 attrs.append(attr);transparent.append(transp)
             if not attrs:attrs=[None];transparent=[False]
@@ -95,6 +106,28 @@ if len(objects)<2 or triangles<1000:raise RuntimeError("insufficient actual mesh
 if hashlib.sha256(src.read_bytes()).hexdigest()!=source_hash:raise RuntimeError("source changed")
 center=[(a+b)*.5 for a,b in zip(*bounds)]
 # ARKIES Blender human reference models face -Y; record eye positions to permit QC.
-report={"source":src.name,"source_sha256":source_hash,"frame":scene.frame_current,"objects":objects,"triangles":triangles,"vertices":points,"bounds":bounds,"eye_centres":eyes,"front_axis":"-Y","source_unchanged":True,"geometry_modified":False,"linked_pigment_corners":attribute_corners,"constant_corners":constant_corners,"transparent_triangles_skipped":transparent_triangles,"source_color_attributes":sorted(used_attributes)}
+report={"source":src.name,"source_sha256":source_hash,"frame":scene.frame_current,"objects":objects,"triangles":triangles,"vertices":points,"bounds":bounds,"eye_centres":eyes,"front_axis":"-Y","source_unchanged":True,"geometry_modified":False,"linked_pigment_corners":attribute_corners,"constant_corners":constant_corners,"transparent_triangles_skipped":transparent_triangles,"source_color_attributes":sorted(used_attributes),"repaired_material_bindings":repaired_material_bindings}
 out.with_suffix(".json").write_text(json.dumps(report,indent=2))
 print("EXPORTED",src.name,triangles,"triangles",len(objects),"objects",flush=True)
+
+# Optional derived editable .blend: repair the actual missing binding rather
+# than editing or overwriting any archived source. Copy the exact original
+# color attribute into the missing material layer; retain all original layers.
+if repaired_material_bindings and len(args)>1:
+    derived=pathlib.Path(args[1])
+    derived.parent.mkdir(parents=True,exist_ok=True)
+    for fix in repaired_material_bindings:
+        obj=bpy.data.objects[fix["object"]]
+        original=obj.data.color_attributes[fix["used"]]
+        alias=obj.data.color_attributes.get(fix["missing"])
+        if alias is None:
+            alias=obj.data.color_attributes.new(name=fix["missing"],type=original.data_type,domain=original.domain)
+            original=obj.data.color_attributes[fix["used"]]
+            for a,b in zip(alias.data,original.data):a.color=b.color
+        assert len(alias.data)==len(original.data)
+        assert all(max(abs(x-y) for x,y in zip(a.color,b.color))<1e-7 for a,b in zip(alias.data,original.data))
+    bpy.ops.wm.save_as_mainfile(filepath=str(derived),copy=True,compress=True)
+    assert hashlib.sha256(src.read_bytes()).hexdigest()==source_hash
+    report["derived_native_file"]=derived.name
+    report["derived_native_sha256"]=hashlib.sha256(derived.read_bytes()).hexdigest()
+    out.with_suffix(".json").write_text(json.dumps(report,indent=2))

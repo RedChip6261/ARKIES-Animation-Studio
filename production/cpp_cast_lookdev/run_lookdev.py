@@ -25,10 +25,22 @@ def render(row):
     role=row["role"];d=out/role;d.mkdir(exist_ok=True);source=base/row["native_file"]
     if sha(source)!=row["native_sha256"]:raise RuntimeError("Bad native hash "+role)
     mesh=d/"actual.bin";meta=d/"actual.json"
-    log=subprocess.run([args.blender,"-b",str(source),"-t","1","-P",str(P/"export_mesh.py"),"--",str(mesh)],capture_output=True,text=True)
+    log=subprocess.run([args.blender,"-b",str(source),"-t","1","-P",str(P/"export_mesh.py"),"--",str(mesh),str(d/(role+"_eye_binding_fixed.blend"))],capture_output=True,text=True)
     (d/"blender.log").write_text(log.stdout+"\n"+log.stderr)
-    if log.returncode!=0 or not mesh.exists():raise RuntimeError("Blender export failed "+role+" "+(log.stdout+log.stderr)[-1000:])
+    if log.returncode!=0 or not mesh.exists() or not meta.exists():raise RuntimeError("Blender export failed "+role+" "+(log.stdout+log.stderr)[-1000:])
     facts=json.loads(meta.read_text());assert facts["source_sha256"]==row["native_sha256"]
+    if facts.get("repaired_material_bindings") and not facts.get("derived_native_sha256"):raise RuntimeError("Derived native repair not saved "+role)
+    if facts.get("derived_native_sha256"):
+        derived=d/facts["derived_native_file"]
+        assert sha(derived)==facts["derived_native_sha256"]
+        reopen=d/"reopen.bin"
+        probe=subprocess.run([args.blender,"-b",str(derived),"-t","1","-P",str(P/"export_mesh.py"),"--",str(reopen)],capture_output=True,text=True)
+        (d/"reopen.log").write_text(probe.stdout+"\n"+probe.stderr)
+        assert probe.returncode==0 and reopen.exists() and reopen.with_suffix(".json").exists()
+        reread=json.loads(reopen.with_suffix(".json").read_text())
+        assert not reread["repaired_material_bindings"] and sha(reopen)==sha(mesh)
+        facts["derived_native_reopened_identical_mesh"]=True
+        reopen.unlink(); reopen.with_suffix(".json").unlink()
     images=[]; hashes={}
     for key,angle,mode in [("front",0,"full"),("three_quarter",45,"full"),("side",90,"full"),("back",180,"full"),("portrait",15,"portrait")]:
         file=d/(key+".ppm");subprocess.run([str(renderer),str(mesh),str(angle),str(file),mode],check=True)
@@ -40,14 +52,14 @@ def render(row):
     w=5*420;h=760;sheet=Image.new("RGB",(w,h),(28,29,37));draw=ImageDraw.Draw(sheet)
     title=role.replace("_"," ").title()
     draw.text((26,14),title.upper()+"  |  ARKIES ORIGINAL NATIVE SOURCE",font=font(30,True),fill=(250,241,222))
-    draw.text((26,56),"Cel look-development candidate   •   Native geometry unchanged   •   Not production approved",font=font(19),fill=(230,207,169))
+    draw.text((26,56),"Cel look-development candidate   •   Geometry unchanged   •   Not production approved",font=font(19),fill=(230,207,169))
     for i,(label,im) in enumerate(images):
         sheet.paste(im,(i*420,86));draw.text((i*420+12,729),label.replace("_"," ").title(),font=font(20,True),fill=(246,241,232))
     sheet.save(d/(role+"_cpp_sheet.jpg"),quality=92,subsampling=0)
-    facts.update({"role":role,"view_pixel_hashes":hashes,"image_count":5,"render_technique":"C++20 actual mesh, three-step cel lighting + shadow visibility, depth ink, 2x AA","design_approval":False,"palette_source":"Linked original point/corner color attribute or material constant"})
+    facts.update({"role":role,"view_pixel_hashes":hashes,"image_count":5,"render_technique":"C++20 actual mesh, three-step cel lighting + shadow visibility, depth ink, 2x AA","design_approval":False})
     meta.write_text(json.dumps(facts,indent=2)); mesh.unlink()
     print("PASS",role,"triangles",facts["triangles"],flush=True)
-    return {"role":role,"native_sha256":facts["source_sha256"],"triangles":facts["triangles"],"objects":len(facts["objects"]),"linked_pigment_corners":facts["linked_pigment_corners"],"constant_corners":facts["constant_corners"],"source_color_attributes":facts["source_color_attributes"],"views":hashes,"sheet":str((d/(role+"_cpp_sheet.jpg")).relative_to(out)),"status":"LOOK_REVIEW_ONLY"}
+    return {"role":role,"native_sha256":facts["source_sha256"],"triangles":facts["triangles"],"objects":len(facts["objects"]),"views":hashes,"sheet":str((d/(role+"_cpp_sheet.jpg")).relative_to(out)),"status":"LOOK_REVIEW_ONLY"}
 results=[];failed=[]
 with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
     futures={ex.submit(render,r):r["role"] for r in roles}

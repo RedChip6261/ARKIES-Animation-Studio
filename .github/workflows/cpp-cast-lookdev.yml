@@ -12,7 +12,7 @@ permissions:
   contents: read
 jobs:
   native-look:
-    if: ${{ !contains(github.event.head_commit.message, '[source-probe]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[source-probe]') && !contains(github.event.head_commit.message, '[review-only]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -34,7 +34,7 @@ jobs:
           "$RUNNER_TEMP/arkies-blender/blender" --version
       - name: Render actual native characters
         env:
-          REQUEST_ROLES: ${{ inputs.roles || 'all' }}
+          REQUEST_ROLES: ${{ inputs.roles || (contains(github.event.head_commit.message, '[eye-repair]') && 'attendant,boy,child,competitor,karthik_follower,karthik,messenger,student,traveller,villager') || 'all' }}
         run: python production/cpp_cast_lookdev/run_lookdev.py --blender "$RUNNER_TEMP/arkies-blender/blender" --roles "$REQUEST_ROLES" --workers 2
       - name: Archive actual rendered review and QA
         uses: actions/upload-artifact@v4
@@ -45,6 +45,7 @@ jobs:
             cpp-cast-review/**/*.jpg
             cpp-cast-review/**/*.json
             cpp-cast-review/**/*.log
+            cpp-cast-review/**/*_eye_binding_fixed.blend
           if-no-files-found: error
 
   source-probe:
