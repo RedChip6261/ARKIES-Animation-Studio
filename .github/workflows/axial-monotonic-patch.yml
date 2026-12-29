@@ -1,0 +1,53 @@
+name: ARKIES native axial robe monotonic native fold repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/axial_monotonic_patch/**', '.github/workflows/axial-monotonic-patch.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: delegate
+          - role: king
+          - role: wind_master
+          - role: kalanemi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52606017200
+          name: axial-robe-layered-retry-${{ matrix.role }}
+          path: source
+      - name: Exact native source and CPU Blender
+        env:
+          ROLE: ${{ matrix.role }}
+        run: |
+          test -s source/walk.blend
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual lower ring-order refinement and outer support
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/axial_monotonic_patch
+          mkdir -p native
+          cp source/walk.blend native/walk.blend
+          blender -b native/walk.blend -t 4 -P "$p/axial_monotonic_patch.py" -- native/hull_qa.json "1,7,13,19,25,31,37,43,49" source
+          test -s native/hull_qa.json
+          blender -b native/walk.blend -t 4 -P "$p/axial_overlayer.py" -- native/overlay_qa.json
+          test -s native/overlay_qa.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: axial-robe-monotonic-${{ matrix.role }}
+          path: native/
+          retention-days: 30
