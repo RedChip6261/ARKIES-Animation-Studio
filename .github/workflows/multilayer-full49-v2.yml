@@ -1,0 +1,75 @@
+name: ARKIES complete native multi-layer gait
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/multilayer_full49_v2/**','.github/workflows/multilayer-full49-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [scribe, spy, guru, attendant, dronavarma]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52603114908
+          name: multilayer-robe-review-${{ matrix.role }}
+          path: source
+      - name: Pin CPU Blender
+        run: |
+          test -s source/walk.blend
+          curl --fail --retry 5 --retry-all-errors --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Complete native lower caches with strict phase equivalence
+        env:
+          ROLE: ${{ matrix.role }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/multilayer_full49_v2
+          q=production/native_cast_refinement/tunic_full_gate
+          cp "$q/contact_helpers.py" "$p/"
+          mkdir -p solved native
+          cp source/layer_qa_f*.npz solved/
+          frames=$(python -c 'print(",".join(str(f) for f in range(1,25) if f not in (1,7,13,19)))')
+          blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$p/native_multilayer_lower_full.py" -- solved/layer_qa.json "$frames"
+          blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$p/reuse_verified_phase.py" -- solved solved/phase_qa.json
+          missing=$(python -c 'import json;print(",".join(str(f) for f in json.load(open("solved/phase_qa.json"))["missing"]))')
+          if [ -n "$missing" ]; then
+            blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$p/native_multilayer_lower_full.py" -- solved/layer_fallback_qa.json "$missing"
+            for f in solved/layer_fallback_qa_f*.npz; do mv "$f" "${f/layer_fallback_qa/layer_qa}"; done
+          fi
+          if [ "$ROLE" = dronavarma ]; then
+            mkdir corrected
+            blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$p/open_wrap.py" -- solved corrected/layer_qa.json "$(seq -s, 1 49)"
+            cp solved/phase_qa.json corrected/
+            folder=corrected
+          else
+            folder=solved
+          fi
+          if [ "$ROLE" = attendant ]; then
+            blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$q/native_tunic_hem_full.py" -- "$folder/hem_qa.json"
+          fi
+          blender -b source/walk.blend -t 3 --python-exit-code 2 -P "$p/assemble_multi.py" -- "$folder" native/multilayer_full49.blend "$ROLE"
+          blender -b native/multilayer_full49.blend -t 3 --python-exit-code 2 -P "$p/reopen_multi.py" -- "$folder" native/reopen_qa.json "$ROLE"
+          cp "$folder/"*qa.json native/
+          sha256sum native/multilayer_full49.blend > native/sha.txt
+          python - <<'PY'
+          import json
+          d=json.load(open('native/reopen_qa.json'))['frames']
+          assert len(d)==49
+          print('Native scoped pose count',sum(not sum(r['contacts'].values())for r in d),'/49')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: multilayer-full49-v2-${{ matrix.role }}
+          path: native/
+          retention-days: 30
