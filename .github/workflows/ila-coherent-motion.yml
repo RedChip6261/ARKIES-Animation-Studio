@@ -1,0 +1,105 @@
+name: Ila pelvis coherent garment gait
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/coherent_motion/**', '.github/workflows/ila-coherent-motion.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52573894389
+          name: native-motion-and-accessory-qa
+          path: source
+      - name: Verify native source and CPU Blender
+        run: |
+          echo '4d914a8de21f32b4a6861b458b0b222d3576b0b0782338b3db06dd0dc8c4a55a  source/ila_ik_walk.blend' | sha256sum -c -
+          echo '53fa78e6f20f60c460325f3e3b23bb8fd93183fb71953d6d64f6253d2aa2389c  source/modal.bin' | sha256sum -c -
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: All seven actual native poses in shard
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          mkdir -p solved
+          a=$((SHARD*7+1)); b=$((a+6)); poses=$(seq -s, "$a" "$b")
+          blender -b source/ila_ik_walk.blend -t 4 -P production/native_cast_refinement/coherent_motion/coherent_membrane_solve.py -- source/modal.bin "solved/pose_${SHARD}.json" "frames=$poses"
+          test "$(find solved -name '*.npz' | wc -l)" -eq 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-coherent-shard-${{ matrix.shard }}
+          path: solved/
+          retention-days: 30
+  assemble:
+    needs: solve
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52573894389
+          name: native-motion-and-accessory-qa
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ila-coherent-shard-*
+          path: solved
+          merge-multiple: true
+      - name: Verify all 49 solver records
+        run: |
+          python - <<'PY'
+          import json,glob
+          rows=[r for p in glob.glob('solved/*.json') for r in json.load(open(p))['frames']]
+          assert sorted(r['frame'] for r in rows)==list(range(1,50))
+          print('cloth clear',sum(r['passed'] for r in rows),'of',len(rows))
+          print('accessory supported',sum(r['accessory']['status']=='fitted' for r in rows))
+          json.dump({'frames':sorted(rows,key=lambda x:x['frame'])},open('solved/combined.json','w'),indent=2)
+          PY
+      - name: CPU Blender
+        run: |
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native editable shape animation and reopened gate
+        run: |
+          mkdir -p native
+          blender -b source/ila_ik_walk.blend -t 4 -P production/native_cast_refinement/coherent_motion/assemble_ila_motion.py -- solved native/ila_coherent_motion.blend
+          test -s native/ila_coherent_motion.blend
+          blender -b native/ila_coherent_motion.blend -t 4 -P production/native_cast_refinement/coherent_motion/reopen_coherent_motion.py -- solved native/reopened_qa.json
+          test -s native/reopened_qa.json
+          cp solved/combined.json native/solver_qa.json
+          sha256sum native/ila_coherent_motion.blend > native/source_sha.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-coherent-native-motion
+          path: native/
+          retention-days: 30
+      - name: Actual two-view animated cel CPU preview
+        run: |
+          g++ -O3 -std=c++17 production/native_cast_refinement/coherent_motion/cel_render_refined.cpp -o render
+          blender -b native/ila_coherent_motion.blend -t 4 -P production/native_cast_refinement/coherent_motion/render_coherent_motion_preview.py -- render preview
+          test "$(find preview -name 'front_*.ppm' | wc -l)" -eq 49
+          test "$(find preview -name 'side_*.ppm' | wc -l)" -eq 49
+          ffmpeg -hide_banner -loglevel error -framerate 24 -i preview/front_%03d.ppm -framerate 24 -i preview/side_%03d.ppm -filter_complex hstack=inputs=2 -c:v libx264 -crf 19 -pix_fmt yuv420p -an -movflags +faststart native/ila_coherent_motion_review.mp4
+          ffprobe -v error -count_frames -show_entries stream=width,height,nb_read_frames,avg_frame_rate -of json native/ila_coherent_motion_review.mp4 > native/video_probe.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ila-coherent-video-review
+          path: |
+            native/ila_coherent_motion_review.mp4
+            native/video_probe.json
+          retention-days: 30
