@@ -1,0 +1,64 @@
+name: ARKIES native four sari role full native gate
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/sari_role_full/**', '.github/workflows/sari-role-full.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: mother
+          - role: sister
+          - role: family_a
+          - role: family_c
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52591320605
+          name: sari-role-motion-${{ matrix.role }}
+          path: source
+      - name: Exact native source and CPU Blender
+        env:
+          ROLE: ${{ matrix.role }}
+        run: |
+          test -s source/walk.blend
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual native 49 sari poses and reopened cache
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          q=production/native_cast_refinement/role_motion
+          p=production/native_cast_refinement/sari_role_full
+          test -s source/modal.bin
+          mkdir -p solved native
+          blender -b source/walk.blend -t 4 -P "$q/role_coherent_membrane.py" -- source/modal.bin solved/pose_qa.json all
+          test -s solved/pose_qa.json
+          blender -b source/walk.blend -t 4 -P "$p/assemble_role_sari_full.py" -- solved native/sari_motion.blend
+          blender -b native/sari_motion.blend -t 4 -P "$p/reopen_role_sari_full.py" -- solved native/reopen_qa.json
+          test -s native/reopen_qa.json
+          cp solved/pose_qa.json native/
+          sha256sum native/sari_motion.blend > native/sha.txt
+          python - <<'PYQA'
+          import json
+          d=json.load(open('native/reopen_qa.json'))['frames']
+          assert len(d)==49
+          keys=['choli_body','sari_body','sari_choli','sari_self','choli_self']
+          print('Reopened scoped contact-clear poses',sum(not sum(x[k] for k in keys) for x in d),'of 49')
+          PYQA
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sari-role-full-native-${{ matrix.role }}
+          path: native/
+          retention-days: 30
