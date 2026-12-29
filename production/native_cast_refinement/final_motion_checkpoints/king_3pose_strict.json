@@ -1,0 +1,59 @@
+{
+  "frames": [
+    {
+      "frame": 1,
+      "before": [
+        0,
+        116
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "params": [
+        0.25,
+        1.0,
+        0
+      ],
+      "max_shift_mm": 74.32075813545643,
+      "mean_shift_mm": 22.402536294275578
+    },
+    {
+      "frame": 7,
+      "before": [
+        0,
+        196
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "params": [
+        0.25,
+        1.0,
+        0
+      ],
+      "max_shift_mm": 72.13163450976063,
+      "mean_shift_mm": 24.69551928465609
+    },
+    {
+      "frame": 19,
+      "before": [
+        0,
+        149
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "params": [
+        0.25,
+        1.0,
+        0
+      ],
+      "max_shift_mm": 83.13151840787066,
+      "mean_shift_mm": 24.35109543031338
+    }
+  ],
+  "scope": "lower body and self only; visual review and layered sash rerun required"
+}

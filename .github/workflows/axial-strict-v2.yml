@@ -1,0 +1,47 @@
+name: ARKIES single-turn native robe repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/axial_strict_v2/**','.github/workflows/axial-strict-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [delegate, king, wind_master, kalanemi]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52606947762
+          name: axial-robe-monotonic-${{ matrix.role }}
+          path: source
+      - name: Pinned CPU Blender
+        run: |
+          test -s source/walk.blend
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual ordered single-turn lower robe and layered sash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/axial_strict_v2
+          q=production/native_cast_refinement/axial_monotonic_patch
+          mkdir -p native
+          cp "$q/axial_generic_hull_layered.py" "$q/contact_helpers.py" "$p/"
+          cp source/walk.blend native/walk.blend
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$p/axial_strict_ring_patch.py" -- native/hull_qa.json "1,7,13,19,25,31,37,43,49" source
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$q/axial_overlayer.py" -- native/overlay_qa.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: axial-strict-v2-${{ matrix.role }}
+          path: native/
+          retention-days: 30
