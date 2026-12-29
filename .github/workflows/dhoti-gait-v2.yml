@@ -1,0 +1,70 @@
+name: ARKIES dhoti native outward-knee gait repair
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/dhoti_gait_v2/**','.github/workflows/dhoti-gait-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: scribe
+            artifact: native-wardrobe-shard-3
+            sha: 02705e60e02318e7b3750f853c6c9d963a112a098dcfdfabd2341a1bd6bb42e1
+          - role: spy
+            artifact: native-wardrobe-shard-1
+            sha: 573a8ffb6ff3488d830c7f641425760e8ff1806bd7a4d9a176d13d11dc2a79ed
+          - role: guru
+            artifact: native-wardrobe-shard-1
+            sha: 3eceffc37bb9a98dd8df396180667c39fe4bfe315586eccfc7bac7d7d93c2c34
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52568798006
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: Verify exact original asset and pin Blender
+        env:
+          ROLE: ${{ matrix.role }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          echo "$SHA  source/$ROLE/${ROLE}_wardrobe_refined.blend" | sha256sum -c -
+          curl --fail --retry 5 --retry-all-errors --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Native corrected knee direction and contact-timed garment
+        env:
+          ROLE: ${{ matrix.role }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/dhoti_gait_v2
+          q=production/native_cast_refinement/multilayer_full49_v2
+          cp production/native_cast_refinement/tunic_full_gate/contact_helpers.py "$q/"
+          mkdir -p solved native
+          blender -b "source/$ROLE/${ROLE}_wardrobe_refined.blend" -t 3 --python-exit-code 2 -P "$p/native_ik_outward_pole.py" -- native/walk.blend
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$p/body_leg_full_gate.py" -- native/body_leg_qa.json
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$q/native_multilayer_lower_full.py" -- solved/layer_qa.json "$(seq -s, 1 24)"
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$q/reuse_verified_phase.py" -- solved solved/phase_qa.json
+          missing=$(python -c 'import json;print(",".join(str(f) for f in json.load(open("solved/phase_qa.json"))["missing"]))')
+          if [ -n "$missing" ]; then
+            blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$q/native_multilayer_lower_full.py" -- solved/layer_fallback_qa.json "$missing"
+            for f in solved/layer_fallback_qa_f*.npz; do mv "$f" "${f/layer_fallback_qa/layer_qa}"; done
+          fi
+          blender -b native/walk.blend -t 3 --python-exit-code 2 -P "$q/assemble_multi.py" -- solved native/dhoti_gait.blend "$ROLE"
+          blender -b native/dhoti_gait.blend -t 3 --python-exit-code 2 -P "$q/reopen_multi.py" -- solved native/reopen_qa.json "$ROLE"
+          cp solved/*qa.json native/
+          sha256sum native/dhoti_gait.blend > native/sha.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dhoti-gait-v2-${{ matrix.role }}
+          path: native/
+          retention-days: 30
