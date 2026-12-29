@@ -35,4 +35,35 @@ for v in shirt.data.vertices:
   old=next((w for g,w in weights if g==pelvis.index),0.)
   pelvis.add([v.index],old+(1-old)*hem,'REPLACE')
 shirt.data.update()
+# The recovered cast source used spatial weights: arm groups leaked into
+# the lateral torso (confirmed by actual rest-polygon/BVH diagnostics).
+# Rebind both the native skin and jersey to the same continuous axial
+# spine field, tapering near armpits/upper chest so genuine sleeve motion remains.
+body=next(o for o in s.objects if o.type=='MESH' and 'integrated cc0' in o.name.lower())
+pants=next(o for o in s.objects if o.type=='MESH' and 'physically separated leg fabric' in o.name.lower())
+def core_skin(o):
+ groups={g.name:g for g in o.vertex_groups}
+ changed=0
+ for v in o.data.vertices:
+  x,y,z=v.co
+  influence=(1-sm((abs(x)-.157)/.055))*sm((z-.99)/.08)*(1-sm((z-1.32)/.10))
+  if influence<.001:continue
+  p=1-sm((z-1.09)/.13);ch=sm((z-1.27)/.12);sp=(1-p)*(1-ch);total=p+sp+ch
+  desired={'Pelvis':p/total,'Spine':sp/total,'Chest':ch/total}
+  old={g.group:g.weight for g in v.groups}
+  for idx,w in old.items():
+   o.vertex_groups[idx].add([v.index],w*(1-influence),'REPLACE')
+  for name,w in desired.items():
+   if name in groups:
+    g=groups[name];g.add([v.index],old.get(g.index,0.)*(1-influence)+w*influence,'REPLACE')
+  changed+=1
+ print('Core axial skin binding',o.name,changed,flush=True)
+core_skin(body);core_skin(shirt);core_skin(pants)
+# Free upper trouser waistband from skin during hip flex, keeping lower legs unchanged.
+for v in pants.data.vertices:
+ x,y,z=v.co
+ w=sm((z-.99)/.065)
+ d=Vector((x,y+.025,0))
+ if w>0 and d.length>1e-8:v.co+=d.normalized()*.003*w
+pants.data.update()
 target=sys.argv[sys.argv.index('--')+1];bpy.ops.wm.save_as_mainfile(filepath=target,copy=True,compress=True)
