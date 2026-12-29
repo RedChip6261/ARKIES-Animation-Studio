@@ -1,0 +1,84 @@
+name: ARKIES axial full native gait
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/axial_full49_v2/**','.github/workflows/axial-full49-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  role:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: king
+            run: 52606947762
+            artifact: axial-robe-monotonic-king
+          - role: delegate
+            run: 52612466296
+            artifact: axial-strict-v2-delegate
+          - role: wind_master
+            run: 52612466296
+            artifact: axial-strict-v2-wind_master
+          - role: kalanemi
+            run: 52612466296
+            artifact: axial-strict-v2-kalanemi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: Pin CPU Blender
+        run: |
+          test -s source/walk.blend
+          curl --fail --retry 5 --retry-all-errors --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Actual full native lower and layered outer garment caches
+        env:
+          ROLE: ${{ matrix.role }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          p=production/native_cast_refinement/axial_full49_v2
+          q=production/native_cast_refinement/axial_monotonic_patch
+          cp "$q/contact_helpers.py" "$q/axial_generic_hull_layered.py" "$p/"
+          mkdir -p solved native
+          base=source/walk.blend
+          if [ "$ROLE" = kalanemi ]; then
+            blender -b "$base" -t 3 --python-exit-code 2 -P "$p/kalanemi_palm_native.py" -- source/palm_native_qa.json native/walk_hand_fixed.blend
+            base=native/walk_hand_fixed.blend
+          fi
+          if [ "$ROLE" = king ]; then
+            frames=$(seq -s , 1 49)
+          else
+            cp source/hull_qa_f*.npz source/overlay_qa_f*.npz solved/
+            frames=$(python -c 'print(",".join(str(f) for f in range(1,50) if f not in (1,7,13,19,25,31,37,43,49)))')
+          fi
+          blender -b "$base" -t 3 --python-exit-code 2 -P "$p/axial_strict_direct.py" -- solved/hull_qa.json "$frames" source
+          if [ "$ROLE" = king ]; then
+            blender -b "$base" -t 3 --python-exit-code 2 -P "$p/king_sash_supported_v2.py" -- solved/sash_qa.json
+          else
+            blender -b "$base" -t 3 --python-exit-code 2 -P "$p/axial_overlayer_full.py" -- solved/overlay_qa.json "$frames"
+          fi
+          blender -b "$base" -t 3 --python-exit-code 2 -P "$p/assemble_axial.py" -- solved native/axial_full49.blend "$ROLE"
+          blender -b native/axial_full49.blend -t 3 --python-exit-code 2 -P "$p/reopen_axial.py" -- solved native/reopen_qa.json "$ROLE"
+          cp solved/*qa.json native/
+          sha256sum native/axial_full49.blend > native/sha.txt
+          python - <<'PY'
+          import json
+          f=json.load(open('native/reopen_qa.json'))['frames']
+          assert len(f)==49
+          print('Scoped clear frames:',sum(not sum(r['contacts'].values()) for r in f),'/49')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: axial-full49-v2-${{ matrix.role }}
+          path: native/
+          retention-days: 30
