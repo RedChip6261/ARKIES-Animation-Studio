@@ -1,0 +1,124 @@
+[
+  {
+    "group": "baseline0",
+    "run": 52568798006,
+    "artifact": "native-wardrobe-shard-0",
+    "roles": [
+      {
+        "role": "announcer",
+        "path": "announcer/announcer_wardrobe_refined.blend",
+        "expected_sha": "ab228ffc865a9f69271ef65c223b2f28a82eb13ae29565115f61ff0d5b9548cd"
+      },
+      {
+        "role": "devadatta",
+        "path": "devadatta/devadatta_wardrobe_refined.blend",
+        "expected_sha": "145b20fc7b35b761358322246b32d938eea63f550cdcb339b7c7e91e1a0cb59f"
+      },
+      {
+        "role": "family_b",
+        "path": "family_b/family_b_wardrobe_refined.blend",
+        "expected_sha": "561d35583930d42410c0e892f17db5857be718d87dea5e79a84f18f1961dccc8"
+      },
+      {
+        "role": "guard",
+        "path": "guard/guard_wardrobe_refined.blend",
+        "expected_sha": "abb8eb9d0ec55e57493ab2b3bab9ca0ecc8640b02aa2d9859168882b50cbbf21"
+      }
+    ]
+  },
+  {
+    "group": "latest-detail",
+    "run": 52571125787,
+    "artifact": "native-wardrobe-details",
+    "roles": [
+      {
+        "role": "competitor",
+        "path": "competitor/competitor_badge.blend",
+        "expected_sha": null
+      },
+      {
+        "role": "karthik_follower",
+        "path": "karthik_follower/karthik_follower_trim.blend",
+        "expected_sha": null
+      },
+      {
+        "role": "traveller",
+        "path": "traveller/traveller_trim.blend",
+        "expected_sha": null
+      },
+      {
+        "role": "villager",
+        "path": "villager/villager_trim.blend",
+        "expected_sha": null
+      }
+    ]
+  },
+  {
+    "group": "baseline2",
+    "run": 52568798006,
+    "artifact": "native-wardrobe-shard-2",
+    "roles": [
+      {
+        "role": "boatman",
+        "path": "boatman/boatman_wardrobe_refined.blend",
+        "expected_sha": "419a75c1db26e43b69b16da344e48568c8acda9f4b99d14c45c2d7409c708f15"
+      },
+      {
+        "role": "family_d",
+        "path": "family_d/family_d_wardrobe_refined.blend",
+        "expected_sha": "bf6b55089f19ac12c96e95eec844f472d246ecc67b55f190724c576517c739d1"
+      }
+    ]
+  },
+  {
+    "group": "latest-accessory",
+    "run": 52573894389,
+    "artifact": "native-motion-and-accessory-qa",
+    "roles": [
+      {
+        "role": "child",
+        "path": "child_accessories.blend",
+        "expected_sha": null
+      },
+      {
+        "role": "karthik",
+        "path": "karthik_accessories.blend",
+        "expected_sha": null
+      },
+      {
+        "role": "messenger",
+        "path": "messenger_accessories.blend",
+        "expected_sha": null
+      }
+    ]
+  },
+  {
+    "group": "baseline3",
+    "run": 52568798006,
+    "artifact": "native-wardrobe-shard-3",
+    "roles": [
+      {
+        "role": "gatekeeper",
+        "path": "gatekeeper/gatekeeper_wardrobe_refined.blend",
+        "expected_sha": "8ac651ca40dd7740c88bc01968ee19ce58efa701b21f97cc0a3e7b63ca499690"
+      },
+      {
+        "role": "tata",
+        "path": "tata/tata_wardrobe_refined.blend",
+        "expected_sha": "6eb1859c4b8a5b66e97b8fcefa8f23e498076bbc999eefa95f8c8163f84ded91"
+      }
+    ]
+  },
+  {
+    "group": "retry2",
+    "run": 52569202703,
+    "artifact": "native-wardrobe-shard-2",
+    "roles": [
+      {
+        "role": "vishakha",
+        "path": "vishakha/vishakha_wardrobe_refined.blend",
+        "expected_sha": "23d27fc3f453967b02a6105e17125c5aeabfdd711f5fde1c193310b745053b46"
+      }
+    ]
+  }
+]

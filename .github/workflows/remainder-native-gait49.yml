@@ -1,0 +1,54 @@
+name: ARKIES remaining distinct native roles full gait
+on:
+  push:
+    branches: [codezero/native-cast-wardrobe-refinement]
+    paths: ['production/native_cast_refinement/final_motion_checkpoints/remainder/**','.github/workflows/remainder-native-gait49.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  motion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: baseline0
+            run: 52568798006
+            artifact: native-wardrobe-shard-0
+          - group: latest-detail
+            run: 52571125787
+            artifact: native-wardrobe-details
+          - group: baseline2
+            run: 52568798006
+            artifact: native-wardrobe-shard-2
+          - group: latest-accessory
+            run: 52573894389
+            artifact: native-motion-and-accessory-qa
+          - group: baseline3
+            run: 52568798006
+            artifact: native-wardrobe-shard-3
+          - group: retry2
+            run: 52569202703
+            artifact: native-wardrobe-shard-2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.artifact }}
+          path: source
+      - name: CPU Blender
+        run: |
+          curl --fail --retry 3 --location https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o blender.tar.xz
+          tar -xf blender.tar.xz
+          echo "$PWD/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Individual actual native gait and 49 pose contacts
+        run: python production/native_cast_refinement/final_motion_checkpoints/remainder/run_role_motion_group.py '${{ matrix.group }}' source role-results "$(which blender)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remaining-native-49-${{ matrix.group }}
+          path: role-results/
+          retention-days: 30
