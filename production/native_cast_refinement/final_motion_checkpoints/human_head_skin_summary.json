@@ -1,0 +1,282 @@
+{
+  "announcer": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005415081863098634,
+    "mouth_or_facial_threshold_m": 1.514850801229477,
+    "objects": 17,
+    "sha256": "b0e3a09d776587807d3bdc6bf9429d39469e863d59ddea488b926ece1ab705d9",
+    "vertices": 36165
+  },
+  "attendant": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005270177052501212,
+    "mouth_or_facial_threshold_m": 1.4853633642196655,
+    "objects": 14,
+    "sha256": "a710551586b1664b36d569c9d936deac32870e6d95f485da2613b9df7e92b71c",
+    "vertices": 33058
+  },
+  "boatman": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0004485787518056706,
+    "mouth_or_facial_threshold_m": 1.523789957165718,
+    "objects": 27,
+    "sha256": "e77a6f88830201b551b08c0116f9364a236afb782ad5fb93b1ee4d94238f52cb",
+    "vertices": 54407
+  },
+  "boy": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0004262271828903714,
+    "mouth_or_facial_threshold_m": 1.3566423654556274,
+    "objects": 14,
+    "sha256": "afea21160da128bda52709951d10ccbe5d2407702debb79dc3635c3f01ed9089",
+    "vertices": 33777
+  },
+  "child": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005228960140636093,
+    "mouth_or_facial_threshold_m": 1.0195651054382324,
+    "objects": 14,
+    "sha256": "73a0dcad74b15fa403f37f5528c2857174b8ea0b204c6bfcf5e92df32bd3763d",
+    "vertices": 35589
+  },
+  "competitor": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005902985723296515,
+    "mouth_or_facial_threshold_m": 1.5907325744628906,
+    "objects": 14,
+    "sha256": "a732a62560091a6239e3bfb5bd7fcf8ab34c95830622fd131b4e254b8b580a90",
+    "vertices": 28988
+  },
+  "delegate": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0006817226683240323,
+    "mouth_or_facial_threshold_m": 1.4867951154708863,
+    "objects": 31,
+    "sha256": "64e53dfce30f78e608374251ec7192692963807d72d8f86f1d49568885d762fb",
+    "vertices": 48482
+  },
+  "devadatta": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00046187205832114744,
+    "mouth_or_facial_threshold_m": 1.6602337837219239,
+    "objects": 45,
+    "sha256": "790b7eb2315bebf5a22037eec7919bf9a350f6612d7d70c8a94506cde06ed1a2",
+    "vertices": 66741
+  },
+  "dronavarma": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0007086618211278508,
+    "mouth_or_facial_threshold_m": 1.5407886028289794,
+    "objects": 26,
+    "sha256": "597e07dac6472009d2073318bd2aea434c1e08e7a16859c3675ca717106b1f03",
+    "vertices": 55636
+  },
+  "elder": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005306940451625079,
+    "mouth_or_facial_threshold_m": 1.438629150390625,
+    "objects": 16,
+    "sha256": "5a7a2d235191dee259988fbeb1724337c4f4fb41b6f99a62f121a41159f341bf",
+    "vertices": 170505
+  },
+  "family_a": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0006000668808559792,
+    "mouth_or_facial_threshold_m": 1.400343418121338,
+    "objects": 16,
+    "sha256": "1141dc5ad437645a050144ff69a0023806173d2d02d80d358fc6883259d21057",
+    "vertices": 51583
+  },
+  "family_b": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.000359825460973264,
+    "mouth_or_facial_threshold_m": 1.5233781337738037,
+    "objects": 15,
+    "sha256": "125448d6a8af851fb0c89a0c9569738065c5c16df2c7aa44c601cff1fdd6d1c1",
+    "vertices": 58694
+  },
+  "family_c": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0003610674907617707,
+    "mouth_or_facial_threshold_m": 1.3213322162628174,
+    "objects": 17,
+    "sha256": "357e8176304aa2e9854a24b49619f6cd51c793055051387e185cd9cd85cf05ed",
+    "vertices": 56799
+  },
+  "family_d": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0004897883507891383,
+    "mouth_or_facial_threshold_m": 1.1592154502868652,
+    "objects": 14,
+    "sha256": "912918b919b69e1d59ddb4315a6e1c2c787fe5e8668e606aec2bd0f868fad1ef",
+    "vertices": 44748
+  },
+  "gatekeeper": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005381377616176031,
+    "mouth_or_facial_threshold_m": 1.5687847673892974,
+    "objects": 37,
+    "sha256": "8926db9d42929ded9d0128e98f3191cbcdd82d05c30b1744c3f1e1e1162637bf",
+    "vertices": 45158
+  },
+  "guard": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0006864893777407267,
+    "mouth_or_facial_threshold_m": 1.6241818159818648,
+    "objects": 20,
+    "sha256": "007e4804fa8a579122233dbde5ab9f327e304439fdfd878084cfdc499bf20db3",
+    "vertices": 42333
+  },
+  "guru": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005579912238407805,
+    "mouth_or_facial_threshold_m": 1.5324574172496797,
+    "objects": 39,
+    "sha256": "2404c03f6936ed75c9814e4ce1d82a982a9535da92e09a9ba95de5f35facd1fa",
+    "vertices": 46996
+  },
+  "healer": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00032991719027203786,
+    "mouth_or_facial_threshold_m": 1.4974702596664429,
+    "objects": 16,
+    "sha256": "94afc664cf73d23b4049f71dc77b00c47c6b070e39f9fe79f8b560dbf38d8444",
+    "vertices": 61637
+  },
+  "ila": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005224304270646322,
+    "mouth_or_facial_threshold_m": 1.4843926429748535,
+    "objects": 15,
+    "sha256": "e0fd69e8ba5f9d15c42090def6af32b73d90ab95609ae955135216ab36d44b65",
+    "vertices": 51121
+  },
+  "kalanemi": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.000680589670162045,
+    "mouth_or_facial_threshold_m": 1.777696320414543,
+    "objects": 16,
+    "sha256": "73d34c87fbb79bd285cdbaf83330933ac7ac4671c21b38b5cc958c95007d5c40",
+    "vertices": 13433
+  },
+  "karthik": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.000518703870718857,
+    "mouth_or_facial_threshold_m": 1.6334224939346313,
+    "objects": 14,
+    "sha256": "e64e6b69a9ca57372df345de150dc72b68a3b859870982235931eddbdfc25b8a",
+    "vertices": 43300
+  },
+  "karthik_follower": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00038370831832432173,
+    "mouth_or_facial_threshold_m": 1.5405008792877197,
+    "objects": 14,
+    "sha256": "0803958cb64a44d98b0b09feb8eb152e1f48ed18f3517d6eb07b091205d52cc3",
+    "vertices": 33552
+  },
+  "king": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005297364517050072,
+    "mouth_or_facial_threshold_m": 1.6047124356031417,
+    "objects": 51,
+    "sha256": "fbb14a5cecfb2b4a538c5104159aaabc7da135d7d504fe043ca8ddb09ad31359",
+    "vertices": 62744
+  },
+  "lakshmi": {
+    "below_99_weight": 3492,
+    "max_head_local_drift_mm": 0.00038801071024589654,
+    "mouth_or_facial_threshold_m": 1.3473003417253495,
+    "objects": 18,
+    "sha256": "bc2360b277068fa43158753ccbf56af415a974b6933ff809feb4bd90f682476e",
+    "vertices": 153140
+  },
+  "messenger": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00048447950566774006,
+    "mouth_or_facial_threshold_m": 1.5546789169311523,
+    "objects": 15,
+    "sha256": "8ed8a20a812683616b2db3950a28e7292d1eb522cdacdff3f4cea687e3c45877",
+    "vertices": 38618
+  },
+  "mother": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00036830459191557457,
+    "mouth_or_facial_threshold_m": 1.4205204248428345,
+    "objects": 16,
+    "sha256": "1cef19510d358bfedb7e569767d029293099c809d2980d986897001674abadb7",
+    "vertices": 50343
+  },
+  "scribe": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005039527965466233,
+    "mouth_or_facial_threshold_m": 1.4419821053743362,
+    "objects": 25,
+    "sha256": "4bbbd5f992a3b8122bb14279b7fb43f1d1a946b78638546fd4f0911b6965110a",
+    "vertices": 39087
+  },
+  "sister": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0004900199961338577,
+    "mouth_or_facial_threshold_m": 1.3997793197631836,
+    "objects": 15,
+    "sha256": "bc64f3d375cf0bd2d6e97fbe3d42ecbc3e3daa39145e20d927b3d7c0b5ca6306",
+    "vertices": 50126
+  },
+  "spy": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.00048427815110433265,
+    "mouth_or_facial_threshold_m": 1.5515987426042557,
+    "objects": 11,
+    "sha256": "48d5c850133365f45cb5d85de5bcd89d549599307929b12246badfbe4026dc21",
+    "vertices": 43700
+  },
+  "student": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0007178941318479174,
+    "mouth_or_facial_threshold_m": 1.4487937688827515,
+    "objects": 14,
+    "sha256": "0237c64805e7b95849eefaa6c0c7f3e9a15efdc40bd39d73ee7e1f56ff4ccadb",
+    "vertices": 34457
+  },
+  "tata": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.000514259741964647,
+    "mouth_or_facial_threshold_m": 1.40828275680542,
+    "objects": 16,
+    "sha256": "6ca17680bc026bdbfa3aff040c3fc49c392c5cccbe1151d5112bedc5c0b51254",
+    "vertices": 66978
+  },
+  "traveller": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.000557399467110781,
+    "mouth_or_facial_threshold_m": 1.5022388696670532,
+    "objects": 15,
+    "sha256": "2e429ee645841e77d07d609f6cf3cbaecf6465d8c0328af4f33e63a109e938cb",
+    "vertices": 45610
+  },
+  "villager": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005346770780347535,
+    "mouth_or_facial_threshold_m": 1.4590493440628052,
+    "objects": 14,
+    "sha256": "6e6ef50b85a77b9e611ee8c698ccbb53af6d96ca8a8cdbeb9dd47fd08e64e274",
+    "vertices": 40945
+  },
+  "vishakha": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0004231256089357945,
+    "mouth_or_facial_threshold_m": 1.5586090087890625,
+    "objects": 15,
+    "sha256": "33ce30b8f1e3aa26773ab7971e8d6c042d249174dd94b447082fce7a195e4cd6",
+    "vertices": 50126
+  },
+  "wind_master": {
+    "below_99_weight": 0,
+    "max_head_local_drift_mm": 0.0005748669787937131,
+    "mouth_or_facial_threshold_m": 1.5774619102478027,
+    "objects": 42,
+    "sha256": "c618699cb82e2200c7e6a6fd05ec63173b35a56578c2be4768deea7e2530666b",
+    "vertices": 60819
+  }
+}
