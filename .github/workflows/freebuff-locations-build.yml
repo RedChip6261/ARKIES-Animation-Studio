@@ -1,0 +1,108 @@
+name: freebuff-locations-build
+
+# Candidate-only branch freebuff/locations. Builds the six Freebuff location candidates with the
+# free official Blender 4.2.3 LTS release and commits the resulting artifacts to this branch.
+# Production main, locked characters and the private bridge are not touched.
+
+on:
+  push:
+    branches: [freebuff/locations]
+    paths:
+      - '.github/workflows/freebuff-locations-build.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      # Temporary staging copy of the already-rendered candidate folder. Not kept in the repo.
+      STAGE_URL: https://pomf2.lain.la/f/zlmgz7ia.tar.gz
+      STAGE_SHA256: 16b88e15887a4b7634078d7de394d000c6c85454070c8106a497ef76abda594d
+      DEST: tools/preproduction/freebuff_locations
+    steps:
+      - name: Check out candidate branch
+        uses: actions/checkout@v4
+        with:
+          ref: freebuff/locations
+          fetch-depth: 0
+
+      - name: Fetch and verify staged deliverables
+        run: |
+          set -euo pipefail
+          mkdir -p stage "$DEST"
+          curl -fsSL --retry 5 --retry-delay 5 -o stage/ffloc.tar.gz "$STAGE_URL"
+          echo "$STAGE_SHA256  stage/ffloc.tar.gz" | sha256sum -c -
+          rm -rf "$DEST"
+          mkdir -p "$DEST"
+          tar xzf stage/ffloc.tar.gz -C "$DEST"
+          ls -la "$DEST" "$DEST/source"
+
+      - name: Install Blender 4.2.3 LTS (free official release)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libx11-6 libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libxcb1 libxext6 libgomp1
+          curl -fsSL --retry 5 -o /tmp/blender.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          tar xJf /tmp/blender.tar.xz -C /tmp
+          echo "/tmp/blender-4.2.3-linux-x64" >> "$GITHUB_PATH"
+
+      - name: Rebuild six locations (renders, .blend, .glb, QA)
+        run: |
+          set -euo pipefail
+          cd "$DEST"
+          rm -rf assets renders/*.png qa/*_qa.json
+          blender -b -t 4 --python source/build_locations.py -- all --samples 14 > /tmp/build_all.log 2>&1 || { tail -60 /tmp/build_all.log; exit 1; }
+          grep FF_LOCATION_DONE /tmp/build_all.log
+
+      - name: Contact sheet, blend reopen check, manifest
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet pillow
+          cd "$DEST"
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          import pathlib
+          root = pathlib.Path('.')
+          locs = ['tejaswi_academy_court', 'tejaswi_gong_hall', 'tejaswi_water_stairs', 'tejaswi_practice_court', 'desert_of_echoes', 'sahasrara_lotus_court']
+          tw, th, cap = 640, 360, 30
+          sheet = Image.new('RGB', (tw * 3, (th + cap) * 2), (24, 18, 26))
+          d = ImageDraw.Draw(sheet)
+          for i, l in enumerate(locs):
+              im = Image.open(root / 'renders' / (l + '_hero.png')).convert('RGB').resize((tw, th), Image.LANCZOS)
+              x = (i % 3) * tw
+              y = (i // 3) * (th + cap)
+              sheet.paste(im, (x, y))
+              d.text((x + 10, y + th + 9), l + '  |  960x540 hero render  |  CANDIDATE_UNAPPROVED', fill=(240, 225, 200))
+          sheet.save(root / 'renders' / 'CONTACT_SHEET.jpg', quality=88)
+          print('contact sheet', sheet.size)
+          PY
+          python3 - <<'PY'
+          import subprocess, json, pathlib, shutil
+          root = pathlib.Path('.')
+          blender = shutil.which('blender')
+          res = {}
+          for l in ['tejaswi_academy_court', 'tejaswi_gong_hall', 'tejaswi_water_stairs', 'tejaswi_practice_court', 'desert_of_echoes', 'sahasrara_lotus_court']:
+              b = root / 'assets' / l / (l + '.blend')
+              out = subprocess.run([blender, '-b', str(b), '--python-expr',
+                  "import bpy; print('BLENDCHECK', len(bpy.data.objects), len(bpy.data.meshes), len(bpy.data.materials), len(bpy.data.cameras), len(bpy.data.lights), bpy.data.collections.keys())"],
+                  capture_output=True, text=True, timeout=120).stdout
+              m = [ln for ln in out.splitlines() if ln.startswith('BLENDCHECK')]
+              res[l] = m[0] if m else 'FAILED'
+              print(l, res[l])
+          (root / 'qa' / 'BLEND_OPEN_CHECK.json').write_text(json.dumps({'tool': 'Blender 4.2.3 LTS headless reopen of each delivered .blend', 'results': res}, indent=1))
+          PY
+          python3 source/finalize_manifest.py
+
+      - name: Commit built artifacts to freebuff/locations
+        run: |
+          set -euo pipefail
+          rm -rf stage
+          git config user.name "freebuff-locations-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$DEST"
+          if git diff --cached --quiet; then echo "No changes to commit"; exit 0; fi
+          git commit -m "Add six Freebuff location candidates (rebuilt artifacts and QA)"
+          git push origin HEAD:freebuff/locations
