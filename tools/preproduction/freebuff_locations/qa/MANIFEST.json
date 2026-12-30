@@ -1,0 +1,744 @@
+{
+ "schema": "arkies.freebuff.location_manifest.v1",
+ "project": "RedChip6261/ARKIES-Animation-Studio",
+ "candidate_branch": "freebuff/locations",
+ "generated_utc": "2026-12-30T12:49:27Z",
+ "summary": {
+  "locations": 6,
+  "renders": 12,
+  "blend_files": 6,
+  "glb_files": 6,
+  "approved": 0,
+  "status": "ALL_CANDIDATE_UNAPPROVED",
+  "tooling": "Blender 4.2.3 LTS (official free release), Cycles CPU, OpenImageDenoise, Freestyle, Toon BSDF; no paid services",
+  "render_samples": {
+   "hero": 14,
+   "alt": 8
+  },
+  "render_sizes": {
+   "hero": [
+    960,
+    540
+   ],
+   "alt": [
+    800,
+    450
+   ]
+  }
+ },
+ "verification": {
+  "repo_default_branch_main_tip_seen": "public repository main fetched 2026-12-30; place registry verified on branch codezero/place-sheet-preflight cf5d2c84517d549f5de19e36f838d392572abc69",
+  "place_index": "tools/preproduction/place_sheets/generated/Place_Sheet_Index.csv",
+  "world_sheet": "WORLD_BIBLE.json + story/sources/world.md",
+  "screenplays": "story/original/episode_XXX.json (integer 30 fps originals)",
+  "existing_location_branches": [
+   "codezero/cinematic-place-lookdev-20261227 @ 6bebe0b96cf8a2efa21b21678bca99f98c935854",
+   "codezero/place-render-catalog-20261227 @ 7d6f99645483e31d58c07b198853ad70c30e8a81",
+   "codezero/place-sheet-preflight @ cf5d2c84517d549f5de19e36f838d392572abc69"
+  ],
+  "non_overlap_statement": "These six candidates do not cover or duplicate the Episode 2 Lakshmi courtyard / kitchen / S2-E002 shrine-interior route or the Episode 2 village route owned by other agents. Episodes 1-3 village/temple families already present in the place-sheet and lookdev branches are not rebuilt here."
+ },
+ "global_limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified."
+ ],
+ "locations": [
+  {
+   "id": "tejaswi_academy_court",
+   "title": "Tejaswi Peetham - Academy courtyard and service yard (dawn)",
+   "canonical_location": "Academy courtyard · dawn",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E038_S1",
+   "occurrences": [
+    {
+     "place_sheet_id": "E038_S1",
+     "episode": "E038",
+     "episode_title": "Dronavarma's Rules",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Academy courtyard · dawn",
+     "layout_family": "academy_court",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E046_S1",
+     "episode": "E046",
+     "episode_title": "The Scout",
+     "arc": "Arc 5 - The Hidden Flame",
+     "canonical_location": "Academy courtyard · night",
+     "layout_family": "academy_court",
+     "role": "same layout family; night lighting variant not rendered here"
+    }
+   ],
+   "geometry": {
+    "objects": 162,
+    "verts": 27321,
+    "faces": 24181,
+    "materials": 33
+   },
+   "bounds_metres": {
+    "min": [
+     -210.0,
+     -190.0,
+     -37.5
+    ],
+    "max": [
+     210.0,
+     230.0,
+     22.5
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 23.2,
+    "alt_render_seconds": 13.7
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 664036,
+    "sha256": "0a593efa57d2032ffe365d7f79c5881f0306f093dd492b93b0ce2003dbc1def5"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 524765,
+    "sha256": "8d79055650025b4a35a2884a601be50fdc0314ddfa652b1c5397e7372d6ece1f"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 1183132,
+    "bytes": 1183132,
+    "sha256": "e247ca3aa6dcdd7f8163f482693dba8559521c1038de532a799dd63acb8bf4be"
+   },
+   "files": {
+    "assets/tejaswi_academy_court/tejaswi_academy_court.blend": {
+     "bytes": 449104,
+     "sha256": "2dbe7d1a21f086524e88b9beec2558636026677c371effd5824e479f4f958655"
+    },
+    "assets/tejaswi_academy_court/tejaswi_academy_court.glb": {
+     "bytes": 1183132,
+     "sha256": "e247ca3aa6dcdd7f8163f482693dba8559521c1038de532a799dd63acb8bf4be"
+    },
+    "renders/tejaswi_academy_court_hero.png": {
+     "bytes": 664036,
+     "sha256": "0a593efa57d2032ffe365d7f79c5881f0306f093dd492b93b0ce2003dbc1def5"
+    },
+    "renders/tejaswi_academy_court_alt.png": {
+     "bytes": 524765,
+     "sha256": "8d79055650025b4a35a2884a601be50fdc0314ddfa652b1c5397e7372d6ece1f"
+    }
+   }
+  },
+  {
+   "id": "tejaswi_gong_hall",
+   "title": "Tejaswi Peetham - Academy gong hall and gong platform (morning)",
+   "canonical_location": "Academy gong hall · morning",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E039_S1",
+   "occurrences": [
+    {
+     "place_sheet_id": "E039_S1",
+     "episode": "E039",
+     "episode_title": "The Gong Test",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Academy gong hall · morning",
+     "layout_family": "gong",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E039_S2",
+     "episode": "E039",
+     "episode_title": "The Gong Test",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Gong platform",
+     "layout_family": "gong",
+     "role": "same hall, gong platform focus"
+    }
+   ],
+   "geometry": {
+    "objects": 104,
+    "verts": 21253,
+    "faces": 19682,
+    "materials": 32
+   },
+   "bounds_metres": {
+    "min": [
+     -210.0,
+     -190.0,
+     -1.2
+    ],
+    "max": [
+     210.0,
+     230.0,
+     9.94
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 26.8,
+    "alt_render_seconds": 15.3
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 662358,
+    "sha256": "9b5d39ba8d2c10d3107740c5a66a18861f2f42b5269aa4604113330ff4a6ca73"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 498395,
+    "sha256": "73c82bc82a41133916a0061acc44e76f25664132fd92831f77c1613e9fee56f2"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 941368,
+    "bytes": 941368,
+    "sha256": "4a3c66beb73d917cd53885c5e68a1c767e125acdc74cbcf8aab96fd1f24fa4cc"
+   },
+   "files": {
+    "assets/tejaswi_gong_hall/tejaswi_gong_hall.blend": {
+     "bytes": 408720,
+     "sha256": "976454a65ccd07589393410584f64a2c127d686c89e1e90ae11d8b93515ada2d"
+    },
+    "assets/tejaswi_gong_hall/tejaswi_gong_hall.glb": {
+     "bytes": 941368,
+     "sha256": "4a3c66beb73d917cd53885c5e68a1c767e125acdc74cbcf8aab96fd1f24fa4cc"
+    },
+    "renders/tejaswi_gong_hall_hero.png": {
+     "bytes": 662358,
+     "sha256": "9b5d39ba8d2c10d3107740c5a66a18861f2f42b5269aa4604113330ff4a6ca73"
+    },
+    "renders/tejaswi_gong_hall_alt.png": {
+     "bytes": 498395,
+     "sha256": "73c82bc82a41133916a0061acc44e76f25664132fd92831f77c1613e9fee56f2"
+    }
+   }
+  },
+  {
+   "id": "tejaswi_water_stairs",
+   "title": "Tejaswi Peetham - Water stairs and step tank (morning)",
+   "canonical_location": "Water stairs",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E037_S2",
+   "occurrences": [
+    {
+     "place_sheet_id": "E037_S2",
+     "episode": "E037",
+     "episode_title": "The Gates",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Water stairs",
+     "layout_family": "academy_gate",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E047_S1",
+     "episode": "E047",
+     "episode_title": "Poison in the Well",
+     "arc": "Arc 5 - The Hidden Flame",
+     "canonical_location": "Academy well · dawn",
+     "layout_family": "well",
+     "role": "reuse hint only: separate canonical occurrence/family; the upper terrace includes a pulley well"
+    }
+   ],
+   "geometry": {
+    "objects": 149,
+    "verts": 20779,
+    "faces": 18806,
+    "materials": 41
+   },
+   "bounds_metres": {
+    "min": [
+     -210.0,
+     -190.0,
+     -42.5
+    ],
+    "max": [
+     210.0,
+     230.0,
+     25.5
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 20.8,
+    "alt_render_seconds": 12.4
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 614592,
+    "sha256": "a060e9a29d3e22033db8b19c546698ac134b77ebffc7e843b321e3bea5fa820b"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 463182,
+    "sha256": "58210ca906071cf4d463b00f5a243425e70be3f6cd3b436bc3dd48164da00b60"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 906924,
+    "bytes": 906924,
+    "sha256": "0224b0b24496d2fd27ad8f4a938d35d46f359e5abf5659b70dfbe35da2d7e30c"
+   },
+   "files": {
+    "assets/tejaswi_water_stairs/tejaswi_water_stairs.blend": {
+     "bytes": 371891,
+     "sha256": "08da9ee4b0750dacadc6524b625919c0505cd9393eec483661533d1baf005cc9"
+    },
+    "assets/tejaswi_water_stairs/tejaswi_water_stairs.glb": {
+     "bytes": 906924,
+     "sha256": "0224b0b24496d2fd27ad8f4a938d35d46f359e5abf5659b70dfbe35da2d7e30c"
+    },
+    "renders/tejaswi_water_stairs_hero.png": {
+     "bytes": 614592,
+     "sha256": "a060e9a29d3e22033db8b19c546698ac134b77ebffc7e843b321e3bea5fa820b"
+    },
+    "renders/tejaswi_water_stairs_alt.png": {
+     "bytes": 463182,
+     "sha256": "58210ca906071cf4d463b00f5a243425e70be3f6cd3b436bc3dd48164da00b60"
+    }
+   }
+  },
+  {
+   "id": "tejaswi_practice_court",
+   "title": "Tejaswi Peetham - Practice ring and training court (afternoon)",
+   "canonical_location": "Practice ring · afternoon",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E041_S1",
+   "occurrences": [
+    {
+     "place_sheet_id": "E041_S1",
+     "episode": "E041",
+     "episode_title": "Karthik's Challenge",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Practice ring · afternoon",
+     "layout_family": "ring",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E042_S1",
+     "episode": "E042",
+     "episode_title": "The Dropped Duel",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Practice ring · afternoon",
+     "layout_family": "ring",
+     "role": "same layout family"
+    },
+    {
+     "place_sheet_id": "E038_S2",
+     "episode": "E038",
+     "episode_title": "Dronavarma's Rules",
+     "arc": "Arc 4 - The Academy Of Gurus",
+     "canonical_location": "Training doorway",
+     "layout_family": "academy_gate",
+     "role": "separate occurrence; pillared training shed is the suggested doorway cut"
+    },
+    {
+     "place_sheet_id": "E027_S1",
+     "episode": "E027",
+     "episode_title": "Gravity Arrow",
+     "arc": "Arc 3 - The Village Trials",
+     "canonical_location": "Archery ground · afternoon",
+     "layout_family": "archery",
+     "role": "separate canonical occurrence/family; archery butts are optional set dressing, not a merge of identities"
+    }
+   ],
+   "geometry": {
+    "objects": 126,
+    "verts": 21140,
+    "faces": 19667,
+    "materials": 38
+   },
+   "bounds_metres": {
+    "min": [
+     -210.0,
+     -190.0,
+     -37.5
+    ],
+    "max": [
+     210.0,
+     230.0,
+     22.5
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 21.6,
+    "alt_render_seconds": 12.9
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 629930,
+    "sha256": "7a47b05d7e995b0a04290b26886a461f43ca759a8a27328e3e6979051b1179cd"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 474104,
+    "sha256": "3813d4376be854eef6aacdf30463e62c472e4c4e5e8f6823e542f88bd16bf335"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 828620,
+    "bytes": 828620,
+    "sha256": "8b61ce8d7000b503976cfbf7a3809aeec4c20d69c8e1184ee4aedac72aa9903e"
+   },
+   "files": {
+    "assets/tejaswi_practice_court/tejaswi_practice_court.blend": {
+     "bytes": 409098,
+     "sha256": "5dbf8c79b9ebe7b9e4eb68d310973b1a83106feb0c8dcdb6dc265132d05d9e5a"
+    },
+    "assets/tejaswi_practice_court/tejaswi_practice_court.glb": {
+     "bytes": 828620,
+     "sha256": "8b61ce8d7000b503976cfbf7a3809aeec4c20d69c8e1184ee4aedac72aa9903e"
+    },
+    "renders/tejaswi_practice_court_hero.png": {
+     "bytes": 629930,
+     "sha256": "7a47b05d7e995b0a04290b26886a461f43ca759a8a27328e3e6979051b1179cd"
+    },
+    "renders/tejaswi_practice_court_alt.png": {
+     "bytes": 474104,
+     "sha256": "3813d4376be854eef6aacdf30463e62c472e4c4e5e8f6823e542f88bd16bf335"
+    }
+   }
+  },
+  {
+   "id": "desert_of_echoes",
+   "title": "Desert of Echoes - carved stone ears and buried shrine (morning)",
+   "canonical_location": "Desert of Echoes · morning",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E072_S1",
+   "occurrences": [
+    {
+     "place_sheet_id": "E072_S1",
+     "episode": "E072",
+     "episode_title": "The Desert of Echoes",
+     "arc": "Arc 7 - The Wandering Realms",
+     "canonical_location": "Desert of Echoes · morning",
+     "layout_family": "desert",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E074_S1",
+     "episode": "E074",
+     "episode_title": "Trial of the Voice",
+     "arc": "Arc 7 - The Wandering Realms",
+     "canonical_location": "Desert shrine · dawn",
+     "layout_family": "desert_shrine",
+     "role": "separate occurrence; small ridge shrine included as dressing"
+    }
+   ],
+   "geometry": {
+    "objects": 51,
+    "verts": 12836,
+    "faces": 13541,
+    "materials": 20
+   },
+   "bounds_metres": {
+    "min": [
+     -210.0,
+     -180.0,
+     -10.0
+    ],
+    "max": [
+     210.0,
+     240.0,
+     10.31
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 17.3,
+    "alt_render_seconds": 11.7
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 542188,
+    "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 421234,
+    "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 496352,
+    "bytes": 496352,
+    "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+   },
+   "files": {
+    "assets/desert_of_echoes/desert_of_echoes.blend": {
+     "bytes": 338483,
+     "sha256": "2bb93190ff6f8b96641b6541eeedfd7eda8f4bfed1f12abeb51e24ecc27816e8"
+    },
+    "assets/desert_of_echoes/desert_of_echoes.glb": {
+     "bytes": 496352,
+     "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+    },
+    "renders/desert_of_echoes_hero.png": {
+     "bytes": 542188,
+     "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+    },
+    "renders/desert_of_echoes_alt.png": {
+     "bytes": 421234,
+     "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+    }
+   }
+  },
+  {
+   "id": "sahasrara_lotus_court",
+   "title": "Sahasrāra Śikhara - floating petal stairs and visionary lotus court",
+   "canonical_location": "Sahasrāra lotus court · visionary light",
+   "status": "CANDIDATE_UNAPPROVED",
+   "primary_occurrence": "E095_S1",
+   "occurrences": [
+    {
+     "place_sheet_id": "E095_S1",
+     "episode": "E095",
+     "episode_title": "Thousand Petals",
+     "arc": "Arc 9 - The Sahasrāra Gate",
+     "canonical_location": "Sahasrāra lotus court · visionary light",
+     "layout_family": "lotus_court",
+     "role": "primary"
+    },
+    {
+     "place_sheet_id": "E094_S2",
+     "episode": "E094",
+     "episode_title": "The Climb",
+     "arc": "Arc 9 - The Sahasrāra Gate",
+     "canonical_location": "Lotus stairs",
+     "layout_family": "lotus_stairs",
+     "role": "separate occurrence; foreground glowing petal stairs"
+    },
+    {
+     "place_sheet_id": "E094_S3",
+     "episode": "E094",
+     "episode_title": "The Climb",
+     "arc": "Arc 9 - The Sahasrāra Gate",
+     "canonical_location": "Summit platform",
+     "layout_family": "summit",
+     "role": "separate occurrence; summit dais"
+    }
+   ],
+   "geometry": {
+    "objects": 62,
+    "verts": 30873,
+    "faces": 16386,
+    "materials": 22
+   },
+   "bounds_metres": {
+    "min": [
+     -131.45,
+     -30.75,
+     -75.0
+    ],
+    "max": [
+     138.4,
+     142.81,
+     45.0
+    ]
+   },
+   "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "denoiser": "OPENIMAGEDENOISE",
+    "samples": 14,
+    "hero_size": [
+     960,
+     540
+    ],
+    "alt_size": [
+     800,
+     450
+    ],
+    "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+   },
+   "timing": {
+    "hero_render_seconds": 20.7,
+    "alt_render_seconds": 13.9
+   },
+   "hero_png": {
+    "width": 960,
+    "height": 540,
+    "bytes": 571873,
+    "sha256": "e18cef0306a052c16a2f33cbf990619775b940fc2ca16b5ba2c247d720dfabec"
+   },
+   "alt_png": {
+    "width": 800,
+    "height": 450,
+    "bytes": 490150,
+    "sha256": "1d95f86a32d6242d99033558fa684747b7e5af45df273d4ffbbfc4bd99d1bf0c"
+   },
+   "glb": {
+    "version": 2,
+    "declared_bytes": 958136,
+    "bytes": 958136,
+    "sha256": "33f691b351daf3c306ee0a1a070850f8d900c0ecd1a0342e82feaaa65197877f"
+   },
+   "files": {
+    "assets/sahasrara_lotus_court/sahasrara_lotus_court.blend": {
+     "bytes": 371788,
+     "sha256": "6d815b611fab33b19b6fa7a93e0dd888ed0cc932af8d2fa1ba38ddc4bbd67e92"
+    },
+    "assets/sahasrara_lotus_court/sahasrara_lotus_court.glb": {
+     "bytes": 958136,
+     "sha256": "33f691b351daf3c306ee0a1a070850f8d900c0ecd1a0342e82feaaa65197877f"
+    },
+    "renders/sahasrara_lotus_court_hero.png": {
+     "bytes": 571873,
+     "sha256": "e18cef0306a052c16a2f33cbf990619775b940fc2ca16b5ba2c247d720dfabec"
+    },
+    "renders/sahasrara_lotus_court_alt.png": {
+     "bytes": 490150,
+     "sha256": "1d95f86a32d6242d99033558fa684747b7e5af45df273d4ffbbfc4bd99d1bf0c"
+    }
+   }
+  }
+ ],
+ "contact_sheet": {
+  "path": "renders/CONTACT_SHEET.jpg",
+  "bytes": 341328,
+  "sha256": "30a8b375e11f4d515e45a431d305215b4fcda1aa5cb1b3e2b2aafa249c3fe8e3"
+ },
+ "source_files": {
+  "arkies_cel.py": {
+   "bytes": 44729,
+   "sha256": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed"
+  },
+  "build_locations.py": {
+   "bytes": 6964,
+   "sha256": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827"
+  },
+  "finalize_manifest.py": {
+   "bytes": 5508,
+   "sha256": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d"
+  },
+  "location_registry.json": {
+   "bytes": 14686,
+   "sha256": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308"
+  },
+  "scene_academy_court.py": {
+   "bytes": 13136,
+   "sha256": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d"
+  },
+  "scene_desert.py": {
+   "bytes": 11341,
+   "sha256": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e"
+  },
+  "scene_gong_hall.py": {
+   "bytes": 11151,
+   "sha256": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf"
+  },
+  "scene_practice_court.py": {
+   "bytes": 10805,
+   "sha256": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c"
+  },
+  "scene_sahasrara.py": {
+   "bytes": 10197,
+   "sha256": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08"
+  },
+  "scene_water_stairs.py": {
+   "bytes": 13044,
+   "sha256": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+  },
+  "viewer.html": {
+   "bytes": 3957,
+   "sha256": "8563ff8f03d930144fe78a0af63e6047e5c41229a027b7233c5db99dfe7b2914"
+  }
+ },
+ "checks": {
+  "png_signature_and_dimensions": "checked for all 12 renders",
+  "glb_magic": "checked for all 6 GLBs",
+  "per_file_sha256": "recomputed for all assets, renders and sources",
+  "blend_open_check": "recorded separately in qa/BLEND_OPEN_CHECK.json when run with Blender",
+  "not_checked": [
+   "character/rig/cloth integration",
+   "animation or collision",
+   "crowd capacity",
+   "final HD output",
+   "surveyed scale",
+   "artistic approval"
+  ]
+ },
+ "problems": []
+}

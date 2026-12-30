@@ -1,0 +1,191 @@
+{
+ "id": "sahasrara_lotus_court",
+ "title": "Sahasrāra Śikhara - floating petal stairs and visionary lotus court",
+ "canonical_location": "Sahasrāra lotus court · visionary light",
+ "canonical_occurrences": [
+  {
+   "place_sheet_id": "E095_S1",
+   "episode": "E095",
+   "episode_title": "Thousand Petals",
+   "arc": "Arc 9 - The Sahasrāra Gate",
+   "canonical_location": "Sahasrāra lotus court · visionary light",
+   "layout_family": "lotus_court",
+   "role": "primary"
+  },
+  {
+   "place_sheet_id": "E094_S2",
+   "episode": "E094",
+   "episode_title": "The Climb",
+   "arc": "Arc 9 - The Sahasrāra Gate",
+   "canonical_location": "Lotus stairs",
+   "layout_family": "lotus_stairs",
+   "role": "separate occurrence; foreground glowing petal stairs"
+  },
+  {
+   "place_sheet_id": "E094_S3",
+   "episode": "E094",
+   "episode_title": "The Climb",
+   "arc": "Arc 9 - The Sahasrāra Gate",
+   "canonical_location": "Summit platform",
+   "layout_family": "summit",
+   "role": "separate occurrence; summit dais"
+  }
+ ],
+ "screenplay_evidence": [
+  {
+   "scene": "E095_S1_B2",
+   "quote": "Each petal projects a possible version of Krishna: king, conqueror, glorious rescuer. He sees each version alone."
+  },
+  {
+   "scene": "E094_S2_B2",
+   "quote": "Each glowing petal step closes unless someone holds a companion's hand."
+  },
+  {
+   "scene": "E094_S3_B2",
+   "quote": "All four step onto the final petal together. Chinni peeks out as a vast lotus opens above the mountain."
+  },
+  {
+   "scene": "E094_S3_B3",
+   "quote": "They step onto platform, hundreds of petals appear, each shows symbol; Krishna looks at unknown vision beyond center."
+  }
+ ],
+ "world_sheet_reference": "WORLD_BIBLE.json places[id=sahasrara_shikhara]: 'A mountain whose summit is shaped like an open lotus, with glowing petals of stone.' Palette: gold, white, deep sky blue. Mood: awe, silence, challenge.",
+ "status": "CANDIDATE_UNAPPROVED",
+ "asset_kind": "stylised editable environment candidate (no characters)",
+ "units": "metres, Blender Z-up; GLB exported Y-up",
+ "geometry": {
+  "objects": 62,
+  "verts": 30873,
+  "faces": 16386,
+  "materials": 22
+ },
+ "bounds_metres": {
+  "min": [
+   -131.45,
+   -30.75,
+   -75.0
+  ],
+  "max": [
+   138.4,
+   142.81,
+   45.0
+  ]
+ },
+ "palette_materials": [
+  "cloud",
+  "cloud_shade",
+  "fire",
+  "fire_hot",
+  "firefly",
+  "glow_gold",
+  "glow_petal",
+  "glow_white",
+  "gold",
+  "granite",
+  "granite_d",
+  "hill_dusk",
+  "hill_far",
+  "lotus_pale",
+  "lotus_pink",
+  "marble",
+  "marble_warm",
+  "marigold",
+  "saffron",
+  "turmeric",
+  "vermilion",
+  "white"
+ ],
+ "cameras": {
+  "hero": {
+   "location": [
+    4.2,
+    -25.8,
+    12.2
+   ],
+   "target": [
+    0.0,
+    0.0,
+    12.4
+   ],
+   "lens_mm": 22.0,
+   "shift_y": 0.035
+  },
+  "alt": {
+   "location": [
+    -11.8,
+    -19.0,
+    13.4
+   ],
+   "target": [
+    2.4,
+    1.5,
+    11.2
+   ],
+   "lens_mm": 26.0,
+   "shift_y": 0.0
+  }
+ },
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "samples": 14,
+  "hero_size": [
+   960,
+   540
+  ],
+  "alt_size": [
+   800,
+   450
+  ],
+  "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+ },
+ "blender_version": "4.2.3 LTS",
+ "source_sha256": {
+  "arkies_cel.py": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed",
+  "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
+  "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
+  "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
+  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
+  "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
+  "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
+  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+ },
+ "built_utc": "2026-12-30T12:48:48Z",
+ "limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified.",
+  "Petal symbols are geometric inlays only; no legible script or character-specific visions are rendered.",
+  "The overhead lotus is a static sculptural element; opening animation is not included.",
+  "There is no character or vision projection in this environment; E095's visionary figures and petal projections belong to a later VFX/character pass."
+ ],
+ "files": {
+  "renders/sahasrara_lotus_court_hero.png": {
+   "bytes": 571873,
+   "sha256": "e18cef0306a052c16a2f33cbf990619775b940fc2ca16b5ba2c247d720dfabec"
+  },
+  "renders/sahasrara_lotus_court_alt.png": {
+   "bytes": 490150,
+   "sha256": "1d95f86a32d6242d99033558fa684747b7e5af45df273d4ffbbfc4bd99d1bf0c"
+  },
+  "assets/sahasrara_lotus_court/sahasrara_lotus_court.blend": {
+   "bytes": 371788,
+   "sha256": "6d815b611fab33b19b6fa7a93e0dd888ed0cc932af8d2fa1ba38ddc4bbd67e92"
+  },
+  "assets/sahasrara_lotus_court/sahasrara_lotus_court.glb": {
+   "bytes": 958136,
+   "sha256": "33f691b351daf3c306ee0a1a070850f8d900c0ecd1a0342e82feaaa65197877f"
+  }
+ },
+ "timing": {
+  "hero_render_seconds": 20.7,
+  "alt_render_seconds": 13.9
+ },
+ "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
+}

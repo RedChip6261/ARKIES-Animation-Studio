@@ -1,0 +1,187 @@
+{
+ "id": "tejaswi_academy_court",
+ "title": "Tejaswi Peetham - Academy courtyard and service yard (dawn)",
+ "canonical_location": "Academy courtyard · dawn",
+ "canonical_occurrences": [
+  {
+   "place_sheet_id": "E038_S1",
+   "episode": "E038",
+   "episode_title": "Dronavarma's Rules",
+   "arc": "Arc 4 - The Academy Of Gurus",
+   "canonical_location": "Academy courtyard · dawn",
+   "layout_family": "academy_court",
+   "role": "primary"
+  },
+  {
+   "place_sheet_id": "E046_S1",
+   "episode": "E046",
+   "episode_title": "The Scout",
+   "arc": "Arc 5 - The Hidden Flame",
+   "canonical_location": "Academy courtyard · night",
+   "layout_family": "academy_court",
+   "role": "same layout family; night lighting variant not rendered here"
+  }
+ ],
+ "screenplay_evidence": [
+  {
+   "scene": "E038_S1_B1",
+   "quote": "Dawn service yard; Dronavarma checks clean jars, assigns Krishna water route and sleeping cell."
+  },
+  {
+   "scene": "E038_S1_B2",
+   "quote": "Dronavarma lists the rules: Krishna may carry water, sweep and assist, but cannot join lessons or tests as a student."
+  },
+  {
+   "scene": "E038_S1_B3",
+   "quote": "Krishna asks whether listening while working violates rules. Acharya says do not interrupt students and leaves him one opening."
+  }
+ ],
+ "world_sheet_reference": "WORLD_BIBLE.json places[id=tejaswi_peetham]: 'White marble halls on a cliff, saffron flags, practice courts, a giant bronze gong.' Palette: white, saffron, bronze. Camera notes: symmetry, high wide shots to show hierarchy.",
+ "status": "CANDIDATE_UNAPPROVED",
+ "asset_kind": "stylised editable environment candidate (no characters)",
+ "units": "metres, Blender Z-up; GLB exported Y-up",
+ "geometry": {
+  "objects": 162,
+  "verts": 27321,
+  "faces": 24181,
+  "materials": 33
+ },
+ "bounds_metres": {
+  "min": [
+   -210.0,
+   -190.0,
+   -37.5
+  ],
+  "max": [
+   210.0,
+   230.0,
+   22.5
+  ]
+ },
+ "palette_materials": [
+  "bark",
+  "black",
+  "brass",
+  "brass_l",
+  "copper",
+  "cream",
+  "earth_d",
+  "fire",
+  "fire_hot",
+  "gold",
+  "granite",
+  "granite_d",
+  "granite_l",
+  "hill_far",
+  "hill_near",
+  "leaf",
+  "leaf_d",
+  "leaf_lit",
+  "marble",
+  "marble_shade",
+  "marble_warm",
+  "marigold",
+  "saffron",
+  "sand_d",
+  "sandstone_d",
+  "teak",
+  "teak_d",
+  "teak_hi",
+  "terracotta",
+  "terracotta_d",
+  "turmeric",
+  "vermilion",
+  "white"
+ ],
+ "cameras": {
+  "hero": {
+   "location": [
+    2.6,
+    -9.2,
+    2.1
+   ],
+   "target": [
+    -0.4,
+    8.0,
+    3.55
+   ],
+   "lens_mm": 22.0,
+   "shift_y": 0.02
+  },
+  "alt": {
+   "location": [
+    -8.4,
+    -8.7,
+    2.35
+   ],
+   "target": [
+    2.8,
+    6.5,
+    3.0
+   ],
+   "lens_mm": 26.0,
+   "shift_y": 0.0
+  }
+ },
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "samples": 14,
+  "hero_size": [
+   960,
+   540
+  ],
+  "alt_size": [
+   800,
+   450
+  ],
+  "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+ },
+ "blender_version": "4.2.3 LTS",
+ "source_sha256": {
+  "arkies_cel.py": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed",
+  "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
+  "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
+  "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
+  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
+  "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
+  "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
+  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+ },
+ "built_utc": "2026-12-30T12:45:51Z",
+ "limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified.",
+  "Night occurrence E046_S1 needs a separate night lighting pass; this candidate is rendered at dawn only."
+ ],
+ "files": {
+  "renders/tejaswi_academy_court_hero.png": {
+   "bytes": 664036,
+   "sha256": "0a593efa57d2032ffe365d7f79c5881f0306f093dd492b93b0ce2003dbc1def5"
+  },
+  "renders/tejaswi_academy_court_alt.png": {
+   "bytes": 524765,
+   "sha256": "8d79055650025b4a35a2884a601be50fdc0314ddfa652b1c5397e7372d6ece1f"
+  },
+  "assets/tejaswi_academy_court/tejaswi_academy_court.blend": {
+   "bytes": 449104,
+   "sha256": "2dbe7d1a21f086524e88b9beec2558636026677c371effd5824e479f4f958655"
+  },
+  "assets/tejaswi_academy_court/tejaswi_academy_court.glb": {
+   "bytes": 1183132,
+   "sha256": "e247ca3aa6dcdd7f8163f482693dba8559521c1038de532a799dd63acb8bf4be"
+  }
+ },
+ "timing": {
+  "hero_render_seconds": 23.2,
+  "alt_render_seconds": 13.7
+ },
+ "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
+}

@@ -1,0 +1,219 @@
+{
+ "id": "tejaswi_practice_court",
+ "title": "Tejaswi Peetham - Practice ring and training court (afternoon)",
+ "canonical_location": "Practice ring · afternoon",
+ "canonical_occurrences": [
+  {
+   "place_sheet_id": "E041_S1",
+   "episode": "E041",
+   "episode_title": "Karthik's Challenge",
+   "arc": "Arc 4 - The Academy Of Gurus",
+   "canonical_location": "Practice ring · afternoon",
+   "layout_family": "ring",
+   "role": "primary"
+  },
+  {
+   "place_sheet_id": "E042_S1",
+   "episode": "E042",
+   "episode_title": "The Dropped Duel",
+   "arc": "Arc 4 - The Academy Of Gurus",
+   "canonical_location": "Practice ring · afternoon",
+   "layout_family": "ring",
+   "role": "same layout family"
+  },
+  {
+   "place_sheet_id": "E038_S2",
+   "episode": "E038",
+   "episode_title": "Dronavarma's Rules",
+   "arc": "Arc 4 - The Academy Of Gurus",
+   "canonical_location": "Training doorway",
+   "layout_family": "academy_gate",
+   "role": "separate occurrence; pillared training shed is the suggested doorway cut"
+  },
+  {
+   "place_sheet_id": "E027_S1",
+   "episode": "E027",
+   "episode_title": "Gravity Arrow",
+   "arc": "Arc 3 - The Village Trials",
+   "canonical_location": "Archery ground · afternoon",
+   "layout_family": "archery",
+   "role": "separate canonical occurrence/family; archery butts are optional set dressing, not a merge of identities"
+  }
+ ],
+ "screenplay_evidence": [
+  {
+   "scene": "E041_S1_B1",
+   "quote": "Arena students spar; Karthik calls Krishna from water table, asks for controlled duel under Acharya. Krishna looks to his duty pots."
+  },
+  {
+   "scene": "E041_S1_B2",
+   "quote": "Karthik challenges Krishna while students watch. Shiva argues that a prince challenging a servant is unfair."
+  },
+  {
+   "scene": "E041_S1_B3",
+   "quote": "Karthik places token on table and insists only sparring, not public humiliation. Acharya sets boundary."
+  },
+  {
+   "scene": "E038_S2_B1",
+   "quote": "OTS Krishna pours water for passing trainees, hears lecture about directing inner energy."
+  },
+  {
+   "scene": "E027_S1_B1",
+   "quote": "Archery ground beats and target practice in the pre-academy village arc."
+  }
+ ],
+ "world_sheet_reference": "WORLD_BIBLE.json tejaswi_peetham: 'practice courts'; modelledSets ids 'gurukul' and 'training' are physical designs only and are not merged with academy occurrences.",
+ "status": "CANDIDATE_UNAPPROVED",
+ "asset_kind": "stylised editable environment candidate (no characters)",
+ "units": "metres, Blender Z-up; GLB exported Y-up",
+ "geometry": {
+  "objects": 126,
+  "verts": 21140,
+  "faces": 19667,
+  "materials": 38
+ },
+ "bounds_metres": {
+  "min": [
+   -210.0,
+   -190.0,
+   -37.5
+  ],
+  "max": [
+   210.0,
+   230.0,
+   22.5
+  ]
+ },
+ "palette_materials": [
+  "bark",
+  "black",
+  "brass",
+  "brass_l",
+  "cloth_green",
+  "cloth_red",
+  "cloth_yel",
+  "copper",
+  "cream",
+  "earth",
+  "earth_red",
+  "fire",
+  "fire_hot",
+  "gold",
+  "granite",
+  "granite_d",
+  "granite_l",
+  "hill_far",
+  "hill_near",
+  "indigo",
+  "leaf",
+  "leaf_d",
+  "leaf_lit",
+  "marble",
+  "marble_warm",
+  "marigold",
+  "saffron",
+  "sand_d",
+  "sandstone_d",
+  "straw",
+  "teak",
+  "teak_d",
+  "teak_hi",
+  "terracotta",
+  "terracotta_d",
+  "turmeric",
+  "vermilion",
+  "white"
+ ],
+ "cameras": {
+  "hero": {
+   "location": [
+    4.3,
+    -9.9,
+    2.35
+   ],
+   "target": [
+    -0.5,
+    3.8,
+    1.4
+   ],
+   "lens_mm": 24.0,
+   "shift_y": 0.01
+  },
+  "alt": {
+   "location": [
+    -8.9,
+    -9.0,
+    2.45
+   ],
+   "target": [
+    1.5,
+    4.2,
+    1.3
+   ],
+   "lens_mm": 26.0,
+   "shift_y": 0.0
+  }
+ },
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "samples": 14,
+  "hero_size": [
+   960,
+   540
+  ],
+  "alt_size": [
+   800,
+   450
+  ],
+  "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+ },
+ "blender_version": "4.2.3 LTS",
+ "source_sha256": {
+  "arkies_cel.py": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed",
+  "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
+  "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
+  "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
+  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
+  "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
+  "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
+  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+ },
+ "built_utc": "2026-12-30T12:47:44Z",
+ "limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified.",
+  "E027_S1 is a village-arc archery occurrence; reuse the butt/training props only after art-direction confirmation, never treat it as the same physical set.",
+  "Practice weapons and props are static dressing; no combat choreography or rig interaction is included."
+ ],
+ "files": {
+  "renders/tejaswi_practice_court_hero.png": {
+   "bytes": 629930,
+   "sha256": "7a47b05d7e995b0a04290b26886a461f43ca759a8a27328e3e6979051b1179cd"
+  },
+  "renders/tejaswi_practice_court_alt.png": {
+   "bytes": 474104,
+   "sha256": "3813d4376be854eef6aacdf30463e62c472e4c4e5e8f6823e542f88bd16bf335"
+  },
+  "assets/tejaswi_practice_court/tejaswi_practice_court.blend": {
+   "bytes": 409098,
+   "sha256": "5dbf8c79b9ebe7b9e4eb68d310973b1a83106feb0c8dcdb6dc265132d05d9e5a"
+  },
+  "assets/tejaswi_practice_court/tejaswi_practice_court.glb": {
+   "bytes": 828620,
+   "sha256": "8b61ce8d7000b503976cfbf7a3809aeec4c20d69c8e1184ee4aedac72aa9903e"
+  }
+ },
+ "timing": {
+  "hero_render_seconds": 21.6,
+  "alt_render_seconds": 12.9
+ },
+ "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
+}

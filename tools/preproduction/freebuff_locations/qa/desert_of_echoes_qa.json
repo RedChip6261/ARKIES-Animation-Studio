@@ -1,0 +1,175 @@
+{
+ "id": "desert_of_echoes",
+ "title": "Desert of Echoes - carved stone ears and buried shrine (morning)",
+ "canonical_location": "Desert of Echoes · morning",
+ "canonical_occurrences": [
+  {
+   "place_sheet_id": "E072_S1",
+   "episode": "E072",
+   "episode_title": "The Desert of Echoes",
+   "arc": "Arc 7 - The Wandering Realms",
+   "canonical_location": "Desert of Echoes · morning",
+   "layout_family": "desert",
+   "role": "primary"
+  },
+  {
+   "place_sheet_id": "E074_S1",
+   "episode": "E074",
+   "episode_title": "Trial of the Voice",
+   "arc": "Arc 7 - The Wandering Realms",
+   "canonical_location": "Desert shrine · dawn",
+   "layout_family": "desert_shrine",
+   "role": "separate occurrence; small ridge shrine included as dressing"
+  }
+ ],
+ "screenplay_evidence": [
+  {
+   "scene": "E072_S1_B1",
+   "quote": "Desert entrance, wide stone ears, sun over dunes; Tata warns about echo magic and shows hand signal for stop."
+  },
+  {
+   "scene": "E072_S1_B2",
+   "quote": "The group enters high dunes where carved stone ears emerge from sand. Tata explains that the desert retains spoken sounds and distorts them."
+  },
+  {
+   "scene": "E072_S1_B3",
+   "quote": "Shiva laughs at Chinni sliding on slope, echo repeats seconds later. He looks back startled."
+  }
+ ],
+ "world_sheet_reference": "WORLD_BIBLE.json places[id=desert_of_echoes]: 'Wind-carved dunes, buried statues, sounds that repeat from nowhere.' Mood: disorienting, lonely.",
+ "status": "CANDIDATE_UNAPPROVED",
+ "asset_kind": "stylised editable environment candidate (no characters)",
+ "units": "metres, Blender Z-up; GLB exported Y-up",
+ "geometry": {
+  "objects": 51,
+  "verts": 12836,
+  "faces": 13541,
+  "materials": 20
+ },
+ "bounds_metres": {
+  "min": [
+   -210.0,
+   -180.0,
+   -10.0
+  ],
+  "max": [
+   210.0,
+   240.0,
+   10.31
+  ]
+ },
+ "palette_materials": [
+  "bark_d",
+  "brass",
+  "cloth_red",
+  "gold",
+  "granite_d",
+  "indigo",
+  "leaf",
+  "leaf_d",
+  "leaf_yel",
+  "marble_warm",
+  "marigold",
+  "saffron",
+  "sand",
+  "sand_d",
+  "sand_lit",
+  "sandstone",
+  "sandstone_d",
+  "sandstone_l",
+  "teak_d",
+  "turmeric"
+ ],
+ "cameras": {
+  "hero": {
+   "location": [
+    1.4,
+    -16.8,
+    2.25
+   ],
+   "target": [
+    -0.8,
+    8.0,
+    3.9
+   ],
+   "lens_mm": 24.0,
+   "shift_y": 0.02
+  },
+  "alt": {
+   "location": [
+    -11.8,
+    -10.4,
+    2.7
+   ],
+   "target": [
+    0.8,
+    9.0,
+    3.6
+   ],
+   "lens_mm": 27.0,
+   "shift_y": 0.0
+  }
+ },
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "samples": 14,
+  "hero_size": [
+   960,
+   540
+  ],
+  "alt_size": [
+   800,
+   450
+  ],
+  "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
+ },
+ "blender_version": "4.2.3 LTS",
+ "source_sha256": {
+  "arkies_cel.py": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed",
+  "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
+  "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
+  "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
+  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
+  "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
+  "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
+  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+ },
+ "built_utc": "2026-12-30T12:48:19Z",
+ "limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified.",
+  "Buried statues are stylised cel sculptures, not archaeological replicas.",
+  "No echo sound or particle simulation; only static scene dressing."
+ ],
+ "files": {
+  "renders/desert_of_echoes_hero.png": {
+   "bytes": 542188,
+   "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+  },
+  "renders/desert_of_echoes_alt.png": {
+   "bytes": 421234,
+   "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+  },
+  "assets/desert_of_echoes/desert_of_echoes.blend": {
+   "bytes": 338483,
+   "sha256": "2bb93190ff6f8b96641b6541eeedfd7eda8f4bfed1f12abeb51e24ecc27816e8"
+  },
+  "assets/desert_of_echoes/desert_of_echoes.glb": {
+   "bytes": 496352,
+   "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+  }
+ },
+ "timing": {
+  "hero_render_seconds": 17.3,
+  "alt_render_seconds": 11.7
+ },
+ "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
+}

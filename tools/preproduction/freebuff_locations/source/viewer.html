@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ARKIES · Freebuff location candidates · Three.js review</title>
+<style>
+  html,body{margin:0;height:100%;background:#141019;color:#f4ead8;font:14px/1.4 system-ui,sans-serif;overflow:hidden}
+  #ui{position:absolute;top:10px;left:10px;z-index:2;background:#1e1826cc;padding:10px 12px;border-radius:10px;max-width:330px}
+  #ui h1{margin:0 0 6px;font-size:15px;letter-spacing:.02em}
+  #ui p{margin:4px 0;color:#cdbfae;font-size:12px}
+  select{width:100%;padding:6px;border-radius:6px;border:0;margin-top:4px;font:inherit}
+  #note{position:absolute;bottom:8px;left:10px;right:10px;font-size:11px;color:#a99fb3;z-index:2}
+</style>
+</head>
+<body>
+<div id="ui">
+  <h1>ARKIES · reusable location candidates</h1>
+  <p>GLB review only. PBR colours approximate the Toon/Freestyle cel look kept in the .blend files. 0 approved.</p>
+  <select id="loc"></select>
+</div>
+<div id="note">Serve the deliver/locations folder over HTTP (e.g. <code>python3 -m http.server</code>) and open <code>source/viewer.html</code>. Needs internet for the pinned Three.js r170 ES modules.</div>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const LOCS = [
+  ['tejaswi_academy_court', 'Academy courtyard · dawn (E038_S1)'],
+  ['tejaswi_gong_hall', 'Academy gong hall · morning (E039_S1/S2)'],
+  ['tejaswi_water_stairs', 'Water stairs (E037_S2)'],
+  ['tejaswi_practice_court', 'Practice ring · afternoon (E041_S1)'],
+  ['desert_of_echoes', 'Desert of Echoes · morning (E072_S1)'],
+  ['sahasrara_lotus_court', 'Sahasrāra lotus court · visionary light (E095_S1)']
+];
+const sel = document.getElementById('loc');
+LOCS.forEach(([id, label]) => { const o = document.createElement('option'); o.value = id; o.textContent = label; sel.appendChild(o); });
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#1b1622');
+scene.add(new THREE.HemisphereLight(0xdde6ff, 0x6b543c, 1.15));
+const sun = new THREE.DirectionalLight(0xffe2bd, 2.2); sun.position.set(-8, 14, 10); scene.add(sun);
+const cam = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.05, 800);
+const controls = new OrbitControls(cam, renderer.domElement);
+controls.enableDamping = true;
+const loader = new GLTFLoader();
+let current = null;
+
+function frame(obj) {
+  const box = new THREE.Box3().setFromObject(obj);
+  const c = box.getCenter(new THREE.Vector3());
+  const size = box.getSize(new THREE.Vector3());
+  const r = Math.max(size.x, size.y, size.z) * 0.62;
+  controls.target.copy(c);
+  cam.position.set(c.x + r * 0.45, c.y + r * 0.32, c.z - r * 1.15);
+  cam.near = Math.max(0.05, r / 200); cam.far = r * 40; cam.updateProjectionMatrix();
+  controls.update();
+}
+function load(id) {
+  if (current) { scene.remove(current); current = null; }
+  loader.load('../assets/' + id + '/' + id + '.glb', (gltf) => {
+    current = gltf.scene; scene.add(current); frame(current);
+    document.title = 'ARKIES · ' + id + ' · Three.js review';
+  }, undefined, (e) => { console.error('GLB load failed', id, e); });
+}
+sel.addEventListener('change', () => load(sel.value));
+addEventListener('resize', () => {
+  cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+load(LOCS[0][0]);
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, cam); });
+</script>
+</body>
+</html>

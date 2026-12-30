@@ -1,0 +1,142 @@
+{
+ "schema": "arkies.freebuff.location_registry.v1",
+ "project": "RedChip6261/ARKIES-Animation-Studio",
+ "verified_against": {
+  "repo_default_branch_main_tip_seen": "public repository main fetched 2026-12-30; place registry verified on branch codezero/place-sheet-preflight cf5d2c84517d549f5de19e36f838d392572abc69",
+  "place_index": "tools/preproduction/place_sheets/generated/Place_Sheet_Index.csv",
+  "world_sheet": "WORLD_BIBLE.json + story/sources/world.md",
+  "screenplays": "story/original/episode_XXX.json (integer 30 fps originals)",
+  "existing_location_branches": [
+   "codezero/cinematic-place-lookdev-20261227 @ 6bebe0b96cf8a2efa21b21678bca99f98c935854",
+   "codezero/place-render-catalog-20261227 @ 7d6f99645483e31d58c07b198853ad70c30e8a81",
+   "codezero/place-sheet-preflight @ cf5d2c84517d549f5de19e36f838d392572abc69"
+  ],
+  "non_overlap_statement": "These six candidates do not cover or duplicate the Episode 2 Lakshmi courtyard / kitchen / S2-E002 shrine-interior route or the Episode 2 village route owned by other agents. Episodes 1-3 village/temple families already present in the place-sheet and lookdev branches are not rebuilt here."
+ },
+ "global_limitations": [
+  "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
+  "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
+  "Scale is inferred from human doorway, step and pillar proportions in metres; it is not surveyed and it is not a shot-matched camera solve.",
+  "The cel look (Toon BSDF stepped shading + Freestyle ink lines + world-sheet palette) is an interpretation of the Sunforge/Indian-miniature direction, not a pixel match to the Three.js WebGL renderer.",
+  "GLB stores Principled PBR approximations of the same palette for Three.js review; the canonical look is the .blend with Toon/Freestyle materials.",
+  "No paid services, no external uploads, no production main or locked character files modified."
+ ],
+ "locations": [
+  {
+   "id": "tejaswi_academy_court",
+   "module": "scene_academy_court",
+   "title": "Tejaswi Peetham - Academy courtyard and service yard (dawn)",
+   "canonical_location": "Academy courtyard · dawn",
+   "occurrences": [
+    {"place_sheet_id": "E038_S1", "episode": "E038", "episode_title": "Dronavarma's Rules", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Academy courtyard · dawn", "layout_family": "academy_court", "role": "primary"},
+    {"place_sheet_id": "E046_S1", "episode": "E046", "episode_title": "The Scout", "arc": "Arc 5 - The Hidden Flame", "canonical_location": "Academy courtyard · night", "layout_family": "academy_court", "role": "same layout family; night lighting variant not rendered here"}
+   ],
+   "evidence": [
+    {"scene": "E038_S1_B1", "quote": "Dawn service yard; Dronavarma checks clean jars, assigns Krishna water route and sleeping cell."},
+    {"scene": "E038_S1_B2", "quote": "Dronavarma lists the rules: Krishna may carry water, sweep and assist, but cannot join lessons or tests as a student."},
+    {"scene": "E038_S1_B3", "quote": "Krishna asks whether listening while working violates rules. Acharya says do not interrupt students and leaves him one opening."}
+   ],
+   "world_reference": "WORLD_BIBLE.json places[id=tejaswi_peetham]: 'White marble halls on a cliff, saffron flags, practice courts, a giant bronze gong.' Palette: white, saffron, bronze. Camera notes: symmetry, high wide shots to show hierarchy.",
+   "design_notes": "Adds the evidence-backed service-yard props (clean brass/copper water pots, well with pulley and rope pot, offering bench, clay pots) to the world-sheet academy shell (white marble hall, carved pillars, stepped vimana, saffron flags, terracotta roof tiles, brass deepams, kolam at the gateway).",
+   "limitations": ["Night occurrence E046_S1 needs a separate night lighting pass; this candidate is rendered at dawn only."]
+  },
+  {
+   "id": "tejaswi_gong_hall",
+   "module": "scene_gong_hall",
+   "title": "Tejaswi Peetham - Academy gong hall and gong platform (morning)",
+   "canonical_location": "Academy gong hall · morning",
+   "occurrences": [
+    {"place_sheet_id": "E039_S1", "episode": "E039", "episode_title": "The Gong Test", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Academy gong hall · morning", "layout_family": "gong", "role": "primary"},
+    {"place_sheet_id": "E039_S2", "episode": "E039", "episode_title": "The Gong Test", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Gong platform", "layout_family": "gong", "role": "same hall, gong platform focus"}
+   ],
+   "evidence": [
+    {"scene": "E039_S1_B1", "quote": "WS gong hall; clerk posts rank board, students queue. Shiva breathes and strikes spiritual gong, friends applaud."},
+    {"scene": "E039_S1_B2", "quote": "Students strike a bronze gong with their spiritual force. A clerk writes Shiva's rank: Mūla 6. Krishna is listed with a dash."},
+    {"scene": "E039_S2_B1", "quote": "Post-test, Krishna wipes bronze with wet cloth, notes odd vibration under his finger, taps gently and hears dull edge."},
+    {"scene": "E039_S2_B2", "quote": "Krishna cleans the gong after the test and feels a hidden fracture in its bronze."}
+   ],
+   "world_reference": "WORLD_BIBLE.json places[id=tejaswi_peetham]: giant bronze gong; palette white, saffron, bronze.",
+   "design_notes": "Open pillared granite-and-marble mandapa, heavy teak frame, giant bronze gong on a stepped platform, posted rank board (dark board, paper rows, dashes), brass hanging lamps, marigold torans.",
+   "limitations": ["The rank board uses abstract rows and dashes, not legible Telugu script; production lettering must be typeset separately."]
+  },
+  {
+   "id": "tejaswi_water_stairs",
+   "module": "scene_water_stairs",
+   "title": "Tejaswi Peetham - Water stairs and step tank (morning)",
+   "canonical_location": "Water stairs",
+   "occurrences": [
+    {"place_sheet_id": "E037_S2", "episode": "E037", "episode_title": "The Gates", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Water stairs", "layout_family": "academy_gate", "role": "primary"},
+    {"place_sheet_id": "E047_S1", "episode": "E047", "episode_title": "Poison in the Well", "arc": "Arc 5 - The Hidden Flame", "canonical_location": "Academy well · dawn", "layout_family": "well", "role": "reuse hint only: separate canonical occurrence/family; the upper terrace includes a pulley well"}
+   ],
+   "evidence": [
+    {"scene": "E037_S2_B1", "quote": "LS water stair; Krishna fills pots evenly, times his steps between descending students. A trainee bumps near him but he steadies both."},
+    {"scene": "E037_S2_B2", "quote": "Krishna balances two full earthen pots as he climbs, avoiding collisions with arriving students. Acharya Dronavarma silently counts the steps."},
+    {"scene": "E037_S2_B3", "quote": "At top Krishna sets both pots down; Dronavarma inspects their full rims and asks his name. Krishna bows."},
+    {"scene": "E047_S1_B2", "quote": "Krishna discovers leaves turning black in the well water, while Ila sees a dark reflection in a filled cup."}
+   ],
+   "world_reference": "WORLD_BIBLE.json tejaswi_peetham (white marble, saffron, bronze) and modelledSets id 'stairs'/'pond' (physical design only).",
+   "design_notes": "White marble ghat steps descending to a teal step-tank, far-bank pillared pavilion with terracotta roof and saffron flags, earthen and brass pots on the steps, pulley well on the upper terrace, lotus pads and ripples.",
+   "limitations": ["Water is a stylised flat cel surface with geometric ripple/pad accents, not a simulated reflective fluid."]
+  },
+  {
+   "id": "tejaswi_practice_court",
+   "module": "scene_practice_court",
+   "title": "Tejaswi Peetham - Practice ring and training court (afternoon)",
+   "canonical_location": "Practice ring · afternoon",
+   "occurrences": [
+    {"place_sheet_id": "E041_S1", "episode": "E041", "episode_title": "Karthik's Challenge", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Practice ring · afternoon", "layout_family": "ring", "role": "primary"},
+    {"place_sheet_id": "E042_S1", "episode": "E042", "episode_title": "The Dropped Duel", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Practice ring · afternoon", "layout_family": "ring", "role": "same layout family"},
+    {"place_sheet_id": "E038_S2", "episode": "E038", "episode_title": "Dronavarma's Rules", "arc": "Arc 4 - The Academy Of Gurus", "canonical_location": "Training doorway", "layout_family": "academy_gate", "role": "separate occurrence; pillared training shed is the suggested doorway cut"},
+    {"place_sheet_id": "E027_S1", "episode": "E027", "episode_title": "Gravity Arrow", "arc": "Arc 3 - The Village Trials", "canonical_location": "Archery ground · afternoon", "layout_family": "archery", "role": "separate canonical occurrence/family; archery butts are optional set dressing, not a merge of identities"}
+   ],
+   "evidence": [
+    {"scene": "E041_S1_B1", "quote": "Arena students spar; Karthik calls Krishna from water table, asks for controlled duel under Acharya. Krishna looks to his duty pots."},
+    {"scene": "E041_S1_B2", "quote": "Karthik challenges Krishna while students watch. Shiva argues that a prince challenging a servant is unfair."},
+    {"scene": "E041_S1_B3", "quote": "Karthik places token on table and insists only sparring, not public humiliation. Acharya sets boundary."},
+    {"scene": "E038_S2_B1", "quote": "OTS Krishna pours water for passing trainees, hears lecture about directing inner energy."},
+    {"scene": "E027_S1_B1", "quote": "Archery ground beats and target practice in the pre-academy village arc."}
+   ],
+   "world_reference": "WORLD_BIBLE.json tejaswi_peetham: 'practice courts'; modelledSets ids 'gurukul' and 'training' are physical designs only and are not merged with academy occurrences.",
+   "design_notes": "Red-earth practice court inside marble compound walls, circular sparring ring with kolam lines, pillared training shed with mats and water pots, staff rack, rope-wrapped training posts, three painted archery butts, brass deepams, saffron banners.",
+   "limitations": ["E027_S1 is a village-arc archery occurrence; reuse the butt/training props only after art-direction confirmation, never treat it as the same physical set.", "Practice weapons and props are static dressing; no combat choreography or rig interaction is included."]
+  },
+  {
+   "id": "desert_of_echoes",
+   "module": "scene_desert",
+   "title": "Desert of Echoes - carved stone ears and buried shrine (morning)",
+   "canonical_location": "Desert of Echoes · morning",
+   "occurrences": [
+    {"place_sheet_id": "E072_S1", "episode": "E072", "episode_title": "The Desert of Echoes", "arc": "Arc 7 - The Wandering Realms", "canonical_location": "Desert of Echoes · morning", "layout_family": "desert", "role": "primary"},
+    {"place_sheet_id": "E074_S1", "episode": "E074", "episode_title": "Trial of the Voice", "arc": "Arc 7 - The Wandering Realms", "canonical_location": "Desert shrine · dawn", "layout_family": "desert_shrine", "role": "separate occurrence; small ridge shrine included as dressing"}
+   ],
+   "evidence": [
+    {"scene": "E072_S1_B1", "quote": "Desert entrance, wide stone ears, sun over dunes; Tata warns about echo magic and shows hand signal for stop."},
+    {"scene": "E072_S1_B2", "quote": "The group enters high dunes where carved stone ears emerge from sand. Tata explains that the desert retains spoken sounds and distorts them."},
+    {"scene": "E072_S1_B3", "quote": "Shiva laughs at Chinni sliding on slope, echo repeats seconds later. He looks back startled."}
+   ],
+   "world_reference": "WORLD_BIBLE.json places[id=desert_of_echoes]: 'Wind-carved dunes, buried statues, sounds that repeat from nowhere.' Mood: disorienting, lonely.",
+   "design_notes": "Colossal wind-carved sandstone ears emerging from dunes (the E072 landmark), a half-buried carved sage head and torso, broken torana and pillars, a small ridge shrine, dry acacias and layered dunes.",
+   "limitations": ["Buried statues are stylised cel sculptures, not archaeological replicas.", "No echo sound or particle simulation; only static scene dressing."]
+  },
+  {
+   "id": "sahasrara_lotus_court",
+   "module": "scene_sahasrara",
+   "title": "Sahasrāra Śikhara - floating petal stairs and visionary lotus court",
+   "canonical_location": "Sahasrāra lotus court · visionary light",
+   "occurrences": [
+    {"place_sheet_id": "E095_S1", "episode": "E095", "episode_title": "Thousand Petals", "arc": "Arc 9 - The Sahasrāra Gate", "canonical_location": "Sahasrāra lotus court · visionary light", "layout_family": "lotus_court", "role": "primary"},
+    {"place_sheet_id": "E094_S2", "episode": "E094", "episode_title": "The Climb", "arc": "Arc 9 - The Sahasrāra Gate", "canonical_location": "Lotus stairs", "layout_family": "lotus_stairs", "role": "separate occurrence; foreground glowing petal stairs"},
+    {"place_sheet_id": "E094_S3", "episode": "E094", "episode_title": "The Climb", "arc": "Arc 9 - The Sahasrāra Gate", "canonical_location": "Summit platform", "layout_family": "summit", "role": "separate occurrence; summit dais"}
+   ],
+   "evidence": [
+    {"scene": "E095_S1_B2", "quote": "Each petal projects a possible version of Krishna: king, conqueror, glorious rescuer. He sees each version alone."},
+    {"scene": "E094_S2_B2", "quote": "Each glowing petal step closes unless someone holds a companion's hand."},
+    {"scene": "E094_S3_B2", "quote": "All four step onto the final petal together. Chinni peeks out as a vast lotus opens above the mountain."},
+    {"scene": "E094_S3_B3", "quote": "They step onto platform, hundreds of petals appear, each shows symbol; Krishna looks at unknown vision beyond center."}
+   ],
+   "world_reference": "WORLD_BIBLE.json places[id=sahasrara_shikhara]: 'A mountain whose summit is shaped like an open lotus, with glowing petals of stone.' Palette: gold, white, deep sky blue. Mood: awe, silence, challenge.",
+   "design_notes": "Mountaintop above a cloud sea, giant open stone lotus petals ringing a marble summit court with glowing inlays, a lotus throne dais, glowing petal steps rising to a gold torana, and a vast luminous lotus opening overhead.",
+   "limitations": ["Petal symbols are geometric inlays only; no legible script or character-specific visions are rendered.", "The overhead lotus is a static sculptural element; opening animation is not included.", "There is no character or vision projection in this environment; E095's visionary figures and petal projections belong to a later VFX/character pass."]
+  }
+ ]
+}
