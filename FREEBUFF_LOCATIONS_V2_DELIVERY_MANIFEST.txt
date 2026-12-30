@@ -19,8 +19,8 @@ Reassembly: cat part00 part01 part02 part03 part04 part05 > freebuff-locations-v
 Verify: sha256sum freebuff-locations-v2.bundle (expect 498a6d31cbfe112b8c799a8b58359e7fc82f0bc8ee6dbff2b60c7037f29e17b0)
 Unbundle: git bundle verify freebuff-locations-v2.bundle ; git clone freebuff-locations-v2.bundle
 Previews:
-texaswi_water_stairs_hero.png size=822238 sha256=6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1
-texaswi_water_stairs_alt.png size=520976 sha256=98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5
+tejaswi_water_stairs_hero.png size=822238 sha256=6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1
+tejaswi_water_stairs_alt.png size=520976 sha256=98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5
 desert_of_echoes_hero.png size=639043 sha256=dfe57fe036de780610a83057916ea1c0f379a02858249d1596aea87c1c482e49
 desert_of_echoes_alt.png size=442627 sha256=dc46fbddb3070c15494bea1cc0626badc3fb979a36ac6f106368dcb4bfcc8142
 Blocker: GitHub integration only accepts inline text content; no path-based or binary upload. Multi-MB base64 cannot be relayed through tool calls. Parts and previews are in workspace folder scratchpad/delivery and arkies renders. Owner must attach them to PR #1 or save a fine-grained PAT so Freebuff pushes d77aa3d unchanged. No claim of push or delivery.
