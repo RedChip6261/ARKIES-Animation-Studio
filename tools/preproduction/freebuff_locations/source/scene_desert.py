@@ -1,7 +1,27 @@
-"""Desert of Echoes | wind-cut pass, stone ears, buried sage, oasis kund and ridge shrine (E072_S1 / E074_S1)."""
+"""Desert of Echoes | wind-cut pass, stone ears, buried sage, oasis kund and ridge shrine (E072_S1 / E074_S1).
+
+V3 revision: radial ripple surface on the oasis kund, smoother grounded acacia/palm foliage,
+varied sandstone texture, clear shrine stair route, motion tracks over 73 frames.
+"""
 from arkies_cel import *
 from location_v2 import *
+import random
+import math
 
+G = 'Desert of Echoes'
+ANIM = []
+
+
+def _sway(group, pivot, amp=0.030, phase=0.0, axis='z'):
+    ANIM.append({'kind': 'sway', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase, 'axis': axis})
+
+
+def _ripple(group, pivot, amp=0.16, phase=0.0):
+    ANIM.append({'kind': 'ripple', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase})
+
+
+def _bob(group, pivot=(0.0, 0.0, 0.0), amp=0.006, phase=0.0):
+    ANIM.append({'kind': 'bob', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase})
 
 # ---------------------------------------------------------------------------
 # continuous dune terrain and the winding wind-cut route
@@ -318,6 +338,7 @@ def build(b):
     P_box(b, K + ' water', 'water', (kx, ky, kz + 0.50), (4.40, 4.40, 0.06))
     for j in range(3):
         P_box(b, K + ' ghat steps', 'sandstone' if j % 2 else 'sandstone_l', (kx, ky - 1.72 + j * 0.42, kz + 0.70 - j * 0.16), (3.7, 0.46, 0.15))
+        P_box(b, K + ' ghat inlay', 'gold', (kx, ky - 1.72 + j * 0.42, kz + 0.78 - j * 0.16), (3.4, 0.10, 0.03))
     for sx in (-1, 1):
         for sy in (-1, 1):
             lamp_stand(b, K + ' lamps', kx + sx * 2.55, ky + sy * 2.55, kz + 0.96, h=1.3, mat='brass', scale=0.72)
@@ -327,11 +348,19 @@ def build(b):
     lotus_leaf_cluster(b, K + ' lotus', kx - 0.95, ky + 1.05, kz + 0.53, 0.42, seed=7)
     for k, (rx, ry) in enumerate([(-2.1, 1.6), (-1.5, 2.1), (1.9, 1.9), (2.0, -0.6), (-1.9, -1.3)]):
         reed_clump(b, K + ' reeds', kx + rx, ky + ry, kz + 0.52, h=1.35, seed=90 + k, n=10)
-    water_ripple_arcs(b, K + ' ripples', 'water_hi', kx + 0.2, ky - 0.4, kz + 0.53, 0.45, n=3, width=0.055, gap=0.22, seed=5)
-    palm_tree(b, K + ' palms', -10.9, 17.5, terrain_z(-10.9, 17.5), 7.6, lean=0.9, yaw=0.5, seed=3, fronds=12)
-    palm_tree(b, K + ' palms', -11.2, 14.2, terrain_z(-11.2, 14.2), 8.2, lean=-0.8, yaw=0.2, seed=5, fronds=13)
-    palm_tree(b, K + ' palms', -6.0, 19.3, terrain_z(-6.0, 19.3), 6.6, lean=-0.6, yaw=1.2, seed=7, fronds=11)
-    acacia_tree(b, K + ' acacia', -3.9, 18.6, terrain_z(-3.9, 18.6), 5.4, 3.4, seed=31, clumps=20)
+    water_ripple_surface(b, K + ' ripples', 'water_hi', kx + 0.2, ky - 0.4, kz + 0.53, r_max=2.6, n_rings=6, width=0.035, gap=0.30, seed=5)
+    # V3 animated ripple rings (built at local origin; positioned/animated in post_emit)
+    for ri in range(4):
+        rr = 0.7 + ri * 0.42
+        P_ring(b, G + ' | anim ripple kund', 'water_hi', 0.0, 0.0, 0.0, rr, rr + 0.045, n=48, a0=0.0, a1=TAU, smooth=False)
+    palm_tree(b, K + ' palms sway palm1', -10.9, 17.5, terrain_z(-10.9, 17.5) - 0.25, 7.6, lean=0.9, yaw=0.5, seed=3, fronds=12,
+              canopy_g=K + ' palms sway palm1')
+    palm_tree(b, K + ' palms sway palm2', -11.2, 14.2, terrain_z(-11.2, 14.2) - 0.25, 8.2, lean=-0.8, yaw=0.2, seed=5, fronds=13,
+              canopy_g=K + ' palms sway palm2')
+    palm_tree(b, K + ' palms sway palm3', -6.0, 19.3, terrain_z(-6.0, 19.3) - 0.25, 6.6, lean=-0.6, yaw=1.2, seed=7, fronds=11,
+              canopy_g=K + ' palms sway palm3')
+    acacia_tree(b, K + ' acacia sway acacia1', -3.9, 18.6, terrain_z(-3.9, 18.6) - 0.25, 5.4, 3.4, seed=31, clumps=20,
+                canopy_g=K + ' acacia sway acacia1')
     painted_pot(b, K + ' pots', kx - 3.35, ky - 2.4, terrain_z(kx - 3.35, ky - 2.4) + 0.02, 0.85, 'terracotta')
     painted_pot(b, K + ' pots', kx - 3.1, ky - 1.7, terrain_z(kx - 3.1, ky - 1.7) + 0.02, 0.68, 'terracotta', band='indigo', band2='marigold')
 
@@ -349,6 +378,8 @@ def build(b):
         yy = 31.90 - 0.45 * k
         ztop = pl_top - 0.355 * (k + 1)
         P_box(b, S + ' steps', 'sandstone' if k % 2 else 'sandstone_l', (sx0, yy, ztop - 0.19), (4.2, 0.50, 0.38))
+        # clear central route inlay
+        P_box(b, S + ' step inlay', 'gold', (sx0, yy, ztop + 0.015), (3.9, 0.10, 0.03))
     for sgn in (-1, 1):
         P_box(b, S + ' stair cheek', 'sandstone', (sx0 + sgn * 2.22, 30.25, sz + 1.25), (0.46, 3.8, 2.5), pitch=0.0)
         P_box(b, S + ' stair cheek cap', 'sandstone_l', (sx0 + sgn * 2.22, 30.25, sz + 2.56), (0.62, 3.9, 0.16))
@@ -389,12 +420,14 @@ def build(b):
 
     # ---- acacias, shrubs, tussocks along the pass --------------------
     T = G + ' | vegetation'
-    for (tx, ty, th, tr, tsd, cl) in [(-11.6, 6.2, 6.4, 4.0, 3, 22), (10.2, 14.6, 5.8, 3.6, 5, 20),
-                                      (12.6, -6.4, 5.8, 3.6, 13, 20), (-11.2, -10.4, 6.2, 3.8, 15, 22),
-                                      (16.8, 26.0, 5.2, 3.2, 8, 18), (-18.4, 27.2, 5.0, 3.0, 11, 18),
-                                      (7.2, 24.0, 5.4, 3.4, 17, 18), (-15.2, 1.8, 5.6, 3.4, 19, 20),
-                                      (22.0, 8.0, 5.2, 3.2, 21, 16)]:
-        acacia_tree(b, T + ' acacia', tx, ty, terrain_z(tx, ty), th, tr, seed=tsd, clumps=cl)
+    acacia_specs = [(-11.6, 6.2, 6.4, 4.0, 3, 22), (10.2, 14.6, 5.8, 3.6, 5, 20),
+                    (12.6, -6.4, 5.8, 3.6, 13, 20), (-11.2, -10.4, 6.2, 3.8, 15, 22),
+                    (16.8, 26.0, 5.2, 3.2, 8, 18), (-18.4, 27.2, 5.0, 3.0, 11, 18),
+                    (7.2, 24.0, 5.4, 3.4, 17, 18), (-15.2, 1.8, 5.6, 3.4, 19, 20),
+                    (22.0, 8.0, 5.2, 3.2, 21, 16)]
+    for i, (tx, ty, th, tr, tsd, cl) in enumerate(acacia_specs):
+        gname = T + ' acacia sway acacia%d' % (i + 1)
+        acacia_tree(b, gname, tx, ty, terrain_z(tx, ty) - 0.25, th, tr, seed=tsd, clumps=cl, canopy_g=gname)
     rng2 = random.Random(77)
     for k in range(24):
         yy = -17.0 + k * 1.95 + rng2.uniform(-0.6, 0.6)
@@ -445,6 +478,19 @@ def build(b):
                                                 (12, 42, 27, 0.44, -0.3), (20, 50, 31, 0.40, -0.2), (4, 34, 22, 0.34, 0.1)]):
         bird(b, G + ' | birds', bx, by, bz, s=bs, yaw=byaw)
 
+    # V3 animation registrations
+    _bob('Desert of Echoes | oasis kund water', pivot=(-7.4, 15.8, kz + 0.50), amp=0.006, phase=0.0)
+    _bob('Desert of Echoes | oasis kund lotus', pivot=(-7.4, 15.8, kz + 0.53), amp=0.015, phase=0.8)
+    _ripple('Desert of Echoes | anim ripple kund', (-7.4, 15.8, kz + 0.53), amp=0.18, phase=0.0)
+    _sway('Desert of Echoes | oasis kund acacia sway acacia1',
+          (-3.9, 18.6, terrain_z(-3.9, 18.6) - 0.25 + 5.4 * 0.9), amp=0.034, phase=0.9, axis='z')
+    for i, (tx, ty, th) in enumerate([(-10.9, 17.5, 7.6), (-11.2, 14.2, 8.2), (-6.0, 19.3, 6.6)]):
+        _sway('Desert of Echoes | oasis kund palms sway palm%d' % (i + 1),
+              (tx, ty, terrain_z(tx, ty) - 0.25 + th * 0.6), amp=0.040, phase=0.3 + i * 0.7, axis='x')
+    for i, (tx, ty, th, tr, tsd, cl) in enumerate(acacia_specs[:9]):
+        _sway('Desert of Echoes | vegetation acacia sway acacia%d' % (i + 1),
+              (tx, ty, terrain_z(tx, ty) - 0.25 + th * 0.9), amp=0.032, phase=0.5 + i * 0.4, axis='z')
+
     return {
         'world': ('#5b8ecb', '#ffd0a0', '#e7c4a2', 0.50, 1.0, 0.46),
         'sun': ('Dawn key', 138, 28, 5.4, (1.0, 0.76, 0.52), 2.8),
@@ -454,5 +500,95 @@ def build(b):
         'points': lights,
         'hero': ((0.66, -16.5, 2.45), (0.9, 10.0, 3.3), 21.0, 0.0),
         'alt': ((-12.4, -7.8, 5.05), (2.0, 10.5, 3.0), 24.0, 0.0),
-        'ink': ('#2a1710', 1.12),
+        'ink': ('#2a1710', 0.92),
     }
+
+
+def post_emit(scn):
+    import bpy, math
+    from mathutils import Vector
+    scene = bpy.context.scene
+    scene.frame_start = 1
+    scene.frame_end = 73
+    scene.render.fps = 24
+    for cname in ('Ink', 'Foliage'):
+        if not bpy.data.collections.get(cname):
+            c = bpy.data.collections.new(cname)
+            scene.collection.children.link(c)
+
+    def objs_for(group):
+        pref = group + ' | '
+        return [o for o in bpy.data.objects if o.type == 'MESH' and o.name.startswith(pref)]
+
+    for spec in ANIM:
+        kind = spec['kind']
+        group = spec['group']
+        objs = objs_for(group)
+        if not objs:
+            continue
+        pivot = Vector(spec['pivot'])
+        if kind == 'sway':
+            amp = spec['amp']; phase = spec['phase']; axis = spec['axis']
+            for o in objs:
+                me = o.data
+                for v in me.vertices:
+                    v.co = v.co - pivot
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    val = amp * math.sin(2 * math.pi * t + phase)
+                    if axis == 'z':
+                        o.rotation_euler = (0.0, 0.0, val)
+                    elif axis == 'x':
+                        o.rotation_euler = (val, 0.0, 0.0)
+                    else:
+                        o.rotation_euler = (0.0, val, 0.0)
+                    o.keyframe_insert(data_path='rotation_euler', frame=f)
+                o.rotation_euler = (0.0, 0.0, 0.0)
+                o.keyframe_insert(data_path='rotation_euler', frame=73)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_sway'
+        elif kind == 'bob':
+            amp = spec['amp']; phase = spec['phase']
+            for o in objs:
+                me = o.data
+                for v in me.vertices:
+                    v.co = v.co - pivot
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    val = amp * math.sin(2 * math.pi * t + phase)
+                    o.location = (pivot.x, pivot.y, pivot.z + val)
+                    o.keyframe_insert(data_path='location', frame=f)
+                o.location = tuple(pivot)
+                o.keyframe_insert(data_path='location', frame=73)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_bob'
+        elif kind == 'ripple':
+            amp = spec['amp']; phase = spec['phase']
+            for o in objs:
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    s = 1.0 + amp * math.sin(2 * math.pi * t + phase)
+                    o.scale = (s, s, 1.0)
+                    o.keyframe_insert(data_path='scale', frame=f)
+                o.scale = (1.0, 1.0, 1.0)
+                o.keyframe_insert(data_path='scale', frame=73)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    z = pivot.z + 0.012 * math.sin(2 * math.pi * t + phase)
+                    o.location = (pivot.x, pivot.y, z)
+                    o.keyframe_insert(data_path='location', frame=f)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_ripple'
+
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and ' sway ' in o.name:
+            for c in list(o.users_collection):
+                c.objects.unlink(o)
+            bpy.data.collections['Foliage'].objects.link(o)
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and 'anim ripple' in o.name:
+            if 'Ink' not in [c.name for c in o.users_collection]:
+                bpy.data.collections['Ink'].objects.link(o)

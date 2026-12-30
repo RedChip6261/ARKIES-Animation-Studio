@@ -41,16 +41,16 @@
  "asset_kind": "stylised editable environment candidate (no characters)",
  "units": "metres, Blender Z-up; GLB exported Y-up",
  "geometry": {
-  "objects": 188,
-  "verts": 79801,
-  "faces": 72745,
+  "objects": 237,
+  "verts": 96197,
+  "faces": 90145,
   "materials": 46
  },
  "bounds_metres": {
   "min": [
    -340.0,
    -58.0,
-   -2.0
+   -5.89
   ],
   "max": [
    340.0,
@@ -154,18 +154,18 @@
  "blender_version": "4.2.3 LTS",
  "source_sha256": {
   "arkies_cel.py": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed",
-  "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
-  "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
+  "build_locations.py": "f63a29d2ac201684d044f9a4fb5e35a6f6cdad2143ff456225bab562895f9c8c",
+  "finalize_manifest.py": "7ba529bb2285f68f54c78d6b67324309535fa9a4e3f711204c3c92935d3d772c",
   "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
-  "location_v2.py": "7b0d1f16fc0b6d42a46abc548ffee680fada460602f410891bf64fa6bea14d51",
+  "location_v2.py": "b2cec0091ec15834ee506f5b21c8a148402b96ec977bbc881d537e2d7e44de5e",
   "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
-  "scene_desert.py": "1c6b559ef1aa4854629d99a4d152bc06d95e1751cf70fe8ed7b50515c142a1d0",
+  "scene_desert.py": "5b0eec8549d766ac2fab2ce1863e0828391189894830862099a20ef0258c276e",
   "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
   "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
   "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
-  "scene_water_stairs.py": "6b0544cf7a12f471b412c84c2a0a29b965adc0ca96f8cab27f13ec51740896a6"
+  "scene_water_stairs.py": "7d0a9329857cb79e3064090a3f53496996633e15434ed7a857c4b69b25753d86"
  },
- "built_utc": "2026-12-30T15:42:57Z",
+ "built_utc": "2026-12-30T17:52:25Z",
  "limitations": [
   "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
   "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
@@ -178,25 +178,26 @@
  ],
  "files": {
   "renders/desert_of_echoes_hero.png": {
-   "bytes": 639043,
-   "sha256": "dfe57fe036de780610a83057916ea1c0f379a02858249d1596aea87c1c482e49"
+   "bytes": 626683,
+   "sha256": "7c82314b7c30fa1dc4d068b55e5a1a2644e1e03bc4a924794a42fb1d1a6e1d41"
   },
   "renders/desert_of_echoes_alt.png": {
-   "bytes": 442627,
-   "sha256": "dc46fbddb3070c15494bea1cc0626badc3fb979a36ac6f106368dcb4bfcc8142"
+   "bytes": 440368,
+   "sha256": "e58d91122421f859096bf394e8aa32f4e1334f71a350260b190989b4d9198a5e"
   },
   "assets/desert_of_echoes/desert_of_echoes.blend": {
-   "bytes": 1678920,
-   "sha256": "07532a2065ecb5befa18aa40a30d5821c906bd791a490815b298afd77edfef04"
+   "bytes": 1730547,
+   "sha256": "dc14e19285a062bb8d920695689b25bb778e53740fbfc54f058b47a853e2a1f4"
   },
   "assets/desert_of_echoes/desert_of_echoes.glb": {
-   "bytes": 2882744,
-   "sha256": "d6b681e536b0791d759da30d65e821dc5fbdc0b69ac1dceca71ccda8f6a1e687"
+   "bytes": 3374268,
+   "sha256": "555305b2633d402689eff588d6c1bc0467b51017871c7cc1dd5f2aaec58dfe1b"
   }
  },
  "timing": {
-  "hero_render_seconds": 20.8,
-  "alt_render_seconds": 14.4
+  "hero_render_seconds": 21.5,
+  "alt_render_seconds": 15.6
  },
- "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
+ "glb_note": "GLB carries Principled PBR approximations; 70 animation tracks (oasis ripple, palm/acacia sway, water/lotus bob).",
+ "motion_check": "qa/DESERT_V3_MOTION_CHECK.json"
 }

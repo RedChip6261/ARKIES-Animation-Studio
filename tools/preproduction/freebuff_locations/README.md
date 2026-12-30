@@ -10,6 +10,17 @@ canonical realms evidenced in the screenplay. Every location was verified agains
 `story/sources/world.md` and the integer-30fps original screenplays `story/original/episode_XXX.json`
 before any geometry was written.
 
+## Revision V3 (2026-12-30) - `desert_of_echoes` (Code_Zero V2 independent review, second pass)
+
+Desert of Echoes revised to match the Water Stairs V3 pass. Water Stairs V3 unchanged.
+
+- Radial ripple surface: oasis kund water now uses concentric full-ring radial ripple surfaces (thin) instead of scattered arcs; animated ripple rings added.
+- Foliage: smoother, grounded acacia and palm canopies (16x8 ellipsoids, lower jitter, more/smaller clumps); canopy moved to a Foliage collection (no ink lines); trees grounded 0.25 m into terrain.
+- Varied stone texture: route slabs alternate sandstone/sandstone_l/sandstone_d; shrine and kund steps alternate tones; gold central inlay strip on shrine and kund steps for a clear route.
+- Motion: 70 animation tracks in .blend and GLB (oasis ripple pulse, palm and acacia sway, water surface bob, lotus pad bob) over 73 frames @ 24 fps; scene frame range 1-73.
+- Checks: 73-frame transform/physical check (all finite, physical OK, ripple scale 0.82-1.18, canopy min z 1.06 m); GLB reload 237 meshes / 99,999 verts / 163,070 tris / 70 animations via three.js GLTFLoader; before/after hero renders captured.
+- Ink line width reduced from 1.12 to 0.92 px.
+
 ## Revision V3 (2026-12-30) - `tejaswi_water_stairs` only (Code_Zero V2 independent review)
 
 Water Stairs revised per Code_Zero independent review (comment 8227920276). Desert of Echoes unchanged (later pass).
