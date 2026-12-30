@@ -255,11 +255,12 @@ def _clump_cloud(b, g, center, radii, n_clumps, clump_r, mats, rng, coll='Ink', 
         rr = clump_r * rng.uniform(0.72, 1.30)
         m = mats[k % len(mats)]
         P_ellipsoid(b, g, m, (x, y, z), (rr * rng.uniform(0.95, 1.30), rr * rng.uniform(0.85, 1.15), rr * squash * rng.uniform(0.8, 1.1)),
-                    n=9, rings=5, yaw=rng.uniform(0, TAU), jitter=0.12, rng=rng, coll=coll)
+                    n=16, rings=8, yaw=rng.uniform(0, TAU), jitter=0.05, rng=rng, coll=coll)
 
 
 def neem_tree(b, g, x, y, z0, h, r, seed=1, mats=('leaf_d', 'leaf', 'leaf_lit'), trunk='bark', coll='Ink',
-              clumps=34, lean=None):
+              clumps=34, lean=None, canopy_g=None):
+    cg = canopy_g if canopy_g is not None else g
     """Mature neem / tamarind: flared roots, curved trunk, 6 limbs, layered fine canopy."""
     rng = random.Random(seed)
     tr = max(0.16, h * 0.045)
@@ -293,23 +294,24 @@ def neem_tree(b, g, x, y, z0, h, r, seed=1, mats=('leaf_d', 'leaf', 'leaf_lit'),
             tip2 = (p[0] + math.cos(a2) * d * 0.38, p[1] + math.sin(a2) * d * 0.38, p[2] + h * rng.uniform(0.04, 0.10))
             P_tube(b, g, trunk, [p, tip2], [tr * 0.16, tr * 0.05], n=5, coll=coll)
     # canopy: dark underside clumps, mid greens, sunlit top clusters
-    _clump_cloud(b, g, (canopy_c.x, canopy_c.y, canopy_c.z - r * 0.18), (r * 0.86, r * 0.86, r * 0.30),
-                 clumps // 3, r * 0.40, ('leaf_d', 'leaf_d', 'leaf'), rng, coll=coll, squash=0.74)
-    _clump_cloud(b, g, (canopy_c.x, canopy_c.y, canopy_c.z + r * 0.06), (r * 0.98, r * 0.98, r * 0.34),
-                 clumps // 2, r * 0.36, ('leaf', 'leaf_d', 'leaf_lit', 'leaf'), rng, coll=coll, squash=0.74)
-    _clump_cloud(b, g, (canopy_c.x, canopy_c.y, canopy_c.z + r * 0.26), (r * 0.76, r * 0.76, r * 0.24),
-                 clumps // 4, r * 0.30, ('leaf_lit', 'leaf', 'leaf_lit', 'leaf_yel'), rng, coll=coll, squash=0.72)
+    _clump_cloud(b, cg, (canopy_c.x, canopy_c.y, canopy_c.z - r * 0.18), (r * 0.86, r * 0.86, r * 0.30),
+                 int(clumps * 0.60), r * 0.25, ('leaf_d', 'leaf_d', 'leaf'), rng, coll=coll, squash=0.74)
+    _clump_cloud(b, cg, (canopy_c.x, canopy_c.y, canopy_c.z + r * 0.06), (r * 0.98, r * 0.98, r * 0.34),
+                 int(clumps * 0.90), r * 0.23, ('leaf', 'leaf_d', 'leaf_lit', 'leaf'), rng, coll=coll, squash=0.74)
+    _clump_cloud(b, cg, (canopy_c.x, canopy_c.y, canopy_c.z + r * 0.26), (r * 0.76, r * 0.76, r * 0.24),
+                 int(clumps * 0.50), r * 0.20, ('leaf_lit', 'leaf', 'leaf_lit', 'leaf_yel'), rng, coll=coll, squash=0.72)
     # hanging sprays below canopy edge
     for k in range(6):
         _, tip, a = rng.choice(limbs)
         px = tip[0] + rng.uniform(-0.3, 0.3)
         py = tip[1] + rng.uniform(-0.3, 0.3)
         pz = tip[2] - rng.uniform(0.2, 0.7)
-        P_ellipsoid(b, g, 'leaf_d' if k % 2 else 'leaf', (px, py, pz),
+        P_ellipsoid(b, cg, 'leaf_d' if k % 2 else 'leaf', (px, py, pz),
                     (r * 0.20, r * 0.20, r * 0.16), n=8, rings=5, yaw=rng.uniform(0, TAU), jitter=0.15, rng=rng, coll=coll)
 
 
-def banyan_tree(b, g, x, y, z0, h, r, seed=5, coll='Ink', roots=34, clumps=54):
+def banyan_tree(b, g, x, y, z0, h, r, seed=5, coll='Ink', roots=34, clumps=54, canopy_g=None):
+    cg = canopy_g if canopy_g is not None else g
     """Giant banyan: buttressed grey trunk, wide limbs, aerial root curtains, dense canopy."""
     rng = random.Random(seed)
     tr = max(0.65, h * 0.072)
@@ -339,11 +341,11 @@ def banyan_tree(b, g, x, y, z0, h, r, seed=5, coll='Ink', roots=34, clumps=54):
             q2 = (q[0] + math.cos(a2) * d * 0.36, q[1] + math.sin(a2) * d * 0.36, q[2] + h * 0.06)
             P_tube(b, g, 'bark_grey', [q, q2], [tr * 0.22, tr * 0.07], n=6, coll=coll)
     # canopy in three tiers
-    _clump_cloud(b, g, (x, y, z0 + h * 0.82), (r * 0.92, r * 0.92, r * 0.22), clumps // 3, r * 0.36,
+    _clump_cloud(b, cg, (x, y, z0 + h * 0.82), (r * 0.92, r * 0.92, r * 0.22), int(clumps * 0.60), r * 0.23,
                  ('leaf', 'leaf_d', 'leaf'), rng, coll=coll, squash=0.68)
-    _clump_cloud(b, g, (x, y, z0 + h * 0.92), (r * 1.06, r * 1.06, r * 0.26), clumps // 2, r * 0.33,
+    _clump_cloud(b, cg, (x, y, z0 + h * 0.92), (r * 1.06, r * 1.06, r * 0.26), int(clumps * 0.95), r * 0.21,
                  ('leaf', 'leaf_d', 'leaf_lit', 'leaf'), rng, coll=coll, squash=0.68)
-    _clump_cloud(b, g, (x, y, z0 + h * 1.00), (r * 0.80, r * 0.80, r * 0.20), clumps // 4, r * 0.28,
+    _clump_cloud(b, cg, (x, y, z0 + h * 1.00), (r * 0.80, r * 0.80, r * 0.20), int(clumps * 0.50), r * 0.18,
                  ('leaf_lit', 'leaf', 'leaf_yel', 'leaf_lit'), rng, coll=coll, squash=0.66)
     # hanging aerial roots: thin vertical strands, some reaching the ground
     for k in range(roots):
@@ -354,15 +356,16 @@ def banyan_tree(b, g, x, y, z0, h, r, seed=5, coll='Ink', roots=34, clumps=54):
         rz = z0 + h * rng.uniform(0.68, 0.82)
         reach = rng.uniform(0.35, 0.95)
         length = (rz - z0) * reach
-        rr = rng.uniform(0.035, 0.085)
+        rr = rng.uniform(0.022, 0.050)
         pts = [(rx, ry, rz)]
         for j in range(1, 5):
             u = j / 4
             pts.append((rx + rng.uniform(-0.18, 0.18) * u, ry + rng.uniform(-0.18, 0.18) * u, rz - length * u))
-        P_tube(b, g, 'bark' if k % 3 else 'bark_grey', pts, [rr * 1.1, rr * 0.9, rr * 0.7, rr * 0.55, rr * 0.4], n=5, coll=coll)
+        P_tube(b, g, 'bark' if k % 3 else 'bark_grey', pts, [rr * 1.1, rr * 0.9, rr * 0.7, rr * 0.55, rr * 0.4], n=5, coll='Foliage')
 
 
-def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=14, trunk_mat='bark', frond_mats=('palm', 'palm_d', 'palm')):
+def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=14, trunk_mat='bark', frond_mats=('palm', 'palm_d', 'palm'), canopy_g=None):
+    cg = canopy_g if canopy_g is not None else g
     """Coconut / date palm: ringed curved trunk, crown shaft, arching pinnate fronds."""
     rng = random.Random(seed)
     cy, sy = math.cos(yaw), math.sin(yaw)
@@ -384,7 +387,7 @@ def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=1
         P_torus(b, g, 'bark_d' if i % 2 else 'bark', (x + off * cy, y + off * sy, z0 + h * t), rr, 0.035, n=10, m=4, axis='z', coll=coll)
     top = Vector(pts[-1])
     # crown shaft (green bulb)
-    P_lathe(b, g, 'palm_d', top.x, top.y, [(0.20, 0.0), (0.30, 0.18), (0.24, 0.48), (0.10, 0.66), (0.0, 0.72)],
+    P_lathe(b, cg, 'palm_d', top.x, top.y, [(0.20, 0.0), (0.30, 0.18), (0.24, 0.48), (0.10, 0.66), (0.0, 0.72)],
             z0=top.z - 0.35, n=12, coll=coll)
     for k in range(fronds):
         a = TAU * k / fronds + rng.uniform(-0.16, 0.16)
@@ -399,7 +402,7 @@ def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=1
             t = j / 6.0
             p = top + Vector((0, 0, 0.35)) + dirv * (L * t) + Vector((0, 0, lift * (t ** 1.2) * 1.6 - droop * (t ** 2.0) * 1.5))
             rpts.append(tuple(p))
-        P_tube(b, g, frond_mats[k % len(frond_mats)], rpts, [0.075] + [0.055] * 5 + [0.018], n=5, coll=coll, caps=True)
+        P_tube(b, cg, frond_mats[k % len(frond_mats)], rpts, [0.075] + [0.055] * 5 + [0.018], n=5, coll=coll, caps=True)
         # leaflets
         for j in range(1, 6):
             t = j / 6.0
@@ -414,7 +417,7 @@ def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=1
                 t0 = tip - dirv * w * 0.35
                 t1 = tip + dirv * w * 0.35
                 mat = frond_mats[(k + j + (1 if sd > 0 else 0)) % len(frond_mats)]
-                P_quad(b, g, mat, tuple(a0), tuple(a1), tuple(t1), tuple(t0), coll=coll)
+                P_quad(b, cg, mat, tuple(a0), tuple(a1), tuple(t1), tuple(t0), coll=coll)
     # fruit bunch
     for k in range(3):
         a = rng.uniform(0, TAU)
@@ -424,7 +427,8 @@ def palm_tree(b, g, x, y, z0, h, lean=1.0, yaw=0.4, seed=1, coll='Ink', fronds=1
 
 
 def acacia_tree(b, g, x, y, z0, h, r, seed=2, coll='Ink', mats=('leaf_d', 'leaf', 'leaf_yel'),
-                clumps=18, trunk_mat='bark_d', flat=True):
+                clumps=18, trunk_mat='bark_d', flat=True, canopy_g=None):
+    cg = canopy_g if canopy_g is not None else g
     """Dry umbrella-thorn acacia: twisted forked trunk and flat layered canopy."""
     rng = random.Random(seed)
     lean = rng.uniform(-0.9, 0.9)
@@ -448,11 +452,11 @@ def acacia_tree(b, g, x, y, z0, h, r, seed=2, coll='Ink', mats=('leaf_d', 'leaf'
             P_tube(b, g, trunk_mat, [tuple(p), tip2], [0.05, 0.02], n=5, coll=coll)
     # flat canopy: dark underside layer, mid layer, sunlit top
     zc = z0 + h * (0.96 if flat else 0.94)
-    _clump_cloud(b, g, (fork.x, fork.y, zc - 0.28), (r * 0.90, r * 0.80, 0.22), clumps // 3, r * 0.30,
+    _clump_cloud(b, cg, (fork.x, fork.y, zc - 0.28), (r * 0.90, r * 0.80, 0.22), clumps // 3, r * 0.30,
                  ('leaf_d', 'leaf_d', 'leaf_yel'), rng, coll=coll, squash=0.34, flatten_bottom=0.85)
-    _clump_cloud(b, g, (fork.x, fork.y, zc + 0.05), (r * 0.98, r * 0.88, 0.24), clumps // 2, r * 0.28,
+    _clump_cloud(b, cg, (fork.x, fork.y, zc + 0.05), (r * 0.98, r * 0.88, 0.24), clumps // 2, r * 0.28,
                  ('leaf_yel', 'leaf', 'leaf_yel', 'leaf_d'), rng, coll=coll, squash=0.32, flatten_bottom=0.85)
-    _clump_cloud(b, g, (fork.x, fork.y, zc + 0.28), (r * 0.78, r * 0.68, 0.18), clumps // 4, r * 0.22,
+    _clump_cloud(b, cg, (fork.x, fork.y, zc + 0.28), (r * 0.78, r * 0.68, 0.18), clumps // 4, r * 0.22,
                  ('leaf_yel', 'leaf_yel', 'leaf'), rng, coll=coll, squash=0.30, flatten_bottom=0.85)
 
 
@@ -819,6 +823,17 @@ def painted_pot(b, g, x, y, z0, s=1.0, mat='terracotta', band='white', band2='ve
     for (rad, zz, bb, th) in [(0.252, 0.295, band, 0.035), (0.228, 0.405, band2, 0.028), (0.163, 0.475, band, 0.028)]:
         P_lathe(b, g, bb, x, y, [(rad * s, 0.0), (rad * s + 0.008 * s, th * s * 0.5), (rad * s, th * s)], z0=z0 + zz * s, n=16, cap_bottom=False, cap_top=False)
     return top
+
+
+def water_ripple_surface(b, g, mat, x, y, z, r_max=4.0, n_rings=6, width=0.04, gap=0.32, seed=1, coll='Ink', seg=48):
+    """True radial ripple surface: concentric full rings (radial), thin and unobtrusive."""
+    rng = random.Random(seed)
+    for k in range(n_rings):
+        rr = 0.55 + k * gap
+        if rr > r_max:
+            break
+        w = width * rng.uniform(0.85, 1.15)
+        P_ring(b, g, mat, x, y, z + 0.004 + k * 0.0015, rr, rr + w, n=seg, a0=0.0, a1=TAU, smooth=False, coll=coll)
 
 
 def water_ripple_arcs(b, g, mat, x, y, z, r0, n=3, width=0.07, gap=0.20, seed=1, coll='Ink', arc=TAU, a0=0.0, seg=26):

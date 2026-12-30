@@ -10,6 +10,18 @@ canonical realms evidenced in the screenplay. Every location was verified agains
 `story/sources/world.md` and the integer-30fps original screenplays `story/original/episode_XXX.json`
 before any geometry was written.
 
+## Revision V3 (2026-12-30) - `tejaswi_water_stairs` only (Code_Zero V2 independent review)
+
+Water Stairs revised per Code_Zero independent review (comment 8227920276). Desert of Echoes unchanged (later pass).
+
+- Radial ripple surface: scattered broken arcs replaced with concentric full-ring radial ripple surfaces (thin, unobtrusive) on the tank water and near the ghat steps.
+- Foliage: smoother, finer canopy clumps (16x8 ellipsoids, lower jitter, more clumps at smaller radius); aerial roots thinned and moved to a non-ink collection; canopy moved to a Foliage collection (no ink lines) to remove tangled black canopy lines; trees grounded 0.25 m into terrain.
+- Varied stone texture: terrace tiles now alternate marble/marble_warm/marble_shade; ghat steps retain marble/marble_warm/marble_shade.
+- Clear stair route: thin gold central inlay strip on each main ghat tread.
+- Motion: 62 animation tracks in the .blend and GLB (water ripple pulse, foliage sway on 13 trees, water surface bob, lotus pad bob) over 73 frames @ 24 fps; scene frame range 1-73.
+- Checks: 73-frame transform/physical check (all finite, physical OK, ripple scale 0.8-1.2, canopy min z 5.4 m); GLB reload 448 meshes / 210299 verts / 315885 tris / 62 animations via three.js GLTFLoader; before/after hero renders captured.
+- Ink line width reduced from 1.10 to 0.90 px.
+
 ## Revision V2 (2026-12-30) - `tejaswi_water_stairs` and `desert_of_echoes`
 
 Only these two candidates were rebuilt in V2. The other four locations, `source/arkies_cel.py` and the

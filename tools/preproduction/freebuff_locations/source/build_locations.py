@@ -68,6 +68,8 @@ def run(loc_id, opts):
     b = C.Build()
     scn = mod.build(b)
     stats = b.emit()
+    if hasattr(mod, 'post_emit'):
+        mod.post_emit(scn)
     bounds = C.scene_bounds()
 
     top, hor, amb, amb_s, cam_s, ymid = scn['world']
@@ -132,7 +134,8 @@ def run(loc_id, opts):
         C.swap_to_pbr()
         bpy.ops.export_scene.gltf(filepath=str(glb_path), export_format='GLB', export_apply=True,
                                   export_cameras=False, export_lights=False, export_yup=True,
-                                  export_materials='EXPORT', use_selection=False)
+                                  export_materials='EXPORT', use_selection=False,
+                                  export_animations=True, export_force_sampling=True)
         record['files']['assets/' + loc_id + '/' + glb_path.name] = {'bytes': glb_path.stat().st_size, 'sha256': C.sha256_file(glb_path)}
         record['glb_note'] = 'GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look.'
     (out_qa / (loc_id + '_qa.json')).write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding='utf-8')

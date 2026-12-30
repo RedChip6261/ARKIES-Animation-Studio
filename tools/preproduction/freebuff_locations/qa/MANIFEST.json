@@ -3,7 +3,7 @@
  "project": "RedChip6261/ARKIES-Animation-Studio",
  "candidate_branch": "freebuff/locations-v2",
  "base_commit": "79ae512439f1d7bf9b867dcd4b4dc404b3b61ab7",
- "generated_utc": "2026-12-30T15:53:35Z",
+ "generated_utc": "2026-12-30T17:07:42Z",
  "summary": {
   "locations": 6,
   "renders": 12,
@@ -13,8 +13,8 @@
   "status": "ALL_CANDIDATE_UNAPPROVED",
   "tooling": "Blender 4.2.3 LTS (official free release), Cycles CPU, OpenImageDenoise, Freestyle, Toon BSDF; no paid services",
   "render_samples": {
-   "hero": 16,
-   "alt": 10
+   "hero": 20,
+   "alt": 14
   },
   "render_sizes": {
    "hero": [
@@ -275,9 +275,9 @@
     }
    ],
    "geometry": {
-    "objects": 407,
-    "verts": 134919,
-    "faces": 112837,
+    "objects": 448,
+    "verts": 186301,
+    "faces": 169292,
     "materials": 50
    },
    "bounds_metres": {
@@ -296,7 +296,7 @@
     "engine": "CYCLES",
     "device": "CPU",
     "denoiser": "OPENIMAGEDENOISE",
-    "samples": 16,
+    "samples": 20,
     "hero_size": [
      960,
      540
@@ -308,43 +308,43 @@
     "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
    },
    "timing": {
-    "hero_render_seconds": 31.0,
-    "alt_render_seconds": 20.0
+    "hero_render_seconds": 31.1,
+    "alt_render_seconds": 21.9
    },
    "hero_png": {
     "width": 960,
     "height": 540,
-    "bytes": 822238,
-    "sha256": "6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1"
+    "bytes": 820885,
+    "sha256": "2419264705b0dab7c81f40c8a93669b52eda9e4d757bccd49403cc24df5f619e"
    },
    "alt_png": {
     "width": 800,
     "height": 450,
-    "bytes": 520976,
-    "sha256": "98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5"
+    "bytes": 515461,
+    "sha256": "f7428b2bcdf1c07d746c9a705350e2e304b370350619d0acb9a5286566c32c8c"
    },
    "glb": {
     "version": 2,
-    "declared_bytes": 5131868,
-    "bytes": 5131868,
-    "sha256": "87f5c8c07da6da8dfae03050980e8418e1878313ec51dba756023ad23f99f1ff"
+    "declared_bytes": 6785652,
+    "bytes": 6785652,
+    "sha256": "c4c854725a8ff26060b0d235798ae40528d5dadbf90dfaf633ed15dd76ffebe9"
    },
    "files": {
     "assets/tejaswi_water_stairs/tejaswi_water_stairs.blend": {
-     "bytes": 2419329,
-     "sha256": "76ed885b2adbeb604554d4769b45328dac61fc9ab12065b91b866aef38fa784f"
+     "bytes": 3171159,
+     "sha256": "84e806609e49239ceea1a170d3273239b9479f4f6b2305532a2fdb865e9fc987"
     },
     "assets/tejaswi_water_stairs/tejaswi_water_stairs.glb": {
-     "bytes": 5131868,
-     "sha256": "87f5c8c07da6da8dfae03050980e8418e1878313ec51dba756023ad23f99f1ff"
+     "bytes": 6785652,
+     "sha256": "c4c854725a8ff26060b0d235798ae40528d5dadbf90dfaf633ed15dd76ffebe9"
     },
     "renders/tejaswi_water_stairs_hero.png": {
-     "bytes": 822238,
-     "sha256": "6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1"
+     "bytes": 820885,
+     "sha256": "2419264705b0dab7c81f40c8a93669b52eda9e4d757bccd49403cc24df5f619e"
     },
     "renders/tejaswi_water_stairs_alt.png": {
-     "bytes": 520976,
-     "sha256": "98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5"
+     "bytes": 515461,
+     "sha256": "f7428b2bcdf1c07d746c9a705350e2e304b370350619d0acb9a5286566c32c8c"
     }
    }
   },
@@ -687,8 +687,8 @@
    "sha256": "6c0a230310ea2a9db97798cd33baad1e750efc544eab6d1ff750d02b134912ed"
   },
   "build_locations.py": {
-   "bytes": 6964,
-   "sha256": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827"
+   "bytes": 7111,
+   "sha256": "f63a29d2ac201684d044f9a4fb5e35a6f6cdad2143ff456225bab562895f9c8c"
   },
   "finalize_manifest.py": {
    "bytes": 6117,
@@ -699,8 +699,8 @@
    "sha256": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308"
   },
   "location_v2.py": {
-   "bytes": 46694,
-   "sha256": "7b0d1f16fc0b6d42a46abc548ffee680fada460602f410891bf64fa6bea14d51"
+   "bytes": 47511,
+   "sha256": "b2cec0091ec15834ee506f5b21c8a148402b96ec977bbc881d537e2d7e44de5e"
   },
   "scene_academy_court.py": {
    "bytes": 13136,
@@ -723,8 +723,8 @@
    "sha256": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08"
   },
   "scene_water_stairs.py": {
-   "bytes": 36037,
-   "sha256": "6b0544cf7a12f471b412c84c2a0a29b965adc0ca96f8cab27f13ec51740896a6"
+   "bytes": 43328,
+   "sha256": "7d0a9329857cb79e3064090a3f53496996633e15434ed7a857c4b69b25753d86"
   },
   "viewer.html": {
    "bytes": 3957,

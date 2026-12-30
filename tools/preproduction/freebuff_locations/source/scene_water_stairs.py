@@ -12,6 +12,19 @@ import math
 
 G = 'Water stairs'
 WZ = -2.08
+ANIM = []
+
+
+def _sway(group, pivot, amp=0.032, phase=0.0, axis='z'):
+    ANIM.append({'kind': 'sway', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase, 'axis': axis})
+
+
+def _ripple(group, pivot, amp=0.18, phase=0.0, count=4, r0=0.7, gap=0.35):
+    ANIM.append({'kind': 'ripple', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase, 'count': count, 'r0': r0, 'gap': gap})
+
+
+def _bob(group, pivot=(0.0, 6.8, -2.08), amp=0.01, phase=0.0):
+    ANIM.append({'kind': 'bob', 'group': group, 'pivot': pivot, 'amp': amp, 'phase': phase})
 
 
 def step_top(y):
@@ -59,7 +72,7 @@ def far_tree(b, g, x, y, z, h, r, seed=1, coll='Ink'):
         d = r * rng.uniform(0.15, 0.62)
         P_ellipsoid(b, g, mats[k % 4], (x + math.cos(a) * d, y + math.sin(a) * d, z + h * rng.uniform(0.80, 1.0)),
                     (r * rng.uniform(0.48, 0.68), r * rng.uniform(0.44, 0.62), r * rng.uniform(0.26, 0.38)),
-                    n=8, rings=5, yaw=rng.uniform(0, TAU), jitter=0.10, rng=rng, coll=coll)
+                    n=10, rings=6, yaw=rng.uniform(0, TAU), jitter=0.06, rng=rng, coll=coll)
 
 
 def build(b):
@@ -107,7 +120,7 @@ def build(b):
         for ix in range(16):
             x = -15.0 + ix * 2.0
             y = -8.8 + iy * 1.9
-            m = 'marble' if (ix + iy) % 2 == 0 else 'marble_warm'
+            m = ('marble', 'marble_warm', 'marble_shade')[(ix + iy * 2) % 3]
             P_box(b, T0 + ' tiles', m, (x, y, -0.04), (1.92, 1.82, 0.1))
     # border inlay strips and marigold square insets along the front edge
     P_box(b, T0 + ' inlay', 'granite', (0, -9.78, -0.012), (32.6, 0.12, 0.03))
@@ -136,6 +149,8 @@ def build(b):
         P_box(b, St, m, (0, cy, top - 0.15), (w, 0.54, 0.30))
         if not wet:
             P_box(b, St + ' nosing', 'granite_l', (0, cy - 0.25, top - 0.02), (w, 0.065, 0.05))
+        # clear central route inlay (V3)
+        P_box(b, St + ' route', 'gold', (0, cy, top - 0.005), (0.35, 0.46, 0.03))
         # block joints across the tread
         for sx in (-4.2, 0.0, 4.2):
             P_box(b, St + ' joints', 'marble_shade' if not wet else 'granite_d', (sx, cy + 0.06, top - 0.005), (0.035, 0.44, 0.012))
@@ -229,7 +244,7 @@ def build(b):
     for i, (px, py, R) in enumerate([(-4.8, 6.7, 0.72), (-5.6, 8.4, 1.20), (3.9, 7.3, 0.86), (-1.5, 9.9, 1.34),
                                      (6.5, 10.2, 0.96), (-8.9, 8.4, 0.76), (9.2, 4.6, 0.64), (2.3, 11.4, 0.80),
                                      (-6.8, 11.7, 0.70), (9.3, 11.4, 0.72), (-2.6, 7.4, 0.62)]):
-        water_ripple_arcs(b, Wt + ' ripples', 'water_hi', px, py, WZ, R * 0.9, n=3, width=0.075, gap=0.24, seed=20 + i)
+        water_ripple_surface(b, Wt + ' ripples', 'water_hi', px, py, WZ, r_max=R * 0.95, n_rings=4, width=0.035, gap=0.22, seed=20 + i)
     for i, (px, py, r, fl) in enumerate([(-4.8, 6.7, 0.68, True), (3.9, 7.3, 0.58, True), (-1.5, 9.9, 0.55, True),
                                          (6.5, 10.2, 0.70, False), (-8.9, 8.4, 0.55, True), (9.2, 4.6, 0.52, False),
                                          (2.3, 11.4, 0.48, True), (-6.8, 11.7, 0.56, False), (9.3, 11.4, 0.50, True),
@@ -240,8 +255,16 @@ def build(b):
                                          (11.8, 9.8, 1.0, 5), (-11.7, 9.4, 0.92, 6), (5.6, 13.3, 0.86, 7), (-5.4, 13.4, 0.9, 8),
                                          (-11.5, 13.2, 0.95, 9), (11.4, 13.2, 0.9, 10)]):
         reed_clump(b, Wt + ' reeds', rx, ry, WZ - 0.02, h=rh, seed=50 + rs, n=9)
-    for k in range(8):
-        P_ring(b, Wt + ' step ripple', 'water_hi', 0.0, 6.25 + k * 0.04, WZ + 0.022, 1.4 + k * 0.16, 1.46 + k * 0.16, n=22, a0=0.25, a1=PI - 0.25)
+    water_ripple_surface(b, Wt + ' step ripples', 'water_hi', 0.0, 7.7, WZ + 0.022, r_max=2.8, n_rings=6, width=0.03, gap=0.30, seed=99)
+    # V3 animated ripple rings (built at local origin; positioned/animated in post_emit)
+    for ri in range(4):
+        rr = 0.75 + ri * 0.42
+        P_ring(b, G + ' | anim ripple A', 'water_hi', 0.0, 0.0, 0.0, rr, rr + 0.05, n=48, a0=0.0, a1=TAU, smooth=False)
+    for ri in range(4):
+        rr = 0.6 + ri * 0.38
+        P_ring(b, G + ' | anim ripple B', 'water_hi', 0.0, 0.0, 0.0, rr, rr + 0.045, n=48, a0=0.0, a1=TAU, smooth=False)
+    _ripple(G + ' | anim ripple A', (0.0, 7.7, WZ + 0.022), amp=0.20, phase=0.0)
+    _ripple(G + ' | anim ripple B', (-4.8, 7.4, WZ + 0.022), amp=0.16, phase=1.6)
     # vertical reflection streaks under the far pavilion, chhatri and marble ghat
     for (px, py, w, mat, n) in [(-2.6, 12.9, 0.42, 'marble_warm', 3), (-1.5, 11.6, 0.36, 'marble_shade', 3),
                                 (0.0, 12.4, 0.5, 'cream', 3), (1.5, 11.2, 0.36, 'marble_warm', 3),
@@ -413,19 +436,34 @@ def build(b):
     P_lathe(b, G + ' | tulsi', 'bark', tx, ty, [(0.05, 0.0), (0.045, 0.4), (0.03, 0.66)], z0=0.96, n=6)
     desert_shrub(b, G + ' | tulsi', tx, ty, 1.28, 0.46, seed=9, mats=('leaf', 'leaf_lit', 'leaf_d'))
     # trees: banyan, neem, palms
-    banyan_tree(b, G + ' | banyan', -16.9, -10.4, terrain_z(-16.9, -10.4), 11.8, 5.7, seed=21, roots=34, clumps=48)
-    neem_tree(b, G + ' | neem', -20.6, -3.0, terrain_z(-20.6, -3.0), 10.6, 4.5, seed=23, clumps=30)
-    neem_tree(b, G + ' | neem', -22.0, -18.8, terrain_z(-22.0, -18.8), 11.2, 4.4, seed=25, clumps=28)
-    neem_tree(b, G + ' | neem', 20.8, 7.2, terrain_z(20.8, 7.2), 10.2, 4.2, seed=27, clumps=28)
-    neem_tree(b, G + ' | neem', 21.5, -14.5, terrain_z(21.5, -14.5), 11.0, 4.3, seed=29, clumps=26)
-    neem_tree(b, G + ' | neem', -11.0, -23.5, terrain_z(-11.0, -23.5), 9.6, 4.0, seed=33, clumps=24)
-    neem_tree(b, G + ' | neem', 11.8, -22.8, terrain_z(11.8, -22.8), 9.2, 3.8, seed=35, clumps=24)
-    palm_tree(b, G + ' | far palms', -2.7, 21.9, terrain_z(-2.7, 21.9), 9.4, lean=1.3, yaw=0.4, seed=3, fronds=13)
-    palm_tree(b, G + ' | far palms', 5.0, 21.4, terrain_z(5.0, 21.4), 10.2, lean=-1.2, yaw=0.2, seed=5, fronds=13)
-    palm_tree(b, G + ' | far palms', -13.8, 21.4, terrain_z(-13.8, 21.4), 8.6, lean=0.9, yaw=-0.3, seed=8, fronds=12)
-    palm_tree(b, G + ' | far palms', 14.2, 21.0, terrain_z(14.2, 21.0), 9.0, lean=-0.8, yaw=0.5, seed=9, fronds=12)
-    neem_tree(b, G + ' | far neem', -13.4, 19.4, terrain_z(-13.4, 19.4), 8.2, 3.3, seed=41, clumps=22)
-    neem_tree(b, G + ' | far neem', 14.0, 19.2, terrain_z(14.0, 19.2), 8.4, 3.4, seed=43, clumps=22)
+    # ground trees 0.25 m into the terrain so roots bite in (V3)
+    banyan_tree(b, G + ' | banyan', -16.9, -10.4, terrain_z(-16.9, -10.4) - 0.25, 11.8, 5.7, seed=21, roots=18, clumps=48,
+                canopy_g=G + ' | sway banyan')
+    _sway(G + ' | sway banyan', (-16.9, -10.4, terrain_z(-16.9, -10.4) + 4.6), amp=0.030, phase=0.0)
+    neem_tree(b, G + ' | neem', -20.6, -3.0, terrain_z(-20.6, -3.0) - 0.25, 10.6, 4.5, seed=23, clumps=30, canopy_g=G + ' | sway neem1')
+    _sway(G + ' | sway neem1', (-20.6, -3.0, terrain_z(-20.6, -3.0) + 4.0), amp=0.034, phase=0.7)
+    neem_tree(b, G + ' | neem', -22.0, -18.8, terrain_z(-22.0, -18.8) - 0.25, 11.2, 4.4, seed=25, clumps=28, canopy_g=G + ' | sway neem2')
+    _sway(G + ' | sway neem2', (-22.0, -18.8, terrain_z(-22.0, -18.8) + 4.2), amp=0.030, phase=1.4)
+    neem_tree(b, G + ' | neem', 20.8, 7.2, terrain_z(20.8, 7.2) - 0.25, 10.2, 4.2, seed=27, clumps=28, canopy_g=G + ' | sway neem3')
+    _sway(G + ' | sway neem3', (20.8, 7.2, terrain_z(20.8, 7.2) + 4.0), amp=0.032, phase=2.1)
+    neem_tree(b, G + ' | neem', 21.5, -14.5, terrain_z(21.5, -14.5) - 0.25, 11.0, 4.3, seed=29, clumps=26, canopy_g=G + ' | sway neem4')
+    _sway(G + ' | sway neem4', (21.5, -14.5, terrain_z(21.5, -14.5) + 4.1), amp=0.030, phase=2.8)
+    neem_tree(b, G + ' | neem', -11.0, -23.5, terrain_z(-11.0, -23.5) - 0.25, 9.6, 4.0, seed=33, clumps=24, canopy_g=G + ' | sway neem5')
+    _sway(G + ' | sway neem5', (-11.0, -23.5, terrain_z(-11.0, -23.5) + 3.6), amp=0.028, phase=3.5)
+    neem_tree(b, G + ' | neem', 11.8, -22.8, terrain_z(11.8, -22.8) - 0.25, 9.2, 3.8, seed=35, clumps=24, canopy_g=G + ' | sway neem6')
+    _sway(G + ' | sway neem6', (11.8, -22.8, terrain_z(11.8, -22.8) + 3.4), amp=0.028, phase=4.2)
+    palm_tree(b, G + ' | far palms', -2.7, 21.9, terrain_z(-2.7, 21.9) - 0.25, 9.4, lean=1.3, yaw=0.4, seed=3, fronds=13, canopy_g=G + ' | sway palm1')
+    _sway(G + ' | sway palm1', (-2.7, 21.9, terrain_z(-2.7, 21.9) + 4.7), amp=0.040, phase=0.3, axis='x')
+    palm_tree(b, G + ' | far palms', 5.0, 21.4, terrain_z(5.0, 21.4) - 0.25, 10.2, lean=-1.2, yaw=0.2, seed=5, fronds=13, canopy_g=G + ' | sway palm2')
+    _sway(G + ' | sway palm2', (5.0, 21.4, terrain_z(5.0, 21.4) + 5.1), amp=0.040, phase=1.0, axis='x')
+    palm_tree(b, G + ' | far palms', -13.8, 21.4, terrain_z(-13.8, 21.4) - 0.25, 8.6, lean=0.9, yaw=-0.3, seed=8, fronds=12, canopy_g=G + ' | sway palm3')
+    _sway(G + ' | sway palm3', (-13.8, 21.4, terrain_z(-13.8, 21.4) + 4.3), amp=0.036, phase=1.7, axis='x')
+    palm_tree(b, G + ' | far palms', 14.2, 21.0, terrain_z(14.2, 21.0) - 0.25, 9.0, lean=-0.8, yaw=0.5, seed=9, fronds=12, canopy_g=G + ' | sway palm4')
+    _sway(G + ' | sway palm4', (14.2, 21.0, terrain_z(14.2, 21.0) + 4.5), amp=0.036, phase=2.4, axis='x')
+    neem_tree(b, G + ' | far neem', -13.4, 19.4, terrain_z(-13.4, 19.4) - 0.25, 8.2, 3.3, seed=41, clumps=22, canopy_g=G + ' | sway neem7')
+    _sway(G + ' | sway neem7', (-13.4, 19.4, terrain_z(-13.4, 19.4) + 3.3), amp=0.026, phase=5.0)
+    neem_tree(b, G + ' | far neem', 14.0, 19.2, terrain_z(14.0, 19.2) - 0.25, 8.4, 3.4, seed=43, clumps=22, canopy_g=G + ' | sway neem8')
+    _sway(G + ' | sway neem8', (14.0, 19.2, terrain_z(14.0, 19.2) + 3.4), amp=0.026, phase=5.7)
     # flowering bushes, tussocks and rocks around the tank bank
     for k, (fx, fy) in enumerate([(-13.6, -10.6), (-16.8, -1.2), (-17.6, 2.2), (18.6, 4.2), (19.8, -10.2), (-20.2, 7.6), (16.4, 12.8), (-18.8, -16.5)]):
         fz = terrain_z(fx, fy)
@@ -487,6 +525,10 @@ def build(b):
                                                 (14, 38, 30, 0.44, -0.3), (21, 46, 36, 0.4, -0.2), (4, 30, 23, 0.34, 0.1)]):
         bird(b, G + ' | birds', bx, by, bz, s=bs, yaw=byaw)
 
+    # V3 animation registrations
+    _bob(G + ' | tank water', pivot=(0.0, 6.8, WZ), amp=0.006, phase=0.0)
+    _bob(G + ' | water detail lotus', pivot=(0.0, 7.6, WZ), amp=0.018, phase=0.8)
+
     return {
         'world': ('#5d9edb', '#ffe0b0', '#b9cde6', 0.52, 1.0, 0.46),
         'sun': ('Morning key', 150, 30, 4.3, (1.0, 0.82, 0.60), 3.5),
@@ -496,7 +538,7 @@ def build(b):
         'points': lights,
         'hero': ((-2.0, -22.6, 7.8), (0.4, 5.2, 1.2), 21.0, 0.0),
         'alt': ((10.9, 11.0, 1.25), (-2.8, -1.5, 0.45), 24.0, 0.0),
-        'ink': ('#1d1512', 1.10),
+        'ink': ('#1d1512', 0.90),
     }
 
 
@@ -516,3 +558,93 @@ def wayside_shrine(b, g, x, y, z0, s=1.0, face=1):
             z0=z0 + 2.42 * s, n=10)
     P_lathe(b, g, 'brass', x, y - face * 0.52 * s, [(0.05 * s, 0.0), (0.11 * s, 0.03 * s), (0.11 * s, 0.065 * s), (0.03 * s, 0.09 * s)], z0=z0 + 1.25 * s, n=8)
     P_lathe(b, g, 'fire', x, y - face * 0.52 * s, [(0.035 * s, 0.0), (0.05 * s, 0.045 * s), (0.0, 0.15 * s)], z0=z0 + 1.33 * s, n=7)
+
+
+def post_emit(scn):
+    import bpy, math
+    from mathutils import Vector
+    scene = bpy.context.scene
+    scene.frame_start = 1
+    scene.frame_end = 73
+    scene.render.fps = 24
+    for cname in ('Ink', 'Foliage'):
+        if not bpy.data.collections.get(cname):
+            c = bpy.data.collections.new(cname)
+            scene.collection.children.link(c)
+
+    def objs_for(group):
+        pref = group + ' | '
+        return [o for o in bpy.data.objects if o.type == 'MESH' and o.name.startswith(pref)]
+
+    for spec in ANIM:
+        kind = spec['kind']
+        group = spec['group']
+        objs = objs_for(group)
+        if not objs:
+            continue
+        pivot = Vector(spec['pivot'])
+        if kind == 'sway':
+            amp = spec['amp']; phase = spec['phase']; axis = spec['axis']
+            for o in objs:
+                me = o.data
+                for v in me.vertices:
+                    v.co = v.co - pivot
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    val = amp * math.sin(2 * math.pi * t + phase)
+                    if axis == 'z':
+                        o.rotation_euler = (0.0, 0.0, val)
+                    elif axis == 'x':
+                        o.rotation_euler = (val, 0.0, 0.0)
+                    else:
+                        o.rotation_euler = (0.0, val, 0.0)
+                    o.keyframe_insert(data_path='rotation_euler', frame=f)
+                o.rotation_euler = (0.0, 0.0, 0.0)
+                o.keyframe_insert(data_path='rotation_euler', frame=73)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_sway'
+        elif kind == 'bob':
+            amp = spec['amp']; phase = spec['phase']
+            for o in objs:
+                me = o.data
+                for v in me.vertices:
+                    v.co = v.co - pivot
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    val = amp * math.sin(2 * math.pi * t + phase)
+                    o.location = (pivot.x, pivot.y, pivot.z + val)
+                    o.keyframe_insert(data_path='location', frame=f)
+                o.location = tuple(pivot)
+                o.keyframe_insert(data_path='location', frame=73)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_bob'
+        elif kind == 'ripple':
+            amp = spec['amp']; phase = spec['phase']
+            for o in objs:
+                o.location = tuple(pivot)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    s = 1.0 + amp * math.sin(2 * math.pi * t + phase)
+                    o.scale = (s, s, 1.0)
+                    o.keyframe_insert(data_path='scale', frame=f)
+                o.scale = (1.0, 1.0, 1.0)
+                o.keyframe_insert(data_path='scale', frame=73)
+                for f in range(1, 74, 6):
+                    t = (f - 1) / 72.0
+                    z = pivot.z + 0.012 * math.sin(2 * math.pi * t + phase)
+                    o.location = (pivot.x, pivot.y, z)
+                    o.keyframe_insert(data_path='location', frame=f)
+                if o.animation_data and o.animation_data.action:
+                    o.animation_data.action.name = group.replace(' ', '_') + '_ripple'
+
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and o.name.startswith(G + ' | sway'):
+            for c in list(o.users_collection):
+                c.objects.unlink(o)
+            bpy.data.collections['Foliage'].objects.link(o)
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and o.name.startswith(G + ' | anim ripple'):
+            if 'Ink' not in [c.name for c in o.users_collection]:
+                bpy.data.collections['Ink'].objects.link(o)
