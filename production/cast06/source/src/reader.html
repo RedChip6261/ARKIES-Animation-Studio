@@ -1,0 +1,129 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141620">
+<title>Adrishya Agni | ARKIES cast</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fcf3e6;background:#141620;font-family:system-ui,-apple-system,sans-serif;font-size:14px;--gold:#efb976;--muted:#b7b6bf;--line:#383948;--paper:#ecdfc8;color-scheme:dark}
+main{width:min(100%,740px);margin:0 auto;padding:16px 18px 30px}
+button,select,input{font:inherit;cursor:pointer;color:inherit}button{background:transparent;border:0;padding:0;touch-action:manipulation}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,.row,.tabs,.scrub,.caption{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{border-bottom:1px solid var(--line);padding:0 0 12px}
+.brand,.index,.caption,.small{font-size:10px;letter-spacing:.15em;font-weight:650;text-transform:uppercase}
+.brand{color:var(--gold)}.brand span{color:#c6c3cb;font-weight:500;letter-spacing:.125em}
+.index{font-variant-numeric:tabular-nums;letter-spacing:.06em;color:var(--muted)}
+.row{margin-top:9px}
+.arrow{flex:0 0 42px;height:44px;font-size:24px;line-height:1;border-radius:50%;color:var(--gold)}
+.arrow:active,.arrow:hover{background:#252637}
+.title{position:relative;text-align:center;flex:1;padding:5px 0;min-width:0}
+h1{font:normal clamp(20px,5.2vw,33px)/1.28 Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1::after{content:"  ⌄";font:16px system-ui;color:var(--gold);vertical-align:2px}
+select{position:absolute;inset:0;opacity:0;width:100%}
+.title:focus-within{outline:1px solid var(--gold)}
+.spec{margin:5px 0 0;color:var(--muted);font-size:12px}
+.tabs{gap:0;margin:6px 0 16px;border-bottom:1px solid var(--line)}
+.tabs>button{flex:1;min-height:41px;color:var(--muted);font-size:13px;font-weight:550;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs>button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.panels{height:min(56dvh,602px);display:flex;gap:6px;justify-content:center;min-height:280px}
+.pane{display:flex;flex-direction:column;min-width:0;margin:0;align-items:stretch}
+.pane img{display:block;min-height:0;flex:1;width:100%;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;object-fit:contain;background:linear-gradient(to bottom,#f5e9ce,#d5bfa6);border-radius:4px}
+#render{cursor:grab;touch-action:pan-y}#render:active{cursor:grabbing}
+#concept{flex:45}#model{flex:55}
+#stage[data-tab=compare] .panels{height:clamp(224px,min(83vw,54dvh),586px);min-height:200px}
+#stage[data-tab=turn] .panels{max-width:min(100%,max(190px,31dvh));margin:auto}
+#stage[data-tab=face] .panels{max-width:510px;height:auto;min-height:0;aspect-ratio:486/474;margin:auto}
+#stage[data-tab=face] #render{cursor:auto}
+#stage[data-tab=face] #concept,#stage[data-tab=face] .scrub,#stage[data-tab=face] .snaps,#stage[data-tab=turn] #concept{display:none}
+.caption{margin-bottom:7px;letter-spacing:.1em;font-size:10px;color:var(--muted)}#angle{color:var(--gold);font-variant-numeric:tabular-nums}
+.scrub{margin:8px 0 1px;gap:14px}input{flex:1;min-width:40px;width:50%;height:36px;margin:0;accent-color:var(--gold)}
+#play{border:1px solid #565464;border-radius:6px;width:90px;height:36px;font-weight:600;color:var(--gold);font-size:13px}
+.snaps{display:flex;justify-content:space-between;gap:6px}
+.snaps button{flex:1;padding:10px 3px;border-radius:5px;font-size:12px;color:#d0ced6;background:#222431}
+.snaps button[aria-pressed=true]{background:#413637;color:#ffce95}
+.note{margin-top:17px;border-top:1px solid var(--line);padding-top:13px}
+.small{color:var(--gold);font-size:10px}
+p{color:#d7d5d9;line-height:1.55;margin:7px 0;max-width:62ch}
+footer{color:#a4a4b3;font-size:11px;line-height:1.6;margin-top:15px}
+@media(min-width:650px){main{padding-top:25px}.panels{gap:10px}.tabs>button{font-size:15px}.snaps button{font-size:14px}header,.row{padding-left:4px;padding-right:4px}}
+@media(max-width:345px){main{padding-left:11px;padding-right:11px}.brand{letter-spacing:.10em}.brand span{letter-spacing:.08em}h1{font-size:19px}}
+.pane #reference{background:#fff}
+#stage[data-tab=face] .panels{max-width:100%;height:clamp(190px,min(52vw,48dvh),365px);aspect-ratio:auto}
+#stage[data-tab=face] #concept{display:flex}
+#stage[data-tab=face] #render{background:#211f2a}
+#stage[data-tab=face] #model,#stage[data-tab=face] #concept{flex:1}
+#stage[data-tab=before] #model,#stage[data-tab=before] #concept{flex:1}
+#stage[data-tab=before] .panels{height:clamp(190px,min(52vw,48dvh),365px)}
+#stage[data-tab=before] .scrub,#stage[data-tab=before] .snaps{display:none}
+#stage[data-tab=before] #render,#stage[data-tab=before] #reference{background:#211f2a;cursor:auto}
+#stage[data-tab=compare] .panels{height:clamp(235px,min(91vw,53dvh),590px)}
+#stage[data-tab=turn] .panels{height:min(57dvh,603px)}
+#stage[data-tab=turn] #render{background:#171924}
+.swatches{display:flex;gap:3px;align-items:center}
+.swatches span{width:35px;height:14px;border-radius:1px}
+.note .small{display:flex;align-items:center;justify-content:space-between}
+.buttons{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.buttons button{padding:11px 14px;color:var(--muted);background:#232633;border-radius:6px}
+.buttons button.active{background:var(--gold);color:var(--ink,#171924)}
+#stage[data-tab=compare] #leftLabel{color:#deb581}
+#stage[data-tab=compare] #concept{cursor:pointer}
+#stage[data-tab=compare] .caption{font-size:9px}
+@media(max-width:420px){.tabs>button{font-size:12px}.panels{gap:4px}.note{margin-top:12px}.arrow{flex-basis:34px}.scrub{margin-top:5px}}
+
+</style></head>
+<body><main>
+<header><div class="brand">ARKIES <span> &nbsp;/&nbsp; ADRISHYA AGNI</span></div><div class="index" id="counter"></div></header>
+<div class="row">
+<button class="arrow" id="previous" aria-label="Previous character">‹</button>
+<div class="title"><h1 id="name"></h1><div class="spec" id="spec"></div><select id="choose" aria-label="Choose a character"></select></div>
+<button class="arrow" id="next" aria-label="Next character">›</button>
+</div>
+<div class="tabs" aria-label="View mode"><button data-mode="compare" aria-pressed="true">Costume</button><button data-mode="face" aria-pressed="false">Face</button><button data-mode="turn" aria-pressed="false">360° view</button><button data-mode="before" aria-pressed="false">Changes</button></div>
+<section id="stage" data-tab="compare">
+<div class="panels">
+<figure id="concept" class="pane"><figcaption class="caption" id="leftLabel">Concept</figcaption><img id="reference" alt="Source design" draggable="false"></figure>
+<figure id="model" class="pane"><figcaption class="caption"><span id="viewlabel">3D model</span><span id="angle"></span></figcaption><img id="render" alt="Model render" draggable="false"></figure>
+</div>
+<div class="scrub"><input id="range" type="range" aria-label="Turn the character" min="0" max="23" step="1" value="0"><button id="play" aria-pressed="false">▶ &nbsp; Spin</button></div>
+<div class="snaps"><button data-step="0">Front</button><button data-step="3">45°</button><button data-step="6">Side</button><button data-step="12">Back</button></div>
+</section>
+<section class="note"><div class="small"><span id="subtitle"></span><div id="palette" class="swatches"></div></div><p id="note"></p></section>
+<footer>Choose a name above or swipe the model to turn it. The reference switches to the back as you rotate. Each figure fits its own frame. The 24 views are renders of the standing 3D model.</footer>
+</main>
+<script>
+const cast=/* CAST_DATA */;
+const by=id=>document.getElementById(id),choice=by('choose'),frame=by('render'),stage=by('stage'),bar=by('range'),play=by('play'),snaps=[...document.querySelectorAll('[data-step]')],tabs=[...document.querySelectorAll('[data-mode]')];
+let person=0,step=0,timer=null,drag=null;
+const pad=n=>String(n).padStart(2,'0');
+cast.forEach((c,i)=>choice.add(new Option(pad(i+1)+'    '+c.title,i)));
+function draw(n){
+ step=(n%24+24)%24;
+ let c=cast[person],tab=stage.dataset.tab,prev=tab==='before',portrait=tab==='face'||prev,rear=step>6&&step<18;
+ frame.src=portrait?c.face:c.views[step];frame.alt=c.title+(portrait?' portrait':' at '+step*15+' degrees');
+ bar.value=step;bar.setAttribute('aria-valuetext',step*15+' degrees');
+ by('angle').textContent=portrait?'':step*15+'°';by('viewlabel').textContent=prev?(person<3?'Preserved':'New render'):portrait?'Model face':'3D model';
+ by('reference').src=prev?c.previous:portrait?c.head:rear?c.back:c.source;
+ by('leftLabel').textContent=prev?'Prior render':portrait?'Drawing':rear?'Design · back':'Design · front';
+ by('reference').alt=c.title+' '+by('leftLabel').textContent;
+ by('subtitle').textContent=prev?(person<3?'Original model':'Revision 06'):portrait?'Features':c.group;
+ by('note').textContent=prev?(person<3?'The approved character and source performance are unchanged.':c.faceNotes+' '+c.note):portrait?c.faceNotes:c.note;
+ snaps.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.step===step));
+}
+function halt(){clearInterval(timer);timer=null;play.textContent='▶  Spin';play.setAttribute('aria-pressed','false')}
+function go(i){
+ halt();person=(i+cast.length)%cast.length;let c=cast[person];
+ choice.value=person;by('counter').textContent=pad(person+1)+' / '+pad(cast.length);
+ by('name').textContent=c.title;by('spec').textContent=c.spec;
+ by('palette').replaceChildren(...c.colors.map(k=>{let a=document.createElement('span');a.style.backgroundColor='#'+k;a.title='#'+k;return a}));draw(0)
+}
+by('concept').onclick=()=>{if(stage.dataset.tab==='compare'){halt();draw(step>6&&step<18?0:12)}};
+choice.onchange=()=>go(+choice.value);by('previous').onclick=()=>go(person-1);by('next').onclick=()=>go(person+1);
+bar.oninput=()=>{halt();draw(+bar.value)};
+snaps.forEach(b=>b.onclick=()=>{halt();draw(+b.dataset.step)});
+tabs.forEach(b=>b.onclick=()=>{halt();stage.dataset.tab=b.dataset.mode;tabs.forEach(t=>t.setAttribute('aria-pressed',b===t));draw(step)});
+play.onclick=()=>{if(timer){halt();return}play.textContent='Ⅱ   Pause';play.setAttribute('aria-pressed','true');timer=setInterval(()=>draw(step+1),165)};
+frame.onpointerdown=e=>{if(['face','before'].includes(stage.dataset.tab))return;halt();frame.setPointerCapture(e.pointerId);drag={at:e.clientX,base:step}};
+frame.onpointermove=e=>{if(drag)draw(drag.base+Math.round((drag.at-e.clientX)*16/frame.clientWidth))};
+frame.onlostpointercapture=frame.onpointerup=frame.onpointercancel=()=>{drag=null};
+window.addEventListener('keydown',e=>{if(e.target===choice||e.target===bar)return;if(e.key==='ArrowLeft')go(person-1);if(e.key==='ArrowRight')go(person+1)});
+document.onvisibilitychange=()=>{if(document.hidden)halt()};
+go(0)
+</script></body></html>
