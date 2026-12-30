@@ -1,0 +1,59 @@
+{
+ "tool": "three.js GLTFLoader 0.170.0 (npm) under Node 24, parsing the delivered .glb bytes in-memory (no browser/Chromium available in this sandbox)",
+ "checked_utc": "2026-12-30",
+ "results": {
+  "tejaswi_water_stairs": {
+   "bytes": 5131868,
+   "nodes": 407,
+   "meshes": 407,
+   "verts": 158773,
+   "tris": 215021,
+   "materials": 50,
+   "bbox_min": [
+    -280,
+    -3.15,
+    -248.56
+   ],
+   "bbox_max": [
+    280,
+    91.94,
+    256.61
+   ],
+   "size": [
+    560,
+    95.09,
+    505.17
+   ],
+   "animations": 0,
+   "cameras": 0,
+   "lights": false
+  },
+  "desert_of_echoes": {
+   "bytes": 2882744,
+   "nodes": 188,
+   "meshes": 188,
+   "verts": 83427,
+   "tris": 131126,
+   "materials": 46,
+   "bbox_min": [
+    -340,
+    -2,
+    -240
+   ],
+   "bbox_max": [
+    340,
+    100.71,
+    58
+   ],
+   "size": [
+    680,
+    102.71,
+    298
+   ],
+   "animations": 0,
+   "cameras": 0,
+   "lights": false
+  }
+ },
+ "notes": "Both GLBs parse without errors and expose the same mesh/material counts as the Blender sources. Bounding boxes include the distant backdrop ridge bands and cloud banks. Not checked: interactive WebGL frame in a real browser (no Chromium in sandbox), texture/UV review, animation."
+}

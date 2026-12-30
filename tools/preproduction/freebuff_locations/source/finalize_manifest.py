@@ -87,7 +87,8 @@ def main():
     manifest = {
         'schema': 'arkies.freebuff.location_manifest.v1',
         'project': REG['project'],
-        'candidate_branch': 'freebuff/locations',
+        'candidate_branch': 'freebuff/locations-v2',
+        'base_commit': '79ae512439f1d7bf9b867dcd4b4dc404b3b61ab7',
         'generated_utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
         'summary': {
             'locations': len(locs),
@@ -97,8 +98,9 @@ def main():
             'approved': 0,
             'status': 'ALL_CANDIDATE_UNAPPROVED',
             'tooling': 'Blender 4.2.3 LTS (official free release), Cycles CPU, OpenImageDenoise, Freestyle, Toon BSDF; no paid services',
-            'render_samples': {'hero': 14, 'alt': 8},
-            'render_sizes': {'hero': [960, 540], 'alt': [800, 450]},
+            'render_samples': {'hero': max(l['render']['samples'] for l in locs), 'alt': max(max(8, l['render']['samples'] - 6) for l in locs)},
+            'render_sizes': {'hero': locs[0]['render']['hero_size'],
+                             'alt': max((l['render']['alt_size'] for l in locs if l['render'].get('alt_size')), key=lambda s: s[0] * s[1])},
         },
         'verification': REG['verified_against'],
         'global_limitations': REG['global_limitations'],
@@ -108,6 +110,8 @@ def main():
         'checks': {
             'png_signature_and_dimensions': 'checked for all 12 renders',
             'glb_magic': 'checked for all 6 GLBs',
+            'glb_reload_threejs': 'tejaswi_water_stairs and desert_of_echoes V2 GLBs parsed with three.js GLTFLoader 0.170.0 in Node; see qa/GLB_RELOAD_CHECK.json',
+            'blend_reopen_v2': 'tejaswi_water_stairs and desert_of_echoes V2 .blend files reopened headlessly; see qa/BLEND_OPEN_CHECK.json',
             'per_file_sha256': 'recomputed for all assets, renders and sources',
             'blend_open_check': 'recorded separately in qa/BLEND_OPEN_CHECK.json when run with Blender',
             'not_checked': ['character/rig/cloth integration', 'animation or collision', 'crowd capacity',

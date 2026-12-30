@@ -1,7 +1,7 @@
 # ARKIES | Freebuff reusable location candidates
 
 **6 actual editable 3D environment candidates · 12 actual low-resolution renders · 0 approved.**
-Branch: `freebuff/locations` (candidate branch only; production `main` and locked characters untouched).
+Branch: `freebuff/locations-v2` (candidate branch only, based on `freebuff/locations` commit `79ae5124`; production `main` and locked characters untouched).
 
 These are actor-free, reusable canonical locations from the existing ARKIES place-sheet / story
 registry. They prioritise **Tejaswi Peetham (the Academy)** and its training grounds, then two later
@@ -9,6 +9,38 @@ canonical realms evidenced in the screenplay. Every location was verified agains
 `tools/preproduction/place_sheets/generated/Place_Sheet_Index.csv`, `WORLD_BIBLE.json`,
 `story/sources/world.md` and the integer-30fps original screenplays `story/original/episode_XXX.json`
 before any geometry was written.
+
+## Revision V2 (2026-12-30) - `tejaswi_water_stairs` and `desert_of_echoes`
+
+Only these two candidates were rebuilt in V2. The other four locations, `source/arkies_cel.py` and the
+village/other-agent sets are unchanged. New shared helpers live in `source/location_v2.py` (continuous
+terrain grids, stratified rock, organic banyan/neem/acacia/palm trees, carved walls, jali, chhatri,
+dravida vimana, pillared hall, torana, deepam pillar, water ripples, lotus, birds and clouds).
+
+- **Tejaswi water stairs (E037_S2, well reuse hint E047_S1):** continuous terrain with tank basin, garden
+  and hill backdrop (no flat horizon); pushkarini tank and 11-step ghat with cheek balustrades and side
+  flights; carved quay walls with block coursing, pilasters, jali niches and coping; far-bank carved wall,
+  far ghat, pillared pavilion, chhatri and marble temple shikhara; pulley well with tiled shelter, brass
+  pot, rope and baskets; deepam pillars, brass lamps, pots, tulsi planter, banyan, neem and palm trees,
+  lotus, reeds, ripples and reflections; rear torana gateway, boundary wall, paved path and service houses;
+  academy wing with verandah, jali windows, doors, roof chhatris and flag; ridge bands, cloud banks and
+  birds for depth. Morning key with cool fill and water bounce.
+- **Desert of Echoes (E072_S1, ridge-shrine dressing for E074_S1):** continuous dune height-field with a
+  winding wind-cut route to the ridge; six stratified, fluted stone-ear monoliths with carved concha
+  scrolls; enlarged half-buried sage colossus with topknot, naga hood, tripundra, long-lobed ears, raised
+  palm and sand drift; ruined torana gateway with broken pillars, fallen lintel and rubble; oasis kund
+  (stepped tank) with palms, reeds, lotus and pots; ridge shrine with stepped sandstone platform, stair,
+  sandstone dravida vimana, parapets, deepam pillars, lamps, flags, garland and floor rangoli; Vishuddha
+  slab stele with sixteen-petal lotus, white triangle and glowing bindu on the shrine approach; acacias,
+  shrubs, tussocks, boulders and cairns along the route; stratified mesas, three ridge bands, dawn clouds
+  and birds. Low dawn key with cool fill and sand bounce.
+- **Checks run on V2:** both rebuilt with Blender 4.2.3 LTS at 960x540 hero / 800x450 alt, 16 samples,
+  GLB exported, before/after visual review of both cameras, `.blend` reopened headlessly, GLB parsed with
+  three.js GLTFLoader 0.170.0 under Node, per-file SHA-256 recomputed by `finalize_manifest.py`, and
+  `renders/CONTACT_SHEET.jpg` regenerated from the new hero renders.
+- **Remaining V2 limits:** both stay `CANDIDATE_UNAPPROVED`; the GLB was not viewed in a real browser
+  (no Chromium in the sandbox); far cloud banks and ridge bands use flat backdrop cards; smoke/fire and
+  cloth are static geometry; no character, collision, animation or E074 dawn-glow state pass is included.
 
 ## What is in this branch
 

@@ -1,8 +1,9 @@
 {
  "schema": "arkies.freebuff.location_manifest.v1",
  "project": "RedChip6261/ARKIES-Animation-Studio",
- "candidate_branch": "freebuff/locations",
- "generated_utc": "2026-12-30T12:49:27Z",
+ "candidate_branch": "freebuff/locations-v2",
+ "base_commit": "79ae512439f1d7bf9b867dcd4b4dc404b3b61ab7",
+ "generated_utc": "2026-12-30T15:53:35Z",
  "summary": {
   "locations": 6,
   "renders": 12,
@@ -12,8 +13,8 @@
   "status": "ALL_CANDIDATE_UNAPPROVED",
   "tooling": "Blender 4.2.3 LTS (official free release), Cycles CPU, OpenImageDenoise, Freestyle, Toon BSDF; no paid services",
   "render_samples": {
-   "hero": 14,
-   "alt": 8
+   "hero": 16,
+   "alt": 10
   },
   "render_sizes": {
    "hero": [
@@ -274,28 +275,28 @@
     }
    ],
    "geometry": {
-    "objects": 149,
-    "verts": 20779,
-    "faces": 18806,
-    "materials": 41
+    "objects": 407,
+    "verts": 134919,
+    "faces": 112837,
+    "materials": 50
    },
    "bounds_metres": {
     "min": [
-     -210.0,
-     -190.0,
-     -42.5
+     -280.0,
+     -256.61,
+     -3.15
     ],
     "max": [
-     210.0,
-     230.0,
-     25.5
+     280.0,
+     248.56,
+     91.94
     ]
    },
    "render": {
     "engine": "CYCLES",
     "device": "CPU",
     "denoiser": "OPENIMAGEDENOISE",
-    "samples": 14,
+    "samples": 16,
     "hero_size": [
      960,
      540
@@ -307,43 +308,43 @@
     "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
    },
    "timing": {
-    "hero_render_seconds": 20.8,
-    "alt_render_seconds": 12.4
+    "hero_render_seconds": 31.0,
+    "alt_render_seconds": 20.0
    },
    "hero_png": {
     "width": 960,
     "height": 540,
-    "bytes": 614592,
-    "sha256": "a060e9a29d3e22033db8b19c546698ac134b77ebffc7e843b321e3bea5fa820b"
+    "bytes": 822238,
+    "sha256": "6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1"
    },
    "alt_png": {
     "width": 800,
     "height": 450,
-    "bytes": 463182,
-    "sha256": "58210ca906071cf4d463b00f5a243425e70be3f6cd3b436bc3dd48164da00b60"
+    "bytes": 520976,
+    "sha256": "98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5"
    },
    "glb": {
     "version": 2,
-    "declared_bytes": 906924,
-    "bytes": 906924,
-    "sha256": "0224b0b24496d2fd27ad8f4a938d35d46f359e5abf5659b70dfbe35da2d7e30c"
+    "declared_bytes": 5131868,
+    "bytes": 5131868,
+    "sha256": "87f5c8c07da6da8dfae03050980e8418e1878313ec51dba756023ad23f99f1ff"
    },
    "files": {
     "assets/tejaswi_water_stairs/tejaswi_water_stairs.blend": {
-     "bytes": 371891,
-     "sha256": "08da9ee4b0750dacadc6524b625919c0505cd9393eec483661533d1baf005cc9"
+     "bytes": 2419329,
+     "sha256": "76ed885b2adbeb604554d4769b45328dac61fc9ab12065b91b866aef38fa784f"
     },
     "assets/tejaswi_water_stairs/tejaswi_water_stairs.glb": {
-     "bytes": 906924,
-     "sha256": "0224b0b24496d2fd27ad8f4a938d35d46f359e5abf5659b70dfbe35da2d7e30c"
+     "bytes": 5131868,
+     "sha256": "87f5c8c07da6da8dfae03050980e8418e1878313ec51dba756023ad23f99f1ff"
     },
     "renders/tejaswi_water_stairs_hero.png": {
-     "bytes": 614592,
-     "sha256": "a060e9a29d3e22033db8b19c546698ac134b77ebffc7e843b321e3bea5fa820b"
+     "bytes": 822238,
+     "sha256": "6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1"
     },
     "renders/tejaswi_water_stairs_alt.png": {
-     "bytes": 463182,
-     "sha256": "58210ca906071cf4d463b00f5a243425e70be3f6cd3b436bc3dd48164da00b60"
+     "bytes": 520976,
+     "sha256": "98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5"
     }
    }
   },
@@ -492,28 +493,28 @@
     }
    ],
    "geometry": {
-    "objects": 51,
-    "verts": 12836,
-    "faces": 13541,
-    "materials": 20
+    "objects": 188,
+    "verts": 79801,
+    "faces": 72745,
+    "materials": 46
    },
    "bounds_metres": {
     "min": [
-     -210.0,
-     -180.0,
-     -10.0
+     -340.0,
+     -58.0,
+     -2.0
     ],
     "max": [
-     210.0,
+     340.0,
      240.0,
-     10.31
+     100.71
     ]
    },
    "render": {
     "engine": "CYCLES",
     "device": "CPU",
     "denoiser": "OPENIMAGEDENOISE",
-    "samples": 14,
+    "samples": 16,
     "hero_size": [
      960,
      540
@@ -525,43 +526,43 @@
     "style": "Toon BSDF cel palette + Freestyle ink lines; Standard view transform"
    },
    "timing": {
-    "hero_render_seconds": 17.3,
-    "alt_render_seconds": 11.7
+    "hero_render_seconds": 20.8,
+    "alt_render_seconds": 14.4
    },
    "hero_png": {
     "width": 960,
     "height": 540,
-    "bytes": 542188,
-    "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+    "bytes": 639043,
+    "sha256": "dfe57fe036de780610a83057916ea1c0f379a02858249d1596aea87c1c482e49"
    },
    "alt_png": {
     "width": 800,
     "height": 450,
-    "bytes": 421234,
-    "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+    "bytes": 442627,
+    "sha256": "dc46fbddb3070c15494bea1cc0626badc3fb979a36ac6f106368dcb4bfcc8142"
    },
    "glb": {
     "version": 2,
-    "declared_bytes": 496352,
-    "bytes": 496352,
-    "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+    "declared_bytes": 2882744,
+    "bytes": 2882744,
+    "sha256": "d6b681e536b0791d759da30d65e821dc5fbdc0b69ac1dceca71ccda8f6a1e687"
    },
    "files": {
     "assets/desert_of_echoes/desert_of_echoes.blend": {
-     "bytes": 338483,
-     "sha256": "2bb93190ff6f8b96641b6541eeedfd7eda8f4bfed1f12abeb51e24ecc27816e8"
+     "bytes": 1678920,
+     "sha256": "07532a2065ecb5befa18aa40a30d5821c906bd791a490815b298afd77edfef04"
     },
     "assets/desert_of_echoes/desert_of_echoes.glb": {
-     "bytes": 496352,
-     "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+     "bytes": 2882744,
+     "sha256": "d6b681e536b0791d759da30d65e821dc5fbdc0b69ac1dceca71ccda8f6a1e687"
     },
     "renders/desert_of_echoes_hero.png": {
-     "bytes": 542188,
-     "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+     "bytes": 639043,
+     "sha256": "dfe57fe036de780610a83057916ea1c0f379a02858249d1596aea87c1c482e49"
     },
     "renders/desert_of_echoes_alt.png": {
-     "bytes": 421234,
-     "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+     "bytes": 442627,
+     "sha256": "dc46fbddb3070c15494bea1cc0626badc3fb979a36ac6f106368dcb4bfcc8142"
     }
    }
   },
@@ -677,8 +678,8 @@
  ],
  "contact_sheet": {
   "path": "renders/CONTACT_SHEET.jpg",
-  "bytes": 341328,
-  "sha256": "30a8b375e11f4d515e45a431d305215b4fcda1aa5cb1b3e2b2aafa249c3fe8e3"
+  "bytes": 442310,
+  "sha256": "02d178b6730120301e495de40a1ddea31ce3302e4f4496400bcf3117f4762207"
  },
  "source_files": {
   "arkies_cel.py": {
@@ -690,20 +691,24 @@
    "sha256": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827"
   },
   "finalize_manifest.py": {
-   "bytes": 5508,
-   "sha256": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d"
+   "bytes": 6117,
+   "sha256": "7ba529bb2285f68f54c78d6b67324309535fa9a4e3f711204c3c92935d3d772c"
   },
   "location_registry.json": {
    "bytes": 14686,
    "sha256": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308"
+  },
+  "location_v2.py": {
+   "bytes": 46694,
+   "sha256": "7b0d1f16fc0b6d42a46abc548ffee680fada460602f410891bf64fa6bea14d51"
   },
   "scene_academy_court.py": {
    "bytes": 13136,
    "sha256": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d"
   },
   "scene_desert.py": {
-   "bytes": 11341,
-   "sha256": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e"
+   "bytes": 31490,
+   "sha256": "1c6b559ef1aa4854629d99a4d152bc06d95e1751cf70fe8ed7b50515c142a1d0"
   },
   "scene_gong_hall.py": {
    "bytes": 11151,
@@ -718,8 +723,8 @@
    "sha256": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08"
   },
   "scene_water_stairs.py": {
-   "bytes": 13044,
-   "sha256": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+   "bytes": 36037,
+   "sha256": "6b0544cf7a12f471b412c84c2a0a29b965adc0ca96f8cab27f13ec51740896a6"
   },
   "viewer.html": {
    "bytes": 3957,
@@ -729,6 +734,8 @@
  "checks": {
   "png_signature_and_dimensions": "checked for all 12 renders",
   "glb_magic": "checked for all 6 GLBs",
+  "glb_reload_threejs": "tejaswi_water_stairs and desert_of_echoes V2 GLBs parsed with three.js GLTFLoader 0.170.0 in Node; see qa/GLB_RELOAD_CHECK.json",
+  "blend_reopen_v2": "tejaswi_water_stairs and desert_of_echoes V2 .blend files reopened headlessly; see qa/BLEND_OPEN_CHECK.json",
   "per_file_sha256": "recomputed for all assets, renders and sources",
   "blend_open_check": "recorded separately in qa/BLEND_OPEN_CHECK.json when run with Blender",
   "not_checked": [

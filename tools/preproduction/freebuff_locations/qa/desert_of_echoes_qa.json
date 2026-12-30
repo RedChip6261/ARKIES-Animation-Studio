@@ -41,72 +41,98 @@
  "asset_kind": "stylised editable environment candidate (no characters)",
  "units": "metres, Blender Z-up; GLB exported Y-up",
  "geometry": {
-  "objects": 51,
-  "verts": 12836,
-  "faces": 13541,
-  "materials": 20
+  "objects": 188,
+  "verts": 79801,
+  "faces": 72745,
+  "materials": 46
  },
  "bounds_metres": {
   "min": [
-   -210.0,
-   -180.0,
-   -10.0
+   -340.0,
+   -58.0,
+   -2.0
   ],
   "max": [
-   210.0,
+   340.0,
    240.0,
-   10.31
+   100.71
   ]
  },
  "palette_materials": [
+  "bark",
   "bark_d",
+  "black",
   "brass",
+  "brass_l",
   "cloth_red",
+  "cloud",
+  "cloud_shade",
+  "earth",
+  "earth_red",
+  "fire",
+  "fire_hot",
+  "glow_gold",
   "gold",
   "granite_d",
+  "granite_l",
+  "hill_far",
   "indigo",
   "leaf",
   "leaf_d",
+  "leaf_lit",
   "leaf_yel",
+  "lotus_pale",
+  "lotus_pink",
   "marble_warm",
   "marigold",
+  "palm",
+  "palm_d",
   "saffron",
   "sand",
   "sand_d",
   "sand_lit",
+  "sand_relief",
   "sandstone",
   "sandstone_d",
   "sandstone_l",
+  "straw",
+  "teak",
   "teak_d",
-  "turmeric"
+  "teak_hi",
+  "terracotta",
+  "turmeric",
+  "vermilion",
+  "water",
+  "water_hi",
+  "white"
  ],
  "cameras": {
   "hero": {
    "location": [
-    1.4,
-    -16.8,
-    2.25
+    0.66,
+    -16.5,
+    2.45
    ],
    "target": [
-    -0.8,
-    8.0,
-    3.9
+    0.9,
+    10.0,
+    3.3
    ],
-   "lens_mm": 24.0,
-   "shift_y": 0.02
+   "lens_mm": 21.0,
+   "shift_y": 0.0
   },
   "alt": {
    "location": [
-    -11.8,
-    -10.4,
-    2.7
+    -12.4,
+    -7.8,
+    5.05
    ],
    "target": [
-    0.8,
-    9.0,
-    3.6
+    2.0,
+    10.5,
+    3.0
    ],
-   "lens_mm": 27.0,
+   "lens_mm": 24.0,
    "shift_y": 0.0
   }
  },
@@ -114,7 +140,7 @@
   "engine": "CYCLES",
   "device": "CPU",
   "denoiser": "OPENIMAGEDENOISE",
-  "samples": 14,
+  "samples": 16,
   "hero_size": [
    960,
    540
@@ -131,14 +157,15 @@
   "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
   "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
   "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "location_v2.py": "7b0d1f16fc0b6d42a46abc548ffee680fada460602f410891bf64fa6bea14d51",
   "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
-  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_desert.py": "1c6b559ef1aa4854629d99a4d152bc06d95e1751cf70fe8ed7b50515c142a1d0",
   "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
   "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
   "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
-  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+  "scene_water_stairs.py": "6b0544cf7a12f471b412c84c2a0a29b965adc0ca96f8cab27f13ec51740896a6"
  },
- "built_utc": "2026-12-30T12:48:19Z",
+ "built_utc": "2026-12-30T15:42:57Z",
  "limitations": [
   "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
   "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
@@ -151,25 +178,25 @@
  ],
  "files": {
   "renders/desert_of_echoes_hero.png": {
-   "bytes": 542188,
-   "sha256": "fe99346d7134ed9835f179375e445efc70fd902a17e357841a8db5c0a1d43ff0"
+   "bytes": 639043,
+   "sha256": "dfe57fe036de780610a83057916ea1c0f379a02858249d1596aea87c1c482e49"
   },
   "renders/desert_of_echoes_alt.png": {
-   "bytes": 421234,
-   "sha256": "e6e1820e09ad6195721d1889d48fe230fec7cb98edc40cb2ccba9df670d810bf"
+   "bytes": 442627,
+   "sha256": "dc46fbddb3070c15494bea1cc0626badc3fb979a36ac6f106368dcb4bfcc8142"
   },
   "assets/desert_of_echoes/desert_of_echoes.blend": {
-   "bytes": 338483,
-   "sha256": "2bb93190ff6f8b96641b6541eeedfd7eda8f4bfed1f12abeb51e24ecc27816e8"
+   "bytes": 1678920,
+   "sha256": "07532a2065ecb5befa18aa40a30d5821c906bd791a490815b298afd77edfef04"
   },
   "assets/desert_of_echoes/desert_of_echoes.glb": {
-   "bytes": 496352,
-   "sha256": "bd913714c142e0b301e58d4691ff991cb708bdf4902a72c84b64af4e9f932c27"
+   "bytes": 2882744,
+   "sha256": "d6b681e536b0791d759da30d65e821dc5fbdc0b69ac1dceca71ccda8f6a1e687"
   }
  },
  "timing": {
-  "hero_render_seconds": 17.3,
-  "alt_render_seconds": 11.7
+  "hero_render_seconds": 20.8,
+  "alt_render_seconds": 14.4
  },
  "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
 }

@@ -45,32 +45,37 @@
  "asset_kind": "stylised editable environment candidate (no characters)",
  "units": "metres, Blender Z-up; GLB exported Y-up",
  "geometry": {
-  "objects": 149,
-  "verts": 20779,
-  "faces": 18806,
-  "materials": 41
+  "objects": 407,
+  "verts": 134919,
+  "faces": 112837,
+  "materials": 50
  },
  "bounds_metres": {
   "min": [
-   -210.0,
-   -190.0,
-   -42.5
+   -280.0,
+   -256.61,
+   -3.15
   ],
   "max": [
-   210.0,
-   230.0,
-   25.5
+   280.0,
+   248.56,
+   91.94
   ]
  },
  "palette_materials": [
   "bark",
+  "bark_d",
+  "bark_grey",
   "black",
   "brass",
   "brass_l",
-  "cloth_green",
+  "cloud",
+  "cloud_shade",
   "copper",
   "cream",
+  "earth",
   "earth_d",
+  "earth_red",
   "fire",
   "fire_hot",
   "gold",
@@ -82,9 +87,11 @@
   "leaf",
   "leaf_d",
   "leaf_lit",
+  "leaf_yel",
   "lotus_pale",
   "lotus_pink",
   "marble",
+  "marble_shade",
   "marble_warm",
   "marigold",
   "palm",
@@ -93,6 +100,8 @@
   "sand_d",
   "sandstone",
   "sandstone_d",
+  "sandstone_l",
+  "straw",
   "teak",
   "teak_d",
   "teak_hi",
@@ -108,30 +117,30 @@
  "cameras": {
   "hero": {
    "location": [
-    6.2,
-    15.0,
-    4.1
+    -2.0,
+    -22.6,
+    7.8
    ],
    "target": [
-    -2.2,
-    -1.4,
-    -0.4
+    0.4,
+    5.2,
+    1.2
    ],
-   "lens_mm": 25.0,
-   "shift_y": 0.015
+   "lens_mm": 21.0,
+   "shift_y": 0.0
   },
   "alt": {
    "location": [
-    -10.9,
-    8.2,
-    1.7
+    10.9,
+    11.0,
+    1.25
    ],
    "target": [
-    0.6,
-    1.4,
-    0.35
+    -2.8,
+    -1.5,
+    0.45
    ],
-   "lens_mm": 26.0,
+   "lens_mm": 24.0,
    "shift_y": 0.0
   }
  },
@@ -139,7 +148,7 @@
   "engine": "CYCLES",
   "device": "CPU",
   "denoiser": "OPENIMAGEDENOISE",
-  "samples": 14,
+  "samples": 16,
   "hero_size": [
    960,
    540
@@ -156,14 +165,15 @@
   "build_locations.py": "b9d918664eb8fdcef31a0fbf4aefbb09f3591b019be4aa54d161a1aa42f5a827",
   "finalize_manifest.py": "5cf6f5c12eef0d8de700cb2a170adbdf17c2154e1b6b16dba6b5b92ce1ab963d",
   "location_registry.json": "8ed10e41e9f0aea1d0c618fe62805a70ee0d37b85211e20d2d116df3e7a46308",
+  "location_v2.py": "7b0d1f16fc0b6d42a46abc548ffee680fada460602f410891bf64fa6bea14d51",
   "scene_academy_court.py": "0ca6bce77913574b64d0eb34bfe44f6d2ee035079cdeaf7273b63feb4be8851d",
-  "scene_desert.py": "d205e8a2e128555794cfccfcd156c110adc1094a785ebe1a4732d6c3d770c81e",
+  "scene_desert.py": "1c6b559ef1aa4854629d99a4d152bc06d95e1751cf70fe8ed7b50515c142a1d0",
   "scene_gong_hall.py": "dd0837f3a41eda7dc5caf4654dcdd0a960546e553525bf8e7e17d20046370cbf",
   "scene_practice_court.py": "8cbfa6924098e45602b11bc84b61402022c108663de96aad92ff06d8dbc1d64c",
   "scene_sahasrara.py": "7d245f4582003c66e703a5110112dc281b6c1c27c926f2d60179d18ebe3b8a08",
-  "scene_water_stairs.py": "353171229051fcd84b0a09b7eefb62aa67101c7f6ac597183b6a1e0411d84970"
+  "scene_water_stairs.py": "6b0544cf7a12f471b412c84c2a0a29b965adc0ca96f8cab27f13ec51740896a6"
  },
- "built_utc": "2026-12-30T12:47:11Z",
+ "built_utc": "2026-12-30T15:41:50Z",
  "limitations": [
   "UNAPPROVED stylised design candidate; not final production art and not a physical-set lock.",
   "No character, rig, cloth, animation, crowd or collision QA. Actors must be added and tested in the production scene.",
@@ -175,25 +185,25 @@
  ],
  "files": {
   "renders/tejaswi_water_stairs_hero.png": {
-   "bytes": 614592,
-   "sha256": "a060e9a29d3e22033db8b19c546698ac134b77ebffc7e843b321e3bea5fa820b"
+   "bytes": 822238,
+   "sha256": "6d50595c0e9b5f13bb0cdff1c3b0a1ac28d8a0632673ef01c20b1af782fb2aa1"
   },
   "renders/tejaswi_water_stairs_alt.png": {
-   "bytes": 463182,
-   "sha256": "58210ca906071cf4d463b00f5a243425e70be3f6cd3b436bc3dd48164da00b60"
+   "bytes": 520976,
+   "sha256": "98dcbe06b87faa06405ceff7156a951a8647d24163c5ac60a5ebbf1cd499e9b5"
   },
   "assets/tejaswi_water_stairs/tejaswi_water_stairs.blend": {
-   "bytes": 371891,
-   "sha256": "08da9ee4b0750dacadc6524b625919c0505cd9393eec483661533d1baf005cc9"
+   "bytes": 2419329,
+   "sha256": "76ed885b2adbeb604554d4769b45328dac61fc9ab12065b91b866aef38fa784f"
   },
   "assets/tejaswi_water_stairs/tejaswi_water_stairs.glb": {
-   "bytes": 906924,
-   "sha256": "0224b0b24496d2fd27ad8f4a938d35d46f359e5abf5659b70dfbe35da2d7e30c"
+   "bytes": 5131868,
+   "sha256": "87f5c8c07da6da8dfae03050980e8418e1878313ec51dba756023ad23f99f1ff"
   }
  },
  "timing": {
-  "hero_render_seconds": 20.8,
-  "alt_render_seconds": 12.4
+  "hero_render_seconds": 31.0,
+  "alt_render_seconds": 20.0
  },
  "glb_note": "GLB carries Principled PBR approximations of the same palette for Three.js review; the .blend keeps the canonical Toon/Freestyle cel look."
 }
